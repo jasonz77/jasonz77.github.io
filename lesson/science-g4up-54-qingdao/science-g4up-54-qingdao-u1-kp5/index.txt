@@ -1,0 +1,70 @@
+1:"$Sreact.fragment"
+3:I[1857,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"ThemeProvider"]
+4:I[1312,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"ToastProvider"]
+5:I[5881,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"DailyRewardWatcher"]
+6:I[2812,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"AchievementWatcher"]
+7:I[9392,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"LeagueWatcher"]
+8:I[2327,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"IntroAudioUnlock"]
+9:I[5341,[],""]
+a:I[2510,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","8039","static/chunks/app/error-2438034c232fa80b.js"],"default"]
+b:I[25,[],""]
+c:I[2907,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","4345","static/chunks/app/not-found-096e3fd66aca17db.js"],"Mascot"]
+d:I[9664,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","4345","static/chunks/app/not-found-096e3fd66aca17db.js"],""]
+e:I[7273,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"BottomNav"]
+12:I[4255,["4219","static/chunks/app/global-error-51a7474d83d75251.js"],"default"]
+:HL["/_next/static/media/ee40bb094c99a29a-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/798810a541dc9d84.css","style"]
+:HL["/_next/static/css/5bb9113110164293.css","style"]
+2:T695,
+(function () {
+  
+  var learnerId = "default";
+  try {
+    var selectedLearner = null;
+    try { selectedLearner = sessionStorage.getItem("csf-active-learner-v1"); } catch (e) {}
+    selectedLearner = selectedLearner || localStorage.getItem("csf-active-learner-v1");
+    var learners = JSON.parse(localStorage.getItem("csf-learners-v1") || "[]");
+    if (Array.isArray(learners) && learners.some(function (p) { return p && p.id === selectedLearner && /^[a-zA-Z0-9-]+$/.test(p.id); })) learnerId = selectedLearner;
+  } catch (e) {}
+  function learnerKey(base) { return learnerId === "default" ? base : base + ":learner:" + learnerId; }
+
+  try {
+    var DARK_THEMES = { theme_midnight: "#0F1419", theme_obsidian: "#08090C" };
+    var equipped = "";
+    try {
+      var raw = localStorage.getItem(learnerKey("csf-progress-v1"));
+      if (raw) equipped = (JSON.parse(raw).state || {}).equippedTheme || "";
+    } catch (e) {}
+    var mode = localStorage.getItem(learnerKey("csf-theme-mode"));
+    var sysDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    var cosmeticDark = Object.prototype.hasOwnProperty.call(DARK_THEMES, equipped);
+    var dark = cosmeticDark || mode === "dark" || (mode !== "light" && sysDark);
+    if (dark) {
+      var root = document.documentElement;
+      root.classList.add("theme-dark");
+      root.style.colorScheme = "dark";
+      root.style.backgroundColor = cosmeticDark ? DARK_THEMES[equipped] : "#131F24";
+    }
+  } catch (e) {}
+  if ("serviceWorker" in navigator && true) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register("/sw.js").catch(function () {});
+    });
+  }
+})();
+0:{"P":null,"b":"is_QvDhf3RC-IoWlfeijL","p":"","c":["","lesson","science-g4up-54-qingdao","science-g4up-54-qingdao-u1-kp5",""],"i":false,"f":[[["",{"children":["lesson",{"children":[["book","science-g4up-54-qingdao","d"],{"children":[["lesson","science-g4up-54-qingdao-u1-kp5","d"],{"children":["__PAGE__",{}]}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/798810a541dc9d84.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/5bb9113110164293.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","className":"__variable_389d7e","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]}],["$","body",null,{"className":"min-h-screen bg-bg","children":["$","$L3",null,{"children":["$","$L4",null,{"children":[["$","$L5",null,{}],["$","$L6",null,{}],["$","$L7",null,{}],["$","$L8",null,{}],["$","$L9",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"min-h-screen bg-bg-soft flex flex-col items-center justify-center px-6 py-12 text-center","children":[["$","$Lc",null,{"size":128,"mood":"think","animate":false}],["$","h1",null,{"className":"text-2xl font-extrabold text-ink mt-6","children":"这页走丢了"}],["$","p",null,{"className":"text-sm text-ink-light leading-relaxed mt-3 max-w-xs","children":"链接可能已更新。回到学习页面，继续刚才的学习吧。"}],["$","$Ld",null,{"href":"/","className":"btn-chunky-primary mt-7","children":"返回学习页面"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$Le",null,{}]]}]}]}]]}]]}],{"children":["lesson",["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["book","science-g4up-54-qingdao","d"],["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["lesson","science-g4up-54-qingdao-u1-kp5","d"],"$Lf",{"children":["__PAGE__","$L10",{},null,false]},null,false]},null,false]},null,false]},null,false],"$L11",false]],"m":"$undefined","G":["$12",[]],"s":false,"S":true}
+14:I[5104,[],"OutletBoundary"]
+16:I[7158,[],"AsyncMetadataOutlet"]
+18:I[5104,[],"ViewportBoundary"]
+1a:I[5104,[],"MetadataBoundary"]
+1b:"$Sreact.suspense"
+f:["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+10:["$","$1","c",{"children":["$L13",null,["$","$L14",null,{"children":["$L15",["$","$L16",null,{"promise":"$@17"}]]}]]}]
+11:["$","$1","h",{"children":[null,[["$","$L18",null,{"children":"$L19"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L1a",null,{"children":["$","div",null,{"hidden":true,"children":["$","$1b",null,{"fallback":null,"children":"$L1c"}]}]}]]}]
+19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#58CC02"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#131F24"}]]
+15:null
+1d:I[6505,[],"IconMark"]
+17:{"metadata":[["$","title","0",{"children":"聪聪学堂"}],["$","meta","1",{"name":"description","content":"全科免费，人人可学的小学AI学习平台"}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","4",{"name":"apple-mobile-web-app-title","content":"聪聪学堂"}],["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","6",{"rel":"icon","href":"/icons/icon.svg","type":"image/svg+xml"}],["$","link","7",{"rel":"apple-touch-icon","href":"/icons/apple-touch-icon.png","sizes":"180x180"}],["$","$L1d","8",{}]],"error":null,"digest":"$undefined"}
+1c:"$17:metadata"
+1e:I[2532,["5172","static/chunks/app/lesson/%5Bbook%5D/%5Blesson%5D/page-adb9c06260e4f428.js"],"default"]
+13:["$","$L1e",null,{"lesson":{"id":"science-g4up-54-qingdao-u1-kp5","title":"我国的珍稀动物","bookId":"science-g4up-54-qingdao","unitNumber":1,"unitTitle":"第一单元 动物王国","kpIndex":4,"kpTotal":6,"questions":[{"answer":"朱鹮","difficulty":1,"explanation":"朱鹮是教材列举的我国珍稀动物，其余三个选项不是本课所列珍稀动物实例。","knowledge_point":"我国的珍稀动物","options":["朱鹮","家鸡","家兔","家猫"],"question":"为本课制作我国珍稀动物资料卡，下面哪个名称符合教材列举的实例？","type":"choice","id":10025,"score":10},{"answer":"生存环境发生变化","difficulty":2,"explanation":"森林被破坏导致食物和藏身处减少，属于生存环境变化；题干没有提供另外三项变化的证据。","knowledge_point":"我国的珍稀动物","options":["生存环境发生变化","羽毛变成了毛","触角数量增加","卵生变成胎生"],"question":"一种珍稀动物原来生活的森林大面积被破坏，食物和藏身处减少。这主要反映了哪类生存困难？","type":"choice","id":10026,"score":10},{"answer":"人工繁育","difficulty":1,"explanation":"由专业人员科学帮助动物繁殖、培育幼体属于人工繁育，不等于随意捕捉或家庭饲养。","knowledge_point":"我国的珍稀动物","options":["随意捕捉","破坏巢穴","人工繁育","追逐拍照"],"question":"专业人员通过科学管理帮助珍稀动物繁殖，并照料幼体。这属于教材介绍的哪项保护措施？","type":"choice","id":10027,"score":10},{"answer":"按开放路线参观，不进入封闭区域","difficulty":1,"explanation":"按开放路线参观符合安全与守规要求；其余行为会干扰动物或违反管理要求。","knowledge_point":"我国的珍稀动物","options":["越过围栏寻找动物幼崽","大声播放声音吸引动物","离开规定路线追赶动物","按开放路线参观，不进入封闭区域"],"question":"班级在允许参观的自然保护区开展活动，哪种行为符合教材的安全与守规要求？","type":"choice","id":10028,"score":10},{"answer":"错","difficulty":2,"explanation":"不同动物面临的困难可能不同，不能将繁殖能力下降当成唯一原因；教材还介绍了生存环境变化等原因。","knowledge_point":"我国的珍稀动物","options":[],"question":"判断题：所有珍稀动物濒危的原因都只有繁殖能力下降，与生存环境变化无关。","type":"true_false","id":10029,"score":10},{"answer":"查阅当地公开的动物保护资料并记录来源","difficulty":2,"explanation":"查阅公开资料并记录来源能够开展调查，也不需要接触、捕捉或干扰动物。","knowledge_point":"我国的珍稀动物","options":["投食引诱野生动物聚集后触摸","进入动物巢穴寻找幼体","查阅当地公开的动物保护资料并记录来源","把疑似珍稀动物抓来逐一检查"],"question":"学生要了解当地有哪些珍稀动物，哪项调查方案最合适？","type":"choice","id":10030,"score":10}],"knowledge":{"common_mistakes":["把珍稀动物理解成只包含哺乳动物，忽略朱鹮、扬子鳄等例子。","把某一种濒危原因说成所有珍稀动物都具有的原因。","以调查为由捕捉、追逐或干扰野生动物。"],"core_concept":"教材列举大熊猫、朱鹮、华南虎、白头叶猴和扬子鳄等我国珍稀动物。生存环境发生变化、繁殖能力下降、适应能力减退等都可能使动物生存面临困难，具体原因需要结合资料分析，不能一概而论。教材介绍建立自然保护区和人工繁育等保护措施，并通过法治栏目强调保护珍贵、濒危野生动物的意识。进入自然保护区要注意安全、遵守相关规定。拓展活动是了解当地珍稀动物的种类。","key_formula":"","point":"我国的珍稀动物","tips":"搜集图片和文字资料时记清动物名称、资料来源、面临的困难与保护措施。调查当地动物优先使用公开资料或请教相关人员，不捕捉、不干扰动物。保护行动可从爱护环境、宣传保护知识和遵守参观规定做起。"}},"chestSlot":{"id":"science-g4up-54-qingdao-u1-chest-0","afterLessonId":"science-g4up-54-qingdao-u1-kp5","unitNumber":1,"unitTitle":"第一单元 动物王国","indexInUnit":0},"nextLessonId":"science-g4up-54-qingdao-u1-kp6"}]

@@ -1,0 +1,106 @@
+{
+  "id": "science-g1down-u2-kp12",
+  "title": "蜗牛的身体结构",
+  "bookId": "science-g1down",
+  "unitNumber": 2,
+  "unitTitle": "动物",
+  "kpIndex": 11,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "长在长触角的顶端",
+      "difficulty": 2,
+      "explanation": "蜗牛有两对触角，眼睛位于较长的那一对触角的顶端。",
+      "knowledge_point": "蜗牛的身体结构",
+      "options": [
+        "长在壳上",
+        "长在腹部",
+        "长在长触角的顶端",
+        "长在口的两侧"
+      ],
+      "question": "蜗牛的眼睛长在哪里？",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "腹足",
+      "difficulty": 1,
+      "explanation": "蜗牛用宽而扁的腹足在物体表面爬行。",
+      "knowledge_point": "蜗牛的身体结构",
+      "options": [
+        "腹足",
+        "壳",
+        "短触角",
+        "口"
+      ],
+      "question": "蜗牛主要用身体的哪一部分爬行？",
+      "score": 5,
+      "type": "choice",
+      "id": 80
+    },
+    {
+      "answer": "壳",
+      "difficulty": 1,
+      "explanation": "蜗牛背上的壳能保护它的身体。",
+      "knowledge_point": "蜗牛的身体结构",
+      "options": [
+        "壳",
+        "腹足",
+        "长触角",
+        "口"
+      ],
+      "question": "蜗牛背上的哪一部分能保护身体？",
+      "score": 5,
+      "type": "choice",
+      "id": 81
+    },
+    {
+      "answer": "两",
+      "difficulty": 1,
+      "explanation": "蜗牛有两对触角，也就是四根触角。",
+      "knowledge_point": "蜗牛的身体结构",
+      "options": [],
+      "question": "蜗牛有（ ）对触角。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 82
+    },
+    {
+      "answer": "错误",
+      "difficulty": 2,
+      "explanation": "蜗牛的眼睛长在较长的一对触角顶端，不是长在壳上。",
+      "knowledge_point": "蜗牛的身体结构",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "蜗牛的眼睛长在壳上。",
+      "score": 5,
+      "type": "true_false",
+      "id": 83
+    },
+    {
+      "answer": "头部、腹足、内脏团",
+      "difficulty": 2,
+      "explanation": "蜗牛的身体主要包括头部、腹足和内脏团，背上还有一只保护身体的壳。",
+      "knowledge_point": "蜗牛的身体结构",
+      "options": [],
+      "question": "蜗牛的身体主要由哪三部分组成？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 84
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "误以为蜗牛的壳就是身体；蜗牛的身体主要包括头部、腹足和内脏团，壳是保护身体的结构。",
+      "误以为蜗牛的眼睛长在嘴边；眼睛长在较长的一对触角顶端。",
+      "混淆两对触角的长短和作用；蜗牛有两对触角，较长的一对顶端有眼睛。"
+    ],
+    "core_concept": "蜗牛的身体主要包括头部、腹足和内脏团，背上有壳。头部有口和两对触角，较长的一对触角顶端有眼睛；腹足宽而扁，帮助蜗牛爬行。",
+    "key_formula": "蜗牛身体结构：头部（口、两对触角）＋腹足（爬行）＋内脏团；背上有壳（保护身体）。",
+    "point": "蜗牛的身体结构",
+    "tips": "观察蜗牛时不要用力拉扯触角或壳。可看一看它怎样伸出触角、用腹足爬行，并注意眼睛位于长触角的顶端。"
+  }
+}

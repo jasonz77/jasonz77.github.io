@@ -1,0 +1,70 @@
+1:"$Sreact.fragment"
+3:I[1857,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"ThemeProvider"]
+4:I[1312,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"ToastProvider"]
+5:I[5881,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"DailyRewardWatcher"]
+6:I[2812,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"AchievementWatcher"]
+7:I[9392,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"LeagueWatcher"]
+8:I[2327,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"IntroAudioUnlock"]
+9:I[5341,[],""]
+a:I[2510,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","8039","static/chunks/app/error-2438034c232fa80b.js"],"default"]
+b:I[25,[],""]
+c:I[2907,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","4345","static/chunks/app/not-found-096e3fd66aca17db.js"],"Mascot"]
+d:I[9664,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","4345","static/chunks/app/not-found-096e3fd66aca17db.js"],""]
+e:I[7273,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"BottomNav"]
+12:I[4255,["4219","static/chunks/app/global-error-51a7474d83d75251.js"],"default"]
+:HL["/_next/static/media/ee40bb094c99a29a-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/798810a541dc9d84.css","style"]
+:HL["/_next/static/css/5bb9113110164293.css","style"]
+2:T695,
+(function () {
+  
+  var learnerId = "default";
+  try {
+    var selectedLearner = null;
+    try { selectedLearner = sessionStorage.getItem("csf-active-learner-v1"); } catch (e) {}
+    selectedLearner = selectedLearner || localStorage.getItem("csf-active-learner-v1");
+    var learners = JSON.parse(localStorage.getItem("csf-learners-v1") || "[]");
+    if (Array.isArray(learners) && learners.some(function (p) { return p && p.id === selectedLearner && /^[a-zA-Z0-9-]+$/.test(p.id); })) learnerId = selectedLearner;
+  } catch (e) {}
+  function learnerKey(base) { return learnerId === "default" ? base : base + ":learner:" + learnerId; }
+
+  try {
+    var DARK_THEMES = { theme_midnight: "#0F1419", theme_obsidian: "#08090C" };
+    var equipped = "";
+    try {
+      var raw = localStorage.getItem(learnerKey("csf-progress-v1"));
+      if (raw) equipped = (JSON.parse(raw).state || {}).equippedTheme || "";
+    } catch (e) {}
+    var mode = localStorage.getItem(learnerKey("csf-theme-mode"));
+    var sysDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    var cosmeticDark = Object.prototype.hasOwnProperty.call(DARK_THEMES, equipped);
+    var dark = cosmeticDark || mode === "dark" || (mode !== "light" && sysDark);
+    if (dark) {
+      var root = document.documentElement;
+      root.classList.add("theme-dark");
+      root.style.colorScheme = "dark";
+      root.style.backgroundColor = cosmeticDark ? DARK_THEMES[equipped] : "#131F24";
+    }
+  } catch (e) {}
+  if ("serviceWorker" in navigator && true) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register("/sw.js").catch(function () {});
+    });
+  }
+})();
+0:{"P":null,"b":"is_QvDhf3RC-IoWlfeijL","p":"","c":["","lesson","chinese-g2up","chinese-g2up-u2-kp2",""],"i":false,"f":[[["",{"children":["lesson",{"children":[["book","chinese-g2up","d"],{"children":[["lesson","chinese-g2up-u2-kp2","d"],{"children":["__PAGE__",{}]}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/798810a541dc9d84.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/5bb9113110164293.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","className":"__variable_389d7e","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]}],["$","body",null,{"className":"min-h-screen bg-bg","children":["$","$L3",null,{"children":["$","$L4",null,{"children":[["$","$L5",null,{}],["$","$L6",null,{}],["$","$L7",null,{}],["$","$L8",null,{}],["$","$L9",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"min-h-screen bg-bg-soft flex flex-col items-center justify-center px-6 py-12 text-center","children":[["$","$Lc",null,{"size":128,"mood":"think","animate":false}],["$","h1",null,{"className":"text-2xl font-extrabold text-ink mt-6","children":"这页走丢了"}],["$","p",null,{"className":"text-sm text-ink-light leading-relaxed mt-3 max-w-xs","children":"链接可能已更新。回到学习页面，继续刚才的学习吧。"}],["$","$Ld",null,{"href":"/","className":"btn-chunky-primary mt-7","children":"返回学习页面"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$Le",null,{}]]}]}]}]]}]]}],{"children":["lesson",["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["book","chinese-g2up","d"],["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["lesson","chinese-g2up-u2-kp2","d"],["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":"$Lf","templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__","$L10",{},null,false]},null,false]},null,false]},null,false]},null,false],"$L11",false]],"m":"$undefined","G":["$12",[]],"s":false,"S":true}
+14:I[5104,[],"OutletBoundary"]
+16:I[7158,[],"AsyncMetadataOutlet"]
+18:I[5104,[],"ViewportBoundary"]
+1a:I[5104,[],"MetadataBoundary"]
+1b:"$Sreact.suspense"
+f:["$","$Lb",null,{}]
+10:["$","$1","c",{"children":["$L13",null,["$","$L14",null,{"children":["$L15",["$","$L16",null,{"promise":"$@17"}]]}]]}]
+11:["$","$1","h",{"children":[null,[["$","$L18",null,{"children":"$L19"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L1a",null,{"children":["$","div",null,{"hidden":true,"children":["$","$1b",null,{"fallback":null,"children":"$L1c"}]}]}]]}]
+19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#58CC02"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#131F24"}]]
+15:null
+1d:I[6505,[],"IconMark"]
+17:{"metadata":[["$","title","0",{"children":"聪聪学堂"}],["$","meta","1",{"name":"description","content":"全科免费，人人可学的小学AI学习平台"}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","4",{"name":"apple-mobile-web-app-title","content":"聪聪学堂"}],["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","6",{"rel":"icon","href":"/icons/icon.svg","type":"image/svg+xml"}],["$","link","7",{"rel":"apple-touch-icon","href":"/icons/apple-touch-icon.png","sizes":"180x180"}],["$","$L1d","8",{}]],"error":null,"digest":"$undefined"}
+1c:"$17:metadata"
+1e:I[2532,["5172","static/chunks/app/lesson/%5Bbook%5D/%5Blesson%5D/page-adb9c06260e4f428.js"],"default"]
+13:["$","$L1e",null,{"lesson":{"id":"chinese-g2up-u2-kp2","title":"不同树木与动物的特征认知","bookId":"chinese-g2up","unitNumber":2,"unitTitle":"识字","kpIndex":1,"kpTotal":4,"questions":[{"id":1,"type":"true_false","score":2,"difficulty":1,"knowledge_point":"不同树木与动物的特征认知","question":"松树的叶子像一把把小扇子。","options":[],"answer":"错","explanation":"松树的叶子像针，银杏的叶子才像小扇子。"},{"id":2,"type":"true_false","score":2,"difficulty":1,"knowledge_point":"不同树木与动物的特征认知","question":"雄鹰在高原上空翱翔。","options":[],"answer":"对","explanation":"鹰确实生活在高空中，翱翔是它的特点。"},{"id":7,"type":"choice","score":5,"difficulty":2,"knowledge_point":"不同树木与动物的特征认知","question":"根据课文，“枫树秋天（  ）”，括号里填哪个词？","options":["穿绿装","叶儿红","披金装","百草香"],"answer":"叶儿红","explanation":"枫树的特点是秋天叶子变红。"},{"id":11,"type":"choice","score":5,"difficulty":2,"knowledge_point":"不同树木与动物的特征认知","question":"阅读短文：小白兔说：“我是短尾巴。”小松鼠说：“我是大尾巴。”小象说：“我有一根长鼻子。”这段话描写了动物的什么？","options":["生活习惯","外形特征","捕捉本领","生活环境"],"answer":"外形特征","explanation":"文中提到的尾巴、鼻子都是动物的身体部位，即外形特征。"},{"id":13,"type":"choice","score":5,"difficulty":1,"knowledge_point":"不同树木与动物的特征认知","question":"“人和动物是朋友”告诉我们要：","options":["去森林玩","保护动物","在家里喂养","观察动物"],"answer":"保护动物","explanation":"《拍手歌》的主旨是关爱和保护动物。"},{"id":15,"type":"choice","score":5,"difficulty":2,"knowledge_point":"不同树木与动物的特征认知","question":"“百里香”通常是用来形容：","options":["桂花盛开","稻谷成熟","杨树高大","竹子翠绿"],"answer":"桂花盛开","explanation":"形容花香浓郁常用“百里香”。"},{"id":18,"type":"fill_blank_text","score":5,"difficulty":1,"knowledge_point":"不同树木与动物的特征认知","question":"（  ）树木活化石，银杏水杉满园载。","options":[],"answer":"这种","explanation":"教材原文：银杏水杉活化石。"},{"id":19,"type":"matching","score":5,"difficulty":1,"knowledge_point":"不同树木与动物的特征认知","question":"请将树木与其对应的特点连接起来：","options":["杨树","榕树","梧桐","木棉","叶片壮","高大","喜暖","树冠大"],"answer":"A-2,B-4,C-1,D-3","explanation":"杨树高，榕树冠，梧桐手掌，木棉喜暖。"},{"id":20,"type":"matching","score":5,"difficulty":1,"knowledge_point":"不同树木与动物的特征认知","question":"请将动物与其叫声或动作连接起来：","options":["猛虎","雄鹰","百灵","黄鹂","飞翔","下山","唱歌","深林"],"answer":"A-2,B-1,C-4,D-3","explanation":"猛虎下山，雄鹰飞翔，黄鹂唱歌，百灵深林。"},{"id":22,"type":"word_order","score":5,"difficulty":2,"knowledge_point":"不同树木与动物的特征认知","question":"将下列词语排列成一句赞美大自然的话：","options":["我们要","动物","不仅要","爱护","保护","环境"],"answer":"我们要,不仅要,保护,环境,爱护,动物","explanation":"考察递进关系句式的应用。"}],"knowledge":{"point":"不同树木与动物的特征认知","core_concept":"通过对树木外形（如手掌状、针状）和生活习性（如喜暖、耐寒）的观察，以及对动物动作、外貌的识记，培养对大自然的热爱和环保意识。重点掌握文中提到的典型动植物特征。","key_formula":"抓住关键特征词（如：高、大、红、暖、飞、鸣）进行识别","common_mistakes":["混淆银杏叶和松树叶的形状","不清楚哪些动物是受保护的益鸟"],"tips":"可以编顺口溜记忆，如：梧桐手掌、枫叶红、水杉银杏活化石。"}},"chestSlot":null,"nextLessonId":"chinese-g2up-u2-kp3"}]

@@ -1,0 +1,70 @@
+1:"$Sreact.fragment"
+3:I[1857,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"ThemeProvider"]
+4:I[1312,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"ToastProvider"]
+5:I[5881,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"DailyRewardWatcher"]
+6:I[2812,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"AchievementWatcher"]
+7:I[9392,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"LeagueWatcher"]
+8:I[2327,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"IntroAudioUnlock"]
+9:I[5341,[],""]
+a:I[2510,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","8039","static/chunks/app/error-2438034c232fa80b.js"],"default"]
+b:I[25,[],""]
+c:I[2907,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","4345","static/chunks/app/not-found-096e3fd66aca17db.js"],"Mascot"]
+d:I[9664,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","4345","static/chunks/app/not-found-096e3fd66aca17db.js"],""]
+e:I[7273,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"BottomNav"]
+12:I[4255,["4219","static/chunks/app/global-error-51a7474d83d75251.js"],"default"]
+:HL["/_next/static/media/ee40bb094c99a29a-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/798810a541dc9d84.css","style"]
+:HL["/_next/static/css/5bb9113110164293.css","style"]
+2:T695,
+(function () {
+  
+  var learnerId = "default";
+  try {
+    var selectedLearner = null;
+    try { selectedLearner = sessionStorage.getItem("csf-active-learner-v1"); } catch (e) {}
+    selectedLearner = selectedLearner || localStorage.getItem("csf-active-learner-v1");
+    var learners = JSON.parse(localStorage.getItem("csf-learners-v1") || "[]");
+    if (Array.isArray(learners) && learners.some(function (p) { return p && p.id === selectedLearner && /^[a-zA-Z0-9-]+$/.test(p.id); })) learnerId = selectedLearner;
+  } catch (e) {}
+  function learnerKey(base) { return learnerId === "default" ? base : base + ":learner:" + learnerId; }
+
+  try {
+    var DARK_THEMES = { theme_midnight: "#0F1419", theme_obsidian: "#08090C" };
+    var equipped = "";
+    try {
+      var raw = localStorage.getItem(learnerKey("csf-progress-v1"));
+      if (raw) equipped = (JSON.parse(raw).state || {}).equippedTheme || "";
+    } catch (e) {}
+    var mode = localStorage.getItem(learnerKey("csf-theme-mode"));
+    var sysDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    var cosmeticDark = Object.prototype.hasOwnProperty.call(DARK_THEMES, equipped);
+    var dark = cosmeticDark || mode === "dark" || (mode !== "light" && sysDark);
+    if (dark) {
+      var root = document.documentElement;
+      root.classList.add("theme-dark");
+      root.style.colorScheme = "dark";
+      root.style.backgroundColor = cosmeticDark ? DARK_THEMES[equipped] : "#131F24";
+    }
+  } catch (e) {}
+  if ("serviceWorker" in navigator && true) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register("/sw.js").catch(function () {});
+    });
+  }
+})();
+0:{"P":null,"b":"is_QvDhf3RC-IoWlfeijL","p":"","c":["","lesson","g4up-54-qingdao","g4up-54-qingdao-u101-kp1",""],"i":false,"f":[[["",{"children":["lesson",{"children":[["book","g4up-54-qingdao","d"],{"children":[["lesson","g4up-54-qingdao-u101-kp1","d"],{"children":["__PAGE__",{}]}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/798810a541dc9d84.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/5bb9113110164293.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","className":"__variable_389d7e","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]}],["$","body",null,{"className":"min-h-screen bg-bg","children":["$","$L3",null,{"children":["$","$L4",null,{"children":[["$","$L5",null,{}],["$","$L6",null,{}],["$","$L7",null,{}],["$","$L8",null,{}],["$","$L9",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"min-h-screen bg-bg-soft flex flex-col items-center justify-center px-6 py-12 text-center","children":[["$","$Lc",null,{"size":128,"mood":"think","animate":false}],["$","h1",null,{"className":"text-2xl font-extrabold text-ink mt-6","children":"这页走丢了"}],["$","p",null,{"className":"text-sm text-ink-light leading-relaxed mt-3 max-w-xs","children":"链接可能已更新。回到学习页面，继续刚才的学习吧。"}],["$","$Ld",null,{"href":"/","className":"btn-chunky-primary mt-7","children":"返回学习页面"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$Le",null,{}]]}]}]}]]}]]}],{"children":["lesson",["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["book","g4up-54-qingdao","d"],["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["lesson","g4up-54-qingdao-u101-kp1","d"],["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":"$Lf","templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__","$L10",{},null,false]},null,false]},null,false]},null,false]},null,false],"$L11",false]],"m":"$undefined","G":["$12",[]],"s":false,"S":true}
+14:I[5104,[],"OutletBoundary"]
+16:I[7158,[],"AsyncMetadataOutlet"]
+18:I[5104,[],"ViewportBoundary"]
+1a:I[5104,[],"MetadataBoundary"]
+1b:"$Sreact.suspense"
+f:["$","$Lb",null,{}]
+10:["$","$1","c",{"children":["$L13",null,["$","$L14",null,{"children":["$L15",["$","$L16",null,{"promise":"$@17"}]]}]]}]
+11:["$","$1","h",{"children":[null,[["$","$L18",null,{"children":"$L19"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L1a",null,{"children":["$","div",null,{"hidden":true,"children":["$","$1b",null,{"fallback":null,"children":"$L1c"}]}]}]]}]
+19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#58CC02"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#131F24"}]]
+15:null
+1d:I[6505,[],"IconMark"]
+17:{"metadata":[["$","title","0",{"children":"聪聪学堂"}],["$","meta","1",{"name":"description","content":"全科免费，人人可学的小学AI学习平台"}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","4",{"name":"apple-mobile-web-app-title","content":"聪聪学堂"}],["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","6",{"rel":"icon","href":"/icons/icon.svg","type":"image/svg+xml"}],["$","link","7",{"rel":"apple-touch-icon","href":"/icons/apple-touch-icon.png","sizes":"180x180"}],["$","$L1d","8",{}]],"error":null,"digest":"$undefined"}
+1c:"$17:metadata"
+1e:I[2532,["5172","static/chunks/app/lesson/%5Bbook%5D/%5Blesson%5D/page-adb9c06260e4f428.js"],"default"]
+13:["$","$L1e",null,{"lesson":{"id":"g4up-54-qingdao-u101-kp1","title":"认识密铺与拼摆探究","bookId":"g4up-54-qingdao","unitNumber":101,"unitTitle":"图形的密铺","unitLabel":"综合与实践","kpIndex":0,"kpTotal":2,"questions":[{"answer":"用相同的平行四边形连续铺排，接缝处无空隙也无重叠","difficulty":1,"explanation":"密铺必须同时满足无空隙和无重叠。其余选项分别出现了空隙或重叠，不符合要求。","knowledge_point":"认识密铺与拼摆探究","options":["用相同的平行四边形连续铺排，接缝处无空隙也无重叠","把圆排成整齐的行列，圆与圆之间留有空隙","让相邻纸片压住一部分，遮住所有空隙","把三角形排成一圈，中间留出一块空白"],"question":"下面哪一种铺排符合密铺的要求？","type":"choice","id":1010001,"score":10},{"answer":"正六边形","difficulty":1,"explanation":"正六边形能单独密铺。圆和正五边形不能单独密铺；把这两种不能单独密铺的图形换上颜色，也不会改变结论。","knowledge_point":"认识密铺与拼摆探究","options":["正六边形","圆","涂成红色的正五边形","正五边形"],"question":"现有四类纸片，每类都有许多同样形状、同样大小的纸片。只选一类进行单独密铺，应该选择哪一类？","type":"choice","id":1010002,"score":10},{"answer":"错","difficulty":2,"explanation":"正五边形只是五边形中的一种。正五边形不能单独密铺，不能用来判定所有五边形都不能密铺。","knowledge_point":"认识密铺与拼摆探究","options":[],"question":"已经知道正五边形不能单独密铺，就可以断定所有五边形都不能单独密铺。","type":"true_false","id":1010003,"score":10},{"answer":"错","difficulty":1,"explanation":"同时使用平行四边形和三角形，属于不同图形的组合密铺，不是只用一种图形的单独密铺。","knowledge_point":"认识密铺与拼摆探究","options":[],"question":"小明同时使用平行四边形和三角形，把平面铺得没有空隙也没有重叠。因为铺排成功，所以这种做法叫作单独密铺。","type":"true_false","id":1010004,"score":10},{"answer":"每人选一种图形，查阅资料并拼摆，最后交流结果","difficulty":2,"explanation":"这一方案包括分工、查阅资料、操作验证和交流，能围绕研究问题收集证据。其余做法都没有有效研究能否密铺。","knowledge_point":"认识密铺与拼摆探究","options":["只比较卡纸颜色，不拼摆图形","每人选一种图形，查阅资料并拼摆，最后交流结果","把所有纸片叠起来，只比较厚度","由一人随意猜测，其他人照抄结论"],"question":"四名同学准备研究哪些图形能密铺。下面哪一份小组方案最合适？","type":"choice","id":1010005,"score":10},{"answer":"错","difficulty":2,"explanation":"密铺还要求图形之间没有空隙。相同的圆即使彼此相切、互不重叠，仍不能把整个平面铺满。","knowledge_point":"认识密铺与拼摆探究","options":[],"question":"用许多大小相同的圆铺平面，只要让相邻的圆彼此接触、互不重叠，就一定能铺满平面而不留空隙。","type":"true_false","id":1010006,"score":10}],"knowledge":{"common_mistakes":["把排列整齐当作密铺，忽略图形之间的空隙或重叠。","把只拼好的一小块当作完整验证，不再尝试继续向四周铺排。","把圆不能单独密铺误解为圆不能出现在任何组合图案中。","把正五边形不能单独密铺扩大为所有五边形都不能密铺。","研究单独密铺时随意更换图形形状或大小，混淆单独密铺与组合密铺。"],"core_concept":"密铺是用平面图形铺满平面，图形之间不留空隙，也不相互重叠。研究时先明确问题，查阅资料，小组分工，每人选择一种图形，准备剪刀、尺子、卡纸和彩笔等材料，再通过拼摆、观察和比较进行验证。本课研究单独密铺时，使用同样形状、同样大小的某一种图形，允许转动或翻面拼摆。三角形、平行四边形、梯形和正六边形能单独密铺；圆和正五边形不能单独密铺。还可以尝试用平行四边形和三角形组合密铺。判断应依据拼摆情况，不进行一般性的角度证明；正五边形的结论不能推广到所有五边形。","key_formula":"","point":"认识密铺与拼摆探究","tips":"先区分单独密铺与组合密铺，再动手操作。单独密铺时准备若干个同样形状、同样大小的图形，尝试平移、转动或翻面，观察相邻边和接缝处，并继续向四周铺排。记录能否做到无空隙、无重叠，用实际结果交流，避免只凭外观猜测。"}},"chestSlot":null,"nextLessonId":"g4up-54-qingdao-u101-kp2"}]

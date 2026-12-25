@@ -1,0 +1,98 @@
+{
+  "id": "g2down-54-qingdao-u3-kp1",
+  "title": "两位数不进位加法口算",
+  "bookId": "g2down-54-qingdao",
+  "unitNumber": 3,
+  "unitTitle": "三 勤劳的小蜜蜂——万以内的加减法（一）",
+  "kpIndex": 0,
+  "kpTotal": 14,
+  "questions": [
+    {
+      "answer": "68",
+      "difficulty": 1,
+      "explanation": "30+30=60，4+4=8，60+8=68。",
+      "knowledge_point": "两位数不进位加法口算",
+      "options": [],
+      "question": "口算34+34。",
+      "type": "calculation",
+      "id": 30001,
+      "score": 10
+    },
+    {
+      "answer": "76",
+      "difficulty": 1,
+      "explanation": "50+20=70，70+6=76。",
+      "knowledge_point": "两位数不进位加法口算",
+      "options": [],
+      "question": "口算56+20。",
+      "type": "calculation",
+      "id": 30002,
+      "score": 10
+    },
+    {
+      "answer": "89",
+      "difficulty": 1,
+      "explanation": "70+10=80，2+7=9，80+9=89。",
+      "knowledge_point": "两位数不进位加法口算",
+      "options": [],
+      "question": "口算72+17。",
+      "type": "calculation",
+      "id": 30003,
+      "score": 10
+    },
+    {
+      "answer": "小于10",
+      "difficulty": 1,
+      "explanation": "不进位表示个位相加不满十，即两个个位数字的和小于10。",
+      "knowledge_point": "两位数不进位加法口算",
+      "options": [
+        "等于20",
+        "小于10",
+        "大于10且小于20",
+        "等于10"
+      ],
+      "question": "两位数不进位加法中，两个加数的个位数字之和应满足什么条件？",
+      "type": "choice",
+      "id": 30004,
+      "score": 10
+    },
+    {
+      "answer": "77",
+      "difficulty": 2,
+      "explanation": "42可以分成40和2。先算35+40=75，再算75+2=77。",
+      "knowledge_point": "两位数不进位加法口算",
+      "options": [
+        "37",
+        "77",
+        "75",
+        "73"
+      ],
+      "question": "口算35+42时，先算35+40=75，再加2，最后得多少？",
+      "type": "choice",
+      "id": 30005,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "20+60算整十部分，3+4算个位部分，最后合起来得到87。",
+      "knowledge_point": "两位数不进位加法口算",
+      "options": [],
+      "question": "判断：口算23+64，可以先算20+60=80，再算3+4=7，最后算80+7=87。",
+      "type": "true_false",
+      "id": 30006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把十位上的数字当成几个一，混淆计数单位。",
+      "分别算出整十部分和个位部分后，忘记合起来。",
+      "分步计算时只加整十部分，漏加个位部分。"
+    ],
+    "core_concept": "求两个数量合起来有多少，通常用加法。两位数不进位加法中，个位上的数字相加不满十，本课计算结果仍是两位数。口算时可以先分别计算整十部分与个位部分，再合起来；也可以把一个加数拆成整十数和个位数，分两步加。例如24+53，先算20+50=70、4+3=7，再算70+7=77；也可以先算24+50=74，再算74+3=77。",
+    "key_formula": "",
+    "point": "两位数不进位加法口算",
+    "tips": "先看个位相加是否满十，再选择自己熟悉的口算方法。按数位分开算时，十位上的数字表示几个十，不是几个一。"
+  }
+}

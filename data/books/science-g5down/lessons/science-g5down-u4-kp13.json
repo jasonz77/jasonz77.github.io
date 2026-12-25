@@ -1,0 +1,93 @@
+{
+  "id": "science-g5down-u4-kp13",
+  "title": "蒸发",
+  "bookId": "science-g5down",
+  "unitNumber": 4,
+  "unitTitle": "热",
+  "kpIndex": 12,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "表面积越大蒸发越快",
+      "difficulty": 2,
+      "explanation": "涂开水滴后，水与空气接触的表面积增大，因此水蒸发得更快。",
+      "knowledge_point": "蒸发",
+      "options": [
+        "温度越高蒸发越快",
+        "空气流动越快蒸发越快",
+        "表面积越大蒸发越快",
+        "水的多少影响蒸发"
+      ],
+      "question": "在两块同样的玻璃片上分别滴一滴水，将其中的一滴涂开，发现涂开的水干得快。这说明（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "判断：水只有达到沸腾时才会蒸发。（×）水在常温下也会蒸发，不必等到沸腾。",
+      "knowledge_point": "蒸发",
+      "options": [],
+      "question": "水只有达到沸腾时才会蒸发。（判断对错）",
+      "score": 5,
+      "type": "true_false",
+      "id": 81
+    },
+    {
+      "answer": "水蒸气",
+      "difficulty": 1,
+      "explanation": "蒸发时，液体表面的水慢慢变成水蒸气并进入空气。",
+      "knowledge_point": "蒸发",
+      "options": [],
+      "question": "蒸发时，液体表面的水会慢慢变成（ ），进入空气中。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 82
+    },
+    {
+      "answer": "通常会蒸发得更快。",
+      "difficulty": 2,
+      "explanation": "温度较高时，液体蒸发通常更快；比较时应尽量保证水量、表面积和空气流动等条件相同。",
+      "knowledge_point": "蒸发",
+      "options": [],
+      "question": "把两份同样多、表面积相同的水放在空气流动情况相同的地方，其中一份温度较高。较热的那份水通常会怎样蒸发？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 83
+    },
+    {
+      "answer": "把湿衣服展开晾晒，衣服干得更快。",
+      "difficulty": 2,
+      "explanation": "衣服展开后，水与空气接触的表面积增大，蒸发通常加快。",
+      "knowledge_point": "蒸发",
+      "options": [],
+      "question": "写出一种利用增大水与空气接触面积来加快湿衣服变干的方法。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 84
+    },
+    {
+      "answer": "空气流动较快的一盘水蒸发得更快。",
+      "difficulty": 2,
+      "explanation": "空气流动较快时，液体表面附近的水蒸气更容易被带走，因此蒸发通常加快。",
+      "knowledge_point": "蒸发",
+      "options": [],
+      "question": "两盘水的水量、温度和表面积都相同，一盘放在通风处，另一盘放在空气流动较慢的地方。哪一盘水通常蒸发得更快？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 85
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把蒸发和沸腾混为一谈：蒸发可以在液体表面、不同温度下发生；沸腾需要达到一定温度，并在液体内部和表面同时发生。",
+      "认为只有水变热才会蒸发；其实水在常温下也会蒸发。",
+      "忽略空气流动、温度和液体表面积对蒸发快慢的影响。"
+    ],
+    "core_concept": "蒸发是液体表面的水慢慢变成水蒸气，散发到空气中的现象。水在常温下也会蒸发。通常，温度越高、空气流动越快、液体表面积越大，蒸发越快。",
+    "key_formula": "没有固定的计算公式；一般来说，温度越高、空气流动越快、液体表面积越大，蒸发越快。",
+    "point": "蒸发",
+    "tips": "观察生活中的湿衣服、水洼和湿手，想一想哪些条件会使水干得更快。做比较实验时，保持水量等其他条件相同，一次只改变一个因素。蒸发形成的水蒸气通常看不见，不要把它和热水上方可见的白雾混为一谈。"
+  }
+}

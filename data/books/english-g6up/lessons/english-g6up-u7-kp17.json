@@ -1,0 +1,117 @@
+{
+  "id": "english-g6up-u7-kp17",
+  "title": "情绪识别",
+  "bookId": "english-g6up",
+  "unitNumber": 7,
+  "unitTitle": "Recycle & Summary",
+  "kpIndex": 16,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "sad",
+      "difficulty": 2,
+      "explanation": "宠物生病了，主人通常会感到难过，所以选 sad。",
+      "knowledge_point": "情绪识别",
+      "options": [
+        "happy",
+        "sad",
+        "excited",
+        "angry"
+      ],
+      "question": "Your dog is ill. You are very ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "happy",
+      "difficulty": 1,
+      "explanation": "收到生日礼物通常会感到开心，happy 意为“开心的”。",
+      "knowledge_point": "情绪识别",
+      "options": [
+        "angry",
+        "afraid",
+        "happy",
+        "sad"
+      ],
+      "question": "You get a lovely birthday present. You feel ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 107
+    },
+    {
+      "answer": "worried",
+      "difficulty": 2,
+      "explanation": "考试前担心自己能否做好，通常会感到 worried，意思是“担心的”。",
+      "knowledge_point": "情绪识别",
+      "options": [
+        "excited",
+        "worried",
+        "happy",
+        "tired"
+      ],
+      "question": "You have a big test tomorrow, and you are not ready. You feel ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 108
+    },
+    {
+      "answer": "afraid",
+      "difficulty": 2,
+      "explanation": "一个人在黑暗的房间里听到奇怪的声音，可能会感到害怕。afraid 意为“害怕的”。",
+      "knowledge_point": "情绪识别",
+      "options": [
+        "afraid",
+        "proud",
+        "relaxed",
+        "happy"
+      ],
+      "question": "You are alone in a dark room and hear a strange noise. You feel ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 109
+    },
+    {
+      "answer": "angry",
+      "difficulty": 2,
+      "explanation": "别人拿走了你的东西而没有询问，你可能会感到生气。angry 意为“生气的”。",
+      "knowledge_point": "情绪识别",
+      "options": [
+        "sad",
+        "excited",
+        "angry",
+        "sleepy"
+      ],
+      "question": "Someone takes your book without asking. You feel ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 110
+    },
+    {
+      "answer": "excited",
+      "difficulty": 1,
+      "explanation": "马上要去期待已久的旅行，通常会感到兴奋。excited 意为“兴奋的”。",
+      "knowledge_point": "情绪识别",
+      "options": [
+        "tired",
+        "excited",
+        "worried",
+        "angry"
+      ],
+      "question": "You are going on a trip you have been waiting for. You feel ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 111
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只看情绪词，不理解句子描述的情境。",
+      "把相近的情绪混淆，例如 worried（担心）和 sad（难过）。"
+    ],
+    "core_concept": "根据人物遇到的事情、说的话和表现，判断其感受，并选择合适的英语情绪词。",
+    "key_formula": "情境或表现 → 判断感受 → 选择相应的情绪词",
+    "point": "情绪识别",
+    "tips": "先读懂句子里的情境，再想想人物可能有什么感受。常见情绪词有 happy（开心）、sad（难过）、angry（生气）、afraid（害怕）、worried（担心）、excited（兴奋）和 tired（疲倦）。"
+  }
+}

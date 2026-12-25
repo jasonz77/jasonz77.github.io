@@ -1,0 +1,93 @@
+{
+  "id": "science-g5down-u4-kp16",
+  "title": "水的沸腾",
+  "bookId": "science-g5down",
+  "unitNumber": 4,
+  "unitTitle": "热",
+  "kpIndex": 15,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "立即停止",
+      "difficulty": 1,
+      "explanation": "沸腾需要持续吸热。撤掉热源后，水不能继续从酒精灯吸热，沸腾会停止。",
+      "knowledge_point": "水的沸腾",
+      "options": [
+        "继续维持很长时间",
+        "立即停止",
+        "温度继续升高",
+        "变成结冰"
+      ],
+      "question": "当水加热到沸腾时，撤掉酒精灯停止加热，水的沸腾现象会（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "100℃",
+      "difficulty": 1,
+      "explanation": "在标准大气压下，水通常加热到约100℃开始沸腾。气压不同，沸点也可能变化。",
+      "knowledge_point": "水的沸腾",
+      "options": [],
+      "question": "在标准大气压下，水通常加热到约多少摄氏度开始沸腾？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 96
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "在标准大气压下，水沸腾时通常持续吸热，但温度保持在沸点附近，不会继续升高。",
+      "knowledge_point": "水的沸腾",
+      "options": [],
+      "question": "在标准大气压下，水沸腾时持续吸热，温度通常保持在约100℃。",
+      "score": 5,
+      "type": "true_false",
+      "id": 97
+    },
+    {
+      "answer": "液体内部和表面",
+      "difficulty": 2,
+      "explanation": "沸腾时，液体内部和表面都会发生剧烈汽化，水中会出现大量气泡。",
+      "knowledge_point": "水的沸腾",
+      "options": [],
+      "question": "水沸腾时，剧烈汽化会发生在水的什么位置？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 98
+    },
+    {
+      "answer": "变大并上升，随后破裂",
+      "difficulty": 2,
+      "explanation": "加热过程中，水内部形成的气泡会逐渐变大并向上升，升到水面后破裂，水蒸气散到空气中。",
+      "knowledge_point": "水的沸腾",
+      "options": [],
+      "question": "水沸腾时，水中气泡通常会怎样变化？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 99
+    },
+    {
+      "answer": "白色的“雾气”是水蒸气遇冷后形成的小水滴；真正的水蒸气通常是看不见的。",
+      "difficulty": 2,
+      "explanation": "水沸腾后产生的水蒸气本身看不见。它遇到较冷的空气后凝结成许多小水滴，才形成我们看到的白色“雾气”。",
+      "knowledge_point": "水的沸腾",
+      "options": [],
+      "question": "水壶嘴附近常能看到白色“雾气”。这些白色小颗粒是什么？真正的水蒸气能看见吗？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 100
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为水一达到沸点，温度就会继续升高；通常在标准大气压下，水沸腾时温度保持在约100℃。",
+      "把水面冒出的水蒸气误认为小水泡；水蒸气看不见，看到的白色“雾气”是水蒸气遇冷后形成的小水滴。",
+      "认为水沸腾时只在水面发生；沸腾时水内部和表面都会产生大量气泡。"
+    ],
+    "core_concept": "水沸腾是液体内部和表面同时发生的剧烈汽化现象。标准大气压下，水通常加热到约100℃开始沸腾；沸腾时持续吸热，但温度通常保持不变。停止加热后，水不能继续从热源获得热量，沸腾会逐渐停止。",
+    "key_formula": "标准大气压下：水的沸点约为100℃；沸腾过程中，水持续吸热，温度通常保持不变。",
+    "point": "水的沸腾",
+    "tips": "观察水沸腾时，注意水中气泡的变化和温度计读数。实验中要小心热水和热器材，温度计不能碰到容器底部或侧壁。水的沸点会受气压影响，因此100℃是标准大气压下的近似值。"
+  }
+}

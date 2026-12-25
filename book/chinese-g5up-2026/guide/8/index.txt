@@ -1,0 +1,71 @@
+1:"$Sreact.fragment"
+3:I[1857,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"ThemeProvider"]
+4:I[1312,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"ToastProvider"]
+5:I[5881,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"DailyRewardWatcher"]
+6:I[2812,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"AchievementWatcher"]
+7:I[9392,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"LeagueWatcher"]
+8:I[2327,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"IntroAudioUnlock"]
+9:I[5341,[],""]
+a:I[2510,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","8039","static/chunks/app/error-2438034c232fa80b.js"],"default"]
+b:I[25,[],""]
+c:I[2907,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","4345","static/chunks/app/not-found-096e3fd66aca17db.js"],"Mascot"]
+d:I[9664,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","4345","static/chunks/app/not-found-096e3fd66aca17db.js"],""]
+e:I[7273,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"BottomNav"]
+13:I[4255,["4219","static/chunks/app/global-error-51a7474d83d75251.js"],"default"]
+:HL["/_next/static/media/ee40bb094c99a29a-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/798810a541dc9d84.css","style"]
+:HL["/_next/static/css/5bb9113110164293.css","style"]
+2:T695,
+(function () {
+  
+  var learnerId = "default";
+  try {
+    var selectedLearner = null;
+    try { selectedLearner = sessionStorage.getItem("csf-active-learner-v1"); } catch (e) {}
+    selectedLearner = selectedLearner || localStorage.getItem("csf-active-learner-v1");
+    var learners = JSON.parse(localStorage.getItem("csf-learners-v1") || "[]");
+    if (Array.isArray(learners) && learners.some(function (p) { return p && p.id === selectedLearner && /^[a-zA-Z0-9-]+$/.test(p.id); })) learnerId = selectedLearner;
+  } catch (e) {}
+  function learnerKey(base) { return learnerId === "default" ? base : base + ":learner:" + learnerId; }
+
+  try {
+    var DARK_THEMES = { theme_midnight: "#0F1419", theme_obsidian: "#08090C" };
+    var equipped = "";
+    try {
+      var raw = localStorage.getItem(learnerKey("csf-progress-v1"));
+      if (raw) equipped = (JSON.parse(raw).state || {}).equippedTheme || "";
+    } catch (e) {}
+    var mode = localStorage.getItem(learnerKey("csf-theme-mode"));
+    var sysDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    var cosmeticDark = Object.prototype.hasOwnProperty.call(DARK_THEMES, equipped);
+    var dark = cosmeticDark || mode === "dark" || (mode !== "light" && sysDark);
+    if (dark) {
+      var root = document.documentElement;
+      root.classList.add("theme-dark");
+      root.style.colorScheme = "dark";
+      root.style.backgroundColor = cosmeticDark ? DARK_THEMES[equipped] : "#131F24";
+    }
+  } catch (e) {}
+  if ("serviceWorker" in navigator && true) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register("/sw.js").catch(function () {});
+    });
+  }
+})();
+0:{"P":null,"b":"is_QvDhf3RC-IoWlfeijL","p":"","c":["","book","chinese-g5up-2026","guide","8",""],"i":false,"f":[[["",{"children":["book",{"children":[["book","chinese-g5up-2026","d"],{"children":["guide",{"children":[["unit","8","d"],{"children":["__PAGE__",{}]}]}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/798810a541dc9d84.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/5bb9113110164293.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","className":"__variable_389d7e","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]}],["$","body",null,{"className":"min-h-screen bg-bg","children":["$","$L3",null,{"children":["$","$L4",null,{"children":[["$","$L5",null,{}],["$","$L6",null,{}],["$","$L7",null,{}],["$","$L8",null,{}],["$","$L9",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"min-h-screen bg-bg-soft flex flex-col items-center justify-center px-6 py-12 text-center","children":[["$","$Lc",null,{"size":128,"mood":"think","animate":false}],["$","h1",null,{"className":"text-2xl font-extrabold text-ink mt-6","children":"这页走丢了"}],["$","p",null,{"className":"text-sm text-ink-light leading-relaxed mt-3 max-w-xs","children":"链接可能已更新。回到学习页面，继续刚才的学习吧。"}],["$","$Ld",null,{"href":"/","className":"btn-chunky-primary mt-7","children":"返回学习页面"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$Le",null,{}]]}]}]}]]}]]}],{"children":["book",["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["book","chinese-g5up-2026","d"],["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["guide",["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":"$Lf","templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["unit","8","d"],"$L10",{"children":["__PAGE__","$L11",{},null,false]},null,false]},null,false]},null,false]},null,false]},null,false],"$L12",false]],"m":"$undefined","G":["$13",[]],"s":false,"S":true}
+15:I[5104,[],"OutletBoundary"]
+17:I[7158,[],"AsyncMetadataOutlet"]
+19:I[5104,[],"ViewportBoundary"]
+1b:I[5104,[],"MetadataBoundary"]
+1c:"$Sreact.suspense"
+f:["$","$Lb",null,{}]
+10:["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+11:["$","$1","c",{"children":["$L14",null,["$","$L15",null,{"children":["$L16",["$","$L17",null,{"promise":"$@18"}]]}]]}]
+12:["$","$1","h",{"children":[null,[["$","$L19",null,{"children":"$L1a"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L1b",null,{"children":["$","div",null,{"hidden":true,"children":["$","$1c",null,{"fallback":null,"children":"$L1d"}]}]}]]}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#58CC02"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#131F24"}]]
+16:null
+1e:I[6505,[],"IconMark"]
+18:{"metadata":[["$","title","0",{"children":"聪聪学堂"}],["$","meta","1",{"name":"description","content":"全科免费，人人可学的小学AI学习平台"}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","4",{"name":"apple-mobile-web-app-title","content":"聪聪学堂"}],["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","6",{"rel":"icon","href":"/icons/icon.svg","type":"image/svg+xml"}],["$","link","7",{"rel":"apple-touch-icon","href":"/icons/apple-touch-icon.png","sizes":"180x180"}],["$","$L1e","8",{}]],"error":null,"digest":"$undefined"}
+1d:"$18:metadata"
+1f:I[9275,["7401","static/chunks/7401-b29993f5ba38fed5.js","5911","static/chunks/5911-4f6ccd4495ab6dd1.js","1763","static/chunks/1763-66acc99fd68d4721.js","9614","static/chunks/9614-11ffda070377b035.js","554","static/chunks/app/book/%5Bbook%5D/guide/%5Bunit%5D/page-81eac52f3bd599c0.js"],"GuideClient"]
+14:["$","$L1f",null,{"book":{"id":"chinese-g5up-2026","grade":5,"semester":"up","subject":"chinese","gradeName":"五年级","semesterName":"上册","subjectName":"语文","textbookName":"五年级上册（2026秋版）","fullName":"统编版小学语文五年级上册（2026秋版）","editionLabel":"2026秋版","supersedes":"chinese-g5up","unitsCount":8,"lessonsCount":36,"hasPassages":true},"unit":{"unit_number":8,"title":"第八单元·读书明智","knowledge_points":[{"name":"古人谈读书：读书方法与态度","description":"结合新版教材学习古人谈读书：读书方法与态度","difficulty":1,"question_types":["choice","true_false"]},{"name":"忆读书：梳理读书经历","description":"结合新版教材学习忆读书：梳理读书经历","difficulty":1,"question_types":["choice","true_false"]},{"name":"走遍天下书为侣：理解选择与读书方法","description":"结合新版教材学习走遍天下书为侣：理解选择与读书方法","difficulty":1,"question_types":["choice","true_false"]},{"name":"习作与园地八：推荐一本书","description":"结合新版教材学习习作与园地八：推荐一本书","difficulty":1,"question_types":["choice","true_false"]}],"examLessonId":"chinese-g5up-2026-u8-exam","examQuestionCount":6},"summaries":[{"common_mistakes":["把“不知为不知”理解为不懂也要装懂","把“敏而好学”和“敏以求之”中的“敏”混为一义","把“下问”理解为只向地位、学问高于自己的人请教","把“心到最急”的“急”解释为着急","把机械诵读等同于专心理解"],"core_concept":"《论语》选段强调诚实求知、聪敏好学、虚心请教、记住所学、学习不满足和教诲不厌倦，并说明仅凭长时间思索不能替代学习。朱熹提出读书要心到、眼到、口到，其中以心到最为重要。","key_formula":"读书三到：心到、眼到、口到；三到之中，心到最急。","point":"古人谈读书：读书方法与态度","tips":"结合语境和注释理解词义：“敏而好学”的“敏”是聪敏，“敏以求之”的“敏”是勤勉；“识”是记住，“厌”是满足，“急”是要紧、重要。学习时既要思考，也要认真阅读、积累和请教。"},{"common_mistakes":["只列书名，不记录阅读阶段、缘由和感受","混淆听故事与自己阅读的经历","混淆初读和重读时的感受","把作者对具体作品的评价当作适用于所有读者的绝对结论","把幼时读错字音当作应该模仿的方法"],"core_concept":"梳理冰心的读书经历，可以按照时间或阶段记录阅读作品、阅读缘由、感受与收获。她通过比较选择作品，在不同阶段重读同一本书时获得不同体会。“读书好，多读书，读好书”分别强调读书有益、广泛阅读和选择好书。","key_formula":"时间或阶段＋阅读作品＋阅读缘由、感受或收获。","point":"忆读书：梳理读书经历","tips":"抓住“七岁”“十二三岁”“中年以后”等线索，用表格或其他形式梳理。既记录经历，也比较感受变化。可以保持探索故事的兴趣，但不确定的字音和重要疑问仍应适时查证，不能把误读当作值得模仿的方法。"},{"common_mistakes":["把假设中的选择当作已经完成的真实航行","只记录选择书，却不概括选择理由","把反复阅读理解为不思考的机械重复","把续编故事或想象作者经历当作已证实的事实","遗漏整理阅读收获这一方法"],"core_concept":"在独自驾舟旅行且只能带一样娱乐物品的假设中，尤安·艾肯选择喜爱的书，因为书像朋友、家和故地，既能陪伴自己，又能在反复阅读中带来新发现。作者通过思考、续编、品味、寻找忽略之处、整理收获和想象作者经历等方式深入阅读。","key_formula":"选择理由：陪伴自己、常读常新；阅读方法：思考、续编、品味、寻找、列单、想象。","point":"走遍天下书为侣：理解选择与读书方法","tips":"先分清假设的条件，再概括选择理由。提炼读书方法时可抓住表示动作的词语。续编和想象可以丰富阅读体验，但不能替代对原文的理解，也不能直接作为真实生平的证据。"},{"common_mistakes":["只介绍基本信息，没有说明推荐理由","只说“很好看”，没有结合书中内容说明","大段复述情节，却没有突出推荐重点","误以为推荐理由必须达到固定数量","梳理读书方法时混淆人物、方法和资料来源"],"core_concept":"推荐一本书，要介绍书名、作者、出版社等基本信息，重点把推荐理由写具体，根据表达需要分段。推荐理由可以只写一点，也可以写几点。园地学习包括梳理和交流读书方法、理解阅读与表达的关系、运用顿号、欣赏欧阳询楷书和积累《观书有感（其一）》。","key_formula":"推荐要点：基本信息＋具体理由；表达要求：根据需要分段，突出重点。","point":"习作与园地八：推荐一本书","tips":"小说可结合情节、人物、对话或插图说明理由，科普读物可结合有趣知识或独特想法说明理由。可以转述或摘录精彩片段、引用他人评价，但要准确。梳理读书方法可用表格或其他形式，并标明资料来源；基本信息与理由的安排不必拘泥于唯一顺序。"}]}]

@@ -1,0 +1,93 @@
+{
+  "id": "chinese-g2down-u5-kp19",
+  "title": "看拼音写词语",
+  "bookId": "chinese-g2down",
+  "unitNumber": 5,
+  "unitTitle": "办法与道理",
+  "kpIndex": 18,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "徒劳",
+      "difficulty": 1,
+      "explanation": "答案是“徒劳”。“tú láo”对应“徒劳”，表示白费力气。题干说明大家找遍了房间，最后确认球根本不在房间里，这番寻找没有找到球，符合“徒劳”的意思；书写时要写全“徒”和“劳”两个字。",
+      "knowledge_point": "看拼音写词语",
+      "options": [],
+      "question": "大家找遍了房间，最后确认球根本不在房间里，这一番寻找似乎有些（tú láo）。请写出括号中的词语。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 16
+    },
+    {
+      "answer": "办法",
+      "difficulty": 1,
+      "explanation": "答案是“办法”。“bàn fǎ”对应“办法”，意思是处理事情的方法。句中说小林想出一种方法来整理图书，句意与“办法”相符。",
+      "knowledge_point": "看拼音写词语",
+      "options": [],
+      "question": "小林想出一个（bàn fǎ），把书桌上的图书整理整齐。请写出括号中的词语。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 117
+    },
+    {
+      "answer": "静悄悄",
+      "difficulty": 1,
+      "explanation": "答案是“静悄悄”。“jìng qiāo qiāo”对应“静悄悄”，表示很安静。题干说午休时大家都在休息、没有人说话，符合这个词的意思；书写时注意写全三个字。",
+      "knowledge_point": "看拼音写词语",
+      "options": [],
+      "question": "午休时，大家都在休息，没有人说话，教室里（jìng qiāo qiāo）。请写出括号中的词语。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 118
+    },
+    {
+      "answer": "温暖",
+      "difficulty": 1,
+      "explanation": "答案是“温暖”。“wēn nuǎn”对应“温暖”，表示暖和。句中说阳光照在身上让人觉得暖和，所以用“温暖”合适。",
+      "knowledge_point": "看拼音写词语",
+      "options": [],
+      "question": "阳光照在身上，奶奶觉得很（wēn nuǎn）。请写出括号中的词语。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 119
+    },
+    {
+      "answer": "雨伞",
+      "difficulty": 2,
+      "explanation": "答案是“雨伞”。“yǔ sǎn”对应“雨伞”，而题干要求选择能拿在手里、撑开后挡雨的物品；雨衣不是拿在手里撑开的物品，水杯和书包也不能这样挡雨。",
+      "knowledge_point": "看拼音写词语",
+      "options": [
+        "雨衣",
+        "雨伞",
+        "水杯",
+        "书包"
+      ],
+      "question": "小明要带一种拿在手里、撑开后能挡雨的物品。根据拼音“yǔ sǎn”，应写哪个词语？",
+      "score": 5,
+      "type": "choice",
+      "id": 120
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "答案是“对”。“ān jìng”对应“安静”，表示没有吵闹。题干说图书馆里没有人大声说话，大家轻轻地看书，符合“安静”的意思，因此“这里可以写‘安静’”的说法正确。",
+      "knowledge_point": "看拼音写词语",
+      "options": [],
+      "question": "图书馆里没有人大声说话，大家轻轻地看书。小华说：“这里可以写‘安静’，它的拼音是ān jìng。”判断小华说得对不对。",
+      "score": 5,
+      "type": "true_false",
+      "id": 121
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只凭读音选字，不结合句意；同音字要联系上下文辨认。",
+      "看错声调或韵母，导致拼音和词语对不上。",
+      "漏写词语中的一个字，或写好后没有检查词语是否符合句意。"
+    ],
+    "core_concept": "看拼音写词语时，要读准每个音节和声调，再结合句子意思确定词语，最后写全并检查。例如，bàn fǎ写作“办法”，wēn nuǎn写作“温暖”。",
+    "key_formula": "读准音节和声调 → 联系句意选词 → 写全词语 → 对照拼音和句意检查。",
+    "point": "看拼音写词语",
+    "tips": "先逐个看清拼音，再读完整句话，想一想空缺处表达什么。写好后逐字检查：词语是否合乎句意，每个字是否写全、写对。"
+  }
+}

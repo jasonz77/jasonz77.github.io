@@ -1,0 +1,91 @@
+{
+  "id": "g2up-2026-u2-kp3",
+  "title": "2、3、4的乘法口诀",
+  "bookId": "g2up-2026",
+  "unitNumber": 2,
+  "unitTitle": "1～6的表内乘法",
+  "kpIndex": 2,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "id": 13,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "2、3、4的乘法口诀",
+      "question": "2×4等于多少？",
+      "options": [],
+      "answer": "8",
+      "explanation": "二四得八。"
+    },
+    {
+      "id": 14,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "2、3、4的乘法口诀",
+      "question": "3×4等于多少？",
+      "options": [],
+      "answer": "12",
+      "explanation": "三四十二。"
+    },
+    {
+      "id": 15,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "2、3、4的乘法口诀",
+      "question": "4×4等于多少？",
+      "options": [],
+      "answer": "16",
+      "explanation": "四四十六。"
+    },
+    {
+      "id": 16,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "2、3、4的乘法口诀",
+      "question": "哪一个算式的积是6？",
+      "options": [
+        "2×3",
+        "2×2",
+        "3×3",
+        "4×2"
+      ],
+      "answer": "2×3",
+      "explanation": "二三得六。"
+    },
+    {
+      "id": 17,
+      "type": "true_false",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "2、3、4的乘法口诀",
+      "question": "3×2和2×3的积相同。",
+      "options": [],
+      "answer": "对",
+      "explanation": "两个算式的积都是6。"
+    },
+    {
+      "id": 18,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "2、3、4的乘法口诀",
+      "question": "每人拿3张纸，4人共拿几张？",
+      "options": [],
+      "answer": "12",
+      "explanation": "3×4=12。"
+    }
+  ],
+  "knowledge": {
+    "point": "2、3、4的乘法口诀",
+    "core_concept": "用2、3、4的乘法口诀求相应的积。交换两个乘数的位置，积不变。",
+    "key_formula": "二三得六，三四十二，四四十六。",
+    "common_mistakes": [
+      "区别乘数和积，不要把2×4算成2+4。"
+    ],
+    "tips": "可以用连续加相同的数检查口诀。"
+  }
+}

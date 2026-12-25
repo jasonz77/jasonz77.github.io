@@ -1,0 +1,93 @@
+{
+  "id": "science-g2down-u1-kp5",
+  "title": "制作简易水浮式指南针",
+  "bookId": "science-g2down",
+  "unitNumber": 1,
+  "unitTitle": "磁铁",
+  "kpIndex": 4,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "用磁铁同一个磁极沿钢针一个方向反复摩擦，可以使钢针获得磁性；每次摩擦后应拿开磁铁，再从起点开始。",
+      "knowledge_point": "制作简易水浮式指南针",
+      "options": [],
+      "question": "我们可以用磁铁的磁极在钢针上沿同一个方向摩擦，使钢针获得磁性。",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "放在纸片上浮在水面",
+      "difficulty": 3,
+      "explanation": "纸片托着钢针浮在水面上，可以让钢针较自由地转动，减少与容器底部的摩擦。",
+      "knowledge_point": "制作简易水浮式指南针",
+      "options": [
+        "放在纸片上浮在水面",
+        "扔进水底",
+        "贴在水盆壁上",
+        "拿在手中"
+      ],
+      "question": "在制作水浮式指南针时，为了让磁化的钢针指向，我们需要把钢针（    ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "磁铁",
+      "difficulty": 1,
+      "explanation": "用磁铁沿钢针一个方向摩擦，可以使钢针获得磁性。",
+      "knowledge_point": "制作简易水浮式指南针",
+      "options": [],
+      "question": "制作简易水浮式指南针时，用来使钢针获得磁性的工具是（    ）。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 32
+    },
+    {
+      "answer": "同一个方向",
+      "difficulty": 2,
+      "explanation": "磁化钢针时要沿同一个方向摩擦，不要来回摩擦。",
+      "knowledge_point": "制作简易水浮式指南针",
+      "options": [],
+      "question": "用磁铁摩擦钢针时，每次都要沿（    ）摩擦。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 33
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "把钢针放在轻质纸片或泡沫片上，让它浮在水面并能自由转动；如果碰到容器边缘，就不容易准确转向。",
+      "knowledge_point": "制作简易水浮式指南针",
+      "options": [],
+      "question": "水浮式指南针中的钢针应尽量能在水面自由转动，不要碰到容器边缘。",
+      "score": 2,
+      "type": "true_false",
+      "id": 34
+    },
+    {
+      "answer": "南北",
+      "difficulty": 2,
+      "explanation": "磁化后的钢针能在水面自由转动，静止后两端大致指向南方和北方，可用来辨认方向。",
+      "knowledge_point": "制作简易水浮式指南针",
+      "options": [],
+      "question": "水面上的磁化钢针静止后，两端大致指向（    ）方向。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 35
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "摩擦钢针时来回擦，或中途改变方向。",
+      "把钢针直接放进水里，或让钢针碰到容器边缘，导致它不能自由转动。",
+      "认为指南针一定指向正北；实际上磁针的一端大致指向南方，另一端大致指向北方。"
+    ],
+    "core_concept": "简易水浮式指南针是利用磁化后的钢针在水面上自由转动，最终大致沿南北方向排列来辨认方向的工具。",
+    "key_formula": "单向摩擦磁化钢针 + 让钢针在水面自由转动 ≈ 制作简易指南针",
+    "point": "制作简易水浮式指南针",
+    "tips": "准备钢针、磁铁、轻质纸片或泡沫片和一盆水。用磁铁的同一个磁极沿钢针一个方向摩擦多次，每次摩擦后把磁铁拿开，再从起点开始。把钢针放在纸片或泡沫片上，轻轻放到水面，等它停止转动。钢针两端大致指向南北；可以用已知方向或其他指南针辨认哪端指北。操作时小心钢针，避免扎伤。"
+  }
+}

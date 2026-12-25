@@ -1,0 +1,94 @@
+{
+  "id": "english-g4up-u2-kp19",
+  "title": "书籍-数学",
+  "bookId": "english-g4up",
+  "unitNumber": 2,
+  "unitTitle": "My schoolbag",
+  "kpIndex": 18,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "maths",
+      "difficulty": 3,
+      "explanation": "数学书可以说 maths book。句中 one 后面接单数 book。",
+      "knowledge_point": "书籍-数学",
+      "options": [],
+      "question": "I have one ______ book and two storybooks.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 19
+    },
+    {
+      "answer": "maths",
+      "difficulty": 1,
+      "explanation": "“数学书”可以说 a maths book。",
+      "knowledge_point": "书籍-数学",
+      "options": [],
+      "question": "I have a ______ book.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 114
+    },
+    {
+      "answer": "maths book",
+      "difficulty": 2,
+      "explanation": "maths 表示“数学”，book 表示“书”，合起来是 maths book。",
+      "knowledge_point": "书籍-数学",
+      "options": [],
+      "question": "A ______ is a book for learning numbers and sums.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 115
+    },
+    {
+      "answer": "True",
+      "difficulty": 1,
+      "explanation": "maths book 的意思是“数学书”。",
+      "knowledge_point": "书籍-数学",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "“Maths book” means “数学书”.",
+      "score": 5,
+      "type": "true_false",
+      "id": 116
+    },
+    {
+      "answer": "books",
+      "difficulty": 2,
+      "explanation": "two 表示“两本”，后面的可数名词 book 要用复数 books。",
+      "knowledge_point": "书籍-数学",
+      "options": [],
+      "question": "I have two maths ______.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 117
+    },
+    {
+      "answer": "maths",
+      "difficulty": 2,
+      "explanation": "在英式英语中，“数学”常写作 maths，所以“数学书”是 maths book。",
+      "knowledge_point": "书籍-数学",
+      "options": [
+        "maths",
+        "music",
+        "story"
+      ],
+      "question": "Which word completes “a ______ book” to mean “一本数学书”?",
+      "score": 5,
+      "type": "choice",
+      "id": 118
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 maths book 和 math book 混淆；两种说法都可以表示“数学书”，英式英语常用 maths book，美式英语常用 math book。",
+      "忘记名词前的数量词与单复数搭配，例如 one book、two books。"
+    ],
+    "core_concept": "本课学习用英语说“数学书”，并在简单句中使用书籍名称和数量表达。",
+    "key_formula": "数量词 + 书籍名称；例如：one maths book，two storybooks。",
+    "point": "书籍-数学",
+    "tips": "maths 是 math 的英式英语写法。介绍一本数学书可以说 a maths book 或 one maths book；介绍多本书时，记得将可数名词 book 变为 books。"
+  }
+}

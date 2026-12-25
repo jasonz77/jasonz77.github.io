@@ -1,0 +1,118 @@
+{
+  "id": "english-g4up-u3-kp9",
+  "title": "代词区分",
+  "bookId": "english-g4up",
+  "unitNumber": 3,
+  "unitTitle": "My friends",
+  "kpIndex": 8,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "Her",
+      "difficulty": 1,
+      "explanation": "name 是名词，空格处表示“她的”，要用形容词性物主代词 her。",
+      "knowledge_point": "代词区分",
+      "options": [
+        "His",
+        "Her",
+        "She",
+        "He"
+      ],
+      "question": "My friend is a girl. ______ name is Amy.",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "She",
+      "difficulty": 1,
+      "explanation": "空格处是句子的主语，且指代女性，用主格代词 she。",
+      "knowledge_point": "代词区分",
+      "options": [
+        "Her",
+        "She",
+        "Hers",
+        "He"
+      ],
+      "question": "Lucy is my sister. ______ likes reading.",
+      "score": 5,
+      "type": "choice",
+      "id": 67
+    },
+    {
+      "answer": "him",
+      "difficulty": 1,
+      "explanation": "空格在动词 help 后作宾语，要用宾格代词 him。",
+      "knowledge_point": "代词区分",
+      "options": [
+        "he",
+        "his",
+        "him",
+        "they"
+      ],
+      "question": "I can help ______ with his homework.",
+      "score": 5,
+      "type": "choice",
+      "id": 68
+    },
+    {
+      "answer": "They",
+      "difficulty": 1,
+      "explanation": "空格处作句子主语，指代复数的 Tom and Ben，用主格代词 they。",
+      "knowledge_point": "代词区分",
+      "options": [
+        "Them",
+        "Their",
+        "They",
+        "Us"
+      ],
+      "question": "Tom and Ben are brothers. ______ play football after school.",
+      "score": 5,
+      "type": "choice",
+      "id": 69
+    },
+    {
+      "answer": "her",
+      "difficulty": 2,
+      "explanation": "空格位于介词 to 后作宾语，要用宾格代词 her。",
+      "knowledge_point": "代词区分",
+      "options": [
+        "she",
+        "her",
+        "hers",
+        "he"
+      ],
+      "question": "Please give the book to ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 70
+    },
+    {
+      "answer": "Their",
+      "difficulty": 2,
+      "explanation": "空格后接名词 house，表示“他们的房子”，要用形容词性物主代词 their。",
+      "knowledge_point": "代词区分",
+      "options": [
+        "They",
+        "Them",
+        "Their",
+        "Theirs"
+      ],
+      "question": "The children are at home. ______ house is near the park.",
+      "score": 5,
+      "type": "choice",
+      "id": 71
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "形容词性物主代词（my、your、his、her、its、our、their）后面通常要接名词；不能单独代替名词。",
+      "主格代词（I、you、he、she、it、we、they）在句中作主语；宾格代词（me、you、him、her、it、us、them）常作动词或介词的宾语。",
+      "his 和 her 的选择要看所指的人：his 指男性，her 指女性。"
+    ],
+    "core_concept": "代词可以代替人或事物的名称，也可以表示所属关系。要根据代词在句中的作用以及它指代的人或事物来选择合适的形式。",
+    "key_formula": "主语位置：主格代词；动词或介词后作宾语：宾格代词；名词前表示所属：形容词性物主代词。",
+    "point": "代词区分",
+    "tips": "做题时先找空格在句中的位置：空格后紧跟名词、表示“谁的”时，通常选形容词性物主代词；空格作动作的执行者时选主格；空格作动作的承受者或在介词后时选宾格。再根据上下文判断所指的人或事物。"
+  }
+}

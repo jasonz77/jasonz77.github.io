@@ -1,0 +1,98 @@
+{
+  "id": "g3up-2026-u6-kp1",
+  "title": "分数的含义与读写",
+  "bookId": "g3up-2026",
+  "unitNumber": 6,
+  "unitTitle": "分数的初步认识",
+  "kpIndex": 0,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "分母",
+      "difficulty": 1,
+      "explanation": "分数线下方的数叫分母，表示平均分成的总份数。4/7中的7是分母。",
+      "knowledge_point": "分数的含义与读写",
+      "options": [
+        "整数部分",
+        "分母",
+        "分数线",
+        "分子"
+      ],
+      "question": "在分数4/7中，数字7叫什么？",
+      "type": "choice",
+      "id": 60001,
+      "score": 10
+    },
+    {
+      "answer": "六分之五",
+      "difficulty": 1,
+      "explanation": "先读分母“六”，再读“分之”，最后读分子“五”，所以5/6读作六分之五。",
+      "knowledge_point": "分数的含义与读写",
+      "options": [
+        "六分之五",
+        "五分之六",
+        "五分之一",
+        "六分之一"
+      ],
+      "question": "5/6的正确读法是哪一个？",
+      "type": "choice",
+      "id": 60002,
+      "score": 10
+    },
+    {
+      "answer": "3/8",
+      "difficulty": 1,
+      "explanation": "平均分成8份，取其中3份，分母写8、分子写3，所以是3/8。",
+      "knowledge_point": "分数的含义与读写",
+      "options": [],
+      "question": "一张纸平均分成8份，取其中3份。取出的部分占这张纸的几分之几？",
+      "type": "calculation",
+      "id": 60003,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "把整体平均分成两份，每份就是整体的1/2。",
+      "knowledge_point": "分数的含义与读写",
+      "options": [],
+      "question": "把一个月饼平均分成2份，每份是这个月饼的1/2。",
+      "type": "true_false",
+      "id": 60004,
+      "score": 10
+    },
+    {
+      "answer": "4/9",
+      "difficulty": 1,
+      "explanation": "“九分之四”中，分母是9，分子是4，所以写作4/9。",
+      "knowledge_point": "分数的含义与读写",
+      "options": [],
+      "question": "把“九分之四”写成分数。",
+      "type": "calculation",
+      "id": 60005,
+      "score": 10
+    },
+    {
+      "answer": "1/4",
+      "difficulty": 2,
+      "explanation": "每张纸片都平均分成4份，取其中1份，都是各自原纸片的1/4。纸片形状不同，不影响这个分数。",
+      "knowledge_point": "分数的含义与读写",
+      "options": [],
+      "question": "两张形状不同的纸片，各自都平均分成4份，并各取其中1份。每个取出的部分各占原纸片的几分之几？",
+      "type": "calculation",
+      "id": 60006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把没有平均分的部分说成整体的几分之一。",
+      "把分子、分母的位置或读法弄反。",
+      "把总份数和所取份数混淆。"
+    ],
+    "core_concept": "把一个整体平均分成若干份，表示其中一份或几份时，可以用分数表示。分数线下方的数是分母，表示平均分成的总份数；上方的数是分子，表示所取的份数。",
+    "key_formula": "平均分成n份，取其中m份，记作m/n；读作“n分之m”。这里n、m都是正整数，且本单元所取份数不超过总份数。",
+    "point": "分数的含义与读写",
+    "tips": "先确认平均分，再数总份数写分母、数所取份数写分子。读分数时先读分母，再读“分之”，最后读分子。"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "english-g4down-u3-kp1",
+  "title": "天气形容词的认读",
+  "bookId": "english-g4down",
+  "unitNumber": 3,
+  "unitTitle": "Weather",
+  "kpIndex": 0,
+  "kpTotal": 16,
+  "questions": [
+    {
+      "answer": "sunny",
+      "difficulty": 1,
+      "explanation": "sunny 表示“晴朗的”，常用来描述有阳光的天气。",
+      "knowledge_point": "天气形容词的认读",
+      "options": [],
+      "question": "“晴朗的”用英语怎么说？",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 24
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "cloudy 表示“多云的”，cloud 是“云”，加 -y 后成为描述天气的形容词。",
+      "knowledge_point": "天气形容词的认读",
+      "options": [
+        "A. rainy",
+        "B. cloudy",
+        "C. windy"
+      ],
+      "question": "哪个单词表示“多云的”？",
+      "score": 1,
+      "type": "choice",
+      "id": 25
+    },
+    {
+      "answer": "windy",
+      "difficulty": 1,
+      "explanation": "windy 表示“有风的”，可以用来描述风比较大的天气。",
+      "knowledge_point": "天气形容词的认读",
+      "options": [],
+      "question": "读一读：有风的天气是 ______ weather.（填写表示“有风的”的英语单词）",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 26
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "rainy 表示“下雨的”，可用于描述正在下雨或常有雨的天气。",
+      "knowledge_point": "天气形容词的认读",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "rainy 的意思是“下雨的”。",
+      "score": 1,
+      "type": "true_false",
+      "id": 27
+    },
+    {
+      "answer": "snowy",
+      "difficulty": 2,
+      "explanation": "snowy 表示“下雪的”。记住 snow 是“雪”，snowy 是描述天气的形容词。",
+      "knowledge_point": "天气形容词的认读",
+      "options": [],
+      "question": "根据意思写出英语：下雪的。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 28
+    },
+    {
+      "answer": "A",
+      "difficulty": 2,
+      "explanation": "A sunny 表示“晴朗的”，与句意相符；rainy 是“下雨的”，cloudy 是“多云的”。",
+      "knowledge_point": "天气形容词的认读",
+      "options": [
+        "A. sunny",
+        "B. rainy",
+        "C. cloudy"
+      ],
+      "question": "选择合适的单词补全句子：The sun is shining. It is ______.（太阳在照耀，天气很晴朗。）",
+      "score": 1,
+      "type": "choice",
+      "id": 29
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把表示天气的名词和形容词混淆，例如 rain 是“雨”，rainy 是“下雨的”。",
+      "拼读相似的词时混淆，如 cloudy（多云的）和 windy（有风的）。",
+      "读句子时忽略天气形容词后面的词尾 -y。"
+    ],
+    "core_concept": "天气形容词用来描述天气情况，常见词有 sunny（晴朗的）、cloudy（多云的）、rainy（下雨的）、windy（有风的）和 snowy（下雪的）。学习时要认清单词的拼写和意思，并能在句子中找到它们。",
+    "key_formula": "It is + 天气形容词.（天气是……。）例如：It is sunny.（天气晴朗。）",
+    "point": "天气形容词的认读",
+    "tips": "认读时可以把单词和天气画面联系起来：sunny 想到太阳，cloudy 想到云，rainy 想到雨，windy 想到风，snowy 想到雪。注意这些词都以 -y 结尾。"
+  }
+}

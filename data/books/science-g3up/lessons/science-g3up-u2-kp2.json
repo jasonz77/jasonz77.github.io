@@ -1,0 +1,98 @@
+{
+  "id": "science-g3up-u2-kp2",
+  "title": "空气的压缩性与弹性",
+  "bookId": "science-g3up",
+  "unitNumber": 2,
+  "unitTitle": "空气",
+  "kpIndex": 1,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "水很难被压缩，所以灌满水并堵住出口的注射器，活塞不容易向下压一段距离。",
+      "knowledge_point": "空气的压缩性与弹性",
+      "options": [],
+      "question": "我们可以很容易地把灌满水的注射器活塞向下压一段距离。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "空气被压缩后会向外推，产生弹力；撤去外力时，空气还会努力恢复原来的体积。",
+      "knowledge_point": "空气的压缩性与弹性",
+      "options": [],
+      "question": "被压缩后的空气具有弹性。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "打气筒",
+      "difficulty": 2,
+      "explanation": "打气筒的活塞推动空气，使空气受到压缩并进入轮胎。",
+      "knowledge_point": "空气的压缩性与弹性",
+      "options": [
+        "水盆",
+        "指南针",
+        "打气筒",
+        "玻璃杯"
+      ],
+      "question": "下列物品中，利用了空气可以被压缩性质的是：",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "弹性",
+      "difficulty": 3,
+      "explanation": "空气受压后会产生向外的反弹力量，这体现了空气的弹性。",
+      "knowledge_point": "空气的压缩性与弹性",
+      "options": [],
+      "question": "空气受压后的反弹力量我们称之为（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    },
+    {
+      "answer": "体积",
+      "difficulty": 2,
+      "explanation": "空气被压缩时，占据的空间会变小，也就是体积变小；空气并没有消失。",
+      "knowledge_point": "空气的压缩性与弹性",
+      "options": [],
+      "question": "空气被压缩时，占据的空间会变（___）。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 24
+    },
+    {
+      "answer": "空气",
+      "difficulty": 2,
+      "explanation": "堵住出口后压下活塞，里面的空气受到挤压；松手时，空气产生的弹力会推动活塞向外移动。",
+      "knowledge_point": "空气的压缩性与弹性",
+      "options": [
+        "水",
+        "空气",
+        "沙子",
+        "木块"
+      ],
+      "question": "用堵住出口的注射器做实验，压下活塞后松手，最能推动活塞向外移动的是里面的哪种物质？",
+      "score": 4,
+      "type": "choice",
+      "id": 25
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把空气能被压缩误认为空气消失了；实际上空气仍然存在，只是占据的空间变小了。",
+      "认为空气只会被压缩，不会产生弹力；被压缩的空气会向外推，具有弹性。",
+      "认为水和空气一样容易压缩；通常情况下，水很难被压缩，空气比较容易被压缩。"
+    ],
+    "core_concept": "空气占据空间，而且容易被压缩。空气被压缩后会产生向外的弹力；撤去外力时，空气还会恢复到原来的体积。这就是空气的压缩性与弹性。",
+    "key_formula": "无",
+    "point": "空气的压缩性与弹性",
+    "tips": "可以用注射器做比较：堵住出口，分别尝试压缩里面的空气和水。空气容易被压缩，松手后活塞还会被推回一些；水则很难被压缩。实验时不要用力过猛，也不要把注射器对准他人。"
+  }
+}

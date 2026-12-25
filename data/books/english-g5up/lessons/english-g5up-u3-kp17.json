@@ -1,0 +1,92 @@
+{
+  "id": "english-g5up-u3-kp17",
+  "title": "饮食名词",
+  "bookId": "english-g5up",
+  "unitNumber": 3,
+  "unitTitle": "What would you like?",
+  "kpIndex": 16,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "sandwich",
+      "difficulty": 1,
+      "explanation": "chicken sandwich 表示“鸡肉三明治”，sandwich 是饮食名词。",
+      "knowledge_point": "饮食名词",
+      "options": [],
+      "question": "I'd like a chicken _____ for lunch.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 16
+    },
+    {
+      "answer": "bread",
+      "difficulty": 1,
+      "explanation": "bread 意为“面包”，句意是“早餐我想吃一些面包”。表示一些面包可用 some bread。",
+      "knowledge_point": "饮食名词",
+      "options": [],
+      "question": "I'd like some _____ for breakfast.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 103
+    },
+    {
+      "answer": "A. an apple",
+      "difficulty": 1,
+      "explanation": "apple 以元音音素开头，表示一个苹果时用 an apple。",
+      "knowledge_point": "饮食名词",
+      "options": [
+        "A. an apple",
+        "B. a rice",
+        "C. an milk"
+      ],
+      "question": "Which phrase means “一个苹果”？",
+      "score": 5,
+      "type": "choice",
+      "id": 104
+    },
+    {
+      "answer": "milk",
+      "difficulty": 1,
+      "explanation": "milk 意为“牛奶”，通常作不可数名词，可以说 some milk。",
+      "knowledge_point": "饮食名词",
+      "options": [],
+      "question": "I drink a glass of _____ every morning.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 105
+    },
+    {
+      "answer": "False",
+      "difficulty": 2,
+      "explanation": "rice 通常作不可数名词，不能直接说 a rice。可以说 some rice 或 a bowl of rice。",
+      "knowledge_point": "饮食名词",
+      "options": [],
+      "question": "判断正误：We can say “a rice” to mean “一碗米饭”。",
+      "score": 5,
+      "type": "true_false",
+      "id": 106
+    },
+    {
+      "answer": "eggs",
+      "difficulty": 2,
+      "explanation": "egg 是可数名词；句中 two 表示两个，因此要用复数 eggs。",
+      "knowledge_point": "饮食名词",
+      "options": [],
+      "question": "There are two _____ on the plate. (egg)",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 107
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "注意区分可数名词和不可数名词：通常说 a sandwich，但不能说 a rice。",
+      "表示一种食物时，部分名词可数；表示食材或食物总体时，有些名词常作不可数名词。",
+      "询问想吃什么时，可以用“What would you like?”，回答可用“I’d like …”。"
+    ],
+    "core_concept": "饮食名词表示食物或饮料的名称，如 sandwich（三明治）、bread（面包）、rice（米饭）、milk（牛奶）、apple（苹果）和 egg（鸡蛋）。学习时要注意名词的拼写、含义，以及可数名词与不可数名词的用法。",
+    "key_formula": "What would you like? — I’d like + 食物或饮料名词.；可数名词单数前通常加 a/an，如 a sandwich、an egg。",
+    "point": "饮食名词",
+    "tips": "记忆词汇时可按食物和饮料分类，并把单词放进句子中练习。例如：I’d like some rice.（我想要一些米饭。）I’d like an apple.（我想要一个苹果。）"
+  }
+}

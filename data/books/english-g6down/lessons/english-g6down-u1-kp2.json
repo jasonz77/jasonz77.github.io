@@ -1,0 +1,98 @@
+{
+  "id": "english-g6down-u1-kp2",
+  "title": "测量数据与尺寸的询问与表达",
+  "bookId": "english-g6down",
+  "unitNumber": 1,
+  "unitTitle": "Unit 1 How tall are you?",
+  "kpIndex": 1,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "How long",
+      "difficulty": 1,
+      "explanation": "询问一支铅笔有多长，用“How long is...?”；pencil是单数，所以用is。",
+      "knowledge_point": "测量数据与尺寸的询问与表达",
+      "options": [
+        "How long",
+        "How tall",
+        "How wide",
+        "How heavy"
+      ],
+      "question": "选择合适的词填空：_____ is the pencil? It is 15 centimeters long.",
+      "score": 1,
+      "type": "choice",
+      "id": 30
+    },
+    {
+      "answer": "It is 12 centimeters wide.",
+      "difficulty": 1,
+      "explanation": "问句询问宽度，用wide；回答时使用“It is + 数字 + 单位 + wide”。",
+      "knowledge_point": "测量数据与尺寸的询问与表达",
+      "options": [],
+      "question": "用英语回答：How wide is the book?（12厘米宽）",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 31
+    },
+    {
+      "answer": "How tall is your brother?",
+      "difficulty": 2,
+      "explanation": "询问人的身高通常用“How tall is...?”；your brother是单数，因此使用is。",
+      "knowledge_point": "测量数据与尺寸的询问与表达",
+      "options": [],
+      "question": "连词成句：tall / your brother / how / is",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 32
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "箱子有多重要用“How heavy...?”询问；答句中箱子是单数，用It is。",
+      "knowledge_point": "测量数据与尺寸的询问与表达",
+      "options": [
+        "How long is the box? — It is 5 kilograms.",
+        "How heavy is the box? — It is 5 kilograms.",
+        "How tall are the box? — It is 5 kilograms.",
+        "How wide is the box? — They are 5 kilograms."
+      ],
+      "question": "哪组问答正确？",
+      "score": 1,
+      "type": "choice",
+      "id": 33
+    },
+    {
+      "answer": "are",
+      "difficulty": 2,
+      "explanation": "问句主语the windows是复数，应使用are；长度单位meters放在数字之后。",
+      "knowledge_point": "测量数据与尺寸的询问与表达",
+      "options": [],
+      "question": "填入适当的词：How long _____ the windows? They are 2 meters long.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 34
+    },
+    {
+      "answer": "It is 3 meters tall.",
+      "difficulty": 2,
+      "explanation": "问句询问树的高度，使用tall；回答用“It is + 数字 + 单位 + tall”。",
+      "knowledge_point": "测量数据与尺寸的询问与表达",
+      "options": [],
+      "question": "用英语回答：How tall is the tree?（3米高）",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 35
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "询问长度时把How long误用成How tall；How tall通常问人的身高或物体的高度。",
+      "表达尺寸时漏掉单位，或把数字和单位顺序说反。",
+      "把物品的长度、宽度和高度混淆。"
+    ],
+    "core_concept": "询问和表达物品或人的测量数据与尺寸，常用How long（多长）、How tall（多高）、How wide（多宽）和How much（重量或价格等，需结合语境）。回答时用“主语 + is/are + 数字 + 单位”表达长度、高度或宽度；询问重量可用“How heavy...?”。",
+    "key_formula": "How long/tall/wide + is + 单数物品？ — It is + 数字 + 单位.；How long/tall/wide + are + 复数物品？ — They are + 数字 + 单位.；How heavy + is + 物品？ — It is + 数字 + 重量单位.",
+    "point": "测量数据与尺寸的询问与表达",
+    "tips": "先判断要问的是长度、高度、宽度还是重量，再选择long、tall、wide或heavy；看见单数主语用is，复数主语用are；回答时不要遗漏单位。"
+  }
+}

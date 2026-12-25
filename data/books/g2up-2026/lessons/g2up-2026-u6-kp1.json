@@ -1,0 +1,91 @@
+{
+  "id": "g2up-2026-u6-kp1",
+  "title": "数与运算的联系",
+  "bookId": "g2up-2026",
+  "unitNumber": 6,
+  "unitTitle": "复习与关联",
+  "kpIndex": 0,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "id": 1,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "数与运算的联系",
+      "question": "4+4+4+4+4等于多少？",
+      "options": [],
+      "answer": "20",
+      "explanation": "5个4相加，4×5=20。"
+    },
+    {
+      "id": 2,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "数与运算的联系",
+      "question": "20÷4等于多少？",
+      "options": [],
+      "answer": "5",
+      "explanation": "四五二十，所以商是5。"
+    },
+    {
+      "id": 3,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "数与运算的联系",
+      "question": "7×8等于多少？",
+      "options": [],
+      "answer": "56",
+      "explanation": "七八五十六。"
+    },
+    {
+      "id": 4,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "数与运算的联系",
+      "question": "56÷8等于多少？",
+      "options": [],
+      "answer": "7",
+      "explanation": "七八五十六，所以商是7。"
+    },
+    {
+      "id": 5,
+      "type": "true_false",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "数与运算的联系",
+      "question": "用乘法口诀可以帮助计算表内除法。",
+      "options": [],
+      "answer": "对",
+      "explanation": "求商就是想相应的乘法。"
+    },
+    {
+      "id": 6,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "数与运算的联系",
+      "question": "哪一个算式表示把24平均分成6份？",
+      "options": [
+        "24÷6",
+        "24+6",
+        "24-6",
+        "24×6"
+      ],
+      "answer": "24÷6",
+      "explanation": "总数除以份数，得到每份数。"
+    }
+  ],
+  "knowledge": {
+    "point": "数与运算的联系",
+    "core_concept": "用相同加数相加理解乘法，用平均分理解除法，联系口诀检查运算。",
+    "key_formula": "乘法求总数，除法研究平均分。",
+    "common_mistakes": [
+      "相同数字出现在不同算式中，表示的数量关系可能不同。"
+    ],
+    "tips": "同一句口诀可以联系乘法和除法。"
+  }
+}

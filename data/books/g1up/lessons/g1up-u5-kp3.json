@@ -1,0 +1,98 @@
+{
+  "id": "g1up-u5-kp3",
+  "title": "连加、连减运算",
+  "bookId": "g1up",
+  "unitNumber": 5,
+  "unitTitle": "6~10的认识和加减法",
+  "kpIndex": 2,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "type": "true_false",
+      "score": 2,
+      "difficulty": 2,
+      "knowledge_point": "连加、连减运算",
+      "question": "计算9－3－2时，应该先算3－2。",
+      "options": [],
+      "answer": "错",
+      "explanation": "连减不能跳过算式左边的第一步去计算后面的两项。应先处理最左边的两个数，再用所得结果继续减。",
+      "id": 4
+    },
+    {
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "连加、连减运算",
+      "question": "算式3＋2＋4的得数是多少？",
+      "options": [
+        "5",
+        "7",
+        "9",
+        "10"
+      ],
+      "answer": "9",
+      "explanation": "连加先把最左边的两项合起来，再把所得数量与下一项合并；每一项都要计算到。",
+      "id": 11
+    },
+    {
+      "type": "calculation",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "连加、连减运算",
+      "question": "10－4－3＝____",
+      "options": [],
+      "answer": "3",
+      "explanation": "连减要从左往右依次计算：先算前两项，再用所得结果减去剩下的数。",
+      "id": 23
+    },
+    {
+      "type": "choice",
+      "score": 5,
+      "difficulty": 3,
+      "knowledge_point": "连加、连减运算",
+      "question": "盘子里有7颗葡萄，先吃掉1颗，又吃掉2颗。下面哪个算式按吃掉的先后顺序记录了变化？",
+      "options": [
+        "7－1－2",
+        "7－2－1",
+        "7－1－1",
+        "7－2－2"
+      ],
+      "answer": "7－1－2",
+      "explanation": "连续减法中，每次减少的数量按发生的先后次序记录；算式里的减数顺序应与题意中的先后顺序相符。",
+      "id": 24
+    },
+    {
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "连加、连减运算",
+      "question": "8－2－3＝____",
+      "options": [],
+      "answer": "3",
+      "explanation": "连减按从左往右的顺序计算，先算前两项，再继续减去后一项。",
+      "id": 25
+    },
+    {
+      "type": "fill_blank_text",
+      "score": 3,
+      "difficulty": 1,
+      "knowledge_point": "连加、连减运算",
+      "question": "从词语“从左往右”“从右往左”中选一个填空：连加、连减先算前两项，再按____继续计算。",
+      "options": [],
+      "answer": "从左往右",
+      "explanation": "连加、连减都要从算式左边开始，先算前两项，再用所得结果继续计算。",
+      "id": 26
+    }
+  ],
+  "knowledge": {
+    "point": "连加、连减运算",
+    "core_concept": "连加是把几个数合起来求一共是多少；连减是从一个数里连续去掉几部分，求还剩多少。连加、连减都按从左往右的顺序依次计算。例如，3＋1＋2先算前两个数，再把得数与第三个数相加；9－2－1先从总数去掉第一部分，再去掉下一部分。",
+    "key_formula": "连加：先算前两项，得数再加下一项；连减：先算前两项，得数再减下一项。",
+    "tips": "先看清算式里的加号和减号。从左往右先算前两个数，把得数记下来，再用它继续计算后面的数。算完检查每一项是否都算到了。",
+    "common_mistakes": [
+      "没有从左往右计算，跳过前两项，先算后面的数。",
+      "算出第一步后忘记继续计算，漏掉最后一项。",
+      "看错加号或减号，把该加的数减掉，或把该减的数加上。"
+    ]
+  }
+}

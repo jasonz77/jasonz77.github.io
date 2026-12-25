@@ -1,0 +1,94 @@
+{
+  "id": "g2up-54-qingdao-u8-kp3",
+  "title": "有余数除法的竖式计算",
+  "bookId": "g2up-54-qingdao",
+  "unitNumber": 8,
+  "unitTitle": "八 野营——有余数的除法",
+  "kpIndex": 2,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "4",
+      "difficulty": 1,
+      "explanation": "5×3＝15，5×4＝20＞19，商是3；19－15＝4，余数是4。",
+      "knowledge_point": "有余数除法的竖式计算",
+      "options": [],
+      "question": "用竖式计算19÷5，只填写余数。",
+      "type": "calculation",
+      "id": 80013,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 1,
+      "explanation": "3×4＝12，3×5＝15＞14，所以商是4，余数是2。",
+      "knowledge_point": "有余数除法的竖式计算",
+      "options": [],
+      "question": "用竖式计算14÷3，只填写商。",
+      "type": "calculation",
+      "id": 80014,
+      "score": 10
+    },
+    {
+      "answer": "5",
+      "difficulty": 2,
+      "explanation": "7×3＝21，7×4＝28＞26；26－21＝5，所以余数是5。",
+      "knowledge_point": "有余数除法的竖式计算",
+      "options": [],
+      "question": "用竖式计算26÷7，只填写余数。",
+      "type": "calculation",
+      "id": 80015,
+      "score": 10
+    },
+    {
+      "answer": "商写在上方，与被除数的个位对齐",
+      "difficulty": 1,
+      "explanation": "本题的商是一位数，应写在除号上方，与被除数的个位对齐。其余三项都把商的位置写错了。",
+      "knowledge_point": "有余数除法的竖式计算",
+      "options": [
+        "商写在上方，与被除数的个位对齐",
+        "商写在除号外面左侧",
+        "商写在最下面作为余数",
+        "商写在被除数左侧作为十位数字"
+      ],
+      "question": "用竖式计算38÷7时，一位数的商应写在哪里？",
+      "type": "choice",
+      "id": 80016,
+      "score": 10
+    },
+    {
+      "answer": "1",
+      "difficulty": 2,
+      "explanation": "4×6＝24，4×7＝28＞25；25－24＝1，所以余数是1。",
+      "knowledge_point": "有余数除法的竖式计算",
+      "options": [],
+      "question": "用竖式计算25÷4，只填写余数。",
+      "type": "calculation",
+      "id": 80017,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "商写4时，5×4＝20，超过18。应商3，18－15＝3，所以18÷5＝3……3。",
+      "knowledge_point": "有余数除法的竖式计算",
+      "options": [],
+      "question": "判断：计算18÷5的竖式时，可以商4，再写余数2。",
+      "type": "true_false",
+      "id": 80018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把除数、被除数、商或余数写错位置。",
+      "试商太大，使商与除数的乘积超过被除数。",
+      "试商太小，减得的剩余数仍大于或等于除数。",
+      "减法算错，或把商与除数的乘积漏写。"
+    ],
+    "core_concept": "写除法竖式时，被除数写在除号里面，除数写在外面左侧，本课一位数的商写在上方并与被除数的个位对齐。用口诀确定商，把除数与商的乘积写在被除数下面，按数位对齐，相减得到余数。乘积不能超过被除数，最后的余数必须小于除数。",
+    "key_formula": "被除数＝除数×商＋余数；余数＜除数。",
+    "point": "有余数除法的竖式计算",
+    "tips": "按“试商—相乘—相减—检查”的顺序计算。例如计算34÷7，想7×4＝28、7×5＝35，商应是4，34－28＝6，所以34÷7＝4……6。"
+  }
+}

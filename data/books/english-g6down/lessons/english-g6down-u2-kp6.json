@@ -1,0 +1,93 @@
+{
+  "id": "english-g6down-u2-kp6",
+  "title": "动词过去式拼写",
+  "bookId": "english-g6down",
+  "unitNumber": 2,
+  "unitTitle": "Unit 2 Last weekend",
+  "kpIndex": 5,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "read 的过去式拼写仍是 read，但过去式读音与现在时不同，属于不规则变化。",
+      "knowledge_point": "动词过去式拼写",
+      "options": [],
+      "question": "动词 'read' 的过去式拼写依然是 'read'。",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "played",
+      "difficulty": 1,
+      "explanation": "play 不是以 e 结尾，也不是辅音字母加 y 结尾，因此通常直接在词尾加 -ed。",
+      "knowledge_point": "动词过去式拼写",
+      "options": [],
+      "question": "将动词 play 变为过去式：Yesterday, we ___ football.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 52
+    },
+    {
+      "answer": "lived",
+      "difficulty": 1,
+      "explanation": "live 以字母 e 结尾，变过去式时只加 -d。",
+      "knowledge_point": "动词过去式拼写",
+      "options": [],
+      "question": "动词 live 的过去式是 ___。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 53
+    },
+    {
+      "answer": "studied",
+      "difficulty": 2,
+      "explanation": "study 以辅音字母 d 加 y 结尾，变过去式时把 y 改为 i，再加 -ed。",
+      "knowledge_point": "动词过去式拼写",
+      "options": [],
+      "question": "将动词 study 变为过去式：She ___ English last night.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 54
+    },
+    {
+      "answer": "stopped",
+      "difficulty": 2,
+      "explanation": "stop 是重读闭音节词，末尾符合“辅音-元音-辅音”结构，变过去式时双写末尾的 p，再加 -ed。",
+      "knowledge_point": "动词过去式拼写",
+      "options": [],
+      "question": "动词 stop 的过去式是 ___。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 55
+    },
+    {
+      "answer": "went",
+      "difficulty": 2,
+      "explanation": "go 的过去式是不规则变化，写作 went，不能写成 goed。",
+      "knowledge_point": "动词过去式拼写",
+      "options": [
+        "went",
+        "goed",
+        "goes",
+        "going"
+      ],
+      "question": "选出动词 go 的正确过去式。",
+      "score": 2,
+      "type": "choice",
+      "id": 56
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只在动词后直接加 -ed，忽略以 e 结尾、辅音字母加 y 结尾等情况。",
+      "把不规则动词误按规则变化拼写。",
+      "混淆过去式和过去分词；本课主要练习一般过去时中的过去式。"
+    ],
+    "core_concept": "动词过去式的拼写有规则变化和不规则变化。规则动词通常在词尾加 -ed；以 e 结尾的动词加 -d；辅音字母加 y 结尾的动词，先把 y 变 i 再加 -ed；部分重读闭音节动词要双写末尾辅音字母再加 -ed。不规则动词需要单独记忆。",
+    "key_formula": "规则变化：一般情况 +ed；以 e 结尾 +d；辅音字母+y 结尾，变 y 为 i 再 +ed；符合条件的重读闭音节词，双写末尾辅音字母再 +ed。",
+    "point": "动词过去式拼写",
+    "tips": "先观察动词词尾，再判断适用哪条规则；遇到不规则动词时单独记忆，并结合句子中的过去时间表达来判断是否使用过去式。"
+  }
+}

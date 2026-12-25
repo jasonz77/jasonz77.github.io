@@ -1,0 +1,93 @@
+{
+  "id": "english-g4up-u2-kp5",
+  "title": "句型识别",
+  "bookId": "english-g4up",
+  "unitNumber": 2,
+  "unitTitle": "My schoolbag",
+  "kpIndex": 4,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "What's in... 用于询问某处有什么物品，是特殊疑问句。",
+      "knowledge_point": "句型识别",
+      "options": [],
+      "question": "当你想询问书包里有什么时，可以说：'What's in your schoolbag?'",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "一般疑问句",
+      "difficulty": 1,
+      "explanation": "句子以 Are 开头，后面接主语 you，符合“Be动词 + 主语”的一般疑问句语序。",
+      "knowledge_point": "句型识别",
+      "options": [],
+      "question": "'Are you ready?' 属于哪种句型？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 45
+    },
+    {
+      "answer": "特殊疑问句",
+      "difficulty": 1,
+      "explanation": "句子以 Where 开头，询问地点，属于特殊疑问句。",
+      "knowledge_point": "句型识别",
+      "options": [],
+      "question": "'Where is my book?' 属于哪种句型？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 46
+    },
+    {
+      "answer": "C",
+      "difficulty": 1,
+      "explanation": "Open 是动词原形，句子以动词开头，是请求或指令，因此属于祈使句。",
+      "knowledge_point": "句型识别",
+      "options": [
+        "A. She has a new pencil.",
+        "B. Is this your pencil?",
+        "C. Open your book, please.",
+        "D. What is your name?"
+      ],
+      "question": "下面哪一句是祈使句？",
+      "score": 2,
+      "type": "choice",
+      "id": 47
+    },
+    {
+      "answer": "How many",
+      "difficulty": 2,
+      "explanation": "How many 用于询问可数物品的数量；后面接名词复数 pencils。",
+      "knowledge_point": "句型识别",
+      "options": [],
+      "question": "补全句子：'_____ pencils do you have?'（你有多少支铅笔？）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 48
+    },
+    {
+      "answer": "This is my classroom.（答案不唯一）",
+      "difficulty": 2,
+      "explanation": "这是陈述句，用主语 This 和谓语 is 陈述教室的信息；句末使用句号。",
+      "knowledge_point": "句型识别",
+      "options": [],
+      "question": "用 This、is、my、classroom 组成一个陈述句，并加上正确标点。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 49
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把陈述句的语序误用于一般疑问句。",
+      "忘记在疑问句末尾使用问号。",
+      "混淆询问物品、位置和数量的句型。"
+    ],
+    "core_concept": "根据交际目的和句子结构识别句型。常见句型包括陈述句、一般疑问句、特殊疑问句和祈使句。",
+    "key_formula": "陈述句：主语 + 谓语；一般疑问句：Be动词/助动词 + 主语 + 其他？；特殊疑问句：疑问词 + 一般疑问句语序？；祈使句：动词原形开头。",
+    "point": "句型识别",
+    "tips": "看到 What、Where、How many 等疑问词时，通常是在提问；看到 Be动词或助动词开头的问句，通常是一般疑问句；以动词原形开头的句子可能是祈使句。"
+  }
+}

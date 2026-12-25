@@ -1,0 +1,88 @@
+{
+  "id": "english-g6down-u4-kp4",
+  "title": "There be 句型时态",
+  "bookId": "english-g6down",
+  "unitNumber": 4,
+  "unitTitle": "Unit 4 Then and now",
+  "kpIndex": 3,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "描述过去某处存在某人或某物时，There be 句型使用过去时 was 或 were。",
+      "knowledge_point": "There be 句型时态",
+      "options": [],
+      "question": "描述过去的客观存在，我们使用 There was 或 There were。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "was",
+      "difficulty": 1,
+      "explanation": "yesterday 表示过去；a cat 是单数，因此用 was。",
+      "knowledge_point": "There be 句型时态",
+      "options": [],
+      "question": "There ___ a cat in the garden yesterday.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 42
+    },
+    {
+      "answer": "were",
+      "difficulty": 1,
+      "explanation": "last Sunday 表示过去；three children 是复数，因此用 were。",
+      "knowledge_point": "There be 句型时态",
+      "options": [],
+      "question": "There ___ three children in the park last Sunday.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 43
+    },
+    {
+      "answer": "There were two apples on the table last night.",
+      "difficulty": 2,
+      "explanation": "two apples 是复数，描述昨晚的情况用过去时 were。",
+      "knowledge_point": "There be 句型时态",
+      "options": [],
+      "question": "将句子改为描述昨晚的情况：There are two apples on the table.",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 44
+    },
+    {
+      "answer": "Was",
+      "difficulty": 2,
+      "explanation": "变一般疑问句时，将 was 提到句首；a library 是单数，仍用 was。",
+      "knowledge_point": "There be 句型时态",
+      "options": [],
+      "question": "___ there a library near your school ten years ago?",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 45
+    },
+    {
+      "answer": "There weren't any birds in the tree yesterday.",
+      "difficulty": 2,
+      "explanation": "birds 是复数，过去时用 were；否定句在 were 后加 not。any 常用于否定句。",
+      "knowledge_point": "There be 句型时态",
+      "options": [],
+      "question": "根据提示改写句子：There are some birds in the tree.（yesterday，否定句）",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 46
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "There be 句型中，be 动词要和后面的名词保持单复数一致。",
+      "描述过去的存在时，单数或不可数名词前用 was，复数名词前用 were；不要只看句子的主语 There。",
+      "疑问句把 was 或 were 放在句首；否定句在 was 或 were 后加 not。"
+    ],
+    "core_concept": "There be 句型用来表示某处存在某人或某物。be 动词的时态由事情发生的时间决定，数的形式通常由 be 后面最近的名词决定。一般现在时中，单数或不可数名词用 is，复数名词用 are；一般过去时中，单数或不可数名词用 was，复数名词用 were。疑问句将 be 动词提前，否定句在 be 动词后加 not。",
+    "key_formula": "一般过去时：There was + 单数名词/不可数名词 + 地点；There were + 复数名词 + 地点。疑问句：Was/Were there ...? 否定句：There was not (wasn't)/were not (weren't) ...。",
+    "point": "There be 句型时态",
+    "tips": "先找表示时间的词，如 yesterday、last week、two days ago，判断是否描述过去；再看 be 后面的名词是单数、不可数还是复数，选择 is/are 或 was/were。"
+  }
+}

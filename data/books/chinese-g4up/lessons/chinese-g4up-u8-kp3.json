@@ -1,0 +1,104 @@
+{
+  "id": "chinese-g4up-u8-kp3",
+  "title": "书信的基本格式",
+  "bookId": "chinese-g4up",
+  "unitNumber": 8,
+  "unitTitle": "历史故事与人生启示",
+  "kpIndex": 2,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "书信正文另起一行，段落开头通常空两格，与一般作文段落的首行缩进相同。",
+      "knowledge_point": "书信的基本格式",
+      "options": [],
+      "question": "写信时，正文的第一行要空两格，这和写作文的要求一致。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "冒号",
+      "difficulty": 1,
+      "explanation": "书信开头的称呼写在第一行顶格，末尾加冒号，表示下面要开始问候和正文。",
+      "knowledge_point": "书信的基本格式",
+      "options": [
+        "逗号",
+        "冒号",
+        "感叹号",
+        "句号"
+      ],
+      "question": "书信中的称呼，应该写在信的第一行，末尾要加上（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "上方",
+      "difficulty": 1,
+      "explanation": "书信落款通常写在右下方，署名在上一行，日期在下一行。",
+      "knowledge_point": "书信的基本格式",
+      "options": [
+        "右方",
+        "左方",
+        "下方",
+        "上方"
+      ],
+      "question": "在信的末尾，署名应该写在日期（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 11
+    },
+    {
+      "answer": "祝您身体健康",
+      "difficulty": 2,
+      "explanation": "给长辈写信使用“您”更显尊敬，“祝您身体健康”是合适、得体的祝福语。",
+      "knowledge_point": "书信的基本格式",
+      "options": [
+        "祝你考试顺利",
+        "祝您身体健康",
+        "开门大吉",
+        "天天开心"
+      ],
+      "question": "给长辈写信，为了表达敬意，最恰当的祝福语是（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "身体健康",
+      "difficulty": 1,
+      "explanation": "祝福语常分两行书写：第一行空两格写“祝你”，第二行顶格写具体的祝福内容。",
+      "knowledge_point": "书信的基本格式",
+      "options": [],
+      "question": "在书信正文的下一行空两格写“祝你”，再另起一行顶格写“（___）”。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 16
+    },
+    {
+      "answer": "称呼、问候语、正文、祝福语、署名、日期",
+      "difficulty": 1,
+      "explanation": "书信通常包含这六个部分，按书写顺序依次为称呼、问候语、正文、祝福语、署名和日期。",
+      "knowledge_point": "书信的基本格式",
+      "options": [],
+      "question": "书信一般由称呼、问候语、正文、祝福语、（___）和（___）六部分组成。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 24
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把署名和日期写反了位置",
+      "称呼后漏写冒号",
+      "把问候语或祝福语写在称呼的同一行",
+      "正文段落开头没有空两格"
+    ],
+    "core_concept": "书信一般由称呼、问候语、正文、祝福语、署名和日期六部分组成。称呼写在第一行顶格，后面加冒号；问候语另起一行，开头空两格；正文另起一行，分段书写，段首空两格；祝福语分两行写，第一行开头空两格，第二行顶格；署名和日期写在信纸右下方，署名在上，日期在下。",
+    "key_formula": "顶格称呼加冒号，问候正文分行写；祝福两行有讲究，署名在上日期下。",
+    "point": "书信的基本格式",
+    "tips": "可以记口诀：称呼顶格冒号跟，问候正文另起行；祝福分行要记清，名字日期右下沉。写信时还要根据收信人的身份选择恰当的称呼和祝福语。"
+  }
+}

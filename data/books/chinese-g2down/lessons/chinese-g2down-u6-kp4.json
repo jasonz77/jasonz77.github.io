@@ -1,0 +1,108 @@
+{
+  "id": "chinese-g2down-u6-kp4",
+  "title": "多音字辨析",
+  "bookId": "chinese-g2down",
+  "unitNumber": 6,
+  "unitTitle": "大自然的秘密",
+  "kpIndex": 3,
+  "kpTotal": 15,
+  "questions": [
+    {
+      "id": 7,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 1,
+      "knowledge_point": "多音字辨析",
+      "question": "“银行”的“行”应该读哪个音？",
+      "options": [
+        "xíng",
+        "háng",
+        "hàng",
+        "xìng"
+      ],
+      "answer": "háng",
+      "explanation": "“行”是多音字。在“银行”中读háng；在“行走”中读xíng。"
+    },
+    {
+      "answer": "zhǎng",
+      "difficulty": 1,
+      "explanation": "“长大”表示慢慢生长，其中“长”读zhǎng。“长短”说的是长度，其中“长”读cháng。",
+      "knowledge_point": "多音字辨析",
+      "options": [
+        "cháng",
+        "zhǎng",
+        "yuè",
+        "lè"
+      ],
+      "question": "“小树慢慢长大了”中的“长”读音是：",
+      "score": 5,
+      "type": "choice",
+      "id": 31
+    },
+    {
+      "answer": "yuè",
+      "difficulty": 1,
+      "explanation": "“音乐”指歌曲或乐曲，其中“乐”读yuè；“快乐”表示心情愉快，其中“乐”读lè。",
+      "knowledge_point": "多音字辨析",
+      "options": [
+        "lè",
+        "yuè",
+        "fā",
+        "fà"
+      ],
+      "question": "“音乐课上，大家认真听歌曲。”句中“乐”的正确读音是：",
+      "score": 5,
+      "type": "choice",
+      "id": 32
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "“快乐”的“乐”读lè，“音乐”的“乐”读yuè，两个词里的“乐”读音不同，所以“读音相同”这一说法是错的。",
+      "knowledge_point": "多音字辨析",
+      "options": [],
+      "question": "判断：“快乐”和“音乐”这两个词里的“乐”读音相同。",
+      "score": 5,
+      "type": "true_false",
+      "id": 33
+    },
+    {
+      "answer": "发现",
+      "difficulty": 2,
+      "explanation": "应填“发现”。句子说在草丛里看见了一只小虫；“发现”符合句意，其中“发”读fā。“头发”指头上的毛发，其中“发”读fà，不符合句意。",
+      "knowledge_point": "多音字辨析",
+      "options": [],
+      "question": "从“发现、头发”中选一个完整词语填入括号：我在草丛里（　）了一只小虫。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 34
+    },
+    {
+      "answer": "cháng",
+      "difficulty": 2,
+      "explanation": "“不长也不短”说的是绳子的长度，“长”与“短”相对，因此读cháng；表示生长的“长高”中，“长”读zhǎng。",
+      "knowledge_point": "多音字辨析",
+      "options": [
+        "zhǎng",
+        "cháng",
+        "fà",
+        "fā"
+      ],
+      "question": "“这根绳子不长也不短。”句中“长”的正确读音是：",
+      "score": 5,
+      "type": "choice",
+      "id": 35
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只看单个字，不结合它所在的词语和意思判断读音。",
+      "把表示生长的“长”（如“长高”）读成cháng；“长高”的“长”读zhǎng。",
+      "把“音乐”的“乐”读成lè；“音乐”的“乐”读yuè，“快乐”的“乐”读lè。"
+    ],
+    "core_concept": "有些汉字在不同词语中读音不同，叫多音字。辨认时要看完整词语和词义。例如，“长大”表示生长，“长”读zhǎng；“长短”说的是长度，“长”读cháng。“音乐”中的“乐”读yuè，“快乐”中的“乐”读lè。",
+    "key_formula": "读完整词语，想词语的意思，判断多音字的读音，再把字放回词语中读一遍。",
+    "point": "多音字辨析",
+    "tips": "辨读步骤：先读完整词语，再想词义，接着判断多音字的读音，最后把字放回词语中复读。比如“发现”的“发”读fā，“头发”的“发”读fà。易错点：不要把“长大”的“长”读成cháng；不要把“音乐”的“乐”读成lè。"
+  }
+}

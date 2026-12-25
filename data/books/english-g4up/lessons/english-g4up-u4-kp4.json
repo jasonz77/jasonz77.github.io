@@ -1,0 +1,130 @@
+{
+  "id": "english-g4up-u4-kp4",
+  "title": "居室名称词汇",
+  "bookId": "english-g4up",
+  "unitNumber": 4,
+  "unitTitle": "My home",
+  "kpIndex": 3,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "study 的意思是书房；卧室是 bedroom。",
+      "knowledge_point": "居室名称词汇",
+      "options": [],
+      "question": "'study' 的中文意思是 '卧室'。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "kitchen 意为厨房，拼写正确。",
+      "knowledge_point": "居室名称词汇",
+      "options": [],
+      "question": "厨房的英文单词是 'kitchen'。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "living room",
+      "difficulty": 1,
+      "explanation": "看电视通常在客厅，客厅的英文是 living room。",
+      "knowledge_point": "居室名称词汇",
+      "options": [
+        "kitchen",
+        "bathroom",
+        "living room",
+        "bedroom"
+      ],
+      "question": "Go to the ______. Watch TV.",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "study",
+      "difficulty": 1,
+      "explanation": "读书通常在书房进行，书房的英文是 study。",
+      "knowledge_point": "居室名称词汇",
+      "options": [
+        "study",
+        "kitchen",
+        "bathroom",
+        "fridge"
+      ],
+      "question": "Go to the ______. Read a book.",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "has",
+      "difficulty": 3,
+      "explanation": "主语 It 是第三人称单数，表示“有”时使用 has。",
+      "knowledge_point": "居室名称词汇",
+      "options": [
+        "have",
+        "has",
+        "is",
+        "are"
+      ],
+      "question": "This is my home. It ______ a big living room.",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "bathroom",
+      "difficulty": 1,
+      "explanation": "take a shower 意为“洗澡”，通常在浴室进行；浴室的英文是 bathroom。",
+      "knowledge_point": "居室名称词汇",
+      "options": [],
+      "question": "Go to the ______. Take a shower.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 16
+    },
+    {
+      "answer": "kitchen",
+      "difficulty": 1,
+      "explanation": "make a salad 意为“做沙拉”，通常在厨房进行；厨房的英文是 kitchen。",
+      "knowledge_point": "居室名称词汇",
+      "options": [],
+      "question": "Go to the ______. Make a salad.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 18
+    },
+    {
+      "answer": "study（书房）",
+      "difficulty": 2,
+      "explanation": "“study”表示“书房”，是通常用来读书或学习的房间。",
+      "knowledge_point": "居室名称词汇",
+      "options": [
+        "bedroom（卧室）",
+        "study（书房）",
+        "living room（客厅）",
+        "kitchen（厨房）"
+      ],
+      "question": "Amy reads books and studies in this room. Which room is it?",
+      "score": 5,
+      "type": "choice",
+      "id": 21
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 study（书房）误认为 bedroom（卧室）。",
+      "混淆 living room（客厅）和 bedroom（卧室）。",
+      "只记住单词意思，却忘记根据活动场景选择合适的房间。"
+    ],
+    "core_concept": "学习常见居室名称及其对应的中文意思，并根据房间里常进行的活动判断应该使用哪个英文单词。",
+    "key_formula": "常见居室：bedroom—卧室；study—书房；living room—客厅；kitchen—厨房；bathroom—浴室。",
+    "point": "居室名称词汇",
+    "tips": "结合房间中的活动记单词：睡觉通常在 bedroom，读书或学习通常在 study，看电视通常在 living room，做饭通常在 kitchen，洗澡通常在 bathroom。"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "science-g2up-u1-kp3",
+  "title": "太阳的位置与方向",
+  "bookId": "science-g2up",
+  "unitNumber": 1,
+  "unitTitle": "我们的地球家园",
+  "kpIndex": 2,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "东方",
+      "difficulty": 1,
+      "explanation": "在一天中，太阳通常从东方附近升起。",
+      "knowledge_point": "太阳的位置与方向",
+      "options": [
+        "东方",
+        "南方",
+        "西方",
+        "北方"
+      ],
+      "question": "早晨，太阳通常从哪个方向升起？",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "南方",
+      "difficulty": 2,
+      "explanation": "在我国大多数地区，中午太阳通常在南方附近；太阳并不是每天都正好在同一个位置。",
+      "knowledge_point": "太阳的位置与方向",
+      "options": [
+        "东方",
+        "西方",
+        "南方",
+        "北方"
+      ],
+      "question": "在我国大多数地区，中午太阳通常在我们的哪个方向附近？",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "东方",
+      "difficulty": 3,
+      "explanation": "傍晚太阳在西方附近，面向西方时，背后大致是东方。",
+      "knowledge_point": "太阳的位置与方向",
+      "options": [
+        "东方",
+        "南方",
+        "西方",
+        "北方"
+      ],
+      "question": "傍晚，我们面对太阳时，背后大致是什么方向？",
+      "score": 5,
+      "type": "choice",
+      "id": 17
+    },
+    {
+      "answer": "6",
+      "difficulty": 1,
+      "explanation": "日出时间会随季节和地点变化，早晨6点左右只是便于记忆的粗略说法，并非每天都在6点整日出。",
+      "knowledge_point": "太阳的位置与方向",
+      "options": [],
+      "question": "我们通常用早晨（___）点左右，粗略描述太阳从东方升起的时间。（填整数）",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 20
+    },
+    {
+      "answer": "西方",
+      "difficulty": 1,
+      "explanation": "太阳通常从东方升起，在傍晚落向西方附近。",
+      "knowledge_point": "太阳的位置与方向",
+      "options": [],
+      "question": "傍晚，太阳通常在（___）方附近。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 31
+    },
+    {
+      "answer": "北",
+      "difficulty": 2,
+      "explanation": "早晨面向太阳时，面前是东方，后面是西方；左边是北方，右边是南方。",
+      "knowledge_point": "太阳的位置与方向",
+      "options": [],
+      "question": "早晨面向太阳，左手边大致是（___）方。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 32
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "左右方向搞错：面向太阳时，左边和右边要按自己的朝向判断。",
+      "把中午的太阳说成总在头顶；在我国大多数地区，中午太阳通常在南方附近，具体位置会随季节和地点变化。",
+      "认为太阳每天都在早晨6点整升起；日出时间会随季节和地点变化，6点左右只是粗略说法。"
+    ],
+    "core_concept": "太阳在一天中的位置会有规律地变化：早晨在东方附近，随后逐渐升高；在我国大多数地区，中午在南方附近；傍晚在西方附近。观察太阳的位置，可以帮助我们辨认方向，但这只能作粗略判断。",
+    "key_formula": "早晨太阳在东方附近；中午太阳在南方附近（我国大多数地区）；傍晚太阳在西方附近。",
+    "point": "太阳的位置与方向",
+    "tips": "早晨面向太阳，前面是东，后面是西，左面是北，右面是南。记住这是在早晨面向东方时的判断方法；不同季节和地点的太阳位置会有变化，不能把日出时间或太阳位置当成完全固定不变。"
+  }
+}

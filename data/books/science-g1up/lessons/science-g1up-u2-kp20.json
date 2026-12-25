@@ -1,0 +1,106 @@
+{
+  "id": "science-g1up-u2-kp20",
+  "title": "植物的器官",
+  "bookId": "science-g1up",
+  "unitNumber": 2,
+  "unitTitle": "校园里的植物",
+  "kpIndex": 19,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "果实",
+      "difficulty": 3,
+      "explanation": "苹果是植物开花后，花的部分发育形成的果实，里面通常有种子。",
+      "knowledge_point": "植物的器官",
+      "options": [
+        "根",
+        "茎",
+        "叶",
+        "果实"
+      ],
+      "question": "我们吃的苹果是植物的？",
+      "score": 5,
+      "type": "choice",
+      "id": 17
+    },
+    {
+      "answer": "叶",
+      "difficulty": 1,
+      "explanation": "叶是植物制造养分的重要器官，光合作用主要在叶中进行。",
+      "knowledge_point": "植物的器官",
+      "options": [],
+      "question": "植物进行光合作用、制造养分的主要器官是（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 21
+    },
+    {
+      "answer": "根",
+      "difficulty": 1,
+      "explanation": "根通常长在土里，能吸收水分和养料，并帮助植物固定在土壤中。",
+      "knowledge_point": "植物的器官",
+      "options": [
+        "根",
+        "茎",
+        "叶",
+        "花"
+      ],
+      "question": "植物通常靠哪个器官从土壤中吸收水分？",
+      "score": 5,
+      "type": "choice",
+      "id": 121
+    },
+    {
+      "answer": "茎",
+      "difficulty": 2,
+      "explanation": "茎能支撑植物，也能帮助水分和养料在植物体内运输。",
+      "knowledge_point": "植物的器官",
+      "options": [],
+      "question": "植物的（___）能支撑枝叶，并帮助运输水分和养料。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 122
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "花是植物的器官之一，一些植物的花经过发育会形成果实和种子。",
+      "knowledge_point": "植物的器官",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "花是植物的器官之一。",
+      "score": 5,
+      "type": "true_false",
+      "id": 123
+    },
+    {
+      "answer": "种子",
+      "difficulty": 2,
+      "explanation": "种子在适宜条件下可以萌发，长成新的植物。",
+      "knowledge_point": "植物的器官",
+      "options": [
+        "叶",
+        "种子",
+        "花",
+        "茎"
+      ],
+      "question": "植物的哪一部分在适宜条件下可以萌发成新植物？",
+      "score": 5,
+      "type": "choice",
+      "id": 124
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把植物的器官和植物的生长条件混淆。",
+      "认为植物的所有部分都能开花或结果。",
+      "把根的吸收作用说成制造养分。"
+    ],
+    "core_concept": "植物由不同器官组成，常见的器官有根、茎、叶、花、果实和种子。它们各有作用，彼此配合，帮助植物生长和繁殖。",
+    "key_formula": "根吸收水分和养料；茎支撑植物并运输水分和养料；叶制造养分；花能发育成果实和种子；果实保护种子；种子能萌发成新植物。",
+    "point": "植物的器官",
+    "tips": "观察植物时，可以从根、茎、叶、花、果实和种子几个部分辨认。不同植物的器官形状各不相同；有些植物在某个生长阶段还没有开花或结果。"
+  }
+}

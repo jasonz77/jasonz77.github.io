@@ -1,0 +1,105 @@
+{
+  "id": "english-g4up-54-luke-u6-kp3",
+  "title": "She works in a hospital.",
+  "bookId": "english-g4up-54-luke",
+  "unitNumber": 6,
+  "unitTitle": "Unit 6 Family",
+  "kpIndex": 2,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "She’s a nurse.",
+      "difficulty": 1,
+      "explanation": "She’s a nurse. 表示她是一名护士。第二项漏 a，第三项代词表示男性，第四项职业是厨师。",
+      "knowledge_point": "She works in a hospital.",
+      "options": [
+        "She’s nurse.",
+        "She’s a nurse.",
+        "He’s a nurse.",
+        "She’s a cook."
+      ],
+      "question": "选择正确的句子，表示“她是一名护士”。",
+      "type": "choice",
+      "id": 60013,
+      "score": 10
+    },
+    {
+      "answer": "He works in a park.",
+      "difficulty": 2,
+      "explanation": "男性人物用 he，在公园工作用 works in a park。第二项人称不符，第三项缺少动词词尾，第四项多用了 is。",
+      "knowledge_point": "She works in a hospital.",
+      "options": [
+        "He works in a park.",
+        "She works in a park.",
+        "He work in a park.",
+        "He is works in a park."
+      ],
+      "question": "一位爷爷是一名园丁，已知他在公园工作。选择语法正确且符合这一地点信息的句子。",
+      "type": "choice",
+      "id": 60014,
+      "score": 10
+    },
+    {
+      "answer": "a doctor",
+      "difficulty": 1,
+      "explanation": "doctor 的开头是辅音音素，用 a；an doctor 冠词不当，a doctors 单复数不匹配，doctor a 词序错误。",
+      "knowledge_point": "She works in a hospital.",
+      "options": [
+        "an doctor",
+        "a doctors",
+        "doctor a",
+        "a doctor"
+      ],
+      "question": "选择表示“一名医生”的正确短语。",
+      "type": "choice",
+      "id": 60015,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "nurse 表示护士，works in a hospital 表示在医院工作。",
+      "knowledge_point": "She works in a hospital.",
+      "options": [],
+      "question": "已知介绍为“She’s a nurse. She works in a hospital.”。判断：这位女性是一名护士，在医院工作。",
+      "type": "true_false",
+      "id": 60016,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "cook 表示厨师，policeman 才表示警察。",
+      "knowledge_point": "She works in a hospital.",
+      "options": [],
+      "question": "判断：“He’s a cook.”的意思是“他是一名警察”。",
+      "type": "true_false",
+      "id": 60017,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "单数职业 farmer 前需要冠词，正确表达为 He’s a farmer.",
+      "knowledge_point": "She works in a hospital.",
+      "options": [],
+      "question": "判断：“He’s farmer.”是表达“他是一名农民”的规范句子。",
+      "type": "true_false",
+      "id": 60018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "询问职业用 What does she do?，不说 What is she do?",
+      "he 或 she 作主语时，本课地点句用 works，不用 work，也不在 works 前加 is。",
+      "单数职业表达要保留冠词，如 a nurse、a policeman、a cook、a gardener。",
+      "不能仅凭职业推断某个人实际在哪里工作；阅读题应依据已给的地点信息作答。",
+      "抄写 a teacher、a farmer、a nurse、a doctor 时注意词间空格和字母书写。"
+    ],
+    "core_concept": "认识 nurse（护士）、policeman（警察）、cook（厨师）、gardener（园丁），以及 hospital（医院）、park（公园）。能用 What does she/he do? 询问职业，用 She’s/He’s a/an ... 回答，并用 She/He works in ... 介绍已知工作地点。课文明确介绍一位护士在医院工作、一位园丁在公园工作，但这不是对所有职业工作地点的绝对规定。会规范抄写 a teacher、a farmer、a nurse、a doctor。",
+    "key_formula": "What does she/he do? — She’s/He’s a/an ...；She works in a hospital.；He works in a park.",
+    "point": "She works in a hospital.",
+    "tips": "把职业句和地点句分开理解：She’s a nurse. 说职业；She works in a hospital. 说地点。介绍男性人物时换用 he。遇到没有提供的工作地点，不自行添加。"
+  }
+}

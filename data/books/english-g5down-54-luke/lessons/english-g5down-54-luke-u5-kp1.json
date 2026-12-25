@@ -1,0 +1,115 @@
+{
+  "id": "english-g5down-54-luke-u5-kp1",
+  "title": "There is a river near the village.",
+  "bookId": "english-g5down-54-luke",
+  "unitNumber": 5,
+  "unitTitle": "Unit 5 Country Life",
+  "kpIndex": 0,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "There is a house near the river.",
+      "difficulty": 1,
+      "explanation": "a house是单数，应用There is；其余选项的is/are与名词单复数不匹配。",
+      "knowledge_point": "There is a river near the village.",
+      "options": [
+        "There is a house near the river.",
+        "There are a house near the river.",
+        "There is houses near the river.",
+        "There are a houses near the river."
+      ],
+      "question": "选择正确的句子，表达“河附近有一座房子”。",
+      "type": "choice",
+      "id": 50001,
+      "score": 10
+    },
+    {
+      "answer": "are",
+      "difficulty": 1,
+      "explanation": "many ducks是复数，存在句应使用are；is、am、be均不能直接用于此处。",
+      "knowledge_point": "There is a river near the village.",
+      "options": [
+        "is",
+        "are",
+        "be",
+        "am"
+      ],
+      "question": "选择正确的词补全句子：There ____ many ducks in the river.",
+      "type": "choice",
+      "id": 50002,
+      "score": 10
+    },
+    {
+      "answer": "Are there any birds in the trees?",
+      "difficulty": 2,
+      "explanation": "birds是复数，存在问句以Are there开头；另外三项的助动词或语序不正确。",
+      "knowledge_point": "There is a river near the village.",
+      "options": [
+        "Are there any birds in the trees?",
+        "Is there any birds in the trees?",
+        "Do there any birds in the trees?",
+        "Are any birds there in the trees there?"
+      ],
+      "question": "选择正确的存在问句，询问“树上有鸟吗？”",
+      "type": "choice",
+      "id": 50003,
+      "score": 10
+    },
+    {
+      "answer": "No, there isn’t.",
+      "difficulty": 2,
+      "explanation": "问句是Is there，且已知没有河，所以用No, there isn’t；其余选项或肯否定不符，或is/are不匹配。",
+      "knowledge_point": "There is a river near the village.",
+      "options": [
+        "No, there isn’t.",
+        "Yes, there is.",
+        "No, there aren’t.",
+        "Yes, there are."
+      ],
+      "question": "某个村庄附近没有河。别人问“Is there a river near the village?”，应怎样回答？",
+      "type": "choice",
+      "id": 50004,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "three houses是复数，应说There are three houses in the village.",
+      "knowledge_point": "There is a river near the village.",
+      "options": [],
+      "question": "判断正误：句子“There is three houses in the village.”的is使用正确。",
+      "type": "true_false",
+      "id": 50005,
+      "score": 10
+    },
+    {
+      "answer": "They are singing happily.",
+      "difficulty": 2,
+      "explanation": "They后用are，正在唱歌用singing，happily表示愉快地；其余选项分别缺少或误用了必要的动词形式。",
+      "knowledge_point": "There is a river near the village.",
+      "options": [
+        "They are singing happily.",
+        "They is singing happily.",
+        "They are sing happily.",
+        "They singing happily."
+      ],
+      "question": "几只鸟此刻正在愉快地唱歌。选择正确描述这一情景的句子。",
+      "type": "choice",
+      "id": 50006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "用There is搭配复数名词，或用There are搭配a加单数名词。",
+      "在Is there...?和Are there...?的简短回答中混用is与are。",
+      "把any误认为所有疑问句中唯一可以使用的限定词；本课重点练习Are there any...?这一常用问法。",
+      "描述鸟在树上时误用on the trees，本课用in the trees。",
+      "描述正在发生的动作时省略are，或把They are singing写成They are sing。"
+    ],
+    "core_concept": "结合参观村庄的情境，用There is/There are说明某处有什么：单数可数名词通常搭配There is和a/an，复数名词搭配There are。用Is there...?询问单数事物是否存在，用Are there any...?询问复数事物是否存在，简短回答中的is或are要与问句一致。near表示在附近，in表示在里面；鸟停留在树上可说in the trees。询问它们正在做什么用What are they doing?，可用They are singing happily.或They are catching fish.描述当前活动。",
+    "key_formula": "There is + a/an + 单数可数名词 + 地点；There are + 复数名词 + 地点；Is there...? / Are there any...?",
+    "point": "There is a river near the village.",
+    "tips": "先找所描述的事物，判断单复数，再选is或are。回答存在问句时保留there，不要随意换成they。介绍村庄可按房屋、树木、花、河流等顺序组织；描述当前动作时记住be动词和动词-ing形式都不能漏。"
+  }
+}

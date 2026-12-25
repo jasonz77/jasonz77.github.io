@@ -1,0 +1,108 @@
+{
+  "id": "english-g4up-u3-kp10",
+  "title": "人物特征描述词",
+  "bookId": "english-g4up",
+  "unitNumber": 3,
+  "unitTitle": "My friends",
+  "kpIndex": 9,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "tall",
+      "difficulty": 1,
+      "explanation": "描述人物身高用tall，句意是“张鹏又高又强壮”。",
+      "knowledge_point": "人物特征描述词",
+      "options": [
+        "tall",
+        "long",
+        "blue",
+        "green"
+      ],
+      "question": "Zhang Peng is ______ and strong.",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "kind",
+      "difficulty": 1,
+      "explanation": "kind表示“友善的”，可用来描述人物性格。",
+      "knowledge_point": "人物特征描述词",
+      "options": [
+        "kind",
+        "long",
+        "blue",
+        "short"
+      ],
+      "question": "Amy always helps her classmates. She is ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 72
+    },
+    {
+      "answer": "short",
+      "difficulty": 1,
+      "explanation": "short表示“矮的”，和tall一样可以描述人物身高。",
+      "knowledge_point": "人物特征描述词",
+      "options": [
+        "short",
+        "green",
+        "funny",
+        "long"
+      ],
+      "question": "Mike is not tall. He is ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 73
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "Strong表示“强壮的”，可以用来描述一个人身体强壮。",
+      "knowledge_point": "人物特征描述词",
+      "options": [],
+      "question": "判断正误：如果一个人身体很强壮，可以用strong来描述。",
+      "score": 5,
+      "type": "true_false",
+      "id": 74
+    },
+    {
+      "answer": "funny",
+      "difficulty": 2,
+      "explanation": "funny表示“有趣的、好笑的”，常用来描述让人发笑的人。",
+      "knowledge_point": "人物特征描述词",
+      "options": [
+        "funny",
+        "tall",
+        "thin",
+        "quiet"
+      ],
+      "question": "填入合适的词：Tom tells jokes and makes us laugh. He is ______.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 75
+    },
+    {
+      "answer": "are",
+      "difficulty": 2,
+      "explanation": "主语They是复数，be动词用are；tall和strong都是描述人物的形容词。",
+      "knowledge_point": "人物特征描述词",
+      "options": [],
+      "question": "填空：They ______ tall and strong.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 76
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "用long描述人的身高；描述人的身高通常用tall或short。",
+      "混淆描述人物外貌和性格的词，如strong（强壮的）与kind（友善的）。",
+      "be动词后漏掉形容词，或把形容词误当动词使用。"
+    ],
+    "core_concept": "人物特征描述词可以描述外貌、身高、体形和性格。常见词有tall（高的）、short（矮的）、strong（强壮的）、thin（瘦的）、kind（友善的）、funny（有趣的）、quiet（安静的）。描述某人时常用“主语 + be动词 + 形容词”，也可用“主语 + be动词 + 形容词 + and + 形容词”连接两个特点。",
+    "key_formula": "主语 + am/is/are + 描述人物特征的形容词；两个特点可用“形容词 + and + 形容词”连接。",
+    "point": "人物特征描述词",
+    "tips": "先判断要描述的是外貌还是性格，再选合适的形容词；描述人物身高用tall或short，long通常描述头发、物体等长度。注意根据主语选择am、is或are。"
+  }
+}

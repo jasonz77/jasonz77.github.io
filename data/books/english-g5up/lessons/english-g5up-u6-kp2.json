@@ -1,0 +1,127 @@
+{
+  "id": "english-g5up-u6-kp2",
+  "title": "There be 句型的一般疑问句",
+  "bookId": "english-g5up",
+  "unitNumber": 6,
+  "unitTitle": "In a nature park",
+  "kpIndex": 1,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 3,
+      "explanation": "Are there 开头的问句询问复数名词，否定回答为 No, there aren't.",
+      "knowledge_point": "There be 句型的一般疑问句",
+      "options": [],
+      "question": "Are there any rivers? 的否定回答可以是 No, there aren't.",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "Yes, there is.",
+      "difficulty": 2,
+      "explanation": "问句以 Is there 开头，主语是单数 a river，因此肯定回答用 Yes, there is.",
+      "knowledge_point": "There be 句型的一般疑问句",
+      "options": [
+        "Yes, there is.",
+        "Yes, there are.",
+        "No, there is.",
+        "No, it isn't."
+      ],
+      "question": "—Is there a river in the park? —_____",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "there aren't",
+      "difficulty": 2,
+      "explanation": "问句中的 people 表示复数，否定回答用 No, there aren't.",
+      "knowledge_point": "There be 句型的一般疑问句",
+      "options": [
+        "there is",
+        "there aren't",
+        "there are",
+        "it isn't"
+      ],
+      "question": "—Are there any people here? —No, _____.",
+      "score": 5,
+      "type": "choice",
+      "id": 11
+    },
+    {
+      "answer": "Is",
+      "difficulty": 2,
+      "explanation": "a/an apple 是单数名词短语，因此一般疑问句用 Is there。",
+      "knowledge_point": "There be 句型的一般疑问句",
+      "options": [
+        "Am",
+        "Are",
+        "Is",
+        "Be"
+      ],
+      "question": "_____ there an apple on the table?",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "is",
+      "difficulty": 2,
+      "explanation": "a lake 是单数名词短语，一般疑问句用 Is there。",
+      "knowledge_point": "There be 句型的一般疑问句",
+      "options": [],
+      "question": "___ there a lake in the forest?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 18
+    },
+    {
+      "answer": "Is there a lake?",
+      "difficulty": 3,
+      "explanation": "把 Is 放在 there 前面，再接单数名词短语 a lake 和问号。",
+      "knowledge_point": "There be 句型的一般疑问句",
+      "options": [
+        "there",
+        "Is",
+        "lake",
+        "a",
+        "?"
+      ],
+      "question": "将下列单词连成句子（注意大小写和标点）：",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "Are there any ducks?",
+      "difficulty": 3,
+      "explanation": "ducks 是复数名词，疑问句用 Are there；疑问句中可在复数名词前用 any。",
+      "knowledge_point": "There be 句型的一般疑问句",
+      "options": [
+        "any",
+        "ducks",
+        "Are",
+        "there",
+        "?"
+      ],
+      "question": "将下列单词连成句子（注意大小写和标点）：",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "单数或不可数名词用 Is there；复数名词用 Are there。",
+      "回答时要用 there is 或 there are，不能用 it is 来代替。",
+      "否定回答中，is not 常缩写为 isn't，are not 常缩写为 aren't。",
+      "一般疑问句中 be 动词放在 there 前面；肯定句中的 some 在疑问句中通常改为 any。"
+    ],
+    "core_concept": "There be 句型的一般疑问句用来询问某处是否有某人或某物。把肯定句中的 be 动词移到 there 前面：单数或不可数名词用 Is there，复数名词用 Are there。回答时，Yes 后接肯定形式，No 后接否定形式。",
+    "key_formula": "Is there + a/an + 单数名词 + 地点？— Yes, there is. / No, there isn't.；Are there + any + 复数名词 + 地点？— Yes, there are. / No, there aren't.",
+    "point": "There be 句型的一般疑问句",
+    "tips": "先看句子中 be 动词后面的名词：一个可数名词或不可数名词，用 Is there；复数名词，用 Are there。回答时保持问句中的单复数一致。例：Is there a lake in the forest? — Yes, there is. Are there any ducks on the lake? — No, there aren't."
+  }
+}

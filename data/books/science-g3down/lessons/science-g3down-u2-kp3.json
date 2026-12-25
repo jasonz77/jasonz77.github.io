@@ -1,0 +1,98 @@
+{
+  "id": "science-g3down-u2-kp3",
+  "title": "昆虫的身体结构特征",
+  "bookId": "science-g3down",
+  "unitNumber": 2,
+  "unitTitle": "动物的一生",
+  "kpIndex": 2,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "蚕蛾有翅膀，但通常飞行能力较弱，不能像许多其他昆虫那样在空中灵活飞行。",
+      "knowledge_point": "昆虫的身体结构特征",
+      "options": [],
+      "question": "蚕蛾虽然有翅膀，但是不能在空中飞行。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "头、胸、腹",
+      "difficulty": 2,
+      "explanation": "昆虫的身体通常分为头、胸、腹三部分。",
+      "knowledge_point": "昆虫的身体结构特征",
+      "options": [
+        "头、胸、腹",
+        "头、颈、腹",
+        "头、胸、尾",
+        "胸、腹、尾"
+      ],
+      "question": "蚕蛾身体分为哪三个部分？",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "蜜蜂",
+      "difficulty": 2,
+      "explanation": "蜜蜂的身体分为头、胸、腹，胸部有三对足，属于昆虫。蜘蛛有四对足，蜈蚣有许多对足，螃蟹也不属于昆虫。",
+      "knowledge_point": "昆虫的身体结构特征",
+      "options": [
+        "蜘蛛",
+        "蜈蚣",
+        "蜜蜂",
+        "螃蟹"
+      ],
+      "question": "下列动物中，属于昆虫的是（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 11
+    },
+    {
+      "answer": "3",
+      "difficulty": 2,
+      "explanation": "蚕蛾是昆虫，成虫有三对足，也就是六只足。",
+      "knowledge_point": "昆虫的身体结构特征",
+      "options": [],
+      "question": "成虫期的蚕（蚕蛾）有（___）对足。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 19
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "昆虫的胸部有三对足，也就是六只足。",
+      "knowledge_point": "昆虫的身体结构特征",
+      "options": [],
+      "question": "昆虫的胸部通常有三对足。",
+      "score": 2,
+      "type": "true_false",
+      "id": 32
+    },
+    {
+      "answer": "头、胸、腹",
+      "difficulty": 2,
+      "explanation": "昆虫身体通常分为头、胸、腹三部分；翅膀有无不能单独作为判断昆虫的依据。",
+      "knowledge_point": "昆虫的身体结构特征",
+      "options": [],
+      "question": "昆虫的身体通常分为头、（___）、腹三部分。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 33
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把蜘蛛、蜈蚣等有许多足的小动物误认为昆虫。",
+      "只凭有没有翅膀判断是不是昆虫。",
+      "把蚕幼虫的足数和成虫的足数混淆。"
+    ],
+    "core_concept": "昆虫的身体通常分为头、胸、腹三部分，胸部有三对足。许多昆虫还有一对或两对翅膀，但有无翅膀不是判断昆虫的唯一依据。",
+    "key_formula": "判断昆虫：身体分为头、胸、腹三部分；胸部有三对足。",
+    "point": "昆虫的身体结构特征",
+    "tips": "数足时注意数“对”：一对是两只，三对是六只。对照身体结构判断，不要只看动物会不会飞或有没有翅膀。"
+  }
+}

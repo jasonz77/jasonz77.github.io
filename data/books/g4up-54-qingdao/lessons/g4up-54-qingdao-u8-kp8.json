@@ -1,0 +1,94 @@
+{
+  "id": "g4up-54-qingdao-u8-kp8",
+  "title": "小数乘法运算律与简算",
+  "bookId": "g4up-54-qingdao",
+  "unitNumber": 8,
+  "unitTitle": "八 今天我当家——小数乘法",
+  "kpIndex": 7,
+  "kpTotal": 10,
+  "questions": [
+    {
+      "answer": "23",
+      "difficulty": 1,
+      "explanation": "交换并结合因数，原式=（2.5×0.4）×23=1×23=23。",
+      "knowledge_point": "小数乘法运算律与简算",
+      "options": [],
+      "question": "用简便方法计算2.5×23×0.4，填写准确结果。",
+      "type": "calculation",
+      "id": 80043,
+      "score": 10
+    },
+    {
+      "answer": "63",
+      "difficulty": 1,
+      "explanation": "提取共同因数6.3，原式=6.3×（4.8+5.2）=6.3×10=63。",
+      "knowledge_point": "小数乘法运算律与简算",
+      "options": [],
+      "question": "用简便方法计算6.3×4.8+6.3×5.2，填写准确结果。",
+      "type": "calculation",
+      "id": 80044,
+      "score": 10
+    },
+    {
+      "answer": "9.6",
+      "difficulty": 1,
+      "explanation": "先算括号内的减法7.6−3.6=4，再算4×2.4=9.6。",
+      "knowledge_point": "小数乘法运算律与简算",
+      "options": [],
+      "question": "计算（7.6−3.6）×2.4，填写准确结果。",
+      "type": "calculation",
+      "id": 80045,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "这个等式交换了两个因数的位置，符合乘法交换律；两边的积都是2.88。",
+      "knowledge_point": "小数乘法运算律与简算",
+      "options": [],
+      "question": "判断：0.9×3.2=3.2×0.9。",
+      "type": "true_false",
+      "id": 80046,
+      "score": 10
+    },
+    {
+      "answer": "26.65",
+      "difficulty": 2,
+      "explanation": "运用分配律，原式=2.6×10+2.6×0.25=26+0.65=26.65。",
+      "knowledge_point": "小数乘法运算律与简算",
+      "options": [],
+      "question": "用简便方法计算2.6×10.25，填写准确结果。",
+      "type": "calculation",
+      "id": 80047,
+      "score": 10
+    },
+    {
+      "answer": "乘法分配律",
+      "difficulty": 1,
+      "explanation": "把一个数与两个数的和相乘，改成分别相乘再相加，依据是乘法分配律。交换律只交换因数位置，结合律只改变因数结合方式；这里没有使用加法结合律。",
+      "knowledge_point": "小数乘法运算律与简算",
+      "options": [
+        "乘法交换律",
+        "乘法结合律",
+        "乘法分配律",
+        "加法结合律"
+      ],
+      "question": "把1.6×（30+7）改写为1.6×30+1.6×7，直接依据的是哪一条运算律？",
+      "type": "choice",
+      "id": 80048,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把乘法交换律误用于交换加减与乘法的运算顺序。",
+      "使用结合律时改变或遗漏因数。",
+      "分配律展开时漏乘一项，或提取共同因数时遗漏加数。",
+      "把a×b+a误写成a×b，忘记第二个a相当于a×1。"
+    ],
+    "core_concept": "整数乘法的交换律、结合律和分配律对小数乘法同样适用。可以交换、结合因数凑整，也可以将一个因数拆成和或差，或提取共同因数进行简算。小数乘加、乘减及含括号的算式仍遵循先括号、再乘法、后加减的运算顺序。",
+    "key_formula": "a×b=b×a；（a×b）×c=a×（b×c）；a×（b+c）=a×b+a×c；a×（b−c）=a×b−a×c",
+    "point": "小数乘法运算律与简算",
+    "tips": "先观察有无能凑成整数的因数或共同因数，再决定是否简算。例如0.4×2.5容易凑成1。每次变形都要保持算式的值和应用题的数量关系不变，并能说出依据的运算律。"
+  }
+}

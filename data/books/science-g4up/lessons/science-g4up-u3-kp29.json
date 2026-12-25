@@ -1,0 +1,96 @@
+{
+  "id": "science-g4up-u3-kp29",
+  "title": "阻力概念",
+  "bookId": "science-g4up",
+  "unitNumber": 3,
+  "unitTitle": "运动和力",
+  "kpIndex": 28,
+  "kpTotal": 29,
+  "questions": [
+    {
+      "answer": "摩擦力",
+      "difficulty": 3,
+      "explanation": "物体在另一个物体表面运动时，接触面会产生阻碍运动的摩擦力。",
+      "knowledge_point": "阻力概念",
+      "options": [],
+      "question": "一个物体在另一个物体表面运动时，接触面会产生（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    },
+    {
+      "answer": "阻力",
+      "difficulty": 1,
+      "explanation": "阻力是阻碍物体运动的力，可能使物体运动变慢或改变运动状态。",
+      "knowledge_point": "阻力概念",
+      "options": [],
+      "question": "阻碍物体运动的力叫作（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 170
+    },
+    {
+      "answer": "空气阻力",
+      "difficulty": 2,
+      "explanation": "物体在空气中运动时，空气会对它产生阻碍作用，这种阻力叫空气阻力。",
+      "knowledge_point": "阻力概念",
+      "options": [],
+      "question": "骑自行车时，空气会阻碍车和骑车人前进，这种阻力叫（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 171
+    },
+    {
+      "answer": "水的阻力",
+      "difficulty": 2,
+      "explanation": "游泳的人在水中前进时，水会阻碍他的运动，这种力叫水的阻力。",
+      "knowledge_point": "阻力概念",
+      "options": [],
+      "question": "游泳时，水会阻碍人向前运动，这种阻力叫（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 172
+    },
+    {
+      "answer": "摩擦力",
+      "difficulty": 2,
+      "explanation": "摩擦力是接触面之间常见的一种阻力。空气阻力和水的阻力也会阻碍物体运动。",
+      "knowledge_point": "阻力概念",
+      "options": [
+        "摩擦力",
+        "重力",
+        "磁力",
+        "浮力"
+      ],
+      "question": "推着玩具车在地面上前进时，轮子与地面之间常见的阻力是什么？",
+      "score": 5,
+      "type": "choice",
+      "id": 173
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "物体在空气中运动时会受到空气阻力，因此阻力不只出现在两个固体表面之间。",
+      "knowledge_point": "阻力概念",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "只有物体在接触面上运动时才会受到阻力。",
+      "score": 5,
+      "type": "true_false",
+      "id": 174
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把阻力和摩擦力完全等同：摩擦力是常见的一种阻力，但空气阻力、水的阻力等也会阻碍物体运动。",
+      "认为阻力只会让物体停止：阻力会使物体运动变慢，也可能改变运动状态。",
+      "忽略物体与周围环境的相互作用：物体在空气或水中运动时，也会受到阻力。"
+    ],
+    "core_concept": "阻力是阻碍物体运动的力。物体在接触面上运动时，常会受到摩擦力；物体在空气或水中运动时，也会受到空气阻力或水的阻力。",
+    "key_formula": "本课为定性认识，不涉及计算公式。",
+    "point": "阻力概念",
+    "tips": "观察物体运动时，想一想它与什么接触或穿过什么介质，再判断可能受到哪种阻力。"
+  }
+}

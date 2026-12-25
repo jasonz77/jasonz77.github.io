@@ -1,0 +1,96 @@
+{
+  "id": "science-g5down-u4-kp14",
+  "title": "热传递",
+  "bookId": "science-g5down",
+  "unitNumber": 4,
+  "unitTitle": "热",
+  "kpIndex": 13,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "从热水传向冰块",
+      "difficulty": 1,
+      "explanation": "热水温度比冰块高，热量会从温度较高的热水传向温度较低的冰块。",
+      "knowledge_point": "热传递",
+      "options": [
+        "从冰块传向热水",
+        "从热水传向冰块",
+        "不发生热量传递",
+        "无法判断"
+      ],
+      "question": "把冰块放入热水中，热量的流动方向是（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 11
+    },
+    {
+      "answer": "热量从温度较高的物体传向温度较低的物体。",
+      "difficulty": 1,
+      "explanation": "热传递的方向由温度高低决定，热量由高温处传向低温处。",
+      "knowledge_point": "热传递",
+      "options": [],
+      "question": "热传递时，热量通常从______的物体传向______的物体。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 86
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "热量会从较热的汤传到较冷的金属勺，勺子温度因此升高。",
+      "knowledge_point": "热传递",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "把金属勺放进热汤里，过一会儿勺柄会变热，这是热传递现象。",
+      "score": 5,
+      "type": "true_false",
+      "id": 87
+    },
+    {
+      "answer": "传导",
+      "difficulty": 2,
+      "explanation": "热量通过相互接触的固体从热的一端传向较冷的一端，这种方式叫传导。",
+      "knowledge_point": "热传递",
+      "options": [],
+      "question": "铁锅的锅底受热后，热量传到锅柄，使锅柄变热，这种热传递方式主要是______。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 88
+    },
+    {
+      "answer": "热水向冷水传递热量，直到两者温度趋于相同。",
+      "difficulty": 2,
+      "explanation": "刚混合时热水温度较高、冷水温度较低，热量由热水传向冷水；传递一段时间后，两者温度趋于相同。",
+      "knowledge_point": "热传递",
+      "options": [],
+      "question": "将一杯热水倒入一杯冷水中，热量会怎样传递？最后两杯水的温度会有什么变化？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 89
+    },
+    {
+      "answer": "阳光通过辐射把热量传到地球。",
+      "difficulty": 2,
+      "explanation": "太阳和地球之间有很大一段空间，太阳的热量可以通过辐射传递，不需要物体直接接触。",
+      "knowledge_point": "热传递",
+      "options": [],
+      "question": "太阳和地球之间没有直接接触，地球仍能获得太阳的热量。这主要是通过什么方式传热？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 90
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "误以为热量会从低温物体传向高温物体。",
+      "把热量和温度混为一谈；热量是传递的能量，温度表示物体的冷热程度。",
+      "认为热传递只会发生在相互接触的物体之间。"
+    ],
+    "core_concept": "热传递是热量从温度较高的物体或部分传向温度较低的物体或部分的过程，直到温度趋于相同。热传递有传导、对流和辐射等方式。",
+    "key_formula": "热量传递方向：高温处 → 低温处；温差越大，热传递通常越明显。",
+    "point": "热传递",
+    "tips": "观察热传递时，先比较物体或各部分的温度，再判断热量从哪里传向哪里。固体中常见传导；液体和气体中常见对流；太阳的热量可以通过辐射传到地球。"
+  }
+}

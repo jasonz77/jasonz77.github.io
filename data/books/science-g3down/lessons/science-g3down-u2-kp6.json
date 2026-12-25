@@ -1,0 +1,131 @@
+{
+  "id": "science-g3down-u2-kp6",
+  "title": "蚕的生长发育阶段",
+  "bookId": "science-g3down",
+  "unitNumber": 2,
+  "unitTitle": "动物的一生",
+  "kpIndex": 5,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "蚕的一生从卵开始，卵孵化后才成为幼虫，也就是蚕宝宝。",
+      "knowledge_point": "蚕的生长发育阶段",
+      "options": [],
+      "question": "蚕的一生是从蚕宝宝（幼虫）开始的。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "五龄幼虫",
+      "difficulty": 2,
+      "explanation": "蚕在幼虫期不断生长，五龄幼虫阶段身体较长；成熟后会停止取食并准备吐丝结茧。",
+      "knowledge_point": "蚕的生长发育阶段",
+      "options": [
+        "蚕卵",
+        "五龄幼虫",
+        "蚕蛹",
+        "蚕蛾"
+      ],
+      "question": "蚕的一生中，身体最长的阶段是（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "保护蛹",
+      "difficulty": 1,
+      "explanation": "蚕吐出的丝形成茧，茧能包裹并保护里面的蛹。",
+      "knowledge_point": "蚕的生长发育阶段",
+      "options": [
+        "保暖",
+        "装饰",
+        "保护蛹",
+        "把自己困住"
+      ],
+      "question": "蚕宝宝吐丝结茧的主要作用是（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "房间里喷洒灭蚊剂",
+      "difficulty": 2,
+      "explanation": "蚕对杀虫剂等有害物质敏感，在附近喷洒灭蚊剂可能使蚕中毒。养蚕时应保持环境清洁，提供新鲜桑叶。",
+      "knowledge_point": "蚕的生长发育阶段",
+      "options": [
+        "采摘新鲜桑叶",
+        "桑叶上的水擦干后再喂",
+        "房间里喷洒灭蚊剂",
+        "及时清理蚕沙"
+      ],
+      "question": "喂养蚕宝宝时，不正确的做法是（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "气门",
+      "difficulty": 2,
+      "explanation": "蚕身体两侧的小孔叫气门，是气体进出身体的通道，帮助蚕进行呼吸。",
+      "knowledge_point": "蚕的生长发育阶段",
+      "options": [
+        "眼睛",
+        "气门",
+        "足",
+        "花纹"
+      ],
+      "question": "蚕身体两侧的小黑点是它的（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 18
+    },
+    {
+      "answer": "6",
+      "difficulty": 2,
+      "explanation": "按常见的完整发育过程计，蚕幼虫期蜕皮4次，之后在茧内还会蜕皮变蛹、变为成虫，共6次。",
+      "knowledge_point": "蚕的生长发育阶段",
+      "options": [],
+      "question": "蚕的一生共要经历（___）次蜕皮。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 20
+    },
+    {
+      "answer": "变态发育",
+      "difficulty": 2,
+      "explanation": "蚕从幼虫到成虫，形态和生活方式发生明显变化，这种发育方式叫变态发育。",
+      "knowledge_point": "蚕的生长发育阶段",
+      "options": [],
+      "question": "像蚕这样，幼虫和成虫在形态构造和生活习性上差异很大的发育过程叫（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 21
+    },
+    {
+      "answer": "眠",
+      "difficulty": 2,
+      "explanation": "蚕在蜕皮前会暂时停止取食和活动，身体静止一段时间，这种现象叫“眠”。",
+      "knowledge_point": "蚕的生长发育阶段",
+      "options": [],
+      "question": "蚕宝宝生长过程中，不吃不动、像睡觉一样，这叫（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把蚕的幼虫阶段误认为生命的开始；蚕的一生从卵开始。",
+      "把蚕茧和蛹混为一谈；蚕茧是保护蛹的丝质外壳。",
+      "认为蚕在“眠”时已经死亡；“眠”是蚕蜕皮前的一段静止时期。",
+      "把蚕身体两侧的小黑点当作眼睛；它们是气门，蚕通过气门进行气体交换。"
+    ],
+    "core_concept": "蚕的一生经历卵、幼虫、蛹、成虫四个阶段。蚕卵孵化成幼虫，幼虫生长并经历蜕皮，成熟后吐丝结茧，在茧内化蛹，最后羽化成蚕蛾。蚕蛾交配、产卵，开始新的生命循环。",
+    "key_formula": "蚕的一生：卵 → 幼虫（蚕宝宝）→ 蛹 → 成虫（蚕蛾）→ 产卵",
+    "point": "蚕的生长发育阶段",
+    "tips": "观察蚕时，可以按时间记录它的外形、活动和食物变化。幼虫需要新鲜、干燥的桑叶和清洁的环境；不要在蚕附近使用杀虫剂。"
+  }
+}

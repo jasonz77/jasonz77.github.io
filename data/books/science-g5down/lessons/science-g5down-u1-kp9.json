@@ -1,0 +1,98 @@
+{
+  "id": "science-g5down-u1-kp9",
+  "title": "植物光合作用",
+  "bookId": "science-g5down",
+  "unitNumber": 1,
+  "unitTitle": "生物与环境",
+  "kpIndex": 8,
+  "kpTotal": 28,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "绿色植物在光照下进行光合作用，会制造有机物并释放氧气。",
+      "knowledge_point": "植物光合作用",
+      "options": [],
+      "question": "植物进行光合作用时会释放出氧气。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "二氧化碳",
+      "difficulty": 1,
+      "explanation": "植物进行光合作用时会吸收二氧化碳，并利用它制造有机物。",
+      "knowledge_point": "植物光合作用",
+      "options": [],
+      "question": "植物光合作用需要从空气中吸收________。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 71
+    },
+    {
+      "answer": "水",
+      "difficulty": 1,
+      "explanation": "水是植物进行光合作用所需的原料之一，植物通常通过根吸收水。",
+      "knowledge_point": "植物光合作用",
+      "options": [],
+      "question": "植物光合作用所需的水，通常由植物的________吸收。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 72
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "光合作用需要光照，植物利用光能制造有机物；没有光照时，光合作用通常不能正常进行。",
+      "knowledge_point": "植物光合作用",
+      "options": [
+        "A. 土壤的颜色",
+        "B. 光照",
+        "C. 风的大小",
+        "D. 花朵的数量"
+      ],
+      "question": "下列哪一项是植物进行光合作用的重要条件？",
+      "score": 2,
+      "type": "choice",
+      "id": 73
+    },
+    {
+      "answer": "植物通过光合作用制造有机物。",
+      "difficulty": 2,
+      "explanation": "光合作用使植物能够利用水、二氧化碳和光能制造有机物；植物生长所需的养分与这些有机物有关。",
+      "knowledge_point": "植物光合作用",
+      "options": [],
+      "question": "完成句子：植物利用光合作用制造________，为自身生长提供养分。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 74
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "光合作用的主要原料是水和二氧化碳，光照提供所需的能量，过程会产生有机物并释放氧气。",
+      "knowledge_point": "植物光合作用",
+      "options": [
+        "A. 氧气和有机物",
+        "B. 水和二氧化碳",
+        "C. 土壤和氧气",
+        "D. 阳光和有机物"
+      ],
+      "question": "下列哪一组是植物光合作用的主要原料？",
+      "score": 2,
+      "type": "choice",
+      "id": 75
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为植物只在白天进行呼吸作用；植物昼夜都进行呼吸作用。",
+      "认为光合作用只需要阳光；它还需要水和二氧化碳。",
+      "把光合作用产生的氧气说成二氧化碳。"
+    ],
+    "core_concept": "植物光合作用是绿色植物在光照下，利用叶绿体把水和二氧化碳转化为有机物，并释放氧气的过程。光合作用制造的有机物为植物生长提供养分，其中储存着能量。",
+    "key_formula": "二氧化碳 + 水 —（光照、叶绿体）→ 有机物 + 氧气",
+    "point": "植物光合作用",
+    "tips": "可以用“吸收二氧化碳和水，借助光制造有机物，释放氧气”来记忆光合作用。叶片是植物进行光合作用的重要部位；光照不足时，光合作用通常会减弱。"
+  }
+}

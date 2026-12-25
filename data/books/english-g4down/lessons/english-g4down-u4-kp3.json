@@ -1,0 +1,98 @@
+{
+  "id": "english-g4down-u4-kp3",
+  "title": "询问物品数量",
+  "bookId": "english-g4down",
+  "unitNumber": 4,
+  "unitTitle": "At the farm",
+  "kpIndex": 2,
+  "kpTotal": 19,
+  "questions": [
+    {
+      "answer": "How many books are there?",
+      "difficulty": 1,
+      "explanation": "询问可数物品“书”的数量，用How many；books用复数，句型为“How many + 复数名词 + are there?”",
+      "knowledge_point": "询问物品数量",
+      "options": [],
+      "question": "把句子补充完整：_____ _____ books are there?（有多少本书？）",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 32
+    },
+    {
+      "answer": "There are five apples.",
+      "difficulty": 1,
+      "explanation": "apples是可数名词复数，数量为五，回答用There are。",
+      "knowledge_point": "询问物品数量",
+      "options": [
+        "There is five apples.",
+        "There are five apples.",
+        "There are five apple.",
+        "How many five apples?"
+      ],
+      "question": "桌上有五个苹果。应选择哪一句？",
+      "score": 1,
+      "type": "choice",
+      "id": 33
+    },
+    {
+      "answer": "How many rulers are there?",
+      "difficulty": 2,
+      "explanation": "ruler是可数名词，询问数量用How many，且放在How many后面时要用复数rulers。",
+      "knowledge_point": "询问物品数量",
+      "options": [],
+      "question": "改正句子中的错误：How many ruler are there?",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 34
+    },
+    {
+      "answer": "There is one ball.",
+      "difficulty": 2,
+      "explanation": "ball的数量是一个，使用There is；one后接名词单数ball。",
+      "knowledge_point": "询问物品数量",
+      "options": [
+        "There are one ball.",
+        "There is one ball.",
+        "There is one balls.",
+        "There are a ball."
+      ],
+      "question": "房间里有一个球。应选择哪一句？",
+      "score": 1,
+      "type": "choice",
+      "id": 35
+    },
+    {
+      "answer": "How many toy cars are there?",
+      "difficulty": 2,
+      "explanation": "询问玩具汽车的数量，用How many；toy cars是复数，后面搭配are there。",
+      "knowledge_point": "询问物品数量",
+      "options": [],
+      "question": "根据回答写出问句：— __________? — There are six toy cars.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 36
+    },
+    {
+      "answer": "There are eight chairs.",
+      "difficulty": 2,
+      "explanation": "题目询问椅子的数量，回答八把椅子。chairs是复数，因此用There are。",
+      "knowledge_point": "询问物品数量",
+      "options": [],
+      "question": "阅读并回答：How many chairs are there?（图中有八把椅子。）",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 37
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "询问可数物品数量时误用How much，应使用How many。",
+      "How many后面忘记接可数名词复数，如apples、books。",
+      "回答时忘记使用There are表示多个，或There is表示一个。"
+    ],
+    "core_concept": "询问可数物品的数量时，使用“How many + 可数名词复数 + are there?”。回答时，数量为一个可用“There is one...”，数量为两个或更多可用“There are...”。也可以用“We have...”表达“我们有……”。",
+    "key_formula": "How many + 可数名词复数 + are there? — There is one... / There are + 数量 + 可数名词复数.",
+    "point": "询问物品数量",
+    "tips": "先判断物品能不能数：能数的物品用How many；再把名词变成复数。回答时注意数量与be动词搭配：一个用is，多个用are。例：How many pencils are there? There are three pencils."
+  }
+}

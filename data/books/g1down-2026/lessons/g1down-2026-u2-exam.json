@@ -1,0 +1,88 @@
+{
+  "id": "g1down-2026-u2-exam",
+  "title": "第 2 单元挑战",
+  "bookId": "g1down-2026",
+  "unitNumber": 2,
+  "unitTitle": "20以内的退位减法",
+  "kpIndex": 6,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "9",
+      "difficulty": 1,
+      "explanation": "18分成10和8。10－9＝1，1＋8＝9。",
+      "knowledge_point": "用数的组成和分解理解十几减几",
+      "options": [],
+      "question": "计算：18－9＝？",
+      "type": "calculation",
+      "id": 29001,
+      "score": 10
+    },
+    {
+      "answer": "先算10－7＝3，再算3＋5＝8",
+      "difficulty": 2,
+      "explanation": "破十法把15分成10和5，先从10中减7，再加没有动的5。",
+      "knowledge_point": "用破十法计算十几减几",
+      "options": [
+        "先算10－7＝3，再算3＋5＝8",
+        "先算10－7＝3，再算3＋3＝6",
+        "先算10－7＝3，再算3＋6＝9",
+        "先算10－7＝3，再算3＋4＝7"
+      ],
+      "question": "小安用破十法算15－7。哪一组计算完整且正确？",
+      "type": "choice",
+      "id": 29002,
+      "score": 10
+    },
+    {
+      "answer": "7",
+      "difficulty": 1,
+      "explanation": "7分成4和3。14－4＝10，10－3＝7。",
+      "knowledge_point": "用平十法计算十几减几",
+      "options": [],
+      "question": "用平十法计算：14－7＝？",
+      "type": "calculation",
+      "id": 29003,
+      "score": 10
+    },
+    {
+      "answer": "9",
+      "difficulty": 2,
+      "explanation": "想2加几等于11。2＋9＝11，所以11－2＝9。",
+      "knowledge_point": "想加算减及加减法之间的联系",
+      "options": [],
+      "question": "有11枚棋子，2枚是黑棋，其余是白棋。想“2加几等于11”，白棋有几枚？",
+      "type": "calculation",
+      "id": 29004,
+      "score": 10
+    },
+    {
+      "answer": "两种颜色共14张，蓝色有8张",
+      "difficulty": 2,
+      "explanation": "求红纸数量，要用总数14张减蓝纸8张，14－8＝6；3个小朋友与计算无关。",
+      "knowledge_point": "用加法检验退位减法并解决简单问题",
+      "options": [
+        "有3个小朋友，两种颜色共14张",
+        "两种颜色共14张，蓝色有8张",
+        "只用蓝色有8张",
+        "有3个小朋友，蓝色有8张"
+      ],
+      "question": "3个小朋友共有14张红纸和蓝纸，蓝纸有8张。求红纸有几张，应该选哪组信息？",
+      "type": "choice",
+      "id": 29005,
+      "score": 10
+    },
+    {
+      "answer": "6",
+      "difficulty": 2,
+      "explanation": "两数都加1，差不变。12－7＝5，所以11－6＝5；空格填6。",
+      "knowledge_point": "整理20以内退位减法表并发现规律",
+      "options": [],
+      "question": "两道算式的差相同：11－□＝12－7。□里填几？",
+      "type": "calculation",
+      "id": 29006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

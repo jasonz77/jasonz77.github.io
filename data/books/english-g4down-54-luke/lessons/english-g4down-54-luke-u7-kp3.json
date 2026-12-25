@@ -1,0 +1,115 @@
+{
+  "id": "english-g4down-54-luke-u7-kp3",
+  "title": "Review：文具购物与价格",
+  "bookId": "english-g4down-54-luke",
+  "unitNumber": 7,
+  "unitTitle": "Review",
+  "kpIndex": 2,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "Yes, we do.",
+      "difficulty": 1,
+      "explanation": "Do you have引导的一般疑问句用do作简略回答；题目要求以店方身份肯定回答。",
+      "knowledge_point": "Review：文具购物与价格",
+      "options": [
+        "Yes, we do.",
+        "Yes, we are.",
+        "Yes, we have schoolbag is.",
+        "Yes, we can."
+      ],
+      "question": "顾客问店员“Do you have pencil cases?”店里有铅笔盒。店员代表商店作肯定回答，应选哪句？",
+      "type": "choice",
+      "id": 70013,
+      "score": 10
+    },
+    {
+      "answer": "one",
+      "difficulty": 1,
+      "explanation": "one代替一个书包；a blue one表示一个蓝色的书包。",
+      "knowledge_point": "Review：文具购物与价格",
+      "options": [
+        "one",
+        "ones",
+        "is",
+        "do"
+      ],
+      "question": "顾客正在挑选一个书包。选词填空：I’d like a blue ___.",
+      "type": "choice",
+      "id": 70014,
+      "score": 10
+    },
+    {
+      "answer": "It’s eighteen yuan.",
+      "difficulty": 1,
+      "explanation": "题干明确给出价格为18元，eighteen表示18；其他三个选项的数值不同。",
+      "knowledge_point": "Review：文具购物与价格",
+      "options": [
+        "It’s eighteen yuan.",
+        "It’s eight yuan.",
+        "It’s eighty yuan.",
+        "It’s two yuan."
+      ],
+      "question": "一个铅笔盒的标价是18元。顾客问“How much is it?”店员应怎样回答？",
+      "type": "choice",
+      "id": 70015,
+      "score": 10
+    },
+    {
+      "answer": "a blue schoolbag",
+      "difficulty": 2,
+      "explanation": "顾客正在挑选书包，a blue one中的one代替schoolbag，不是其他文具。",
+      "knowledge_point": "Review：文具购物与价格",
+      "options": [
+        "a blue schoolbag",
+        "a blue pen",
+        "a blue ruler",
+        "a blue pencil case"
+      ],
+      "question": "店员正向顾客介绍书包，顾客说：“I’d like a blue one.”这里的a blue one指什么？",
+      "type": "choice",
+      "id": 70016,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "it是单数，应用is，正确问句为How much is it?。",
+      "knowledge_point": "Review：文具购物与价格",
+      "options": [],
+      "question": "判断正误：询问一块橡皮的价格时，“How much are it?”是语法正确的问句。",
+      "type": "true_false",
+      "id": 70017,
+      "score": 10
+    },
+    {
+      "answer": "a pen, a ruler",
+      "difficulty": 2,
+      "explanation": "购物清单只应列需要购买的物品，即钢笔和尺子；已经有且不需购买的物品不列入。",
+      "knowledge_point": "Review：文具购物与价格",
+      "options": [
+        "a schoolbag, a ruler",
+        "a pen, a pencil case",
+        "a pen, a ruler",
+        "a schoolbag, a pencil case"
+      ],
+      "question": "小林已有书包和铅笔盒，这次只需要买一支钢笔和一把尺子。哪份英文购物清单符合他的需求？",
+      "type": "choice",
+      "id": 70018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "将Do you have误写为Are you have或Do you has。",
+      "把I’d like写成I’d likes，或遗漏a blue one中的a。",
+      "混淆How much询问价格与How many询问数量。",
+      "把单件商品的is it误写成are it。",
+      "将yuan误加复数-s，或把不同商品的价签张冠李戴。"
+    ],
+    "core_concept": "购物交流先询问有无商品，再表达选择、接受推荐并询问价格。Do you have schoolbags?询问是否有书包，肯定回答可用Yes, we do.。I’d like a blue one.表达想要一个蓝色的书包，one代替前面提到的单件商品。How about this one?用于推荐。询问单件商品价格用How much is it?，回答用It’s + 数词 + yuan.。可先按需要列购物清单，再逐项交流。",
+    "key_formula": "Do you have + 商品复数?；I’d like a blue one.；How about this one?；How much is it? — It’s + 数词 + yuan.",
+    "point": "Review：文具购物与价格",
+    "tips": "先核对商品和颜色，再核对相应价格。one指前面提到的一件商品；价格回答要包含正确数词，yuan不加-s。"
+  }
+}

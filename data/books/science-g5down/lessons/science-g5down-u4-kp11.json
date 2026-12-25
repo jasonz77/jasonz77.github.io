@@ -1,0 +1,98 @@
+{
+  "id": "science-g5down-u4-kp11",
+  "title": "水的状态变化",
+  "bookId": "science-g5down",
+  "unitNumber": 4,
+  "unitTitle": "热",
+  "kpIndex": 10,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "湿衣服晾干了",
+      "difficulty": 1,
+      "explanation": "湿衣服上的液态水变成看不见的水蒸气进入空气，这个过程属于蒸发。",
+      "knowledge_point": "水的状态变化",
+      "options": [
+        "湿衣服晾干了",
+        "草叶上出现露水",
+        "河面结冰了",
+        "冰棍冒“白气”"
+      ],
+      "question": "下列现象中，属于蒸发过程的是（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "100",
+      "difficulty": 1,
+      "explanation": "在标准大气压下，水通常在100℃沸腾；实际沸点会受气压等因素影响。",
+      "knowledge_point": "水的状态变化",
+      "options": [],
+      "question": "在常压下，水加热到沸腾时的温度大约是（）℃。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 19
+    },
+    {
+      "answer": "0",
+      "difficulty": 1,
+      "explanation": "在标准大气压下，水通常在0℃开始结冰。",
+      "knowledge_point": "水的状态变化",
+      "options": [],
+      "question": "水开始结冰时的温度通常是（）℃。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 20
+    },
+    {
+      "answer": "融化",
+      "difficulty": 1,
+      "explanation": "冰受热后从固态变成液态水，这种状态变化叫融化。",
+      "knowledge_point": "水的状态变化",
+      "options": [],
+      "question": "冰块受热后变成水，这个过程叫作（）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 74
+    },
+    {
+      "answer": "凝结",
+      "difficulty": 2,
+      "explanation": "水蒸气遇冷会从气态变成液态小水滴，这种变化叫凝结。杯壁上的小水滴来自空气中的水蒸气，而不是穿过杯壁渗出来的水。",
+      "knowledge_point": "水的状态变化",
+      "options": [
+        "蒸发",
+        "沸腾",
+        "凝结",
+        "融化"
+      ],
+      "question": "冰凉的饮料杯外壁出现小水滴，主要是因为空气中的水蒸气遇冷变成小水滴。这个过程叫（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 75
+    },
+    {
+      "answer": "液态",
+      "difficulty": 1,
+      "explanation": "蒸发是水从液态变成气态的过程，因此蒸发前的水是液态。",
+      "knowledge_point": "水的状态变化",
+      "options": [],
+      "question": "蒸发是水从（）变成气态水蒸气的过程。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 76
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把蒸发和沸腾混为一谈：蒸发可以在液体表面、不同温度下发生；沸腾则在液体内部和表面同时发生。",
+      "把“白气”当成水蒸气：水蒸气看不见，看到的白色小液滴是水蒸气遇冷后凝结形成的。",
+      "认为水只在0℃结冰、100℃沸腾：这些温度是在标准大气压下的通常情况，气压等因素可能影响沸点。"
+    ],
+    "core_concept": "水可以在固态、液态和气态之间变化。冰受热融化成水，水继续受热会蒸发或沸腾变成水蒸气；水蒸气遇冷会凝结成水，水冷却到一定温度会结冰，冰受热又会融化。",
+    "key_formula": "冰（固态）受热 → 水（液态）受热 → 水蒸气（气态）；水蒸气遇冷 → 水（液态）遇冷 → 冰（固态）。标准大气压下，水通常在0℃结冰、在100℃沸腾。",
+    "point": "水的状态变化",
+    "tips": "观察水的状态变化时，可同时关注温度和状态：固态的冰受热会融化，液态的水受热会蒸发，达到沸点时会沸腾；气态水蒸气遇冷会凝结，液态水冷却到冰点会结冰。水的状态变化通常伴随吸热或放热。"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "g3up-2026-u5-kp2",
+  "title": "两点间距离与比较线段",
+  "bookId": "g3up-2026",
+  "unitNumber": 5,
+  "unitTitle": "线和角",
+  "kpIndex": 1,
+  "kpTotal": 3,
+  "questions": [
+    {
+      "answer": "线段最短",
+      "difficulty": 1,
+      "explanation": "两点间所有连线中，线段最短。",
+      "knowledge_point": "两点间距离与比较线段",
+      "options": [
+        "弯曲路线最短",
+        "所有路线一样长",
+        "线段最短",
+        "绕路路线最短"
+      ],
+      "question": "关于两个不同点之间的连线，下面哪种说法正确？",
+      "type": "choice",
+      "id": 50007,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "两点间距离是连接这两点的线段的长度，不是任意路线的长度。",
+      "knowledge_point": "两点间距离与比较线段",
+      "options": [],
+      "question": "判断：两点间距离是连接这两点的任意一条路线的长度。",
+      "type": "true_false",
+      "id": 50008,
+      "score": 10
+    },
+    {
+      "answer": "直接沿线段AB走",
+      "difficulty": 2,
+      "explanation": "商店和邮局都不在线段AB上，经过它们都会绕路。两点间线段最短，所以直接沿线段AB走最近。",
+      "knowledge_point": "两点间距离与比较线段",
+      "options": [
+        "经过商店再到B",
+        "三条路线一样长",
+        "经过邮局再到B",
+        "直接沿线段AB走"
+      ],
+      "question": "小明从A地去B地，有三条可通行路线：直接沿线段AB走；沿线段从A走到商店，再沿线段到B；沿线段从A走到邮局，再沿线段到B。商店和邮局都不在线段AB上。哪条路线最短？",
+      "type": "choice",
+      "id": 50009,
+      "score": 10
+    },
+    {
+      "answer": "AB>CD",
+      "difficulty": 2,
+      "explanation": "两条线段的左端点重合，右端点B在D的右侧，说明AB比CD长。",
+      "knowledge_point": "两点间距离与比较线段",
+      "options": [
+        "不能比较",
+        "AB=CD",
+        "AB<CD",
+        "AB>CD"
+      ],
+      "question": "把线段AB和CD都水平放置，A、C是左端点，B、D是右端点。使A与C重合后，B在D的右侧。怎样表示它们的长短关系？",
+      "type": "choice",
+      "id": 50010,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "线段的长短由长度决定，与横着放还是斜着放无关。",
+      "knowledge_point": "两点间距离与比较线段",
+      "options": [],
+      "question": "判断：一条线段斜着放，就一定比另一条横着放的线段长。",
+      "type": "true_false",
+      "id": 50011,
+      "score": 10
+    },
+    {
+      "answer": "AC=BD",
+      "difficulty": 3,
+      "explanation": "AC由AB和BC组成，BD由BC和CD组成。两者都有BC，又因为AB=CD，所以AC=BD。",
+      "knowledge_point": "两点间距离与比较线段",
+      "options": [
+        "AC>BD",
+        "AC<BD",
+        "AC=BD",
+        "信息不足"
+      ],
+      "question": "四个不同的点A、B、C、D从左到右依次在同一直线上，且AB=CD。线段AC与BD有什么关系？",
+      "type": "choice",
+      "id": 50012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把任意一条连接两点的路线长度当作两点间距离；距离是连接这两点的线段的长度。",
+      "只凭线段的摆放方向或视觉印象判断长短。",
+      "比较线段时没有对齐一个端点，或没有沿同一方向比较另一个端点。"
+    ],
+    "core_concept": "两点间所有连线中，线段最短。这条线段的长度叫作两点间的距离。比较线段可以用尺子测量，也可以用圆规转移长度后比较。",
+    "key_formula": "AB<CD表示AB比CD短；AB=CD表示两条线段等长；AB>CD表示AB比CD长。",
+    "point": "两点间距离与比较线段",
+    "tips": "比较时，将两条线段的一个端点对齐，使它们沿同一方向放置，再比较另一个端点的位置。用圆规转移长度时，应保持两脚张开大小不变。"
+  }
+}

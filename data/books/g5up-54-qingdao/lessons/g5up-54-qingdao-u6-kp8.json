@@ -1,0 +1,95 @@
+{
+  "id": "g5up-54-qingdao-u6-kp8",
+  "title": "含分数的方程",
+  "bookId": "g5up-54-qingdao",
+  "unitNumber": 6,
+  "unitTitle": "六 布艺兴趣小组——分数除法",
+  "kpIndex": 7,
+  "kpTotal": 11,
+  "questions": [
+    {
+      "answer": "3/8",
+      "difficulty": 1,
+      "explanation": "两边同时除以4/5，得x=3/10÷4/5=3/8。检验：4/5×3/8=3/10。",
+      "knowledge_point": "含分数的方程",
+      "options": [],
+      "question": "解方程：4/5×x=3/10。答案只写x的值，用最简分数表示。",
+      "type": "calculation",
+      "id": 60043,
+      "score": 10
+    },
+    {
+      "answer": "7/12",
+      "difficulty": 2,
+      "explanation": "两边同时乘7/9，得x=3/4×7/9=7/12。检验：7/12÷7/9=3/4。",
+      "knowledge_point": "含分数的方程",
+      "options": [],
+      "question": "解方程：x÷7/9=3/4。答案只写x的值，用最简分数表示。",
+      "type": "calculation",
+      "id": 60044,
+      "score": 10
+    },
+    {
+      "answer": "等式两边同时除以3/5",
+      "difficulty": 1,
+      "explanation": "两边同时除以非零系数3/5，左边就只剩x。同时加3/5或减6都不能使左边只剩x；只把右边除以3/5不符合等式性质。因此只有第一项正确。",
+      "knowledge_point": "含分数的方程",
+      "options": [
+        "等式两边同时除以3/5",
+        "等式两边同时加3/5",
+        "只把等式右边除以3/5",
+        "等式两边同时减6"
+      ],
+      "question": "解方程3/5×x=6，要用一步运算使左边只剩x，应该怎样做？",
+      "type": "choice",
+      "id": 60045,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "先两边同时加1/4，得2/3×x=3/4；再两边同时除以2/3，得x=9/8。检验：2/3×9/8−1/4=1/2。",
+      "knowledge_point": "含分数的方程",
+      "options": [],
+      "question": "判断：解方程2/3×x−1/4=1/2时，可以先在等式两边同时加1/4，再在两边同时除以2/3。",
+      "type": "true_false",
+      "id": 60046,
+      "score": 10
+    },
+    {
+      "answer": "5/14",
+      "difficulty": 2,
+      "explanation": "两边同时乘3/7，得x=5/6×3/7=5/14。检验：5/14÷3/7=5/6。",
+      "knowledge_point": "含分数的方程",
+      "options": [],
+      "question": "解方程：x÷3/7=5/6。答案只写x的值，用最简分数表示。",
+      "type": "calculation",
+      "id": 60047,
+      "score": 10
+    },
+    {
+      "answer": "5",
+      "difficulty": 2,
+      "explanation": "两边同时加2，得3/5×x=3；再两边同时除以3/5，得x=5。检验：3/5×5−2=1。",
+      "knowledge_point": "含分数的方程",
+      "options": [],
+      "question": "解方程：3/5×x−2=1。答案只写x的值，用整数或最简分数表示。",
+      "type": "calculation",
+      "id": 60048,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只对等式一边进行运算。",
+      "把除以分数系数误写成乘原系数。",
+      "解x÷a=b时，误算为x=b÷a。",
+      "含减去常数项的方程中，没有先用加法消去常数项。",
+      "检验时没有代回原方程。"
+    ],
+    "core_concept": "解方程要依据等式的性质：等式两边同时加上或减去同一个数，同时乘同一个数，或同时除以同一个非零数，等式仍成立。本课处理分数系数乘未知数、未知数除以分数，以及需要先消去常数项的方程。含分数系数时，可除以系数，也可乘系数的倒数。求得的解要代入原方程检验。",
+    "key_formula": "若a×x=b且a不为0，则x=b÷a；若x÷a=b且a不为0，则x=b×a；若a×x−b=c且a不为0，则x=（c+b）÷a。",
+    "point": "含分数的方程",
+    "tips": "观察未知数依次参与了哪些运算，再按逆运算逐步还原。每一步都对等式两边进行相同运算，最后核对原方程左右两边是否相等。"
+  }
+}

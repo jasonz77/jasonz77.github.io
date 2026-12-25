@@ -1,0 +1,106 @@
+{
+  "id": "english-g6up-u5-kp18",
+  "title": "职业规划",
+  "bookId": "english-g6up",
+  "unitNumber": 5,
+  "unitTitle": "What does he do?",
+  "kpIndex": 17,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "scientist",
+      "difficulty": 3,
+      "explanation": "喜欢科学（science）对应的理想职业是科学家（scientist）。",
+      "knowledge_point": "职业规划",
+      "options": [
+        "police officer",
+        "scientist",
+        "cleaner",
+        "dancer"
+      ],
+      "question": "I want to be a ______ because I like science.",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "doctor",
+      "difficulty": 2,
+      "explanation": "doctor 是“医生”。想帮助病人，可以说：“I want to be a doctor.”",
+      "knowledge_point": "职业规划",
+      "options": [
+        "doctor",
+        "farmer",
+        "driver",
+        "cook"
+      ],
+      "question": "I want to help sick people. I want to be a ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 111
+    },
+    {
+      "answer": "an",
+      "difficulty": 2,
+      "explanation": "artist 以元音音素开头，因此前面用 an。完整句子是“I want to be an artist.”",
+      "knowledge_point": "职业规划",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "不填"
+      ],
+      "question": "I want to be ______ artist.",
+      "score": 5,
+      "type": "choice",
+      "id": 112
+    },
+    {
+      "answer": "T",
+      "difficulty": 1,
+      "explanation": "teacher 的意思是“教师”，这句话表示“我想成为一名教师”。",
+      "knowledge_point": "职业规划",
+      "options": [
+        "T",
+        "F"
+      ],
+      "question": "“I want to be a teacher.” 的意思是“我想成为一名教师。”",
+      "score": 5,
+      "type": "true_false",
+      "id": 113
+    },
+    {
+      "answer": "pilot",
+      "difficulty": 2,
+      "explanation": "pilot 是“飞行员”。句型“I want to be a ...”表示“我想成为一名……”。",
+      "knowledge_point": "职业规划",
+      "options": [],
+      "question": "I want to fly a plane. I want to be a ______.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 114
+    },
+    {
+      "answer": "I want to be a teacher because I like children.",
+      "difficulty": 3,
+      "explanation": "用“I want to be a/an + 职业”表达职业理想，再用“because”说明原因。teacher 前用 a。",
+      "knowledge_point": "职业规划",
+      "options": [],
+      "question": "用英语写一句话：我想成为一名教师，因为我喜欢孩子。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 115
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把职业名称和工作内容混淆；例如 scientist 是“科学家”，不是“科学”。",
+      "表达职业理想时，常用“I want to be a/an + 职业名称.”；元音音素开头的职业前用 an，如 artist。",
+      "说明职业原因时，可用“because I like ...”或“because I am good at ...”。"
+    ],
+    "core_concept": "学习常见职业名称，以及用简单英语表达自己想从事的职业和理由。",
+    "key_formula": "I want to be a/an + 职业名称 + because + 理由.\n例：I want to be a doctor because I want to help people.",
+    "point": "职业规划",
+    "tips": "先想一想自己喜欢什么、擅长什么，再选择合适的职业。记住职业名称前要根据发音选择 a 或 an，例如 a teacher、an artist。"
+  }
+}

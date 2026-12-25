@@ -1,0 +1,116 @@
+{
+  "id": "english-g4down-54-luke-u1-kp4",
+  "title": "Again, please!",
+  "bookId": "english-g4down-54-luke",
+  "unitNumber": 1,
+  "unitTitle": "Unit 1 Countries",
+  "kpIndex": 3,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "He's from France.",
+      "difficulty": 2,
+      "explanation": "男生用he，来自法国用from France；其余选项分别弄错性别、国家或改成居住信息。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "She's from France.",
+        "He's from Canada.",
+        "He's from France.",
+        "I live in France."
+      ],
+      "question": "角色卡写着：Tom，男生，来自France。要向同伴介绍他的来源，应选哪一句？",
+      "type": "choice",
+      "id": 10019,
+      "score": 10
+    },
+    {
+      "answer": "No, she isn't.",
+      "difficulty": 2,
+      "explanation": "已知女生不来自印度，因此应否定回答；问句主语是she，回答仍用she。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "No, he isn't.",
+        "Yes, she is.",
+        "Yes, he is.",
+        "No, she isn't."
+      ],
+      "question": "角色卡说明女生Rose来自China，不来自India。别人问：“Is she from India?” 请选择与信息一致的简短回答。",
+      "type": "choice",
+      "id": 10020,
+      "score": 10
+    },
+    {
+      "answer": "I'm from Canada. I live in London.",
+      "difficulty": 2,
+      "explanation": "来源为Canada，居住地为London，必须分别用from和live in表达；二者不必被强行配成固定国家与城市组合。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "I'm from London. I live in Canada.",
+        "I'm from Canada. I live in London.",
+        "I'm from Canada. I live in Beijing.",
+        "I'm from Britain. I live in London."
+      ],
+      "question": "虚构角色Nora来自加拿大，现在住在伦敦。她的哪段介绍准确表达了这两条信息？",
+      "type": "choice",
+      "id": 10021,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "I'm from Britain.只说明来自英国，没有提供居住城市，不能据此确定住在伦敦。",
+      "knowledge_point": "Again, please!",
+      "options": [],
+      "question": "判断：仅凭一个人说“I'm from Britain.”，就能确定这个人住在London。",
+      "type": "true_false",
+      "id": 10022,
+      "score": 10
+    },
+    {
+      "answer": "well",
+      "difficulty": 1,
+      "explanation": "well以w开头，与warm相同；jump和June以j开头，music以m开头。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "music",
+        "jump",
+        "well",
+        "June"
+      ],
+      "question": "在本课字母例词中，哪个单词与warm一样以字母w开头？",
+      "type": "choice",
+      "id": 10023,
+      "score": 10
+    },
+    {
+      "answer": "cute",
+      "difficulty": 2,
+      "explanation": "本课例词music和cute中的字母u都读作/juː/；其余三个词中的u不读这个音。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "jump",
+        "cute",
+        "June",
+        "July"
+      ],
+      "question": "按照本课例词的读音，哪个单词中的字母u与music中的字母u读音相同？",
+      "type": "choice",
+      "id": 10024,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "from表示来源，live in表示居住，不能互相替换。",
+      "询问他人来源时，he、she要与所指人物一致；确认问句用Is he/she from...?",
+      "回答Is she...?时应保持she与is的对应，不能改用he。",
+      "国家和城市的名称要按规范大写，不能把城市名一律当成国家名。",
+      "字母发音练习只针对本课例词，不能据此认定这些字母在所有单词中都只有一种读音。",
+      "动物与国家配对是课堂游戏，不表示某种动物只能生活在某一个国家。"
+    ],
+    "core_concept": "本课复习来源国家、居住城市和人物介绍，综合使用Where are you from?、Where's he/she from?、Is he/she from...?和Where do you live?，根据已给人物信息进行问答。可按姓名、来源国家、居住城市、简单评价的顺序组织介绍。本课字母例词为j：jump、juice、June、July；w：well、warm、winter、wear；u：music、menu、cute、computer。结合听读感知j、w以及u在这些例词中的读音。国家与动物的配对用于角色交流。",
+    "key_formula": "I'm from + 国家名.；I live in + 城市名.；Is he/she from + 国家名? — Yes, he/she is. / No, he/she isn't.",
+    "point": "Again, please!",
+    "tips": "先确认人物信息，再决定用from还是live in。一般疑问句的简短回答要与问句中的he或she对应。整理介绍时逐项核对姓名、国家和城市，不根据国家自行猜测居住城市。字母例词应结合示范听读练习。"
+  }
+}

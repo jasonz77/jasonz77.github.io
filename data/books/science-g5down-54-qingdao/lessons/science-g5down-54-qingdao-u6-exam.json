@@ -1,0 +1,93 @@
+{
+  "id": "science-g5down-54-qingdao-u6-exam",
+  "title": "第 6 单元挑战",
+  "bookId": "science-g5down-54-qingdao",
+  "unitNumber": 6,
+  "unitTitle": "第六单元 生物与环境",
+  "kpIndex": 4,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "肾蕨",
+      "difficulty": 2,
+      "explanation": "肾蕨没有种子，有真正的根、茎、叶。海带没有根、茎、叶的分化；葫芦藓没有真正的根；松树有种子。",
+      "knowledge_point": "21 给植物分类",
+      "options": [
+        "葫芦藓",
+        "海带",
+        "松树",
+        "肾蕨"
+      ],
+      "question": "要给一种“没有种子，但有真正的根、茎和叶”的植物制作特征卡，下列哪种植物符合？",
+      "type": "choice",
+      "id": 69001,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "这两个分组会重叠，有种子的植物也可能有叶，不能构成同一步中互不重叠的两个分支。可改为“有种子”和“无种子”。",
+      "knowledge_point": "21 给植物分类",
+      "options": [],
+      "question": "制作二歧分类图时，同一步可以把植物分成“有种子”和“有叶”两组，即使同一株植物同时符合两组条件也没有关系。",
+      "type": "true_false",
+      "id": 69002,
+      "score": 10
+    },
+    {
+      "answer": "食物",
+      "difficulty": 2,
+      "explanation": "记录明确给出了果实被吃完以及鸟转移觅食地点的信息，直接涉及食物条件。没有提供水、空气或光照发生变化的证据。",
+      "knowledge_point": "22 动物行为与环境变化",
+      "options": [
+        "食物",
+        "空气",
+        "水",
+        "光照"
+      ],
+      "question": "观察记录写道：“一片灌木上的果实被吃完后，常来吃果实的鸟转到另一片有果实的灌木觅食。”记录直接涉及哪种环境因素的变化？",
+      "type": "choice",
+      "id": 69003,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "题目没有提供气温变化的信息，也没有排除其他环境因素。仅凭一次行为变化，不能确定唯一原因。",
+      "knowledge_point": "22 动物行为与环境变化",
+      "options": [],
+      "question": "只观察到一只动物更换了活动地点，没有记录其他信息，就能确定它一定是因为气温升高才移动的。",
+      "type": "true_false",
+      "id": 69004,
+      "score": 10
+    },
+    {
+      "answer": "改用清洁供暖方式",
+      "difficulty": 1,
+      "explanation": "问题来自供暖过程的排烟，清洁供暖最直接对应这一污染来源。其他三项分别侧重污水、噪声或厕所卫生问题。",
+      "knowledge_point": "23 保护我们的环境",
+      "options": [
+        "增加污水处理设施",
+        "修建道路隔音设施",
+        "改造旱厕",
+        "改用清洁供暖方式"
+      ],
+      "question": "一个村庄希望减少冬季供暖燃烧产生的烟尘。下列哪项措施最直接针对这一污染来源？",
+      "type": "choice",
+      "id": 69005,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "二歧分类需要依据特征逐步区分对象。记录每一步依据，能帮助检查是否存在分组重叠、遗漏或特征不明确的问题。",
+      "knowledge_point": "生物与环境单元复习与评价",
+      "options": [],
+      "question": "完成小动物二歧分类后，记录每一步使用的特征，并检查各个对象是否被放入合适分支，有助于发现和改进分类方法中的问题。",
+      "type": "true_false",
+      "id": 69006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

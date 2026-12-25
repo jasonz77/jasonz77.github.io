@@ -1,0 +1,98 @@
+{
+  "id": "english-g3down-54-luke-u5-exam",
+  "title": "第 5 单元挑战",
+  "bookId": "english-g3down-54-luke",
+  "unitNumber": 5,
+  "unitTitle": "Unit 5 School",
+  "kpIndex": 4,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "实验室",
+      "difficulty": 1,
+      "explanation": "lab表示实验室；教室是classroom，操场是playground，图书馆是library。",
+      "knowledge_point": "Is this your classroom?",
+      "options": [
+        "实验室",
+        "教室",
+        "操场",
+        "图书馆"
+      ],
+      "question": "校园介绍牌上的英语单词lab表示什么场所？",
+      "type": "choice",
+      "id": 59001,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "V对应的小写字母是v；w对应的大写字母是W。",
+      "knowledge_point": "Is this your classroom?",
+      "options": [],
+      "question": "判断正误：大写字母V与小写字母w是一对大小写字母。",
+      "type": "true_false",
+      "id": 59002,
+      "score": 10
+    },
+    {
+      "answer": "on",
+      "difficulty": 2,
+      "explanation": "表达在某一楼层用on the ... floor；in、at、under均不能替代这里的on。",
+      "knowledge_point": "It’s on the first floor.",
+      "options": [
+        "on",
+        "at",
+        "under",
+        "in"
+      ],
+      "question": "选择合适的词，表达“教室在二楼”：The classroom is ___ the second floor.",
+      "type": "choice",
+      "id": 59003,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "这句话明确说音乐室在三楼，third表示第三。",
+      "knowledge_point": "It’s on the first floor.",
+      "options": [],
+      "question": "某校的介绍是“The music room is on the third floor.”。判断正误：这所学校的音乐室在三楼。",
+      "type": "true_false",
+      "id": 59004,
+      "score": 10
+    },
+    {
+      "answer": "read",
+      "difficulty": 2,
+      "explanation": "题目要求表达“阅读”，应选read；sing、draw、play分别表示唱歌、画画、玩耍。",
+      "knowledge_point": "We read in the library.",
+      "options": [
+        "sing",
+        "draw",
+        "read",
+        "play"
+      ],
+      "question": "选择合适的词，表达“我们在这里阅读”：We ___ here.",
+      "type": "choice",
+      "id": 59005,
+      "score": 10
+    },
+    {
+      "answer": "二楼",
+      "difficulty": 2,
+      "explanation": "回答中的second floor表示二楼；一楼和三楼分别是first floor和third floor，“操场”不是楼层。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "一楼",
+        "二楼",
+        "三楼",
+        "操场"
+      ],
+      "question": "校园参观时，两人交谈：“Where’s the library?” “It’s on the second floor.” 这里的图书馆在哪一层？",
+      "type": "choice",
+      "id": 59006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

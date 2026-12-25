@@ -1,0 +1,89 @@
+{
+  "id": "g3down-54-qingdao-u8-kp5",
+  "title": "装箱与平均分问题",
+  "bookId": "g3down-54-qingdao",
+  "unitNumber": 8,
+  "unitTitle": "八 收获的季节——除数是两位数的除法",
+  "kpIndex": 4,
+  "kpTotal": 14,
+  "questions": [
+    {
+      "answer": "13",
+      "difficulty": 1,
+      "explanation": "390÷30=13，正好装满13箱。",
+      "knowledge_point": "装箱与平均分问题",
+      "options": [],
+      "question": "390千克苹果，每箱装30千克，能装满多少箱？答案以箱为单位。",
+      "type": "calculation",
+      "id": 80025,
+      "score": 10
+    },
+    {
+      "answer": "9",
+      "difficulty": 2,
+      "explanation": "215÷24的整数商是8，余数是23千克。8箱装满后还剩23千克，需要再用1箱，共9箱。",
+      "knowledge_point": "装箱与平均分问题",
+      "options": [],
+      "question": "215千克饼干，每个箱子最多装24千克，最后一箱可以不装满。全部装完至少需要多少个箱子？答案以个为单位。",
+      "type": "calculation",
+      "id": 80026,
+      "score": 10
+    },
+    {
+      "answer": "8",
+      "difficulty": 1,
+      "explanation": "184÷23=8，23×8=184，所以每班分得8本。",
+      "knowledge_point": "装箱与平均分问题",
+      "options": [],
+      "question": "184本练习册平均分给23个班，每班分得多少本？答案以本为单位。",
+      "type": "calculation",
+      "id": 80027,
+      "score": 10
+    },
+    {
+      "answer": "20",
+      "difficulty": 1,
+      "explanation": "240÷12=20，能装满20箱。",
+      "knowledge_point": "装箱与平均分问题",
+      "options": [],
+      "question": "一个大棚收辣椒240千克，每箱装12千克，能装满多少箱？答案以箱为单位。",
+      "type": "calculation",
+      "id": 80028,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "20×8=160千克，170−160=10千克。剩下的10千克不够再装满一袋。",
+      "knowledge_point": "装箱与平均分问题",
+      "options": [],
+      "question": "判断：170千克米，每袋装20千克，可以装满8袋，还剩10千克。",
+      "type": "true_false",
+      "id": 80029,
+      "score": 10
+    },
+    {
+      "answer": "4320",
+      "difficulty": 2,
+      "explanation": "先求辣椒总质量：240×3=720千克；再求总收入：720×6=4320元。",
+      "knowledge_point": "装箱与平均分问题",
+      "options": [],
+      "question": "3个大棚，每个收辣椒240千克，全部按每千克6元卖出。一共收入多少元？答案以元为单位。",
+      "type": "calculation",
+      "id": 80030,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把能装满的箱数和装完全部物品至少需要的箱数混为一谈。",
+      "把除法的余数当成箱数，弄错单位。",
+      "比较已有箱子能否装完时，不计算箱子的总容量。",
+      "求几个大棚的总收入时，只计算一个大棚的收入。"
+    ],
+    "core_concept": "已知总量和每份数量，用除法求份数；已知总量和份数，用除法求平均每份数量。有余数时，商表示能装满的箱数，余数表示剩余物品的数量。要求装完全部物品，剩余部分还需要一个箱子。判断已有箱子够不够，可比较总容量与物品总量；求总收入等两步问题，要先明确中间量。",
+    "key_formula": "总量÷每份数量＝份数；总量÷份数＝平均每份数量；总容量＝每箱容量×箱数；总收入＝单价×总数量",
+    "point": "装箱与平均分问题",
+    "tips": "列式前先说清求的是每份多少还是有多少份；再辨别“装满”和“装完”。有剩余且必须全部装完时，在整数商上加1。每一步都核对数量与单位。"
+  }
+}

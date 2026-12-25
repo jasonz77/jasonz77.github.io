@@ -1,0 +1,94 @@
+{
+  "id": "english-g6down-u3-kp4",
+  "title": "动词过去式形式",
+  "bookId": "english-g6down",
+  "unitNumber": 3,
+  "unitTitle": "Unit 3 Where did you go?",
+  "kpIndex": 3,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "go 是不规则动词，过去式为 went。",
+      "knowledge_point": "动词过去式形式",
+      "options": [],
+      "question": "'went' 是 'go' 的过去式形式。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "played",
+      "difficulty": 1,
+      "explanation": "play 是规则动词，一般直接在词尾加 -ed，变为 played。",
+      "knowledge_point": "动词过去式形式",
+      "options": [],
+      "question": "Yesterday, we ______ (play) football after school.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 42
+    },
+    {
+      "answer": "studied",
+      "difficulty": 2,
+      "explanation": "study 以辅音字母 d 加 y 结尾，变过去式时将 y 改为 i，再加 -ed。",
+      "knowledge_point": "动词过去式形式",
+      "options": [],
+      "question": "将 study 变为过去式：She ______ English last night.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 43
+    },
+    {
+      "answer": "A",
+      "difficulty": 1,
+      "explanation": "see 是不规则动词，过去式为 saw。",
+      "knowledge_point": "动词过去式形式",
+      "options": [
+        "A. saw",
+        "B. seed",
+        "C. sees",
+        "D. see"
+      ],
+      "question": "Which is the past tense of “see”?",
+      "score": 2,
+      "type": "choice",
+      "id": 44
+    },
+    {
+      "answer": "didn't go",
+      "difficulty": 2,
+      "explanation": "一般过去时的否定句用 didn't 加动词原形，因此应说 didn't go，而不是 didn't went。",
+      "knowledge_point": "动词过去式形式",
+      "options": [],
+      "question": "改正句子中的错误：Tom didn't went to school yesterday. ______",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 45
+    },
+    {
+      "answer": "stopped",
+      "difficulty": 2,
+      "explanation": "stop 是重读闭音节动词，词尾为一个辅音字母，变过去式时双写末尾的 p，再加 -ed。",
+      "knowledge_point": "动词过去式形式",
+      "options": [],
+      "question": "The bus ______ (stop) near the park an hour ago.",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 46
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把动词过去式一律加 -ed；有些常见动词是不规则变化，如 go → went、see → saw。",
+      "以辅音字母加 y 结尾的动词，常把 y 直接改成 i；正确形式通常是把 y 改成 i，再加 -ed，如 study → studied。",
+      "以重读闭音节结尾的部分动词，容易漏写末尾辅音字母，如 stop → stopped。",
+      "在 did 或 didn't 后误用过去式；此时应使用动词原形，如 Did you go?、I didn't go。"
+    ],
+    "core_concept": "动词过去式用于表示过去发生的动作或存在的状态。规则动词通常按拼写规则变化；不规则动词需要记住各自的形式。一般过去时的肯定句中，动词用过去式；含 did 或 didn't 的疑问句和否定句中，实义动词用原形。",
+    "key_formula": "规则变化：一般动词 + -ed；以不发音的 e 结尾 + -d；辅音字母 + y 结尾，y 改 i + -ed；部分重读闭音节动词双写末尾辅音字母 + -ed。常见不规则变化：go → went，see → saw，have → had，eat → ate，buy → bought。",
+    "point": "动词过去式形式",
+    "tips": "判断过去式时，先看动词是否为不规则动词；若是规则动词，再根据词尾拼写选择变化方式。做句子题时留意 yesterday、last week、two days ago 等过去时间提示；如果句中已有 did 或 didn't，后面的实义动词用原形。"
+  }
+}

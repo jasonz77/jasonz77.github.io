@@ -1,0 +1,96 @@
+{
+  "id": "g2up-2026-u6-kp3",
+  "title": "图形的位置与测量",
+  "bookId": "g2up-2026",
+  "unitNumber": 6,
+  "unitTitle": "复习与关联",
+  "kpIndex": 2,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "id": 13,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "图形的位置与测量",
+      "question": "面向北时，左边是什么方向？",
+      "options": [
+        "西",
+        "东",
+        "南",
+        "北"
+      ],
+      "answer": "西",
+      "explanation": "面向北时左西右东。"
+    },
+    {
+      "id": 14,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "图形的位置与测量",
+      "question": "1米长的彩带剪去45厘米，还剩几厘米？",
+      "options": [],
+      "answer": "55",
+      "explanation": "100-45=55。"
+    },
+    {
+      "id": 15,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "图形的位置与测量",
+      "question": "尺子上4厘米到10厘米之间长几厘米？",
+      "options": [],
+      "answer": "6",
+      "explanation": "10-4=6。"
+    },
+    {
+      "id": 16,
+      "type": "true_false",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "图形的位置与测量",
+      "question": "教学楼在操场东面，操场就在教学楼西面。",
+      "options": [],
+      "answer": "对",
+      "explanation": "交换参照点，相对方向相反。"
+    },
+    {
+      "id": 17,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "图形的位置与测量",
+      "question": "门的高度约2什么？",
+      "options": [
+        "米",
+        "厘米",
+        "克",
+        "元"
+      ],
+      "answer": "米",
+      "explanation": "门通常较高，用米合适。"
+    },
+    {
+      "id": 18,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "图形的位置与测量",
+      "question": "两段绳子分别长30厘米、50厘米，合起来几厘米？",
+      "options": [],
+      "answer": "80",
+      "explanation": "30+50=80。"
+    }
+  ],
+  "knowledge": {
+    "point": "图形的位置与测量",
+    "core_concept": "用方向描述位置，用厘米和米表示长度，比较时先统一单位。",
+    "key_formula": "东与西相对，南与北相对；1米=100厘米。",
+    "common_mistakes": [
+      "位置有参照点，长度有单位，不能漏说。"
+    ],
+    "tips": "描述位置先说以哪里为参照，读长度先看单位。"
+  }
+}

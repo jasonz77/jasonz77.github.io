@@ -1,0 +1,91 @@
+{
+  "id": "g2up-2026-u5-kp2",
+  "title": "用7～9的乘法口诀求商",
+  "bookId": "g2up-2026",
+  "unitNumber": 5,
+  "unitTitle": "7～9的表内乘、除法",
+  "kpIndex": 1,
+  "kpTotal": 3,
+  "questions": [
+    {
+      "id": 7,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "用7～9的乘法口诀求商",
+      "question": "56÷7等于多少？",
+      "options": [],
+      "answer": "8",
+      "explanation": "七八五十六，商是8。"
+    },
+    {
+      "id": 8,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "用7～9的乘法口诀求商",
+      "question": "72÷9等于多少？",
+      "options": [],
+      "answer": "8",
+      "explanation": "八九七十二，商是8。"
+    },
+    {
+      "id": 9,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "用7～9的乘法口诀求商",
+      "question": "63÷7等于多少？",
+      "options": [],
+      "answer": "9",
+      "explanation": "七九六十三，商是9。"
+    },
+    {
+      "id": 10,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "用7～9的乘法口诀求商",
+      "question": "81÷9等于多少？",
+      "options": [],
+      "answer": "9",
+      "explanation": "九九八十一。"
+    },
+    {
+      "id": 11,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "用7～9的乘法口诀求商",
+      "question": "计算64÷8可用哪句口诀？",
+      "options": [
+        "八八六十四",
+        "七八五十六",
+        "六八四十八",
+        "八九七十二"
+      ],
+      "answer": "八八六十四",
+      "explanation": "8乘8等于64。"
+    },
+    {
+      "id": 12,
+      "type": "true_false",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "用7～9的乘法口诀求商",
+      "question": "用8×7=56能检查56÷8=7。",
+      "options": [],
+      "answer": "对",
+      "explanation": "商乘除数等于被除数，计算正确。"
+    }
+  ],
+  "knowledge": {
+    "point": "用7～9的乘法口诀求商",
+    "core_concept": "用乘法口诀求除法的商，并通过乘法验算。",
+    "key_formula": "想除数乘几等于被除数。",
+    "common_mistakes": [
+      "读清除数，不能看到同样的被除数就用同一个商。"
+    ],
+    "tips": "先说口诀，再列除法算式。"
+  }
+}

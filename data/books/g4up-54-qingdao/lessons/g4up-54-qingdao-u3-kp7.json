@@ -1,0 +1,103 @@
+{
+  "id": "g4up-54-qingdao-u3-kp7",
+  "title": "乘法交换律",
+  "bookId": "g4up-54-qingdao",
+  "unitNumber": 3,
+  "unitTitle": "三 快乐农场——运算律",
+  "kpIndex": 6,
+  "kpTotal": 16,
+  "questions": [
+    {
+      "answer": "12×5=5×12",
+      "difficulty": 1,
+      "explanation": "第一项只交换了两个因数的位置；第二项改变乘法分组，第三项交换加数，第四项等式不成立。",
+      "knowledge_point": "乘法交换律",
+      "options": [
+        "12×5=5×12",
+        "(12×5)×3=12×(5×3)",
+        "12+5=5+12",
+        "12÷5=5÷12"
+      ],
+      "question": "下列哪个等式体现乘法交换律？",
+      "type": "choice",
+      "id": 30037,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "9×4与4×9只交换了两个因数的位置，积都是36。",
+      "knowledge_point": "乘法交换律",
+      "options": [],
+      "question": "判断：根据乘法交换律，可以确定9×4=4×9。",
+      "type": "true_false",
+      "id": 30038,
+      "score": 10
+    },
+    {
+      "answer": "37",
+      "difficulty": 1,
+      "explanation": "交换37和6的位置，得到37×6=6×37，所以应填37。",
+      "knowledge_point": "乘法交换律",
+      "options": [],
+      "question": "根据乘法交换律，在37×6=6×□中填数。填写准确的整数。",
+      "type": "calculation",
+      "id": 30039,
+      "score": 10
+    },
+    {
+      "answer": "4×18",
+      "difficulty": 1,
+      "explanation": "交换18和4的位置得到4×18。其他选项改变了运算或增加了因数。",
+      "knowledge_point": "乘法交换律",
+      "options": [
+        "4×18",
+        "18+4",
+        "18÷4",
+        "4×(18×2)"
+      ],
+      "question": "只运用乘法交换律，18×4可以改写成哪个算式？",
+      "type": "choice",
+      "id": 30040,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "乘法交换律适用于乘法，不能套用到除法。48÷8=6，而8÷48不等于6。",
+      "knowledge_point": "乘法交换律",
+      "options": [],
+      "question": "判断：因为乘法有交换律，所以48÷8也可以交换成8÷48，商不变。",
+      "type": "true_false",
+      "id": 30041,
+      "score": 10
+    },
+    {
+      "answer": "交换两个因数的位置",
+      "difficulty": 2,
+      "explanation": "从29×14变成14×29，只交换了两个因数的位置，没有改变数值、运算或分组。",
+      "knowledge_point": "乘法交换律",
+      "options": [
+        "改变三个因数的分组",
+        "交换两个因数的位置",
+        "把乘法改成除法",
+        "交换两个加数的位置"
+      ],
+      "question": "等式29×14=14×29中，等号两边的算式发生了哪一种变化？",
+      "type": "choice",
+      "id": 30042,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "交换因数位置时改变了因数的数值或运算符号。",
+      "把交换因数的位置与改变因数的分组混淆。",
+      "把乘法交换律错误地推广到除法。"
+    ],
+    "core_concept": "两个数相乘，交换两个因数的位置，积不变，这叫乘法交换律。可以通过举例比较交换前后的积来认识这一规律，并用字母表示。",
+    "key_formula": "a×b=b×a",
+    "point": "乘法交换律",
+    "tips": "辨认乘法交换律时，要看两个因数是否保持不变、是否只交换了位置，并确认运算仍是乘法。乘法交换律和加法交换律属于不同的运算规律。"
+  }
+}

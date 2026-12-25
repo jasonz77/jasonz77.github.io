@@ -1,0 +1,117 @@
+{
+  "id": "g3up-beishida-2026-u3-kp1",
+  "title": "捐书",
+  "bookId": "g3up-beishida-2026",
+  "unitNumber": 3,
+  "unitTitle": "大数加与减（二）",
+  "kpIndex": 0,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "type": "choice",
+      "question": "计算：426+292=？",
+      "options": [
+        "728",
+        "708",
+        "718",
+        "818"
+      ],
+      "answer": "718",
+      "explanation": "相同数位对齐相加，得718。",
+      "knowledge_point": "捐书",
+      "difficulty": 1,
+      "score": 10,
+      "id": 30001
+    },
+    {
+      "type": "choice",
+      "question": "计算：296+110=？",
+      "options": [
+        "506",
+        "406",
+        "396",
+        "416"
+      ],
+      "answer": "406",
+      "explanation": "相同数位对齐相加，得406。",
+      "knowledge_point": "捐书",
+      "difficulty": 1,
+      "score": 10,
+      "id": 30002
+    },
+    {
+      "type": "choice",
+      "question": "计算：371+287=？",
+      "options": [
+        "648",
+        "658",
+        "668",
+        "758"
+      ],
+      "answer": "658",
+      "explanation": "相同数位对齐相加，得658。",
+      "knowledge_point": "捐书",
+      "difficulty": 1,
+      "score": 10,
+      "id": 30003
+    },
+    {
+      "type": "choice",
+      "question": "计算：390+326=？",
+      "options": [
+        "816",
+        "726",
+        "716",
+        "706"
+      ],
+      "answer": "716",
+      "explanation": "相同数位对齐相加，得716。",
+      "knowledge_point": "捐书",
+      "difficulty": 1,
+      "score": 10,
+      "id": 30004
+    },
+    {
+      "type": "choice",
+      "question": "计算：412+194=？",
+      "options": [
+        "596",
+        "616",
+        "606",
+        "706"
+      ],
+      "answer": "606",
+      "explanation": "相同数位对齐相加，得606。",
+      "knowledge_point": "捐书",
+      "difficulty": 1,
+      "score": 10,
+      "id": 30005
+    },
+    {
+      "type": "choice",
+      "question": "计算：202+172=？",
+      "options": [
+        "364",
+        "374",
+        "384",
+        "474"
+      ],
+      "answer": "374",
+      "explanation": "相同数位对齐相加，得374。",
+      "knowledge_point": "捐书",
+      "difficulty": 1,
+      "score": 10,
+      "id": 30006
+    }
+  ],
+  "knowledge": {
+    "point": "捐书",
+    "core_concept": "本课学习捐书，结合教材情境理解方法并能解决简单问题。",
+    "key_formula": "见教材例题",
+    "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+    "common_mistakes": [
+      "没有读清题目条件就列式。",
+      "计算后忘记检查或写单位。"
+    ]
+  }
+}

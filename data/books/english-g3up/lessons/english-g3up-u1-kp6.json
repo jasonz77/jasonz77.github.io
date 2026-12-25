@@ -1,0 +1,98 @@
+{
+  "id": "english-g3up-u1-kp6",
+  "title": "物品持有表达",
+  "bookId": "english-g3up",
+  "unitNumber": 1,
+  "unitTitle": "Hello!",
+  "kpIndex": 5,
+  "kpTotal": 15,
+  "questions": [
+    {
+      "type": "true_false",
+      "score": 2,
+      "difficulty": 2,
+      "knowledge_point": "物品持有表达",
+      "question": "在句子“I have an eraser.”中，使用“an”是因为“eraser”以元音音素开头。",
+      "options": [],
+      "answer": "对",
+      "explanation": "a 或 an 要根据后面单词开头的发音来选择。“eraser”开头是元音音素，所以它前面用 an。",
+      "id": 4
+    },
+    {
+      "type": "choice",
+      "score": 5,
+      "difficulty": 1,
+      "knowledge_point": "物品持有表达",
+      "question": "选择表示“我有一把尺子”的句子中缺少的词：I _______ a ruler.",
+      "options": [
+        "is",
+        "am",
+        "have",
+        "has"
+      ],
+      "answer": "have",
+      "explanation": "题目要求表达“我有”，英语用 I have，所以空格填 have。I am 表示“我是”，不符合题目给定的意思。",
+      "id": 7
+    },
+    {
+      "type": "fill_blank_text",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "物品持有表达",
+      "question": "把句子里的 has 改正确，只写一个词：I has an orange. 答：___",
+      "options": [],
+      "answer": "have",
+      "explanation": "主语是 I 时，表示“有”要用 have，所以句子应为“I have an orange.”",
+      "id": 23
+    },
+    {
+      "type": "fill_blank_text",
+      "score": 3,
+      "difficulty": 1,
+      "knowledge_point": "物品持有表达",
+      "question": "填入 a 或 an，只写一个词：I have ___ crayon.",
+      "options": [],
+      "answer": "a",
+      "explanation": "“crayon”开头是辅音音素，因此它前面用 a。",
+      "id": 29
+    },
+    {
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "物品持有表达",
+      "question": "下面哪句话表示“我有一个包”？",
+      "options": [
+        "I have an bag.",
+        "I has a bag.",
+        "I have a bag.",
+        "I am a bag."
+      ],
+      "answer": "I have a bag.",
+      "explanation": "表示“我有”要用“I have”；“bag”开头是辅音音素，前面用 a。因此正确表达是“I have a bag.”",
+      "id": 30
+    },
+    {
+      "type": "true_false",
+      "score": 2,
+      "difficulty": 1,
+      "knowledge_point": "物品持有表达",
+      "question": "“I am a pen.”可以表示“我有一支钢笔”。",
+      "options": [],
+      "answer": "错",
+      "explanation": "“I am”表示“我是……”，“I have”才表示“我有……”。所以“I am a pen.”不能表示“我有一支钢笔”。",
+      "id": 31
+    }
+  ],
+  "knowledge": {
+    "point": "物品持有表达",
+    "core_concept": "用“I have ...”表示“我有……”。说一种物品时，通常在物品名称前加 a 或 an。a 还是 an，要听后面单词开头的音：辅音音素开头用 a，元音音素开头用 an。例如：“I have a toy.”表示“我有一个玩具”；“I have an apple.”表示“我有一个苹果”。",
+    "key_formula": "表达“我有一种物品”：I have + a/an + 物品名称。",
+    "tips": "先确定句子表达的是“我有”，用 I have 开头；再听物品名称的第一个音，选择 a 或 an；最后检查物品名称前是否有冠词。判断 a 或 an 要依据后面单词开头的音，而不是只看首字母。",
+    "common_mistakes": [
+      "把“I have”写成“I has”；主语 I 后表示“有”时用 have。",
+      "漏掉物品名称前的 a 或 an，例如把“I have a toy.”写成“I have toy.”。",
+      "只看单词的首字母选冠词，忽略开头的发音，例如把“an apple”误写成“a apple”。"
+    ]
+  }
+}

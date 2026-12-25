@@ -1,0 +1,114 @@
+{
+  "id": "english-g5up-54-luke-u5-kp1",
+  "title": "What club would you like to join?",
+  "bookId": "english-g5up-54-luke",
+  "unitNumber": 5,
+  "unitTitle": "Unit 5 Sports",
+  "kpIndex": 0,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "I like basketball.",
+      "difficulty": 1,
+      "explanation": "问题要求表达喜欢的运动，只有I like basketball直接表达“我喜欢篮球”。",
+      "knowledge_point": "What club would you like to join?",
+      "options": [
+        "I like basketball.",
+        "I’m playing basketball.",
+        "Try again, please.",
+        "I played football yesterday."
+      ],
+      "question": "你想用英语说“我喜欢篮球”，回答“What sport do you like?”。应选择哪句？",
+      "type": "choice",
+      "id": 50001,
+      "score": 10
+    },
+    {
+      "answer": "Would you like to join the Basketball Club?",
+      "difficulty": 1,
+      "explanation": "Would you like to join…?询问是否愿意加入；其余问题询问正在做什么、获胜者或过去的运动。",
+      "knowledge_point": "What club would you like to join?",
+      "options": [
+        "Would you like to join the Basketball Club?",
+        "What are they doing now?",
+        "Who won the football match?",
+        "What sport did you play yesterday?"
+      ],
+      "question": "请选择问句，询问同伴是否愿意加入篮球俱乐部。",
+      "type": "choice",
+      "id": 50002,
+      "score": 10
+    },
+    {
+      "answer": "swimming",
+      "difficulty": 1,
+      "explanation": "表达擅长游泳用be good at swimming；这里at后使用swimming。",
+      "knowledge_point": "What club would you like to join?",
+      "options": [
+        "swam",
+        "swimming",
+        "swims",
+        "swim"
+      ],
+      "question": "选择正确的词，表达“我擅长游泳”：I’m good at ____.",
+      "type": "choice",
+      "id": 50003,
+      "score": 10
+    },
+    {
+      "answer": "Don’t worry. Try again!",
+      "difficulty": 1,
+      "explanation": "这句话表示“别担心，再试一次”，符合失误后安慰和鼓励同伴的情境。",
+      "knowledge_point": "What club would you like to join?",
+      "options": [
+        "He’s running to the basket.",
+        "We won the match yesterday.",
+        "Don’t worry. Try again!",
+        "I like table tennis."
+      ],
+      "question": "同伴练球失误，有些担心。你想说“别担心，再试一次”，应选择哪句话？",
+      "type": "choice",
+      "id": 50004,
+      "score": 10
+    },
+    {
+      "answer": "likes",
+      "difficulty": 2,
+      "explanation": "Peter是第三人称单数，介绍他的爱好时用likes。",
+      "knowledge_point": "What club would you like to join?",
+      "options": [
+        "like",
+        "likes",
+        "liking",
+        "to like"
+      ],
+      "question": "调查记录显示Peter喜欢游泳和乒乓球。选择正确的词完成汇报：Peter ____ swimming and table tennis.",
+      "type": "choice",
+      "id": 50005,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "已给出的调查记录说明她想加入游泳俱乐部。喜欢篮球不等于一定想加入篮球俱乐部。",
+      "knowledge_point": "What club would you like to join?",
+      "options": [],
+      "question": "调查记录：May喜欢篮球，但她说“I’d like to join the Swimming Club.” 判断：根据这份记录，可以汇报“May想加入篮球俱乐部”。",
+      "type": "true_false",
+      "id": 50006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "What sport do you like?询问喜欢的运动；What club would you like to join?询问想加入的俱乐部，不能混为一问。",
+      "I’m good at swimming.是陈述擅长游泳，不是问句；at后不能在这里直接写swim。",
+      "I’d like to join中的to不能漏掉；课文俱乐部名称用the加完整名称，如the Football Club。",
+      "介绍他人时注意第三人称形式：Peter likes…和He wants to join…。"
+    ],
+    "core_concept": "认识Table Tennis Club、Football Club、Basketball Club和Swimming Club。用What sport do you like?询问运动爱好，用I like…回答；用I’m good at…陈述擅长的项目。用What club would you like to join?询问入会意愿，用I’d like to join the…Club.回答，也可用Would you like to join…?询问是否愿意加入。用Don’t worry. Try again!安慰和鼓励失误的同伴，并尝试调查、汇报他人的爱好与选择。",
+    "key_formula": "What sport do you like? — I like basketball.\nWhat club would you like to join? — I’d like to join the Swimming Club.\nI’m good at swimming.\nPeter likes swimming. He wants to join the Swimming Club.",
+    "point": "What club would you like to join?",
+    "tips": "把“喜欢什么”“擅长什么”“想加入哪个俱乐部”分别记录，不要只凭爱好推断入会选择。汇报同伴时，先确认调查所得信息，再使用likes、wants等形式。遇到同伴失误，可用Don’t worry. Try again!鼓励。"
+  }
+}

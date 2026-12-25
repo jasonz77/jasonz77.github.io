@@ -1,0 +1,97 @@
+{
+  "id": "science-g4down-u2-kp23",
+  "title": "导体定义",
+  "bookId": "science-g4down",
+  "unitNumber": 2,
+  "unitTitle": "电路",
+  "kpIndex": 22,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "导体",
+      "difficulty": 1,
+      "explanation": "容易让电流通过的物体叫作导体。",
+      "knowledge_point": "导体定义",
+      "options": [],
+      "question": "容易让电流通过的物体被称作（ ）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "铜是金属，容易让电流通过，属于导体。",
+      "knowledge_point": "导体定义",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "铜线是导体。（ ）",
+      "score": 5,
+      "type": "true_false",
+      "id": 135
+    },
+    {
+      "answer": "错误",
+      "difficulty": 1,
+      "explanation": "橡胶通常不容易让电流通过，是绝缘体。",
+      "knowledge_point": "导体定义",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "橡胶通常容易让电流通过，所以它是导体。（ ）",
+      "score": 5,
+      "type": "true_false",
+      "id": 136
+    },
+    {
+      "answer": "导体",
+      "difficulty": 2,
+      "explanation": "石墨能够让电流通过，因此属于导体。",
+      "knowledge_point": "导体定义",
+      "options": [],
+      "question": "石墨虽然不是金属，但也能导电，属于（ ）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 137
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "金属通常容易让电流通过，是常见的导体；塑料和橡胶通常是绝缘体。",
+      "knowledge_point": "导体定义",
+      "options": [
+        "A. 塑料尺",
+        "B. 铝片",
+        "C. 橡皮擦"
+      ],
+      "question": "下面哪种物体通常是导体？",
+      "score": 5,
+      "type": "choice",
+      "id": 138
+    },
+    {
+      "answer": "小灯泡亮了，说明钥匙能让电流通过，钥匙是导体。",
+      "difficulty": 2,
+      "explanation": "在电路中接入钥匙后小灯泡亮了，说明钥匙所在部分能够让电流通过，因此钥匙属于导体。实验应使用安全的低压电路。",
+      "knowledge_point": "导体定义",
+      "options": [],
+      "question": "把一把金属钥匙接入安全的低压电路后，小灯泡亮了。这个现象说明什么？钥匙属于哪一类物体？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 139
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把“导体”误认为只有金属；一些非金属材料也能导电。",
+      "认为导体能让电流轻易通过，就可以直接用手触摸通电的导体。"
+    ],
+    "core_concept": "容易让电流通过的物体叫作导体。常见导体有铜、铁、铝等金属，以及石墨和含有杂质的水等。导体的作用是让电流通过，但接触带电导体仍可能触电，不能因为它能导电就随意触摸。",
+    "key_formula": "导体：容易让电流通过的物体。",
+    "point": "导体定义",
+    "tips": "判断一种材料是否属于导体，可以根据它是否容易让电流通过来判断。日常生活中不要用手触碰电线或其他带电物体。"
+  }
+}

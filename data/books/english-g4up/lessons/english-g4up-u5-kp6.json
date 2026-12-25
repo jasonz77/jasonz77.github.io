@@ -1,0 +1,102 @@
+{
+  "id": "english-g4up-u5-kp6",
+  "title": "语音规律",
+  "bookId": "english-g4up",
+  "unitNumber": 5,
+  "unitTitle": "Dinner's ready",
+  "kpIndex": 5,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "me、we、he 中的字母 e 都发长音 /iː/。",
+      "knowledge_point": "语音规律",
+      "options": [],
+      "question": "在 me, we, he 单词中，字母 e 的发音相同。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "cat 中的 a 通常发短音 /æ/，与 bag、map 中的 a 发音相同。",
+      "knowledge_point": "语音规律",
+      "options": [
+        "A. cake",
+        "B. bag",
+        "C. name",
+        "D. make"
+      ],
+      "question": "下面哪个单词中的字母 a 与 cat 中的 a 发音相同？",
+      "score": 2,
+      "type": "choice",
+      "id": 51
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "sun、bus、cup 中的 u 通常都发短音 /ʌ/。",
+      "knowledge_point": "语音规律",
+      "options": [],
+      "question": "sun, bus, cup 中的字母 u 发音相同。",
+      "score": 2,
+      "type": "true_false",
+      "id": 52
+    },
+    {
+      "answer": "A",
+      "difficulty": 2,
+      "explanation": "在 ship 中，字母组合 sh 通常发 /ʃ/；shop 中的 sh 发音相同。",
+      "knowledge_point": "语音规律",
+      "options": [
+        "A. shop",
+        "B. sip",
+        "C. cap",
+        "D. tip"
+      ],
+      "question": "下面哪个单词中的 sh 与 ship 中的 sh 发音相同？",
+      "score": 2,
+      "type": "choice",
+      "id": 53
+    },
+    {
+      "answer": "长音 /iː/",
+      "difficulty": 1,
+      "explanation": "在 he 中，字母 e 发长音 /iː/，we、me 中也有相同的发音。",
+      "knowledge_point": "语音规律",
+      "options": [],
+      "question": "he 中的字母 e 通常发什么音？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 54
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "在 cake 中，词尾不发音的 e 使前面的 a 通常发字母名称音 /eɪ/；cat 中的 a 发短音 /æ/。",
+      "knowledge_point": "语音规律",
+      "options": [
+        "A. cat",
+        "B. cake",
+        "C. bag",
+        "D. map"
+      ],
+      "question": "下面哪个单词中的字母 a 通常发 /eɪ/？",
+      "score": 2,
+      "type": "choice",
+      "id": 55
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要只看单词中的某个字母来判断发音，还要结合字母所在的位置和单词整体来读。",
+      "看到字母 e 不要一律读成同一个音；它在不同单词中的发音可能不同。"
+    ],
+    "core_concept": "学习常见字母及字母组合的发音规律，并通过比较、朗读和归类，发现拼写与发音之间的联系。",
+    "key_formula": "观察拼写 → 找出相同字母或字母组合 → 听辨并比较发音 → 归纳规律。",
+    "point": "语音规律",
+    "tips": "可以把含有相同字母或字母组合的单词放在一起读一读，再比较它们的发音。遇到不确定的单词时，先尝试运用已学规律，再通过听读或查词典确认。"
+  }
+}

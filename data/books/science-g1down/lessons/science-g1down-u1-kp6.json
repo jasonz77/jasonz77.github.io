@@ -1,0 +1,108 @@
+{
+  "id": "science-g1down-u1-kp6",
+  "title": "物质在水中的溶解现象",
+  "bookId": "science-g1down",
+  "unitNumber": 1,
+  "unitTitle": "我们周围的物体",
+  "kpIndex": 5,
+  "kpTotal": 10,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "小石子不会溶解在水中，搅拌后仍能看见，也可能沉在杯底。",
+      "knowledge_point": "物质在水中的溶解现象",
+      "options": [],
+      "question": "小石子放入水中，经过搅拌可以完全化在水里。",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "食盐",
+      "difficulty": 2,
+      "explanation": "食盐放入水中搅拌后会均匀分散，肉眼看不见，这种现象叫溶解。沙子、木屑和铁钉不会像食盐那样溶解。",
+      "knowledge_point": "物质在水中的溶解现象",
+      "options": [
+        "沙子",
+        "木屑",
+        "食盐",
+        "铁钉"
+      ],
+      "question": "下列物质放入水中，能够溶解的是（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 12
+    },
+    {
+      "answer": "褐色",
+      "difficulty": 2,
+      "explanation": "红糖中的颜色会随着红糖一起分散到水中，使水呈现褐色。",
+      "knowledge_point": "物质在水中的溶解现象",
+      "options": [
+        "红色",
+        "褐色",
+        "蓝色",
+        "不变色"
+      ],
+      "question": "红糖溶解在水中后，水的颜色会变（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 18
+    },
+    {
+      "answer": "溶解",
+      "difficulty": 2,
+      "explanation": "食盐放入水中后均匀分散，肉眼看不见，这种现象叫作溶解。食盐并没有消失，仍然在水中。",
+      "knowledge_point": "物质在水中的溶解现象",
+      "options": [],
+      "question": "食盐放入水中“消失”了，这种现象叫作（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "白糖",
+      "difficulty": 1,
+      "explanation": "白糖放入水中搅拌后会均匀分散，肉眼看不见，说明它能溶解在水中。",
+      "knowledge_point": "物质在水中的溶解现象",
+      "options": [
+        "白糖",
+        "小石子",
+        "沙子",
+        "铁钉"
+      ],
+      "question": "下列哪种物质放入水中搅拌后，通常能溶解？",
+      "score": 5,
+      "type": "choice",
+      "id": 47
+    },
+    {
+      "answer": "食盐仍在水中，只是肉眼看不见",
+      "difficulty": 2,
+      "explanation": "食盐溶解后仍然在水中，只是肉眼看不见，也不会变成其他物质。",
+      "knowledge_point": "物质在水中的溶解现象",
+      "options": [
+        "食盐消失了，水里什么也没有",
+        "食盐仍在水中，只是肉眼看不见",
+        "食盐变成了小石子",
+        "水变成了沙子"
+      ],
+      "question": "把少量食盐放入水中，搅拌至看不见后，哪种说法正确？",
+      "score": 5,
+      "type": "choice",
+      "id": 48
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把物质看不见了误认为它不见了；食盐溶解后仍在水中。",
+      "认为搅拌能让所有物质都溶解；沙子、小石子等通常不会溶解在水中。",
+      "把物质沉到杯底或浮在水面当作溶解；这说明它还没有均匀分散在水中。"
+    ],
+    "core_concept": "有些物质放入水中后，会均匀地分散在水里，肉眼看不见，也不容易再分开，这种现象叫溶解。食盐、白糖等能溶解在水中；沙子、小石子等不能溶解在水中。溶解后，物质仍然在水里。",
+    "key_formula": "物质放入水中并均匀分散、肉眼看不见 → 可能发生了溶解",
+    "point": "物质在水中的溶解现象",
+    "tips": "可以把少量食盐、白糖、沙子分别放入清水中，轻轻搅拌并观察。注意使用干净的容器，不要品尝实验材料。"
+  }
+}

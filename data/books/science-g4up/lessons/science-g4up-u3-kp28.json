@@ -1,0 +1,98 @@
+{
+  "id": "science-g4up-u3-kp28",
+  "title": "反冲力特征",
+  "bookId": "science-g4up",
+  "unitNumber": 3,
+  "unitTitle": "运动和力",
+  "kpIndex": 27,
+  "kpTotal": 29,
+  "questions": [
+    {
+      "answer": "反冲力",
+      "difficulty": 2,
+      "explanation": "物体喷出气体时，会受到与喷气方向相反的推力，这种力叫反冲力。",
+      "knowledge_point": "反冲力特征",
+      "options": [],
+      "question": "气球喷气时，产生一个和喷气方向相反的推力，这个力叫（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "气球里的空气向后喷出，气球受到的反冲力方向与喷气方向相反，所以向前运动。",
+      "knowledge_point": "反冲力特征",
+      "options": [
+        "A. 与喷气方向相同",
+        "B. 与喷气方向相反",
+        "C. 与喷气方向垂直",
+        "D. 没有固定关系"
+      ],
+      "question": "气球里的空气向后喷出时，气球受到的反冲力方向是怎样的？",
+      "score": 5,
+      "type": "choice",
+      "id": 165
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "反冲力的方向与喷出物的运动方向相反。",
+      "knowledge_point": "反冲力特征",
+      "options": [],
+      "question": "物体向一个方向喷出气体时，通常会受到方向相反的反冲力。",
+      "score": 5,
+      "type": "true_false",
+      "id": 166
+    },
+    {
+      "answer": "相反",
+      "difficulty": 2,
+      "explanation": "反冲力方向与喷出物喷出的方向相反。",
+      "knowledge_point": "反冲力特征",
+      "options": [],
+      "question": "喷出物的运动方向和物体受到的反冲力方向是（___）的。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 167
+    },
+    {
+      "answer": "C",
+      "difficulty": 2,
+      "explanation": "火箭向后喷出燃气，受到向前的反冲力，因此能向前运动。",
+      "knowledge_point": "反冲力特征",
+      "options": [
+        "A. 火箭向前喷出燃气，受到向前的反冲力",
+        "B. 火箭没有喷出物，所以受到向前的反冲力",
+        "C. 火箭向后喷出燃气，受到向前的反冲力",
+        "D. 火箭向后喷出燃气，受到向后的反冲力"
+      ],
+      "question": "火箭向前运动时，下面哪种说法符合反冲力的特点？",
+      "score": 5,
+      "type": "choice",
+      "id": 168
+    },
+    {
+      "answer": "向右",
+      "difficulty": 2,
+      "explanation": "水向左喷出，水枪受到方向相反的反冲力，因此受到向右的推力。",
+      "knowledge_point": "反冲力特征",
+      "options": [],
+      "question": "水枪向左喷出水时，水枪受到的反冲力大致朝（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 169
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把反冲力的方向说成与喷出物运动方向相同；实际上，反冲力方向与喷出物喷出的方向相反。",
+      "认为只有气体喷出时才会产生反冲力；物体向后喷出液体或抛出物体时，也可能产生反冲运动。",
+      "把反冲力误认为是物体自身向前运动的方向，而忽略了它与喷出物之间的相互作用。"
+    ],
+    "core_concept": "物体向一个方向喷出气体、液体或其他物体时，会受到一个方向相反的推力，这种力叫反冲力。反冲力可以使物体运动，例如放开充气气球后，气球会向喷气的反方向运动。",
+    "key_formula": "方向关系：物体运动方向与喷出物运动方向相反。小学阶段通常不要求计算反冲力的大小。",
+    "point": "反冲力特征",
+    "tips": "判断反冲方向时，先找出气体、液体或其他物体喷出的方向，再判断物体受到的反冲力方向：两者相反。可以用放开充气气球的实验观察这一现象。"
+  }
+}

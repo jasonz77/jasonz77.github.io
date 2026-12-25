@@ -1,0 +1,95 @@
+{
+  "id": "english-g5down-u4-kp25",
+  "title": "询问时间",
+  "bookId": "english-g5down",
+  "unitNumber": 4,
+  "unitTitle": "When is the art show?",
+  "kpIndex": 24,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "When,is,the,art,show,?",
+      "difficulty": 1,
+      "explanation": "询问活动时间的语序是“When + is + 活动名称?”，因此组成“When is the art show?”",
+      "knowledge_point": "询问时间",
+      "options": [
+        "the",
+        "show",
+        "When",
+        "is",
+        "art",
+        "?"
+      ],
+      "question": "连词成句：the, show, When, is, art, ?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "When is the school trip?",
+      "difficulty": 1,
+      "explanation": "询问某项活动在什么时候举行，可用“When is + 活动名称?”",
+      "knowledge_point": "询问时间",
+      "options": [],
+      "question": "根据中文写出句子：学校旅行在什么时候？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 147
+    },
+    {
+      "answer": "It’s at three o’clock.",
+      "difficulty": 1,
+      "explanation": "回答活动举行的时间，可用“It’s at + 时间.”；表示具体钟点时，时间前用at。",
+      "knowledge_point": "询问时间",
+      "options": [],
+      "question": "补全对话：—When is the party? —It’s ___ three o’clock.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 148
+    },
+    {
+      "answer": "What time is it?",
+      "difficulty": 2,
+      "explanation": "询问现在几点钟，常用“What time is it?”",
+      "knowledge_point": "询问时间",
+      "options": [],
+      "question": "根据中文写出句子：现在几点钟？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 149
+    },
+    {
+      "answer": "It’s seven o’clock.",
+      "difficulty": 2,
+      "explanation": "回答“What time is it?”时，可以用“It’s + 钟点.”；整点可用“数字 + o’clock”表达。",
+      "knowledge_point": "询问时间",
+      "options": [],
+      "question": "现在是七点整。用英语回答“What time is it?”",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 150
+    },
+    {
+      "answer": "When is the English class? — It’s at nine o’clock.",
+      "difficulty": 2,
+      "explanation": "询问英语课的时间用“When is the English class?”；回答活动时间用“It’s at + 时间.”",
+      "knowledge_point": "询问时间",
+      "options": [],
+      "question": "看提示完成对话：English class / 9:00。写出“英语课在什么时候？”及回答。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 151
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把When放在be动词后面。",
+      "询问活动时间时，常用句型“When is + 活动？”；回答时可用“It’s at + 时间.”。",
+      "询问具体钟点时，可以说“What time is it?”，回答可用“It’s + 时间.”。"
+    ],
+    "core_concept": "询问时间常用“When is …?”询问某项活动在什么时候举行；询问现在几点钟常用“What time is it?”。",
+    "key_formula": "When is + 活动？— It’s at + 时间.；What time is it? — It’s + 时间.",
+    "point": "询问时间",
+    "tips": "先判断是询问活动时间还是现在的钟点：活动时间用“When is …?”，现在几点用“What time is it?”。回答活动时间时，时间前通常用at。"
+  }
+}

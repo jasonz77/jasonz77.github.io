@@ -1,0 +1,99 @@
+{
+  "id": "english-g4up-u5-kp25",
+  "title": "祈使句",
+  "bookId": "english-g4up",
+  "unitNumber": 5,
+  "unitTitle": "Dinner's ready",
+  "kpIndex": 24,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "Please help yourself.",
+      "difficulty": 2,
+      "explanation": "祈使句以动词原形help开头；Please放在句首表示客气。help yourself意为“请自便”。",
+      "knowledge_point": "祈使句",
+      "options": [
+        "yourself",
+        "help",
+        "Please"
+      ],
+      "question": "将下列单词连成句子：[yourself, help, Please]",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    },
+    {
+      "answer": "Open the door, please.",
+      "difficulty": 1,
+      "explanation": "这是请求对方开门的祈使句。动词用原形open，please放在句末表示客气。",
+      "knowledge_point": "祈使句",
+      "options": [],
+      "question": "用“open, the door, please”组成一个客气的祈使句。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 146
+    },
+    {
+      "answer": "Don't run in the classroom.",
+      "difficulty": 2,
+      "explanation": "祈使句的否定形式是Don't + 动词原形。run保持原形，表示“不要在教室里跑”。",
+      "knowledge_point": "祈使句",
+      "options": [],
+      "question": "把句子改成否定祈使句：Run in the classroom.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 147
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "祈使句表示请求或命令，动词用原形。Please sit down. 是正确表达；A缺少Don't，C中的sits不符合祈使句结构。",
+      "knowledge_point": "祈使句",
+      "options": [
+        "A. Please sits down.",
+        "B. Please sit down.",
+        "C. Don't sits down."
+      ],
+      "question": "下列哪个句子是正确的祈使句？",
+      "score": 5,
+      "type": "choice",
+      "id": 148
+    },
+    {
+      "answer": "True",
+      "difficulty": 1,
+      "explanation": "肯定祈使句通常以动词原形开头，并省略主语you。",
+      "knowledge_point": "祈使句",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "判断正误：祈使句通常省略主语you，动词用原形。",
+      "score": 5,
+      "type": "true_false",
+      "id": 149
+    },
+    {
+      "answer": "Don't",
+      "difficulty": 2,
+      "explanation": "祈使句的否定形式为Don't + 动词原形，因此空格处填Don't。",
+      "knowledge_point": "祈使句",
+      "options": [],
+      "question": "填空：______ touch the hot stove.（不要碰热炉子。）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 150
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "祈使句通常省略主语you，动词使用原形。",
+      "否定祈使句要在动词原形前加Don't。",
+      "表示客气时，Please可以放在句首或句末。"
+    ],
+    "core_concept": "祈使句用来表示命令、请求、建议或提醒，通常以动词原形开头，省略主语you。句末常用句号；表示强烈命令时也可用感叹号。",
+    "key_formula": "肯定句：动词原形（+其他）；否定句：Don't + 动词原形（+其他）；客气表达：Please + 动词原形（+其他）或动词原形（+其他）+ please。",
+    "point": "祈使句",
+    "tips": "看到句子是在让某人做或不要做某事时，可以判断它是祈使句。先找动词原形；若是否定要求，注意Don't放在动词原形前。"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "g4down-54-qingdao-u1-kp3",
+  "title": "解加减方程与检验",
+  "bookId": "g4down-54-qingdao",
+  "unitNumber": 1,
+  "unitTitle": "一 走进动物园——简易方程",
+  "kpIndex": 2,
+  "kpTotal": 9,
+  "questions": [
+    {
+      "answer": "17",
+      "difficulty": 1,
+      "explanation": "两边同时减去9，得x=26−9=17。检验：17+9=26。",
+      "knowledge_point": "解加减方程与检验",
+      "options": [],
+      "question": "解方程x+9=26，并自行代入检验。只填写x的值，按整数填写。",
+      "type": "calculation",
+      "id": 10013,
+      "score": 10
+    },
+    {
+      "answer": "21",
+      "difficulty": 1,
+      "explanation": "两边同时加上13，得x=8+13=21。检验：21−13=8。",
+      "knowledge_point": "解加减方程与检验",
+      "options": [],
+      "question": "解方程x−13=8，并自行代入检验。只填写x的值，按整数填写。",
+      "type": "calculation",
+      "id": 10014,
+      "score": 10
+    },
+    {
+      "answer": "24",
+      "difficulty": 2,
+      "explanation": "两边同时加上x，得40=16+x；再两边同时减去16，得24=x，即x=24。检验：40−24=16。",
+      "knowledge_point": "解加减方程与检验",
+      "options": [],
+      "question": "解方程40−x=16，并自行代入检验。只填写x的值，按整数填写。",
+      "type": "calculation",
+      "id": 10015,
+      "score": 10
+    },
+    {
+      "answer": "3.2",
+      "difficulty": 2,
+      "explanation": "两边同时减去2.8，得x=6−2.8=3.2。检验：3.2+2.8=6。",
+      "knowledge_point": "解加减方程与检验",
+      "options": [],
+      "question": "解方程x+2.8=6，并自行代入检验。只填写x的值，按一位小数填写。",
+      "type": "calculation",
+      "id": 10016,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "方程的解是使两边相等的未知数的值，求这个值的过程才叫解方程。",
+      "knowledge_point": "解加减方程与检验",
+      "options": [],
+      "question": "“方程的解”是指求出未知数的值的整个过程。这个说法对吗？",
+      "type": "true_false",
+      "id": 10017,
+      "score": 10
+    },
+    {
+      "answer": "4.5",
+      "difficulty": 2,
+      "explanation": "两边同时减去3，得x=7.5−3=4.5。检验：4.5+3=7.5。",
+      "knowledge_point": "解加减方程与检验",
+      "options": [],
+      "question": "解方程x+3=7.5，并自行代入检验。只填写x的值，按一位小数填写。",
+      "type": "calculation",
+      "id": 10018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "解方程时只改变等式的一边。",
+      "求未知减数时，把被减数与差的关系弄反。",
+      "把方程的解这个数值与解方程这个过程混淆。",
+      "检验时没有代入原方程，或没有比较左右两边。",
+      "小数加减时没有对齐小数点。"
+    ],
+    "core_concept": "使方程左右两边相等的未知数的值，叫作方程的解；求方程解的过程叫作解方程。解加减方程时，利用等式的加减性质使未知数单独留在一边。未知数是减数时，可以先在两边同时加上未知数，再在两边同时减去已知的差。检验要把求得的值代入原方程，计算并比较左右两边。",
+    "key_formula": "",
+    "point": "解加减方程与检验",
+    "tips": "书写时先写“解：”，每一步在等式两边进行相同操作，最后写出x的值。检验可以写“方程左边=代入后的算式=计算结果=方程右边”，确认相等后说明该值是原方程的解。"
+  }
+}

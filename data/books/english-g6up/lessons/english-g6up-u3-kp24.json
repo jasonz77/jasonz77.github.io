@@ -1,0 +1,95 @@
+{
+  "id": "english-g6up-u3-kp24",
+  "title": "陈述句序",
+  "bookId": "english-g6up",
+  "unitNumber": 3,
+  "unitTitle": "My weekend plan",
+  "kpIndex": 23,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "I am going to study.",
+      "difficulty": 2,
+      "explanation": "陈述句主语在前，语序为 I + am + going to + study；句首字母大写，句末用句号。",
+      "knowledge_point": "陈述句序",
+      "options": [
+        "am",
+        "to",
+        "I",
+        "study",
+        "going",
+        "."
+      ],
+      "question": "将其连成一句话：am, to, I, study, going, .",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    },
+    {
+      "answer": "She reads books every day.",
+      "difficulty": 1,
+      "explanation": "主语 She 放在句首，实义动词 reads 放在主语之后；every day 表示频率，放在句末。",
+      "knowledge_point": "陈述句序",
+      "options": [],
+      "question": "将其连成一句话：every day, reads, She, books, .",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 140
+    },
+    {
+      "answer": "They are playing football now.",
+      "difficulty": 2,
+      "explanation": "现在进行时的陈述句语序是“主语 + be 动词 + 动词-ing + 其他”，因此为 They are playing football now.",
+      "knowledge_point": "陈述句序",
+      "options": [],
+      "question": "将其连成一句话：playing, now, are, They, football, .",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 141
+    },
+    {
+      "answer": "Tom can swim very well.",
+      "difficulty": 2,
+      "explanation": "情态动词 can 放在主语 Tom 后，后面接动词原形 swim；very well 放在句末。",
+      "knowledge_point": "陈述句序",
+      "options": [],
+      "question": "将其连成一句话：well, can, Tom, swim, very, .",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 142
+    },
+    {
+      "answer": "We visited the museum yesterday.",
+      "difficulty": 2,
+      "explanation": "主语 We 在前，过去式谓语 visited 在后，宾语 the museum 随后；yesterday 通常放在句末。",
+      "knowledge_point": "陈述句序",
+      "options": [],
+      "question": "将其连成一句话：yesterday, the, We, museum, visited, .",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 143
+    },
+    {
+      "answer": "My brother is a student.",
+      "difficulty": 1,
+      "explanation": "这是含 be 动词的陈述句，语序为主语 My brother + be 动词 is + 表语 a student。",
+      "knowledge_point": "陈述句序",
+      "options": [],
+      "question": "将其连成一句话：a, is, student, My, brother, .",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 144
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 be 动词放在主语前，写成疑问句语序。",
+      "漏掉句子中的助动词或情态动词。",
+      "忘记陈述句句末通常用句号。"
+    ],
+    "core_concept": "陈述句通常按照“主语 + 谓语 + 其他成分”的顺序表达。含有 be 动词或情态动词时，它们通常放在主语之后；一般现在时或一般过去时的实义动词则根据主语和时态变化。",
+    "key_formula": "主语 + 谓语（be 动词／助动词或情态动词 + 动词／实义动词）+ 其他成分 + 句号。",
+    "point": "陈述句序",
+    "tips": "连词成句时，先找主语，再确定谓语动词和其他成分；注意固定搭配、动词形式和句末标点。"
+  }
+}

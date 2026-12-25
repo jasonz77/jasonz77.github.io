@@ -1,0 +1,94 @@
+{
+  "id": "english-g5down-u4-kp19",
+  "title": "序数词",
+  "bookId": "english-g5down",
+  "unitNumber": 4,
+  "unitTitle": "When is the art show?",
+  "kpIndex": 18,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "first",
+      "difficulty": 1,
+      "explanation": "January是一年中的第一个月，所以使用序数词first。",
+      "knowledge_point": "序数词",
+      "options": [],
+      "question": "January is the ___ month of a year.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 16
+    },
+    {
+      "answer": "second",
+      "difficulty": 1,
+      "explanation": "February是一年中的第二个月，second表示“第二”。",
+      "knowledge_point": "序数词",
+      "options": [],
+      "question": "February is the ___ month of a year.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 117
+    },
+    {
+      "answer": "third",
+      "difficulty": 1,
+      "explanation": "Three表示“三”，表示第三时要使用特殊形式third。",
+      "knowledge_point": "序数词",
+      "options": [],
+      "question": "March is the ___ month of a year.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 118
+    },
+    {
+      "answer": "fourth",
+      "difficulty": 1,
+      "explanation": "多数序数词在基数词后加-th，four的序数词是fourth。",
+      "knowledge_point": "序数词",
+      "options": [],
+      "question": "April is the ___ month of a year.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 119
+    },
+    {
+      "answer": "fifth",
+      "difficulty": 2,
+      "explanation": "Five变序数词时要去掉ve，再加fth，拼写为fifth。",
+      "knowledge_point": "序数词",
+      "options": [],
+      "question": "May is the ___ month of a year.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 120
+    },
+    {
+      "answer": "third",
+      "difficulty": 2,
+      "explanation": "表示比赛名次时使用序数词。第三名是the third place。",
+      "knowledge_point": "序数词",
+      "options": [
+        "three",
+        "third",
+        "thirteen",
+        "thirtieth"
+      ],
+      "question": "She came in ___ place in the race.",
+      "score": 5,
+      "type": "choice",
+      "id": 121
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把序数词和基数词混淆：序数词表示顺序，基数词表示数量。",
+      "忘记在序数词前使用定冠词the（表示特定顺序时）。",
+      "拼写时忽略特殊变化，如first、second、third、fifth、eighth、ninth、twelfth。",
+      "整十序数词的拼写要把词尾y变为ie再加th，如twenty变为twentieth。"
+    ],
+    "core_concept": "序数词表示人或事物的顺序，常见的有first（第一）、second（第二）、third（第三）、fourth（第四）、fifth（第五）等。表示特定的顺序时，序数词前通常加the。",
+    "key_formula": "基数词表示数量；序数词表示顺序。多数序数词由基数词加-th构成，如four—fourth；特殊形式需单独记忆，如one—first、two—second、three—third。序数词前通常用the。",
+    "point": "序数词",
+    "tips": "记忆常见特殊拼写：first、second、third、fifth、eighth、ninth、twelfth。表示日期、名次或排列顺序时，注意根据语境使用序数词，并留意前面的the。"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "science-g4up-u3-kp8",
+  "title": "弹力的产生",
+  "bookId": "science-g4up",
+  "unitNumber": 3,
+  "unitTitle": "运动和力",
+  "kpIndex": 7,
+  "kpTotal": 29,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "撑杆受压后弯曲，发生了弹性形变；它有恢复原状的趋势，因此会产生弹力，使运动员跃起。",
+      "knowledge_point": "弹力的产生",
+      "options": [],
+      "question": "撑杆跳高运动员是利用撑杆受压产生的弹力跃过横杆的。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "弹簧被压缩后发生形变，并有恢复原来形状的趋势，因此会产生弹力。",
+      "knowledge_point": "弹力的产生",
+      "options": [],
+      "question": "弹簧被压缩后，会产生想要恢复原来长度的弹力。",
+      "score": 2,
+      "type": "true_false",
+      "id": 65
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "不只有弹簧能产生弹力。橡皮筋被拉长并有恢复原状的趋势时，也会产生弹力。",
+      "knowledge_point": "弹力的产生",
+      "options": [],
+      "question": "只有弹簧发生形变时才会产生弹力。",
+      "score": 2,
+      "type": "true_false",
+      "id": 66
+    },
+    {
+      "answer": "弹性形变",
+      "difficulty": 1,
+      "explanation": "物体发生弹性形变，并有恢复原状的趋势时，会产生弹力。",
+      "knowledge_point": "弹力的产生",
+      "options": [],
+      "question": "物体发生______并有恢复原状的趋势时，会产生弹力。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 67
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "弓被拉弯后发生弹性形变，有恢复原状的趋势，因而能产生弹力，把箭射出去。",
+      "knowledge_point": "弹力的产生",
+      "options": [
+        "A. 石块落在地上",
+        "B. 拉弯的弓射出箭",
+        "C. 水从高处流下",
+        "D. 太阳照在地面上"
+      ],
+      "question": "下列现象中，主要利用弹力的是哪一项？",
+      "score": 2,
+      "type": "choice",
+      "id": 68
+    },
+    {
+      "answer": "拉长橡皮筋时，橡皮筋发生弹性形变，并有恢复原状的趋势，因此会产生弹力。",
+      "difficulty": 2,
+      "explanation": "橡皮筋被拉长后发生了形变；在弹性限度内，它会试图恢复原来的长度，所以会产生弹力。",
+      "knowledge_point": "弹力的产生",
+      "options": [],
+      "question": "简要说明：拉长的橡皮筋为什么会产生弹力？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 69
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把弹力误认为只有弹簧才能产生；许多物体发生弹性形变后都可能产生弹力。",
+      "认为物体一发生形变就一定有弹力；形变能够恢复时，才会产生弹力。"
+    ],
+    "core_concept": "物体受到挤压、拉伸或弯曲等作用时，形状会发生变化。物体发生弹性形变并有恢复原来形状的趋势时，会产生一种力，这种力叫弹力。弹簧被压缩或拉长、橡皮筋被拉长、撑杆被压弯时，都能产生弹力。",
+    "key_formula": "无",
+    "point": "弹力的产生",
+    "tips": "判断弹力是否产生，可以先观察物体是否发生了形变，再想一想它是否有恢复原状的趋势。生活中，弹簧、橡皮筋、海绵和弯曲的撑杆等都可能产生弹力。"
+  }
+}

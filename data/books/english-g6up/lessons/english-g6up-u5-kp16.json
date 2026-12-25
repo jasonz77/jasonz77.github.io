@@ -1,0 +1,104 @@
+{
+  "id": "english-g6up-u5-kp16",
+  "title": "逻辑推理",
+  "bookId": "english-g6up",
+  "unitNumber": 5,
+  "unitTitle": "What does he do?",
+  "kpIndex": 15,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "artist",
+      "difficulty": 2,
+      "explanation": "drawing 意为“画画”，喜欢画画的人可以成为艺术家，artist 符合句意。",
+      "knowledge_point": "逻辑推理",
+      "options": [
+        "doctor",
+        "artist",
+        "worker",
+        "actor"
+      ],
+      "question": "If you like drawing, you can be an ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "A",
+      "difficulty": 1,
+      "explanation": "句意是“如果你感到口渴，你可以喝一些水。”感到口渴时喝水符合逻辑。",
+      "knowledge_point": "逻辑推理",
+      "options": [
+        "drink some water",
+        "wear a warm coat",
+        "go to bed"
+      ],
+      "question": "If you feel thirsty, you can ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 101
+    },
+    {
+      "answer": "because",
+      "difficulty": 2,
+      "explanation": "后半句说明了我带伞的原因：外面正在下雨。because 用来引出原因。",
+      "knowledge_point": "逻辑推理",
+      "options": [],
+      "question": "I take an umbrella ______ it is raining outside.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 102
+    },
+    {
+      "answer": "True",
+      "difficulty": 2,
+      "explanation": "妈妈说太阳下山后天会变暗。太阳下山后天变暗，符合句子给出的信息。",
+      "knowledge_point": "逻辑推理",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "Mum says, “The sky gets dark after the sun goes down.” So, after the sun goes down, the sky gets dark.",
+      "score": 5,
+      "type": "true_false",
+      "id": 103
+    },
+    {
+      "answer": "Because it is cold.",
+      "difficulty": 2,
+      "explanation": "句子说明了 Ben 戴帽子的原因是天气冷。Because it is cold. 意为“因为天气很冷”。",
+      "knowledge_point": "逻辑推理",
+      "options": [],
+      "question": "Ben wears a hat because it is cold. Why does Ben wear a hat?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 104
+    },
+    {
+      "answer": "A",
+      "difficulty": 3,
+      "explanation": "句意是“如果你先完成作业，就可以之后看电视。”题目说作业已经完成，因此可以得出之后可以看电视。选项 A 符合这个条件。",
+      "knowledge_point": "逻辑推理",
+      "options": [
+        "She can watch TV later.",
+        "She must do her homework again.",
+        "She cannot watch TV ever."
+      ],
+      "question": "Lily says, “If I finish my homework, I can watch TV later.” Lily has finished her homework. What can we infer?",
+      "score": 5,
+      "type": "choice",
+      "id": 105
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只看句子中的个别单词，不结合前后意思判断。",
+      "忽略条件和结果之间的关系，例如把“如果……就……”的条件理解反了。",
+      "根据生活常识猜答案，却没有检查答案是否符合题目给出的信息。"
+    ],
+    "core_concept": "逻辑推理是根据题目给出的条件和信息，判断它们之间的关系，再得出合理结论。读英语题时，可以先找关键词，再把句子意思理清楚，最后选择与信息一致的答案。",
+    "key_formula": "先找条件和关键词 → 理清条件与结果的关系 → 根据题意得出结论",
+    "point": "逻辑推理",
+    "tips": "先圈出关键词，如 if、because、so、but、before、after 和表示喜好、职业、时间的词；再用自己的话说清句意。做选择题时，逐项检查选项是否符合题目条件，不要只凭单个词或印象作答。"
+  }
+}

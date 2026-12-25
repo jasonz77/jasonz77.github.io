@@ -1,0 +1,87 @@
+{
+  "id": "g3down-2026-u7-kp6",
+  "title": "用重叠关系解决简单计数问题",
+  "bookId": "g3down-2026",
+  "unitNumber": 7,
+  "unitTitle": "复习与关联",
+  "kpIndex": 5,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "5",
+      "difficulty": 1,
+      "explanation": "两张名单中小宁重复出现，小禾与小兰是不同的人。不同学生共有3＋3－1＝5人。",
+      "knowledge_point": "用重叠关系解决简单计数问题",
+      "options": [],
+      "question": "浇花名单是小禾、小川、小宁，擦桌名单是小宁、小禾的姐姐小兰、小冬。其中小禾没有参加擦桌。两张名单共有多少名不同学生？",
+      "type": "calculation",
+      "id": 70031,
+      "score": 10
+    },
+    {
+      "answer": "7",
+      "difficulty": 2,
+      "explanation": "参加美术的12人中，两种活动都参加的有5人。只参加美术的有12－5＝7人。",
+      "knowledge_point": "用重叠关系解决简单计数问题",
+      "options": [],
+      "question": "有12人参加美术活动，9人参加舞蹈活动，其中5人两种活动都参加。只参加美术的有多少人？",
+      "type": "calculation",
+      "id": 70032,
+      "score": 10
+    },
+    {
+      "answer": "8",
+      "difficulty": 2,
+      "explanation": "乙盒的每一种颜色甲盒都有，没有增加新颜色。因此合起来仍是甲盒的8种颜色。",
+      "knowledge_point": "用重叠关系解决简单计数问题",
+      "options": [],
+      "question": "甲盒彩笔有8种颜色，乙盒有5种颜色。乙盒的每一种颜色甲盒都有。两盒彩笔合起来有多少种不同颜色？",
+      "type": "calculation",
+      "id": 70033,
+      "score": 10
+    },
+    {
+      "answer": "7",
+      "difficulty": 2,
+      "explanation": "两类借阅人数相加为18＋14＝32人。比不同借阅者总数多32－25＝7人，这就是两种书都借的人数。",
+      "knowledge_point": "用重叠关系解决简单计数问题",
+      "options": [],
+      "question": "18名同学借了故事书，14名同学借了科普书。借过这两种书中至少一种的共有25人。两种书都借的有多少人？",
+      "type": "calculation",
+      "id": 70034,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "同时参加两个队的2人被重复计算了。不同学生共有8＋6－2＝12人。",
+      "knowledge_point": "用重叠关系解决简单计数问题",
+      "options": [],
+      "question": "合唱队有8人，舞蹈队有6人，其中2人两个队都参加。说“两个队共有14名不同学生”，对吗？",
+      "type": "true_false",
+      "id": 70035,
+      "score": 10
+    },
+    {
+      "answer": "17",
+      "difficulty": 2,
+      "explanation": "两袋共有的7种图案重复计算了一次，不同图案共有13＋11－7＝17种。",
+      "knowledge_point": "用重叠关系解决简单计数问题",
+      "options": [],
+      "question": "第一袋贴纸有13种图案，第二袋有11种图案，其中7种图案两袋都有。两袋贴纸合起来共有多少种不同图案？",
+      "type": "calculation",
+      "id": 70036,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "直接相加，把重复对象算了两次。",
+      "把只参加一种活动的人数与参加这种活动的总人数混淆。"
+    ],
+    "core_concept": "合并两组对象时，每个对象只计算一次。两组共有的对象在相加后要减去一次。若一组全部包含在另一组中，合并后不增加新对象。",
+    "key_formula": "两组不同对象总数＝第一组个数＋第二组个数－重复个数",
+    "point": "用重叠关系解决简单计数问题",
+    "tips": "可画两个相交的圈，把两组共有的对象放在重叠处。区分“只在一组中”和“两组中至少有一组”。"
+  }
+}

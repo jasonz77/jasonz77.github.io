@@ -1,0 +1,118 @@
+{
+  "id": "science-g3up-u3-kp17",
+  "title": "天气观测工具",
+  "bookId": "science-g3up",
+  "unitNumber": 3,
+  "unitTitle": "天气",
+  "kpIndex": 16,
+  "kpTotal": 27,
+  "questions": [
+    {
+      "answer": "风速仪",
+      "difficulty": 1,
+      "explanation": "风速仪是测量风速的专用仪器。",
+      "knowledge_point": "天气观测工具",
+      "options": [
+        "风向标",
+        "气压计",
+        "风速仪",
+        "百叶箱"
+      ],
+      "question": "测量风速的专业仪器的名称是（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 11
+    },
+    {
+      "answer": "温度计",
+      "difficulty": 1,
+      "explanation": "温度计可以测量气温，观察读数时要看清刻度和单位。",
+      "knowledge_point": "天气观测工具",
+      "options": [
+        "温度计",
+        "雨量器",
+        "风向标",
+        "气压计"
+      ],
+      "question": "要测量今天的气温，应该使用（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 109
+    },
+    {
+      "answer": "雨量器",
+      "difficulty": 1,
+      "explanation": "雨量器用来收集和测量一段时间内的降水量。",
+      "knowledge_point": "天气观测工具",
+      "options": [
+        "气压计",
+        "雨量器",
+        "温度计",
+        "风向标"
+      ],
+      "question": "下雨后，想知道降了多少雨，应该查看（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 110
+    },
+    {
+      "answer": "风向标",
+      "difficulty": 1,
+      "explanation": "风向标能帮助判断风从哪个方向吹来。",
+      "knowledge_point": "天气观测工具",
+      "options": [
+        "风速仪",
+        "风向标",
+        "气压计",
+        "雨量器"
+      ],
+      "question": "想知道风是从哪个方向吹来的，可以使用（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 111
+    },
+    {
+      "answer": "气压计",
+      "difficulty": 2,
+      "explanation": "气压计用于测量大气压强，可以帮助人们了解气压变化。",
+      "knowledge_point": "天气观测工具",
+      "options": [
+        "温度计",
+        "气压计",
+        "雨量器",
+        "风向标"
+      ],
+      "question": "下列工具中，用来测量大气压强的是（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 112
+    },
+    {
+      "answer": "百叶箱",
+      "difficulty": 2,
+      "explanation": "百叶箱可以为箱内的温度计等观测仪器遮挡阳光和雨水，让观测条件更合适；它本身不是测量气温的仪器。",
+      "knowledge_point": "天气观测工具",
+      "options": [
+        "风速仪",
+        "百叶箱",
+        "雨量器",
+        "气压计"
+      ],
+      "question": "天气观测时，常用来放置温度计并减少阳光直射影响的装置是（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 113
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把风向标和风速仪混淆：风向标用来判断风向，风速仪用来测量风速。",
+      "认为气温和降水都用同一种工具测量：气温用温度计，降水量通常用雨量器。",
+      "百叶箱不是测量气温的仪器，而是放置温度计等仪器、减少日晒和雨淋影响的装置。"
+    ],
+    "core_concept": "天气观测工具能帮助人们测量或判断天气情况。常见工具有温度计、雨量器、风向标、风速仪和气压计等；使用时要了解每种工具的用途，并按照正确的方法观测。",
+    "key_formula": "风向标判断风向；风速仪测量风速；温度计测量气温；雨量器测量降水量；气压计测量气压。",
+    "point": "天气观测工具",
+    "tips": "观测前先想一想要了解哪种天气信息，再选择对应工具。读数时观察刻度和单位；判断风向时，注意风向指的是风吹来的方向。"
+  }
+}

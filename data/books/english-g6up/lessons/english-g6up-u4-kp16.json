@@ -1,0 +1,89 @@
+{
+  "id": "english-g6up-u4-kp16",
+  "title": "Auxiliary verb",
+  "bookId": "english-g6up",
+  "unitNumber": 4,
+  "unitTitle": "I have a pen pal",
+  "kpIndex": 15,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "does",
+      "difficulty": 2,
+      "explanation": "主语是 he，一般现在时的一般疑问句用 does 开头；助动词 does 后的实义动词 go 用原形。",
+      "knowledge_point": "Auxiliary verb",
+      "options": [],
+      "question": "________ (助动词) he go to work by bus?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 19
+    },
+    {
+      "answer": "Do",
+      "difficulty": 1,
+      "explanation": "主语是 you，一般现在时的一般疑问句用 Do 开头。",
+      "knowledge_point": "Auxiliary verb",
+      "options": [],
+      "question": "________ you like apples?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 96
+    },
+    {
+      "answer": "does not",
+      "difficulty": 2,
+      "explanation": "主语是单数第三人称 Amy，一般现在时的否定句用 does not；like 保持原形。",
+      "knowledge_point": "Auxiliary verb",
+      "options": [],
+      "question": "Amy ________ ________ (不) watch TV in the morning.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 97
+    },
+    {
+      "answer": "Did",
+      "difficulty": 2,
+      "explanation": "句中有 yesterday，表示过去；一般过去时的一般疑问句用 Did 开头，后面的 play 用原形。",
+      "knowledge_point": "Auxiliary verb",
+      "options": [],
+      "question": "________ they ________ (play) basketball yesterday?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 98
+    },
+    {
+      "answer": "does",
+      "difficulty": 2,
+      "explanation": "主语是单数第三人称 Tom，一般现在时的否定句用 does not；have 用原形。",
+      "knowledge_point": "Auxiliary verb",
+      "options": [],
+      "question": "Tom ________ not ________ (have) a pet.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 99
+    },
+    {
+      "answer": "is",
+      "difficulty": 2,
+      "explanation": "主语是 she，be 动词用 is；is 与现在分词 reading 一起构成现在进行时。",
+      "knowledge_point": "Auxiliary verb",
+      "options": [],
+      "question": "She ________ reading a book now.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 100
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把助动词和实义动词混淆：助动词帮助构成疑问句、否定句或时态，本身通常不表示具体动作。",
+      "一般现在时中，主语是 he、she、it 或单数名词时，疑问句和否定句用 does；其他主语通常用 do。",
+      "does 或 did 已经体现了人称或时态，后面的实义动词要用原形。",
+      "be 动词 am、is、are 也可以作助动词，但它们不能与 do、does、did 随意连用。"
+    ],
+    "core_concept": "助动词是帮助主要动词表达语法意义的词。小学阶段常见的有 do、does、did，以及用于进行时的 be 动词（am、is、are）。它们常用于构成疑问句和否定句。",
+    "key_formula": "一般现在时：Do/Does + 主语 + 动词原形？；主语 + do/does not + 动词原形。一般过去时：Did + 主语 + 动词原形？；主语 + did not + 动词原形。",
+    "point": "Auxiliary verb",
+    "tips": "先找句子的主语，再判断时态：一般现在时看主语选择 do 或 does；一般过去时用 did。若句首或否定词中已经有 do、does、did，后面的主要动词保持原形。"
+  }
+}

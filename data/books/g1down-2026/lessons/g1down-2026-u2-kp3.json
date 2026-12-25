@@ -1,0 +1,102 @@
+{
+  "id": "g1down-2026-u2-kp3",
+  "title": "用平十法计算十几减几",
+  "bookId": "g1down-2026",
+  "unitNumber": 2,
+  "unitTitle": "20以内的退位减法",
+  "kpIndex": 2,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "5",
+      "difficulty": 1,
+      "explanation": "把8分成3和5。先算13－3＝10，再算10－5＝5。",
+      "knowledge_point": "用平十法计算十几减几",
+      "options": [],
+      "question": "用平十法计算：13－8＝？",
+      "type": "calculation",
+      "id": 20013,
+      "score": 10
+    },
+    {
+      "answer": "先减3，再减4",
+      "difficulty": 1,
+      "explanation": "13先减3得到10，7分成3和4，所以还要减4。其余选项减去的总数都不是7。",
+      "knowledge_point": "用平十法计算十几减几",
+      "options": [
+        "先减3，再减3",
+        "先减3，再减7",
+        "先减3，再减5",
+        "先减3，再减4"
+      ],
+      "question": "用平十法计算13－7，哪种步骤是先减到10，再减剩下的数？",
+      "type": "choice",
+      "id": 20014,
+      "score": 10
+    },
+    {
+      "answer": "6",
+      "difficulty": 1,
+      "explanation": "把9分成5和4。15－5＝10，10－4＝6。",
+      "knowledge_point": "用平十法计算十几减几",
+      "options": [],
+      "question": "用平十法计算：15－9＝？",
+      "type": "calculation",
+      "id": 20015,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 2,
+      "explanation": "12－2＝10，8分成2和6，再算10－6＝4，还缺4本。",
+      "knowledge_point": "用平十法计算十几减几",
+      "options": [
+        "5",
+        "3",
+        "6",
+        "4"
+      ],
+      "question": "书架上要放12本书，已经放了8本。还缺几本？请用平十法计算。",
+      "type": "choice",
+      "id": 20016,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "6分成4和2，先减4到10，再减2，正好一共减去6。",
+      "knowledge_point": "用平十法计算十几减几",
+      "options": [],
+      "question": "判断：计算14－6时，可以先算14－4＝10，再算10－2＝8。",
+      "type": "true_false",
+      "id": 20017,
+      "score": 10
+    },
+    {
+      "answer": "7",
+      "difficulty": 2,
+      "explanation": "先退6格到10号，还要退9－6＝3格。10－3＝7，最后停在7号格子。",
+      "knowledge_point": "用平十法计算十几减几",
+      "options": [
+        "6",
+        "8",
+        "5",
+        "7"
+      ],
+      "question": "格子按数字顺序编号。小车从16号格子向数字变小的方向退9格，每退1格，编号就减1。先退6格到10号，再退剩下的格数。最后停在几号格子？",
+      "type": "choice",
+      "id": 20018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "拆分减数时，两部分合起来不等于原来的减数。",
+      "先减到10后，忘记继续减剩下的部分。"
+    ],
+    "core_concept": "把减数分成两部分，先减去被减数个位上的数，得到10，再减去剩下的部分。",
+    "key_formula": "13－8＝13－3－5＝10－5＝5",
+    "point": "用平十法计算十几减几",
+    "tips": "先看被减数的个位是几，就先减几；再想减数还剩几没有减。"
+  }
+}

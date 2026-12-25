@@ -1,0 +1,104 @@
+{
+  "id": "g3down-2026-u101-exam",
+  "title": "年、月、日的秘密挑战",
+  "bookId": "g3down-2026",
+  "unitNumber": 101,
+  "unitTitle": "年、月、日的秘密",
+  "unitLabel": "综合与实践",
+  "kpIndex": 5,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "31天",
+      "difficulty": 1,
+      "explanation": "7月是大月，有31天。",
+      "knowledge_point": "认识年、月、日和大小月",
+      "options": [
+        "30天",
+        "31天",
+        "29天",
+        "28天"
+      ],
+      "question": "7月有多少天？",
+      "type": "choice",
+      "id": 1019001,
+      "score": 10
+    },
+    {
+      "answer": "这是闰年，2月有29天",
+      "difficulty": 2,
+      "explanation": "每天写一页，全年共写366页，说明这一年有366天。公历有366天的年份是闰年，2月有29天。",
+      "knowledge_point": "认识平年和闰年",
+      "options": [
+        "这是闰年，2月有29天",
+        "这是平年，2月有28天",
+        "这是闰年，2月有28天",
+        "这是平年，2月有29天"
+      ],
+      "question": "小雨在某个公历年份里，从1月1日到12月31日每天写一页观察日记，没有漏写，共写了366页。下面哪种说法正确？",
+      "type": "choice",
+      "id": 1019002,
+      "score": 10
+    },
+    {
+      "answer": "6行",
+      "difficulty": 2,
+      "explanation": "第一行只有1日。第二至第五行依次填2日至29日，第六行填30日和31日，共需6行。",
+      "knowledge_point": "制作日历并解决日期问题",
+      "options": [
+        "6行",
+        "5行",
+        "4行",
+        "3行"
+      ],
+      "question": "制作一个有31天的月历。每行从星期一排到星期日，1日是星期日。只计算填写日期的行，至少需要几行？",
+      "type": "choice",
+      "id": 1019003,
+      "score": 10
+    },
+    {
+      "answer": "下午4时20分",
+      "difficulty": 1,
+      "explanation": "16时20分在下午，16－12＝4，所以是下午4时20分。",
+      "knowledge_point": "24时计时法与一天的时间",
+      "options": [
+        "凌晨4时20分",
+        "下午4时20分",
+        "晚上6时20分",
+        "上午6时20分"
+      ],
+      "question": "车票上的发车时间是16:20。用普通计时法表示，是什么时间？",
+      "type": "choice",
+      "id": 1019004,
+      "score": 10
+    },
+    {
+      "answer": "80",
+      "difficulty": 2,
+      "explanation": "9:40到10:00是20分，10:00到11:00是60分，共20＋60＝80分。",
+      "knowledge_point": "24时计时法与一天的时间",
+      "options": [],
+      "question": "科学活动从9:40开始，到当天11:00结束。活动一共进行了多少分钟？",
+      "type": "calculation",
+      "id": 1019005,
+      "score": 10
+    },
+    {
+      "answer": "表竖直，圭水平",
+      "difficulty": 1,
+      "explanation": "圭表由竖直的表和水平的圭组成，用来观察和测量日影。",
+      "knowledge_point": "二十四节气与日影变化",
+      "options": [
+        "表竖直，圭水平",
+        "表水平，圭竖直",
+        "表和圭都竖直",
+        "表和圭都水平"
+      ],
+      "question": "博物馆要摆放一个圭表模型。表和圭的位置怎样才正确？",
+      "type": "choice",
+      "id": 1019006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

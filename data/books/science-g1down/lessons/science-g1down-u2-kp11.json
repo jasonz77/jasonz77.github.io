@@ -1,0 +1,103 @@
+{
+  "id": "science-g1down-u2-kp11",
+  "title": "校园动物的观察",
+  "bookId": "science-g1down",
+  "unitNumber": 2,
+  "unitTitle": "动物",
+  "kpIndex": 10,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "放大镜",
+      "difficulty": 1,
+      "explanation": "放大镜可以帮助我们看清蜗牛身上的细小特征。",
+      "knowledge_point": "校园动物的观察",
+      "options": [
+        "尺子",
+        "剪刀",
+        "放大镜",
+        "温度计"
+      ],
+      "question": "如果我们想看清蜗牛身上的细节，应该选择哪种工具？",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "安静地从旁边观察，不触摸它。",
+      "difficulty": 1,
+      "explanation": "保持安静、避免触摸，可以减少对小动物的惊扰，也能保护自己和动物。",
+      "knowledge_point": "校园动物的观察",
+      "options": [],
+      "question": "在校园里发现一只小虫子，怎样观察比较合适？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 75
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "观察时要爱护动物，不能为了看得更清楚而伤害或惊吓它们。",
+      "knowledge_point": "校园动物的观察",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "观察校园动物时，我们要轻声、安静，不伤害它们。",
+      "score": 5,
+      "type": "true_false",
+      "id": 76
+    },
+    {
+      "answer": "颜色、大小、形状",
+      "difficulty": 1,
+      "explanation": "这些都是可以通过观察发现并记录的动物特点。还可以记录动物怎样活动。",
+      "knowledge_point": "校园动物的观察",
+      "options": [],
+      "question": "观察一只小鸟时，我们可以记录它的________、________和________。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 77
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "轻轻观察并记录看到的情况，既能了解动物，也不会伤害它。",
+      "knowledge_point": "校园动物的观察",
+      "options": [
+        "A. 把蚂蚁抓起来看",
+        "B. 安静地看蚂蚁怎样活动，并做记录",
+        "C. 用棍子拨弄蚂蚁"
+      ],
+      "question": "下面哪种做法适合观察蚂蚁？",
+      "score": 5,
+      "type": "choice",
+      "id": 78
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "只看一眼可能会漏掉细节。仔细观察并记录，能帮助我们更准确地了解动物。",
+      "knowledge_point": "校园动物的观察",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "观察动物时，只凭第一次看到的印象就记录，不需要再仔细观察。",
+      "score": 5,
+      "type": "true_false",
+      "id": 79
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "观察时只看一眼，就凭印象说动物的样子。",
+      "为了看得更清楚而触摸、抓取或惊吓动物。",
+      "把看到的事实和自己的猜测混在一起。"
+    ],
+    "core_concept": "观察校园动物时，可以用眼睛仔细看，也可以借助放大镜等工具，记录动物的颜色、大小、形状和活动方式。观察时要轻声、安静，不伤害动物，也不随意触摸或带走它们。",
+    "key_formula": "观察动物：看一看、记一记、轻轻观察、不伤害动物。",
+    "point": "校园动物的观察",
+    "tips": "观察前先选好安全的位置；可以从远处观察动物，再把看到的特点画下来或写下来。遇到不认识的动物，不要用手碰，可以请老师帮助。"
+  }
+}

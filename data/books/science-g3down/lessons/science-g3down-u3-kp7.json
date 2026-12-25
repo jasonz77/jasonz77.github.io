@@ -1,0 +1,92 @@
+{
+  "id": "science-g3down-u3-kp7",
+  "title": "地球形状的认知",
+  "bookId": "science-g3down",
+  "unitNumber": 3,
+  "unitTitle": "太阳、地球和月球",
+  "kpIndex": 6,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "加加林是人类第一位进入太空的人。他从太空观察到地球，但“地球近似球体”的认识早在他之前就已通过其他证据逐渐形成。",
+      "knowledge_point": "地球形状的认知",
+      "options": [],
+      "question": "人类第一位进入太空的人通过观察发现地球是圆的。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "地球整体看起来像一个球，但并非绝对规则的正球体，所以说地球整体近似球体。",
+      "knowledge_point": "地球形状的认知",
+      "options": [
+        "A. 地球是平的",
+        "B. 地球整体近似球体",
+        "C. 地球是正方体"
+      ],
+      "question": "地球整体的形状最接近下面哪一种？",
+      "score": 2,
+      "type": "choice",
+      "id": 58
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "月食时，地球挡住太阳光，在月球上形成的影子边缘呈弧形，这是认识地球形状的一种证据。",
+      "knowledge_point": "地球形状的认知",
+      "options": [],
+      "question": "月食时，地球投在月球上的影子边缘呈弧形，这可以作为认识地球形状的证据。",
+      "score": 2,
+      "type": "true_false",
+      "id": 59
+    },
+    {
+      "answer": "船桅（或船的上部）",
+      "difficulty": 2,
+      "explanation": "在合适的观察条件下，远处的船驶近时，通常先看到较高的船桅或船的上部，再看到船身。这是认识地球表面弯曲的一种证据。",
+      "knowledge_point": "地球形状的认知",
+      "options": [],
+      "question": "远处的一艘船驶向岸边时，我们通常先看到船的________。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 60
+    },
+    {
+      "answer": "地球整体近似球体。",
+      "difficulty": 1,
+      "explanation": "这是对地球整体形状的科学描述。地球表面有高山、海洋等起伏，因此不是完美的正球体。",
+      "knowledge_point": "地球形状的认知",
+      "options": [],
+      "question": "填空：地球整体的形状________。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 61
+    },
+    {
+      "answer": "人造卫星或宇航员从太空拍摄的地球照片",
+      "difficulty": 2,
+      "explanation": "从太空拍摄的照片能呈现地球整体的样子，帮助人们直观地认识到地球整体近似球体。",
+      "knowledge_point": "地球形状的认知",
+      "options": [],
+      "question": "请写出一种能帮助人们直观看到地球整体形状的证据。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 62
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把地球说成绝对规则的圆球；更准确地说，地球整体近似球体。",
+      "认为地球看起来是平的，就说明地球是平的。",
+      "把月球上的环形山等形状误当成观察地球形状的证据。"
+    ],
+    "core_concept": "地球是一个整体近似球体的天体。人们通过观察远处驶来的船、月食时地球投在月球上的影子，以及从太空拍摄的地球照片等证据，逐步认识到地球的形状。",
+    "key_formula": "地球整体近似球体（不是绝对规则的正球体）。",
+    "point": "地球形状的认知",
+    "tips": "观察地球形状时，要依据多种可靠证据。远处的船驶近时，通常先看到船桅或上部，再看到船身；月食时，地球投在月球上的影子边缘呈弧形；人造卫星和宇航员拍摄的照片则能直接展现地球整体近似球体的样子。"
+  }
+}

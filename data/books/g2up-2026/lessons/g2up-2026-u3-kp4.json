@@ -1,0 +1,91 @@
+{
+  "id": "g2up-2026-u3-kp4",
+  "title": "1～6除法整理和应用",
+  "bookId": "g2up-2026",
+  "unitNumber": 3,
+  "unitTitle": "1～6的表内除法",
+  "kpIndex": 3,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "id": 19,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "1～6除法整理和应用",
+      "question": "每本练习本3元，18元可以买几本？",
+      "options": [],
+      "answer": "6",
+      "explanation": "18÷3=6。"
+    },
+    {
+      "id": 20,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "1～6除法整理和应用",
+      "question": "24颗珠子平均串成4条手链，每条几颗？",
+      "options": [],
+      "answer": "6",
+      "explanation": "24÷4=6。"
+    },
+    {
+      "id": 21,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "1～6除法整理和应用",
+      "question": "每盒6块积木，有4盒。求总块数应怎么算？",
+      "options": [
+        "6×4",
+        "6÷4",
+        "6-4",
+        "6+4"
+      ],
+      "answer": "6×4",
+      "explanation": "已知每份数和份数，求总数用乘法。"
+    },
+    {
+      "id": 22,
+      "type": "true_false",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "1～6除法整理和应用",
+      "question": "把16个橘子平均分给4人，每人4个。",
+      "options": [],
+      "answer": "对",
+      "explanation": "16÷4=4，用4×4=16检查。"
+    },
+    {
+      "id": 23,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "1～6除法整理和应用",
+      "question": "15朵花每3朵一束，可以扎几束？",
+      "options": [],
+      "answer": "5",
+      "explanation": "15÷3=5。"
+    },
+    {
+      "id": 24,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "1～6除法整理和应用",
+      "question": "买5支同样的笔共花20元，每支几元？",
+      "options": [],
+      "answer": "4",
+      "explanation": "20÷5=4。"
+    }
+  ],
+  "knowledge": {
+    "point": "1～6除法整理和应用",
+    "core_concept": "根据平均分的两种情况列除法算式，并联系乘法检查结果。",
+    "key_formula": "求每份数或份数都可以用除法。",
+    "common_mistakes": [
+      "不要把求总数的乘法问题与平均分的除法问题混淆。"
+    ],
+    "tips": "画出每份的分组，再说明商的意思。"
+  }
+}

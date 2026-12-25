@@ -1,0 +1,105 @@
+{
+  "id": "science-g4down-u2-kp12",
+  "title": "能量来源",
+  "bookId": "science-g4down",
+  "unitNumber": 2,
+  "unitTitle": "电路",
+  "kpIndex": 11,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "电池",
+      "difficulty": 1,
+      "explanation": "电池能够向电路提供电能，是常见的电源。",
+      "knowledge_point": "能量来源",
+      "options": [
+        "发电机",
+        "变压器",
+        "电池",
+        "电插头"
+      ],
+      "question": "在电路中，能够提供电能的装置是（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "太阳",
+      "difficulty": 1,
+      "explanation": "植物能利用太阳的光和热生长，因此太阳是植物重要的能量来源。",
+      "knowledge_point": "能量来源",
+      "options": [
+        "太阳",
+        "石头",
+        "玻璃",
+        "沙子"
+      ],
+      "question": "植物生长所需的一种重要能量来源是（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 81
+    },
+    {
+      "answer": "食物",
+      "difficulty": 1,
+      "explanation": "人体活动需要能量，食物能为人体提供能量。",
+      "knowledge_point": "能量来源",
+      "options": [
+        "食物",
+        "影子",
+        "空气中的声音",
+        "水杯"
+      ],
+      "question": "人走路、跑步时，身体获得能量的主要来源是（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 82
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "电风扇工作时使用电能，通常从电池或电网获得电能；电风扇本身不是电能的来源。",
+      "knowledge_point": "能量来源",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "电风扇工作所需的电能来自电池或电网，而不是电风扇自己产生的。（ ）",
+      "score": 5,
+      "type": "true_false",
+      "id": 83
+    },
+    {
+      "answer": "燃料",
+      "difficulty": 2,
+      "explanation": "煤、天然气和木材等燃料燃烧时能释放能量，可用于加热或做饭。",
+      "knowledge_point": "能量来源",
+      "options": [],
+      "question": "煤、天然气和木材等燃烧时能够提供能量，它们属于________。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 84
+    },
+    {
+      "answer": "太阳能",
+      "difficulty": 2,
+      "explanation": "太阳提供的光和热可以被利用，这种来自太阳的能量称为太阳能。",
+      "knowledge_point": "能量来源",
+      "options": [],
+      "question": "来自太阳的能量称为________。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 85
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把能量来源和能量使用后的表现混为一谈，例如灯光是电能转化后的表现，不是电能的来源。",
+      "认为电器本身能产生电能；多数电器需要从电池或电网获得电能。"
+    ],
+    "core_concept": "能量可以来自不同的来源。电池能提供电能，食物能为人体活动提供能量，太阳能来自太阳，燃料燃烧也能提供能量。不同来源的能量可以被人和各种装置利用。",
+    "key_formula": "能量来源 → 提供能量 → 人或物体利用能量",
+    "point": "能量来源",
+    "tips": "判断能量来源时，可以问“这个人或装置从哪里获得能量？”例如手电筒从电池获得电能；电风扇从电网获得电能；人跑步需要从食物中获得能量；植物生长需要太阳提供的光能。"
+  }
+}

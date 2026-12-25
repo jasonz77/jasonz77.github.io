@@ -1,0 +1,101 @@
+{
+  "id": "english-g5down-u4-kp17",
+  "title": "综合理解",
+  "bookId": "english-g5down",
+  "unitNumber": 4,
+  "unitTitle": "When is the art show?",
+  "kpIndex": 16,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "third",
+      "difficulty": 3,
+      "explanation": "按星期日为一周第一天，星期一是第二天，星期二是第三天，因此选序数词 third。",
+      "knowledge_point": "综合理解",
+      "options": [
+        "second",
+        "three",
+        "third",
+        "two"
+      ],
+      "question": "Today is Monday. Tomorrow is the ______ day of the week.",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "second",
+      "difficulty": 2,
+      "explanation": "星期一之后是星期二。星期日为一周第一天时，星期二是第二天，所以填 second。",
+      "knowledge_point": "综合理解",
+      "options": [],
+      "question": "Sunday is the first day of the week. Monday is the ______ day.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 107
+    },
+    {
+      "answer": "True",
+      "difficulty": 2,
+      "explanation": "句子说明明天是星期五，因此今天就是星期四，判断正确。",
+      "knowledge_point": "综合理解",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "Today is Thursday. Tomorrow is Friday.",
+      "score": 5,
+      "type": "true_false",
+      "id": 108
+    },
+    {
+      "answer": "third",
+      "difficulty": 3,
+      "explanation": "先后顺序是：第一，给植物浇水；第二，把植物放在阳光下；第三，等待它生长。因此空格填 third。",
+      "knowledge_point": "综合理解",
+      "options": [
+        "first",
+        "second",
+        "third",
+        "fourth"
+      ],
+      "question": "Read the steps: First, water the plant. Second, put it in the sun. ______, wait for it to grow.",
+      "score": 5,
+      "type": "choice",
+      "id": 109
+    },
+    {
+      "answer": "Tuesday",
+      "difficulty": 3,
+      "explanation": "短文说今天是星期一，明天要去图书馆。星期一的第二天是星期二，所以答案是 Tuesday。",
+      "knowledge_point": "综合理解",
+      "options": [],
+      "question": "Amy has a busy week. Today is Monday. She will go to the library tomorrow. What day will she go to the library?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 110
+    },
+    {
+      "answer": "The boy is happy because he has a new book.",
+      "difficulty": 4,
+      "explanation": "短文说男孩得到了一本新书，并且很喜欢读书，因此他开心的原因是有了一本新书。",
+      "knowledge_point": "综合理解",
+      "options": [],
+      "question": "Read and answer: Tom gets a new book from his aunt. He likes reading very much. He reads the book after dinner and feels happy. Why is Tom happy?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 111
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "数星期几时要先确定题目把星期几作为一周的第一天。",
+      "序数词表示顺序，如 second、third；基数词表示数量，如 two、three。",
+      "读短文或句子时，要结合前后信息理解时间、人物和事件，不要只凭单个词猜答案。"
+    ],
+    "core_concept": "综合理解是结合题目中的多个信息，理解句意、时间顺序和人物关系，再选择或写出符合语境的答案。",
+    "key_formula": "先找关键信息 → 联系上下文 → 判断语义和顺序 → 核对答案是否符合句意",
+    "point": "综合理解",
+    "tips": "先读完整句子，圈出时间词和提示词；遇到序数词，注意它表示第几；完成后把答案放回句中通读，检查意思是否通顺。"
+  }
+}

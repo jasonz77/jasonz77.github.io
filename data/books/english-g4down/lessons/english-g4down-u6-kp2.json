@@ -1,0 +1,177 @@
+{
+  "id": "english-g4down-u6-kp2",
+  "title": "描述与评价商品",
+  "bookId": "english-g4down",
+  "unitNumber": 6,
+  "unitTitle": "Shopping",
+  "kpIndex": 1,
+  "kpTotal": 3,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "expensive 的意思是“昂贵的”，便宜的是 cheap。",
+      "knowledge_point": "描述与评价商品",
+      "options": [],
+      "question": "'expensive'的意思是“便宜的”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "too small 表示“太小了”；尺寸正合适可以说 It's just right.。",
+      "knowledge_point": "描述与评价商品",
+      "options": [],
+      "question": "当衣服尺寸正好时，我们可以说“It's too small.”",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "cheap",
+      "difficulty": 1,
+      "explanation": "题目说手套只要5元，价格低，可以用 cheap（便宜的）描述。",
+      "knowledge_point": "描述与评价商品",
+      "options": [
+        "expensive",
+        "cheap",
+        "big",
+        "long"
+      ],
+      "question": "These gloves are 5 yuan. They are ________.",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "pretty",
+      "difficulty": 2,
+      "explanation": "pretty 表示“漂亮的”，与“I like it very much.”表达的喜爱相符。",
+      "knowledge_point": "描述与评价商品",
+      "options": [
+        "pretty",
+        "too small",
+        "cold",
+        "too long"
+      ],
+      "question": "This dress is ________. I like it very much.",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "expensive",
+      "difficulty": 1,
+      "explanation": "500元是较高的价格，因此用 expensive（昂贵的）描述。",
+      "knowledge_point": "描述与评价商品",
+      "options": [
+        "cheap",
+        "just right",
+        "expensive",
+        "short"
+      ],
+      "question": "That skirt is 500 yuan. It's ________.",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "just right",
+      "difficulty": 2,
+      "explanation": "fits me well 表示“很合身”，也就是尺寸正合适，可以说 just right。",
+      "knowledge_point": "描述与评价商品",
+      "options": [
+        "too big",
+        "too small",
+        "just right",
+        "very expensive"
+      ],
+      "question": "Size 7 is ________ for me. It fits me well.",
+      "score": 5,
+      "type": "choice",
+      "id": 11
+    },
+    {
+      "answer": "expensive",
+      "difficulty": 2,
+      "explanation": "句意为“这些鞋子100美元，价格太……”，用 expensive 表示“昂贵的”。",
+      "knowledge_point": "描述与评价商品",
+      "options": [],
+      "question": "The shoes are $100. They are too ___.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 18
+    },
+    {
+      "answer": "cheap",
+      "difficulty": 1,
+      "explanation": "手套只要5元，价格低，所以填 cheap（便宜的）。",
+      "knowledge_point": "描述与评价商品",
+      "options": [],
+      "question": "The gloves are 5 yuan. They are ___.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 19
+    },
+    {
+      "type": "matching",
+      "score": 5,
+      "difficulty": 1,
+      "knowledge_point": "描述与评价商品",
+      "question": "将下列词汇与对应的中文意思连线。",
+      "options": [
+        "expensive",
+        "cheap",
+        "pretty",
+        "sock",
+        "便宜的",
+        "漂亮的",
+        "昂贵的",
+        "短袜"
+      ],
+      "answer": "A-3,B-1,C-2,D-4",
+      "explanation": "expensive-昂贵的；cheap-便宜的；pretty-漂亮的；sock-短袜。",
+      "id": 20
+    },
+    {
+      "answer": "They are too big.",
+      "difficulty": 2,
+      "explanation": "陈述句语序为主语 They + be 动词 are + too + 形容词 big。",
+      "knowledge_point": "描述与评价商品",
+      "options": [
+        "They",
+        "big",
+        "too",
+        "are"
+      ],
+      "question": "连词成句：They, big, too, are",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "cheap",
+      "difficulty": 1,
+      "explanation": "cheap 表示“便宜的”，可用于评价商品价格。",
+      "knowledge_point": "描述与评价商品",
+      "options": [],
+      "question": "The hat is 10 yuan. It is ___.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 24
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 expensive 和 cheap 的意思弄反：expensive 是“昂贵的”，cheap 是“便宜的”。",
+      "把 too 和 very 混淆：too small 表示“太小”，too big 表示“太大”；just right 表示“正合适”。",
+      "描述商品时忘记在形容词前使用 be 动词，如 These gloves are cheap."
+    ],
+    "core_concept": "描述和评价商品时，可以谈论价格、外观和尺寸。常用词有 cheap（便宜的）、expensive（昂贵的）、pretty（漂亮的）、big（大的）、small（小的）、long（长的）、short（短的）。评价商品时，可以用“主语 + be 动词 + 形容词”来表达，如 The dress is pretty.；表示尺寸太大或太小，可以说 too big 或 too small；表示正合适，可以说 just right。",
+    "key_formula": "主语 + am/is/are + 形容词；主语 + am/is/are + too + 形容词；主语 + am/is/are + just right.",
+    "point": "描述与评价商品",
+    "tips": "先判断句子在谈价格、外观还是尺寸，再选择合适的形容词。谈价格时，价格高可用 expensive，价格低可用 cheap；谈尺寸时，too big/too small 表示不合适，just right 表示正合适。注意主语是单数时常用 is，复数时常用 are。"
+  }
+}

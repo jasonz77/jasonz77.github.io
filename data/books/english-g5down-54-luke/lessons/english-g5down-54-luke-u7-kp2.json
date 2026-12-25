@@ -1,0 +1,114 @@
+{
+  "id": "english-g5down-54-luke-u7-kp2",
+  "title": "Review：规则与场景描述",
+  "bookId": "english-g5down-54-luke",
+  "unitNumber": 7,
+  "unitTitle": "Review",
+  "kpIndex": 1,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "Don't run.",
+      "difficulty": 1,
+      "explanation": "禁止跑动用Don't加动词原形run；其他选项不符合该完整祈使句结构。",
+      "knowledge_point": "Review：规则与场景描述",
+      "options": [
+        "Doesn't run.",
+        "Don't runs.",
+        "Don't run.",
+        "Not running."
+      ],
+      "question": "请选择语法正确、表示“不要跑”的完整祈使句。",
+      "type": "choice",
+      "id": 70007,
+      "score": 10
+    },
+    {
+      "answer": "There is one duck on the grass.",
+      "difficulty": 1,
+      "explanation": "one duck为单数，使用There is；其他选项或数量不符，或单复数搭配错误。",
+      "knowledge_point": "Review：规则与场景描述",
+      "options": [
+        "There are one duck on the grass.",
+        "There is one duck on the grass.",
+        "There is two ducks on the grass.",
+        "There are one ducks on the grass."
+      ],
+      "question": "场景说明：草地上有一只鸭子。选择语法正确、符合说明的句子。",
+      "type": "choice",
+      "id": 70008,
+      "score": 10
+    },
+    {
+      "answer": "There are three trees behind the house.",
+      "difficulty": 2,
+      "explanation": "三棵树用three trees和There are；behind the house对应房子后面。",
+      "knowledge_point": "Review：规则与场景描述",
+      "options": [
+        "There are three trees behind the house.",
+        "There are three tree behind the house.",
+        "There are three trees in front of the house.",
+        "There is three trees behind the house."
+      ],
+      "question": "场景说明：一所房子的后面有三棵树。选择数量、位置和语法都正确的描述。",
+      "type": "choice",
+      "id": 70009,
+      "score": 10
+    },
+    {
+      "answer": "eat",
+      "difficulty": 1,
+      "explanation": "Don't后接动词原形eat，其他选项分别为第三人称单数、过去式和-ing形式。",
+      "knowledge_point": "Review：规则与场景描述",
+      "options": [
+        "eats",
+        "ate",
+        "eating",
+        "eat"
+      ],
+      "question": "选择正确的动词形式，补全“不要在这里吃东西”：“Don't ___ here.”",
+      "type": "choice",
+      "id": 70010,
+      "score": 10
+    },
+    {
+      "answer": "There is one tree in Scene A. There are two trees in Scene B.",
+      "difficulty": 2,
+      "explanation": "A场景是一棵树，用There is one tree；B场景是两棵树，用There are two trees。其他选项数量颠倒或形式错误。",
+      "knowledge_point": "Review：规则与场景描述",
+      "options": [
+        "There are one tree in Scene A. There is two trees in Scene B.",
+        "There is two trees in Scene A. There are one tree in Scene B.",
+        "There is one tree in Scene A. There are two trees in Scene B.",
+        "There is one trees in Scene A. There are two tree in Scene B."
+      ],
+      "question": "两个场景的文字说明是：Scene A有一棵树，Scene B有两棵树。选择正确的完整比较。",
+      "type": "choice",
+      "id": 70011,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "two books是复数，应使用There are，而不是There is。",
+      "knowledge_point": "Review：规则与场景描述",
+      "options": [],
+      "question": "判断正误：“There is two books on the desk.”是语法正确的句子。",
+      "type": "true_false",
+      "id": 70012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "Don't后接动词原形，不能写成Don't takes。",
+      "一个事物用There is，多个事物用There are，名词也要匹配单复数。",
+      "描述数量时不能只列名词，应说出完整句。",
+      "描述位置必须依据已提供的场景，不能凭空增加事物或方向。"
+    ],
+    "core_concept": "Task 3用Don't加动词原形表达禁止做某事，可补充地点，如Don't run in the museum.。Task 4比较场景中事物的数量和位置：单数可数名词使用There is，复数可数名词使用There are，如There is a book on the desk.和There are two books on the desk.。比较时同时检查数量、名词形式和位置表达。",
+    "key_formula": "",
+    "point": "Review：规则与场景描述",
+    "tips": "先找要禁止的动作，或场景中的数量和位置，再组句。没有提供图片时，按题目文字给出的完整场景作答，不猜原图细节。"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "english-g5down-u6-kp3",
+  "title": "字母组合wh的发音规律",
+  "bookId": "english-g5down",
+  "unitNumber": 6,
+  "unitTitle": "Work quietly!",
+  "kpIndex": 2,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "/w/",
+      "difficulty": 1,
+      "explanation": "在 what 中，字母组合 wh 通常发 /w/。",
+      "knowledge_point": "字母组合wh的发音规律",
+      "options": [
+        "/w/",
+        "/h/",
+        "/m/",
+        "/t/"
+      ],
+      "question": "单词 what 中，字母组合 wh 通常发什么音？",
+      "score": 1,
+      "type": "choice",
+      "id": 36
+    },
+    {
+      "answer": "True",
+      "difficulty": 1,
+      "explanation": "when 是 wh 通常发 /w/ 的常见单词。",
+      "knowledge_point": "字母组合wh的发音规律",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "判断正误：when 中的 wh 发 /w/。",
+      "score": 1,
+      "type": "true_false",
+      "id": 37
+    },
+    {
+      "answer": "who",
+      "difficulty": 1,
+      "explanation": "who 中的 wh 发 /h/，是需要单独记忆的常见词。",
+      "knowledge_point": "字母组合wh的发音规律",
+      "options": [],
+      "question": "填入一个单词：表示“谁”，且 wh 发 /h/ 的英文单词是 ______。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 38
+    },
+    {
+      "answer": "/w/",
+      "difficulty": 2,
+      "explanation": "white 中的 wh 通常发 /w/，读音开头与 window 中的 w 相同。",
+      "knowledge_point": "字母组合wh的发音规律",
+      "options": [],
+      "question": "white 中的 wh 发什么音？",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 39
+    },
+    {
+      "answer": "wh 发 /h/。",
+      "difficulty": 2,
+      "explanation": "whose 属于 wh 发 /h/ 的常见词，不能按通常规律读成 /w/。",
+      "knowledge_point": "字母组合wh的发音规律",
+      "options": [
+        "wh 通常发 /w/。",
+        "wh 发 /h/。"
+      ],
+      "question": "whose 中的 wh 发什么音？",
+      "score": 1,
+      "type": "choice",
+      "id": 40
+    },
+    {
+      "answer": "where",
+      "difficulty": 2,
+      "explanation": "where 的 wh 通常发 /w/，意思是“在哪里”。",
+      "knowledge_point": "字母组合wh的发音规律",
+      "options": [],
+      "question": "根据“wh 通常发 /w/”的规律，写出表示“在哪里”的单词：______。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 41
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 wh 一律读成 /w/，忽略少数常见词读 /h/ 的情况。",
+      "看到字母 w 就认为读音一定相同；发音还要结合具体单词记忆。",
+      "把 what 中的 wh 读成 /h/。"
+    ],
+    "core_concept": "字母组合 wh 在单词开头时通常发 /w/，如 what、when、where、which、why、white；在少数常见词中发 /h/，如 who、whose、whom。",
+    "key_formula": "wh + 常见词：通常读 /w/；who、whose、whom 等常见词读 /h/。",
+    "point": "字母组合wh的发音规律",
+    "tips": "先记住 wh 通常读 /w/，再把 who、whose、whom 等读 /h/ 的常见词作为特殊情况单独记忆。练习时可以把 wh 后面的部分遮住，先读出 wh 的发音，再完整朗读单词。"
+  }
+}

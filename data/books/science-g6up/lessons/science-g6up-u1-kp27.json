@@ -1,0 +1,92 @@
+{
+  "id": "science-g6up-u1-kp27",
+  "title": "微生物应用",
+  "bookId": "science-g6up",
+  "unitNumber": 1,
+  "unitTitle": "微小世界",
+  "kpIndex": 26,
+  "kpTotal": 27,
+  "questions": [
+    {
+      "answer": "酵母",
+      "difficulty": 2,
+      "explanation": "酵母菌发酵时会产生二氧化碳，气体在面团中形成许多小气泡，使面团变得蓬松。",
+      "knowledge_point": "微生物应用",
+      "options": [],
+      "question": "在馒头或面包的制作过程中，我们要加入（）菌使面团变得蓬松。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    },
+    {
+      "answer": "乳酸菌",
+      "difficulty": 2,
+      "explanation": "制作酸奶时，乳酸菌利用牛奶中的营养物质进行发酵，使牛奶产生酸味并凝固成酸奶。",
+      "knowledge_point": "微生物应用",
+      "options": [],
+      "question": "制作酸奶常利用（）进行发酵。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 158
+    },
+    {
+      "answer": "A",
+      "difficulty": 2,
+      "explanation": "泡菜制作常利用乳酸菌发酵。酵母菌常用于面团发酵，霉菌则参与某些食品的制作。",
+      "knowledge_point": "微生物应用",
+      "options": [
+        "A. 乳酸菌",
+        "B. 酵母菌",
+        "C. 蚊子"
+      ],
+      "question": "制作泡菜常利用哪种微生物？",
+      "score": 5,
+      "type": "choice",
+      "id": 159
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "酵母菌发酵产生的二氧化碳会形成气泡，使面团内部变得疏松。",
+      "knowledge_point": "微生物应用",
+      "options": [],
+      "question": "酵母菌发酵产生的二氧化碳能使面团变得蓬松。（对或错）",
+      "score": 5,
+      "type": "true_false",
+      "id": 160
+    },
+    {
+      "answer": "发酵",
+      "difficulty": 2,
+      "explanation": "人们利用微生物使食物发生有益变化的过程常称为发酵，例如制作酸奶和泡菜。",
+      "knowledge_point": "微生物应用",
+      "options": [],
+      "question": "制作酸奶和泡菜时，常利用微生物进行（）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 161
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "微生物的作用不全是有害的。酵母菌和乳酸菌等可以帮助人们制作食品；另一些微生物可能使食物腐败或引起疾病。",
+      "knowledge_point": "微生物应用",
+      "options": [],
+      "question": "所有微生物都会使食物变质，不能被人们利用。（对或错）",
+      "score": 5,
+      "type": "true_false",
+      "id": 162
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把酵母菌产生的二氧化碳误认为是面团本身产生的气体。",
+      "认为所有微生物都会使食物变质；有些微生物也能帮助人类制作食品。",
+      "把发酵和食物腐败混为一谈：发酵常用于制作食品，腐败则会使食物变质。"
+    ],
+    "core_concept": "微生物虽然非常微小，却能参与许多生产和生活过程。人们利用微生物发酵制作食品，例如用酵母菌使面团膨松，用乳酸菌制作酸奶和泡菜；也利用某些微生物生产药物、处理污水或分解废弃物。微生物的作用有益有害，使用时要注意卫生和适宜条件。",
+    "key_formula": "酵母菌发酵：面团中的糖类 → 二氧化碳等物质；二氧化碳形成的小气泡使面团膨松。",
+    "point": "微生物应用",
+    "tips": "记住常见实例及对应微生物：酵母菌用于面包、馒头发酵；乳酸菌用于酸奶、泡菜制作。发酵通常需要合适的温度和时间，具体条件因食品而异。"
+  }
+}

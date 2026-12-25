@@ -1,0 +1,98 @@
+{
+  "id": "science-g5up-u2-kp22",
+  "title": "长白山天池",
+  "bookId": "science-g5up",
+  "unitNumber": 2,
+  "unitTitle": "地球表面的变化",
+  "kpIndex": 21,
+  "kpTotal": 27,
+  "questions": [
+    {
+      "answer": "火山活动",
+      "difficulty": 3,
+      "explanation": "火山活动形成火山口，火山活动停止后，雨水、融雪和地下水等汇入低洼处，逐渐形成火山口湖。",
+      "knowledge_point": "长白山天池",
+      "options": [
+        "风力磨蚀",
+        "火山活动",
+        "人工挖掘",
+        "地震断层"
+      ],
+      "question": "长白山天池是一个巨大的火山口湖，它主要是由（ ）形成的。",
+      "score": 5,
+      "type": "choice",
+      "id": 18
+    },
+    {
+      "answer": "火山口",
+      "difficulty": 2,
+      "explanation": "长白山天池位于长白山火山口内，属于火山口湖。",
+      "knowledge_point": "长白山天池",
+      "options": [],
+      "question": "长白山天池位于长白山的（ ）内。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 133
+    },
+    {
+      "answer": "正确",
+      "difficulty": 2,
+      "explanation": "火山口地势低洼，雨水、积雪融水和地下水等可以汇入并积存，形成湖泊。",
+      "knowledge_point": "长白山天池",
+      "options": [],
+      "question": "火山活动停止后，火山口中汇入的水可以积存下来形成湖泊。",
+      "score": 5,
+      "type": "true_false",
+      "id": 134
+    },
+    {
+      "answer": "雨水、积雪融水和地下水",
+      "difficulty": 3,
+      "explanation": "雨水、积雪融水和地下水等都可以补给天池的湖水，不应只把湖水来源归结为降雨。",
+      "knowledge_point": "长白山天池",
+      "options": [],
+      "question": "请写出至少两种可以补给长白山天池湖水的水源。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 135
+    },
+    {
+      "answer": "B",
+      "difficulty": 3,
+      "explanation": "天池位于火山口低洼处，四周山体较高，雨水和融雪水等能汇入湖中。",
+      "knowledge_point": "长白山天池",
+      "options": [
+        "A. 湖底比四周高",
+        "B. 天池位于四周较高、中间低洼的火山口内",
+        "C. 天池由人工挖掘而成",
+        "D. 天池是海水湖"
+      ],
+      "question": "下列哪项最能说明长白山天池为什么能汇集湖水？",
+      "score": 5,
+      "type": "choice",
+      "id": 136
+    },
+    {
+      "answer": "因为火山活动形成了低洼的火山口，雨水、积雪融水和地下水等汇入并积存其中，形成了湖泊。",
+      "difficulty": 4,
+      "explanation": "回答要包含两个要点：火山活动形成火山口；水汇入低洼处并积存形成湖泊。",
+      "knowledge_point": "长白山天池",
+      "options": [],
+      "question": "用一句话说明长白山天池是怎样形成的。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 137
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把长白山天池说成由风力侵蚀或人工挖掘形成。",
+      "认为天池只是普通的山间湖泊，忽略了它与火山活动的关系。",
+      "把天池的湖水来源简单地说成只有降雨。"
+    ],
+    "core_concept": "长白山天池位于长白山主峰火山口内，是火山活动形成的火山口湖。火山活动形成了低洼的火山口，之后雨水、积雪融水和地下水等汇入其中，形成并补给湖水。",
+    "key_formula": "火山活动形成火山口 + 雨水、融雪和地下水汇入 → 火山口湖（长白山天池）",
+    "point": "长白山天池",
+    "tips": "记住“火山口里有湖水”：先有火山活动形成的火山口，再有水汇入和积存。观察地形时，可以留意天池四周较高、中间低洼的火山口地形。"
+  }
+}

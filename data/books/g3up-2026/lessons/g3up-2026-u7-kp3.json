@@ -1,0 +1,98 @@
+{
+  "id": "g3up-2026-u7-kp3",
+  "title": "图形测量与实践综合",
+  "bookId": "g3up-2026",
+  "unitNumber": 7,
+  "unitTitle": "复习与关联",
+  "kpIndex": 2,
+  "kpTotal": 3,
+  "questions": [
+    {
+      "answer": "厘米",
+      "difficulty": 1,
+      "explanation": "铅笔是较短的物体，测量它的长度用厘米比较合适；千米适合表示较长的距离，吨和千克是质量单位。",
+      "knowledge_point": "图形测量与实践综合",
+      "options": [
+        "千米",
+        "千克",
+        "厘米",
+        "吨"
+      ],
+      "question": "测量一支铅笔的长度，下面哪个单位最合适？",
+      "type": "choice",
+      "id": 70013,
+      "score": 10
+    },
+    {
+      "answer": "300",
+      "difficulty": 1,
+      "explanation": "1米=100厘米，3米是3个100厘米，即300厘米。",
+      "knowledge_point": "图形测量与实践综合",
+      "options": [],
+      "question": "3米等于多少厘米？",
+      "type": "calculation",
+      "id": 70014,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "从同一个点引出两条方向不同的射线，可以组成一个角，这个点是角的顶点。",
+      "knowledge_point": "图形测量与实践综合",
+      "options": [],
+      "question": "从同一个点引出两条方向不同的射线，可以组成一个角。",
+      "type": "true_false",
+      "id": 70015,
+      "score": 10
+    },
+    {
+      "answer": "锐角",
+      "difficulty": 1,
+      "explanation": "在锐角、直角和钝角中，锐角比直角小，钝角比直角大。",
+      "knowledge_point": "图形测量与实践综合",
+      "options": [
+        "锐角",
+        "直角",
+        "钝角",
+        "无法确定"
+      ],
+      "question": "一个角比直角小，它是哪种角？",
+      "type": "choice",
+      "id": 70016,
+      "score": 10
+    },
+    {
+      "answer": "3",
+      "difficulty": 1,
+      "explanation": "1吨=1000千克，3000千克是3个1000千克，所以等于3吨。",
+      "knowledge_point": "图形测量与实践综合",
+      "options": [],
+      "question": "3000千克等于多少吨？",
+      "type": "calculation",
+      "id": 70017,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "射线有一个端点，向一个方向无限延伸；线段有两个端点，长度有限。",
+      "knowledge_point": "图形测量与实践综合",
+      "options": [],
+      "question": "射线有两个端点，线段只有一个端点。",
+      "type": "true_false",
+      "id": 70018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "混淆长度单位或质量单位之间的进率。",
+      "把直角、锐角和钝角的大小关系判断反了。",
+      "混淆线段、射线和直线的端点数量。"
+    ],
+    "core_concept": "认识线段、射线和直线，辨认锐角、直角、钝角；根据实际情境选择长度、质量单位，并运用单位换算和测量知识解决问题。",
+    "key_formula": "1厘米=10毫米；1分米=10厘米；1米=10分米=100厘米；1千米=1000米；1千克=1000克；1吨=1000千克",
+    "point": "图形测量与实践综合",
+    "tips": "先判断测量的是长度还是质量，再选择单位。比较锐角、直角和钝角时，可以用三角尺上的直角作参照。线段有两个端点，射线有一个端点，直线没有端点。"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "science-g4down-u2-kp6",
+  "title": "闭合电路的形成",
+  "bookId": "science-g4down",
+  "unitNumber": 2,
+  "unitTitle": "电路",
+  "kpIndex": 5,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "导线直接连接电池的两端，会形成短路，可能使电流过大，导致电池发热甚至损坏。",
+      "knowledge_point": "闭合电路的形成",
+      "options": [],
+      "question": "导线直接连接电池的两端会导致电池发热发烫甚至损坏。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "电池、导线、用电器",
+      "difficulty": 1,
+      "explanation": "电池提供电能，导线连接各部分，用电器利用电能；它们连接成完整通路后，才能形成闭合电路。",
+      "knowledge_point": "闭合电路的形成",
+      "options": [],
+      "question": "一个简单电路通常由电池、导线和____组成。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 53
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "灯泡的两个连接点分别与电池的两端相连，电流才能经过灯泡后回到电池，形成完整通路。",
+      "knowledge_point": "闭合电路的形成",
+      "options": [
+        "A. 导线只连接电池的一端和灯泡的一处",
+        "B. 灯泡的两个连接点分别连接电池的两端",
+        "C. 导线直接连接电池的两端，不经过灯泡",
+        "D. 开关断开，导线连接其余部分"
+      ],
+      "question": "下面哪种连接方式能使灯泡所在的电路形成闭合通路？",
+      "score": 2,
+      "type": "choice",
+      "id": 54
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "开关断开会使电路中断，电流不能持续通过灯泡，灯泡通常不会亮。",
+      "knowledge_point": "闭合电路的形成",
+      "options": [],
+      "question": "电路中的开关断开时，电流仍能顺利通过灯泡。",
+      "score": 2,
+      "type": "true_false",
+      "id": 55
+    },
+    {
+      "answer": "中断",
+      "difficulty": 2,
+      "explanation": "导线脱落会让电流通路不完整，电路不再闭合，因此小灯泡通常不能正常发光。",
+      "knowledge_point": "闭合电路的形成",
+      "options": [],
+      "question": "如果连接灯泡的一根导线脱落，电路通路就会____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 56
+    },
+    {
+      "answer": "把开关合上（闭合），让电路形成完整通路。",
+      "difficulty": 2,
+      "explanation": "开关闭合后，原来断开的部分接通，电池、导线和灯泡构成完整通路，灯泡才可能发光。",
+      "knowledge_point": "闭合电路的形成",
+      "options": [],
+      "question": "一个电路连接完整，但小灯泡不亮，检查后发现开关处于断开状态。要让电路接通，应怎样做？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 57
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "以为电池只要接上一根导线就能让电器工作；电流需要从电池一端经过用电器，再回到电池另一端。",
+      "以为开关断开时电路仍然闭合；断开的开关会使电流通路中断。",
+      "把导线直接连接电池两端当成正常电路；这种连接可能造成短路，使电池发热或损坏。"
+    ],
+    "core_concept": "电流要持续通过电池、导线和用电器，必须有一条完整、不中断的通路，这种通路叫闭合电路。开关闭合时，电路接通；开关断开或导线脱落时，电路中断，用电器通常不能工作。",
+    "key_formula": "闭合电路：电池一端 → 导线 → 用电器 → 导线 → 电池另一端",
+    "point": "闭合电路的形成",
+    "tips": "检查电路时，先确认电池、导线和用电器连接可靠，再看开关是否闭合。连接时要让电流经过用电器，不能用导线直接连接电池两端。"
+  }
+}

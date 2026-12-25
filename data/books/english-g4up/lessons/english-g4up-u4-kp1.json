@@ -1,0 +1,96 @@
+{
+  "id": "english-g4up-u4-kp1",
+  "title": "居室名称与家具词汇",
+  "bookId": "english-g4up",
+  "unitNumber": 4,
+  "unitTitle": "My home",
+  "kpIndex": 0,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "bedroom",
+      "difficulty": 1,
+      "explanation": "bedroom 表示“卧室”，bed 表示“床”。",
+      "knowledge_point": "居室名称与家具词汇",
+      "options": [],
+      "question": "填空：We sleep in the ______.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 24
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "sofa 是“沙发”，通常放在客厅，即 living room。",
+      "knowledge_point": "居室名称与家具词汇",
+      "options": [
+        "A. kitchen",
+        "B. living room",
+        "C. bathroom"
+      ],
+      "question": "Where can you usually find a sofa?",
+      "score": 1,
+      "type": "choice",
+      "id": 25
+    },
+    {
+      "answer": "desk",
+      "difficulty": 1,
+      "explanation": "study 是“书房”，desk 是“书桌”。",
+      "knowledge_point": "居室名称与家具词汇",
+      "options": [],
+      "question": "填空：I do my homework at the ______.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 26
+    },
+    {
+      "answer": "A",
+      "difficulty": 1,
+      "explanation": "kitchen 是“厨房”，常见物品包括 table（桌子）。",
+      "knowledge_point": "居室名称与家具词汇",
+      "options": [
+        "A. kitchen",
+        "B. bedroom",
+        "C. study"
+      ],
+      "question": "Which room often has a table for meals?",
+      "score": 1,
+      "type": "choice",
+      "id": 27
+    },
+    {
+      "answer": "False",
+      "difficulty": 1,
+      "explanation": "bed 是“床”，不是“椅子”；chair 才是“椅子”。",
+      "knowledge_point": "居室名称与家具词汇",
+      "options": [],
+      "question": "True or False: A bed is a chair.",
+      "score": 1,
+      "type": "true_false",
+      "id": 28
+    },
+    {
+      "answer": "The bed is in the bedroom.",
+      "difficulty": 2,
+      "explanation": "用句型“The + 家具 + is in the + 房间.”描述位置。bed 是“床”，bedroom 是“卧室”。",
+      "knowledge_point": "居室名称与家具词汇",
+      "options": [],
+      "question": "根据中文写英语：床在卧室里。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 29
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 room（房间）和家具名称混淆，例如把 bedroom 当作 bed。",
+      "注意区分 chair（椅子）和 sofa（沙发），以及 table（桌子）和 desk（书桌）。",
+      "表示某物在某个房间里时，常用 in，例如：The bed is in the bedroom."
+    ],
+    "core_concept": "学习常见居室名称和家具词汇，并能用简单句说出家具所在的房间。",
+    "key_formula": "The + 家具 + is in the + 房间.（……在……里。）",
+    "point": "居室名称与家具词汇",
+    "tips": "按房间归类记忆词汇：bedroom（卧室）常有 bed（床）；living room（客厅）常有 sofa（沙发）和 TV（电视）；kitchen（厨房）常有 table（桌子）；study（书房）常有 desk（书桌）。"
+  }
+}

@@ -1,0 +1,70 @@
+1:"$Sreact.fragment"
+3:I[1857,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"ThemeProvider"]
+4:I[1312,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"ToastProvider"]
+5:I[5881,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"DailyRewardWatcher"]
+6:I[2812,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"AchievementWatcher"]
+7:I[9392,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"LeagueWatcher"]
+8:I[2327,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"IntroAudioUnlock"]
+9:I[5341,[],""]
+a:I[2510,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","8039","static/chunks/app/error-2438034c232fa80b.js"],"default"]
+b:I[25,[],""]
+c:I[2907,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","4345","static/chunks/app/not-found-096e3fd66aca17db.js"],"Mascot"]
+d:I[9664,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","4345","static/chunks/app/not-found-096e3fd66aca17db.js"],""]
+e:I[7273,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"BottomNav"]
+12:I[4255,["4219","static/chunks/app/global-error-51a7474d83d75251.js"],"default"]
+:HL["/_next/static/media/ee40bb094c99a29a-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/798810a541dc9d84.css","style"]
+:HL["/_next/static/css/5bb9113110164293.css","style"]
+2:T695,
+(function () {
+  
+  var learnerId = "default";
+  try {
+    var selectedLearner = null;
+    try { selectedLearner = sessionStorage.getItem("csf-active-learner-v1"); } catch (e) {}
+    selectedLearner = selectedLearner || localStorage.getItem("csf-active-learner-v1");
+    var learners = JSON.parse(localStorage.getItem("csf-learners-v1") || "[]");
+    if (Array.isArray(learners) && learners.some(function (p) { return p && p.id === selectedLearner && /^[a-zA-Z0-9-]+$/.test(p.id); })) learnerId = selectedLearner;
+  } catch (e) {}
+  function learnerKey(base) { return learnerId === "default" ? base : base + ":learner:" + learnerId; }
+
+  try {
+    var DARK_THEMES = { theme_midnight: "#0F1419", theme_obsidian: "#08090C" };
+    var equipped = "";
+    try {
+      var raw = localStorage.getItem(learnerKey("csf-progress-v1"));
+      if (raw) equipped = (JSON.parse(raw).state || {}).equippedTheme || "";
+    } catch (e) {}
+    var mode = localStorage.getItem(learnerKey("csf-theme-mode"));
+    var sysDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    var cosmeticDark = Object.prototype.hasOwnProperty.call(DARK_THEMES, equipped);
+    var dark = cosmeticDark || mode === "dark" || (mode !== "light" && sysDark);
+    if (dark) {
+      var root = document.documentElement;
+      root.classList.add("theme-dark");
+      root.style.colorScheme = "dark";
+      root.style.backgroundColor = cosmeticDark ? DARK_THEMES[equipped] : "#131F24";
+    }
+  } catch (e) {}
+  if ("serviceWorker" in navigator && true) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register("/sw.js").catch(function () {});
+    });
+  }
+})();
+0:{"P":null,"b":"is_QvDhf3RC-IoWlfeijL","p":"","c":["","lesson","chinese-g5down","chinese-g5down-u4-kp22",""],"i":false,"f":[[["",{"children":["lesson",{"children":[["book","chinese-g5down","d"],{"children":[["lesson","chinese-g5down-u4-kp22","d"],{"children":["__PAGE__",{}]}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/798810a541dc9d84.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/5bb9113110164293.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","className":"__variable_389d7e","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]}],["$","body",null,{"className":"min-h-screen bg-bg","children":["$","$L3",null,{"children":["$","$L4",null,{"children":[["$","$L5",null,{}],["$","$L6",null,{}],["$","$L7",null,{}],["$","$L8",null,{}],["$","$L9",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"min-h-screen bg-bg-soft flex flex-col items-center justify-center px-6 py-12 text-center","children":[["$","$Lc",null,{"size":128,"mood":"think","animate":false}],["$","h1",null,{"className":"text-2xl font-extrabold text-ink mt-6","children":"这页走丢了"}],["$","p",null,{"className":"text-sm text-ink-light leading-relaxed mt-3 max-w-xs","children":"链接可能已更新。回到学习页面，继续刚才的学习吧。"}],["$","$Ld",null,{"href":"/","className":"btn-chunky-primary mt-7","children":"返回学习页面"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$Le",null,{}]]}]}]}]]}]]}],{"children":["lesson",["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["book","chinese-g5down","d"],["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["lesson","chinese-g5down-u4-kp22","d"],["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":"$Lf","templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__","$L10",{},null,false]},null,false]},null,false]},null,false]},null,false],"$L11",false]],"m":"$undefined","G":["$12",[]],"s":false,"S":true}
+14:I[5104,[],"OutletBoundary"]
+16:I[7158,[],"AsyncMetadataOutlet"]
+18:I[5104,[],"ViewportBoundary"]
+1a:I[5104,[],"MetadataBoundary"]
+1b:"$Sreact.suspense"
+f:["$","$Lb",null,{}]
+10:["$","$1","c",{"children":["$L13",null,["$","$L14",null,{"children":["$L15",["$","$L16",null,{"promise":"$@17"}]]}]]}]
+11:["$","$1","h",{"children":[null,[["$","$L18",null,{"children":"$L19"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L1a",null,{"children":["$","div",null,{"hidden":true,"children":["$","$1b",null,{"fallback":null,"children":"$L1c"}]}]}]]}]
+19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#58CC02"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#131F24"}]]
+15:null
+1d:I[6505,[],"IconMark"]
+17:{"metadata":[["$","title","0",{"children":"聪聪学堂"}],["$","meta","1",{"name":"description","content":"全科免费，人人可学的小学AI学习平台"}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","4",{"name":"apple-mobile-web-app-title","content":"聪聪学堂"}],["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","6",{"rel":"icon","href":"/icons/icon.svg","type":"image/svg+xml"}],["$","link","7",{"rel":"apple-touch-icon","href":"/icons/apple-touch-icon.png","sizes":"180x180"}],["$","$L1d","8",{}]],"error":null,"digest":"$undefined"}
+1c:"$17:metadata"
+1e:I[2532,["5172","static/chunks/app/lesson/%5Bbook%5D/%5Blesson%5D/page-adb9c06260e4f428.js"],"default"]
+13:["$","$L1e",null,{"lesson":{"id":"chinese-g5down-u4-kp22","title":"诗人与作品匹配","bookId":"chinese-g5down","unitNumber":4,"unitTitle":"家国情怀","kpIndex":21,"kpTotal":25,"questions":[{"answer":"杜甫—《闻官军收河南河北》—“青春作伴好还乡”；王昌龄—《从军行》—“不破楼兰终不还”；陆游—《秋夜将晓出篱门迎凉有感》—“南望王师又一年”；范成大—《四时田园杂兴》—“童孙未解供耕织”","difficulty":2,"explanation":"答案是杜甫—《闻官军收河南河北》—“青春作伴好还乡”；王昌龄—《从军行》—“不破楼兰终不还”；陆游—《秋夜将晓出篱门迎凉有感》—“南望王师又一年”；范成大—《四时田园杂兴》—“童孙未解供耕织”。四组诗句、作品和作者分别对应正确。","knowledge_point":"诗人与作品匹配","options":["杜甫—《闻官军收河南河北》—“青春作伴好还乡”；王昌龄—《从军行》—“不破楼兰终不还”；陆游—《秋夜将晓出篱门迎凉有感》—“南望王师又一年”；范成大—《四时田园杂兴》—“童孙未解供耕织”","杜甫—《闻官军收河南河北》—“青春作伴好还乡”；王昌龄—《秋夜将晓出篱门迎凉有感》—“南望王师又一年”；陆游—《从军行》—“不破楼兰终不还”；范成大—《四时田园杂兴》—“童孙未解供耕织”","杜甫—《从军行》—“不破楼兰终不还”；王昌龄—《闻官军收河南河北》—“青春作伴好还乡”；陆游—《秋夜将晓出篱门迎凉有感》—“南望王师又一年”；范成大—《四时田园杂兴》—“童孙未解供耕织”","杜甫—《闻官军收河南河北》—“青春作伴好还乡”；王昌龄—《从军行》—“不破楼兰终不还”；陆游—《四时田园杂兴》—“童孙未解供耕织”；范成大—《秋夜将晓出篱门迎凉有感》—“南望王师又一年”"],"question":"下列诗人、作品和诗句的对应，哪一项全部正确？","score":5,"type":"choice","id":19},{"answer":"《示儿》","difficulty":2,"explanation":"答案是《示儿》。陆游在诗中写“王师北定中原日，家祭无忘告乃翁”，嘱托儿子在收复中原后把消息告知自己，表达了盼望收复失地的心愿。","knowledge_point":"诗人与作品匹配","options":["《示儿》","《从军行》","《闻官军收河南河北》","《四时田园杂兴》"],"question":"陆游在诗中嘱托儿子：如果宋朝军队收复中原，要在家祭时告诉自己。这首诗是哪一首？","score":2,"type":"choice","id":131},{"answer":"错","difficulty":2,"explanation":"答案是错。“南望王师又一年”出自陆游《秋夜将晓出篱门迎凉有感》，不是《示儿》。《示儿》中有“王师北定中原日，家祭无忘告乃翁”，写的是诗人临终前对儿子的嘱托。","knowledge_point":"诗人与作品匹配","options":[],"question":"判断：《示儿》中有“南望王师又一年”这句。","score":1,"type":"true_false","id":132},{"answer":"范成大","difficulty":2,"explanation":"答案是范成大。“童孙未解供耕织”出自范成大的《四时田园杂兴》，诗句写孩子不懂耕织，却也模仿大人的样子参加田园劳动。","knowledge_point":"诗人与作品匹配","options":[],"question":"《四时田园杂兴》中写“童孙未解供耕织”的诗人是谁？（限填3个汉字）","score":2,"type":"fill_blank_text","id":133},{"answer":"《秋夜将晓出篱门迎凉有感》","difficulty":3,"explanation":"答案是《秋夜将晓出篱门迎凉有感》。“三万里河东入海，五千仞岳上摩天”是这首陆游诗的开篇，后文写遗民盼望王师；《示儿》则写临终嘱托。","knowledge_point":"诗人与作品匹配","options":["《示儿》","《秋夜将晓出篱门迎凉有感》","《从军行》","《闻官军收河南河北》"],"question":"陆游的一首诗以“三万里河东入海，五千仞岳上摩天”开篇，后文写遗民盼望王师。这首诗是哪一首？","score":3,"type":"choice","id":134},{"answer":"王昌龄","difficulty":2,"explanation":"答案是王昌龄。“黄沙百战穿金甲，不破楼兰终不还”出自王昌龄《从军行》，表现了将士不打败敌人、决不返回的报国决心。","knowledge_point":"诗人与作品匹配","options":[],"question":"《从军行》中写“黄沙百战穿金甲，不破楼兰终不还”，这首诗的诗人是谁？（限填3个汉字）","score":3,"type":"fill_blank_text","id":135}],"knowledge":{"common_mistakes":["只记住诗句，却把作者和作品名称混淆；辨认时要核对诗句、作品名和诗人。","把陆游《示儿》和《秋夜将晓出篱门迎凉有感》混为一谈：《示儿》写临终嘱托，后者写遗民盼望王师。","只看到诗句中的“还乡”，便把它当成一般思乡诗，忽略《闻官军收河南河北》写杜甫听闻收复失地后的喜悦。"],"core_concept":"匹配诗人与作品时，可以从熟悉的诗句入手，结合诗句内容辨认作品，再核对作者。杜甫《闻官军收河南河北》写听闻官军收复失地后的喜悦；王昌龄《从军行》写将士报国的决心；陆游《示儿》表达临终遗愿，《秋夜将晓出篱门迎凉有感》写遗民盼望王师；范成大《四时田园杂兴》描绘田园生活。","key_formula":"先抓诗句线索，再联系作品内容，最后核对作者。例：写到临终嘱托家人告知收复中原的消息，可联系陆游《示儿》。","point":"诗人与作品匹配","tips":"把熟悉的诗句、作品名和诗人分组记忆。辨认时先看诗句写了什么，再用作品内容核对作者；特别留意陆游两首诗的区别：《示儿》是临终嘱托，《秋夜将晓出篱门迎凉有感》写遗民盼望王师。"}},"chestSlot":null,"nextLessonId":"chinese-g5down-u4-kp23"}]

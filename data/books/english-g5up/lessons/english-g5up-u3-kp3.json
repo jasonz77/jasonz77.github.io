@@ -1,0 +1,96 @@
+{
+  "id": "english-g5up-u3-kp3",
+  "title": "名词复数的变化规则",
+  "bookId": "english-g5up",
+  "unitNumber": 3,
+  "unitTitle": "What would you like?",
+  "kpIndex": 2,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "books",
+      "difficulty": 1,
+      "explanation": "book不是特殊结尾的名词，变复数时通常直接加-s：book—books。",
+      "knowledge_point": "名词复数的变化规则",
+      "options": [],
+      "question": "将单词book变为复数：two ____.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 36
+    },
+    {
+      "answer": "boxes",
+      "difficulty": 1,
+      "explanation": "box以字母x结尾，变复数时通常加-es：box—boxes。",
+      "knowledge_point": "名词复数的变化规则",
+      "options": [],
+      "question": "将单词box变为复数：three ____.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 37
+    },
+    {
+      "answer": "babies",
+      "difficulty": 2,
+      "explanation": "baby以辅音字母b加y结尾，变复数时去掉y，再加-ies：baby—babies。",
+      "knowledge_point": "名词复数的变化规则",
+      "options": [],
+      "question": "将单词baby变为复数：two ____.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 38
+    },
+    {
+      "answer": "toys",
+      "difficulty": 2,
+      "explanation": "toy中的y前面是元音字母o，因此直接加-s：toy—toys。",
+      "knowledge_point": "名词复数的变化规则",
+      "options": [],
+      "question": "将单词toy变为复数：many ____.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 39
+    },
+    {
+      "answer": "children",
+      "difficulty": 2,
+      "explanation": "child的复数是不规则变化，正确形式是children。",
+      "knowledge_point": "名词复数的变化规则",
+      "options": [
+        "children",
+        "childs",
+        "childes",
+        "childrens"
+      ],
+      "question": "选择child的正确复数形式。",
+      "score": 1,
+      "type": "choice",
+      "id": 40
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "以-s、-x、-ch或-sh结尾的名词，变复数时通常加-es。",
+      "knowledge_point": "名词复数的变化规则",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "判断正误：以-s、-x、-ch或-sh结尾的名词，变复数时通常加-es。",
+      "score": 1,
+      "type": "true_false",
+      "id": 41
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只给名词加-s，忽略以-s、-x、-ch、-sh结尾时通常加-es。",
+      "以辅音字母+y结尾时忘记把y变成i再加-es；以元音字母+y结尾则直接加-s。",
+      "把不规则变化的名词按普通规则加-s或-es。"
+    ],
+    "core_concept": "可数名词表示两个或两个以上时，通常要变成复数。多数名词直接加-s；以-s、-x、-ch、-sh结尾的名词通常加-es；以“辅音字母+y”结尾的名词，去y加-ies；以“元音字母+y”结尾的名词，直接加-s。以-f或-fe结尾的部分名词变f或fe为v再加-es，但也有例外。还有一些名词是不规则复数，需要单独记忆。",
+    "key_formula": "一般情况：名词+s；以s、x、ch、sh结尾：名词+es；辅音字母+y结尾：去y+ies；元音字母+y结尾：名词+s；部分-f/-fe结尾：变为-ves。",
+    "point": "名词复数的变化规则",
+    "tips": "先看名词结尾的字母，再选择变化规则。变化时注意区分元音字母a、e、i、o、u和辅音字母；遇到特殊或不规则名词，可通过例词记忆，如child—children、man—men、foot—feet。"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "id": "english-g3up-2026-u3-kp4",
+  "title": "动物分类与阅读理解",
+  "bookId": "english-g3up-2026",
+  "unitNumber": 3,
+  "unitTitle": "Our animal friends",
+  "kpIndex": 3,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "big",
+      "difficulty": 1,
+      "explanation": "句子明确说“The elephant is big.”，所以描述大象的词是big，意思是大的。",
+      "knowledge_point": "动物分类与阅读理解",
+      "options": [
+        "tall",
+        "big",
+        "small",
+        "fast"
+      ],
+      "question": "读句子“The elephant is big.”。句中用哪个词描述大象？",
+      "type": "choice",
+      "id": 30019,
+      "score": 10
+    },
+    {
+      "answer": "giraffe",
+      "difficulty": 1,
+      "explanation": "句子说长颈鹿很高，所以答案是giraffe。",
+      "knowledge_point": "动物分类与阅读理解",
+      "options": [
+        "giraffe",
+        "lion",
+        "fish",
+        "cat"
+      ],
+      "question": "读句子“The giraffe is tall.”。句中哪种动物很高？",
+      "type": "choice",
+      "id": 30020,
+      "score": 10
+    },
+    {
+      "answer": "wild animals",
+      "difficulty": 1,
+      "explanation": "题目明确把panda列在wild animals组，因此应选wild animals。",
+      "knowledge_point": "动物分类与阅读理解",
+      "options": [
+        "fish",
+        "wild animals",
+        "birds",
+        "pets"
+      ],
+      "question": "分类记录如下：pets组有cat和dog；wild animals组有panda和tiger。根据这份记录，panda属于哪一组？",
+      "type": "choice",
+      "id": 30021,
+      "score": 10
+    },
+    {
+      "answer": "small",
+      "difficulty": 1,
+      "explanation": "句子中的small表示小的，说明材料描述的这条鱼很小。",
+      "knowledge_point": "动物分类与阅读理解",
+      "options": [
+        "fast",
+        "small",
+        "tall",
+        "big"
+      ],
+      "question": "读句子“The fish is small.”。句中用哪个词描述鱼？",
+      "type": "choice",
+      "id": 30022,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "big表示大，small表示小，因此材料对大象和鱼的大小描述不同。",
+      "knowledge_point": "动物分类与阅读理解",
+      "options": [],
+      "question": "阅读：“The elephant is big. The fish is small.”判断：材料描述的大象和鱼的大小特征不同。",
+      "type": "true_false",
+      "id": 30023,
+      "score": 10
+    },
+    {
+      "answer": "The lion is fast.",
+      "difficulty": 2,
+      "explanation": "材料说狮子很快，对应“The lion is fast.”。其他选项均与题干信息不符。",
+      "knowledge_point": "动物分类与阅读理解",
+      "options": [
+        "The fish is tall.",
+        "The giraffe is fast.",
+        "The lion is fast.",
+        "The lion is small."
+      ],
+      "question": "根据材料信息：狮子很快，长颈鹿很高，鱼很小。选出与材料一致的句子。",
+      "type": "choice",
+      "id": 30024,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "忽略题目给出的分类规则，只凭个人印象分组。",
+      "把tall（高）和big（大）混为一谈。",
+      "把材料对某只动物的描述理解为所有同类动物都必然如此。"
+    ],
+    "core_concept": "根据展示的文字理解动物的大小、身高和速度等特点，并按题目明确提供的规则分类。",
+    "key_formula": "特征描述：The + 动物名称 + is + 特征词。分类：逐个核对动物与题目给定的组别。",
+    "point": "动物分类与阅读理解",
+    "tips": "先找动物名称，再找特征词；big表示大，small表示小，tall表示高，fast表示快。"
+  }
+}

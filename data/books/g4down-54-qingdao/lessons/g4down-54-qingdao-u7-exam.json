@@ -1,0 +1,93 @@
+{
+  "id": "g4down-54-qingdao-u7-exam",
+  "title": "第 7 单元挑战",
+  "bookId": "g4down-54-qingdao",
+  "unitNumber": 7,
+  "unitTitle": "七 剪纸中的数学——分数加减法（一）",
+  "kpIndex": 16,
+  "kpTotal": 16,
+  "questions": [
+    {
+      "answer": "1、3、9",
+      "difficulty": 2,
+      "explanation": "27的因数是1、3、9、27，45的因数是1、3、5、9、15、45，共有的因数是1、3、9。其余三项均混入了不是两数共有的因数。",
+      "knowledge_point": "公因数与最大公因数",
+      "options": [
+        "1、3、9",
+        "1、3、5、9",
+        "1、9、27",
+        "3、9、15"
+      ],
+      "question": "27和45的全部公因数是哪一组？",
+      "type": "choice",
+      "id": 79001,
+      "score": 10
+    },
+    {
+      "answer": "3/10",
+      "difficulty": 1,
+      "explanation": "17/20－11/20＝6/20＝3/10。",
+      "knowledge_point": "同分母分数减法及应用",
+      "options": [],
+      "question": "计算17/20－11/20，填写最简分数。",
+      "type": "calculation",
+      "id": 79002,
+      "score": 10
+    },
+    {
+      "answer": "84",
+      "difficulty": 2,
+      "explanation": "12和21同时除以3，得到4和7；两商的公因数只有1。最小公倍数是3×4×7＝84。",
+      "knowledge_point": "短除法求最小公倍数",
+      "options": [],
+      "question": "用短除法求12和21的最小公倍数，填写正整数。",
+      "type": "calculation",
+      "id": 79003,
+      "score": 10
+    },
+    {
+      "answer": "5/12",
+      "difficulty": 2,
+      "explanation": "两组共完成这批任务的5/24＋9/24＝14/24，未完成的占1－14/24＝10/24＝5/12。四个选项中只有5/12符合。",
+      "knowledge_point": "单元整理与复习",
+      "options": [
+        "5/12",
+        "7/12",
+        "1/6",
+        "19/24"
+      ],
+      "question": "两个小组合作完成一批剪纸任务，第一组完成总数的5/24，第二组完成总数的9/24，两组完成的部分不重复。未完成的占任务总数的几分之几？",
+      "type": "choice",
+      "id": 79004,
+      "score": 10
+    },
+    {
+      "answer": "16",
+      "difficulty": 2,
+      "explanation": "用2依次同时除48和80，得到24和40、12和20、6和10、3和5。最后两数的公因数只有1，最大公因数是2×2×2×2=16。",
+      "knowledge_point": "短除法求最大公因数",
+      "options": [],
+      "question": "用短除法求48和80的最大公因数，只填写这个整数。",
+      "type": "calculation",
+      "id": 79005,
+      "score": 10
+    },
+    {
+      "answer": "3/14",
+      "difficulty": 2,
+      "explanation": "四项的分子加3后分别得到4/8、6/14、8/16、10/20。其中4/8、8/16、10/20都等于1/2，6/14＝3/7，不等于1/2。",
+      "knowledge_point": "分数与余数问题探索",
+      "options": [
+        "1/8",
+        "3/14",
+        "5/16",
+        "7/20"
+      ],
+      "question": "下面四个分数都是最简真分数。哪一个分数的分子加上3、分母不变后，所得分数不等于1/2？",
+      "type": "choice",
+      "id": 79006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

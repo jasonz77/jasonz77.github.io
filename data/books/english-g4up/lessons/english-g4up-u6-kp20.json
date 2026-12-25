@@ -1,0 +1,107 @@
+{
+  "id": "english-g4up-u6-kp20",
+  "title": "职业英汉匹配",
+  "bookId": "english-g4up",
+  "unitNumber": 6,
+  "unitTitle": "Meet my family!",
+  "kpIndex": 19,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "A-2，B-4，C-3，D-1",
+      "difficulty": 1,
+      "explanation": "doctor 是医生，nurse 是护士，farmer 是农民，driver 是司机。",
+      "knowledge_point": "职业英汉匹配",
+      "options": [
+        "A. doctor",
+        "B. nurse",
+        "C. farmer",
+        "D. driver",
+        "1. 司机",
+        "2. 医生",
+        "3. 农民",
+        "4. 护士"
+      ],
+      "question": "将下列职业单词与正确的中文意思相连。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 20
+    },
+    {
+      "answer": "医生",
+      "difficulty": 1,
+      "explanation": "doctor 的中文意思是“医生”。",
+      "knowledge_point": "职业英汉匹配",
+      "options": [],
+      "question": "doctor 的中文意思是______。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 119
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "nurse 的意思是“护士”。",
+      "knowledge_point": "职业英汉匹配",
+      "options": [
+        "A. 农民",
+        "B. 护士",
+        "C. 司机",
+        "D. 教师"
+      ],
+      "question": "nurse 的中文意思是什么？",
+      "score": 1,
+      "type": "choice",
+      "id": 120
+    },
+    {
+      "answer": "farmer",
+      "difficulty": 1,
+      "explanation": "“农民”用英语表示为 farmer。",
+      "knowledge_point": "职业英汉匹配",
+      "options": [],
+      "question": "“农民”的英文单词是______。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 121
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "driver 的意思是“司机”，所以这个说法正确。",
+      "knowledge_point": "职业英汉匹配",
+      "options": [],
+      "question": "driver 的意思是“司机”。",
+      "score": 1,
+      "type": "true_false",
+      "id": 122
+    },
+    {
+      "answer": "A",
+      "difficulty": 1,
+      "explanation": "teacher 是教师，cook 是厨师。",
+      "knowledge_point": "职业英汉匹配",
+      "options": [
+        "A. cook—厨师",
+        "B. cook—医生",
+        "C. cook—农民",
+        "D. cook—司机"
+      ],
+      "question": "下面哪一项英汉匹配正确？",
+      "score": 1,
+      "type": "choice",
+      "id": 123
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 nurse 误认为医生；nurse 的意思是护士。",
+      "混淆 farmer（农民）和 driver（司机）的意思。",
+      "看到职业单词时只记发音，不记中文意思。"
+    ],
+    "core_concept": "职业英汉匹配就是根据职业单词的意思，找出对应的中文职业名称。",
+    "key_formula": "doctor—医生；nurse—护士；farmer—农民；driver—司机；teacher—教师；cook—厨师。",
+    "point": "职业英汉匹配",
+    "tips": "可以把英文职业词和生活中的人物联系起来记忆：doctor 在医院看病，nurse 照顾病人，farmer 种植庄稼，driver 开车，teacher 教书，cook 做饭。"
+  }
+}

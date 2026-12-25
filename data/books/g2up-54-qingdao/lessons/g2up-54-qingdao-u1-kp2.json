@@ -1,0 +1,103 @@
+{
+  "id": "g2up-54-qingdao-u1-kp2",
+  "title": "5的乘法口诀",
+  "bookId": "g2up-54-qingdao",
+  "unitNumber": 1,
+  "unitTitle": "一 看杂技——表内乘法（一）",
+  "kpIndex": 1,
+  "kpTotal": 11,
+  "questions": [
+    {
+      "answer": "20",
+      "difficulty": 1,
+      "explanation": "用四五二十，5×4=20。",
+      "knowledge_point": "5的乘法口诀",
+      "options": [],
+      "question": "计算5×4，填整数。",
+      "type": "calculation",
+      "id": 10007,
+      "score": 10
+    },
+    {
+      "answer": "五五二十五",
+      "difficulty": 1,
+      "explanation": "5×5=25，对应五五二十五；其他三句分别得到5、10、20。",
+      "knowledge_point": "5的乘法口诀",
+      "options": [
+        "一五得五",
+        "二五一十",
+        "四五二十",
+        "五五二十五"
+      ],
+      "question": "计算5×5，应使用哪句口诀？",
+      "type": "choice",
+      "id": 10008,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "3×5=15，15大于10，因此3×5＜10是错误的。",
+      "knowledge_point": "5的乘法口诀",
+      "options": [],
+      "question": "判断：3×5＜10。",
+      "type": "true_false",
+      "id": 10009,
+      "score": 10
+    },
+    {
+      "answer": "25",
+      "difficulty": 1,
+      "explanation": "5串，每串5颗，共5个5，5×5=25。",
+      "knowledge_point": "5的乘法口诀",
+      "options": [],
+      "question": "有5串珠子，每串5颗，一共有多少颗珠子？以颗为单位，填整数。",
+      "type": "calculation",
+      "id": 10010,
+      "score": 10
+    },
+    {
+      "answer": "5×2=10和2×5=10",
+      "difficulty": 2,
+      "explanation": "2包，每包5张，共10张。第一组两式都能求总数；其余三组分别求出15、20、25，均不符合题意。",
+      "knowledge_point": "5的乘法口诀",
+      "options": [
+        "5×2=10和2×5=10",
+        "5×3=15和3×5=15",
+        "5×4=20和4×5=20",
+        "5×5=25和5×5=25"
+      ],
+      "question": "2包卡片，每包5张。哪组乘法算式能求出卡片总张数？",
+      "type": "choice",
+      "id": 10011,
+      "score": 10
+    },
+    {
+      "answer": "4×5",
+      "difficulty": 2,
+      "explanation": "1×5=5，2×5=10，3×5=15，4×5=20，只有20大于18。",
+      "knowledge_point": "5的乘法口诀",
+      "options": [
+        "3×5",
+        "1×5",
+        "4×5",
+        "2×5"
+      ],
+      "question": "下面哪个算式的计算结果大于18？",
+      "type": "choice",
+      "id": 10012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把二五一十记成二五十五。",
+      "只数每组5个，忘记有几组。",
+      "比较积的大小时不先计算，或把乘法算成加法。"
+    ],
+    "core_concept": "每组有5个，1至5组的总数依次为5、10、15、20、25。对应口诀是一五得五、二五一十、三五十五、四五二十、五五二十五。口诀来自几个5连加的结果，可以用来计算相应乘法、求总数和比较积的大小。",
+    "key_formula": "1×5=5；2×5=10；3×5=15；4×5=20；5×5=25",
+    "point": "5的乘法口诀",
+    "tips": "把组数和口诀对应起来；每增加一组，得数增加5。比较大小时先算出积，再比较。"
+  }
+}

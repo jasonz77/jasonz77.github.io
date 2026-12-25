@@ -1,0 +1,93 @@
+{
+  "id": "science-g4up-u2-kp9",
+  "title": "衡量肺活量",
+  "bookId": "science-g4up",
+  "unitNumber": 2,
+  "unitTitle": "呼吸与消化",
+  "kpIndex": 8,
+  "kpTotal": 9,
+  "questions": [
+    {
+      "answer": "最大力",
+      "difficulty": 2,
+      "explanation": "肺活量指尽力吸气后，尽力呼出的气体量。",
+      "knowledge_point": "衡量肺活量",
+      "options": [
+        "轻轻",
+        "普通",
+        "最大力",
+        "稍微"
+      ],
+      "question": "测量肺活量时，呼出的气体量应该是（）吸一口气后的呼出量。",
+      "score": 5,
+      "type": "choice",
+      "id": 18
+    },
+    {
+      "answer": "尽力吸气后尽力呼出的气体量",
+      "difficulty": 1,
+      "explanation": "肺活量不是平静呼吸时的呼气量，而是尽力吸气后能够尽力呼出的气体量。",
+      "knowledge_point": "衡量肺活量",
+      "options": [],
+      "question": "肺活量是指什么？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 50
+    },
+    {
+      "answer": "错误",
+      "difficulty": 1,
+      "explanation": "平静呼吸时呼出的气体量不等于肺活量；测量肺活量要尽力吸气并尽力呼气。",
+      "knowledge_point": "衡量肺活量",
+      "options": [],
+      "question": "判断：平静呼吸时呼出的气体量就是肺活量。",
+      "score": 5,
+      "type": "true_false",
+      "id": 51
+    },
+    {
+      "answer": "肺活量计",
+      "difficulty": 1,
+      "explanation": "肺活量计是测量肺活量的常见工具，测量时应按照仪器说明操作。",
+      "knowledge_point": "衡量肺活量",
+      "options": [],
+      "question": "可以用什么仪器测量肺活量？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 52
+    },
+    {
+      "answer": "尽力吸气，再尽力向仪器呼气，并按要求读数、记录。",
+      "difficulty": 2,
+      "explanation": "测量要尽量做到吸气和呼气充分，同时按仪器要求操作和记录读数，这样才便于比较。",
+      "knowledge_point": "衡量肺活量",
+      "options": [],
+      "question": "简要说说测量肺活量时应怎样做。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 53
+    },
+    {
+      "answer": "记录中的最大读数是 1600 毫升。",
+      "difficulty": 2,
+      "explanation": "同一条件下进行了多次测量时，可以比较记录的读数；这组数据中最大的是 1600 毫升。",
+      "knowledge_point": "衡量肺活量",
+      "options": [],
+      "question": "小明测量肺活量三次，记录为 1500 毫升、1600 毫升和 1550 毫升。哪一次读数最大？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 54
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把平静呼吸时呼出的气体量当作肺活量。",
+      "测量时没有尽力吸气或尽力呼气，导致结果偏小。",
+      "把一次测量结果当作固定不变的数值；测量方法和身体状态也会影响结果。"
+    ],
+    "core_concept": "肺活量是尽力吸气后，再尽力呼出的气体量。使用肺活量计等工具，可以测量并记录肺活量。",
+    "key_formula": "肺活量＝尽力吸气后尽力呼出的气体量",
+    "point": "衡量肺活量",
+    "tips": "测量前先了解仪器的使用方法。测量时按要求尽力吸气，再连续、尽力地向仪器呼气；读数时注意单位，并可在相同条件下重复测量、记录和比较。使用吹嘴时应注意卫生，不要与他人共用未经清洁的吹嘴。"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "science-g1up-u3-kp2",
+  "title": "用身体作为测量工具",
+  "bookId": "science-g1up",
+  "unitNumber": 3,
+  "unitTitle": "比较与测量",
+  "kpIndex": 1,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "每个人的手大小不同，一拃的长度也会不同。",
+      "knowledge_point": "用身体作为测量工具",
+      "options": [],
+      "question": "每个人的一“拃”长度都是完全一样的。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "拇指和中指",
+      "difficulty": 1,
+      "explanation": "一拃通常是手掌张开时，从拇指尖到中指尖的距离。",
+      "knowledge_point": "用身体作为测量工具",
+      "options": [
+        "食指和小指",
+        "拇指和中指",
+        "食指和中指",
+        "大拇指和食指"
+      ],
+      "question": "用手测量课桌的高度时，我们通常伸出哪两个手指来测量这一“拃”？",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "老师的手比学生的手大",
+      "difficulty": 2,
+      "explanation": "讲台高度相同。老师的一拃较长，量同一高度需要的拃数就较少。",
+      "knowledge_point": "用身体作为测量工具",
+      "options": [
+        "学生测量错了",
+        "学生的手比老师的手大",
+        "老师的手比学生的手大",
+        "讲台变高了"
+      ],
+      "question": "在测量同一个讲台的高度时，老师测得是5拃，学生测得是8拃，主要原因是？",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "步",
+      "difficulty": 2,
+      "explanation": "除了用拃，古人也会用步等身体部位或动作作为测量长度的工具。",
+      "knowledge_point": "用身体作为测量工具",
+      "options": [
+        "步",
+        "耳朵",
+        "嘴巴",
+        "眼睛"
+      ],
+      "question": "除了“拃”以外，我们古代还常用下列哪个身体部位或动作作为长度单位？",
+      "score": 5,
+      "type": "choice",
+      "id": 17
+    },
+    {
+      "answer": "3",
+      "difficulty": 1,
+      "explanation": "从书头到书尾正好量了3次一拃，所以书长约为3拃。",
+      "knowledge_point": "用身体作为测量工具",
+      "options": [],
+      "question": "小明用手测量书本的长度，如果第一拃从书头开始，到书尾正好测完了3次，这本书的长度就是（___）拃。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 19
+    },
+    {
+      "answer": "前一拃的终点",
+      "difficulty": 1,
+      "explanation": "接着测量时，应让后一拃的起点对准前一拃的终点，避免留空隙或相互重叠。",
+      "knowledge_point": "用身体作为测量工具",
+      "options": [],
+      "question": "用一拃连续测量桌面长度时，后一拃的起点应对准（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 27
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为每个人一拃的长度都相同。",
+      "测量时拃与拃之间留有空隙或相互重叠，导致结果不准确。",
+      "认为测量结果不同就一定有人测错了，忽略了身体测量单位大小不同。"
+    ],
+    "core_concept": "我们可以用手的一拃、脚步等身体部位测量物体的长度或距离。身体测量方便，但每个人身体大小不同，所以测量结果可能不同。",
+    "key_formula": "物体长度≈测量单位的长度×测量次数；用同一个人的身体单位测量，结果更容易比较。",
+    "point": "用身体作为测量工具",
+    "tips": "用拃测量时，把拇指和中指尽量张开，从起点开始依次测量；每次都让前一拃的终点与后一拃的起点相接，不留空隙、不重叠。记录测量者和使用的身体单位。比较不同人的结果时，要记得拃或步的大小可能不同。"
+  }
+}

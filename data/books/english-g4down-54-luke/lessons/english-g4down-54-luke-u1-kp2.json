@@ -1,0 +1,116 @@
+{
+  "id": "english-g4down-54-luke-u1-kp2",
+  "title": "Where's she from?",
+  "bookId": "english-g4down-54-luke",
+  "unitNumber": 1,
+  "unitTitle": "Unit 1 Countries",
+  "kpIndex": 1,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "She's from India.",
+      "difficulty": 1,
+      "explanation": "女生用she，印度用India；其余选项改变了性别或国家，或没有作答。",
+      "knowledge_point": "Where's she from?",
+      "options": [
+        "He's from India.",
+        "She's from France.",
+        "She's from India.",
+        "Where's she from?"
+      ],
+      "question": "角色卡写着：Eva，女生，来自India。别人问Eva来自哪里，应选择哪一句介绍她？",
+      "type": "choice",
+      "id": 10007,
+      "score": 10
+    },
+    {
+      "answer": "Where's he from?",
+      "difficulty": 1,
+      "explanation": "题目要求询问男生来源，用Where's he from?；其余问句分别询问女生来源、对方姓名和对方居住地。",
+      "knowledge_point": "Where's she from?",
+      "options": [
+        "Where's she from?",
+        "What's your name?",
+        "Where do you live?",
+        "Where's he from?"
+      ],
+      "question": "你向同伴询问男生Jack来自哪个国家，应使用哪个问句？",
+      "type": "choice",
+      "id": 10008,
+      "score": 10
+    },
+    {
+      "answer": "Yes, he is.",
+      "difficulty": 2,
+      "explanation": "男生确实来自法国，应肯定回答；问句主语是he，不能在简短回答中改成she。",
+      "knowledge_point": "Where's she from?",
+      "options": [
+        "No, he isn't.",
+        "Yes, she is.",
+        "Yes, he is.",
+        "No, she isn't."
+      ],
+      "question": "角色Paul是男生，来自France。有人问：“Is he from France?” 哪个简短回答与角色信息一致？",
+      "type": "choice",
+      "id": 10009,
+      "score": 10
+    },
+    {
+      "answer": "Her",
+      "difficulty": 1,
+      "explanation": "name前表示她的，用Her；She是主语形式，He's表示他是，I'm表示我是，均不符合。",
+      "knowledge_point": "Where's she from?",
+      "options": [
+        "He's",
+        "Her",
+        "She",
+        "I'm"
+      ],
+      "question": "介绍女生Lily的姓名，补全句子：______ name's Lily.",
+      "type": "choice",
+      "id": 10010,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "问句询问男生，简短回答应保持he，写成Yes, he is.；不能换成she。",
+      "knowledge_point": "Where's she from?",
+      "options": [],
+      "question": "判断：谈论同一个男生时，问“Is he from Canada?”，可以用“Yes, she is.”作对应的肯定回答。",
+      "type": "true_false",
+      "id": 10011,
+      "score": 10
+    },
+    {
+      "answer": "Australia",
+      "difficulty": 2,
+      "explanation": "Australia表示澳大利亚；India、France、Britain分别表示印度、法国和英国。",
+      "knowledge_point": "Where's she from?",
+      "options": [
+        "India",
+        "France",
+        "Australia",
+        "Britain"
+      ],
+      "question": "要把男生角色的来源国家记为“澳大利亚”，国家信息栏应选择哪个英文名称？",
+      "type": "choice",
+      "id": 10012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "谈论男生用he，谈论女生用she，不要颠倒。",
+      "Where's是Where is的缩写，不能写成Where are he/she from?",
+      "He's和She's分别是He is和She is的缩写，不能漏掉is。",
+      "Is he/she from...?的简短回答要保持人称一致：Yes, he/she is.或No, he/she isn't.",
+      "Her name's...中的her表示她的，不能写成She's name's...。",
+      "Australia、India、France等国家名要大写，不在本课强行改写为国籍形容词。"
+    ],
+    "core_concept": "本课学习Australia、India和France。用Where's he from?或Where's she from?询问他人来源，用He's from...或She's from...回答。用Is he/she from...?确认他人是否来自某国，并根据事实作肯定或否定回答。介绍女生姓名时可用Her name's...，其中she表示她，her在这里表示她的。结合人物信息整理姓名与来源国家。",
+    "key_formula": "Where's he/she from? — He's/She's from + 国家名.；Is he/she from + 国家名? — Yes, he/she is. / No, he/she isn't.；Her name's + 姓名.",
+    "point": "Where's she from?",
+    "tips": "先确认谈论人物，再选he或she；先核对国家信息，再决定Yes还是No。where问句需要说明来源，is开头的确认问句可用简短肯定或否定回答。"
+  }
+}

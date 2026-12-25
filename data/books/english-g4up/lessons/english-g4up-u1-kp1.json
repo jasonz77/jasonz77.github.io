@@ -1,0 +1,157 @@
+{
+  "id": "english-g4up-u1-kp1",
+  "title": "教室物品词汇认读",
+  "bookId": "english-g4up",
+  "unitNumber": 1,
+  "unitTitle": "My classroom",
+  "kpIndex": 0,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "window 的意思是“窗户”。",
+      "knowledge_point": "教室物品词汇认读",
+      "options": [],
+      "question": "'window' 的意思是“窗户”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "blackboard 意为“黑板”，不是“小提琴”。",
+      "knowledge_point": "教室物品词汇认读",
+      "options": [],
+      "question": "'blackboard' 的意思是“小提琴”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "Let's go and see the classroom.",
+      "difficulty": 1,
+      "explanation": "Let's 表示“让我们……”，go and see the classroom 表示“去看看教室”。",
+      "knowledge_point": "教室物品词汇认读",
+      "options": [
+        "Let's go and see.",
+        "Let's clean the classroom.",
+        "Let's go and see the classroom.",
+        "This is the classroom."
+      ],
+      "question": "当你想说“让我们去看看教室吧”，你应该说：",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "a",
+      "difficulty": 1,
+      "explanation": "new 以辅音音素开头，new classroom 前用不定冠词 a。",
+      "knowledge_point": "教室物品词汇认读",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "some"
+      ],
+      "question": "We have ______ new classroom.",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "in",
+      "difficulty": 1,
+      "explanation": "询问教室里面有什么，表示“在……里面”用 in。",
+      "knowledge_point": "教室物品词汇认读",
+      "options": [
+        "at",
+        "in",
+        "on",
+        "under"
+      ],
+      "question": "What's ______ the classroom?",
+      "score": 5,
+      "type": "choice",
+      "id": 11
+    },
+    {
+      "answer": "door",
+      "difficulty": 1,
+      "explanation": "door 意为“门”，可作句子的主语：门是橙色的。",
+      "knowledge_point": "教室物品词汇认读",
+      "options": [
+        "door",
+        "see",
+        "is",
+        "where"
+      ],
+      "question": "Look! The ______ is orange.",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "lights",
+      "difficulty": 1,
+      "explanation": "light 意为“灯”；six 表示六个，后面的可数名词要用复数 lights。",
+      "knowledge_point": "教室物品词汇认读",
+      "options": [],
+      "question": "We have six ______ (灯) in the classroom.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 16
+    },
+    {
+      "answer": "floor",
+      "difficulty": 1,
+      "explanation": "floor 意为“地板”。",
+      "knowledge_point": "教室物品词汇认读",
+      "options": [],
+      "question": "Please clean the ______ (地板).",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 17
+    },
+    {
+      "answer": "classroom",
+      "difficulty": 1,
+      "explanation": "classroom 意为“教室”。",
+      "knowledge_point": "教室物品词汇认读",
+      "options": [],
+      "question": "This is my ______ (教室).",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 19
+    },
+    {
+      "answer": "电脑",
+      "difficulty": 1,
+      "explanation": "computer 意为“电脑”。其他选项分别是“风扇”“墙壁”和“讲台”。",
+      "knowledge_point": "教室物品词汇认读",
+      "options": [
+        "电脑",
+        "风扇",
+        "墙壁",
+        "讲台"
+      ],
+      "question": "computer 的中文意思是什么？",
+      "score": 5,
+      "type": "choice",
+      "id": 20
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 blackboard（黑板）和其他教室物品词汇混淆。",
+      "把 light（灯）的单数形式用于表示多盏灯的句子中。",
+      "混淆 in（在……里面）与 on（在……上面）。"
+    ],
+    "core_concept": "学习并认读常见教室物品词汇，理解它们的中文意思，并能在简单句子中使用。",
+    "key_formula": "What's in the classroom? 教室里有什么？\nWe have + 物品。我们有……。\nLet's + 动词原形。让我们……。",
+    "point": "教室物品词汇认读",
+    "tips": "看到熟悉的教室场景时，试着用英语说出物品名称：window（窗户）、blackboard（黑板）、door（门）、light（灯）、floor（地板）、classroom（教室）。表示多个物品时，注意名词复数，如 six lights。"
+  }
+}

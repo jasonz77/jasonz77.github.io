@@ -1,0 +1,109 @@
+{
+  "id": "english-g3up-54-luke-u3-kp1",
+  "title": "This is my mother.",
+  "bookId": "english-g3up-54-luke",
+  "unitNumber": 3,
+  "unitTitle": "Unit 3 Family",
+  "kpIndex": 0,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "father",
+      "difficulty": 1,
+      "explanation": "father表示父亲；mother、sister、brother分别表示母亲、姐妹、兄弟。",
+      "knowledge_point": "This is my mother.",
+      "options": [
+        "mother",
+        "father",
+        "sister",
+        "brother"
+      ],
+      "question": "“父亲”对应的英语单词是哪一个？",
+      "type": "choice",
+      "id": 30001,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "brother既可以指哥哥，也可以指弟弟。",
+      "knowledge_point": "This is my mother.",
+      "options": [],
+      "question": "判断：brother可以表示哥哥，也可以表示弟弟。",
+      "type": "true_false",
+      "id": 30002,
+      "score": 10
+    },
+    {
+      "answer": "This is my sister.",
+      "difficulty": 1,
+      "explanation": "sister表示姐姐或妹妹；其他选项中的brother、father、mother均不表示妹妹。",
+      "knowledge_point": "This is my mother.",
+      "options": [
+        "This is my brother.",
+        "This is my father.",
+        "This is my sister.",
+        "This is my mother."
+      ],
+      "question": "小禾要向朋友介绍自己的妹妹，应选择哪一句？",
+      "type": "choice",
+      "id": 30003,
+      "score": 10
+    },
+    {
+      "answer": "Look!",
+      "difficulty": 1,
+      "explanation": "Look!表示“看！”，用于引起注意；family、mother、father都是名词，不表达这一提醒。",
+      "knowledge_point": "This is my mother.",
+      "options": [
+        "Mother.",
+        "Father.",
+        "Family.",
+        "Look!"
+      ],
+      "question": "介绍家庭照片前，要先用英语提醒朋友“看！”，应选择哪一项？",
+      "type": "choice",
+      "id": 30004,
+      "score": 10
+    },
+    {
+      "answer": "my",
+      "difficulty": 2,
+      "explanation": "my表示“我的”，符合“这是我的妈妈”；is、look、family都不能填在这里组成目标句。",
+      "knowledge_point": "This is my mother.",
+      "options": [
+        "is",
+        "family",
+        "my",
+        "look"
+      ],
+      "question": "要表达“这是我的妈妈”，在“This is ____ mother.”中应填哪个词？",
+      "type": "choice",
+      "id": 30005,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "介绍家人应使用This is的顺序，正确表达是“This is my father.”。",
+      "knowledge_point": "This is my mother.",
+      "options": [],
+      "question": "判断：把“这是我的爸爸”说成“Is this my father.”，语序正确。",
+      "type": "true_false",
+      "id": 30006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把mother与father的意思记反。",
+      "把sister与brother混淆；sister指姐姐或妹妹，brother指哥哥或弟弟。",
+      "表达“这是我的……”时漏掉my，或把This is的顺序颠倒。",
+      "把family当作father，未区分“家庭”和“父亲”。"
+    ],
+    "core_concept": "本课学习family（家庭）、mother（母亲）、father（父亲）、sister（姐姐或妹妹）、brother（哥哥或弟弟）。用“This is my …”介绍自己的家庭成员，用“This is my family.”介绍自己的家庭。Look!表示“看！”，用于引起注意。单元导入页的“He’s a doctor.”只作情境感知，职业表达在第三课集中学习。",
+    "key_formula": "This is my + 家庭成员称谓. This is my family.",
+    "point": "This is my mother.",
+    "tips": "可以先说Look!引起注意，再介绍家人。my表示“我的”。如要介绍妹妹，称谓用sister；英语sister本身不区分姐姐与妹妹，brother本身也不区分哥哥与弟弟。"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "g2down-2026-u2-kp2",
+  "title": "用乘法表示求一个数的几倍",
+  "bookId": "g2down-2026",
+  "unitNumber": 2,
+  "unitTitle": "数量间的乘除关系",
+  "kpIndex": 1,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "24",
+      "difficulty": 1,
+      "explanation": "6的4倍就是4个6：6×4＝24。",
+      "knowledge_point": "用乘法表示求一个数的几倍",
+      "options": [],
+      "question": "6的4倍是多少？",
+      "type": "calculation",
+      "id": 20007,
+      "score": 10
+    },
+    {
+      "answer": "9×3",
+      "difficulty": 1,
+      "explanation": "白菜有9棵，萝卜的棵数是白菜的3倍，就是3个9，列式为9×3。",
+      "knowledge_point": "用乘法表示求一个数的几倍",
+      "options": [
+        "9÷3",
+        "9－3",
+        "9＋3",
+        "9×3"
+      ],
+      "question": "菜园里有9棵白菜，萝卜的棵数是白菜的3倍。求萝卜有多少棵，用哪个算式？",
+      "type": "choice",
+      "id": 20008,
+      "score": 10
+    },
+    {
+      "answer": "5个7",
+      "difficulty": 1,
+      "explanation": "7的5倍表示5个7相加。",
+      "knowledge_point": "用乘法表示求一个数的几倍",
+      "options": [
+        "5个7",
+        "7除以5",
+        "7加5",
+        "7减5"
+      ],
+      "question": "7的5倍表示什么？",
+      "type": "choice",
+      "id": 20009,
+      "score": 10
+    },
+    {
+      "answer": "36",
+      "difficulty": 1,
+      "explanation": "4盒有4个9支：9×4＝36。",
+      "knowledge_point": "用乘法表示求一个数的几倍",
+      "options": [],
+      "question": "每盒彩笔有9支，买4盒。一共有多少支彩笔？",
+      "type": "calculation",
+      "id": 20010,
+      "score": 10
+    },
+    {
+      "answer": "32",
+      "difficulty": 1,
+      "explanation": "大鱼的条数是8的4倍：8×4＝32。",
+      "knowledge_point": "用乘法表示求一个数的几倍",
+      "options": [],
+      "question": "鱼池里有8条小鱼，大鱼的条数是小鱼的4倍。大鱼有多少条？",
+      "type": "calculation",
+      "id": 20011,
+      "score": 10
+    },
+    {
+      "answer": "24",
+      "difficulty": 3,
+      "explanation": "先求红绳长6×5＝30米，再求红绳比蓝绳长30－6＝24米。",
+      "knowledge_point": "用乘法表示求一个数的几倍",
+      "options": [],
+      "question": "蓝绳长6米，红绳的长度是蓝绳的5倍。红绳比蓝绳长多少米？",
+      "type": "calculation",
+      "id": 20012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把求一个数的几倍误算成这个数加倍数。",
+      "求相差多少时，只算出较大的数量就停止。"
+    ],
+    "core_concept": "一个数的几倍就是几个这个数相加，可以用乘法计算。求总数或相差数时，要根据问题继续计算。",
+    "key_formula": "一个数×倍数＝这个数的几倍。",
+    "point": "用乘法表示求一个数的几倍",
+    "tips": "先找1份是多少，再找有几份；如果求相差多少，还要用减法。"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "english-g3up-u1-kp7",
+  "title": "离别语",
+  "bookId": "english-g3up",
+  "unitNumber": 1,
+  "unitTitle": "Hello!",
+  "kpIndex": 6,
+  "kpTotal": 15,
+  "questions": [
+    {
+      "type": "true_false",
+      "score": 2,
+      "difficulty": 1,
+      "knowledge_point": "离别语",
+      "question": "当你要和同学道别时，你应该说：'Hello!'",
+      "options": [],
+      "answer": "错",
+      "explanation": "Hello!是见面时的问候语。要和同学道别，可以说Goodbye!或Bye!",
+      "id": 5
+    },
+    {
+      "type": "choice",
+      "score": 2,
+      "difficulty": 1,
+      "knowledge_point": "离别语",
+      "question": "同学对你说“Goodbye!”，你也要离开。按要求选一句合适的回应：使用以B开头的离别语。",
+      "options": [
+        "Hello!",
+        "Bye!",
+        "What's your name?",
+        "Hi!"
+      ],
+      "answer": "Bye!",
+      "explanation": "Bye!是以B开头的离别语。Hello!和Hi!用于问候，What's your name?用于询问姓名。",
+      "id": 32
+    },
+    {
+      "type": "choice",
+      "score": 2,
+      "difficulty": 1,
+      "knowledge_point": "离别语",
+      "question": "什么情况下最适合说“Goodbye!”？",
+      "options": [
+        "刚见到同学时",
+        "想询问同学姓名时",
+        "想介绍自己的姓名时",
+        "要离开同学时"
+      ],
+      "answer": "要离开同学时",
+      "explanation": "Goodbye!表示“再见”，适合在准备离开同学时使用；刚见面可以用Hello!或Hi!，询问姓名可以用What's your name?，介绍自己可以用I'm...。",
+      "id": 33
+    },
+    {
+      "type": "fill_blank_text",
+      "score": 2,
+      "difficulty": 1,
+      "knowledge_point": "离别语",
+      "question": "把“再见”翻译成英语，写出以G开头的常用离别语：____!",
+      "options": [],
+      "answer": "Goodbye",
+      "explanation": "Goodbye!是常用的离别语，意思是“再见”。",
+      "id": 34
+    },
+    {
+      "type": "true_false",
+      "score": 2,
+      "difficulty": 1,
+      "knowledge_point": "离别语",
+      "question": "“Bye!”可以用来和同学道别。",
+      "options": [],
+      "answer": "对",
+      "explanation": "Bye!和Goodbye!都可以表示“再见”，用于道别。",
+      "id": 35
+    },
+    {
+      "type": "choice",
+      "score": 2,
+      "difficulty": 2,
+      "knowledge_point": "离别语",
+      "question": "下面四句话中，哪一句不是离别语？",
+      "options": [
+        "Bye!",
+        "Goodbye!",
+        "Hello!",
+        "Goodbye, Ben!"
+      ],
+      "answer": "Hello!",
+      "explanation": "Bye!和Goodbye!都表示道别，Goodbye, Ben!也是向Ben道别。Hello!用于见面问候，不是离别语。",
+      "id": 36
+    }
+  ],
+  "knowledge": {
+    "point": "离别语",
+    "core_concept": "和同学或朋友分开时，可以用 Goodbye! 或 Bye! 表示“再见”。Hello! 和 Hi! 是见面时的问候语，不用来表示道别。例如，离开同学时可以说“Goodbye, Sam!”或“Bye, Sam!”",
+    "key_formula": "道别：Goodbye! / Bye!；见面问候：Hello! / Hi!",
+    "tips": "先看情境：如果刚见面，用Hello或Hi问候；如果要离开，用Goodbye或Bye道别。说话时可以把对方的名字放在后面，如“Goodbye, Amy!”",
+    "common_mistakes": [
+      "把Hello!当作离别语；Hello!通常用于见面问候。",
+      "把Goodbye!当作见面问候；Goodbye!用于道别。",
+      "认为只有Goodbye!能表示道别；Bye!也可以用于道别。"
+    ]
+  }
+}

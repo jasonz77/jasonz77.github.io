@@ -1,0 +1,99 @@
+{
+  "id": "g1up-54-qingdao-u7-kp2",
+  "title": "8加几的进位加法",
+  "bookId": "g1up-54-qingdao",
+  "unitNumber": 7,
+  "unitTitle": "七 小小运动会——20以内的进位加法和退位减法",
+  "kpIndex": 1,
+  "kpTotal": 14,
+  "questions": [
+    {
+      "answer": "12",
+      "difficulty": 1,
+      "explanation": "两种颜色的小旗合起来是8+4。把4分成2和2，先得10，再加2得12。",
+      "knowledge_point": "8加几的进位加法",
+      "options": [],
+      "question": "盒里有8面红旗和4面黄旗。共有多少面小旗？以面为单位，只写整数。",
+      "type": "calculation",
+      "id": 70007,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 1,
+      "explanation": "6分成2和4，8+2=10，再加4。2、3、6都不是拆分后剩下的部分。",
+      "knowledge_point": "8加几的进位加法",
+      "options": [
+        "6",
+        "4",
+        "3",
+        "2"
+      ],
+      "question": "计算8+6时，把6分成2和4，先算8+2=10，接着应给10加几？",
+      "type": "choice",
+      "id": 70008,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "两个加数交换位置，得数不变，4+8与8+4都等于12。",
+      "knowledge_point": "8加几的进位加法",
+      "options": [],
+      "question": "判断：知道8+4=12，就能得到4+8=12。",
+      "type": "true_false",
+      "id": 70009,
+      "score": 10
+    },
+    {
+      "answer": "16",
+      "difficulty": 2,
+      "explanation": "小宁也有8枚，两人共有8+8=16枚。",
+      "knowledge_point": "8加几的进位加法",
+      "options": [],
+      "question": "小安有8枚书签，小宁的书签枚数和小安同样多。两人共有多少枚书签？以枚为单位，只写整数。",
+      "type": "calculation",
+      "id": 70010,
+      "score": 10
+    },
+    {
+      "answer": "8+7",
+      "difficulty": 2,
+      "explanation": "8+3=11，8+4=12，8+5=13，8+7=15，只有15比14大。",
+      "knowledge_point": "8加几的进位加法",
+      "options": [
+        "8+4",
+        "8+5",
+        "8+7",
+        "8+3"
+      ],
+      "question": "下面哪一个算式的得数比14大？",
+      "type": "choice",
+      "id": 70011,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "只加2时，8+2=10；要得到13，应加5。",
+      "knowledge_point": "8加几的进位加法",
+      "options": [],
+      "question": "判断：在8+□=13中，□里填2就能使等式成立。",
+      "type": "true_false",
+      "id": 70012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "给8凑十时，分出的不是2。",
+      "拆分另一个加数后，把剩余部分算错或漏加。",
+      "遇到两人数量同样多，只计入一个人的数量。",
+      "比较算式与数的大小时，没有先算出算式结果。"
+    ],
+    "core_concept": "计算8加几的进位加法，可以从另一个加数中分出2，与8凑成10，再加剩余部分。也可以选择把另一个加数凑成10。交换两个加数的位置，得数不变，可以利用8加几计算几加8。求两部分合起来的数量用加法；如果两部分同样多，要把相同的数量计入两次。",
+    "key_formula": "8+5=8+2+3=13",
+    "point": "8加几的进位加法",
+    "tips": "先说清楚把哪个数凑成10，再拆分另一个数。遇到“同样多”，先确定两部分各是多少，再相加。"
+  }
+}

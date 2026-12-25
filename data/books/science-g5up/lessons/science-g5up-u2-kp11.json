@@ -1,0 +1,93 @@
+{
+  "id": "science-g5up-u2-kp11",
+  "title": "地球内部圈层",
+  "bookId": "science-g5up",
+  "unitNumber": 2,
+  "unitTitle": "地球表面的变化",
+  "kpIndex": 10,
+  "kpTotal": 27,
+  "questions": [
+    {
+      "answer": "地壳和地核",
+      "difficulty": 1,
+      "explanation": "地球内部由外向内依次是地壳、地幔、地核，因此地幔位于地壳和地核之间。",
+      "knowledge_point": "地球内部圈层",
+      "options": [
+        "地壳和地核",
+        "大气层和地壳",
+        "地核和地心",
+        "岩浆和岩石"
+      ],
+      "question": "在地球内部，地幔位于哪两个圈层之间？",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "地壳、地幔、地核",
+      "difficulty": 1,
+      "explanation": "从地球表面向中心，内部圈层依次是地壳、地幔和地核。",
+      "knowledge_point": "地球内部圈层",
+      "options": [],
+      "question": "填空：地球内部由外向内依次是____、____、____。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 78
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "地壳是地球内部最外面的圈层，地幔位于地壳之下，地核在地球中心附近。",
+      "knowledge_point": "地球内部圈层",
+      "options": [],
+      "question": "地壳是地球内部最外面的圈层。",
+      "score": 5,
+      "type": "true_false",
+      "id": 79
+    },
+    {
+      "answer": "地壳",
+      "difficulty": 1,
+      "explanation": "地壳位于地球内部圈层的最外侧，是我们生活的地表所在的圈层。",
+      "knowledge_point": "地球内部圈层",
+      "options": [],
+      "question": "地球内部最外面的圈层叫什么？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 80
+    },
+    {
+      "answer": "地核",
+      "difficulty": 2,
+      "explanation": "地核位于地球内部的中心区域，是由外向内排列的最后一个主要圈层。",
+      "knowledge_point": "地球内部圈层",
+      "options": [],
+      "question": "地球内部位于中心区域的圈层是什么？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 81
+    },
+    {
+      "answer": "外核和内核",
+      "difficulty": 2,
+      "explanation": "地核还可以分为外核和内核，二者都属于地核。",
+      "knowledge_point": "地球内部圈层",
+      "options": [],
+      "question": "地核通常可以进一步分成哪两部分？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 82
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把地幔和地核的位置弄反；从外向内的顺序是地壳、地幔、地核。",
+      "认为地球内部像一个空心球，或把地表的海洋、大气当作内部圈层。",
+      "把地球内部的高温物质都简单地说成液态；地核分为外核和内核，状态并不相同。"
+    ],
+    "core_concept": "地球内部由外向内分为地壳、地幔和地核。地壳是最外层，地幔位于中间，地核在中心；地球内部温度和压力总体上随深度增加。地核又分为外核和内核。",
+    "key_formula": "由外向内：地壳 → 地幔 → 地核；地核包括外核和内核。",
+    "point": "地球内部圈层",
+    "tips": "可以把地球想象成由不同层组成的球体，记住“外壳—中间层—中心核”的顺序。注意：地幔不是地壳，地核也不是地心的另一个圈层；地心是地球的中心位置。"
+  }
+}

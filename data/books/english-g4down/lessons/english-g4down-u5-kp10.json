@@ -1,0 +1,101 @@
+{
+  "id": "english-g4down-u5-kp10",
+  "title": "询问归属",
+  "bookId": "english-g4down",
+  "unitNumber": 5,
+  "unitTitle": "My clothes",
+  "kpIndex": 9,
+  "kpTotal": 21,
+  "questions": [
+    {
+      "answer": "Whose",
+      "difficulty": 2,
+      "explanation": "询问帽子属于谁，用 Whose，意为“谁的”。",
+      "knowledge_point": "询问归属",
+      "options": [
+        "Whose",
+        "Who",
+        "What",
+        "Where"
+      ],
+      "question": "______ hat is this? It's Mike's.",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "Whose",
+      "difficulty": 1,
+      "explanation": "询问书属于谁，使用 Whose，意为“谁的”。",
+      "knowledge_point": "询问归属",
+      "options": [
+        "Who",
+        "Whose",
+        "When",
+        "How"
+      ],
+      "question": "______ book is that? It's Lily's.",
+      "score": 5,
+      "type": "choice",
+      "id": 67
+    },
+    {
+      "answer": "Amy's",
+      "difficulty": 1,
+      "explanation": "问句用 Whose 询问雨伞的主人，回答用 Amy's 表示“艾米的”。",
+      "knowledge_point": "询问归属",
+      "options": [],
+      "question": "Whose umbrella is this? It's ______.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 68
+    },
+    {
+      "answer": "False",
+      "difficulty": 1,
+      "explanation": "Whose 意为“谁的”，用于询问归属；Who 意为“谁”。",
+      "knowledge_point": "询问归属",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "Whose is used to ask who something belongs to.（Whose 用来询问某物属于谁。）",
+      "score": 5,
+      "type": "true_false",
+      "id": 69
+    },
+    {
+      "answer": "Whose is this?",
+      "difficulty": 2,
+      "explanation": "“这是谁的？”可以说 Whose is this?；Whose 后面没有名词时，直接接 is this。",
+      "knowledge_point": "询问归属",
+      "options": [],
+      "question": "用 Whose 和 this 组成一个询问“这是谁的？”的问句。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 70
+    },
+    {
+      "answer": "It's mine.",
+      "difficulty": 2,
+      "explanation": "mine 意为“我的（东西）”，可单独用来回答物品归属问题。",
+      "knowledge_point": "询问归属",
+      "options": [],
+      "question": "Whose pencil is this?（请用 mine 回答。）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 71
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把询问“谁的”用的 Whose 和询问“谁”的 Who 混淆。",
+      "Whose 后面可以直接接名词，如 Whose book is this?；也可以单独使用，如 Whose is this?",
+      "回答物品归属时，可以用“It's + 人名+'s.”或“It's + 形容词性物主代词 + 名词”等表达。"
+    ],
+    "core_concept": "询问物品属于谁时，常用 Whose 引导问句。回答时说明物品的主人。",
+    "key_formula": "Whose + 名词 + is this/that? — It's + 人名+'s. / It's + 物主代词 + 名词.；Whose is this/that? — It's + 人名+'s.",
+    "point": "询问归属",
+    "tips": "问句里的 this 指近处的单数物品，that 指远处的单数物品。回答时，人名后可以加 's 表示“某人的”，如 Amy's；也可以用 mine、yours、his、hers 等词表示归属。"
+  }
+}

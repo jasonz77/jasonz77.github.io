@@ -1,0 +1,108 @@
+{
+  "id": "g3up-beishida-2026-u3-exam",
+  "title": "第 3 单元挑战",
+  "bookId": "g3up-beishida-2026",
+  "unitNumber": 3,
+  "unitTitle": "大数加与减（二）",
+  "kpIndex": 5,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "type": "choice",
+      "question": "挑战计算：426+292=？",
+      "options": [
+        "728",
+        "708",
+        "718",
+        "818"
+      ],
+      "answer": "718",
+      "explanation": "相同数位对齐相加，得718。",
+      "knowledge_point": "捐书",
+      "difficulty": 1,
+      "score": 10,
+      "id": 39001
+    },
+    {
+      "type": "choice",
+      "question": "挑战计算：397+345=？",
+      "options": [
+        "752",
+        "842",
+        "742",
+        "732"
+      ],
+      "answer": "742",
+      "explanation": "相同数位对齐相加，得742。",
+      "knowledge_point": "小小养殖场",
+      "difficulty": 1,
+      "score": 10,
+      "id": 39002
+    },
+    {
+      "type": "choice",
+      "question": "挑战计算：786-158=？",
+      "options": [
+        "638",
+        "618",
+        "628",
+        "728"
+      ],
+      "answer": "628",
+      "explanation": "相同数位对齐相减，得628。",
+      "knowledge_point": "节余多少钱",
+      "difficulty": 1,
+      "score": 10,
+      "id": 39003
+    },
+    {
+      "type": "choice",
+      "question": "挑战计算：564-255=？",
+      "options": [
+        "299",
+        "319",
+        "409",
+        "309"
+      ],
+      "answer": "309",
+      "explanation": "相同数位对齐相减，得309。",
+      "knowledge_point": "身高的增长",
+      "difficulty": 1,
+      "score": 10,
+      "id": 39004
+    },
+    {
+      "type": "choice",
+      "question": "里程表月初读数542千米，月末806千米，这月行驶多少千米？（挑战）",
+      "options": [
+        "1348",
+        "264",
+        "254",
+        "274"
+      ],
+      "answer": "264",
+      "explanation": "806-542=264千米。",
+      "knowledge_point": "里程表",
+      "difficulty": 1,
+      "score": 10,
+      "id": 39005
+    },
+    {
+      "type": "choice",
+      "question": "挑战计算：202+172=？",
+      "options": [
+        "364",
+        "374",
+        "384",
+        "474"
+      ],
+      "answer": "374",
+      "explanation": "相同数位对齐相加，得374。",
+      "knowledge_point": "捐书",
+      "difficulty": 1,
+      "score": 10,
+      "id": 39006
+    }
+  ],
+  "knowledge": null
+}

@@ -1,0 +1,96 @@
+{
+  "id": "chinese-g4down-u5-kp21",
+  "title": "文学常识",
+  "bookId": "chinese-g4down",
+  "unitNumber": 5,
+  "unitTitle": "妙笔写美景",
+  "kpIndex": 20,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "巴金",
+      "difficulty": 1,
+      "explanation": "《海上日出》是巴金创作的散文名篇。",
+      "knowledge_point": "文学常识",
+      "options": [],
+      "question": "《海上日出》的作者是文学家（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 18
+    },
+    {
+      "answer": "老舍",
+      "difficulty": 1,
+      "explanation": "《猫》是作家老舍写的一篇文章，描写了猫的性格特点。",
+      "knowledge_point": "文学常识",
+      "options": [],
+      "question": "课文《猫》的作者是（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 127
+    },
+    {
+      "answer": "叶圣陶",
+      "difficulty": 1,
+      "explanation": "《爬山虎的脚》是叶圣陶写的一篇观察细致的文章。",
+      "knowledge_point": "文学常识",
+      "options": [],
+      "question": "《爬山虎的脚》的作者是（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 128
+    },
+    {
+      "answer": "丰子恺",
+      "difficulty": 2,
+      "explanation": "《白鹅》是丰子恺先生描写白鹅的文章。",
+      "knowledge_point": "文学常识",
+      "options": [],
+      "question": "课文《白鹅》的作者是（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 129
+    },
+    {
+      "answer": "A",
+      "difficulty": 1,
+      "explanation": "《观潮》是赵宗成、朱明元写的课文，介绍了钱塘江大潮的壮观景象。",
+      "knowledge_point": "文学常识",
+      "options": [
+        "A. 赵宗成、朱明元",
+        "B. 巴金",
+        "C. 老舍",
+        "D. 叶圣陶"
+      ],
+      "question": "课文《观潮》的作者是（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 130
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "《麻雀》是俄国作家屠格涅夫的作品，课文讲述了老麻雀保护小麻雀的故事。",
+      "knowledge_point": "文学常识",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "《麻雀》的作者是俄国作家屠格涅夫。（ ）",
+      "score": 5,
+      "type": "true_false",
+      "id": 131
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把作者与作品的主人公、编者或插图作者混淆。",
+      "只记作品名称，不注意作品与作者的对应关系。",
+      "不同版本教材选文可能不同，答题时应以题目中给出的作品为准。"
+    ],
+    "core_concept": "文学常识包括作家、作品及其体裁、主要内容等基础知识。学习时可以把作品名称和作者联系起来记忆，并结合课文内容加深印象。",
+    "key_formula": "作品名称 ↔ 作者；记忆时结合课文内容和作者特点。",
+    "point": "文学常识",
+    "tips": "复习时先读准作品名称和作者姓名，再用一句话回忆作品写了什么。遇到不熟悉的作品，可以从课文标题、内容和作者信息入手。"
+  }
+}

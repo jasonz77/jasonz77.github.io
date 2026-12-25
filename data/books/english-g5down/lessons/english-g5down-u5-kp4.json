@@ -1,0 +1,98 @@
+{
+  "id": "english-g5down-u5-kp4",
+  "title": "字母组合-ng和-nk的发音规律",
+  "bookId": "english-g5down",
+  "unitNumber": 5,
+  "unitTitle": "Whose dog is it?",
+  "kpIndex": 3,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "sing 末尾的 -ng 通常发 /ŋ/；pink 末尾的 -nk 通常发 /ŋk/，pink 比 sing 多出 /k/ 音。",
+      "knowledge_point": "字母组合-ng和-nk的发音规律",
+      "options": [],
+      "question": "单词 'sing' 和 'pink' 中字母组合的发音完全相同。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "bank 末尾是 -nk，通常发 /ŋk/；其余三个单词末尾的 -ng 通常发 /ŋ/。",
+      "knowledge_point": "字母组合-ng和-nk的发音规律",
+      "options": [
+        "A. ring",
+        "B. bank",
+        "C. long",
+        "D. song"
+      ],
+      "question": "下列哪个单词末尾的字母组合通常发 /ŋk/？",
+      "score": 2,
+      "type": "choice",
+      "id": 25
+    },
+    {
+      "answer": "/ŋ/",
+      "difficulty": 1,
+      "explanation": "在常见单词 sing 中，末尾的 -ng 通常发鼻音 /ŋ/，不额外加 /g/ 音。",
+      "knowledge_point": "字母组合-ng和-nk的发音规律",
+      "options": [],
+      "question": "单词 'sing' 中 -ng 通常发什么音？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 26
+    },
+    {
+      "answer": "/ŋk/",
+      "difficulty": 2,
+      "explanation": "think 末尾的 -nk 通常发 /ŋk/，发音包含先后的 /ŋ/ 和 /k/。",
+      "knowledge_point": "字母组合-ng和-nk的发音规律",
+      "options": [],
+      "question": "补全发音：单词 'think' 中 -nk 通常发 ______。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 27
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "pink 的 -nk 通常发 /ŋk/；sing 的 -ng 通常发 /ŋ/，不含末尾的 /k/ 音。",
+      "knowledge_point": "字母组合-ng和-nk的发音规律",
+      "options": [
+        "A. pink 和 sing 的结尾发音都包含 /k/。",
+        "B. pink 的结尾有 /k/ 音，sing 的结尾没有。",
+        "C. pink 的结尾没有 /ŋ/ 音，sing 的结尾有 /k/ 音。",
+        "D. pink 和 sing 的结尾发音完全相同。"
+      ],
+      "question": "关于 'pink' 和 'sing' 的结尾发音，哪项正确？",
+      "score": 2,
+      "type": "choice",
+      "id": 28
+    },
+    {
+      "answer": "pink, sink",
+      "difficulty": 2,
+      "explanation": "pink 和 sink 都以 -nk 结尾，-nk 通常发 /ŋk/；ring 以 -ng 结尾，通常发 /ŋ/。",
+      "knowledge_point": "字母组合-ng和-nk的发音规律",
+      "options": [],
+      "question": "从下列单词中找出两个末尾通常发 /ŋk/ 的单词：ring, pink, sink。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 29
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 -ng 和 -nk 当成相同的发音；-ng 通常读 /ŋ/，-nk 通常读 /ŋk/。",
+      "读 -nk 时漏掉末尾的 /k/ 音。",
+      "在 /ŋ/ 后额外加上 /g/ 音，把 sing 读成类似“sing-g”。"
+    ],
+    "core_concept": "-ng 和 -nk 常出现在单词末尾。-ng 通常发 /ŋ/，如 sing、long；-nk 通常发 /ŋk/，如 pink、bank。读 -nk 时要在 /ŋ/ 后读出清晰的 /k/ 音。",
+    "key_formula": "-ng → /ŋ/；-nk → /ŋk/",
+    "point": "字母组合-ng和-nk的发音规律",
+    "tips": "练习时先慢读，再逐渐加快：ring、song、king；pink、thank、think。注意比较每组词的结尾：-ng 只有 /ŋ/，-nk 还要加上 /k/。"
+  }
+}

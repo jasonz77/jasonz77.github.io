@@ -1,0 +1,94 @@
+{
+  "id": "g3up-54-qingdao-u6-kp1",
+  "title": "两位数除以一位数的口算",
+  "bookId": "g3up-54-qingdao",
+  "unitNumber": 6,
+  "unitTitle": "六 采访果蔬会——两、三位数除以一位数（二）",
+  "kpIndex": 0,
+  "kpTotal": 10,
+  "questions": [
+    {
+      "answer": "12",
+      "difficulty": 1,
+      "explanation": "50÷5＝10，10÷5＝2，所以60÷5＝12；也可把60看成6个十进行口算。",
+      "knowledge_point": "两位数除以一位数的口算",
+      "options": [],
+      "question": "口算：60÷5。",
+      "type": "calculation",
+      "id": 60001,
+      "score": 10
+    },
+    {
+      "answer": "41",
+      "difficulty": 1,
+      "explanation": "80÷2＝40，2÷2＝1，合起来是41。",
+      "knowledge_point": "两位数除以一位数的口算",
+      "options": [],
+      "question": "口算：82÷2。",
+      "type": "calculation",
+      "id": 60002,
+      "score": 10
+    },
+    {
+      "answer": "21",
+      "difficulty": 2,
+      "explanation": "84÷4＝21，所以每袋21元。",
+      "knowledge_point": "两位数除以一位数的口算",
+      "options": [],
+      "question": "买4袋单价相同的干果共花84元，每袋多少元？答案写整数元数。",
+      "type": "calculation",
+      "id": 60003,
+      "score": 10
+    },
+    {
+      "answer": "11",
+      "difficulty": 2,
+      "explanation": "等边三角形有3条相等的边，33÷3＝11，所以每条边长11厘米。",
+      "knowledge_point": "两位数除以一位数的口算",
+      "options": [],
+      "question": "一个等边三角形的周长是33厘米，三条边长度相等。每条边长多少厘米？答案写整数厘米数。",
+      "type": "calculation",
+      "id": 60004,
+      "score": 10
+    },
+    {
+      "answer": "22",
+      "difficulty": 2,
+      "explanation": "求88是4的多少倍，算88÷4＝22。4、11、24都不是这个除法的商。",
+      "knowledge_point": "两位数除以一位数的口算",
+      "options": [
+        "11",
+        "24",
+        "22",
+        "4"
+      ],
+      "question": "88是4的多少倍？",
+      "type": "choice",
+      "id": 60005,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "60÷2＝30，2÷2＝1，合起来是31。",
+      "knowledge_point": "两位数除以一位数的口算",
+      "options": [],
+      "question": "判断：62÷2＝31。",
+      "type": "true_false",
+      "id": 60006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把十位上的数字当成几个一，漏掉位值。",
+      "分别相除后，把两个商相乘而不是相加。",
+      "没有检查整十部分和个位部分是否都能整除，就直接套用按位拆分的方法。",
+      "求一个数是另一个数的多少倍时，颠倒被除数与除数。"
+    ],
+    "core_concept": "本课学习整十部分和个位部分都能被除数整除的两位数口算除法。把两位数按十和一拆开，分别除以同一个非0的一位数，再把所得的两个商相加。平均分、求包含多少份和求倍数，都可以根据数量关系列除法算式。",
+    "key_formula": "（整十部分＋个位部分）÷除数＝整十部分÷除数＋个位部分÷除数",
+    "point": "两位数除以一位数的口算",
+    "tips": "例如，48÷2，先算40÷2＝20，再算8÷2＝4，最后算20＋4＝24。商乘除数应等于被除数。求等边图形的边长时，用周长除以边数，题目必须给清边数和各边相等的条件。"
+  }
+}

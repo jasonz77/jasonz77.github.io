@@ -1,0 +1,98 @@
+{
+  "id": "g2up-54-qingdao-u1-kp4",
+  "title": "1的乘法口诀",
+  "bookId": "g2up-54-qingdao",
+  "unitNumber": 1,
+  "unitTitle": "一 看杂技——表内乘法（一）",
+  "kpIndex": 3,
+  "kpTotal": 11,
+  "questions": [
+    {
+      "answer": "1",
+      "difficulty": 1,
+      "explanation": "1个1就是1，用口诀一一得一，1×1=1。",
+      "knowledge_point": "1的乘法口诀",
+      "options": [],
+      "question": "计算1×1，填整数。",
+      "type": "calculation",
+      "id": 10019,
+      "score": 10
+    },
+    {
+      "answer": "一一得一",
+      "difficulty": 1,
+      "explanation": "1×1=1对应一一得一；其他三句分别对应1与2、3、5相乘，不对应1×1。",
+      "knowledge_point": "1的乘法口诀",
+      "options": [
+        "一一得一",
+        "一二得二",
+        "一三得三",
+        "一五得五"
+      ],
+      "question": "计算1×1时，使用哪句口诀？",
+      "type": "choice",
+      "id": 10020,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "1×1=1，1+1=2，所以二者不相等。",
+      "knowledge_point": "1的乘法口诀",
+      "options": [],
+      "question": "判断：1×1=1+1。",
+      "type": "true_false",
+      "id": 10021,
+      "score": 10
+    },
+    {
+      "answer": "3",
+      "difficulty": 1,
+      "explanation": "只有1盒，每盒3颗，就是1个3，1×3=3。",
+      "knowledge_point": "1的乘法口诀",
+      "options": [],
+      "question": "1盒棋子里有3颗棋子，这1盒共有多少颗棋子？以颗为单位，填整数。",
+      "type": "calculation",
+      "id": 10022,
+      "score": 10
+    },
+    {
+      "answer": "2",
+      "difficulty": 1,
+      "explanation": "1篮有2个，就是1个2，1×2=2。不能把1×2误算成1或3。",
+      "knowledge_point": "1的乘法口诀",
+      "options": [],
+      "question": "1篮皮球，每篮2个。用1×2求皮球总数，结果是多少？以个为单位，填整数。",
+      "type": "calculation",
+      "id": 10023,
+      "score": 10
+    },
+    {
+      "answer": "每张卡片贴1颗星，共3张卡片",
+      "difficulty": 2,
+      "explanation": "3个1表示3组，每组1个，因此每张贴1颗、共3张符合要求。每张贴3颗、只有1张是1个3；其余两项分别是3个2和2个1。",
+      "knowledge_point": "1的乘法口诀",
+      "options": [
+        "每张卡片贴1颗星，共3张卡片",
+        "每张卡片贴3颗星，只有1张卡片",
+        "每张卡片贴2颗星，共3张卡片",
+        "每张卡片贴1颗星，共2张卡片"
+      ],
+      "question": "按每张卡片为一组，哪种摆法表示3个1？",
+      "type": "choice",
+      "id": 10024,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把1×1当作1+1，误算成2。",
+      "误以为一个数与1相乘会比原来的数多1。",
+      "只记结果，不能结合每组数量和组数说明算式的意思。"
+    ],
+    "core_concept": "1个1就是1，1×1=1，口诀是一一得一。联系已经学过的数量，一组有几个，这一组就有几个；几组各有1个，总数就是几个。例如1组有3个，总数是3；3组各有1个，总数也是3。本课只结合本单元已学数量理解，不学习乘法运算律的正式名称。",
+    "key_formula": "1×1=1；1×2=2；1×3=3；1×5=5",
+    "point": "1的乘法口诀",
+    "tips": "先说清是1组有几个，还是几组各有1个，再确定总数；用实物分组检查，不要把乘1算成加1。"
+  }
+}

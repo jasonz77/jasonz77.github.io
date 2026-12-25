@@ -1,0 +1,96 @@
+{
+  "id": "science-g3down-u3-kp8",
+  "title": "影子的产生条件",
+  "bookId": "science-g3down",
+  "unitNumber": 3,
+  "unitTitle": "太阳、地球和月球",
+  "kpIndex": 7,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "影子产生通常需要光源、遮挡物和屏。只有光而没有遮挡物，或没有屏接收，就不能在屏上看到影子。",
+      "knowledge_point": "影子的产生条件",
+      "options": [],
+      "question": "只要有光，就一定能看到物体的影子。",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "光源、遮挡物和屏",
+      "difficulty": 1,
+      "explanation": "光源发出光，遮挡物挡住部分光，屏接收影子，三者配合才能看到影子。",
+      "knowledge_point": "影子的产生条件",
+      "options": [],
+      "question": "看到影子通常需要哪三样东西？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 63
+    },
+    {
+      "answer": "C",
+      "difficulty": 1,
+      "explanation": "手电筒是光源，玩具能遮挡光线，墙面可以接收影子。",
+      "knowledge_point": "影子的产生条件",
+      "options": [
+        "A. 手电筒、玩具和墙面",
+        "B. 玩具、书本和水杯",
+        "C. 阳光、草地和空气"
+      ],
+      "question": "用手电筒照出玩具的影子，下面哪组物品能满足产生影子的条件？",
+      "score": 2,
+      "type": "choice",
+      "id": 64
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "光线被遮挡后，还需要有表面接收影子，才能看到影子。",
+      "knowledge_point": "影子的产生条件",
+      "options": [],
+      "question": "有光源和遮挡物，就一定能在任何地方看到影子，不需要屏。",
+      "score": 2,
+      "type": "true_false",
+      "id": 65
+    },
+    {
+      "answer": "遮挡物",
+      "difficulty": 2,
+      "explanation": "物体挡住光线后，光照不到的区域会在屏上形成影子。",
+      "knowledge_point": "影子的产生条件",
+      "options": [],
+      "question": "光从手电筒照向墙面时，放入一个不透明的物体挡住部分光线。这个物体叫作什么？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 66
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "当遮挡物位于光源和屏之间时，它会挡住部分光线，屏上就能形成影子。",
+      "knowledge_point": "影子的产生条件",
+      "options": [
+        "A. 屏在光源和遮挡物之间",
+        "B. 遮挡物在光源和屏之间",
+        "C. 光源、遮挡物和屏随意摆放"
+      ],
+      "question": "想让屏上出现物体的影子，光源、遮挡物和屏通常怎样排列？",
+      "score": 2,
+      "type": "choice",
+      "id": 67
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "误以为有光就一定会有影子；还需要不透明或半透明的物体遮挡光线，并有屏接收影子。",
+      "把影子看成物体本身；影子是光被遮挡后在屏上形成的暗区。",
+      "忽略光源、遮挡物和屏的位置关系；三者需要适当排列，屏上才能看到影子。"
+    ],
+    "core_concept": "影子是光被物体挡住后，在屏上形成的暗区。要看到影子，通常需要光源、遮挡物和屏：光源发出光，遮挡物挡住部分光，屏接收到影子。",
+    "key_formula": "影子的产生条件：光源 + 遮挡物 + 屏（接收影子的表面）",
+    "point": "影子的产生条件",
+    "tips": "可以用手电筒、玩具和墙面做实验：让手电筒照向玩具，再观察墙面。移动光源、玩具或墙面，看看影子怎样变化。"
+  }
+}

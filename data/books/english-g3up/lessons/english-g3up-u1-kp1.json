@@ -1,0 +1,109 @@
+{
+  "id": "english-g3up-u1-kp1",
+  "title": "见面问候与自我介绍句型",
+  "bookId": "english-g3up",
+  "unitNumber": 1,
+  "unitTitle": "Hello!",
+  "kpIndex": 0,
+  "kpTotal": 15,
+  "questions": [
+    {
+      "answer": "Hi!",
+      "difficulty": 1,
+      "explanation": "两位同学刚见面，需要用问候语。Hi! 表示“嗨；你好”，符合见面问好的情境。",
+      "knowledge_point": "见面问候与自我介绍句型",
+      "options": [
+        "Goodbye!",
+        "Hi!",
+        "My name's!",
+        "What's your name?"
+      ],
+      "question": "两位同学刚见面，选一句合适的话打招呼。",
+      "score": 1,
+      "type": "choice",
+      "id": 73
+    },
+    {
+      "answer": "I'm Mia.",
+      "difficulty": 1,
+      "explanation": "Mia 在回答别人询问姓名，并介绍自己的名字。I'm + 名字. 是正确的自我介绍句型，所以答案是 I'm Mia.",
+      "knowledge_point": "见面问候与自我介绍句型",
+      "options": [
+        "What's your name?",
+        "Goodbye, Mia!",
+        "I'm Mia.",
+        "Hello!"
+      ],
+      "question": "有人问你“What's your name?”。姓名卡上写着 Mia。选一句合适的回答。",
+      "score": 1,
+      "type": "choice",
+      "id": 74
+    },
+    {
+      "answer": "Goodbye!",
+      "difficulty": 1,
+      "explanation": "对话中的同学要离开，适合用 Goodbye! 道别。Hello! 和 Hi! 用于问候，What's your name? 用于询问姓名。",
+      "knowledge_point": "见面问候与自我介绍句型",
+      "options": [
+        "Hello!",
+        "Goodbye!",
+        "What's your name?",
+        "My name's!"
+      ],
+      "question": "读情境，选一句最合适的话：放学时你要和同学分开。",
+      "score": 1,
+      "type": "choice",
+      "id": 75
+    },
+    {
+      "answer": "My name's Leo.",
+      "difficulty": 1,
+      "explanation": "姓名卡给出的名字是 Leo。My name's 后面直接接名字，因此完整的自我介绍是 My name's Leo.；不能在名字前再加 I'm。",
+      "knowledge_point": "见面问候与自我介绍句型",
+      "options": [
+        "My name's I'm Leo.",
+        "My name's Leo.",
+        "What's Leo name?",
+        "Goodbye, Leo?"
+      ],
+      "question": "根据姓名卡填写句子：Leo。选出介绍自己姓名的正确句子。",
+      "score": 1,
+      "type": "choice",
+      "id": 76
+    },
+    {
+      "answer": "I'm Tom.",
+      "difficulty": 1,
+      "explanation": "问题 What's your name? 是询问姓名，Tom 用 I'm + 名字. 介绍自己，因此完整对话是问句后接 I'm Tom.",
+      "knowledge_point": "见面问候与自我介绍句型",
+      "options": [],
+      "question": "补全对话。选择框中只能选一个：I'm Tom. / Goodbye! / Hi! / What's your name?  A: What's your name?  B: ______",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 77
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "题目说明两人正在告别。Bye! 可以用于道别，所以“Mia 说 Bye!”符合情境，判断为对。",
+      "knowledge_point": "见面问候与自我介绍句型",
+      "options": [],
+      "question": "Mia 要和同学分开时说：“Bye!” 这句话适合用来道别。判断对错。",
+      "score": 1,
+      "type": "true_false",
+      "id": 78
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 Hello! 或 Hi! 用作道别；它们通常用于见面问候，Goodbye! 和 Bye! 通常用于道别。",
+      "把 I'm... 和 My name's... 拼接在一起；介绍姓名时选择其中一种句型，并在后面直接说名字。",
+      "询问姓名时漏掉 your；完整问句是 What's your name?。",
+      "把问候语当作姓名回答；问候语表示问好，不会告诉对方自己的名字。"
+    ],
+    "core_concept": "见面时可以用 Hello! 或 Hi! 问好。告诉别人自己的名字，可以说 I'm + 名字. 或 My name's + 名字.；想知道对方的名字，可以问 What's your name?。例如，I'm Ava. 和 My name's Ben. 都是在介绍自己；What's your name? 是询问对方姓名。",
+    "key_formula": "问候：Hello! / Hi!；介绍自己：I'm + 名字. / My name's + 名字.；询问姓名：What's your name?",
+    "point": "见面问候与自我介绍句型",
+    "tips": "先判断自己要做什么：见面问好用 Hello! 或 Hi!；介绍自己时用 I'm 或 My name's，再接自己的名字；询问对方姓名时用 What's your name?。听到问句后，用 I'm... 或 My name's... 回答，并检查名字是否与题目给出的姓名卡一致。"
+  }
+}

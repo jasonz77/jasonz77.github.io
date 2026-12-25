@@ -1,0 +1,118 @@
+{
+  "id": "english-g3down-u4-kp10",
+  "title": "疑问词辨析",
+  "bookId": "english-g3down",
+  "unitNumber": 4,
+  "unitTitle": "Where is my car?",
+  "kpIndex": 9,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "Where",
+      "difficulty": 1,
+      "explanation": "答句说尺子在书下面，回答的是位置，所以用 Where（在哪里）。",
+      "knowledge_point": "疑问词辨析",
+      "options": [
+        "What",
+        "Who",
+        "Where",
+        "How"
+      ],
+      "question": "— ___ is my ruler? — It's under the book.",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "What",
+      "difficulty": 1,
+      "explanation": "答句给出的是物品名称“苹果”，询问物品是什么用 What。",
+      "knowledge_point": "疑问词辨析",
+      "options": [
+        "Who",
+        "What",
+        "Where",
+        "How"
+      ],
+      "question": "— ___ is this? — It's an apple.",
+      "score": 5,
+      "type": "choice",
+      "id": 71
+    },
+    {
+      "answer": "Who",
+      "difficulty": 1,
+      "explanation": "答句介绍的是一位人物，询问“她是谁”用 Who。",
+      "knowledge_point": "疑问词辨析",
+      "options": [
+        "How",
+        "Where",
+        "Who",
+        "What"
+      ],
+      "question": "— ___ is she? — She is my sister.",
+      "score": 5,
+      "type": "choice",
+      "id": 72
+    },
+    {
+      "answer": "How",
+      "difficulty": 1,
+      "explanation": "答句描述身体状况，询问“你好吗”用 How。",
+      "knowledge_point": "疑问词辨析",
+      "options": [
+        "What",
+        "How",
+        "Who",
+        "Where"
+      ],
+      "question": "— ___ are you? — I'm fine, thank you.",
+      "score": 5,
+      "type": "choice",
+      "id": 73
+    },
+    {
+      "answer": "Where",
+      "difficulty": 2,
+      "explanation": "答句说孩子在公园，回答的是地点，所以用 Where。",
+      "knowledge_point": "疑问词辨析",
+      "options": [
+        "Who",
+        "Where",
+        "How",
+        "What"
+      ],
+      "question": "— ___ are the children? — They are in the park.",
+      "score": 5,
+      "type": "choice",
+      "id": 74
+    },
+    {
+      "answer": "How",
+      "difficulty": 2,
+      "explanation": "询问上学的方式时用 How；答句说明她乘公共汽车上学。",
+      "knowledge_point": "疑问词辨析",
+      "options": [
+        "Who",
+        "What",
+        "How",
+        "Where"
+      ],
+      "question": "— ___ does she go to school? — She goes to school by bus.",
+      "score": 5,
+      "type": "choice",
+      "id": 75
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 Where（在哪里）和 What（什么）混淆。",
+      "询问人物时误用 What 或 Where；询问“谁”要用 Who。",
+      "询问方式或身体状况时误用 How 以外的疑问词。"
+    ],
+    "core_concept": "疑问词放在句首，用来询问不同的信息。Where 询问地点，What 询问事物，Who 询问人物，How 询问方式、状态或情况。",
+    "key_formula": "疑问词 + be动词/助动词/情态动词 + 主语 + 其他？",
+    "point": "疑问词辨析",
+    "tips": "先看答句提供了什么信息：地点选 Where，物品或事情选 What，人物选 Who，方式或状态选 How。"
+  }
+}

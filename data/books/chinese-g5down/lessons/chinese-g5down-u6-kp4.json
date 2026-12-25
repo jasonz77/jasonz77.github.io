@@ -1,0 +1,104 @@
+{
+  "id": "chinese-g5down-u6-kp4",
+  "title": "字词读音",
+  "bookId": "chinese-g5down",
+  "unitNumber": 6,
+  "unitTitle": "思维的火花",
+  "kpIndex": 3,
+  "kpTotal": 14,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "“肆无忌惮”的“惮”读 dàn，声调是第四声。题干标注的读音正确，因此答案是“对”。",
+      "knowledge_point": "字词读音",
+      "options": [],
+      "question": "“肆无忌惮”的“惮”字读音是 dàn。",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "xiào",
+      "difficulty": 1,
+      "explanation": "“惟妙惟肖”中的“肖”读 xiào，表示相似、逼真。题目问的是这个词中的读音，所以答案是 xiào。",
+      "knowledge_point": "字词读音",
+      "options": [
+        "xiāo",
+        "xiào",
+        "shào",
+        "xiǎo"
+      ],
+      "question": "“惟妙惟肖”中的“肖”读什么音？",
+      "score": 2,
+      "type": "choice",
+      "id": 32
+    },
+    {
+      "answer": "矛（máo），盾（dùn），陷（xiàn）",
+      "difficulty": 2,
+      "explanation": "“矛”读 máo，“盾”读 dùn，“陷”读 xiàn。其余选项分别把“盾”的声母、“陷”的声调或韵母标错，只有这一组选项中的字音标注全部正确。",
+      "knowledge_point": "字词读音",
+      "options": [
+        "矛（máo），盾（dùn），陷（xiàn）",
+        "矛（máo），盾（tún），陷（xiàn）",
+        "矛（máo），盾（dùn），陷（xiǎn）",
+        "矛（máo），盾（dùn），陷（xiān）"
+      ],
+      "question": "下面哪一组选项中的字音标注全部正确？",
+      "score": 2,
+      "type": "choice",
+      "id": 33
+    },
+    {
+      "answer": "yìng",
+      "difficulty": 2,
+      "explanation": "“应对”表示回应、处理，其中“应”读 yìng，须标出第四声。因此空格应填 yìng。",
+      "knowledge_point": "字词读音",
+      "options": [],
+      "question": "填入“应对策略”中“应”的正确读音，只写拼音并标出声调：____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 34
+    },
+    {
+      "answer": "xiàng jī xíng shì",
+      "difficulty": 3,
+      "explanation": "“相机行事”指根据当时情况灵活处理事情。“相机”中的“相”读 xiàng，“机”读 jī；“行事”中的“行”读 xíng，“事”读 shì。因此正确读音是 xiàng jī xíng shì。",
+      "knowledge_point": "字词读音",
+      "options": [
+        "xiāng jī háng shì",
+        "xiàng jī xíng shì",
+        "xiàng jǐ xíng shì",
+        "xiàng jī háng sì"
+      ],
+      "question": "“相机行事”是指根据当时情况灵活处理事情。这个词的正确读音是哪一项？",
+      "score": 2,
+      "type": "choice",
+      "id": 35
+    },
+    {
+      "answer": "错",
+      "difficulty": 3,
+      "explanation": "“应对”中的“应”读 yìng，表示回应、处理；“应当”中的“应”也读 yīng，表示理当如此。两个词中的“应”读音不同，所以题干说它们读音相同是错误的，答案是“错”。",
+      "knowledge_point": "字词读音",
+      "options": [],
+      "question": "“应对”和“应当”中的“应”都读 yìng。判断：对或错。",
+      "score": 2,
+      "type": "true_false",
+      "id": 36
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把“肆无忌惮”的“惮”读成 dá；正确读音是 dàn。",
+      "把“惟妙惟肖”的“肖”读成 xiāo；在这个词中读 xiào。",
+      "把“应对”的“应”读成 yīng；“应对”中的“应”读 yìng，“应该”中的“应”读 yīng。",
+      "只看多音字本身、不看它所在的完整词语，容易判断错读音。"
+    ],
+    "core_concept": "读准字词，要看清完整词语和指定的字，再结合词义、语境判断读音，并留意声母、韵母和声调。例如，“惮”在“肆无忌惮”中读 dàn；“肖”在“惟妙惟肖”中读 xiào；“应”在“应对”中读 yìng，在“应该”中读 yīng。",
+    "key_formula": "辨读步骤：看完整词语和指定字→结合词义、语境判断→核对声母、韵母和声调。例：“应对”表示回应、处理，“应”读 yìng；“应该”表示理当如此，“应”读 yīng。",
+    "point": "字词读音",
+    "tips": "先读完整个词语，再判断指定字的读音。遇到多音字，可比较它在不同词语中的意思和读音；最后检查声调，避免只记字形而忽略语境。"
+  }
+}

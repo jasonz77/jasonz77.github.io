@@ -1,0 +1,118 @@
+{
+  "id": "english-g4up-u6-kp14",
+  "title": "日常交际",
+  "bookId": "english-g4up",
+  "unitNumber": 6,
+  "unitTitle": "Meet my family!",
+  "kpIndex": 13,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "Yes",
+      "difficulty": 2,
+      "explanation": "这是一般疑问句的肯定回答。问句中的 this 指 uncle，回答时用 he；Is 的肯定简答为 Yes, he is.",
+      "knowledge_point": "日常交际",
+      "options": [
+        "Yes",
+        "No",
+        "OK",
+        "True"
+      ],
+      "question": "Is this your uncle? ______, he is.",
+      "score": 5,
+      "type": "choice",
+      "id": 11
+    },
+    {
+      "answer": "Good morning",
+      "difficulty": 1,
+      "explanation": "上午见面时通常用 Good morning. 表示问候。",
+      "knowledge_point": "日常交际",
+      "options": [
+        "Good morning",
+        "Good night",
+        "Goodbye",
+        "Thank you"
+      ],
+      "question": "你早上遇见老师，可以说：______.",
+      "score": 5,
+      "type": "choice",
+      "id": 89
+    },
+    {
+      "answer": "Thank you",
+      "difficulty": 1,
+      "explanation": "别人帮助你或给你东西时，可以礼貌地说 Thank you. 表示感谢。",
+      "knowledge_point": "日常交际",
+      "options": [
+        "I'm sorry",
+        "Thank you",
+        "Goodbye",
+        "Excuse me"
+      ],
+      "question": "同学帮你捡起了书，你应该说：______.",
+      "score": 5,
+      "type": "choice",
+      "id": 90
+    },
+    {
+      "answer": "I'm sorry",
+      "difficulty": 2,
+      "explanation": "不小心撞到别人时，应说 I'm sorry. 表示道歉。对方可以回答 That's OK.",
+      "knowledge_point": "日常交际",
+      "options": [
+        "Nice to meet you",
+        "I'm sorry",
+        "See you",
+        "You're welcome"
+      ],
+      "question": "你不小心碰到了同学，应该说：______.",
+      "score": 5,
+      "type": "choice",
+      "id": 91
+    },
+    {
+      "answer": "Nice to meet you, too.",
+      "difficulty": 2,
+      "explanation": "对方说 Nice to meet you.（很高兴认识你。）时，可以回答 Nice to meet you, too.（我也很高兴认识你。）",
+      "knowledge_point": "日常交际",
+      "options": [
+        "Nice to meet you, too.",
+        "Good night.",
+        "I'm sorry.",
+        "Here you are."
+      ],
+      "question": "A: Nice to meet you.  B: ______",
+      "score": 5,
+      "type": "choice",
+      "id": 92
+    },
+    {
+      "answer": "See you",
+      "difficulty": 2,
+      "explanation": "朋友分别时可以说 See you.，意思是“再见；回头见”。",
+      "knowledge_point": "日常交际",
+      "options": [
+        "How are you?",
+        "See you",
+        "Good morning",
+        "Thank you"
+      ],
+      "question": "放学后和朋友分别，你可以说：______.",
+      "score": 5,
+      "type": "choice",
+      "id": 93
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "回答一般疑问句时，Yes 或 No 后面的主语和 be 动词要与问句保持一致。",
+      "日常交际中要根据情境选择合适的表达，注意问候、感谢、道歉和告别等用语。",
+      "初次见面常说 Nice to meet you.；告别时可说 Goodbye. 或 See you."
+    ],
+    "core_concept": "日常交际英语用于问候、介绍、询问、感谢、道歉和告别。根据对话情境选择恰当表达，并用完整、礼貌的句子回应。",
+    "key_formula": "一般疑问句的简短回答：Yes, 主语 + be 动词. / No, 主语 + be 动词 + not. 例如：Is this your uncle? — Yes, he is.",
+    "point": "日常交际",
+    "tips": "先看清对话发生的情境，再判断该说什么。回答一般疑问句时，注意人称和 be 动词对应：Is he...? — Yes, he is.；Are you...? — Yes, I am."
+  }
+}

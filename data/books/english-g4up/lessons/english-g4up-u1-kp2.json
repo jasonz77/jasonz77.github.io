@@ -1,0 +1,124 @@
+{
+  "id": "english-g4up-u1-kp2",
+  "title": "询问及描述物品方位",
+  "bookId": "english-g4up",
+  "unitNumber": 1,
+  "unitTitle": "My classroom",
+  "kpIndex": 1,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "“Where is it?”的意思是“它在哪里？”，用于询问某个物品的位置。",
+      "knowledge_point": "询问及描述物品方位",
+      "options": [],
+      "question": "“Where is it?” 用来询问某物在哪里。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "in",
+      "difficulty": 1,
+      "explanation": "这里表示书在课桌里面，用“in the desk”。",
+      "knowledge_point": "询问及描述物品方位",
+      "options": [
+        "at",
+        "in",
+        "under",
+        "to"
+      ],
+      "question": "Where is the green book? — It's ______ the desk.",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "on",
+      "difficulty": 2,
+      "explanation": "电脑放在讲台表面上，用“on the teacher's desk”。",
+      "knowledge_point": "询问及描述物品方位",
+      "options": [
+        "on",
+        "above",
+        "in",
+        "under"
+      ],
+      "question": "The computer is ______ the teacher's desk.",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "on",
+      "difficulty": 3,
+      "explanation": "物品挂在墙面上通常说“on the wall”。",
+      "knowledge_point": "询问及描述物品方位",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "under"
+      ],
+      "question": "Where is the kite? — It's ______ the wall.",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "is",
+      "difficulty": 2,
+      "explanation": "picture是单数名词，be动词用is。",
+      "knowledge_point": "询问及描述物品方位",
+      "options": [],
+      "question": "Where ______ my picture?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 18
+    },
+    {
+      "answer": "Where,is,it",
+      "difficulty": 2,
+      "explanation": "询问单个物品的位置时，语序是“Where + is + 主语?”",
+      "knowledge_point": "询问及描述物品方位",
+      "options": [
+        "is",
+        "it",
+        "Where"
+      ],
+      "question": "连词成句：is, it, Where",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "It's,near,the,door",
+      "difficulty": 3,
+      "explanation": "陈述物品位置时，语序是“主语 + be动词 + 方位词 + 地点”。",
+      "knowledge_point": "询问及描述物品方位",
+      "options": [
+        "the",
+        "door",
+        "near",
+        "It's"
+      ],
+      "question": "连词成句：the, door, near, It's",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "询问单个物品的位置时用“Where is ...?”，询问多个物品时用“Where are ...?”。",
+      "回答位置时，注意根据物品数量选择“It's”或“They're”。",
+      "on表示在物体表面上，in表示在里面，under表示在下面，near表示在附近。",
+      "表示挂在墙上的物品通常用“on the wall”。"
+    ],
+    "core_concept": "询问物品位置时，可以说“Where is + 单数物品?”或“Where are + 复数物品?”。回答时用“It's/They're + 方位介词短语”。",
+    "key_formula": "Where is + 单数物品? — It's + 方位介词 + 地点.；Where are + 复数物品? — They're + 方位介词 + 地点.",
+    "point": "询问及描述物品方位",
+    "tips": "记住：in the box（在盒子里），on the desk（在桌子上），under the chair（在椅子下面），near the door（在门附近）。回答前先判断物品是单数还是复数。"
+  }
+}

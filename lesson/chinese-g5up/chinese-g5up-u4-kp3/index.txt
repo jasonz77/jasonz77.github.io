@@ -1,0 +1,70 @@
+1:"$Sreact.fragment"
+3:I[1857,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"ThemeProvider"]
+4:I[1312,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"ToastProvider"]
+5:I[5881,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"DailyRewardWatcher"]
+6:I[2812,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"AchievementWatcher"]
+7:I[9392,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"LeagueWatcher"]
+8:I[2327,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"IntroAudioUnlock"]
+9:I[5341,[],""]
+a:I[2510,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","8039","static/chunks/app/error-2438034c232fa80b.js"],"default"]
+b:I[25,[],""]
+c:I[2907,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","4345","static/chunks/app/not-found-096e3fd66aca17db.js"],"Mascot"]
+d:I[9664,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","4345","static/chunks/app/not-found-096e3fd66aca17db.js"],""]
+e:I[7273,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"BottomNav"]
+12:I[4255,["4219","static/chunks/app/global-error-51a7474d83d75251.js"],"default"]
+:HL["/_next/static/media/ee40bb094c99a29a-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/798810a541dc9d84.css","style"]
+:HL["/_next/static/css/5bb9113110164293.css","style"]
+2:T695,
+(function () {
+  
+  var learnerId = "default";
+  try {
+    var selectedLearner = null;
+    try { selectedLearner = sessionStorage.getItem("csf-active-learner-v1"); } catch (e) {}
+    selectedLearner = selectedLearner || localStorage.getItem("csf-active-learner-v1");
+    var learners = JSON.parse(localStorage.getItem("csf-learners-v1") || "[]");
+    if (Array.isArray(learners) && learners.some(function (p) { return p && p.id === selectedLearner && /^[a-zA-Z0-9-]+$/.test(p.id); })) learnerId = selectedLearner;
+  } catch (e) {}
+  function learnerKey(base) { return learnerId === "default" ? base : base + ":learner:" + learnerId; }
+
+  try {
+    var DARK_THEMES = { theme_midnight: "#0F1419", theme_obsidian: "#08090C" };
+    var equipped = "";
+    try {
+      var raw = localStorage.getItem(learnerKey("csf-progress-v1"));
+      if (raw) equipped = (JSON.parse(raw).state || {}).equippedTheme || "";
+    } catch (e) {}
+    var mode = localStorage.getItem(learnerKey("csf-theme-mode"));
+    var sysDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    var cosmeticDark = Object.prototype.hasOwnProperty.call(DARK_THEMES, equipped);
+    var dark = cosmeticDark || mode === "dark" || (mode !== "light" && sysDark);
+    if (dark) {
+      var root = document.documentElement;
+      root.classList.add("theme-dark");
+      root.style.colorScheme = "dark";
+      root.style.backgroundColor = cosmeticDark ? DARK_THEMES[equipped] : "#131F24";
+    }
+  } catch (e) {}
+  if ("serviceWorker" in navigator && true) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register("/sw.js").catch(function () {});
+    });
+  }
+})();
+0:{"P":null,"b":"is_QvDhf3RC-IoWlfeijL","p":"","c":["","lesson","chinese-g5up","chinese-g5up-u4-kp3",""],"i":false,"f":[[["",{"children":["lesson",{"children":[["book","chinese-g5up","d"],{"children":[["lesson","chinese-g5up-u4-kp3","d"],{"children":["__PAGE__",{}]}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/798810a541dc9d84.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/5bb9113110164293.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","className":"__variable_389d7e","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]}],["$","body",null,{"className":"min-h-screen bg-bg","children":["$","$L3",null,{"children":["$","$L4",null,{"children":[["$","$L5",null,{}],["$","$L6",null,{}],["$","$L7",null,{}],["$","$L8",null,{}],["$","$L9",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"min-h-screen bg-bg-soft flex flex-col items-center justify-center px-6 py-12 text-center","children":[["$","$Lc",null,{"size":128,"mood":"think","animate":false}],["$","h1",null,{"className":"text-2xl font-extrabold text-ink mt-6","children":"这页走丢了"}],["$","p",null,{"className":"text-sm text-ink-light leading-relaxed mt-3 max-w-xs","children":"链接可能已更新。回到学习页面，继续刚才的学习吧。"}],["$","$Ld",null,{"href":"/","className":"btn-chunky-primary mt-7","children":"返回学习页面"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$Le",null,{}]]}]}]}]]}]]}],{"children":["lesson",["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["book","chinese-g5up","d"],["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["lesson","chinese-g5up-u4-kp3","d"],["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":"$Lf","templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__","$L10",{},null,false]},null,false]},null,false]},null,false]},null,false],"$L11",false]],"m":"$undefined","G":["$12",[]],"s":false,"S":true}
+14:I[5104,[],"OutletBoundary"]
+16:I[7158,[],"AsyncMetadataOutlet"]
+18:I[5104,[],"ViewportBoundary"]
+1a:I[5104,[],"MetadataBoundary"]
+1b:"$Sreact.suspense"
+f:["$","$Lb",null,{}]
+10:["$","$1","c",{"children":["$L13",null,["$","$L14",null,{"children":["$L15",["$","$L16",null,{"promise":"$@17"}]]}]]}]
+11:["$","$1","h",{"children":[null,[["$","$L18",null,{"children":"$L19"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L1a",null,{"children":["$","div",null,{"hidden":true,"children":["$","$1b",null,{"fallback":null,"children":"$L1c"}]}]}]]}]
+19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#58CC02"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#131F24"}]]
+15:null
+1d:I[6505,[],"IconMark"]
+17:{"metadata":[["$","title","0",{"children":"聪聪学堂"}],["$","meta","1",{"name":"description","content":"全科免费，人人可学的小学AI学习平台"}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","4",{"name":"apple-mobile-web-app-title","content":"聪聪学堂"}],["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","6",{"rel":"icon","href":"/icons/icon.svg","type":"image/svg+xml"}],["$","link","7",{"rel":"apple-touch-icon","href":"/icons/apple-touch-icon.png","sizes":"180x180"}],["$","$L1d","8",{}]],"error":null,"digest":"$undefined"}
+1c:"$17:metadata"
+1e:I[2532,["5172","static/chunks/app/lesson/%5Bbook%5D/%5Blesson%5D/page-adb9c06260e4f428.js"],"default"]
+13:["$","$L1e",null,{"lesson":{"id":"chinese-g5up-u4-kp3","title":"反差对比在史实叙述中的应用","bookId":"chinese-g5up","unitNumber":4,"unitTitle":"家国情怀","kpIndex":2,"kpTotal":3,"questions":[{"answer":"错","difficulty":2,"explanation":"答案是“错”。材料先写圆明园昔日景观和收藏的价值，再写它后来遭受毁灭；前后对照主要突出毁灭造成的损失，并引发痛惜。材料没有提供描写昔日景观是为了说明皇帝生活奢侈的依据。","knowledge_point":"反差对比在史实叙述中的应用","options":[],"question":"材料：圆明园昔日有宏伟的建筑和珍贵的收藏，后来遭到毁灭，许多珍贵事物不复存在。描写它昔日的价值，主要是为了说明圆明园毁灭造成的损失。","score":2,"type":"true_false","id":3},{"answer":"把古塔昔日的美好与后来遭受的破坏对照，突出失去的沉重","difficulty":2,"explanation":"答案是“把古塔昔日的美好与后来遭受的破坏对照，突出失去的沉重”。材料先写古塔造型优美、受到珍视，再写它后来遭受破坏、部分建筑不复存在。比较两种状态，可以看出古塔的变化和损失；材料没有说古塔后来更加繁盛。","knowledge_point":"反差对比在史实叙述中的应用","options":["只列出古塔的建筑特点","把古塔昔日的美好与后来遭受的破坏对照，突出失去的沉重","说明古塔后来变得更加繁盛","表示古塔前后没有变化"],"question":"材料：一座古塔从前造型优美，是当地人珍视的古建筑；后来它遭受破坏，部分建筑不复存在。这段叙述主要通过什么表现变化？","score":5,"type":"choice","id":7},{"answer":"通过昔日景观与后来毁灭的对照，突出损失并引发痛惜","difficulty":2,"explanation":"答案是“通过昔日景观与后来毁灭的对照，突出损失并引发痛惜”。题干说明文章写了圆明园昔日的景观，又交代它后来毁灭；将有价值的昔日与毁灭后的结果放在一起比较，能够突出失去的惨重。","knowledge_point":"反差对比在史实叙述中的应用","options":["因为圆明园太美了，作者停不下来","为了增加文章的字数","通过昔日景观与后来毁灭的对照，突出损失并引发痛惜","为了介绍中国古代的园林艺术"],"question":"课文《圆明园的毁灭》用较多篇幅写圆明园昔日的景观，主要有什么作用？","score":5,"type":"choice","id":13},{"answer":"过去繁盛，如今冷清","difficulty":2,"explanation":"答案是“过去繁盛，如今冷清”。材料写古街过去店铺林立、行人不断，如今许多店铺关闭、街道冷清。这两个词组分别概括了昔日和现在的状态，前后对照突出古街由繁盛转为冷清的变化。材料没有说明变化的原因。","knowledge_point":"反差对比在史实叙述中的应用","options":[],"question":"材料：古街过去店铺林立、行人不断；如今许多店铺关闭，街道冷清。请用“过去____，如今____”概括古街的前后状态。（每空限2字）","score":5,"type":"fill_blank_text","id":17},{"answer":"对照古桥曾经连接两岸、方便村民往来与后来桥身被冲毁，突出桥被毁后不能继续连接两岸","difficulty":3,"explanation":"答案是“对照古桥曾经连接两岸、方便村民往来与后来桥身被冲毁，突出桥被毁后不能继续连接两岸”。材料明确交代古桥过去连接两岸，也说明洪水过后桥身被冲毁，因此可以看出它不能继续发挥连接两岸的作用。答案不推断村民后来具体如何往来。","knowledge_point":"反差对比在史实叙述中的应用","options":["只写古桥原来的用途","对照古桥曾经连接两岸、方便村民往来与后来桥身被冲毁，突出桥被毁后不能继续连接两岸","说明洪水后村民往来更加方便","只介绍洪水发生的时间"],"question":"材料：一座古桥多年连接两岸，方便村民往来；洪水过后，桥身被冲毁。哪项最准确地说明了这段叙述的对比及其作用？","score":5,"type":"choice","id":23},{"answer":"书院昔日书声不断，后来许多房屋不复存在。","difficulty":2,"explanation":"答案是“书院昔日书声不断，后来许多房屋不复存在。”材料先写旧书院曾有许多学子读书、院中书声不断，再写它在战乱中损毁、许多房屋不复存在。这两种状态形成前后对照，突出了书院遭到破坏后的损失。","knowledge_point":"反差对比在史实叙述中的应用","options":["书院昔日书声不断，后来许多房屋不复存在。","书院一直热闹，房屋也一直完好。","书院后来建成，学子开始在此读书。","材料只写了书院的房屋，没有写书院过去的情况。"],"question":"材料：旧书院曾有许多学子在此读书，院中书声不断；后来书院在战乱中损毁，许多房屋不复存在。哪句话最准确地概括了材料中的前后变化？","score":5,"type":"choice","id":24}],"knowledge":{"common_mistakes":["只指出昔日和后来不同，却没有说明对照突出了什么变化或损失。","把昔日景物描写当作单纯介绍景点，忽略它与后来遭破坏状态之间的对照。","依据前后变化猜测材料没有说明的原因或后果。"],"core_concept":"叙述历史事件时，先写事物昔日的美好、繁盛或珍贵，再写它后来遭受的破坏或损失，前后状态形成反差。读者比较两种状态，更容易看出变化和失去的价值，也能体会叙述中的痛惜与警醒。《圆明园的毁灭》写圆明园昔日的景观和收藏，再写它遭受毁灭及其损失，体现了这种写法。","key_formula":"阅读步骤：找出昔日状态 → 找出后来状态 → 比较变化 → 说明对照突出了什么损失或情感。例：旧书院曾有学子读书，后来房屋遭到损毁；前后对照突出了书院受到的破坏。","point":"反差对比在史实叙述中的应用","tips":"阅读时，分别找出写昔日和后来的内容，再比较两种状态，最后思考对照突出了什么变化或损失。写作时，可以先交代事物原有的价值，再叙述它后来发生的变化。只依据材料提供的信息，不把材料没有说明的原因或结论当成已知事实。"}},"chestSlot":null,"nextLessonId":"chinese-g5up-u5-kp1"}]

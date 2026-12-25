@@ -1,0 +1,109 @@
+{
+  "id": "chinese-g4down-u3-kp14",
+  "title": "生字读音匹配",
+  "bookId": "chinese-g4down",
+  "unitNumber": 3,
+  "unitTitle": "现代诗歌",
+  "kpIndex": 13,
+  "kpTotal": 17,
+  "questions": [
+    {
+      "answer": "A-1,B-2,C-3,D-4",
+      "difficulty": 1,
+      "explanation": "“胆怯”的“怯”读qiè，“炫耀”的“炫”读xuàn，“尘垢”的“垢”读gòu，“余晖”的“晖”读huī。",
+      "knowledge_point": "生字读音匹配",
+      "options": [
+        "胆怯",
+        "炫耀",
+        "尘垢",
+        "余晖",
+        "qiè",
+        "xuàn",
+        "gòu",
+        "huī"
+      ],
+      "question": "根据读音选择正确的汉字匹配。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 20
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "“怯”读qiè，声调是第四声；“qiě”是第三声，声调不同。",
+      "knowledge_point": "生字读音匹配",
+      "options": [
+        "A. qiě",
+        "B. qiè",
+        "C. què"
+      ],
+      "question": "“胆怯”的“怯”正确读音是（ ）。",
+      "score": 1,
+      "type": "choice",
+      "id": 83
+    },
+    {
+      "answer": "炫",
+      "difficulty": 1,
+      "explanation": "“炫耀”的“炫”读xuàn，注意读第四声。",
+      "knowledge_point": "生字读音匹配",
+      "options": [],
+      "question": "“炫耀”的“炫”读作（ ）。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 84
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "“垢”读gòu，读音是第四声。",
+      "knowledge_point": "生字读音匹配",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "“尘垢”的“垢”读作gòu。（ ）",
+      "score": 1,
+      "type": "true_false",
+      "id": 85
+    },
+    {
+      "answer": "huī",
+      "difficulty": 2,
+      "explanation": "“余晖”的“晖”读huī，声母是h，韵母是ui，读第一声。",
+      "knowledge_point": "生字读音匹配",
+      "options": [],
+      "question": "“余晖”的“晖”读音是（ ）。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 86
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "“炫耀”读xuàn yào，其中“炫”读第四声；其他选项的声调或韵母不正确。",
+      "knowledge_point": "生字读音匹配",
+      "options": [
+        "A. xuān yào",
+        "B. xuàn yào",
+        "C. xuǎn yào"
+      ],
+      "question": "下列哪一项是“炫耀”的正确读音？",
+      "score": 1,
+      "type": "choice",
+      "id": 87
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把“怯”读成què；正确读音是qiè。",
+      "把“炫”读成xuān；正确读音是xuàn。",
+      "把“垢”读成hòu；正确读音是gòu。",
+      "把“晖”读成jūn；正确读音是huī。"
+    ],
+    "core_concept": "生字读音匹配，就是根据汉字的字形认出字，再把它和正确的拼音对应起来。遇到词语时，可以先逐字读音，再检查声母、韵母和声调。",
+    "key_formula": "汉字与读音一一对应：胆怯—qiè，炫耀—xuàn，尘垢—gòu，余晖—huī。",
+    "point": "生字读音匹配",
+    "tips": "先圈出生字，再逐个拼读；最后核对声调。可以把词语放回句子中读一读，帮助记忆。"
+  }
+}

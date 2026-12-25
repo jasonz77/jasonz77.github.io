@@ -1,0 +1,103 @@
+{
+  "id": "science-g2down-u2-kp3",
+  "title": "综合运用感官进行观察与比较",
+  "bookId": "science-g2down",
+  "unitNumber": 2,
+  "unitTitle": "我们自己",
+  "kpIndex": 2,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "味道需要通过味觉来感知，眼睛只能观察液体的颜色、多少等外观信息。",
+      "knowledge_point": "综合运用感官进行观察与比较",
+      "options": [],
+      "question": "如果我们只用眼睛观察，就能知道杯子里的液体是酸的还是甜的。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "反应速度",
+      "difficulty": 2,
+      "explanation": "翻拍手时要留意对方的动作，并迅速做出拍打或躲避的反应。",
+      "knowledge_point": "综合运用感官进行观察与比较",
+      "options": [
+        "记忆力",
+        "反应速度",
+        "观察力",
+        "逻辑能力"
+      ],
+      "question": "在“翻拍手”游戏中，我们主要训练的是（___）。",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "视觉",
+      "difficulty": 3,
+      "explanation": "闭上眼睛后无法用眼睛看东西，因此视觉不起作用；此时可以尝试用触觉辨别物品。",
+      "knowledge_point": "综合运用感官进行观察与比较",
+      "options": [
+        "视觉",
+        "触觉",
+        "嗅觉",
+        "听觉"
+      ],
+      "question": "当我们闭上眼睛，只通过触摸来分辨橘子和苹果时，（___）不起作用。",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "鼻子",
+      "difficulty": 1,
+      "explanation": "鼻子可以帮助我们闻气味。观察陌生物品时不要把鼻子凑近直接闻，应先确认安全。",
+      "knowledge_point": "综合运用感官进行观察与比较",
+      "options": [],
+      "question": "观察花朵的香味，主要要用到（___）。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 27
+    },
+    {
+      "answer": "听觉",
+      "difficulty": 1,
+      "explanation": "听声音要用耳朵，耳朵帮助我们感知声音的大小和高低等特点。",
+      "knowledge_point": "综合运用感官进行观察与比较",
+      "options": [
+        "视觉",
+        "听觉",
+        "嗅觉",
+        "味觉"
+      ],
+      "question": "听一听铃铛发出的声音，主要运用的是（___）。",
+      "score": 2,
+      "type": "choice",
+      "id": 28
+    },
+    {
+      "answer": "示例：苹果和橘子都可以用眼睛观察颜色和形状；苹果通常较光滑，橘子表皮通常有小凹凸。",
+      "difficulty": 3,
+      "explanation": "比较时可以先分别观察两种水果，再说出它们相同或不同的地方。答案不唯一，描述合理即可；不要品尝不明来源的水果。",
+      "knowledge_point": "综合运用感官进行观察与比较",
+      "options": [],
+      "question": "观察苹果和橘子，写出一个相同点和一个不同点。",
+      "score": 4,
+      "type": "fill_blank_text",
+      "id": 29
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只用一种感官观察，忽略其他感官能提供的信息。",
+      "把猜测当成观察结果；应先观察，再描述证据。",
+      "随意品尝或触摸不明物品。观察时要注意安全。"
+    ],
+    "core_concept": "观察事物时，可以综合运用眼、耳、鼻、舌和皮肤等感官，了解事物的颜色、形状、声音、气味、味道和触感；还可以依据观察结果比较它们的相同点和不同点。",
+    "key_formula": "多种感官观察 → 记录发现 → 比较相同点和不同点",
+    "point": "综合运用感官进行观察与比较",
+    "tips": "观察时先说清楚自己用了哪种感官、发现了什么，再进行比较。不要直接闻或品尝不明物品；触摸物品前也要确认安全。"
+  }
+}

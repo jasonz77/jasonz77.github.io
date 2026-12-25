@@ -1,0 +1,104 @@
+{
+  "id": "english-g3up-u1-kp13",
+  "title": "指令语",
+  "bookId": "english-g3up",
+  "unitNumber": 1,
+  "unitTitle": "Hello!",
+  "kpIndex": 12,
+  "kpTotal": 15,
+  "questions": [
+    {
+      "type": "choice",
+      "score": 5,
+      "difficulty": 1,
+      "knowledge_point": "指令语",
+      "question": "看到 'Open your book' 这一指令，你应该做的动作是：",
+      "options": [
+        "把书合上",
+        "把书打开",
+        "背起书包",
+        "拿出铅笔"
+      ],
+      "answer": "把书打开",
+      "explanation": "Open表示“打开”，your book表示“你的书”。因此，这条指令是让听话人把自己的书打开。",
+      "id": 14
+    },
+    {
+      "type": "choice",
+      "score": 5,
+      "difficulty": 1,
+      "knowledge_point": "指令语",
+      "question": "老师说“Carry your bag.”，你应该怎么做？",
+      "options": [
+        "把书包给老师看",
+        "打开书包",
+        "拿着或背起自己的书包",
+        "转过身"
+      ],
+      "answer": "拿着或背起自己的书包",
+      "explanation": "Carry表示“拿着、提着或背着”，your bag表示“你的书包”，所以这条指令是让听话人拿着或背起自己的书包。",
+      "id": 58
+    },
+    {
+      "type": "fill_blank_text",
+      "score": 5,
+      "difficulty": 1,
+      "knowledge_point": "指令语",
+      "question": "根据中文意思补全指令，填一个英文单词：把你的书合上。Close your ____.",
+      "options": [],
+      "answer": "book",
+      "explanation": "book表示“书”。Close your book. 是让听话人把自己的书合上。",
+      "id": 59
+    },
+    {
+      "type": "true_false",
+      "score": 5,
+      "difficulty": 1,
+      "knowledge_point": "指令语",
+      "question": "“Show me your pen.”的意思是“转过身”。对还是错？",
+      "options": [],
+      "answer": "错",
+      "explanation": "Show me your pen. 的意思是“把你的钢笔给我看”。“转过身”是Turn around.，所以题干中的意思不正确。",
+      "id": 60
+    },
+    {
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "指令语",
+      "question": "老师想让你把自己的橡皮给他看，应该说哪句话？",
+      "options": [
+        "Close your eraser.",
+        "Turn around.",
+        "Carry your eraser.",
+        "Show me your eraser."
+      ],
+      "answer": "Show me your eraser.",
+      "explanation": "Show me表示“给我看”，your eraser表示“你的橡皮”。因此，要表达把自己的橡皮给老师看，应使用Show me your eraser.",
+      "id": 61
+    },
+    {
+      "type": "fill_blank_text",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "指令语",
+      "question": "从 around 和 book 中选一个完整单词，补全表示“转过身”的指令：Turn ____.",
+      "options": [],
+      "answer": "around",
+      "explanation": "Turn around 表示“转过身”。book 表示“书”，不能与 Turn 组成表示转过身的指令。",
+      "id": 62
+    }
+  ],
+  "knowledge": {
+    "point": "指令语",
+    "core_concept": "英语指令用来告诉听话人要做什么。动作词表示要做的动作，后面有时会接物品名称；有些指令不带物品名称。your表示“你的”，指听话人自己的物品。",
+    "key_formula": "Open your ... 表示“打开你的……”；Close your ... 表示“合上你的……”；Show me your ... 表示“把你的……给我看”；Carry your ... 表示“拿着、提着或背着你的……”；Turn around 表示“转过身”。例如：Close the door.（把门关上。）",
+    "tips": "先听清动作词，再听后面有没有物品名称；根据整条指令理解要做什么。听到Turn around时，注意它表示转身，不是在说要拿取或展示某件物品。",
+    "common_mistakes": [
+      "把Open（打开）和Close（合上）弄反。",
+      "只听懂动作词，却忽略物品名称，结果对错物品做动作。",
+      "把Show me（给我看）和Carry（拿着、提着或背着）混淆。",
+      "把Turn around理解成拿取物品的指令，忽略around表示转身。"
+    ]
+  }
+}

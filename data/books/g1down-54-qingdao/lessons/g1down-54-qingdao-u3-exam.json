@@ -1,0 +1,93 @@
+{
+  "id": "g1down-54-qingdao-u3-exam",
+  "title": "第 3 单元挑战",
+  "bookId": "g1down-54-qingdao",
+  "unitNumber": 3,
+  "unitTitle": "三 牧童——认识图形",
+  "kpIndex": 6,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "正方形",
+      "difficulty": 1,
+      "explanation": "四条边一样长、四个角都像课本封面的角一样方正，这是正方形；转动不改变名称。",
+      "knowledge_point": "认识五种平面图形",
+      "options": [
+        "长方形",
+        "正方形",
+        "三角形",
+        "圆"
+      ],
+      "question": "一张纸片有四条一样长的直边，四个角都像课本封面的角一样方正。把它转动后，一角朝上，它仍是什么图形？",
+      "type": "choice",
+      "id": 39001,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "圆没有直边，三角形有三条直边，所以两者并不是都有直边。",
+      "knowledge_point": "认识五种平面图形",
+      "options": [],
+      "question": "判断：圆和三角形都有直边。",
+      "type": "true_false",
+      "id": 39002,
+      "score": 10
+    },
+    {
+      "answer": "圆",
+      "difficulty": 1,
+      "explanation": "沿圆柱形积木的圆形底面描一周，得到圆。",
+      "knowledge_point": "从物体的面认识图形",
+      "options": [
+        "圆",
+        "长方形",
+        "正方形",
+        "三角形"
+      ],
+      "question": "把圆柱形积木的一个圆形底面贴在纸上，沿这个面的边缘描一周，得到什么图形？",
+      "type": "choice",
+      "id": 39003,
+      "score": 10
+    },
+    {
+      "answer": "3",
+      "difficulty": 2,
+      "explanation": "依次列出前12个图形，圆在第1、5、9个位置，共3个。",
+      "knowledge_point": "图形排列的规律",
+      "options": [],
+      "question": "图形从第1个开始，按“圆、三角形、平行四边形、长方形”依次重复排列。前12个图形中有几个圆？以个为单位，填整数。",
+      "type": "calculation",
+      "id": 39004,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "沿最长边拼合时，两个三角形各占正方形的一半，整体外轮廓是正方形。",
+      "knowledge_point": "用三角形拼图",
+      "options": [],
+      "question": "判断：两块完全相同的三角形纸片，每块都有两条一样长的短边，这两条短边相接的角像课本封面的角一样方正。把两块纸片的最长边完全重合，纸片分放在这条边的两侧且不重叠，可以拼成正方形。",
+      "type": "true_false",
+      "id": 39005,
+      "score": 10
+    },
+    {
+      "answer": "两根6厘米和两根3厘米的小棒",
+      "difficulty": 2,
+      "explanation": "这一组能把两根长棒放在上、下，两根短棒放在左、右，围成长方形。其余各组不能配成两长两短的相等边。",
+      "knowledge_point": "画图形与围图形",
+      "options": [
+        "四根长度分别为2、3、4、5厘米的小棒",
+        "三根6厘米和一根3厘米的小棒",
+        "一根6厘米和三根3厘米的小棒",
+        "两根6厘米和两根3厘米的小棒"
+      ],
+      "question": "每根小棒作一条边，不折断、不重叠，四根全部使用。哪组能围成两条长边、两条短边的长方形？",
+      "type": "choice",
+      "id": 39006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

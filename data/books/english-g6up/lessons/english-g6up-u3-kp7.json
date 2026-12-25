@@ -1,0 +1,93 @@
+{
+  "id": "english-g6up-u3-kp7",
+  "title": "疑问词含义",
+  "bookId": "english-g6up",
+  "unitNumber": 3,
+  "unitTitle": "My weekend plan",
+  "kpIndex": 6,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "Where 用于询问地点，例如：Where is my bag?（我的包在哪里？）",
+      "knowledge_point": "疑问词含义",
+      "options": [],
+      "question": "'Where' 常用于询问地点。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "When 用来询问时间，句意是“你什么时候起床？”",
+      "knowledge_point": "疑问词含义",
+      "options": [
+        "A. Where",
+        "B. When",
+        "C. Who",
+        "D. Why"
+      ],
+      "question": "选择合适的疑问词：_____ do you get up?（你什么时候起床？）",
+      "score": 2,
+      "type": "choice",
+      "id": 56
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "Who 用来询问人物，句意是“谁是你的英语老师？”",
+      "knowledge_point": "疑问词含义",
+      "options": [],
+      "question": "'Who' 常用于询问人物。",
+      "score": 2,
+      "type": "true_false",
+      "id": 57
+    },
+    {
+      "answer": "whose",
+      "difficulty": 2,
+      "explanation": "Whose 用来询问某物属于谁，句意是“这是谁的铅笔？”",
+      "knowledge_point": "疑问词含义",
+      "options": [],
+      "question": "填入合适的疑问词：_____ pencil is this?（这是谁的铅笔？）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 58
+    },
+    {
+      "answer": "Why",
+      "difficulty": 2,
+      "explanation": "Why 用于询问原因，答句给出了原因：因为今天是星期天。",
+      "knowledge_point": "疑问词含义",
+      "options": [],
+      "question": "根据答句补全疑问句：_____ are you happy? Because it is Sunday.（你为什么开心？因为今天是星期天。）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 59
+    },
+    {
+      "answer": "how",
+      "difficulty": 2,
+      "explanation": "How 可用于询问身体状况。How are you? 意为“你好吗？”",
+      "knowledge_point": "疑问词含义",
+      "options": [],
+      "question": "填入合适的疑问词：_____ are you today?（你今天好吗？）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 60
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 when（时间）和 where（地点）混淆。",
+      "把 who（谁）和 whose（谁的）混淆。",
+      "使用疑问词时，没有根据要询问的信息选择合适的词。"
+    ],
+    "core_concept": "疑问词通常放在疑问句句首，用来询问特定信息。常见疑问词包括：what（什么）、who（谁）、whose（谁的）、where（哪里）、when（什么时候）、why（为什么）和 how（怎样、如何）。",
+    "key_formula": "疑问词 + 一般疑问句语序？例如：Where do you live?（你住在哪里？）",
+    "point": "疑问词含义",
+    "tips": "先判断句子想询问哪类信息，再选择疑问词：地点选 where，时间选 when，原因选 why，人物选 who，所属选 whose，事物或内容选 what，方式或情况选 how。"
+  }
+}

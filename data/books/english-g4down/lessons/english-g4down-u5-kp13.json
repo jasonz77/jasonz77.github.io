@@ -1,0 +1,102 @@
+{
+  "id": "english-g4down-u5-kp13",
+  "title": "情景交际",
+  "bookId": "english-g4down",
+  "unitNumber": 5,
+  "unitTitle": "My clothes",
+  "kpIndex": 12,
+  "kpTotal": 21,
+  "questions": [
+    {
+      "answer": "It's on the bed.",
+      "difficulty": 2,
+      "explanation": "Where询问地点，It's on the bed表示“它在床上”，回答了裙子的位置。",
+      "knowledge_point": "情景交际",
+      "options": [
+        "It's on the bed.",
+        "It's red.",
+        "They are mine.",
+        "Yes, it is."
+      ],
+      "question": "Where is my skirt? ______",
+      "score": 5,
+      "type": "choice",
+      "id": 12
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "What color询问颜色，黄色裙子可以回答It's yellow.；A是询问地点的回答。",
+      "knowledge_point": "情景交际",
+      "options": [
+        "A. It's on the chair.",
+        "B. It's yellow."
+      ],
+      "question": "选择合适的答句：What color is your skirt?",
+      "score": 5,
+      "type": "choice",
+      "id": 82
+    },
+    {
+      "answer": "A",
+      "difficulty": 2,
+      "explanation": "Is this your pencil? 是一般疑问句，可回答Yes, it is.，表示“是的，它是”。",
+      "knowledge_point": "情景交际",
+      "options": [
+        "A. Yes, it is.",
+        "B. It's blue."
+      ],
+      "question": "选择合适的答句：Is this your pencil?",
+      "score": 5,
+      "type": "choice",
+      "id": 83
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "别人说Thank you.时，常用You're welcome.回应，表示“不客气”。",
+      "knowledge_point": "情景交际",
+      "options": [
+        "A. Good night!",
+        "B. You're welcome."
+      ],
+      "question": "你的同学对你说“Thank you!”你应该回答：",
+      "score": 5,
+      "type": "choice",
+      "id": 84
+    },
+    {
+      "answer": "No, it isn't.",
+      "difficulty": 2,
+      "explanation": "Is it your hat? 是一般疑问句。否定回答为No, it isn't.，意思是“不，它不是”。",
+      "knowledge_point": "情景交际",
+      "options": [],
+      "question": "补全对话：—Is it your hat? —__________.（不，它不是。）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 85
+    },
+    {
+      "answer": "Good morning.",
+      "difficulty": 1,
+      "explanation": "上午见面时可以说Good morning.，这是合适的问候语。",
+      "knowledge_point": "情景交际",
+      "options": [],
+      "question": "早上在学校遇到老师，你可以说：__________.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 86
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "回答Where提问时只说颜色或物品归属，而没有说明地点。",
+      "回答一般疑问句时没有使用Yes或No作答。",
+      "忘记根据情景选择合适的问候语、感谢语或请求用语。"
+    ],
+    "core_concept": "情景交际是根据对话场景、说话目的和关键词，选择恰当的英语表达。先判断对方在问什么，再选择意思和语法都合适的回答。",
+    "key_formula": "问地点：Where is/are...? → It’s/They’re + 地点；问颜色：What color...? → It’s + 颜色；一般疑问句：Is it...? → Yes, it is./No, it isn’t.；表达感谢：Thank you. → You’re welcome.",
+    "point": "情景交际",
+    "tips": "做题时先找疑问词或对话场景，再检查回答是否切合问题。例如，Where is my skirt? 是问裙子在哪里，应回答 It’s on the bed.。"
+  }
+}

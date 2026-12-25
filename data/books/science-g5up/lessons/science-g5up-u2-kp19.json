@@ -1,0 +1,117 @@
+{
+  "id": "science-g5up-u2-kp19",
+  "title": "地形特征",
+  "bookId": "science-g5up",
+  "unitNumber": 2,
+  "unitTitle": "地球表面的变化",
+  "kpIndex": 18,
+  "kpTotal": 27,
+  "questions": [
+    {
+      "answer": "盆地",
+      "difficulty": 2,
+      "explanation": "盆地四周较高，中间较低且相对平坦，题干描述的是盆地。",
+      "knowledge_point": "地形特征",
+      "options": [
+        "山地",
+        "高原",
+        "盆地",
+        "丘陵"
+      ],
+      "question": "四周高、中间低平的地貌被称为（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "高原",
+      "difficulty": 2,
+      "explanation": "高原海拔较高，地面起伏较小，顶部比较平坦开阔。",
+      "knowledge_point": "地形特征",
+      "options": [
+        "平原",
+        "高原",
+        "盆地",
+        "丘陵"
+      ],
+      "question": "海拔较高、地面比较平坦开阔的地形通常是（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 118
+    },
+    {
+      "answer": "平原",
+      "difficulty": 1,
+      "explanation": "平原的主要特征是海拔较低、地面平坦，起伏较小。",
+      "knowledge_point": "地形特征",
+      "options": [
+        "山地",
+        "平原",
+        "高原",
+        "盆地"
+      ],
+      "question": "地势低平、起伏很小的地形通常称为（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 119
+    },
+    {
+      "answer": "山地",
+      "difficulty": 2,
+      "explanation": "山地通常海拔较高，地面起伏明显，山峰和山谷较多。",
+      "knowledge_point": "地形特征",
+      "options": [
+        "平原",
+        "盆地",
+        "山地",
+        "高原"
+      ],
+      "question": "地势起伏较大，常有高山和山谷的地形是（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 120
+    },
+    {
+      "answer": "丘陵",
+      "difficulty": 2,
+      "explanation": "丘陵一般海拔较低，地面有起伏，但坡度较缓、山顶较圆。",
+      "knowledge_point": "地形特征",
+      "options": [
+        "丘陵",
+        "高原",
+        "平原",
+        "盆地"
+      ],
+      "question": "海拔较低、起伏较缓，常呈连绵小山状的地形是（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 121
+    },
+    {
+      "answer": "高原",
+      "difficulty": 3,
+      "explanation": "高原与平原都比较平坦，但高原的海拔较高；平原一般海拔较低。",
+      "knowledge_point": "地形特征",
+      "options": [
+        "平原",
+        "高原",
+        "山地",
+        "丘陵"
+      ],
+      "question": "小明看到一片地面较平坦的区域，但它的海拔明显较高。这片区域最可能是（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 122
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把高原和盆地混淆：高原整体海拔较高、地面较平坦；盆地四周高、中间低。",
+      "山地和丘陵都有起伏，但山地通常海拔较高、坡度较陡；丘陵相对较低、坡度较缓。"
+    ],
+    "core_concept": "地形是地球表面高低起伏的形态。常见地形有平原、高原、山地、丘陵和盆地，它们可以根据海拔高低、地面起伏和四周地势等特征来辨认。",
+    "key_formula": "无",
+    "point": "地形特征",
+    "tips": "辨认地形时，可以抓住关键词：平原——低而平坦；高原——海拔较高、顶部较平；山地——海拔较高、起伏大；丘陵——海拔较低、起伏较缓；盆地——四周高、中间低。"
+  }
+}

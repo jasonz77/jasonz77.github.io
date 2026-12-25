@@ -1,0 +1,109 @@
+{
+  "id": "english-g3up-u1-kp12",
+  "title": "情景交际",
+  "bookId": "english-g3up",
+  "unitNumber": 1,
+  "unitTitle": "Hello!",
+  "kpIndex": 11,
+  "kpTotal": 15,
+  "questions": [
+    {
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "情景交际",
+      "question": "想知道对方的姓名，你可以问：",
+      "options": [
+        "What's your name?",
+        "How are you?",
+        "Look at me.",
+        "I have a bag."
+      ],
+      "answer": "What's your name?",
+      "explanation": "What's your name? 用来询问对方的姓名。How are you? 是问候对方近况；Look at me. 是让对方看自己；I have a bag. 是说自己有一个书包。",
+      "id": 13
+    },
+    {
+      "type": "choice",
+      "score": 5,
+      "difficulty": 1,
+      "knowledge_point": "情景交际",
+      "question": "早上在学校见到一位朋友，你想向他问好，可以说：",
+      "options": [
+        "Goodbye!",
+        "I have a book.",
+        "Hello!",
+        "What's your name?"
+      ],
+      "answer": "Hello!",
+      "explanation": "见面时可以用 Hello! 或 Hi! 打招呼。Goodbye! 用于告别；I have a book. 表示自己有一本书；What's your name? 用来询问姓名。",
+      "id": 53
+    },
+    {
+      "type": "choice",
+      "score": 5,
+      "difficulty": 1,
+      "knowledge_point": "情景交际",
+      "question": "哪一项把学习用品的中文和英文都正确配对了？",
+      "options": [
+        "尺子—ruler；橡皮—eraser；铅笔—crayon；蜡笔—pencil；书包—bag；钢笔—pen；书—book",
+        "尺子—ruler；橡皮—eraser；铅笔—pencil；蜡笔—crayon；书包—bag；钢笔—pen；书—book",
+        "尺子—ruler；橡皮—pencil；铅笔—eraser；蜡笔—crayon；书包—bag；钢笔—pen；书—book",
+        "尺子—ruler；橡皮—eraser；铅笔—pencil；蜡笔—crayon；书包—pen；钢笔—bag；书—book"
+      ],
+      "answer": "尺子—ruler；橡皮—eraser；铅笔—pencil；蜡笔—crayon；书包—bag；钢笔—pen；书—book",
+      "explanation": "这些配对依次是：ruler 是尺子，eraser 是橡皮，pencil 是铅笔，crayon 是蜡笔，bag 是书包，pen 是钢笔，book 是书。其余选项至少有一组中文和英文不对应。",
+      "id": 54
+    },
+    {
+      "type": "true_false",
+      "score": 5,
+      "difficulty": 1,
+      "knowledge_point": "情景交际",
+      "question": "“How are you?”可以用来询问别人的姓名。",
+      "options": [],
+      "answer": "错",
+      "explanation": "How are you? 用来问候对方近况，不是询问姓名。询问姓名时可以使用 What's your name?",
+      "id": 55
+    },
+    {
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "情景交际",
+      "question": "读对话：A: What's your name? B: ______",
+      "options": [
+        "Goodbye!",
+        "I have a pen.",
+        "How are you?",
+        "I'm Sam."
+      ],
+      "answer": "I'm Sam.",
+      "explanation": "A 在询问姓名，B 可以用 I'm 加自己的姓名来回答。Goodbye! 用于告别；I have a pen. 表示自己有一支钢笔；How are you? 用于问候近况。",
+      "id": 56
+    },
+    {
+      "type": "fill_blank_text",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "情景交际",
+      "question": "Complete the sentence: I have ___ eraser.（填 a 或 an）",
+      "options": [],
+      "answer": "an",
+      "explanation": "eraser 开头的发音是元音音素，因此 eraser 前用 an。a 或 an 要根据后一个词开头的发音来选择。",
+      "id": 57
+    }
+  ],
+  "knowledge": {
+    "point": "情景交际",
+    "core_concept": "在日常交流中，可以用 Hello 或 Hi 打招呼，用 What's your name? 询问姓名，用 I'm... 或 My name's... 介绍自己。表达自己有某件学习用品时，可以说 I have a/an...。常见学习用品有 ruler（尺子）、eraser（橡皮）、pencil（铅笔）、crayon（蜡笔）、bag（书包）、pen（钢笔）和 book（书）。",
+    "key_formula": "打招呼：Hello! / Hi!；告别：Goodbye! / Bye!；询问姓名：What's your name?；介绍自己：I'm + 姓名. / My name's + 姓名.；表达拥有：I have a/an + 物品.。a 或 an 根据后一个词开头的发音选择：辅音音素前用 a，元音音素前用 an。",
+    "tips": "先判断交流目的：见面问好、告别、询问姓名、介绍自己，还是说自己有某样东西，再选择相应表达。记学习用品时，把英文单词和中文意思配对复习。选择 a 或 an 时，读一读后面的词，听它开头的发音，不要只看首字母。",
+    "common_mistakes": [
+      "把问候和告别混淆：Hello!、Hi! 用于打招呼；Goodbye!、Bye! 用于告别。",
+      "把询问姓名和询问近况混淆：What's your name? 问姓名；How are you? 问近况。",
+      "混用自我介绍句型，例如把 I'm... 和 My name's... 拼接成一个句子。",
+      "只根据单词首字母选择 a 或 an，而忽略后一个词开头的发音。"
+    ]
+  }
+}

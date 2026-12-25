@@ -1,0 +1,98 @@
+{
+  "id": "g1up-2026-u4-kp3",
+  "title": "掌握11～20的组成及数的顺序",
+  "bookId": "g1up-2026",
+  "unitNumber": 4,
+  "unitTitle": "11～20的认识",
+  "kpIndex": 2,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "1个十和3个一",
+      "difficulty": 1,
+      "explanation": "13由1个十和3个一组成。",
+      "knowledge_point": "掌握11～20的组成及数的顺序",
+      "options": [
+        "1个十和2个一",
+        "1个十和4个一",
+        "2个十",
+        "1个十和3个一"
+      ],
+      "question": "13是由几个十和几个一组成的？",
+      "type": "choice",
+      "id": 40013,
+      "score": 10
+    },
+    {
+      "answer": "15",
+      "difficulty": 1,
+      "explanation": "按顺序数：13、14、15，14后面的一个数是15。",
+      "knowledge_point": "掌握11～20的组成及数的顺序",
+      "options": [],
+      "question": "按整数顺序往后数，14后面的一个数是几？",
+      "type": "calculation",
+      "id": 40014,
+      "score": 10
+    },
+    {
+      "answer": "2",
+      "difficulty": 2,
+      "explanation": "1个十和5个一合起来是15。从15数到17，要添上2，所以17比15多2。",
+      "knowledge_point": "掌握11～20的组成及数的顺序",
+      "options": [],
+      "question": "17比1个十和5个一组成的数多几？",
+      "type": "calculation",
+      "id": 40015,
+      "score": 10
+    },
+    {
+      "answer": "13",
+      "difficulty": 2,
+      "explanation": "小车经过的位置依次是12号、13号、14号，中间经过的是13号。",
+      "knowledge_point": "掌握11～20的组成及数的顺序",
+      "options": [],
+      "question": "位置按1号到20号依次排列。小车从12号出发，向号码大的方向每次前进一格，到14号停下。中间经过的位置是几号？",
+      "type": "calculation",
+      "id": 40016,
+      "score": 10
+    },
+    {
+      "answer": "2",
+      "difficulty": 2,
+      "explanation": "19添上1是20。20根小棒每10根捆成一捆，可以捆成2捆。",
+      "knowledge_point": "掌握11～20的组成及数的顺序",
+      "options": [],
+      "question": "小雨有19根小棒，又拿来1根。每10根捆成一捆，全部捆好后有几捆？",
+      "type": "calculation",
+      "id": 40017,
+      "score": 10
+    },
+    {
+      "answer": "18",
+      "difficulty": 2,
+      "explanation": "1个十和8个一组成18。先少1得到17，再添上1，又得到18。",
+      "knowledge_point": "掌握11～20的组成及数的顺序",
+      "options": [
+        "16",
+        "19",
+        "18",
+        "17"
+      ],
+      "question": "一个数由1个十和8个一组成。把这个数先减去1，再添上1，结果是几？",
+      "type": "choice",
+      "id": 40018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "数某个数后面的第几个数时，把这个数本身也算进去。",
+      "把20的组成说成1个十和0个一。",
+      "从19接着数时，漏掉20。"
+    ],
+    "core_concept": "11～19由1个十和几个一组成，20由2个十组成。把0～20按从小到大的顺序排列，相邻两个数相差1。19添上1是20。数某个数后面的第几个数，要从紧接着的数开始数。",
+    "key_formula": "1个十和几个一合起来是十几；19＋1＝20。",
+    "point": "掌握11～20的组成及数的顺序",
+    "tips": "可以先摆一捆10根小棒，再摆几根散棒。分清“第几”说的是位置，“几个”说的是数量。"
+  }
+}

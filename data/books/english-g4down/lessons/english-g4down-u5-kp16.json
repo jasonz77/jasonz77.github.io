@@ -1,0 +1,118 @@
+{
+  "id": "english-g4down-u5-kp16",
+  "title": "代词理解",
+  "bookId": "english-g4down",
+  "unitNumber": 5,
+  "unitTitle": "My clothes",
+  "kpIndex": 15,
+  "kpTotal": 21,
+  "questions": [
+    {
+      "answer": "yours",
+      "difficulty": 3,
+      "explanation": "空格后没有名词，需用名词性物主代词yours。",
+      "knowledge_point": "代词理解",
+      "options": [
+        "yours",
+        "your",
+        "you",
+        "she"
+      ],
+      "question": "No, they aren't ______. They are my sister's.",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "She",
+      "difficulty": 1,
+      "explanation": "空格处作句子的主语，代替女孩，用主格代词She。",
+      "knowledge_point": "代词理解",
+      "options": [
+        "Her",
+        "She",
+        "Hers",
+        "You"
+      ],
+      "question": "______ is my best friend.",
+      "score": 5,
+      "type": "choice",
+      "id": 97
+    },
+    {
+      "answer": "him",
+      "difficulty": 2,
+      "explanation": "空格在动词saw后作宾语，应使用宾格代词him。",
+      "knowledge_point": "代词理解",
+      "options": [
+        "he",
+        "his",
+        "him",
+        "himself"
+      ],
+      "question": "I saw ______ at the park yesterday.",
+      "score": 5,
+      "type": "choice",
+      "id": 98
+    },
+    {
+      "answer": "their",
+      "difficulty": 2,
+      "explanation": "空格后有名词books，表示“他们的书”，要用形容词性物主代词their。",
+      "knowledge_point": "代词理解",
+      "options": [
+        "they",
+        "them",
+        "theirs",
+        "their"
+      ],
+      "question": "The children are reading ______ books.",
+      "score": 5,
+      "type": "choice",
+      "id": 99
+    },
+    {
+      "answer": "ours",
+      "difficulty": 2,
+      "explanation": "空格后没有名词，且表示“我们的”，应使用名词性物主代词ours。",
+      "knowledge_point": "代词理解",
+      "options": [
+        "our",
+        "ours",
+        "we",
+        "us"
+      ],
+      "question": "This classroom is ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 100
+    },
+    {
+      "answer": "us",
+      "difficulty": 2,
+      "explanation": "介词with后作宾语，应用宾格代词us。",
+      "knowledge_point": "代词理解",
+      "options": [
+        "we",
+        "our",
+        "ours",
+        "us"
+      ],
+      "question": "Mum came to the zoo with ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 101
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "形容词性物主代词后面通常要接名词，如 my book；名词性物主代词可单独使用，如 The book is mine.",
+      "主格代词常作主语，如 she；宾格代词常作动词或介词的宾语，如 her。",
+      "代词要与所指的人或物在单复数和人称上保持一致。"
+    ],
+    "core_concept": "代词可以代替名词，避免重复。常见人称代词有主格（I, you, he, she, it, we, they）和宾格（me, you, him, her, it, us, them）；物主代词表示所属关系，包括形容词性物主代词（my, your, his, her, its, our, their）和名词性物主代词（mine, yours, his, hers, ours, theirs）。",
+    "key_formula": "主语位置用主格；动词或介词后作宾语用宾格；物主代词后有名词时通常用形容词性物主代词，后面没有名词时用名词性物主代词。",
+    "point": "代词理解",
+    "tips": "做题时可以先找到空格所指的人或物，再判断空格在句中的位置：主语选主格，动词或介词后选宾格；表示“谁的”时，后接名词用形容词性物主代词，独立使用则用名词性物主代词。"
+  }
+}

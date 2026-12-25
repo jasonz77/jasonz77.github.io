@@ -1,0 +1,93 @@
+{
+  "id": "english-g4up-u1-kp4",
+  "title": "元音字母a在开音节中的发音",
+  "bookId": "english-g4up",
+  "unitNumber": 1,
+  "unitTitle": "My classroom",
+  "kpIndex": 3,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 3,
+      "explanation": "face 中 a 通常发 /eɪ/；cat 中 a 通常发短音 /æ/，两者不同。",
+      "knowledge_point": "元音字母a在开音节中的发音",
+      "options": [],
+      "question": "单词 face 中字母 a 的发音与 cat 中的相同。",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "make; face",
+      "difficulty": 2,
+      "explanation": "make 和 face 都有常见的 a+辅音字母+不发音 e 结构，字母 a 通常发 /eɪ/。",
+      "knowledge_point": "元音字母a在开音节中的发音",
+      "options": [
+        "cake; dad",
+        "make; face",
+        "bag; name",
+        "cat; cake"
+      ],
+      "question": "哪组单词中字母 a 的发音相同？",
+      "score": 5,
+      "type": "choice",
+      "id": 12
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "name 中末尾 e 通常不发音，a 通常发 /eɪ/。",
+      "knowledge_point": "元音字母a在开音节中的发音",
+      "options": [],
+      "question": "单词 name 中字母 a 通常发 /eɪ/。",
+      "score": 2,
+      "type": "true_false",
+      "id": 26
+    },
+    {
+      "answer": "cake",
+      "difficulty": 1,
+      "explanation": "cake 中末尾 e 通常不发音，a 发 /eɪ/；cat、bag 和 dad 中的 a 通常发 /æ/。",
+      "knowledge_point": "元音字母a在开音节中的发音",
+      "options": [],
+      "question": "在 cat、cake、bag、dad 中，哪一个单词的字母 a 通常发 /eɪ/？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 27
+    },
+    {
+      "answer": "/æ/",
+      "difficulty": 2,
+      "explanation": "在 cat 这样的闭音节中，字母 a 通常发短音 /æ/。",
+      "knowledge_point": "元音字母a在开音节中的发音",
+      "options": [],
+      "question": "cat 中字母 a 通常发什么音？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 28
+    },
+    {
+      "answer": "name",
+      "difficulty": 2,
+      "explanation": "name 符合常见的 a+辅音字母+不发音 e 结构，a 通常发 /eɪ/；map、sad、cap 中的 a 通常发 /æ/。",
+      "knowledge_point": "元音字母a在开音节中的发音",
+      "options": [],
+      "question": "map、name、sad、cap 中，哪个单词的字母 a 通常发 /eɪ/？",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 29
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把开音节中的字母 a 读成短音 /æ/。",
+      "只看单词里有没有字母 e，而忽略音节结构。",
+      "误以为所有以 a 结尾的单词都符合“元音字母加辅音字母再加不发音 e”的规律。"
+    ],
+    "core_concept": "在常见的“元音字母 + 辅音字母 + 不发音 e”结构中，末尾的 e 通常不发音，并使前面的元音字母 a 发字母音 /eɪ/，如 cake、name、face。与之对比，闭音节中的 a 通常发短音 /æ/，如 cat、bag。",
+    "key_formula": "a + 辅音字母 + 不发音 e → a 通常发 /eɪ/；闭音节中的 a 通常发 /æ/。",
+    "point": "元音字母a在开音节中的发音",
+    "tips": "读单词时先观察结构：如果单词末尾有不发音的 e，且前面是 a+辅音字母，a 通常发 /eɪ/；如果 a 后面有辅音音素封闭音节，a 通常发 /æ/。英语拼读有例外，遇到新词还要结合听读和词典确认。"
+  }
+}

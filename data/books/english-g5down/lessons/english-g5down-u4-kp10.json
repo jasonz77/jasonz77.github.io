@@ -1,0 +1,118 @@
+{
+  "id": "english-g5down-u4-kp10",
+  "title": "序数词辨析",
+  "bookId": "english-g5down",
+  "unitNumber": 4,
+  "unitTitle": "When is the art show?",
+  "kpIndex": 9,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "first",
+      "difficulty": 1,
+      "explanation": "日期表达常用序数词，6月1日可写作 June 1st 或 June first。",
+      "knowledge_point": "序数词辨析",
+      "options": [
+        "one",
+        "first",
+        "the one",
+        "1th"
+      ],
+      "question": "Children's Day is on June ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "second",
+      "difficulty": 1,
+      "explanation": "表示“第二”要用序数词 second；two 是基数词，表示数量“二”。",
+      "knowledge_point": "序数词辨析",
+      "options": [
+        "two",
+        "second",
+        "twoth",
+        "the two"
+      ],
+      "question": "My classroom is on the ______ floor.",
+      "score": 5,
+      "type": "choice",
+      "id": 72
+    },
+    {
+      "answer": "third",
+      "difficulty": 1,
+      "explanation": "three 的序数词是 third，属于需要单独记忆的特殊形式。",
+      "knowledge_point": "序数词辨析",
+      "options": [
+        "three",
+        "threeth",
+        "third",
+        "thirth"
+      ],
+      "question": "Today is the ______ day of our trip.",
+      "score": 5,
+      "type": "choice",
+      "id": 73
+    },
+    {
+      "answer": "fifth",
+      "difficulty": 2,
+      "explanation": "five 变序数词时，先把 ve 改为 f，再加 th，写作 fifth。",
+      "knowledge_point": "序数词辨析",
+      "options": [
+        "fiveth",
+        "fifth",
+        "fiveths",
+        "five"
+      ],
+      "question": "Sam is the ______ student in line.",
+      "score": 5,
+      "type": "choice",
+      "id": 74
+    },
+    {
+      "answer": "twelfth",
+      "difficulty": 2,
+      "explanation": "一年有十二个月，December 是第十二个月。twelve 的序数词是 twelfth。",
+      "knowledge_point": "序数词辨析",
+      "options": [
+        "twelveth",
+        "twelfth",
+        "twelve",
+        "twentieth"
+      ],
+      "question": "December is the ______ month of the year.",
+      "score": 5,
+      "type": "choice",
+      "id": 75
+    },
+    {
+      "answer": "twentieth",
+      "difficulty": 2,
+      "explanation": "整十数 twenty 变序数词时，把词尾 y 改为 ie，再加 th，写作 twentieth。",
+      "knowledge_point": "序数词辨析",
+      "options": [
+        "twentyth",
+        "twentieth",
+        "twentith",
+        "twenty"
+      ],
+      "question": "My birthday is on the ______ of May.",
+      "score": 5,
+      "type": "choice",
+      "id": 76
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把序数词和基数词混淆：表示“第几”用序数词，表示数量用基数词。",
+      "忘记序数词前通常要加 the；但日期等固定表达中常省略 the。",
+      "把序数词的拼写规则记错，如 fifth、ninth、twelfth。"
+    ],
+    "core_concept": "序数词表示顺序或名次，常用于回答“第几（个）”。常见序数词包括 first（第一）、second（第二）、third（第三）、fourth（第四）等。序数词前通常加 the；表示日期时，月份后可直接用序数词，如 June first。",
+    "key_formula": "the + 序数词 + 名词；日期：月份 + 序数词（如 June first）",
+    "point": "序数词辨析",
+    "tips": "记忆口诀：一、二、三特殊记（first、second、third）；其余多数加 -th；five 变 fifth，nine 去 e 加 th，twelve 变 twelfth；整十数把 y 改成 ie 再加 th（如 twentieth）。"
+  }
+}

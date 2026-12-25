@@ -1,0 +1,99 @@
+{
+  "id": "g4up-54-qingdao-u8-kp1",
+  "title": "小数乘整数",
+  "bookId": "g4up-54-qingdao",
+  "unitNumber": 8,
+  "unitTitle": "八 今天我当家——小数乘法",
+  "kpIndex": 0,
+  "kpTotal": 10,
+  "questions": [
+    {
+      "answer": "16.8",
+      "difficulty": 1,
+      "explanation": "42×4=168，4.2有一位小数，所以积是16.8。",
+      "knowledge_point": "小数乘整数",
+      "options": [],
+      "question": "计算4.2×4，填写准确结果。",
+      "type": "calculation",
+      "id": 80001,
+      "score": 10
+    },
+    {
+      "answer": "6.3",
+      "difficulty": 1,
+      "explanation": "21×3=63，点出一位小数得6.3。0.63、63和630均不等于正确结果。",
+      "knowledge_point": "小数乘整数",
+      "options": [
+        "6.3",
+        "630",
+        "0.63",
+        "63"
+      ],
+      "question": "2.1×3的准确结果是哪一个？",
+      "type": "choice",
+      "id": 80002,
+      "score": 10
+    },
+    {
+      "answer": "0.9",
+      "difficulty": 1,
+      "explanation": "9个0.1相加是0.9，所以0.1×9=0.9。",
+      "knowledge_point": "小数乘整数",
+      "options": [],
+      "question": "计算0.1×9，填写准确结果。",
+      "type": "calculation",
+      "id": 80003,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "36×5=180，点出一位小数得18.0，化简为18。",
+      "knowledge_point": "小数乘整数",
+      "options": [],
+      "question": "判断：3.6×5=18。",
+      "type": "true_false",
+      "id": 80004,
+      "score": 10
+    },
+    {
+      "answer": "1.25",
+      "difficulty": 2,
+      "explanation": "25×5=125，0.25有两位小数，所以积是1.25。其他选项的小数点位置均不正确。",
+      "knowledge_point": "小数乘整数",
+      "options": [
+        "0.125",
+        "1.25",
+        "12.5",
+        "125"
+      ],
+      "question": "0.25×5的准确结果是哪一个？",
+      "type": "choice",
+      "id": 80005,
+      "score": 10
+    },
+    {
+      "answer": "7.5",
+      "difficulty": 2,
+      "explanation": "总价=单价×数量，0.5×15=7.5元。",
+      "knowledge_point": "小数乘整数",
+      "options": [],
+      "question": "铅笔每支0.5元，买15支要付多少元？以元为单位，填写准确数值，不写单位。",
+      "type": "calculation",
+      "id": 80006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "算出整数积后忘记点小数点。",
+      "点小数点时只看整数因数的位数，而不看小数因数的小数位数。",
+      "先删整数积末尾的0，再确定小数点位置，造成结果错误。",
+      "竖式部分积错位，或把元与角的换算方向弄反。"
+    ],
+    "core_concept": "小数乘正整数可以表示几个相同小数相加。可以借助连加、单位换算或因数与积的变化理解算法：先按整数乘法计算，再按小数因数的小数位数，从积的右边起数出相同位数点上小数点。点好小数点以后，小数末尾的0可以去掉；乘0的结果是0。",
+    "key_formula": "",
+    "point": "小数乘整数",
+    "tips": "竖式按整数乘法对齐数位，不是把两个因数的小数点对齐。按“算整数积—点小数点—化简”的顺序检查；金额换算时记住1元=10角。"
+  }
+}

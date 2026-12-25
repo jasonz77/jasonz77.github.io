@@ -1,0 +1,107 @@
+{
+  "id": "english-g3down-u4-kp9",
+  "title": "物体方位",
+  "bookId": "english-g3down",
+  "unitNumber": 4,
+  "unitTitle": "Where is my car?",
+  "kpIndex": 8,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "in",
+      "difficulty": 1,
+      "explanation": "in 表示“在……里面”，所以句子是：It's in the box.",
+      "knowledge_point": "物体方位",
+      "options": [
+        "in",
+        "on",
+        "under",
+        "at"
+      ],
+      "question": "Where is the ball? It's ___ the box.（在盒子里面）",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "on",
+      "difficulty": 1,
+      "explanation": "on 表示“在……上面”，所以应选 on。",
+      "knowledge_point": "物体方位",
+      "options": [
+        "in",
+        "on",
+        "under",
+        "behind"
+      ],
+      "question": "The book is ___ the desk.（书在桌子上面。）",
+      "score": 5,
+      "type": "choice",
+      "id": 66
+    },
+    {
+      "answer": "under",
+      "difficulty": 1,
+      "explanation": "under 表示“在……下面”，所以句子是：The cat is under the chair.",
+      "knowledge_point": "物体方位",
+      "options": [
+        "on",
+        "in",
+        "under",
+        "behind"
+      ],
+      "question": "The cat is ___ the chair.（猫在椅子下面。）",
+      "score": 5,
+      "type": "choice",
+      "id": 67
+    },
+    {
+      "answer": "behind",
+      "difficulty": 2,
+      "explanation": "behind 表示“在……后面”，所以应填 behind。",
+      "knowledge_point": "物体方位",
+      "options": [
+        "behind",
+        "under",
+        "on",
+        "in"
+      ],
+      "question": "The boy is ___ the door.（男孩在门后面。）",
+      "score": 5,
+      "type": "choice",
+      "id": 68
+    },
+    {
+      "answer": "on",
+      "difficulty": 1,
+      "explanation": "“在桌子上面”用 on，完整句子是 The pencil is on the table.",
+      "knowledge_point": "物体方位",
+      "options": [],
+      "question": "填入合适的方位词：The pencil is ___ the table.（铅笔在桌子上面。）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 69
+    },
+    {
+      "answer": "under",
+      "difficulty": 2,
+      "explanation": "under 表示“在……下面”，句子意为“球在床下面”。",
+      "knowledge_point": "物体方位",
+      "options": [],
+      "question": "填入合适的方位词：The ball is ___ the bed.（球在床下面。）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 70
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "混淆 in（在……里面）、on（在……上面）和 under（在……下面）。",
+      "描述物体位置时，注意使用 is，例如：The ball is under the chair."
+    ],
+    "core_concept": "用简单的方位词描述一个物体相对于另一个物体的位置。常见方位词有 in（在……里面）、on（在……上面）、under（在……下面）和 behind（在……后面）。",
+    "key_formula": "物体 + is + 方位词 + the + 参照物。例：The book is on the desk.（书在桌子上。）",
+    "point": "物体方位",
+    "tips": "看到“在……里面”用 in；看到“在……上面”用 on；看到“在……下面”用 under。先找出物体和参照物，再选择合适的方位词。"
+  }
+}

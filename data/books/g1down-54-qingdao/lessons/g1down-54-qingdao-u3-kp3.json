@@ -1,0 +1,104 @@
+{
+  "id": "g1down-54-qingdao-u3-kp3",
+  "title": "画图形与围图形",
+  "bookId": "g1down-54-qingdao",
+  "unitNumber": 3,
+  "unitTitle": "三 牧童——认识图形",
+  "kpIndex": 2,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "每根只作一条边时，3根只有三条边，不能围出有四条边的长方形。",
+      "knowledge_point": "画图形与围图形",
+      "options": [],
+      "question": "判断：每根小棒只作一条边，用3根直小棒首尾相接就能围成长方形。",
+      "type": "true_false",
+      "id": 30013,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 1,
+      "explanation": "长方形有四条边，每条边用一根，需要4根。",
+      "knowledge_point": "画图形与围图形",
+      "options": [],
+      "question": "用直小棒围一个长方形，每条边恰好用1根，需要几根？以根为单位，填整数。",
+      "type": "calculation",
+      "id": 30014,
+      "score": 10
+    },
+    {
+      "answer": "长方形",
+      "difficulty": 2,
+      "explanation": "上下两条长边相等，左右两条短边相等，四个角都方正，围成的是长方形。",
+      "knowledge_point": "画图形与围图形",
+      "options": [
+        "长方形",
+        "三角形",
+        "圆",
+        "正方形"
+      ],
+      "question": "用两根5厘米、两根2厘米的直小棒围图形。两根长棒横放在上、下，两根短棒竖放在左、右，端点首尾相接，四个角都像课本封面的角一样方正。围成什么图形？",
+      "type": "choice",
+      "id": 30015,
+      "score": 10
+    },
+    {
+      "answer": "三角形",
+      "difficulty": 1,
+      "explanation": "三个不在同一直线上的点依次相连并回到起点，围成三角形。",
+      "knowledge_point": "画图形与围图形",
+      "options": [
+        "圆",
+        "正方形",
+        "三角形",
+        "长方形"
+      ],
+      "question": "在点子图上选三个不在同一直线上的点，用三条直线段依次连接，并连回起点，画成什么图形？",
+      "type": "choice",
+      "id": 30016,
+      "score": 10
+    },
+    {
+      "answer": "圆",
+      "difficulty": 1,
+      "explanation": "四个选项中只有圆的边界是弯曲的。",
+      "knowledge_point": "画图形与围图形",
+      "options": [
+        "长方形",
+        "圆",
+        "三角形",
+        "正方形"
+      ],
+      "question": "画长方形、圆、三角形和正方形时，哪一种需要画圆圆的曲线边界，而不是用直线段围成？",
+      "type": "choice",
+      "id": 30017,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "边界留着缺口，没有封闭，还不能算画好了完整的长方形。",
+      "knowledge_point": "画图形与围图形",
+      "options": [],
+      "question": "判断：画长方形时，最后一条边不连回起点，留着一个缺口，也算画好了完整的长方形。",
+      "type": "true_false",
+      "id": 30018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "相邻边的端点没有接好，图形没有封闭。",
+      "认为有两长两短四根棒就一定已围成长方形，没有检查摆法。",
+      "把正方形转斜误认为改变了形状。",
+      "用直线段代替圆的弯曲边界。"
+    ],
+    "core_concept": "可以在点子图上选择合适的点，依次连线画出学过的直边图形；圆要画出圆圆的曲线边界。用小棒围图形时，要让边首尾相接。围两长两短的长方形时，把一样长的棒放在相对的位置，四个角摆得像课本封面的角一样方正。",
+    "key_formula": "",
+    "point": "画图形与围图形",
+    "tips": "画好或围好后，沿边界检查一周：有没有缺口，边是否接好，形状是否符合要求。小棒数量与长度合适，还要摆放正确。"
+  }
+}

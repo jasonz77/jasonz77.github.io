@@ -1,0 +1,106 @@
+{
+  "id": "science-g5up-u2-kp12",
+  "title": "岩石成因",
+  "bookId": "science-g5up",
+  "unitNumber": 2,
+  "unitTitle": "地球表面的变化",
+  "kpIndex": 11,
+  "kpTotal": 27,
+  "questions": [
+    {
+      "answer": "岩浆岩",
+      "difficulty": 2,
+      "explanation": "岩浆在地下或喷出地表后逐渐冷却、凝固，形成岩浆岩。",
+      "knowledge_point": "岩石成因",
+      "options": [
+        "变质岩",
+        "沉积岩",
+        "火山灰",
+        "岩浆岩"
+      ],
+      "question": "由岩浆冷却凝固形成的岩石被称为（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "沉积岩",
+      "difficulty": 2,
+      "explanation": "岩石碎屑等物质经过搬运和沉积，再经压实等作用，可以形成沉积岩。",
+      "knowledge_point": "岩石成因",
+      "options": [
+        "岩浆岩",
+        "沉积岩",
+        "变质岩",
+        "矿物晶体"
+      ],
+      "question": "岩石碎屑经过搬运、沉积和压实等作用，可能形成（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 83
+    },
+    {
+      "answer": "变质岩",
+      "difficulty": 2,
+      "explanation": "原有岩石在高温、高压等作用下发生变化，形成变质岩。",
+      "knowledge_point": "岩石成因",
+      "options": [
+        "沉积岩",
+        "岩浆岩",
+        "变质岩",
+        "土壤"
+      ],
+      "question": "原有岩石在高温、高压等作用下发生变化，形成（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 84
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "岩浆冷却、凝固后形成岩浆岩。",
+      "knowledge_point": "岩石成因",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "岩浆冷却凝固可以形成岩浆岩。",
+      "score": 5,
+      "type": "true_false",
+      "id": 85
+    },
+    {
+      "answer": "沉积岩",
+      "difficulty": 2,
+      "explanation": "沉积岩由沉积物经过沉积、压实等作用形成。",
+      "knowledge_point": "岩石成因",
+      "options": [],
+      "question": "由沉积物经过沉积、压实等作用形成的岩石叫作______。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 86
+    },
+    {
+      "answer": "高温、高压",
+      "difficulty": 2,
+      "explanation": "变质岩是原有岩石在高温、高压等作用下发生变化形成的。",
+      "knowledge_point": "岩石成因",
+      "options": [],
+      "question": "原有岩石在______、______等作用下发生变化，可以形成变质岩。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 87
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把岩浆岩、沉积岩和变质岩的形成过程混为一谈。",
+      "认为岩石只会由岩浆冷却形成，忽略沉积作用和变质作用。",
+      "认为岩石经过变化后就一定变成另一种类型；岩石变化需要相应的条件和过程。"
+    ],
+    "core_concept": "岩石按成因通常分为岩浆岩、沉积岩和变质岩。岩浆冷却凝固形成岩浆岩；岩石碎屑等物质经过搬运、沉积和压实等作用形成沉积岩；原有岩石在高温、高压等作用下发生变化，形成变质岩。",
+    "key_formula": "岩浆冷却凝固 → 岩浆岩；碎屑沉积、压实等 → 沉积岩；高温、高压作用 → 变质岩。",
+    "point": "岩石成因",
+    "tips": "记忆时抓住三类岩石的形成关键词：岩浆岩看“冷却凝固”，沉积岩看“沉积压实”，变质岩看“高温高压下变化”。岩石形成和转化往往需要很长时间。"
+  }
+}

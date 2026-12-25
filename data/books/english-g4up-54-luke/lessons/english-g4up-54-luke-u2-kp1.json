@@ -1,0 +1,109 @@
+{
+  "id": "english-g4up-54-luke-u2-kp1",
+  "title": "Do you like running?",
+  "bookId": "english-g4up-54-luke",
+  "unitNumber": 2,
+  "unitTitle": "Unit 2 Hobbies",
+  "kpIndex": 0,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "Yes, I do.",
+      "difficulty": 1,
+      "explanation": "Do you like...?的肯定简答用Yes, I do.；am、can和is均不能替换这里的do。",
+      "knowledge_point": "Do you like running?",
+      "options": [
+        "Yes, I am.",
+        "Yes, I do.",
+        "Yes, I can.",
+        "Yes, it is."
+      ],
+      "question": "同伴问：“Do you like singing?”你喜欢唱歌。请选择正确的肯定简短回答。",
+      "type": "choice",
+      "id": 20001,
+      "score": 10
+    },
+    {
+      "answer": "No, I don’t.",
+      "difficulty": 1,
+      "explanation": "不喜欢所问活动时，使用No, I don’t.；其余选项不是这个问句的正确否定简答。",
+      "knowledge_point": "Do you like running?",
+      "options": [
+        "No, I’m not.",
+        "No, I can’t.",
+        "No, I don’t.",
+        "No, it isn’t."
+      ],
+      "question": "同伴问：“Do you like drawing?”你不喜欢画画。请选择正确的否定简短回答。",
+      "type": "choice",
+      "id": 20002,
+      "score": 10
+    },
+    {
+      "answer": "I like skipping.",
+      "difficulty": 1,
+      "explanation": "主语I后用like，跳绳的活动表达是skipping；其余选项分别误用likes、skip或多加am。",
+      "knowledge_point": "Do you like running?",
+      "options": [
+        "I likes skipping.",
+        "I like skip.",
+        "I am like skipping.",
+        "I like skipping."
+      ],
+      "question": "喜好调查中，你要表达“我喜欢跳绳”。哪一句正确？",
+      "type": "choice",
+      "id": 20003,
+      "score": 10
+    },
+    {
+      "answer": "What do you like?",
+      "difficulty": 1,
+      "explanation": "What do you like?询问喜欢什么；其余三项分别是邀请、陈述自己的喜好和询问是否喜欢唱歌。",
+      "knowledge_point": "Do you like running?",
+      "options": [
+        "Come and skip!",
+        "I like drawing.",
+        "What do you like?",
+        "Do you like singing?"
+      ],
+      "question": "你希望同伴说出自己喜欢什么，而不只是回答“是”或“不是”。哪一句表示“你喜欢什么？”",
+      "type": "choice",
+      "id": 20004,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "Come and skip!是邀请，回答OK!可以表示接受邀请。",
+      "knowledge_point": "Do you like running?",
+      "options": [],
+      "question": "判断正误：同伴邀请你“Come and skip!”时，你想接受邀请，可以回答“OK!”。",
+      "type": "true_false",
+      "id": 20005,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "No, I don’t.表示不喜欢问句所说的活动。这里是否定喜欢打鼓，而不是表示非常喜欢。",
+      "knowledge_point": "Do you like running?",
+      "options": [],
+      "question": "判断正误：问“Do you like playing the drums?”时，回答“No, I don’t.”表示回答者非常喜欢打鼓。",
+      "type": "true_false",
+      "id": 20006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "询问对方是否喜欢某项活动，要说Do you like...?，不要漏掉Do。",
+      "肯定的简短回答用Yes, I do.，否定的简短回答用No, I don’t.，不能用Yes, I am.代替。",
+      "介绍自己的喜好用I like，不用I likes。",
+      "本课的跑步、跳绳、唱歌、画画活动表达分别是running、skipping、singing、drawing；不要直接把run等原形填入这些活动表达的位置。"
+    ],
+    "core_concept": "本课学习用Do you like...?询问对方是否喜欢某项活动，并根据实际喜好用Yes, I do.或No, I don’t.回答。教材包含basketball、running、skipping等表达；调查活动还使用singing、drawing。What do you like?询问对方喜欢什么，可用I like...回答。Come and skip!用于邀请同伴来跳绳，OK!可表示接受邀请。导入页还出现playing the drums。",
+    "key_formula": "Do you like + 活动或事物表达? — Yes, I do. / No, I don’t.；What do you like? — I like + 活动或事物表达.",
+    "point": "Do you like running?",
+    "tips": "先辨别问的是“是否喜欢”还是“喜欢什么”：Do you like...?可用肯定或否定简答；What do you like?要说出喜欢的内容。回答喜好调查时不必与同伴选择相同。"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "g3up-54-qingdao-u3-exam",
+  "title": "第 3 单元挑战",
+  "bookId": "g3up-54-qingdao",
+  "unitNumber": 3,
+  "unitTitle": "三 采摘节——混合运算",
+  "kpIndex": 9,
+  "kpTotal": 9,
+  "questions": [
+    {
+      "answer": "50",
+      "difficulty": 1,
+      "explanation": "先算乘法：14×3=42，再算加法：8+42=50。",
+      "knowledge_point": "乘法与加减法的混合运算",
+      "options": [],
+      "question": "计算8+14×3。",
+      "type": "calculation",
+      "id": 39001,
+      "score": 10
+    },
+    {
+      "answer": "（42+18）×4",
+      "difficulty": 1,
+      "explanation": "每袋共有42+18=60颗，4袋共有60×4=240颗。其余三个算式的结果分别为114、186、64，均不能表示总颗数。",
+      "knowledge_point": "含小括号的混合运算",
+      "options": [
+        "42+18×4",
+        "（42+18）×4",
+        "42×4+18",
+        "42+18+4"
+      ],
+      "question": "每袋有42颗红珠和18颗蓝珠，买了同样的4袋。一共有多少颗珠子？选择正确的综合算式。",
+      "type": "choice",
+      "id": 39002,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "应先算乘法：6×4=24，再算50-24=26。先算50-6违反运算顺序。",
+      "knowledge_point": "乘法与加减法的混合运算",
+      "options": [],
+      "question": "判断：计算50-6×4时，应先算50-6，整个算式的结果是176。",
+      "type": "true_false",
+      "id": 39003,
+      "score": 10
+    },
+    {
+      "answer": "8",
+      "difficulty": 1,
+      "explanation": "先算括号里的减法：18-6=12，再算96÷12=8。",
+      "knowledge_point": "含小括号的混合运算",
+      "options": [],
+      "question": "计算96÷（18-6）。",
+      "type": "calculation",
+      "id": 39004,
+      "score": 10
+    },
+    {
+      "answer": "170",
+      "difficulty": 2,
+      "explanation": "4盒饼干重30×4=120克，加上空袋的质量，共重120+50=170克。",
+      "knowledge_point": "乘加乘减的实际应用",
+      "options": [],
+      "question": "每盒饼干重30克，把4盒这样的饼干一起放进一个重50克的空袋中。饼干和袋子合起来重多少克？",
+      "type": "calculation",
+      "id": 39005,
+      "score": 10
+    },
+    {
+      "answer": ">",
+      "difficulty": 2,
+      "explanation": "左边先算除法，200-40÷5=200-8=192；右边先算减法，（200-40）÷5=160÷5=32。192>32，只有“>”正确。",
+      "knowledge_point": "小括号的应用与算式比较",
+      "options": [
+        "无法比较",
+        "<",
+        ">",
+        "="
+      ],
+      "question": "选择○里应填的符号：200-40÷5 ○ （200-40）÷5。",
+      "type": "choice",
+      "id": 39006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

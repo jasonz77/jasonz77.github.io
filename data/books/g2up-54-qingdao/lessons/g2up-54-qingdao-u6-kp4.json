@@ -1,0 +1,104 @@
+{
+  "id": "g2up-54-qingdao-u6-kp4",
+  "title": "用6—9的乘法口诀求商",
+  "bookId": "g2up-54-qingdao",
+  "unitNumber": 6,
+  "unitTitle": "六 制作标本——表内除法",
+  "kpIndex": 3,
+  "kpTotal": 14,
+  "questions": [
+    {
+      "answer": "6",
+      "difficulty": 1,
+      "explanation": "六六三十六，所以36÷6=6。其余三个数与6相乘都得不到36。",
+      "knowledge_point": "用6—9的乘法口诀求商",
+      "options": [
+        "6",
+        "4",
+        "7",
+        "5"
+      ],
+      "question": "计算36÷6，商是多少？",
+      "type": "choice",
+      "id": 60019,
+      "score": 10
+    },
+    {
+      "answer": "9",
+      "difficulty": 1,
+      "explanation": "九九八十一，所以81÷9=9。",
+      "knowledge_point": "用6—9的乘法口诀求商",
+      "options": [],
+      "question": "计算81÷9，填写准确的商。",
+      "type": "calculation",
+      "id": 60020,
+      "score": 10
+    },
+    {
+      "answer": "三七二十一",
+      "difficulty": 1,
+      "explanation": "计算21÷3，想3乘几得21，应用“三七二十一”。其他口诀的积都不是21。",
+      "knowledge_point": "用6—9的乘法口诀求商",
+      "options": [
+        "三六十八",
+        "三九二十七",
+        "三八二十四",
+        "三七二十一"
+      ],
+      "question": "计算21÷3，应使用哪句乘法口诀？",
+      "type": "choice",
+      "id": 60021,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "五八四十，表示5×8=40，因此40÷8=5。",
+      "knowledge_point": "用6—9的乘法口诀求商",
+      "options": [],
+      "question": "计算40÷8，可以用口诀“五八四十”，得到商是5。",
+      "type": "true_false",
+      "id": 60022,
+      "score": 10
+    },
+    {
+      "answer": "9",
+      "difficulty": 2,
+      "explanation": "七九六十三，7×9=63，因此括号里填9。其余选项与7相乘都得不到63。",
+      "knowledge_point": "用6—9的乘法口诀求商",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "question": "（　）×7=63，括号里应填哪个数？",
+      "type": "choice",
+      "id": 60023,
+      "score": 10
+    },
+    {
+      "answer": "2",
+      "difficulty": 2,
+      "explanation": "二八十六，16÷8=2。",
+      "knowledge_point": "用6—9的乘法口诀求商",
+      "options": [],
+      "question": "16张卡片，每袋装8张，全部装完需要几袋？答案以袋为单位，只填写整数。",
+      "type": "calculation",
+      "id": 60024,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为只有除数是6—9时才会用到6—9的乘法口诀。",
+      "把口诀中的乘数和积对应错，求出了错误的商。",
+      "乘法缺数题中，不找缺少的乘数，却填写乘积。",
+      "口诀记忆不牢，计算后也没有用乘法检查。"
+    ],
+    "core_concept": "求商的方法仍是想“除数乘几等于被除数”，本课把使用的口诀扩展到6—9的乘法口诀。除数不一定是6—9，例如21÷3也要用“三七二十一”。乘法缺数题也可以用同样的方法寻找缺少的乘数。",
+    "key_formula": "被除数÷除数=商；除数×商=被除数。",
+    "point": "用6—9的乘法口诀求商",
+    "tips": "先认清除数和被除数，再找匹配的口诀。例如24÷8，想“三八二十四”，商是3；计算3×□=27，想“三九二十七”，填9。计算后用乘法检验，不把除法误当作加减法。"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "english-g4up-u5-kp22",
+  "title": "词义匹配",
+  "bookId": "english-g4up",
+  "unitNumber": 5,
+  "unitTitle": "Dinner's ready",
+  "kpIndex": 21,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "A-3，B-4，C-2，D-1",
+      "difficulty": 1,
+      "explanation": "beef 是牛肉，vegetables 是蔬菜，chicken 是鸡肉，noodles 是面条。",
+      "knowledge_point": "词义匹配",
+      "options": [
+        "beef",
+        "vegetables",
+        "chicken",
+        "noodles",
+        "面条",
+        "鸡肉",
+        "牛肉",
+        "蔬菜"
+      ],
+      "question": "将下列英文单词与对应的中文意思连线。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 20
+    },
+    {
+      "answer": "牛肉",
+      "difficulty": 1,
+      "explanation": "beef 的意思是“牛肉”。",
+      "knowledge_point": "词义匹配",
+      "options": [],
+      "question": "beef 的中文意思是________。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 131
+    },
+    {
+      "answer": "vegetables",
+      "difficulty": 1,
+      "explanation": "“蔬菜”用英语表示为 vegetables。",
+      "knowledge_point": "词义匹配",
+      "options": [],
+      "question": "“蔬菜”的英文是________。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 132
+    },
+    {
+      "answer": "鸡肉",
+      "difficulty": 1,
+      "explanation": "chicken 在食物语境中表示“鸡肉”。",
+      "knowledge_point": "词义匹配",
+      "options": [
+        "牛肉",
+        "鸡肉",
+        "面条"
+      ],
+      "question": "chicken 的意思是（　　）。",
+      "score": 2,
+      "type": "choice",
+      "id": 133
+    },
+    {
+      "answer": "noodles",
+      "difficulty": 1,
+      "explanation": "“面条”的英文是 noodles。",
+      "knowledge_point": "词义匹配",
+      "options": [],
+      "question": "面条是________。（写出英文单词）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 134
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "beef 的意思是“牛肉”，不是“鸡肉”，所以判断为错。",
+      "knowledge_point": "词义匹配",
+      "options": [],
+      "question": "判断对错：beef 的意思是“鸡肉”。（　　）",
+      "score": 2,
+      "type": "true_false",
+      "id": 135
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 chicken 只理解为“鸡”，在食物语境中它也常表示“鸡肉”。",
+      "混淆 beef（牛肉）和 chicken（鸡肉）。",
+      "vegetables 表示“蔬菜”，通常用复数形式。"
+    ],
+    "core_concept": "词义匹配就是根据英文单词的意思，找出对应的中文词语。可以结合熟悉的食物词汇记忆：beef 是牛肉，vegetables 是蔬菜，chicken 是鸡肉，noodles 是面条。",
+    "key_formula": "英文单词 → 对应的中文意思",
+    "point": "词义匹配",
+    "tips": "把单词和熟悉的食物联系起来记忆，也可以大声朗读英文单词及中文意思，加深印象。"
+  }
+}

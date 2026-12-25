@@ -1,0 +1,88 @@
+{
+  "id": "g5up-54-qingdao-u4-exam",
+  "title": "第 4 单元挑战",
+  "bookId": "g5up-54-qingdao",
+  "unitNumber": 4,
+  "unitTitle": "四 小手艺展示——分数乘法",
+  "kpIndex": 7,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "3/2",
+      "difficulty": 1,
+      "explanation": "3/8×4=12/8=3/2。其余选项3/8、7/8、3均不等于计算结果，只有3/2正确。",
+      "knowledge_point": "分数乘整数",
+      "options": [
+        "3/2",
+        "3/8",
+        "7/8",
+        "3"
+      ],
+      "question": "计算3/8×4，选择正确结果。",
+      "type": "choice",
+      "id": 49001,
+      "score": 10
+    },
+    {
+      "answer": "9/4",
+      "difficulty": 1,
+      "explanation": "交换4/9的分子和分母，得到9/4；4/9×9/4=1。",
+      "knowledge_point": "倒数",
+      "options": [],
+      "question": "写出4/9的倒数，结果用最简分数表示。",
+      "type": "calculation",
+      "id": 49002,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "5/9×3=(5×3)/9=15/9=5/3，题述计算方法正确。",
+      "knowledge_point": "分数乘整数",
+      "options": [],
+      "question": "判断：计算5/9×3时，可以先算5×3，把15作为分子、9作为分母，再约分。",
+      "type": "true_false",
+      "id": 49003,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "9/7大于1，它的倒数是7/9，小于1。不能把真分数倒数的大小特点套用到大于1的假分数上。",
+      "knowledge_point": "倒数",
+      "options": [],
+      "question": "判断：9/7的倒数比1大。",
+      "type": "true_false",
+      "id": 49004,
+      "score": 10
+    },
+    {
+      "answer": "5/18",
+      "difficulty": 2,
+      "explanation": "5/12×2/3=10/36=5/18。分子相乘作分子，分母相乘作分母，再约分。",
+      "knowledge_point": "分数乘分数",
+      "options": [],
+      "question": "计算5/12×2/3，结果用最简分数表示。",
+      "type": "calculation",
+      "id": 49005,
+      "score": 10
+    },
+    {
+      "answer": "1/8",
+      "difficulty": 1,
+      "explanation": "8×1/8=1，因此1/8正确。8×8=64，8×0=0，8×1=8，其余三项都不能与8相乘得到1。",
+      "knowledge_point": "倒数",
+      "options": [
+        "1/8",
+        "8",
+        "0",
+        "1"
+      ],
+      "question": "8的倒数是哪个数？",
+      "type": "choice",
+      "id": 49006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

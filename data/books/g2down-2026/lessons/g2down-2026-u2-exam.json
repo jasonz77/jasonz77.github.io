@@ -1,0 +1,88 @@
+{
+  "id": "g2down-2026-u2-exam",
+  "title": "第 2 单元挑战",
+  "bookId": "g2down-2026",
+  "unitNumber": 2,
+  "unitTitle": "数量间的乘除关系",
+  "kpIndex": 6,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "长纸条的长度是短纸条的4倍",
+      "difficulty": 1,
+      "explanation": "把短纸条的长度看作1份，长纸条正好有这样的4份，所以长纸条的长度是短纸条的4倍。",
+      "knowledge_point": "从具体情境中辨认几倍关系",
+      "options": [
+        "两根纸条一样长",
+        "长纸条的长度是短纸条的4倍",
+        "短纸条的长度是长纸条的4倍",
+        "长纸条比短纸条长4厘米"
+      ],
+      "question": "把4根同样长的短纸条首尾相接，没有重叠，正好和一根长纸条一样长。下面哪句话正确？",
+      "type": "choice",
+      "id": 29001,
+      "score": 10
+    },
+    {
+      "answer": "28",
+      "difficulty": 1,
+      "explanation": "另一盒的支数是7的4倍，用乘法计算：7×4＝28。",
+      "knowledge_point": "用乘法表示求一个数的几倍",
+      "options": [],
+      "question": "一盒彩笔有7支，另一盒的支数是它的4倍。另一盒有多少支？",
+      "type": "calculation",
+      "id": 29002,
+      "score": 10
+    },
+    {
+      "answer": "3",
+      "difficulty": 1,
+      "explanation": "求18是6的几倍，就是求18里面有几个6：18÷6＝3。",
+      "knowledge_point": "用除法表示求一个数是另一个数的几倍",
+      "options": [],
+      "question": "小明收集了18张邮票，小芳收集了6张。小明的邮票张数是小芳的几倍？",
+      "type": "calculation",
+      "id": 29003,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "4×3＝12，积12除以因数4，得到另一个因数3，所以12÷4＝3。",
+      "knowledge_point": "理解乘除法之间的互逆关系",
+      "options": [],
+      "question": "判断：由4×3＝12，可以得到12÷4＝3。",
+      "type": "true_false",
+      "id": 29004,
+      "score": 10
+    },
+    {
+      "answer": "5",
+      "difficulty": 2,
+      "explanation": "小旗的面数是1份，彩带的条数是这样的7份。7份共35条，1份是35÷7＝5。检验：5×7＝35。",
+      "knowledge_point": "分析数量关系并选择乘法或除法解决问题",
+      "options": [],
+      "question": "活动区有35条彩带，彩带的条数是小旗面数的7倍。小旗有多少面？",
+      "type": "calculation",
+      "id": 29005,
+      "score": 10
+    },
+    {
+      "answer": "一共借出了多少本书？",
+      "difficulty": 2,
+      "explanation": "16＋8求两个数量的和，因此应问一共借出了多少本书。16＋8＝24。其余问题分别用16－8＝8、16÷8＝2和16＋2＝18解答，互不等价。",
+      "knowledge_point": "根据数量关系提出问题或补充合理条件",
+      "options": [
+        "故事书再借出2本后，故事书一共借出了多少本？",
+        "故事书比科普书多借出多少本？",
+        "故事书借出的本数是科普书的几倍？",
+        "一共借出了多少本书？"
+      ],
+      "question": "图书角借出16本故事书和8本科普书。要用16＋8解答，应选择哪个问题？",
+      "type": "choice",
+      "id": 29006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

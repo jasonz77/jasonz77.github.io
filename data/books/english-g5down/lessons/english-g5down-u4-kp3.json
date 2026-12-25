@@ -1,0 +1,98 @@
+{
+  "id": "english-g5down-u4-kp3",
+  "title": "询问生日或具体活动的日期",
+  "bookId": "english-g5down",
+  "unitNumber": 4,
+  "unitTitle": "When is the art show?",
+  "kpIndex": 2,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "询问“你的生日是什么时候？”应说 When is your birthday?",
+      "knowledge_point": "询问生日或具体活动的日期",
+      "options": [
+        "What is your birthday?",
+        "When is your birthday?",
+        "Where is your birthday?",
+        "Who is your birthday?"
+      ],
+      "question": "选择合适的句子：________",
+      "score": 1,
+      "type": "choice",
+      "id": 35
+    },
+    {
+      "answer": "A",
+      "difficulty": 1,
+      "explanation": "回答生日日期时可以说 My birthday is on + 月份 + 序数词。May 3rd 表示5月3日。",
+      "knowledge_point": "询问生日或具体活动的日期",
+      "options": [
+        "My birthday is on May 3rd.",
+        "My birthday is in May 3rd.",
+        "My birthday is at May 3rd.",
+        "My birthday is May 3."
+      ],
+      "question": "别人问你 When is your birthday? 你在5月3日过生日，应怎样回答？",
+      "score": 1,
+      "type": "choice",
+      "id": 36
+    },
+    {
+      "answer": "When",
+      "difficulty": 1,
+      "explanation": "When 用来询问时间。句子结构为 When is + 活动?",
+      "knowledge_point": "询问生日或具体活动的日期",
+      "options": [],
+      "question": "填空：________ is the school trip?",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 37
+    },
+    {
+      "answer": "T",
+      "difficulty": 1,
+      "explanation": "询问具体活动日期可以用 What date is the party?，意思是“聚会是几月几日？”",
+      "knowledge_point": "询问生日或具体活动的日期",
+      "options": [],
+      "question": "判断正误：What date is the party? 可以用来询问聚会的具体日期。",
+      "score": 1,
+      "type": "true_false",
+      "id": 38
+    },
+    {
+      "answer": "It’s on October 12th.",
+      "difficulty": 2,
+      "explanation": "回答活动日期时，可用 It’s on + 月份 + 序数词。12日写作12th，读作 the twelfth。",
+      "knowledge_point": "询问生日或具体活动的日期",
+      "options": [],
+      "question": "用英语回答：The art show is on October 12th. 问：When is the art show?",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 39
+    },
+    {
+      "answer": "When is the basketball game? — It’s on June 21st.",
+      "difficulty": 2,
+      "explanation": "询问活动日期可以说 When is the basketball game? 回答时用 It’s on + 月份 + 序数词；21日写作21st。",
+      "knowledge_point": "询问生日或具体活动的日期",
+      "options": [],
+      "question": "篮球赛在6月21日。请用英语写出一个询问篮球赛日期的问题，并回答。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 40
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "询问具体日期时，把 when 和 what date 混用：询问“什么时候”可用 When is ...?；询问“几月几日”可用 What’s the date of ...? 或 What date is ...?",
+      "回答日期时漏掉序数词，如应说 It’s May 5th，而不是 It’s May 5。",
+      "询问某人的生日时，要说 When is your birthday?，回答时常用 My birthday is on ...。"
+    ],
+    "core_concept": "学习询问和回答生日或具体活动日期的常用表达，能听懂并说出月份和日期。",
+    "key_formula": "询问生日：When is your birthday? — My birthday is on + 月份 + 序数词。询问活动日期：When is + 活动? — It’s on + 月份 + 序数词. / What date is + 活动? — It’s + 月份 + 序数词.",
+    "point": "询问生日或具体活动的日期",
+    "tips": "日期中的“几日”通常用序数词，如 first、second、third、fifth、twentieth。口语中回答日期时，月份后接序数词；有具体日期时，常在日期前加 on，例如 on June 1st。"
+  }
+}

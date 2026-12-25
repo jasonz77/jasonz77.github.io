@@ -1,0 +1,101 @@
+{
+  "id": "science-g3up-u2-kp4",
+  "title": "热空气上升及风的成因",
+  "bookId": "science-g3up",
+  "unitNumber": 2,
+  "unitTitle": "空气",
+  "kpIndex": 3,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "热空气比冷空气轻",
+      "difficulty": 2,
+      "explanation": "空气受热后会膨胀，密度变小，所以热气球里的热空气会向上运动，带动气球升空。",
+      "knowledge_point": "热空气上升及风的成因",
+      "options": [
+        "热空气比冷空气轻",
+        "热空气有弹性",
+        "热空气比较好玩",
+        "里面装了重物"
+      ],
+      "question": "热气球能够升空，是因为：",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "加热空气",
+      "difficulty": 2,
+      "explanation": "蜡烛会加热盒子里的空气。热空气上升，周围较冷的空气流动补充，空气流动形成风。",
+      "knowledge_point": "热空气上升及风的成因",
+      "options": [
+        "照亮盒子",
+        "增加氧气",
+        "加热空气",
+        "消耗掉空气"
+      ],
+      "question": "在风的成因实验中，我们在盒子里点燃蜡烛是为了：",
+      "score": 5,
+      "type": "choice",
+      "id": 16
+    },
+    {
+      "answer": "风",
+      "difficulty": 1,
+      "explanation": "风是空气流动形成的；不同地方受热不均会促使空气流动。",
+      "knowledge_point": "热空气上升及风的成因",
+      "options": [],
+      "question": "大自然中由于空气受热不均而产生的流动形成了（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 21
+    },
+    {
+      "answer": "向上运动",
+      "difficulty": 1,
+      "explanation": "空气受热后会膨胀，密度变小，因此热空气会向上运动。",
+      "knowledge_point": "热空气上升及风的成因",
+      "options": [],
+      "question": "空气受热后会膨胀，密度变小，热空气会（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 27
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "风就是空气的流动。空气受热不均会引起空气流动，但风也可以由其他原因造成。",
+      "knowledge_point": "热空气上升及风的成因",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "风是空气流动形成的。",
+      "score": 5,
+      "type": "true_false",
+      "id": 28
+    },
+    {
+      "answer": "冷空气",
+      "difficulty": 2,
+      "explanation": "热空气上升后，周围较冷的空气会流向它原来所在的地方，空气持续流动就形成风。",
+      "knowledge_point": "热空气上升及风的成因",
+      "options": [],
+      "question": "热空气上升后，周围较（___）的空气会流动过来补充。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 29
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把“热空气上升”误解为热空气消失了；它只是向上流动。",
+      "风不是空气受热后才有的，风是空气流动形成的；空气受热不均会促使空气流动。",
+      "热空气上升的原因不是它“比较轻”就没有重量，而是受热膨胀后密度变小。"
+    ],
+    "core_concept": "空气受热后会膨胀，密度变小，因而向上运动；较冷的空气会流向热空气上升后留下的空间，空气这样流动就形成了风。大自然中不同地方受热不均，是空气流动和风形成的重要原因。",
+    "key_formula": "空气受热 → 膨胀、密度变小 → 上升；周围空气流动补充 → 形成风",
+    "point": "热空气上升及风的成因",
+    "tips": "可用热气球和风的成因实验帮助理解：热气球加热内部空气后升空；在实验盒中点燃蜡烛，使一处空气变热上升，周围较冷的空气流动补充。观察风的成因时，注意把“空气受热上升”和“空气流动形成风”联系起来。"
+  }
+}

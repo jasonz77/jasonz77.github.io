@@ -1,0 +1,157 @@
+{
+  "id": "english-g3down-u3-kp1",
+  "title": "描述动物外貌特征的形容词",
+  "bookId": "english-g3down",
+  "unitNumber": 3,
+  "unitTitle": "At the zoo",
+  "kpIndex": 0,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "fat意为“胖的”，thin才是“瘦的”。",
+      "knowledge_point": "描述动物外貌特征的形容词",
+      "options": [],
+      "question": "'fat' 的意思是 '瘦的'。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "tall可以描述人或动物的身高，意为“高的”。",
+      "knowledge_point": "描述动物外貌特征的形容词",
+      "options": [],
+      "question": "当我们要说长颈鹿很高时，可以用形容词 'tall'。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "short既可以表示长度“短的”，也可以表示身高“矮的”，具体意思要看它描述什么。",
+      "knowledge_point": "描述动物外貌特征的形容词",
+      "options": [],
+      "question": "'short' 有两个意思：一个是'短的'，一个是'矮的'。",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "big",
+      "difficulty": 1,
+      "explanation": "大象体型大，用big（大的）描述合适。",
+      "knowledge_point": "描述动物外貌特征的形容词",
+      "options": [
+        "big",
+        "small",
+        "thin",
+        "short"
+      ],
+      "question": "Look at the elephant. It is so ________.",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "tall",
+      "difficulty": 1,
+      "explanation": "长颈鹿个子高，适合用tall；short表示矮的。",
+      "knowledge_point": "描述动物外貌特征的形容词",
+      "options": [
+        "long",
+        "tall",
+        "fat",
+        "thin"
+      ],
+      "question": "A giraffe is ________. A bear is short.",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "fat",
+      "difficulty": 1,
+      "explanation": "thin表示瘦的，fat表示胖的；句子用这两个词对比猴子和熊猫的体型。",
+      "knowledge_point": "描述动物外貌特征的形容词",
+      "options": [
+        "thin",
+        "short",
+        "small",
+        "fat"
+      ],
+      "question": "The monkey is thin. The panda is ________.",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "long",
+      "difficulty": 2,
+      "explanation": "描述腿的长度用long（长的），所以说鸵鸟有长腿。",
+      "knowledge_point": "描述动物外貌特征的形容词",
+      "options": [
+        "tall",
+        "short",
+        "long",
+        "fat"
+      ],
+      "question": "The ostrich(鸵鸟) has ________ legs.",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "short",
+      "difficulty": 1,
+      "explanation": "句意是“大象有长鼻子和短尾巴”，short表示“短的”。",
+      "knowledge_point": "描述动物外貌特征的形容词",
+      "options": [],
+      "question": "The elephant has a long nose and a ___ tail.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 16
+    },
+    {
+      "answer": "big",
+      "difficulty": 1,
+      "explanation": "small表示“小的”，对应的反义词是big（大的）。",
+      "knowledge_point": "描述动物外貌特征的形容词",
+      "options": [],
+      "question": "The mouse is small. The elephant is ___.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 18
+    },
+    {
+      "answer": "长的",
+      "difficulty": 1,
+      "explanation": "long 的意思是“长的”，可用来描述动物身体部位的长度。例如：The elephant has a long nose.（大象有一个长鼻子。）",
+      "knowledge_point": "描述动物外貌特征的形容词",
+      "options": [
+        "高的",
+        "瘦的",
+        "长的",
+        "小的"
+      ],
+      "question": "单词 long 的意思是什么？",
+      "score": 5,
+      "type": "choice",
+      "id": 20
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "fat是“胖的”，thin是“瘦的”；big是“大”，small是“小”。",
+      "tall通常描述人或动物的身高，long通常描述物体或身体部位的长度。",
+      "short既可以表示“矮的”，也可以表示“短的”，要结合所描述的对象理解。"
+    ],
+    "core_concept": "用形容词描述动物的外貌特征时，可以说动物整体的大小、胖瘦和高矮，也可以说身体部位的长短。常见词有big（大的）、small（小的）、fat（胖的）、thin（瘦的）、tall（高的）、short（矮的／短的）和long（长的）。",
+    "key_formula": "动物/身体部位 + be动词 + 形容词；动物 + have/has + a/an + 形容词 + 身体部位。例如：The giraffe is tall. The elephant has a long nose.",
+    "point": "描述动物外貌特征的形容词",
+    "tips": "描述动物整体时，常用“The + 动物 + is + 形容词”；描述动物拥有的身体部位时，常用“The + 动物 + has + a/an + 形容词 + 身体部位”。比较反义词能帮助记忆：big—small，fat—thin，tall—short，long—short。"
+  }
+}

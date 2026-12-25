@@ -1,0 +1,99 @@
+{
+  "id": "g1up-2026-u6-kp1",
+  "title": "综合运用数的认识和数的组成解决问题",
+  "bookId": "g1up-2026",
+  "unitNumber": 6,
+  "unitTitle": "复习与关联",
+  "unitLabel": "复习与关联",
+  "kpIndex": 0,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "13",
+      "difficulty": 1,
+      "explanation": "1个十是10，加上3个一，10＋3＝13。",
+      "knowledge_point": "综合运用数的认识和数的组成解决问题",
+      "options": [],
+      "question": "1个十和3个一合起来是多少？",
+      "type": "calculation",
+      "id": 60001,
+      "score": 10
+    },
+    {
+      "answer": "8",
+      "difficulty": 1,
+      "explanation": "18由1个十和8个一组成，所以填8。",
+      "knowledge_point": "综合运用数的认识和数的组成解决问题",
+      "options": [],
+      "question": "18由1个十和几个一组成？",
+      "type": "calculation",
+      "id": 60002,
+      "score": 10
+    },
+    {
+      "answer": "2",
+      "difficulty": 1,
+      "explanation": "10个一是1个十，20是2个十。",
+      "knowledge_point": "综合运用数的认识和数的组成解决问题",
+      "options": [],
+      "question": "20里面有几个十？",
+      "type": "calculation",
+      "id": 60003,
+      "score": 10
+    },
+    {
+      "answer": "17",
+      "difficulty": 2,
+      "explanation": "一盒是10颗，再加7颗，10＋7＝17。",
+      "knowledge_point": "综合运用数的认识和数的组成解决问题",
+      "options": [],
+      "question": "每盒装10颗珠子。小丽有1盒和7颗散珠子，一共有多少颗珠子？",
+      "type": "calculation",
+      "id": 60004,
+      "score": 10
+    },
+    {
+      "answer": "从左边数第4辆；一共有6辆",
+      "difficulty": 2,
+      "explanation": "左边的3辆加上红车，红车排第4。全部有3＋1＋2＝6辆。“第4辆”说位置，“6辆”说总数。",
+      "knowledge_point": "综合运用数的认识和数的组成解决问题",
+      "options": [
+        "从左边数第4辆；一共有6辆",
+        "从左边数第4辆；一共有5辆",
+        "从左边数第3辆；一共有6辆",
+        "从左边数第6辆；一共有4辆"
+      ],
+      "question": "一排玩具车中，红车左边有3辆，右边有2辆。红车从左边数排第几？这一排一共有几辆？",
+      "type": "choice",
+      "id": 60005,
+      "score": 10
+    },
+    {
+      "answer": "13和15",
+      "difficulty": 1,
+      "explanation": "按从小到大的顺序数，13、14、15依次相邻。",
+      "knowledge_point": "综合运用数的认识和数的组成解决问题",
+      "options": [
+        "15和13",
+        "13和16",
+        "12和15",
+        "13和15"
+      ],
+      "question": "按从小到大的顺序数，14前面和后面紧挨着的数分别是什么？",
+      "type": "choice",
+      "id": 60006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "混淆十位和个位，把1个十当成1个一。",
+      "把表示位置的“第几个”当成表示总数的“几个”。",
+      "找相邻的数时弄反前后顺序。"
+    ],
+    "core_concept": "整理0—20各数的顺序、数位和组成。数可以表示有几个，也可以表示排第几；表示第几时要说清从哪边数。",
+    "key_formula": "10个一是1个十；十几由1个十和几个一组成；20是2个十。",
+    "point": "综合运用数的认识和数的组成解决问题",
+    "tips": "先看有几个十、几个一。说位置时看清从哪边数，说总数时数全所有物体。"
+  }
+}

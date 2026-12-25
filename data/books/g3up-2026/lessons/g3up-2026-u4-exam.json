@@ -1,0 +1,88 @@
+{
+  "id": "g3up-2026-u4-exam",
+  "title": "第 4 单元挑战",
+  "bookId": "g3up-2026",
+  "unitNumber": 4,
+  "unitTitle": "多位数乘一位数",
+  "kpIndex": 4,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "200",
+      "difficulty": 1,
+      "explanation": "40是4个十，4个十乘5是20个十，也就是200。",
+      "knowledge_point": "口算乘法与算理",
+      "options": [],
+      "question": "口算：40×5＝？",
+      "type": "calculation",
+      "id": 49001,
+      "score": 10
+    },
+    {
+      "answer": "三位数",
+      "difficulty": 2,
+      "explanation": "最小的三位数是100，最小的不为0的一位数是1。100×1＝100，所以积最少是三位数。",
+      "knowledge_point": "笔算乘法与连续进位",
+      "options": [
+        "五位数",
+        "两位数",
+        "三位数",
+        "四位数"
+      ],
+      "question": "一个三位数乘一个不为0的一位数，积最少是几位数？",
+      "type": "choice",
+      "id": 49002,
+      "score": 10
+    },
+    {
+      "answer": "218",
+      "difficulty": 2,
+      "explanation": "个位：9×2＝18，写8进1；十位：0×2＋1＝1；百位：1×2＝2，所以积是218。",
+      "knowledge_point": "乘数中间或末尾有0的乘法",
+      "options": [],
+      "question": "计算：109×2＝？",
+      "type": "calculation",
+      "id": 49003,
+      "score": 10
+    },
+    {
+      "answer": "够，还剩104元",
+      "difficulty": 2,
+      "explanation": "987×8＝7896，8000－7896＝104，所以8000元够付门票，还剩104元。也可以把987往大估成1000，1000×8＝8000，说明实际费用小于8000元。",
+      "knowledge_point": "乘法估算与实际问题",
+      "options": [
+        "不够，还差104元",
+        "正好够，没有剩余",
+        "够，还剩104元",
+        "不够，还差1000元"
+      ],
+      "question": "植物园门票每人8元，987名学生都需要购票。带8000元支付这些学生的门票，结果怎样？",
+      "type": "choice",
+      "id": 49004,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "任何数乘0都得0，所以7×0＝0。",
+      "knowledge_point": "乘数中间或末尾有0的乘法",
+      "options": [],
+      "question": "判断：7×0＝0。",
+      "type": "true_false",
+      "id": 49005,
+      "score": 10
+    },
+    {
+      "answer": "636",
+      "difficulty": 1,
+      "explanation": "个位：2×3＝6；十位：1×3＝3；百位：2×3＝6，所以212×3＝636。",
+      "knowledge_point": "笔算乘法与连续进位",
+      "options": [],
+      "question": "计算：212×3＝？",
+      "type": "calculation",
+      "id": 49006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

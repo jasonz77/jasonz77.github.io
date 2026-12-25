@@ -1,0 +1,83 @@
+{
+  "id": "g2up-54-qingdao-u8-exam",
+  "title": "第 8 单元挑战",
+  "bookId": "g2up-54-qingdao",
+  "unitNumber": 8,
+  "unitTitle": "八 野营——有余数的除法",
+  "kpIndex": 7,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "商是4，余数是2",
+      "difficulty": 1,
+      "explanation": "每袋装3颗，4袋装12颗，还剩2颗，所以14÷3＝4……2。",
+      "knowledge_point": "认识有余数的除法",
+      "options": [
+        "商是4，余数是2",
+        "商是5，余数是1",
+        "商是2，余数是4",
+        "商是3，余数是5"
+      ],
+      "question": "14颗糖，每袋装3颗，尽可能装满袋子。14÷3的商和余数分别是多少？",
+      "type": "choice",
+      "id": 89001,
+      "score": 10
+    },
+    {
+      "answer": "6",
+      "difficulty": 2,
+      "explanation": "29÷5＝5……4，5只船最多坐25人，剩下4人还需要1只船，所以至少需要6只。",
+      "knowledge_point": "生活中的除法综合应用",
+      "options": [],
+      "question": "29人游园，每只游船最多坐5人。所有人要同时乘船，至少需要多少只游船？以只为单位填写。",
+      "type": "calculation",
+      "id": 89002,
+      "score": 10
+    },
+    {
+      "answer": "3",
+      "difficulty": 1,
+      "explanation": "余数必须小于除数。除数是4，有剩余时余数可以是1、2、3，最大是3。",
+      "knowledge_point": "余数与除数的关系",
+      "options": [],
+      "question": "一个有余数的除法，除数是4，余数最大是多少？",
+      "type": "calculation",
+      "id": 89003,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 2,
+      "explanation": "34÷6＝5……4，最多买5块，剩4元。",
+      "knowledge_point": "生活中的除法综合应用",
+      "options": [],
+      "question": "巧克力每块6元，没有优惠。小红带了34元，尽可能多买后剩多少元？以元为单位填写。",
+      "type": "calculation",
+      "id": 89004,
+      "score": 10
+    },
+    {
+      "answer": "6",
+      "difficulty": 2,
+      "explanation": "8×6＝48，8×7＝56＞53，所以商是6；53－48＝5，余数5小于8。",
+      "knowledge_point": "有余数除法的竖式计算",
+      "options": [],
+      "question": "用竖式计算53÷8，只填写商。",
+      "type": "calculation",
+      "id": 89005,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "每6个分一组后剩3个，原来分成的每组还可以分成2组，每组3个；剩下的3个也正好分成1组，所以没有剩余。",
+      "knowledge_point": "生活中的除法综合应用",
+      "options": [],
+      "question": "判断：一批苹果每6个分一组，尽可能分组后剩3个。把这批苹果重新按每3个一组来分，能够正好分完。",
+      "type": "true_false",
+      "id": 89006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

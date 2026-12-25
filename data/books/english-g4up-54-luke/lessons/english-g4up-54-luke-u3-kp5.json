@@ -1,0 +1,114 @@
+{
+  "id": "english-g4up-54-luke-u3-kp5",
+  "title": "Try yourself.",
+  "bookId": "english-g4up-54-luke",
+  "unitNumber": 3,
+  "unitTitle": "Unit 3 Days of the Week",
+  "kpIndex": 4,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "一件外套",
+      "difficulty": 1,
+      "explanation": "a coat表示一件外套；其余选项都不是coat的含义。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "一幅画",
+        "一架钢琴",
+        "一件外套",
+        "一个足球"
+      ],
+      "question": "巴依说：“Avanti, make a coat for me.” 他请阿凡提制作什么？",
+      "type": "choice",
+      "id": 30025,
+      "score": 10
+    },
+    {
+      "answer": "blue",
+      "difficulty": 1,
+      "explanation": "给定话语明确包含not blue；purple、brown和orange没有出现在这份排除清单中。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "purple",
+        "blue",
+        "orange",
+        "brown"
+      ],
+      "question": "巴依说：“Not red, not blue, not black, not white, not green, and not yellow.” 下列哪个颜色词在他明确排除的清单中？",
+      "type": "choice",
+      "id": 30026,
+      "score": 10
+    },
+    {
+      "answer": "什么时候可以取衣服",
+      "difficulty": 2,
+      "explanation": "when询问时间；结合制作外套的背景，get it指取衣服，不是询问颜色、课程或活动。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "什么时候可以取衣服",
+        "星期六做什么活动",
+        "外套是什么颜色",
+        "星期二有什么课"
+      ],
+      "question": "巴依请阿凡提做外套，随后问“When can I get it?”。他这句话想问什么？",
+      "type": "choice",
+      "id": 30027,
+      "score": 10
+    },
+    {
+      "answer": "星期日之后",
+      "difficulty": 2,
+      "explanation": "after Sunday表示星期日之后，不是星期日当天或之前；句中也未指定星期五。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "星期五下午",
+        "星期日当天",
+        "星期日之后",
+        "星期日之前"
+      ],
+      "question": "巴依说：“Oh, I can get it after Sunday.” 其中after Sunday是什么意思？",
+      "type": "choice",
+      "id": 30028,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "给定话语明确说not Thursday，表示星期四不行，并没有答应星期四交衣服。",
+      "knowledge_point": "Try yourself.",
+      "options": [],
+      "question": "判断正误：阿凡提说“No. Not Thursday, not Friday, not Saturday, and not Sunday.”，这表示他答应星期四交衣服。",
+      "type": "true_false",
+      "id": 30029,
+      "score": 10
+    },
+    {
+      "answer": "星期与活动",
+      "difficulty": 1,
+      "explanation": "一周活动小书应记录哪一天开展什么活动；其余三项与这一学习任务无关。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "真实家庭住址",
+        "私人电话号码",
+        "星期与活动",
+        "衣服价格"
+      ],
+      "question": "要制作一本用于练习本单元英语的一周活动小书，下面哪项最应该作为记录内容？",
+      "type": "choice",
+      "id": 30030,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把not后面的星期理解为可以取衣服的日期。",
+      "把after Sunday理解成星期日当天。",
+      "根据故事最后一句自行补写实际交衣日期或结局。",
+      "制作星期学习工具时混淆星期拼写或漏写首字母大写。"
+    ],
+    "core_concept": "阅读Avanti and Bay，理解巴依要求做外套、排除多种颜色以及阿凡提排除一周七天的幽默。辨认七个星期词，依据实际话语理解故事，不推断未交代的结局。通过自评、一周活动小书和可翻换的星期工具练习词汇及问答。",
+    "key_formula": "What day is today? — It’s + 星期.",
+    "point": "Try yourself.",
+    "tips": "阅读时把颜色和星期分开记录。not表示否定，after表示在……之后。结尾是巴依说自己能在星期日之后取衣服，不等于故事已经确定交衣日期。活动小书可用虚构安排，不必填写个人隐私。"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "english-g4down-u3-kp3",
+  "title": "基于天气的活动建议",
+  "bookId": "english-g4down",
+  "unitNumber": 3,
+  "unitTitle": "Weather",
+  "kpIndex": 2,
+  "kpTotal": 16,
+  "questions": [
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "sunny 表示晴朗。晴天适合放风筝，fly a kite 意为“放风筝”。",
+      "knowledge_point": "基于天气的活动建议",
+      "options": [
+        "A. read a book indoors",
+        "B. fly a kite",
+        "C. use an umbrella indoors"
+      ],
+      "question": "It is sunny. What can you do outside?",
+      "score": 1,
+      "type": "choice",
+      "id": 36
+    },
+    {
+      "answer": "False",
+      "difficulty": 1,
+      "explanation": "下雨时在室内读书更合适。fly a kite（放风筝）通常适合有风、天气较好的时候。",
+      "knowledge_point": "基于天气的活动建议",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "It is rainy. You can fly a kite outside.",
+      "score": 1,
+      "type": "true_false",
+      "id": 37
+    },
+    {
+      "answer": "can",
+      "difficulty": 2,
+      "explanation": "用“You can + 动词原形”表达“你可以……”。句意为：天气炎热，你可以去游泳。",
+      "knowledge_point": "基于天气的活动建议",
+      "options": [],
+      "question": "It is hot. You ___ go swimming.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 38
+    },
+    {
+      "answer": "You can read a book indoors.",
+      "difficulty": 2,
+      "explanation": "rainy 表示下雨。可以用“You can + 动词短语”提出建议；read a book indoors 表示“在室内读书”。",
+      "knowledge_point": "基于天气的活动建议",
+      "options": [],
+      "question": "Complete the suggestion: It is rainy. ____________________.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 39
+    },
+    {
+      "answer": "It is snowy. You can make a snowman.",
+      "difficulty": 3,
+      "explanation": "snowy 表示下雪的。下雪时可以堆雪人，make a snowman 意为“堆雪人”。答案也可写成“You can make a snowman when it is snowy.”",
+      "knowledge_point": "基于天气的活动建议",
+      "options": [],
+      "question": "请用英语写一句话，描述“下雪了”，并建议做一项合适的活动（例如堆雪人）。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 40
+    },
+    {
+      "answer": "It is windy. You can fly a kite.",
+      "difficulty": 3,
+      "explanation": "windy 表示有风的，fly a kite 表示放风筝。先用“It is + 天气词”描述天气，再用“You can + 动词短语”提出建议。",
+      "knowledge_point": "基于天气的活动建议",
+      "options": [],
+      "question": "请根据“有风”写一句英语活动建议，使用 windy 和 fly a kite。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 41
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把天气和活动建议搭配错，例如说下雨时去野餐。",
+      "忘记使用 can 或 should 来表达建议。",
+      "说天气时忘记使用适当的 be 动词，例如 It is sunny。",
+      "把 go swimming、fly a kite 等活动短语写错。"
+    ],
+    "core_concept": "根据天气选择合适的活动，并用简单英语提出建议。描述天气时常用“It is + 天气词”，提出建议时可以说“You can + 动词短语”或“You should + 动词短语”。例如：It is sunny. You can fly a kite.（天气晴朗，你可以放风筝。）",
+    "key_formula": "It is + 天气词. You can/should + 动词短语.",
+    "point": "基于天气的活动建议",
+    "tips": "先看天气，再想适合在这种天气做什么：晴天可以放风筝或踢足球；下雨天可以在家读书或画画；炎热时可以游泳；寒冷或下雪时可以穿暖和些、堆雪人。can 表示“可以”，should 表示“应该”，后面接动词原形。"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": "science-g1down-u2-kp22",
+  "title": "蜗牛的取食",
+  "bookId": "science-g1down",
+  "unitNumber": 2,
+  "unitTitle": "动物",
+  "kpIndex": 21,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "齿舌",
+      "difficulty": 3,
+      "explanation": "齿舌上有许多细小的齿，蜗牛用它刮取食物。",
+      "knowledge_point": "蜗牛的取食",
+      "options": [],
+      "question": "蜗牛嘴里长着成千上万颗小齿，我们把这种结构叫做（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "蜗牛用齿舌刮取食物，再把食物送入口中。",
+      "knowledge_point": "蜗牛的取食",
+      "options": [
+        "A. 用脚夹住食物",
+        "B. 用齿舌刮取食物",
+        "C. 用触角咬食物"
+      ],
+      "question": "蜗牛主要用什么方式取食？",
+      "score": 5,
+      "type": "choice",
+      "id": 128
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "齿舌上有许多细小的齿，可以帮助蜗牛刮取食物。",
+      "knowledge_point": "蜗牛的取食",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "蜗牛会用齿舌刮取食物。",
+      "score": 5,
+      "type": "true_false",
+      "id": 129
+    },
+    {
+      "answer": "嫩叶",
+      "difficulty": 2,
+      "explanation": "嫩叶是蜗牛常见的食物之一。",
+      "knowledge_point": "蜗牛的取食",
+      "options": [],
+      "question": "蜗牛常吃植物的（___）等食物。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 130
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "蜗牛有触角，触角可以帮助它感知周围环境，但取食时主要依靠齿舌刮取食物。",
+      "knowledge_point": "蜗牛的取食",
+      "options": [
+        "A. 触角",
+        "B. 齿舌",
+        "C. 壳"
+      ],
+      "question": "蜗牛的触角、齿舌和壳中，主要帮助它刮取食物的是哪一个？",
+      "score": 5,
+      "type": "choice",
+      "id": 131
+    },
+    {
+      "answer": "入口中",
+      "difficulty": 2,
+      "explanation": "蜗牛用齿舌刮下食物后，会把食物送入口中。",
+      "knowledge_point": "蜗牛的取食",
+      "options": [],
+      "question": "蜗牛用齿舌刮取食物后，会把食物送（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 132
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把蜗牛的齿舌误认为牙齿或舌头。",
+      "认为蜗牛只吃植物；不同种类的蜗牛食物可能不同。"
+    ],
+    "core_concept": "蜗牛用嘴取食，嘴里有布满细小齿的齿舌。它会用齿舌刮取食物，再把食物送入口中。常见蜗牛会吃嫩叶等食物。",
+    "key_formula": "蜗牛取食：齿舌刮取食物 → 食物进入口中",
+    "point": "蜗牛的取食",
+    "tips": "观察蜗牛取食时要轻轻放置食物，不要用手触碰蜗牛的嘴。可观察它如何伸出身体并刮取食物。"
+  }
+}

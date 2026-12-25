@@ -1,0 +1,98 @@
+{
+  "id": "science-g5up-u2-kp8",
+  "title": "岩层运动",
+  "bookId": "science-g5up",
+  "unitNumber": 2,
+  "unitTitle": "地球表面的变化",
+  "kpIndex": 7,
+  "kpTotal": 27,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "板块一直在缓慢运动，通常每年移动几厘米，日常生活中很难直接感觉到。",
+      "knowledge_point": "岩层运动",
+      "options": [],
+      "question": "板块的运动是极其缓慢的，人感觉不到，但时刻在发生。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "岩层运动",
+      "difficulty": 1,
+      "explanation": "地球内部的力量使岩层移动、弯曲或断裂等，这些变化统称为岩层运动。",
+      "knowledge_point": "岩层运动",
+      "options": [],
+      "question": "地球内部力量使岩层发生移动、弯曲或断裂等变化，这种过程叫作____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 63
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "岩层运动通常非常缓慢，短时间内不容易观察到，但它会持续发生。",
+      "knowledge_point": "岩层运动",
+      "options": [
+        "A. 岩层运动每天都会明显改变地表",
+        "B. 岩层运动通常缓慢而持续",
+        "C. 岩层运动只发生在海洋中",
+        "D. 岩层运动已经停止"
+      ],
+      "question": "关于岩层运动，下列说法正确的是哪一项？",
+      "score": 2,
+      "type": "choice",
+      "id": 64
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "岩层受到挤压时可能发生弯曲或断裂；长期运动还会形成不同的地表形态。",
+      "knowledge_point": "岩层运动",
+      "options": [],
+      "question": "岩层受到挤压时，可能发生弯曲或断裂。",
+      "score": 2,
+      "type": "true_false",
+      "id": 65
+    },
+    {
+      "answer": "C",
+      "difficulty": 2,
+      "explanation": "岩层或板块突然错动可能引发地震；山脉、裂谷等地貌也可能与长期的岩层运动有关。",
+      "knowledge_point": "岩层运动",
+      "options": [
+        "A. 云的形成",
+        "B. 昼夜交替",
+        "C. 地震的发生",
+        "D. 月亮绕地球运动"
+      ],
+      "question": "岩层突然发生错动时，可能引发什么现象？",
+      "score": 2,
+      "type": "choice",
+      "id": 66
+    },
+    {
+      "answer": "很长时间",
+      "difficulty": 2,
+      "explanation": "岩层运动通常很缓慢，许多地表变化要经过很长时间才逐渐形成。",
+      "knowledge_point": "岩层运动",
+      "options": [],
+      "question": "许多由岩层运动造成的地表变化，需要经过____才逐渐形成。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 67
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把岩层运动和地表上能直接看到的快速变化混为一谈。",
+      "认为岩层运动只会形成山脉；实际上，它还可能造成地震、火山活动和岩层弯曲或断裂。",
+      "误以为板块运动完全停止了；板块至今仍在缓慢运动。"
+    ],
+    "core_concept": "地球表面的岩层并非静止不动。地球内部的力量会使岩层和板块缓慢移动、挤压、拉伸或错动。经过很长时间，这些运动会改变地表形态；有时，岩层突然错动还会引发地震。",
+    "key_formula": "无",
+    "point": "岩层运动",
+    "tips": "可以用两块橡皮泥演示：缓慢推挤时，橡皮泥会隆起或弯曲；继续施力，也可能断开或错动。观察时要区分缓慢、长期的地质变化和地震等突然发生的现象。"
+  }
+}

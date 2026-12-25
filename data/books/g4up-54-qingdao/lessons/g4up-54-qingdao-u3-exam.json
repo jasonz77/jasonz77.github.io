@@ -1,0 +1,103 @@
+{
+  "id": "g4up-54-qingdao-u3-exam",
+  "title": "第 3 单元挑战",
+  "bookId": "g4up-54-qingdao",
+  "unitNumber": 3,
+  "unitTitle": "三 快乐农场——运算律",
+  "kpIndex": 16,
+  "kpTotal": 16,
+  "questions": [
+    {
+      "answer": "27",
+      "difficulty": 1,
+      "explanation": "只改变分组，不改变三个加数及其顺序，所以括号内缺少的数是27。",
+      "knowledge_point": "加法结合律",
+      "options": [
+        "43",
+        "57",
+        "27",
+        "100"
+      ],
+      "question": "根据加法结合律，(43+57)+27=43+(57+□)。□里应填哪个数？",
+      "type": "choice",
+      "id": 39001,
+      "score": 10
+    },
+    {
+      "answer": "(6×5)×4",
+      "difficulty": 1,
+      "explanation": "只运用乘法结合律时，因数顺序不变，把后两个因数先乘改为前两个因数先乘。",
+      "knowledge_point": "乘法结合律",
+      "options": [
+        "(6×4)×5",
+        "6×(5+4)",
+        "(6×5)×4",
+        "(5×6)+4"
+      ],
+      "question": "只运用乘法结合律，把6×(5×4)改写成先算前两个因数的算式，应选哪一个？",
+      "type": "choice",
+      "id": 39002,
+      "score": 10
+    },
+    {
+      "answer": "（26+14）×7",
+      "difficulty": 2,
+      "explanation": "两片长方形的面积分别是26×7和14×7平方米，总面积为（26+14）×7平方米。其余三项分别误用了加法、连乘或漏乘。",
+      "knowledge_point": "乘法分配律解决实际问题",
+      "options": [
+        "（26+14）×7",
+        "26+14+7",
+        "26×14×7",
+        "26×7+14"
+      ],
+      "question": "两片互不重叠的长方形花圃，长分别为26米和14米，宽都是7米。哪个算式表示两片花圃的总面积（单位：平方米）？",
+      "type": "choice",
+      "id": 39003,
+      "score": 10
+    },
+    {
+      "answer": "180",
+      "difficulty": 2,
+      "explanation": "先统一时间单位：3年有3×12=36个月。总费用是5×36=180万元。",
+      "knowledge_point": "运算律整理与复习",
+      "options": [],
+      "question": "一处公园平均每月的绿化养护费用为5万元，按此标准连续养护3年，共需多少万元？以万元为单位，填写准确的整数结果。",
+      "type": "calculation",
+      "id": 39004,
+      "score": 10
+    },
+    {
+      "answer": "384+216",
+      "difficulty": 1,
+      "explanation": "交换216和384的位置，得到384+216，可用于验算原来的加法。",
+      "knowledge_point": "加法交换律",
+      "options": [
+        "216+216",
+        "384-216",
+        "384+384",
+        "384+216"
+      ],
+      "question": "用交换两个加数位置的方法验算216+384，应计算哪个算式？",
+      "type": "choice",
+      "id": 39005,
+      "score": 10
+    },
+    {
+      "answer": "a×b=b×a",
+      "difficulty": 1,
+      "explanation": "乘法交换律交换两个因数的位置，积不变；其他选项分别涉及结合、加法或错误的运算关系。",
+      "knowledge_point": "乘法交换律",
+      "options": [
+        "a×b=b×a",
+        "(a×b)×c=a×(b×c)",
+        "a+b=b+a",
+        "a×b=a+b"
+      ],
+      "question": "哪个字母式表示乘法交换律？",
+      "type": "choice",
+      "id": 39006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

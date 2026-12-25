@@ -1,0 +1,122 @@
+{
+  "id": "english-g4down-u3-kp13",
+  "title": "Vocabulary matching",
+  "bookId": "english-g4down",
+  "unitNumber": 3,
+  "unitTitle": "Weather",
+  "kpIndex": 12,
+  "kpTotal": 16,
+  "questions": [
+    {
+      "answer": "有风的",
+      "difficulty": 1,
+      "explanation": "windy 的意思是“有风的”，不是单独的“风”。",
+      "knowledge_point": "Vocabulary matching",
+      "options": [
+        "有风的",
+        "多云的",
+        "晴朗的",
+        "下雪的"
+      ],
+      "question": "“windy”是什么意思？",
+      "score": 5,
+      "type": "choice",
+      "id": 20
+    },
+    {
+      "answer": "cloudy—多云的；sunny—晴朗的；snowy—下雪的；windy—有风的",
+      "difficulty": 1,
+      "explanation": "根据天气单词的含义配对：cloudy 与云有关，sunny 与太阳有关，snowy 与雪有关，windy 与风有关。",
+      "knowledge_point": "Vocabulary matching",
+      "options": [
+        "cloudy",
+        "sunny",
+        "snowy",
+        "windy",
+        "下雪的",
+        "晴朗的",
+        "多云的",
+        "有风的"
+      ],
+      "question": "将英文单词与对应的中文意思配对：cloudy、sunny、snowy、windy。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 80
+    },
+    {
+      "answer": "晴朗的",
+      "difficulty": 1,
+      "explanation": "sunny 表示“晴朗的”，常用来描述阳光充足的天气。",
+      "knowledge_point": "Vocabulary matching",
+      "options": [
+        "有风的",
+        "晴朗的",
+        "多云的",
+        "下雪的"
+      ],
+      "question": "sunny 的意思是什么？",
+      "score": 2,
+      "type": "choice",
+      "id": 81
+    },
+    {
+      "answer": "有风的",
+      "difficulty": 1,
+      "explanation": "windy 与 wind（风）有关，windy 表示“有风的”。",
+      "knowledge_point": "Vocabulary matching",
+      "options": [
+        "有风的",
+        "晴朗的",
+        "多云的",
+        "下雪的"
+      ],
+      "question": "windy 的意思是________。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 82
+    },
+    {
+      "answer": "cloudy",
+      "difficulty": 1,
+      "explanation": "“多云的”对应 cloudy。cloud 表示“云”，cloudy 用来描述多云的天气。",
+      "knowledge_point": "Vocabulary matching",
+      "options": [
+        "windy",
+        "cloudy",
+        "sunny",
+        "snowy"
+      ],
+      "question": "“多云的”用英文怎么说？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 83
+    },
+    {
+      "answer": "snowy",
+      "difficulty": 1,
+      "explanation": "snowy 表示“下雪的”，用于描述有雪或正在下雪的天气。",
+      "knowledge_point": "Vocabulary matching",
+      "options": [
+        "windy",
+        "cloudy",
+        "sunny",
+        "snowy"
+      ],
+      "question": "Which word means “下雪的”？",
+      "score": 2,
+      "type": "choice",
+      "id": 84
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 cloudy（多云的）和 sunny（晴朗的）混淆。",
+      "看到 wind 就只想到“风”，忘记 windy 表示“有风的”。",
+      "把 snowy（下雪的）误认为 snow（雪）；snowy 是形容天气的词。"
+    ],
+    "core_concept": "本课学习用英文描述天气的词汇，并将英文单词与对应的中文意思配对。",
+    "key_formula": "天气词汇：windy—有风的；cloudy—多云的；sunny—晴朗的；snowy—下雪的。",
+    "point": "Vocabulary matching",
+    "tips": "可以用词根记忆：windy 来自 wind（风），cloudy 来自 cloud（云），sunny 来自 sun（太阳），snowy 来自 snow（雪）。"
+  }
+}

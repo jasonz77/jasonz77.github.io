@@ -1,0 +1,93 @@
+{
+  "id": "science-g5up-u1-kp9",
+  "title": "光的合成",
+  "bookId": "science-g5up",
+  "unitNumber": 1,
+  "unitTitle": "光",
+  "kpIndex": 8,
+  "kpTotal": 14,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "红、绿、蓝是光的三基色，按适当比例混合可以得到白光。",
+      "knowledge_point": "光的合成",
+      "options": [],
+      "question": "红色、绿色和蓝色的光混合在一起可以产生白光。",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "白色",
+      "difficulty": 2,
+      "explanation": "彩色轮快速转动时，各种颜色的光在视觉中连续叠加，通常看起来接近白色。",
+      "knowledge_point": "光的合成",
+      "options": [
+        "黑色",
+        "灰色",
+        "白色",
+        "红色"
+      ],
+      "question": "制作一个彩色轮，当它快速旋转时，能看到原本的颜色混合变成（___）。",
+      "score": 5,
+      "type": "choice",
+      "id": 17
+    },
+    {
+      "answer": "黄光",
+      "difficulty": 2,
+      "explanation": "红光和绿光按适当比例照到同一处并同时进入眼睛时，合成的光呈黄色。",
+      "knowledge_point": "光的合成",
+      "options": [],
+      "question": "红光和绿光照到同一处合成后，可以得到什么颜色的光？",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 57
+    },
+    {
+      "answer": "红光、绿光、蓝光",
+      "difficulty": 1,
+      "explanation": "红、绿、蓝是光的三基色，三种光按适当比例合成可以得到白光。",
+      "knowledge_point": "光的合成",
+      "options": [],
+      "question": "光的三基色是____、____和____。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 58
+    },
+    {
+      "answer": "青光",
+      "difficulty": 3,
+      "explanation": "绿光和蓝光按适当比例混合，合成光通常呈青色。",
+      "knowledge_point": "光的合成",
+      "options": [],
+      "question": "绿光与蓝光按适当比例混合，可以得到____光。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 59
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "光的三基色是红、绿、蓝；颜料的混色规律与光的混色规律不同。",
+      "knowledge_point": "光的合成",
+      "options": [],
+      "question": "红、黄、蓝是光的三基色。",
+      "score": 2,
+      "type": "true_false",
+      "id": 60
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把光的三基色红、绿、蓝与颜料的三原色混淆。",
+      "认为颜色混合后一定变暗；不同颜色的光混合，亮度通常会增强。",
+      "把快速旋转彩色轮看到的近似白色，当成任何情况下都能得到纯白光。"
+    ],
+    "core_concept": "不同颜色的光照到同一处并同时进入眼睛时会发生混合，这叫光的合成。红、绿、蓝是光的三基色，按适当比例混合可以得到白光；两种基色光混合还能产生其他颜色的光。",
+    "key_formula": "红光＋绿光＋蓝光（适当比例）→白光；红光＋绿光→黄光；红光＋蓝光→品红光；绿光＋蓝光→青光。",
+    "point": "光的合成",
+    "tips": "可以用手电筒和不同颜色的透明滤光片观察彩色光叠加。观察时让几束光照到同一块白色墙面上，并注意光的颜色与颜料颜色混合的现象不同。彩色轮快速旋转时，各色光在视觉中连续叠加，通常看起来接近白色或浅灰色。"
+  }
+}

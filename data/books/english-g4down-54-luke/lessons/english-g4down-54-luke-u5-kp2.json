@@ -1,0 +1,114 @@
+{
+  "id": "english-g4down-54-luke-u5-kp2",
+  "title": "Do you have schoolbags?",
+  "bookId": "english-g4down-54-luke",
+  "unitNumber": 5,
+  "unitTitle": "Unit 5 Shopping",
+  "kpIndex": 1,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "Excuse me. Do you have rulers?",
+      "difficulty": 1,
+      "explanation": "Do you have rulers?询问有没有尺子；其他选项分别询价、表达需求和询问喜好。",
+      "knowledge_point": "Do you have schoolbags?",
+      "options": [
+        "Excuse me. Do you have rulers?",
+        "How much is the ruler?",
+        "I’d like a ruler.",
+        "Do you like this ruler?"
+      ],
+      "question": "顾客想礼貌地问“请问，你们有尺子吗？”，应选哪一句？",
+      "type": "choice",
+      "id": 50007,
+      "score": 10
+    },
+    {
+      "answer": "Sorry, we don’t.",
+      "difficulty": 1,
+      "explanation": "店里没有所问的商品，用Sorry, we don’t.作否定回答。",
+      "knowledge_point": "Do you have schoolbags?",
+      "options": [
+        "I’ll take it.",
+        "Yes, we do.",
+        "It’s forty yuan.",
+        "Sorry, we don’t."
+      ],
+      "question": "顾客问“Do you have a green schoolbag?”，店里没有绿色书包。店员应怎样直接回答商品有无？",
+      "type": "choice",
+      "id": 50008,
+      "score": 10
+    },
+    {
+      "answer": "a blue pencil-case",
+      "difficulty": 1,
+      "explanation": "blue表示蓝色，pencil-case表示铅笔盒。",
+      "knowledge_point": "Do you have schoolbags?",
+      "options": [
+        "a green pencil-case",
+        "a blue pencil-case",
+        "a black pen",
+        "a blue schoolbag"
+      ],
+      "question": "购物清单要写“一个蓝色铅笔盒”，应选哪一项？",
+      "type": "choice",
+      "id": 50009,
+      "score": 10
+    },
+    {
+      "answer": "Yes, we do.",
+      "difficulty": 1,
+      "explanation": "店员代表商店，对Do you have…?作肯定回答用Yes, we do.。",
+      "knowledge_point": "Do you have schoolbags?",
+      "options": [
+        "Yes, it is.",
+        "They’re forty yuan.",
+        "Sorry, we don’t.",
+        "Yes, we do."
+      ],
+      "question": "顾客问“Do you have red pens?”，商店有红色钢笔。店员应怎样直接作肯定回答？",
+      "type": "choice",
+      "id": 50010,
+      "score": 10
+    },
+    {
+      "answer": "书包",
+      "difficulty": 2,
+      "explanation": "对话一直在谈书包，因此a green one中的one代替schoolbag。",
+      "knowledge_point": "Do you have schoolbags?",
+      "options": [
+        "颜色",
+        "商店",
+        "价格",
+        "书包"
+      ],
+      "question": "顾客和店员正在挑书包。顾客说“I’d like a green one.”，这里one代替什么物品？",
+      "type": "choice",
+      "id": 50011,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "Sorry, we don’t.是否定回答，表示没有顾客所问的商品。",
+      "knowledge_point": "Do you have schoolbags?",
+      "options": [],
+      "question": "顾客问“Do you have blue schoolbags?”，店员回答“Sorry, we don’t.”。判断正误：店员表示店里有蓝色书包。",
+      "type": "true_false",
+      "id": 50012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "Do you have…?询问商品有无，How much…?询问价格，不能混淆。",
+      "店员代表商店回答时，肯定回答用Yes, we do.，否定回答可用Sorry, we don’t.。",
+      "this one或a blue one中的one代替前面提到的同类单数物品，不是商品名称。",
+      "询问单件商品可说a black pen；询问一类商品可用schoolbags、erasers等复数形式。"
+    ],
+    "core_concept": "礼貌询问商品有无可以先说Excuse me.，再用Do you have…?，店员根据实际情况作肯定或否定回答。This way, please.用于引导顾客。结合书包颜色理解one的指代，并用How about…?推荐商品、用We’ll take it.等表达购买决定。buy表示“买”，forty表示40；本课绿色书包的价格为forty yuan。能够把颜色与物品组合成购物清单。",
+    "key_formula": "",
+    "point": "Do you have schoolbags?",
+    "tips": "列购物清单时写清颜色和物品名称；模拟购物先问有没有，再选择颜色。遇到one时回看正在谈论的物品，确定它代替什么。"
+  }
+}

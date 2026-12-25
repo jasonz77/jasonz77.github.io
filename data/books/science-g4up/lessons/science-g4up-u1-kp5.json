@@ -1,0 +1,99 @@
+{
+  "id": "science-g4up-u1-kp5",
+  "title": "弦乐器的音高控制",
+  "bookId": "science-g4up",
+  "unitNumber": 1,
+  "unitTitle": "声音",
+  "kpIndex": 4,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "同一种弦乐器上，其他条件相同时，弦越短，振动越快，发出的音调越高。",
+      "knowledge_point": "弦乐器的音高控制",
+      "options": [
+        "弦越长，音调越高",
+        "弦越短，音调越高",
+        "弦越短，声音一定越弱"
+      ],
+      "question": "用手指按住吉他的弦，使发声部分变短，再拨动这段弦，音调通常会怎样变化？",
+      "score": 1,
+      "type": "choice",
+      "id": 48
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "弦振动得越快，音调越高；振动得越慢，音调越低。",
+      "knowledge_point": "弦乐器的音高控制",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "弦振动得越快，发出的音调通常越高。",
+      "score": 1,
+      "type": "true_false",
+      "id": 49
+    },
+    {
+      "answer": "松紧",
+      "difficulty": 1,
+      "explanation": "把弦拉得更紧，弦振动得通常更快，音调会升高；放松弦，音调会降低。",
+      "knowledge_point": "弦乐器的音高控制",
+      "options": [],
+      "question": "调节弦乐器的弦，使弦变得更紧，通常会使音调变________。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 50
+    },
+    {
+      "answer": "C",
+      "difficulty": 2,
+      "explanation": "弦越细，振动时通常发出越高的音调；弦越粗，通常发出越低的音调。",
+      "knowledge_point": "弦乐器的音高控制",
+      "options": [
+        "粗弦音调更高",
+        "弦的粗细不会影响音调",
+        "细弦音调更高"
+      ],
+      "question": "在长度和松紧程度相近时，哪种弦通常发出的音调更高？",
+      "score": 1,
+      "type": "choice",
+      "id": 51
+    },
+    {
+      "answer": "音调高低。",
+      "difficulty": 2,
+      "explanation": "音调表示声音的高低，声音强弱表示声音的大小。拨弦用力大小主要改变声音强弱；改变弦长、粗细或松紧则会影响音调。",
+      "knowledge_point": "弦乐器的音高控制",
+      "options": [],
+      "question": "小明用力拨弦后，声音变得更响。这里主要变化的是声音的________。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 52
+    },
+    {
+      "answer": "弦越短，音调通常越高。",
+      "difficulty": 2,
+      "explanation": "按住弦后，实际振动的部分变短；其他条件相同时，较短的弦振动较快，因此音调通常较高。",
+      "knowledge_point": "弦乐器的音高控制",
+      "options": [],
+      "question": "小乐在同一根弦上换位置按弦，发现按住后正在振动的部分变短。请写出这时音调通常会怎样变化。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 53
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为弦越长，音调越高；实际上其他条件相同时，弦越长，音调越低。",
+      "把声音的大小和音调混淆：拨弦用力大小主要影响声音的强弱，不是音调高低。",
+      "只知道弦的粗细会影响音调，却忽略弦的松紧也会影响音调。"
+    ],
+    "core_concept": "弦乐器发声时，弦振动会带动周围空气振动。弦的长短、粗细和松紧会影响振动快慢，从而影响音调高低；振动越快，音调越高，振动越慢，音调越低。",
+    "key_formula": "同一种弦乐器上，其他条件相同时：弦越短、越细、越紧，音调越高；弦越长、越粗、越松，音调越低。",
+    "point": "弦乐器的音高控制",
+    "tips": "可以用“短细紧，高；长粗松，低”来记忆。比较音调时，应尽量一次只改变弦的一个条件；拨弦的力度主要改变声音的强弱，不要把强弱和高低混为一谈。"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "g1down-54-qingdao-u10-kp4",
+  "title": "人民币与购物",
+  "bookId": "g1down-54-qingdao",
+  "unitNumber": 10,
+  "unitTitle": "十 儿童乐园——总复习",
+  "kpIndex": 3,
+  "kpTotal": 10,
+  "questions": [
+    {
+      "answer": "6",
+      "difficulty": 1,
+      "explanation": "1元=10角，10−4=6，应找回6角。",
+      "knowledge_point": "人民币与购物",
+      "options": [],
+      "question": "一张贴纸4角，付出1元，应找回多少角？答案以角为单位。",
+      "type": "calculation",
+      "id": 100019,
+      "score": 10
+    },
+    {
+      "answer": "13",
+      "difficulty": 1,
+      "explanation": "总价为7+6=13角，不需要写成小数。",
+      "knowledge_point": "人民币与购物",
+      "options": [],
+      "question": "一支铅笔7角，一块橡皮6角。各买一件共需多少角？答案以角为单位。",
+      "type": "calculation",
+      "id": 100020,
+      "score": 10
+    },
+    {
+      "answer": "2张5元人民币",
+      "difficulty": 1,
+      "explanation": "两张5元合起来是10元，而且恰好用了两张。其余方案分别是1张、2张共6元、3张共10元，都不符合全部要求。",
+      "knowledge_point": "人民币与购物",
+      "options": [
+        "2张5元人民币",
+        "1张10元人民币",
+        "1张5元和1张1元人民币",
+        "1张5元、1张2元和1张3元代金券"
+      ],
+      "question": "一张游乐票10元。只用人民币付款，既要恰好付10元，又要恰好用两张，下面哪个方案符合要求？",
+      "type": "choice",
+      "id": 100021,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "1角=10分，3角就是30分。",
+      "knowledge_point": "人民币与购物",
+      "options": [],
+      "question": "判断：3角等于30分。",
+      "type": "true_false",
+      "id": 100022,
+      "score": 10
+    },
+    {
+      "answer": "7",
+      "difficulty": 2,
+      "explanation": "用付款金额减价格：50−43=7元。",
+      "knowledge_point": "人民币与购物",
+      "options": [],
+      "question": "一本故事书43元，付出50元，应找回多少元？答案以元为单位。",
+      "type": "calculation",
+      "id": 100023,
+      "score": 10
+    },
+    {
+      "answer": "56",
+      "difficulty": 2,
+      "explanation": "两瓶水共2+2=4元，即40角；两支雪糕共8+8=16角；40+16=56角。",
+      "knowledge_point": "人民币与购物",
+      "options": [],
+      "question": "饮用水每瓶2元，雪糕每支8角。买2瓶饮用水和2支雪糕，共需多少角？答案以角为单位。",
+      "type": "calculation",
+      "id": 100024,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "混淆元、角、分之间的进率。",
+      "把不同单位的金额直接相加减。",
+      "求找零时用商品价格减付款金额。",
+      "认为不同张数的人民币不能组成相同金额。"
+    ],
+    "core_concept": "人民币常用单位有元、角、分，1元=10角，1角=10分。根据人民币上的面值辨认金额，不用纸币的大小判断面值。不同面值可以组成相同金额。购物求总价用加法，求找零用付款金额减总价；先统一单位，再进行整数计算。总价不超过带的钱就够，等于带的钱时正好用完。",
+    "key_formula": "1元=10角；1角=10分；总价=各件商品价格相加；找零=付款金额−总价。",
+    "point": "人民币与购物",
+    "tips": "题目问多少角，就把金额统一成角；问多少元，就用元回答。比较付款方案时逐项算总金额，注意是否要求限定人民币张数。"
+  }
+}

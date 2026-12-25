@@ -1,0 +1,207 @@
+{
+  "id": "g1up-u1-kp2",
+  "title": "配一配，比多少",
+  "bookId": "g1up",
+  "unitNumber": 1,
+  "unitTitle": "准备课",
+  "kpIndex": 1,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "id": 1101,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 1,
+      "knowledge_point": "配一配，比多少",
+      "question": "兔子和萝卜，谁多一些？",
+      "options": [
+        "兔子多",
+        "同样多",
+        "萝卜多"
+      ],
+      "answer": "同样多",
+      "explanation": "一个配一个，两组都没有剩下，所以同样多。",
+      "numberTask": {
+        "stage": "guided",
+        "visual": {
+          "kind": "compare",
+          "left": 3,
+          "right": 3,
+          "leftEmoji": "🐰",
+          "rightEmoji": "🥕",
+          "leftLabel": "兔子",
+          "rightLabel": "萝卜"
+        },
+        "hints": [
+          "试着让上面一个和下面一个配成一对。",
+          "一个配一个，看看哪一组还剩下；没有剩下就是同样多。"
+        ]
+      }
+    },
+    {
+      "id": 1102,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 1,
+      "knowledge_point": "配一配，比多少",
+      "question": "兔子和萝卜，谁多一些？",
+      "options": [
+        "兔子多",
+        "同样多",
+        "萝卜多"
+      ],
+      "answer": "兔子多",
+      "explanation": "一个配一个，兔子有剩下，所以兔子多。",
+      "numberTask": {
+        "stage": "independent",
+        "visual": {
+          "kind": "compare",
+          "left": 4,
+          "right": 3,
+          "leftEmoji": "🐰",
+          "rightEmoji": "🥕",
+          "leftLabel": "兔子",
+          "rightLabel": "萝卜"
+        },
+        "hints": [
+          "试着让上面一个和下面一个配成一对。",
+          "一个配一个，看看哪一组还剩下；没有剩下就是同样多。"
+        ]
+      }
+    },
+    {
+      "id": 1103,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 1,
+      "knowledge_point": "配一配，比多少",
+      "question": "兔子和萝卜，谁多一些？",
+      "options": [
+        "兔子多",
+        "同样多",
+        "萝卜多"
+      ],
+      "answer": "萝卜多",
+      "explanation": "一个配一个，萝卜有剩下，所以萝卜多。",
+      "numberTask": {
+        "stage": "independent",
+        "visual": {
+          "kind": "compare",
+          "left": 3,
+          "right": 5,
+          "leftEmoji": "🐰",
+          "rightEmoji": "🥕",
+          "leftLabel": "兔子",
+          "rightLabel": "萝卜"
+        },
+        "hints": [
+          "试着让上面一个和下面一个配成一对。",
+          "一个配一个，看看哪一组还剩下；没有剩下就是同样多。"
+        ]
+      }
+    },
+    {
+      "id": 1104,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 1,
+      "knowledge_point": "配一配，比多少",
+      "question": "兔子和萝卜，谁多一些？",
+      "options": [
+        "兔子多",
+        "同样多",
+        "萝卜多"
+      ],
+      "answer": "同样多",
+      "explanation": "一个配一个，两组都没有剩下，所以同样多。",
+      "numberTask": {
+        "stage": "independent",
+        "visual": {
+          "kind": "compare",
+          "left": 5,
+          "right": 5,
+          "leftEmoji": "🐰",
+          "rightEmoji": "🥕",
+          "leftLabel": "兔子",
+          "rightLabel": "萝卜"
+        },
+        "hints": [
+          "试着让上面一个和下面一个配成一对。",
+          "一个配一个，看看哪一组还剩下；没有剩下就是同样多。"
+        ]
+      }
+    },
+    {
+      "id": 1105,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "配一配，比多少",
+      "question": "小鸟和小窝，谁多一些？",
+      "options": [
+        "小鸟多",
+        "同样多",
+        "小窝多"
+      ],
+      "answer": "小鸟多",
+      "explanation": "一个配一个，小鸟有剩下，所以小鸟多。",
+      "numberTask": {
+        "stage": "transfer",
+        "visual": {
+          "kind": "compare",
+          "left": 5,
+          "right": 4,
+          "leftEmoji": "🐦",
+          "rightEmoji": "🪹",
+          "leftLabel": "小鸟",
+          "rightLabel": "小窝"
+        },
+        "hints": [
+          "试着让上面一个和下面一个配成一对。",
+          "一个配一个，看看哪一组还剩下；没有剩下就是同样多。"
+        ]
+      }
+    },
+    {
+      "id": 1106,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "配一配，比多少",
+      "question": "小鸟和小窝，谁多一些？",
+      "options": [
+        "小鸟多",
+        "同样多",
+        "小窝多"
+      ],
+      "answer": "小窝多",
+      "explanation": "一个配一个，小窝有剩下，所以小窝多。",
+      "numberTask": {
+        "stage": "transfer",
+        "visual": {
+          "kind": "compare",
+          "left": 4,
+          "right": 6,
+          "leftEmoji": "🐦",
+          "rightEmoji": "🪹",
+          "leftLabel": "小鸟",
+          "rightLabel": "小窝"
+        },
+        "hints": [
+          "试着让上面一个和下面一个配成一对。",
+          "一个配一个，看看哪一组还剩下；没有剩下就是同样多。"
+        ]
+      }
+    }
+  ],
+  "knowledge": {
+    "point": "配一配，比多少",
+    "core_concept": "一个配一个，找出同样多和谁多谁少。",
+    "key_formula": "一个配一个，看看有没有剩下。",
+    "tips": "可以自己试，也可以点“给我一点提示”。学会以后换一种情境再练。",
+    "common_mistakes": [
+      "先让每个都配上，再判断够不够。"
+    ]
+  },
+  "legacyPracticeLessonId": "g1up-u1-kp5"
+}

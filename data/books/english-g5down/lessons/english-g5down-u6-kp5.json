@@ -1,0 +1,91 @@
+{
+  "id": "english-g5down-u6-kp5",
+  "title": "公共场所准则",
+  "bookId": "english-g5down",
+  "unitNumber": 6,
+  "unitTitle": "Work quietly!",
+  "kpIndex": 4,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "在图书馆应保持安静，可以说“Talk quietly.”，不能大声说话。",
+      "knowledge_point": "公共场所准则",
+      "options": [],
+      "question": "在图书馆我们要“Talk loudly”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "“Don’t litter.”的意思是“不要乱扔垃圾”，符合公园里的行为准则。",
+      "knowledge_point": "公共场所准则",
+      "options": [
+        "A. Run in the park.",
+        "B. Don’t litter.",
+        "C. Talk loudly."
+      ],
+      "question": "在公园里，哪句话表示“不要乱扔垃圾”？",
+      "score": 2,
+      "type": "choice",
+      "id": 47
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "在走廊奔跑不安全，应慢慢走，不要跑。",
+      "knowledge_point": "公共场所准则",
+      "options": [],
+      "question": "在学校走廊里可以奔跑。",
+      "score": 2,
+      "type": "true_false",
+      "id": 48
+    },
+    {
+      "answer": "quietly",
+      "difficulty": 2,
+      "explanation": "图书馆需要保持安静，因此应轻声说话：“Talk quietly.”",
+      "knowledge_point": "公共场所准则",
+      "options": [],
+      "question": "在图书馆要轻声说话：Talk ________.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 49
+    },
+    {
+      "answer": "Don’t",
+      "difficulty": 2,
+      "explanation": "否定祈使句用“Don’t + 动词原形”，所以应填“Don’t”。",
+      "knowledge_point": "公共场所准则",
+      "options": [],
+      "question": "公园里不要摘花：________ pick the flowers.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 50
+    },
+    {
+      "answer": "Keep the classroom clean.",
+      "difficulty": 2,
+      "explanation": "“Keep ... clean.”表示“保持……整洁”。在公共场所要爱护环境、保持整洁。",
+      "knowledge_point": "公共场所准则",
+      "options": [],
+      "question": "请用英语写一句规则，表示“保持教室整洁”。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 51
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把公共场所的行为准则和在家里的行为混淆。",
+      "只记住英文句子，却忽略具体场合需要遵守的规则。"
+    ],
+    "core_concept": "公共场所准则是指在图书馆、公园、电影院等公共场所，为了安全、整洁和不影响他人而遵守的行为规范。英语中常用祈使句表达规则，如“Be quiet.”（保持安静）、“Don’t run.”（不要跑）。",
+    "key_formula": "肯定祈使句：动词原形开头，如“Keep the park clean.”；否定祈使句：Don’t + 动词原形，如“Don’t litter.”",
+    "point": "公共场所准则",
+    "tips": "先看场所，再判断合适的行为：图书馆要安静，公园要爱护环境，走廊要慢行。看到“Don’t”时，后面的动词用原形。"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "g3up-54-qingdao-u10-exam",
+  "title": "第 10 单元挑战",
+  "bookId": "g3up-54-qingdao",
+  "unitNumber": 10,
+  "unitTitle": "十 我当小厨师——分数的初步认识",
+  "kpIndex": 9,
+  "kpTotal": 9,
+  "questions": [
+    {
+      "answer": "1/7",
+      "difficulty": 1,
+      "explanation": "平均分成7份，其中1份就是整条纸带的1/7。",
+      "knowledge_point": "认识几分之一",
+      "options": [],
+      "question": "一条纸带平均分成7段，取其中1段。取出的部分占整条纸带的几分之一？用a/b形式作答。",
+      "type": "calculation",
+      "id": 109001,
+      "score": 10
+    },
+    {
+      "answer": "7/10",
+      "difficulty": 1,
+      "explanation": "4个十分之一加3个十分之一是7个十分之一，所以结果是7/10。",
+      "knowledge_point": "简单同分母分数加法",
+      "options": [],
+      "question": "计算4/10＋3/10。答案用a/b形式表示。",
+      "type": "calculation",
+      "id": 109002,
+      "score": 10
+    },
+    {
+      "answer": "十分之七",
+      "difficulty": 1,
+      "explanation": "读分数时先读分母，再读“分之”，最后读分子，所以7/10读作十分之七。",
+      "knowledge_point": "认识几分之几与分数读写",
+      "options": [
+        "三分之十",
+        "十分之三",
+        "十分之七",
+        "七分之十"
+      ],
+      "question": "分数7/10的正确读法是哪一个？",
+      "type": "choice",
+      "id": 109003,
+      "score": 10
+    },
+    {
+      "answer": "2/7",
+      "difficulty": 1,
+      "explanation": "7个七分之一减去5个七分之一，剩2个七分之一，所以结果是2/7。",
+      "knowledge_point": "简单同分母分数减法",
+      "options": [],
+      "question": "计算7/7－5/7。答案用a/b形式表示。",
+      "type": "calculation",
+      "id": 109004,
+      "score": 10
+    },
+    {
+      "answer": "把整张纸平均分成8个等大的格，给其中5格涂色",
+      "difficulty": 2,
+      "explanation": "表示5/8，需要把整体平均分成8份，取其中5份。其余方案分别表示3/8、5/6，或缺少平均分条件。",
+      "knowledge_point": "分数表示与设计实践",
+      "options": [
+        "把整张纸平均分成8个等大的格，给其中5格涂色",
+        "把整张纸平均分成8个等大的格，给其中3格涂色",
+        "把整张纸平均分成6个等大的格，给其中5格涂色",
+        "把整张纸分成8个大小不一的区域，任意给其中5个涂色"
+      ],
+      "question": "要保证设计纸的涂色面积占整张纸面积的5/8，下面哪一种方案一定符合要求？",
+      "type": "choice",
+      "id": 109005,
+      "score": 10
+    },
+    {
+      "answer": "3/8",
+      "difficulty": 2,
+      "explanation": "两次倒出的水都以原来满壶的水量为整体，合起来占这个整体的1/8＋2/8＝3/8。",
+      "knowledge_point": "分数加减法的实际应用",
+      "options": [],
+      "question": "一壶水原来是满壶。第一次倒出原来满壶水量的1/8，第二次倒出原来满壶水量的2/8。两次共倒出原来满壶水量的几分之几？答案用a/b形式表示。",
+      "type": "calculation",
+      "id": 109006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

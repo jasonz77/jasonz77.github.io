@@ -1,0 +1,114 @@
+{
+  "id": "english-g3down-54-luke-u4-kp2",
+  "title": "I read in my bedroom.",
+  "bookId": "english-g3down-54-luke",
+  "unitNumber": 4,
+  "unitTitle": "Unit 4 Home",
+  "kpIndex": 1,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "bedroom",
+      "difficulty": 1,
+      "explanation": "题干指定介绍卧室，应使用bedroom；其他选项分别是客厅、餐厅和厨房。",
+      "knowledge_point": "I read in my bedroom.",
+      "options": [
+        "living room",
+        "bedroom",
+        "dining room",
+        "kitchen"
+      ],
+      "question": "你要向朋友介绍“这是我的卧室”，应填哪个词？This is my ______.",
+      "type": "choice",
+      "id": 40007,
+      "score": 10
+    },
+    {
+      "answer": "书桌",
+      "difficulty": 1,
+      "explanation": "desk表示书桌；bed是床，door是门，book是书。",
+      "knowledge_point": "I read in my bedroom.",
+      "options": [
+        "门",
+        "书",
+        "书桌",
+        "床"
+      ],
+      "question": "在介绍房间的句子“You have a big desk.”中，desk指什么？",
+      "type": "choice",
+      "id": 40008,
+      "score": 10
+    },
+    {
+      "answer": "in",
+      "difficulty": 2,
+      "explanation": "表示在卧室里用in；on、under、behind分别表示在上面、在下面和在后面，不能表达题干指定的意思。",
+      "knowledge_point": "I read in my bedroom.",
+      "options": [
+        "on",
+        "under",
+        "in",
+        "behind"
+      ],
+      "question": "要表达“我在卧室里面读书”，选择合适的位置词：I read ______ my bedroom.",
+      "type": "choice",
+      "id": 40009,
+      "score": 10
+    },
+    {
+      "answer": "书桌上",
+      "difficulty": 2,
+      "explanation": "on the desk明确说明书在书桌上；其他选项所表示的位置与on不同。",
+      "knowledge_point": "I read in my bedroom.",
+      "options": [
+        "书桌下",
+        "书桌上",
+        "门后",
+        "床下"
+      ],
+      "question": "朋友说“So many books on the desk!”。根据这句话，这些书在哪里？",
+      "type": "choice",
+      "id": 40010,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "read是读书，in the living room是在客厅里，所以所给理解正确。",
+      "knowledge_point": "I read in my bedroom.",
+      "options": [],
+      "question": "判断正误：如果小朋友说“I read in the living room.”，他是在说自己在客厅里读书。",
+      "type": "true_false",
+      "id": 40011,
+      "score": 10
+    },
+    {
+      "answer": "一起看电视",
+      "difficulty": 2,
+      "explanation": "Let’s表示一起做某事的提议，watch TV表示看电视；其他三项均不是这句话所提议的活动。",
+      "knowledge_point": "I read in my bedroom.",
+      "options": [
+        "一起读书",
+        "一起吃晚餐",
+        "一起找书",
+        "一起看电视"
+      ],
+      "question": "朋友对你说“Let’s watch TV!”。他提议和你一起做什么？",
+      "type": "choice",
+      "id": 40012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把bedroom与living room混淆：bedroom是卧室，living room是客厅。",
+      "表达在房间里读书时漏掉in；可说I read in my bedroom.。",
+      "把on the desk理解为在书桌下；on the desk表示在书桌上。",
+      "把Let’s watch TV!当作说明自己正在读书；这句话是在提议一起看电视。"
+    ],
+    "core_concept": "本课学习介绍卧室、书桌和书本，并说明读书等活动的地点。This is my bedroom.表示这是我的卧室；You have a big desk.表示你有一张大书桌；So many books on the desk!是在感叹书桌上的书真多。I read in my bedroom.和I read in the living room.分别说明在自己的卧室和在客厅读书。Let’s watch TV!表示一起看电视的提议。歌谣辅助巩固房间与活动表达，不作为主阅读原文。",
+    "key_formula": "",
+    "point": "I read in my bedroom.",
+    "tips": "先找动作词，再找地点：read表示读书，watch TV表示看电视；in后面的房间词说明地点。认读desk和books时，可结合“大书桌”“很多书”理解句子，不必扩展复杂语法。"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "id": "english-g3up-54-luke-u5-kp1",
+  "title": "This is my desk.",
+  "bookId": "english-g3up-54-luke",
+  "unitNumber": 5,
+  "unitTitle": "Unit 5 Classroom",
+  "kpIndex": 0,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "That’s my chair.",
+      "difficulty": 1,
+      "explanation": "远处用that，“我的”用my，椅子是chair。其他选项改变了远近或所属。",
+      "knowledge_point": "This is my desk.",
+      "options": [
+        "That’s my chair.",
+        "This is my chair.",
+        "That’s your chair.",
+        "This is our chair."
+      ],
+      "question": "你指着离自己较远的椅子，想表达“那是我的椅子”。应选哪句话？",
+      "type": "choice",
+      "id": 50001,
+      "score": 10
+    },
+    {
+      "answer": "our",
+      "difficulty": 1,
+      "explanation": "指定中文是“我们的教室”，所以用our。my是“我的”，your是“你的或你们的”，that是“那”。",
+      "knowledge_point": "This is my desk.",
+      "options": [
+        "that",
+        "your",
+        "our",
+        "my"
+      ],
+      "question": "按中文意思“这是我们的教室”补全句子：This is _____ classroom.",
+      "type": "choice",
+      "id": 50002,
+      "score": 10
+    },
+    {
+      "answer": "This is your chair.",
+      "difficulty": 2,
+      "explanation": "椅子在说话人手边，应使用this；“你的椅子”是your chair。其他选项的远近、所属或物品名称不符。",
+      "knowledge_point": "This is my desk.",
+      "options": [
+        "This is your chair.",
+        "That’s your chair.",
+        "This is my desk.",
+        "That’s my desk."
+      ],
+      "question": "你和朋友站在一起，你指着自己手边属于朋友的椅子，想说“这是你的椅子”。应选哪句话？",
+      "type": "choice",
+      "id": 50003,
+      "score": 10
+    },
+    {
+      "answer": "chair",
+      "difficulty": 1,
+      "explanation": "chair表示椅子；desk表示课桌，classroom表示教室，book表示书。",
+      "knowledge_point": "This is my desk.",
+      "options": [
+        "book",
+        "chair",
+        "classroom",
+        "desk"
+      ],
+      "question": "请选择合适的词，使句子表示“这是你的椅子”：This is your _____.",
+      "type": "choice",
+      "id": 50004,
+      "score": 10
+    },
+    {
+      "answer": "h",
+      "difficulty": 1,
+      "explanation": "H的小写是h。i、j、k分别是I、J、K的小写。",
+      "knowledge_point": "This is my desk.",
+      "options": [
+        "h",
+        "i",
+        "j",
+        "k"
+      ],
+      "question": "大写字母H对应的小写字母是哪一个？",
+      "type": "choice",
+      "id": 50005,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "our表示“我们的”，所以句子应理解为“这是我们的教室”，不是“这是你的教室”。",
+      "knowledge_point": "This is my desk.",
+      "options": [],
+      "question": "“This is our classroom.”可以翻译为“这是你的教室”。",
+      "type": "true_false",
+      "id": 50006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不考虑物品与说话人的距离，把this和that混用。",
+      "混淆my（我的）、your（你的或你们的）、our（我们的）。",
+      "混淆desk（课桌）、chair（椅子）和classroom（教室）。",
+      "认错大小写字母配对，如把I的小写认成j。"
+    ],
+    "core_concept": "本课结合教室情境学习classroom（教室）、desk（课桌）和chair（椅子）。介绍近处的物品或所在教室可用“This is…”；介绍远处的物品可用“That’s…”，That’s是That is的缩写。my、your、our分别表示“我的”“你的或你们的”“我们的”，结合交流对象选择即可，不展开系统语法学习。本课还认读Hh、Ii、Jj、Kk；单元导入中的物品问答作为情境感知，完整问答在第三课学习。",
+    "key_formula": "近处：This is…；远处：That’s…",
+    "point": "This is my desk.",
+    "tips": "先以说话人为参照判断近远，再确定物品是谁的。介绍自己的物品用my，介绍对方的物品用your，表达“我们的”用our。认字母时把H和h、I和i、J和j、K和k成对练习。"
+  }
+}

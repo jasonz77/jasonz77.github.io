@@ -1,0 +1,104 @@
+{
+  "id": "english-g6down-u1-kp10",
+  "title": "比较级构成规则",
+  "bookId": "english-g6down",
+  "unitNumber": 1,
+  "unitTitle": "Unit 1 How tall are you?",
+  "kpIndex": 9,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "bigger",
+      "difficulty": 1,
+      "explanation": "big 是重读闭音节单词，末尾是“辅音字母 + 元音字母 + 辅音字母”，构成比较级时要双写词尾字母 g，再加 -er。",
+      "knowledge_point": "比较级构成规则",
+      "options": [
+        "biggier",
+        "biger",
+        "bigger",
+        "big"
+      ],
+      "question": "Which word is the comparative form（比较级）of 'big'?",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "happier",
+      "difficulty": 1,
+      "explanation": "happy 以“辅音字母 + y”结尾，构成比较级时把 y 改成 i，再加 -er。",
+      "knowledge_point": "比较级构成规则",
+      "options": [
+        "happyer",
+        "happier",
+        "more happy",
+        "happiest"
+      ],
+      "question": "Which is the comparative form of 'happy'?",
+      "score": 5,
+      "type": "choice",
+      "id": 69
+    },
+    {
+      "answer": "nicer",
+      "difficulty": 1,
+      "explanation": "nice 以字母 e 结尾，构成比较级时只加 -r。",
+      "knowledge_point": "比较级构成规则",
+      "options": [
+        "niceer",
+        "nicer",
+        "nicier",
+        "more nice"
+      ],
+      "question": "Choose the correct comparative form of 'nice'.",
+      "score": 5,
+      "type": "choice",
+      "id": 70
+    },
+    {
+      "answer": "taller",
+      "difficulty": 1,
+      "explanation": "tall 是一般的单音节形容词，通常直接在词尾加 -er，变成 taller。",
+      "knowledge_point": "比较级构成规则",
+      "options": [],
+      "question": "Fill in the blank: Tom is ____ than Jack. (tall)",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 71
+    },
+    {
+      "answer": "more beautiful",
+      "difficulty": 2,
+      "explanation": "beautiful 是较长的形容词，通常在它前面加 more 构成比较级：more beautiful。",
+      "knowledge_point": "比较级构成规则",
+      "options": [],
+      "question": "Fill in the blank: This flower is ____ than that one. (beautiful)",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 72
+    },
+    {
+      "answer": "bigger",
+      "difficulty": 2,
+      "explanation": "big 是重读闭音节单词，比较级要双写词尾辅音字母 g，再加 -er，因此是 bigger。",
+      "knowledge_point": "比较级构成规则",
+      "options": [],
+      "question": "Complete the sentence with the comparative form of 'big': My schoolbag is ____ than yours.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 73
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "忘记以辅音字母加 y 结尾的形容词要先把 y 改成 i，再加 -er。",
+      "把以不发音字母 e 结尾的形容词再加 -er，写成两个 e。",
+      "只看单词长短，不注意重读闭音节单词需要双写词尾辅音字母。",
+      "较长的形容词通常用 more 构成比较级，不直接加 -er。"
+    ],
+    "core_concept": "比较级用于比较两个人或事物，常见结构是“主语 + be 动词 + 形容词比较级 + than + 比较对象”。形容词比较级通常在词尾加 -er，或在形容词前加 more。",
+    "key_formula": "一般情况：形容词 + er；以 e 结尾：+ r；辅音字母 + y 结尾：变 y 为 i + er；重读闭音节且末尾为“辅音字母 + 元音字母 + 辅音字母”：双写末尾辅音字母 + er；较长形容词：more + 形容词。",
+    "point": "比较级构成规则",
+    "tips": "先观察形容词的拼写和音节，再选择构成方法。例如：tall → taller，nice → nicer，happy → happier，big → bigger，beautiful → more beautiful。"
+  }
+}

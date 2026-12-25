@@ -1,0 +1,93 @@
+{
+  "id": "g5up-54-qingdao-u6-kp4",
+  "title": "分数除以分数",
+  "bookId": "g5up-54-qingdao",
+  "unitNumber": 6,
+  "unitTitle": "六 布艺兴趣小组——分数除法",
+  "kpIndex": 3,
+  "kpTotal": 11,
+  "questions": [
+    {
+      "answer": "3/2",
+      "difficulty": 1,
+      "explanation": "2/3÷4/9=2/3×9/4=18/12=3/2。",
+      "knowledge_point": "分数除以分数",
+      "options": [],
+      "question": "计算2/3÷4/9，答案用最简分数表示。",
+      "type": "calculation",
+      "id": 60019,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "除数2/5的倒数是5/2，被除数7/10不变，所以可以写成7/10×5/2。",
+      "knowledge_point": "分数除以分数",
+      "options": [],
+      "question": "判断：计算7/10÷2/5时，可以写成7/10×5/2。",
+      "type": "true_false",
+      "id": 60020,
+      "score": 10
+    },
+    {
+      "answer": "3/4",
+      "difficulty": 2,
+      "explanation": "5/6÷10/9=5/6×9/10=45/60=3/4。",
+      "knowledge_point": "分数除以分数",
+      "options": [],
+      "question": "计算5/6÷10/9，答案用最简分数表示。",
+      "type": "calculation",
+      "id": 60021,
+      "score": 10
+    },
+    {
+      "answer": "1/10",
+      "difficulty": 2,
+      "explanation": "3/8÷15/4=3/8×4/15=12/120=1/10。其余选项2/5、5/2和10都不等于计算结果。",
+      "knowledge_point": "分数除以分数",
+      "options": [
+        "1/10",
+        "2/5",
+        "5/2",
+        "10"
+      ],
+      "question": "计算3/8÷15/4，选择正确结果。",
+      "type": "choice",
+      "id": 60022,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 2,
+      "explanation": "求3/5米中包含多少个3/20米，用除法：3/5÷3/20=3/5×20/3=4（条）。",
+      "knowledge_point": "分数除以分数",
+      "options": [],
+      "question": "有3/5米彩带，每条装饰带需要3/20米彩带。不计损耗，正好能做多少条装饰带？答案用整数表示，单位为条。",
+      "type": "calculation",
+      "id": 60023,
+      "score": 10
+    },
+    {
+      "answer": "5/6",
+      "difficulty": 3,
+      "explanation": "7/9÷14/15=7/9×15/14。7与14约分，15与9约分，得5/6。",
+      "knowledge_point": "分数除以分数",
+      "options": [],
+      "question": "计算7/9÷14/15，答案用最简分数表示。",
+      "type": "calculation",
+      "id": 60024,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把被除数也取倒数；转化时被除数保持不变。",
+      "把除以一个分数写成乘这个分数，忘记乘除数的倒数。",
+      "转化为乘法后约分错误，或没有把结果化成最简分数。"
+    ],
+    "core_concept": "分数除以分数，可以转化为乘法：被除数不变，除号变乘号，除数变成它的倒数。根据商不变的性质，被除数和除数同时乘除数的倒数，除数就变成1，商不变。在求分数总量中包含多少个分数每份量时，也可以先求1个单位的总量能分成多少份，再求实际总量能分成多少份。",
+    "key_formula": "(a/b)÷(c/d)=(a/b)×(d/c)（本课中a、b、c、d为正整数）",
+    "point": "分数除以分数",
+    "tips": "先确定除数不为0，再只把除数取倒数。转化为乘法后可先约分再相乘；用商×除数=被除数检验结果。"
+  }
+}

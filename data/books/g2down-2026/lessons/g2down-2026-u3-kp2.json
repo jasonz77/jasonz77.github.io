@@ -1,0 +1,103 @@
+{
+  "id": "g2down-2026-u3-kp2",
+  "title": "认识万以内数的计数单位和数位",
+  "bookId": "g2down-2026",
+  "unitNumber": 3,
+  "unitTitle": "万以内数的认识",
+  "kpIndex": 1,
+  "kpTotal": 8,
+  "questions": [
+    {
+      "answer": "一万",
+      "difficulty": 1,
+      "explanation": "10个千是1个万，所以10个一千是一万。",
+      "knowledge_point": "认识万以内数的计数单位和数位",
+      "options": [
+        "九千",
+        "一万",
+        "一千",
+        "一百"
+      ],
+      "question": "10个一千是多少？",
+      "type": "choice",
+      "id": 30007,
+      "score": 10
+    },
+    {
+      "answer": "百",
+      "difficulty": 1,
+      "explanation": "百位是数位名称，它对应的计数单位是百。",
+      "knowledge_point": "认识万以内数的计数单位和数位",
+      "options": [
+        "千",
+        "百",
+        "十",
+        "百位"
+      ],
+      "question": "百位对应的计数单位是什么？",
+      "type": "choice",
+      "id": 30008,
+      "score": 10
+    },
+    {
+      "answer": "10000",
+      "difficulty": 2,
+      "explanation": "10张100元是1000元，100张100元是10个1000元，也就是10000元。",
+      "knowledge_point": "认识万以内数的计数单位和数位",
+      "options": [],
+      "question": "一叠纸币有100张，每张100元。这叠纸币一共多少元？",
+      "type": "calculation",
+      "id": 30009,
+      "score": 10
+    },
+    {
+      "answer": "个位、十位、百位、千位、万位",
+      "difficulty": 2,
+      "explanation": "从右向左，数位依次是个位、十位、百位、千位、万位。",
+      "knowledge_point": "认识万以内数的计数单位和数位",
+      "options": [
+        "万位、千位、百位、十位、个位",
+        "个位、十位、百位、千位、万位",
+        "个位、百位、十位、千位、万位",
+        "个位、十位、千位、百位、万位"
+      ],
+      "question": "小丽制作数位表。从右向左，五个格子应依次填什么？",
+      "type": "choice",
+      "id": 30010,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "百和千是相邻的计数单位，10个百是1个千。",
+      "knowledge_point": "认识万以内数的计数单位和数位",
+      "options": [],
+      "question": "“10个百是1个千。”这句话对吗？",
+      "type": "true_false",
+      "id": 30011,
+      "score": 10
+    },
+    {
+      "answer": "5000",
+      "difficulty": 2,
+      "explanation": "一共有50袋。每10袋有1000颗，50袋就是5个1000颗，共5000颗。",
+      "knowledge_point": "认识万以内数的计数单位和数位",
+      "options": [],
+      "question": "每袋有100颗纽扣。商店原有40袋，又运来10袋。现在一共有多少颗纽扣？",
+      "type": "calculation",
+      "id": 30012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把计数单位和数位名称混为一谈。",
+      "把从右起和从左起的顺序弄反。",
+      "把10个百和100个百混淆。"
+    ],
+    "core_concept": "从右起，数位依次是个位、十位、百位、千位、万位，对应的计数单位是个、十、百、千、万。每相邻两个计数单位之间都是满十进一。",
+    "key_formula": "10个千是1个万；100个百是1个万。",
+    "point": "认识万以内数的计数单位和数位",
+    "tips": "数位名称带“位”，如百位；计数单位不带“位”，如百。用一千或一百作一组，可以帮助理解一万。"
+  }
+}

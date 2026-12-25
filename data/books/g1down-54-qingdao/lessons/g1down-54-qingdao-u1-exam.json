@@ -1,0 +1,98 @@
+{
+  "id": "g1down-54-qingdao-u1-exam",
+  "title": "第 1 单元挑战",
+  "bookId": "g1down-54-qingdao",
+  "unitNumber": 1,
+  "unitTitle": "一 下雨了——认识钟表",
+  "kpIndex": 4,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "时针",
+      "difficulty": 1,
+      "explanation": "只标时针和分针的钟面上，较短的是时针，较长的是分针。",
+      "knowledge_point": "认识钟面与整时",
+      "options": [
+        "时针",
+        "分针",
+        "钟面的外圈",
+        "钟面上的数字"
+      ],
+      "question": "一个钟面只标有时针和分针。较短的指针叫什么？",
+      "type": "choice",
+      "id": 19001,
+      "score": 10
+    },
+    {
+      "answer": "7",
+      "difficulty": 1,
+      "explanation": "分针指向12，表示整时；时针指向7，所以是7时。",
+      "knowledge_point": "认识钟面与整时",
+      "options": [],
+      "question": "钟面上，分针指向12，时针指向7。这个时刻是几时？以时为单位，只填整数。",
+      "type": "calculation",
+      "id": 19002,
+      "score": 10
+    },
+    {
+      "answer": "分针指向12，时针指向1",
+      "difficulty": 2,
+      "explanation": "1:00表示1时。整时时分针指向12，1时的时针指向1，其余三项的时针分别指向12、2、11。",
+      "knowledge_point": "认识钟面与整时",
+      "options": [
+        "分针指向12，时针指向1",
+        "分针指向12，时针指向12",
+        "分针指向12，时针指向2",
+        "分针指向12，时针指向11"
+      ],
+      "question": "小雨要把钟拨到1:00，哪种拨法正确？",
+      "type": "choice",
+      "id": 19003,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "分针沿顺时针方向刚过12，时针刚过9，表示刚过9时，不是快到9时。",
+      "knowledge_point": "快到几时与刚过几时",
+      "options": [],
+      "question": "钟面上，分针沿顺时针方向刚过12，时针刚过9。小雨说：“现在快到9时了。”小雨说得对吗？",
+      "type": "true_false",
+      "id": 19004,
+      "score": 10
+    },
+    {
+      "answer": "不能，还需要知道是白天还是夜晚",
+      "difficulty": 2,
+      "explanation": "普通指针钟面上的同一个整时可以出现在白天，也可以出现在夜晚。只有钟面信息，不能断定是晚上。",
+      "knowledge_point": "看钟表与生活应用",
+      "options": [
+        "能，6时一定是早上",
+        "能，6时一定是晚上",
+        "能，分针指向12就表示晚上",
+        "不能，还需要知道是白天还是夜晚"
+      ],
+      "question": "一个普通指针钟面上，分针指向12，时针指向6。只凭这些信息，能断定现在是晚上吗？",
+      "type": "choice",
+      "id": 19005,
+      "score": 10
+    },
+    {
+      "answer": "小鹿",
+      "difficulty": 2,
+      "explanation": "同一天下午，快到4时在4时之前，刚过4时在4时之后。到达顺序是小兔、小鹿、小熊，所以第二个到达的是小鹿。",
+      "knowledge_point": "认识钟表单元复习",
+      "options": [
+        "小兔",
+        "小鹿",
+        "小熊",
+        "三只同时到达"
+      ],
+      "question": "三只小动物参加同一场赛跑，以到达终点的先后排名。同一天下午，小兔快到4时到达，小鹿4时到达，小熊刚过4时到达。谁获得第二名？",
+      "type": "choice",
+      "id": 19006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

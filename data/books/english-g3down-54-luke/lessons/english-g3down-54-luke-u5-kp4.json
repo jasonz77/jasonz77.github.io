@@ -1,0 +1,114 @@
+{
+  "id": "english-g3down-54-luke-u5-kp4",
+  "title": "Again, please!",
+  "bookId": "english-g3down-54-luke",
+  "unitNumber": 5,
+  "unitTitle": "Unit 5 School",
+  "kpIndex": 3,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "This is my school.",
+      "difficulty": 1,
+      "explanation": "my school表示我的学校；其他选项分别介绍图书馆、音乐室和操场。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "This is my school.",
+        "This is the library.",
+        "This is the music room.",
+        "This is our playground."
+      ],
+      "question": "要介绍“这是我的学校”，应选择哪一句？",
+      "type": "choice",
+      "id": 50019,
+      "score": 10
+    },
+    {
+      "answer": "our",
+      "difficulty": 1,
+      "explanation": "our表示我们的；my表示我的，your表示你的或你们的，the不表示所属关系。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "our",
+        "my",
+        "your",
+        "the"
+      ],
+      "question": "选择合适的词，准确表达“这是我们的操场”：This is ___ playground.",
+      "type": "choice",
+      "id": 50020,
+      "score": 10
+    },
+    {
+      "answer": "操场",
+      "difficulty": 2,
+      "explanation": "前一句介绍的是操场，因此后一句的here指这里的操场，不是其他功能室。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "音乐室",
+        "图书馆",
+        "美术室",
+        "操场"
+      ],
+      "question": "一名学生站在操场上说：“This is our playground. We play here.” 这里的here指哪里？",
+      "type": "choice",
+      "id": 50021,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "要求的位置是二楼，但图片贴在了一楼，两者不一致。",
+      "knowledge_point": "Again, please!",
+      "options": [],
+      "question": "贴图活动的要求是“The library is on the second floor.”。小朋友把图书馆图片贴在一楼。判断正误：这次贴图符合要求。",
+      "type": "true_false",
+      "id": 50022,
+      "score": 10
+    },
+    {
+      "answer": "How nice!",
+      "difficulty": 1,
+      "explanation": "How nice!表示真好啊；其余三项分别是询问位置、辨认场所和否定回应，不是题目要求的赞美。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "How nice!",
+        "Where’s the library?",
+        "Is this the lab?",
+        "Oh, no!"
+      ],
+      "question": "听完同伴的学校介绍，你想用英语说“真好啊！”，应选哪一句？",
+      "type": "choice",
+      "id": 50023,
+      "score": 10
+    },
+    {
+      "answer": "This is the music room. It’s on the second floor.",
+      "difficulty": 2,
+      "explanation": "题目要求同时介绍音乐室和二楼位置。其余选项分别改变了楼层或场所，不能完整表达指定意思。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "This is the music room. It’s on the first floor.",
+        "This is the library. It’s on the second floor.",
+        "This is the music room. It’s on the second floor.",
+        "This is the art room. It’s on the third floor."
+      ],
+      "question": "某校音乐室在二楼。要介绍“这是音乐室。它在二楼”，应选择哪一组句子？",
+      "type": "choice",
+      "id": 50024,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "介绍眼前的单个场所用This is ...，不能说These is ...。",
+      "楼层表达中的on和the不要遗漏，例如It’s on the second floor.",
+      "here表示这里，具体指哪里要结合说话者的位置或前一句介绍判断。",
+      "贴图活动中应根据楼层描述摆放图片，不能只凭场所名称判断楼层。"
+    ],
+    "core_concept": "综合运用校园场所、楼层和活动表达。能用This is my school.介绍学校，用This is the music room.介绍功能室，用It’s on the first floor.说明楼层，用This is our playground. We play here.介绍操场及活动。能用It’s beautiful!或How nice!赞美学校；在贴图交流中询问位置、确认并纠正楼层。",
+    "key_formula": "",
+    "point": "Again, please!",
+    "tips": "可以按“介绍学校—介绍场所—说明楼层或活动”的顺序交流。听位置描述时，先辨认场所，再核对first、second、third对应的楼层；发现位置不对时，可以先说Oh, no!再说明正确位置。"
+  }
+}

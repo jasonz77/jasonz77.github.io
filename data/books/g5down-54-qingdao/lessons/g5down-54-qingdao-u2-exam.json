@@ -1,0 +1,98 @@
+{
+  "id": "g5down-54-qingdao-u2-exam",
+  "title": "第 2 单元挑战",
+  "bookId": "g5down-54-qingdao",
+  "unitNumber": 2,
+  "unitTitle": "二 体检中的百分数——百分数（一）",
+  "kpIndex": 6,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "百分之四点零五",
+      "difficulty": 1,
+      "explanation": "先读“百分之”，再读百分号前的数。4.05读作四点零五。",
+      "knowledge_point": "百分数的意义与读写",
+      "options": [
+        "四点零五分之一百",
+        "百分之零点四零五",
+        "百分之四点零五",
+        "百分之四十五"
+      ],
+      "question": "4.05%的正确读法是哪一项？",
+      "type": "choice",
+      "id": 29001,
+      "score": 10
+    },
+    {
+      "answer": "56%",
+      "difficulty": 1,
+      "explanation": "14÷25=0.56=56%。四个选项中只有56%与14/25相等。",
+      "knowledge_point": "小数、分数化成百分数",
+      "options": [
+        "56%",
+        "14%",
+        "25%",
+        "560%"
+      ],
+      "question": "把14/25化成百分数，结果是哪一项？",
+      "type": "choice",
+      "id": 29002,
+      "score": 10
+    },
+    {
+      "answer": "0.0045",
+      "difficulty": 2,
+      "explanation": "0.45%=0.45÷100=0.0045。",
+      "knowledge_point": "百分数化成小数、分数",
+      "options": [],
+      "question": "把0.45%化成小数，写出精确结果。",
+      "type": "calculation",
+      "id": 29003,
+      "score": 10
+    },
+    {
+      "answer": "140%",
+      "difficulty": 2,
+      "explanation": "以蓝绳长度为比较标准，2.8÷2=1.4=140%。",
+      "knowledge_point": "求一个数是另一个数的百分之几",
+      "options": [
+        "14%",
+        "140%",
+        "40%",
+        "71.4%"
+      ],
+      "question": "红绳长2.8米，蓝绳长2米。红绳长度是蓝绳长度的百分之几？",
+      "type": "choice",
+      "id": 29004,
+      "score": 10
+    },
+    {
+      "answer": "94%",
+      "difficulty": 2,
+      "explanation": "合格的有150−9=141件，141÷150=0.94=94%。",
+      "knowledge_point": "常见百分率的意义与应用",
+      "options": [
+        "91%",
+        "94%",
+        "6%",
+        "96%"
+      ],
+      "question": "抽检150件产品，其中9件不合格，其余全部合格。这批抽检产品的合格率是多少？",
+      "type": "choice",
+      "id": 29005,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 3,
+      "explanation": "甲班成活54÷60=90%，乙班成活76÷80=95%。甲班的成活率反而低于乙班。",
+      "knowledge_point": "我学会了吗：百分数整理与应用",
+      "options": [],
+      "question": "甲班植树60棵，成活54棵；乙班植树80棵，成活76棵。有人说：“甲班未成活的树较少，所以甲班成活率较高。”这个说法对吗？",
+      "type": "true_false",
+      "id": 29006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

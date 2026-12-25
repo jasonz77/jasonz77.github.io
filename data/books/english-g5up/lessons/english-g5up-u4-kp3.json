@@ -1,0 +1,98 @@
+{
+  "id": "english-g5up-u4-kp3",
+  "title": "乐器与球类运动的冠词规则",
+  "bookId": "english-g5up",
+  "unitNumber": 4,
+  "unitTitle": "What can you do?",
+  "kpIndex": 2,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "表示进行足球运动时，football 前不加 the，应说 play football。",
+      "knowledge_point": "乐器与球类运动的冠词规则",
+      "options": [],
+      "question": "玩足球应该说 'play the football'。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "the",
+      "difficulty": 1,
+      "explanation": "演奏乐器时，乐器名称前通常加 the，所以说 play the pipa。",
+      "knowledge_point": "乐器与球类运动的冠词规则",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "/"
+      ],
+      "question": "Chen Jie can play _____ pipa.",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "/; the",
+      "difficulty": 2,
+      "explanation": "basketball 表示球类运动，前面不加冠词；erhu 是乐器，前面通常加 the。",
+      "knowledge_point": "乐器与球类运动的冠词规则",
+      "options": [
+        "the; /",
+        "/; the",
+        "the; the",
+        "/; /"
+      ],
+      "question": "He can play _____ basketball and play _____ erhu.",
+      "score": 5,
+      "type": "choice",
+      "id": 12
+    },
+    {
+      "answer": "the",
+      "difficulty": 2,
+      "explanation": "piano 是乐器，演奏乐器时通常在名称前加 the。",
+      "knowledge_point": "乐器与球类运动的冠词规则",
+      "options": [],
+      "question": "Sarah can play _____ piano.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 18
+    },
+    {
+      "answer": "/",
+      "difficulty": 1,
+      "explanation": "tennis 表示球类运动，play 后直接接运动名称，不加冠词。",
+      "knowledge_point": "乐器与球类运动的冠词规则",
+      "options": [],
+      "question": "We play _____ tennis after school.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 24
+    },
+    {
+      "answer": "the",
+      "difficulty": 2,
+      "explanation": "guitar 是乐器，表示演奏吉他时通常说 play the guitar。",
+      "knowledge_point": "乐器与球类运动的冠词规则",
+      "options": [],
+      "question": "My brother can play _____ guitar.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 25
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "在球类运动前误加 the，例如说 play the football；应说 play football。",
+      "在乐器前漏掉 the，例如说 play piano；应说 play the piano。",
+      "把表示运动的名词和表示乐器的名词混淆，误用冠词。"
+    ],
+    "core_concept": "表示进行球类运动时，play 后通常直接接球类名称，不加冠词；表示演奏乐器时，play 后的乐器名称前通常要加 the。",
+    "key_formula": "play + 球类运动名称；play + the + 乐器名称",
+    "point": "乐器与球类运动的冠词规则",
+    "tips": "看到 play 后的词先判断它表示运动还是乐器：球类运动前通常不加冠词，乐器前通常加 the。"
+  }
+}

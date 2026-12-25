@@ -1,0 +1,114 @@
+{
+  "id": "g5up-2026-u5-kp4",
+  "title": "用字母表示运算定律与计算公式",
+  "bookId": "g5up-2026",
+  "unitNumber": 5,
+  "unitTitle": "用字母表示数和数量关系",
+  "kpIndex": 3,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "a+b=b+a",
+      "difficulty": 1,
+      "explanation": "交换两个加数的位置，和不变，用字母表示就是a+b=b+a。",
+      "knowledge_point": "用字母表示运算定律与计算公式",
+      "options": [
+        "a+b=b+a",
+        "a×b=a+b",
+        "a+b=ab",
+        "a-b=b-a"
+      ],
+      "question": "下面哪个式子表示加法交换律？",
+      "type": "choice",
+      "id": 50019,
+      "score": 10
+    },
+    {
+      "answer": "8a",
+      "difficulty": 1,
+      "explanation": "把a看作相同的一份，2份加6份是8份。根据分配律，2a+6a=(2+6)a=8a。",
+      "knowledge_point": "用字母表示运算定律与计算公式",
+      "options": [
+        "8a",
+        "8a²",
+        "8+a",
+        "12a"
+      ],
+      "question": "运用分配律，2a+6a可以合写成哪个式子？",
+      "type": "choice",
+      "id": 50020,
+      "score": 10
+    },
+    {
+      "answer": "vt",
+      "difficulty": 1,
+      "explanation": "路程等于速度乘时间，所以行驶的路程为vt千米。",
+      "knowledge_point": "用字母表示运算定律与计算公式",
+      "options": [
+        "vt",
+        "v-t",
+        "v÷t",
+        "v+t"
+      ],
+      "question": "汽车以v千米/时的速度行驶t小时，t大于0。行驶的路程是多少千米？",
+      "type": "choice",
+      "id": 50021,
+      "score": 10
+    },
+    {
+      "answer": "4x+12",
+      "difficulty": 2,
+      "explanation": "每袋有x+3张，4袋共有4(x+3)张。运用分配律，4(x+3)=4x+4×3=4x+12。",
+      "knowledge_point": "用字母表示运算定律与计算公式",
+      "options": [
+        "4x+3",
+        "x+12",
+        "12x",
+        "4x+12"
+      ],
+      "question": "每袋有x张红卡片和3张蓝卡片。买4袋，共有4(x+3)张卡片。不带括号的正确表示是哪一个？",
+      "type": "choice",
+      "id": 50022,
+      "score": 10
+    },
+    {
+      "answer": "20",
+      "difficulty": 1,
+      "explanation": "长方形周长为2×(6+4)=2×10=20厘米。",
+      "knowledge_point": "用字母表示运算定律与计算公式",
+      "options": [
+        "24",
+        "48",
+        "20",
+        "10"
+      ],
+      "question": "长方形长6厘米、宽4厘米，它的周长是多少厘米？",
+      "type": "choice",
+      "id": 50023,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 2,
+      "explanation": "根据长方形面积等于长乘宽，宽为36÷9=4厘米。",
+      "knowledge_point": "用字母表示运算定律与计算公式",
+      "options": [],
+      "question": "长方形面积为36平方厘米，长为9厘米。它的宽是多少厘米？",
+      "type": "calculation",
+      "id": 50024,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "混淆交换律和结合律。",
+      "分配律展开时漏乘一项。",
+      "把2a+6a写成8a²。",
+      "混淆周长和面积公式。"
+    ],
+    "core_concept": "用字母简洁表示运算律及周长、面积、行程公式。字母也能像数一样参与运算，可以用运算律对含字母的式子作简单的等价改写。",
+    "key_formula": "a+b=b+a；(a+b)+c=a+(b+c)；ab=ba；(ab)c=a(bc)；a(b+c)=ab+ac；2a+6a=8a；正方形C=4a、S=a²；长方形C=2(a+b)、S=ab；s=vt、v=s÷t、t=s÷v，除数不为0。",
+    "point": "用字母表示运算定律与计算公式",
+    "tips": "应用公式前，明确字母含义并统一单位。展开括号时，括号外的数要分别乘括号内的每一项；也可以反过来用分配律合写。"
+  }
+}

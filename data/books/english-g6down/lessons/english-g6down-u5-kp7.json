@@ -1,0 +1,93 @@
+{
+  "id": "english-g6down-u5-kp7",
+  "title": "时态辨析",
+  "bookId": "english-g6down",
+  "unitNumber": 5,
+  "unitTitle": "Recycle & Review",
+  "kpIndex": 6,
+  "kpTotal": 15,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "last weekend 意为“上周末”，表示过去的时间，通常与一般过去时连用。",
+      "knowledge_point": "时态辨析",
+      "options": [],
+      "question": "'last weekend' 通常与过去式连用，不与将来时连用。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "went; am",
+      "difficulty": 2,
+      "explanation": "Yesterday 表示过去，go 的过去式是 went；Today 表示现在，I 与 am 搭配。",
+      "knowledge_point": "时态辨析",
+      "options": [
+        "go; am",
+        "went; was",
+        "went; am",
+        "go; was"
+      ],
+      "question": "Yesterday I ____ to the park. Today I ____ at home.",
+      "score": 5,
+      "type": "choice",
+      "id": 11
+    },
+    {
+      "answer": "is reading",
+      "difficulty": 2,
+      "explanation": "Look 表示“看”，常提示正在发生的动作。主语 Amy 是第三人称单数，用 is；read 的现在分词是 reading。",
+      "knowledge_point": "时态辨析",
+      "options": [],
+      "question": "Look! Amy ____ (read) a book now.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 50
+    },
+    {
+      "answer": "will visit",
+      "difficulty": 2,
+      "explanation": "Tomorrow 表示将来，句子使用一般将来时 will + 动词原形，因此填 will visit。",
+      "knowledge_point": "时态辨析",
+      "options": [],
+      "question": "We ____ (visit) Grandma tomorrow.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 51
+    },
+    {
+      "answer": "plays",
+      "difficulty": 2,
+      "explanation": "Every Sunday 表示经常发生的习惯，使用一般现在时。主语 He 是第三人称单数，play 要加 -s，变为 plays。",
+      "knowledge_point": "时态辨析",
+      "options": [],
+      "question": "He ____ (play) football every Sunday.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 52
+    },
+    {
+      "answer": "ate",
+      "difficulty": 2,
+      "explanation": "Last night 表示过去，使用一般过去时。eat 的过去式是不规则变化 ate。",
+      "knowledge_point": "时态辨析",
+      "options": [],
+      "question": "They ____ dinner at six last night. (eat)",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 53
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "看到时间词后只判断时态，却忘记根据主语选择正确的动词形式。",
+      "把一般过去时和一般现在时混用，例如过去发生的动作仍使用动词原形。",
+      "将 be 动词和实义动词的变化规则混淆。"
+    ],
+    "core_concept": "时态表示动作发生的时间。小学阶段常见的一般现在时、现在进行时、一般过去时和一般将来时，可以结合时间标志词和句子意思来辨别；选好时态后，还要注意主语与动词形式的搭配。",
+    "key_formula": "一般现在时：主语 + 动词原形（第三人称单数时，动词通常加 -s/-es）；现在进行时：主语 + am/is/are + 动词-ing；一般过去时：主语 + 动词过去式；一般将来时：主语 + will + 动词原形。",
+    "point": "时态辨析",
+    "tips": "做题时可以依次问自己：动作发生在什么时候？有没有时间标志词？主语是什么？需要用哪种时态和动词形式？例如，Yesterday I went... 中 Yesterday 表示过去，因此用过去式 went；Today I am... 中 Today 表示现在，主语 I 与 am 搭配。"
+  }
+}

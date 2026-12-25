@@ -1,0 +1,95 @@
+{
+  "id": "g2down-54-qingdao-u10-kp5",
+  "title": "两三位数乘一位数",
+  "bookId": "g2down-54-qingdao",
+  "unitNumber": 10,
+  "unitTitle": "十 奥运在我心中——总复习",
+  "kpIndex": 4,
+  "kpTotal": 16,
+  "questions": [
+    {
+      "answer": "420",
+      "difficulty": 1,
+      "explanation": "7个十乘6得42个十，也就是420。",
+      "knowledge_point": "两三位数乘一位数",
+      "options": [],
+      "question": "口算70×6。答案用整数表示。",
+      "type": "calculation",
+      "id": 100025,
+      "score": 10
+    },
+    {
+      "answer": "2800",
+      "difficulty": 1,
+      "explanation": "7个百乘4得28个百，也就是2800。",
+      "knowledge_point": "两三位数乘一位数",
+      "options": [],
+      "question": "口算700×4。答案用整数表示。",
+      "type": "calculation",
+      "id": 100026,
+      "score": 10
+    },
+    {
+      "answer": "616",
+      "difficulty": 2,
+      "explanation": "个位8×7＝56，写6进5；十位8×7＋5＝61，得到616。",
+      "knowledge_point": "两三位数乘一位数",
+      "options": [],
+      "question": "用竖式计算88×7。答案用整数表示。",
+      "type": "calculation",
+      "id": 100027,
+      "score": 10
+    },
+    {
+      "answer": "1818",
+      "difficulty": 3,
+      "explanation": "个位6×3＝18，写8进1；十位0×3＋1＝1；百位6×3＝18，得到1818。",
+      "knowledge_point": "两三位数乘一位数",
+      "options": [],
+      "question": "用竖式计算606×3。答案用整数表示。",
+      "type": "calculation",
+      "id": 100028,
+      "score": 10
+    },
+    {
+      "answer": "1680",
+      "difficulty": 2,
+      "explanation": "280是28个十，28×6＝168，所以280×6是168个十，即1680。",
+      "knowledge_point": "两三位数乘一位数",
+      "options": [],
+      "question": "计算280×6。答案用整数表示。",
+      "type": "calculation",
+      "id": 100029,
+      "score": 10
+    },
+    {
+      "answer": "34×5",
+      "difficulty": 1,
+      "explanation": "每箱34瓶，共5箱，求5个34的和应列34×5，结果是170瓶。34＋5、34－5、34×4都不能表示这5箱水的总瓶数。",
+      "knowledge_point": "两三位数乘一位数",
+      "options": [
+        "34－5",
+        "34×5",
+        "34＋5",
+        "34×4"
+      ],
+      "question": "运动会准备了5箱饮用水，每箱34瓶。求一共有多少瓶，下面哪个算式正确？",
+      "type": "choice",
+      "id": 100030,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "笔算没有从个位起乘。",
+      "漏加前一位乘得的进位数。",
+      "把进位数先加进因数，再一起乘。",
+      "因数中间有0时，漏算这一位或忽略进位。",
+      "因数末尾有0时丢掉相应数位，或漏写乘积中应有的0。"
+    ],
+    "core_concept": "乘法可以表示几个相同加数的和。整十、整百数乘一位数，可以先按几个十或几个百来计算，再写出结果。笔算两、三位数乘一位数时，把一位数与另一个因数的个位对齐，从个位起逐位相乘，并加上前一位的进位数，哪一位的计算结果满几十就向前一位进几。因数中间有0，也要按数位计算并处理进位；因数末尾有0，要保留相应数位。",
+    "key_formula": "每份数×份数＝总数",
+    "point": "两三位数乘一位数",
+    "tips": "边乘边检查进位，特别留意连续进位和中间有0的情况。整十、整百数的乘法要结合“几个十”“几个百”理解。可以用相同加数求和或估算检查结果是否合理。"
+  }
+}

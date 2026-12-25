@@ -1,0 +1,98 @@
+{
+  "id": "science-g4down-u1-kp8",
+  "title": "种子的萌发",
+  "bookId": "science-g4down",
+  "unitNumber": 1,
+  "unitTitle": "植物的生长变化",
+  "kpIndex": 7,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "种子吸收水分后，胚根通常最先突破种皮，并向下生长。",
+      "knowledge_point": "种子的萌发",
+      "options": [],
+      "question": "种子萌发时，最先突破种皮长出来的是胚根。",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "方便观察",
+      "difficulty": 2,
+      "explanation": "把种子放在透明杯壁附近，能较清楚地观察根和芽的生长变化。",
+      "knowledge_point": "种子的萌发",
+      "options": [
+        "让种子更美观",
+        "方便观察",
+        "给种子保暖",
+        "防止种子吸水"
+      ],
+      "question": "观察种子萌发时，把种子放在垫有纸巾的透明杯壁附近，主要是为了（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 11
+    },
+    {
+      "answer": "适宜的温度、充足的水分和充足的空气",
+      "difficulty": 2,
+      "explanation": "种子萌发需要适宜的温度、充足的水分和空气；缺少其中任何一项，都可能影响萌发。",
+      "knowledge_point": "种子的萌发",
+      "options": [],
+      "question": "种子萌发通常需要哪些基本条件？",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 64
+    },
+    {
+      "answer": "胚根",
+      "difficulty": 1,
+      "explanation": "种子萌发时，胚根通常先突破种皮，向下生长形成根。",
+      "knowledge_point": "种子的萌发",
+      "options": [],
+      "question": "种子萌发时，最先突破种皮的通常是（）。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 65
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "种子萌发需要充足的空气。种子完全浸在水里时，可能接触不到充足的空气，因此不能保证它顺利萌发。",
+      "knowledge_point": "种子的萌发",
+      "options": [],
+      "question": "判断：把种子完全浸在水里，能保证它获得充足空气并顺利萌发吗？",
+      "score": 3,
+      "type": "true_false",
+      "id": 66
+    },
+    {
+      "answer": "根",
+      "difficulty": 2,
+      "explanation": "胚根通常先长出，并向下生长形成根；胚芽随后发育，逐渐形成茎和叶。",
+      "knowledge_point": "种子的萌发",
+      "options": [
+        "根",
+        "花",
+        "果实",
+        "种皮"
+      ],
+      "question": "种子萌发时，胚根向下生长，逐渐形成（）。",
+      "score": 3,
+      "type": "choice",
+      "id": 67
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把种子萌发和种子生长混为一谈：萌发是种子开始生长的阶段。",
+      "认为种子只要有水就能萌发；种子还需要适宜的温度和充足的空气。",
+      "认为种子萌发需要阳光和土壤；许多种子在适宜条件下，即使没有阳光和土壤也能先萌发。"
+    ],
+    "core_concept": "种子萌发是种子开始生长的过程。种子吸收水分后，胚逐渐生长，通常胚根先突破种皮，向下生长形成根；胚芽随后生长，逐渐形成茎和叶。种子萌发需要适宜的温度、充足的水分和空气。",
+    "key_formula": "种子萌发的基本条件：适宜的温度 + 充足的水分 + 充足的空气。",
+    "point": "种子的萌发",
+    "tips": "观察时按时间记录种子外形、胚根和胚芽的变化。比较不同条件时，一次只改变一个条件，其他条件尽量保持相同。"
+  }
+}

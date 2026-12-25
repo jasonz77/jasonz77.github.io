@@ -1,0 +1,118 @@
+{
+  "id": "english-g6down-u1-kp16",
+  "title": "句型补全",
+  "bookId": "english-g6down",
+  "unitNumber": 1,
+  "unitTitle": "Unit 1 How tall are you?",
+  "kpIndex": 15,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "size",
+      "difficulty": 2,
+      "explanation": "What size 是常用表达，用来询问鞋子的尺码。句意是“你的鞋子多大码？”。",
+      "knowledge_point": "句型补全",
+      "options": [
+        "long",
+        "heavy",
+        "size",
+        "tall"
+      ],
+      "question": "What ____ are your shoes?",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "time",
+      "difficulty": 1,
+      "explanation": "What time 用来询问具体时间，句意是“你通常几点起床？”。",
+      "knowledge_point": "句型补全",
+      "options": [
+        "time",
+        "many",
+        "much",
+        "size"
+      ],
+      "question": "What ____ do you usually get up?",
+      "score": 5,
+      "type": "choice",
+      "id": 99
+    },
+    {
+      "answer": "many",
+      "difficulty": 2,
+      "explanation": "apples 是可数名词复数，询问数量要用 How many。",
+      "knowledge_point": "句型补全",
+      "options": [
+        "much",
+        "many",
+        "old",
+        "long"
+      ],
+      "question": "How ____ apples are there in the basket?",
+      "score": 5,
+      "type": "choice",
+      "id": 100
+    },
+    {
+      "answer": "does",
+      "difficulty": 2,
+      "explanation": "主语 your brother 是第三人称单数，一般现在时的一般疑问句用 Does 开头；后面的动词用原形。",
+      "knowledge_point": "句型补全",
+      "options": [
+        "Do",
+        "Does",
+        "Is",
+        "Are"
+      ],
+      "question": "____ your brother like playing football?",
+      "score": 5,
+      "type": "choice",
+      "id": 101
+    },
+    {
+      "answer": "is",
+      "difficulty": 2,
+      "explanation": "主语 the library 是单数，询问地点时可用 Where is ...? 句意是“图书馆在哪里？”。",
+      "knowledge_point": "句型补全",
+      "options": [
+        "are",
+        "am",
+        "is",
+        "do"
+      ],
+      "question": "Where ____ the library?",
+      "score": 5,
+      "type": "choice",
+      "id": 102
+    },
+    {
+      "answer": "How much",
+      "difficulty": 2,
+      "explanation": "询问某物的价格常用 How much。句意是“这本故事书多少钱？”。",
+      "knowledge_point": "句型补全",
+      "options": [
+        "How many",
+        "How much",
+        "How old",
+        "How long"
+      ],
+      "question": "____ is this storybook?",
+      "score": 5,
+      "type": "choice",
+      "id": 103
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只看空格前后的单词，不结合整句意思判断。",
+      "忽略固定搭配，例如 What time、How many 和 What size。",
+      "疑问词选对了，却没有注意后面的名词或动词形式。"
+    ],
+    "core_concept": "句型补全要先读懂句意，再观察句子结构和关键词，判断空缺部分需要什么疑问词、助动词、动词或其他词语。选择后要把答案放回句子中通读，检查语法和意思是否通顺。",
+    "key_formula": "读句意 → 找关键词和句型 → 判断空缺词性或固定搭配 → 填入并检查",
+    "point": "句型补全",
+    "tips": "常见提示：询问时间用 What time；询问数量，后接可数名词复数时常用 How many；询问价格常用 How much；询问物品尺码可用 What size；一般疑问句回答时要注意助动词与主语一致。"
+  }
+}

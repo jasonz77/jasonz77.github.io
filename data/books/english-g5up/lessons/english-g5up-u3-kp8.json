@@ -1,0 +1,93 @@
+{
+  "id": "english-g5up-u3-kp8",
+  "title": "饮食偏好表达",
+  "bookId": "english-g5up",
+  "unitNumber": 3,
+  "unitTitle": "What would you like?",
+  "kpIndex": 7,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "favourite 意为“最喜欢的”，所以这句话表示“我最喜欢的食物是洋葱”。",
+      "knowledge_point": "饮食偏好表达",
+      "options": [],
+      "question": "My favourite food is onions. 这句话表达的是我最喜欢的食物是洋葱。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "Milk",
+      "difficulty": 1,
+      "explanation": "问题询问最喜欢的饮料，Milk（牛奶）是饮料；其他选项都是食物。",
+      "knowledge_point": "饮食偏好表达",
+      "options": [
+        "Milk",
+        "Bread",
+        "Cakes",
+        "Apples"
+      ],
+      "question": "—What's your favourite drink? —_____.",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "favourite",
+      "difficulty": 2,
+      "explanation": "询问最喜欢的食物用“What’s your favourite food?”",
+      "knowledge_point": "饮食偏好表达",
+      "options": [],
+      "question": "—What's your _____ food? —Carrots.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 17
+    },
+    {
+      "answer": "What’s your favourite food?",
+      "difficulty": 1,
+      "explanation": "询问对方最喜欢的食物，可以说“What’s your favourite food?”",
+      "knowledge_point": "饮食偏好表达",
+      "options": [],
+      "question": "根据答句补全问句：—__________? —My favourite food is noodles.",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 60
+    },
+    {
+      "answer": "My favourite drink is juice.",
+      "difficulty": 2,
+      "explanation": "回答最喜欢的饮料，可以用“My favourite drink is …”句型。",
+      "knowledge_point": "饮食偏好表达",
+      "options": [],
+      "question": "用 juice 补全句子：My favourite drink is _____.",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 61
+    },
+    {
+      "answer": "I like apples.",
+      "difficulty": 2,
+      "explanation": "“I like …”可以表达“我喜欢……”，apples 是苹果。",
+      "knowledge_point": "饮食偏好表达",
+      "options": [],
+      "question": "把“我喜欢苹果。”翻译成英语。",
+      "score": 4,
+      "type": "fill_blank_text",
+      "id": 62
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 food（食物）和 drink（饮料）混淆。",
+      "询问最喜欢的食物时，漏掉 favourite。",
+      "回答最喜欢的食物或饮料时，答非所问。"
+    ],
+    "core_concept": "用“What’s your favourite food?”询问对方最喜欢的食物，用“What’s your favourite drink?”询问对方最喜欢的饮料。可以用“My favourite food is …”或“My favourite drink is …”回答，也可以直接说食物或饮料名称。",
+    "key_formula": "What’s your favourite + food/drink? — My favourite + food/drink is + 名称. / — 名称.",
+    "point": "饮食偏好表达",
+    "tips": "food 指食物，drink 指饮料；favourite 意为“最喜欢的”。回答时要注意问题问的是食物还是饮料。"
+  }
+}

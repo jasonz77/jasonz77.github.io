@@ -1,0 +1,118 @@
+{
+  "id": "english-g3up-u6-kp10",
+  "title": "数字顺序",
+  "bookId": "english-g3up",
+  "unitNumber": 6,
+  "unitTitle": "Happy birthday!",
+  "kpIndex": 9,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "ten",
+      "difficulty": 1,
+      "explanation": "按顺序数，seven、eight、nine 后面是 ten。",
+      "knowledge_point": "数字顺序",
+      "options": [
+        "six",
+        "five",
+        "ten",
+        "four"
+      ],
+      "question": "Choose the next number: seven, eight, nine, _____.",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "two",
+      "difficulty": 1,
+      "explanation": "one 后面紧接着的是 two。",
+      "knowledge_point": "数字顺序",
+      "options": [
+        "three",
+        "two",
+        "four",
+        "five"
+      ],
+      "question": "Choose the next number: one, _____.",
+      "score": 5,
+      "type": "choice",
+      "id": 72
+    },
+    {
+      "answer": "six",
+      "difficulty": 1,
+      "explanation": "按顺序数，three、four、five 后面是 six。",
+      "knowledge_point": "数字顺序",
+      "options": [
+        "seven",
+        "six",
+        "four",
+        "eight"
+      ],
+      "question": "Choose the next number: three, four, five, _____.",
+      "score": 5,
+      "type": "choice",
+      "id": 73
+    },
+    {
+      "answer": "nine",
+      "difficulty": 2,
+      "explanation": "ten 前面的数字是 nine。",
+      "knowledge_point": "数字顺序",
+      "options": [
+        "eleven",
+        "eight",
+        "nine",
+        "seven"
+      ],
+      "question": "Which number comes before ten?",
+      "score": 5,
+      "type": "choice",
+      "id": 74
+    },
+    {
+      "answer": "fourteen",
+      "difficulty": 2,
+      "explanation": "从 twelve 开始往后数：thirteen、fourteen，所以空格里是 fourteen。",
+      "knowledge_point": "数字顺序",
+      "options": [
+        "thirteen",
+        "fourteen",
+        "fifteen",
+        "sixteen"
+      ],
+      "question": "Choose the missing number: twelve, thirteen, _____, fifteen.",
+      "score": 5,
+      "type": "choice",
+      "id": 75
+    },
+    {
+      "answer": "eighteen",
+      "difficulty": 2,
+      "explanation": "十六、十七、十八依次是 sixteen、seventeen、eighteen，因此 seventeen 后面是 eighteen。",
+      "knowledge_point": "数字顺序",
+      "options": [
+        "sixteen",
+        "eighteen",
+        "nineteen",
+        "twenty"
+      ],
+      "question": "Choose the next number: sixteen, seventeen, _____.",
+      "score": 5,
+      "type": "choice",
+      "id": 76
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把数字的英文拼写顺序记混，例如把 thirteen 和 thirty 混淆。",
+      "数数时漏掉一个数字或重复一个数字。",
+      "只认识数字的英文单词，却不能判断它前面或后面是什么。"
+    ],
+    "core_concept": "数字顺序是指按照从小到大的次序排列英文数字，或根据一个数字找出它前一个、后一个的数字。",
+    "key_formula": "前一个数字 ← 当前数字 → 后一个数字",
+    "point": "数字顺序",
+    "tips": "从 one 开始按顺序大声数数，边数边观察数字之间的关系。做题时先找到已知数字，再按顺序往前或往后数一位。"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": "g3up-beishida-2026-u5-kp2",
+  "title": "比一比",
+  "bookId": "g3up-beishida-2026",
+  "unitNumber": 5,
+  "unitTitle": "认识图形",
+  "kpIndex": 1,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "type": "choice",
+      "question": "比两个角的大小，可以用什么方法？",
+      "options": [
+        "看边谁长",
+        "称重量",
+        "看颜色",
+        "把顶点和一条边重合再比较"
+      ],
+      "answer": "把顶点和一条边重合再比较",
+      "explanation": "重合比较。",
+      "knowledge_point": "比一比",
+      "difficulty": 1,
+      "score": 10,
+      "id": 50101
+    },
+    {
+      "type": "choice",
+      "question": "张开程度大的角，角就？",
+      "options": [
+        "大",
+        "一样",
+        "无法判断",
+        "小"
+      ],
+      "answer": "大",
+      "explanation": "张开大角大。",
+      "knowledge_point": "比一比",
+      "difficulty": 1,
+      "score": 10,
+      "id": 50102
+    },
+    {
+      "type": "choice",
+      "question": "锐角比直角？",
+      "options": [
+        "无法比较",
+        "大",
+        "一样大",
+        "小"
+      ],
+      "answer": "小",
+      "explanation": "锐角小于直角。",
+      "knowledge_point": "比一比",
+      "difficulty": 1,
+      "score": 10,
+      "id": 50103
+    },
+    {
+      "type": "choice",
+      "question": "钝角比直角？",
+      "options": [
+        "大",
+        "一样大",
+        "小",
+        "无法比较"
+      ],
+      "answer": "大",
+      "explanation": "钝角大于直角。",
+      "knowledge_point": "比一比",
+      "difficulty": 1,
+      "score": 10,
+      "id": 50104
+    },
+    {
+      "type": "choice",
+      "question": "下面哪个角最大？",
+      "options": [
+        "钝角",
+        "三个一样",
+        "直角",
+        "锐角"
+      ],
+      "answer": "钝角",
+      "explanation": "钝角>直角>锐角。",
+      "knowledge_point": "比一比",
+      "difficulty": 1,
+      "score": 10,
+      "id": 50105
+    },
+    {
+      "type": "choice",
+      "question": "两个角的边一样长，张开程度不同，角的大小？",
+      "options": [
+        "无法判断",
+        "张开小的大",
+        "张开大的更大",
+        "一样大"
+      ],
+      "answer": "张开大的更大",
+      "explanation": "看张开程度。",
+      "knowledge_point": "比一比",
+      "difficulty": 1,
+      "score": 10,
+      "id": 50106
+    }
+  ],
+  "knowledge": {
+    "point": "比一比",
+    "core_concept": "本课学习比一比，结合教材情境理解方法并能解决简单问题。",
+    "key_formula": "见教材例题",
+    "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+    "common_mistakes": [
+      "没有读清题目条件就列式。",
+      "计算后忘记检查或写单位。"
+    ]
+  }
+}

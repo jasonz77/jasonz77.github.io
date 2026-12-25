@@ -1,0 +1,98 @@
+{
+  "id": "science-g1up-54-qingdao-u5-exam",
+  "title": "第 5 单元挑战",
+  "bookId": "science-g1up-54-qingdao",
+  "unitNumber": 5,
+  "unitTitle": "第五单元 工具是个好帮手",
+  "kpIndex": 2,
+  "kpTotal": 2,
+  "questions": [
+    {
+      "answer": "放大镜",
+      "difficulty": 1,
+      "explanation": "要看清叶片上的细小纹路，可以借助放大镜；其他三种工具不能帮助放大观察。",
+      "knowledge_point": "放大镜",
+      "options": [
+        "算盘",
+        "放大镜",
+        "削笔刀",
+        "计算器"
+      ],
+      "question": "小雨想看清一片叶子上的细小纹路，应该选择哪种工具？",
+      "type": "choice",
+      "id": 59001,
+      "score": 10
+    },
+    {
+      "answer": "慢慢调整放大镜与邮票的距离",
+      "difficulty": 2,
+      "explanation": "放大镜放在眼睛与观察对象之间后，还要调整距离，直到图像较大而清楚。并不是拿起放大镜就一定能看清。",
+      "knowledge_point": "放大镜",
+      "options": [
+        "闭上眼睛继续观察",
+        "把放大镜放到背后",
+        "用手掌遮住邮票",
+        "慢慢调整放大镜与邮票的距离"
+      ],
+      "question": "小林把放大镜放在眼睛和邮票之间，但邮票上的图案还不清楚。接下来怎样做合适？",
+      "type": "choice",
+      "id": 59002,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "放大镜可以帮助观察多种物体，例如叶片、指纹和邮票，并不只用于观察一种物体。",
+      "knowledge_point": "放大镜",
+      "options": [],
+      "question": "一把放大镜观察过叶片后，就不能再用来观察邮票了。",
+      "type": "true_false",
+      "id": 59003,
+      "score": 10
+    },
+    {
+      "answer": "乙工具",
+      "difficulty": 2,
+      "explanation": "在题目给定的这次比较中，乙工具用时较少，因此仅按用时判断，应选择乙工具。这不表示乙工具在所有情况下都更快。",
+      "knowledge_point": "我的削笔刀",
+      "options": [
+        "两种工具用时相同",
+        "乙工具",
+        "甲工具",
+        "没有记录用时，无法比较"
+      ],
+      "question": "在老师指导下，小明用甲、乙两种削笔工具削同样需要削尖的铅笔，削到相同要求，并记录用时。这次甲工具用时较多，乙工具用时较少。只按这次用时判断，哪种工具更快？",
+      "type": "choice",
+      "id": 59004,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "电动转笔刀也是削笔工具，使用时仍须遵守操作要求，注意安全，不能因为是电动工具就随意使用。",
+      "knowledge_point": "我的削笔刀",
+      "options": [],
+      "question": "使用电动转笔刀时，因为不用手摇，所以可以不遵守操作要求。",
+      "type": "true_false",
+      "id": 59005,
+      "score": 10
+    },
+    {
+      "answer": "削笔刀帮助削铅笔，计算器帮助计算",
+      "difficulty": 2,
+      "explanation": "不同工具有不同用途。削笔刀用于削铅笔，计算器用于帮助计算，选工具时应考虑要完成的任务。",
+      "knowledge_point": "我的削笔刀",
+      "options": [
+        "削笔刀和计算器都用于运送乘客",
+        "削笔刀帮助削铅笔，计算器帮助计算",
+        "削笔刀帮助计算，计算器帮助削铅笔",
+        "削笔刀和计算器都用于放大指纹"
+      ],
+      "question": "小红要先削好铅笔，再借助工具核对计算结果。下面对工具用途的说明，哪一项正确？",
+      "type": "choice",
+      "id": 59006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

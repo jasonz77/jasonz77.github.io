@@ -1,0 +1,119 @@
+{
+  "id": "english-g6up-u4-kp9",
+  "title": "Third person singular",
+  "bookId": "english-g6up",
+  "unitNumber": 4,
+  "unitTitle": "I have a pen pal",
+  "kpIndex": 8,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "lives",
+      "difficulty": 2,
+      "explanation": "主语 He 是第三人称单数，一般现在时中行为动词 live 要加 -s，变为 lives。",
+      "knowledge_point": "Third person singular",
+      "options": [
+        "live",
+        "lives",
+        "living",
+        "is live"
+      ],
+      "question": "He ________ in Australia.",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "Lily studies English every day.",
+      "difficulty": 2,
+      "explanation": "主语 Lily 是第三人称单数，动词 study 以辅音字母加 y 结尾，要把 y 改为 i 再加 -es，写作 studies。",
+      "knowledge_point": "Third person singular",
+      "options": [
+        "Lily study English every day.",
+        "Lily studies English every day.",
+        "Lily studys English every day.",
+        "Lily studying English every day."
+      ],
+      "question": "选择正确的句子。",
+      "score": 5,
+      "type": "choice",
+      "id": 61
+    },
+    {
+      "answer": "watches",
+      "difficulty": 2,
+      "explanation": "主语 My brother 是第三人称单数；watch 以 -ch 结尾，通常加 -es，变为 watches。",
+      "knowledge_point": "Third person singular",
+      "options": [
+        "watch",
+        "watchs",
+        "watches",
+        "watching"
+      ],
+      "question": "My brother ________ TV after dinner.",
+      "score": 5,
+      "type": "choice",
+      "id": 62
+    },
+    {
+      "answer": "doesn't like",
+      "difficulty": 3,
+      "explanation": "主语 Emma 是第三人称单数，否定句使用 doesn’t + 动词原形，因此填 doesn’t like，不能写 doesn’t likes。",
+      "knowledge_point": "Third person singular",
+      "options": [
+        "doesn't like",
+        "doesn't likes",
+        "don't like",
+        "not likes"
+      ],
+      "question": "Emma ________ coffee.",
+      "score": 5,
+      "type": "choice",
+      "id": 63
+    },
+    {
+      "answer": "has",
+      "difficulty": 2,
+      "explanation": "主语 The dog 是第三人称单数；have 的第三人称单数形式是不规则变化 has。",
+      "knowledge_point": "Third person singular",
+      "options": [
+        "have",
+        "has",
+        "haves",
+        "having"
+      ],
+      "question": "The dog ________ a long tail.",
+      "score": 5,
+      "type": "choice",
+      "id": 64
+    },
+    {
+      "answer": "Does Tom walk to school every day?",
+      "difficulty": 3,
+      "explanation": "一般现在时的一般疑问句中，第三人称单数使用 Does 开头；助动词后面的行为动词用原形 walk。",
+      "knowledge_point": "Third person singular",
+      "options": [
+        "Does Tom walks to school every day?",
+        "Does Tom walk to school every day?",
+        "Do Tom walk to school every day?",
+        "Is Tom walk to school every day?"
+      ],
+      "question": "选择正确的一般疑问句。",
+      "score": 5,
+      "type": "choice",
+      "id": 65
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "主语是 he、she、it 或单数名词时，别忘了将一般现在时的行为动词变为第三人称单数形式。",
+      "动词以辅音字母加 y 结尾时，通常把 y 改为 i 再加 -es，如 study → studies；元音字母加 y 结尾则直接加 -s，如 play → plays。",
+      "have 的第三人称单数形式是 has；以 -s、-sh、-ch、-x、-o 结尾的动词通常加 -es。",
+      "be 动词和情态动词有各自的用法：he is、she has；can 后面的动词不加第三人称单数词尾。"
+    ],
+    "core_concept": "在一般现在时中，主语是第三人称单数（如 he、she、it 或一个人、一个事物）时，行为动词通常要加 -s 或 -es。be 动词用 is，have 变为 has。",
+    "key_formula": "第三人称单数主语 + 行为动词-s/-es；以辅音字母+y结尾：y改为i再加-es；have→has；be→is。",
+    "point": "Third person singular",
+    "tips": "可先找句子的主语：如果是 he、she、it 或单数名词，再看是否为一般现在时。肯定句给行为动词加词尾；否定句或疑问句用了 does，动词就用原形。"
+  }
+}

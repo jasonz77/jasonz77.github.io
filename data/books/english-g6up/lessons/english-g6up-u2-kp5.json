@@ -1,0 +1,92 @@
+{
+  "id": "english-g6up-u2-kp5",
+  "title": "交通信号含义",
+  "bookId": "english-g6up",
+  "unitNumber": 2,
+  "unitTitle": "Ways to go to school",
+  "kpIndex": 4,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "Red light means stop and wait. 红灯表示停止并等待。",
+      "knowledge_point": "交通信号含义",
+      "options": [],
+      "question": "红色信号灯代表停止，英文是“Stop and wait”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "Green",
+      "difficulty": 1,
+      "explanation": "Green light means go when it is safe. 绿灯表示在安全的情况下通行。",
+      "knowledge_point": "交通信号含义",
+      "options": [],
+      "question": "交通信号灯是绿色时，可以说“_____ light means go”。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 46
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "Yellow light提醒人们减速，并准备停车，而不是加速通过。",
+      "knowledge_point": "交通信号含义",
+      "options": [
+        "A. 加速通过",
+        "B. 减速并准备停车",
+        "C. 停在路中间"
+      ],
+      "question": "What does a yellow traffic light mean?",
+      "score": 2,
+      "type": "choice",
+      "id": 47
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "“Walk”表示行人可以在确认安全后通行；过马路时仍要留意车辆。",
+      "knowledge_point": "交通信号含义",
+      "options": [],
+      "question": "行人信号显示“Walk”时，行人可以在确认安全后过马路。",
+      "score": 2,
+      "type": "true_false",
+      "id": 48
+    },
+    {
+      "answer": "Stop",
+      "difficulty": 2,
+      "explanation": "STOP标志表示车辆需要停车。看到这个标志应先停下，再观察是否安全。",
+      "knowledge_point": "交通信号含义",
+      "options": [],
+      "question": "看到红色八边形的“STOP”标志，车辆应先_____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 49
+    },
+    {
+      "answer": "红灯停，黄灯慢并准备停，绿灯在安全时通行。",
+      "difficulty": 2,
+      "explanation": "这是常见交通信号的基本规则。通行前还要观察周围情况，确保安全。",
+      "knowledge_point": "交通信号含义",
+      "options": [],
+      "question": "用中文写出红灯、黄灯和绿灯分别表示什么。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 50
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把红灯和绿灯的含义弄反。",
+      "认为黄灯表示可以加速通过；黄灯通常表示减速并准备停车。",
+      "只看颜色，不注意交通标志和行人信号。"
+    ],
+    "core_concept": "交通信号帮助行人和车辆安全、有序通行。常见信号包括红、黄、绿灯，以及行人信号灯和交通标志。",
+    "key_formula": "Red = stop；Yellow = slow down and prepare to stop；Green = go when it is safe.",
+    "point": "交通信号含义",
+    "tips": "过马路时先观察信号灯和周围交通，遵守行人信号；即使是绿灯，也要确认车辆停稳、道路安全后再通行。"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "english-g4up-54-luke-u2-exam",
+  "title": "第 2 单元挑战",
+  "bookId": "english-g4up-54-luke",
+  "unitNumber": 2,
+  "unitTitle": "Unit 2 Hobbies",
+  "kpIndex": 5,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "Do you like drawing?",
+      "difficulty": 1,
+      "explanation": "询问对方是否喜欢画画，用Do you like drawing?；其余选项分别是陈述自己、陈述她的喜好和询问爱好，均不符合指定意思。",
+      "knowledge_point": "Do you like running?",
+      "options": [
+        "I like drawing.",
+        "She likes drawing.",
+        "Do you like drawing?",
+        "What’s your hobby?"
+      ],
+      "question": "你想问同伴“你喜欢画画吗？”，应选择哪一句？",
+      "type": "choice",
+      "id": 29001,
+      "score": 10
+    },
+    {
+      "answer": "Amy likes playing the drums.",
+      "difficulty": 2,
+      "explanation": "Amy是一个人的姓名，介绍其爱好用likes；打鼓用playing the drums。其余选项分别误用like、play或多加is。",
+      "knowledge_point": "She likes dancing.",
+      "options": [
+        "Amy like playing the drums.",
+        "Amy likes play the drums.",
+        "Amy is likes playing the drums.",
+        "Amy likes playing the drums."
+      ],
+      "question": "Amy喜欢打鼓。哪一句能正确表达这条信息？",
+      "type": "choice",
+      "id": 29002,
+      "score": 10
+    },
+    {
+      "answer": "拉二胡",
+      "difficulty": 1,
+      "explanation": "playing the erhu表示拉二胡，不是弹钢琴、唱歌或剪纸。",
+      "knowledge_point": "What’s your hobby?",
+      "options": [
+        "剪纸",
+        "唱歌",
+        "弹钢琴",
+        "拉二胡"
+      ],
+      "question": "一位同学说：“My hobby is playing the erhu.”这位同学的爱好是什么？",
+      "type": "choice",
+      "id": 29003,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "转述一位女性的爱好时，主语She后要用likes，应说She likes running.",
+      "knowledge_point": "Again, please!",
+      "options": [],
+      "question": "判断正误：一位女同学说“I like running.”，介绍她的爱好时可以说“She like running.”。",
+      "type": "true_false",
+      "id": 29004,
+      "score": 10
+    },
+    {
+      "answer": "她一点儿也听不见",
+      "difficulty": 1,
+      "explanation": "can’t hear at all表示一点儿也听不见；不能理解为听得清楚、不喜欢音乐或每天演奏。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "她每天演奏",
+        "她不喜欢音乐",
+        "她一点儿也听不见",
+        "她听得很清楚"
+      ],
+      "question": "故事结尾有一句：“Dear me! But she can’t hear at all!”其中“But she can’t hear at all!”说明什么？",
+      "type": "choice",
+      "id": 29005,
+      "score": 10
+    },
+    {
+      "answer": "He likes playing football.",
+      "difficulty": 2,
+      "explanation": "介绍男孩的爱好用He likes；踢足球用playing football。其余选项分别误用like、在football前多加the或将He误换为She。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "He like playing football.",
+        "He likes playing the football.",
+        "He likes playing football.",
+        "She likes playing football."
+      ],
+      "question": "Ben是男孩，喜欢踢足球。你用爱好图介绍Ben时，应选择哪一句？",
+      "type": "choice",
+      "id": 29006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

@@ -1,0 +1,93 @@
+{
+  "id": "g4up-2026-u1-exam",
+  "title": "第 1 单元挑战",
+  "bookId": "g4up-2026",
+  "unitNumber": 1,
+  "unitTitle": "万以上数的认识",
+  "kpIndex": 5,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "十万",
+      "difficulty": 1,
+      "explanation": "10个一万是十万，相邻计数单位之间的进率是10。",
+      "knowledge_point": "认识万以上的计数单位，理解十进制计数法",
+      "options": [
+        "千万",
+        "十万",
+        "百万",
+        "亿"
+      ],
+      "question": "10个一万是多少？",
+      "type": "choice",
+      "id": 19001,
+      "score": 10
+    },
+    {
+      "answer": "12",
+      "difficulty": 2,
+      "explanation": "个级、万级各有4个数位，亿级依次是亿位、十亿位、百亿位、千亿位。因此千亿位是从右边起第12位。",
+      "knowledge_point": "掌握到千亿位的数位顺序，理解数位、计数单位与数级",
+      "options": [],
+      "question": "一个十二位数的最高位是千亿位。从右边起，千亿位是第几位？",
+      "type": "calculation",
+      "id": 19002,
+      "score": 10
+    },
+    {
+      "answer": "小林说得对",
+      "difficulty": 2,
+      "explanation": "0是自然数，且自然数没有最大的数。写出的自然数再大，也可以继续数下去。",
+      "knowledge_point": "认识自然数及其基本特征",
+      "options": [
+        "小林说得对",
+        "两人都对",
+        "两人都不对",
+        "只有小雨说得对"
+      ],
+      "question": "小雨说：“自然数从1开始，0不算。”小林说：“自然数中没有最大的数。”谁说得对？",
+      "type": "choice",
+      "id": 19003,
+      "score": 10
+    },
+    {
+      "answer": "三百零六万零四十",
+      "difficulty": 2,
+      "explanation": "分级为306｜0040。万级读三百零六万，个级是四十，个级开头有0，两级之间补读一个零。",
+      "knowledge_point": "学习万以上数的读法和写法，能按数级正确读写",
+      "options": [
+        "三百零六万零四",
+        "三百零六万零四十",
+        "三百零六万零四百",
+        "三百零六万四百"
+      ],
+      "question": "3060040的正确读法是什么？",
+      "type": "choice",
+      "id": 19004,
+      "score": 10
+    },
+    {
+      "answer": "7200000060",
+      "difficulty": 2,
+      "explanation": "七十二亿的亿级写72，万级没有数写0000，个级六十写0060，合起来是7200000060。",
+      "knowledge_point": "学习万以上数的读法和写法，能按数级正确读写",
+      "options": [],
+      "question": "某数据平台显示累计处理数据“七十二亿零六十条”。用阿拉伯数字写出这个条数。",
+      "type": "calculation",
+      "id": 19005,
+      "score": 10
+    },
+    {
+      "answer": "100",
+      "difficulty": 3,
+      "explanation": "9952000000的千万位是5，按四舍五入法向亿位进1。99亿进为100亿，横线填100。",
+      "knowledge_point": "比较万以上数的大小，并按要求改写或求近似数",
+      "options": [],
+      "question": "某平台累计播放9952000000次。按四舍五入法省略亿位后面的尾数：9952000000≈多少亿？只填数值。",
+      "type": "calculation",
+      "id": 19006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

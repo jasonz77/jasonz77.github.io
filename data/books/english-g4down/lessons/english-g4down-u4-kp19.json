@@ -1,0 +1,106 @@
+{
+  "id": "english-g4down-u4-kp19",
+  "title": "陈述句",
+  "bookId": "english-g4down",
+  "unitNumber": 4,
+  "unitTitle": "At the farm",
+  "kpIndex": 18,
+  "kpTotal": 19,
+  "questions": [
+    {
+      "answer": "They are tomatoes.",
+      "difficulty": 3,
+      "explanation": "原题给出的词可组成“They are tomatoes.”，主语They是复数，be动词用are；陈述句句末用句号。",
+      "knowledge_point": "陈述句",
+      "options": [
+        "They",
+        "tomatoes",
+        "are",
+        "."
+      ],
+      "question": "将下列单词连成句子：",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    },
+    {
+      "answer": "I am ten years old.",
+      "difficulty": 1,
+      "explanation": "陈述句的句首字母要大写，I后用am，句末用句号。",
+      "knowledge_point": "陈述句",
+      "options": [],
+      "question": "将下列单词连成陈述句：am / I / ten years old",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 110
+    },
+    {
+      "answer": "She is happy.",
+      "difficulty": 2,
+      "explanation": "主语She是第三人称单数，be动词用is；形容词happy放在be动词后，句末用句号。",
+      "knowledge_point": "陈述句",
+      "options": [
+        "happy",
+        "is",
+        "She",
+        "."
+      ],
+      "question": "将下列单词连成陈述句：",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 111
+    },
+    {
+      "answer": "We play football after school.",
+      "difficulty": 2,
+      "explanation": "陈述句常按“主语+动词+其他成分”的语序排列，句首大写，句末用句号。",
+      "knowledge_point": "陈述句",
+      "options": [
+        "after school",
+        "football",
+        "We",
+        "play"
+      ],
+      "question": "将下列词语连成陈述句，并在句末加上标点：",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 112
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "陈述句通常用来说明或描述事情，句末通常用句号。",
+      "knowledge_point": "陈述句",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "判断正误：陈述句通常用来说明事情，句末通常用句号。",
+      "score": 5,
+      "type": "true_false",
+      "id": 113
+    },
+    {
+      "answer": "The cat is under the table.",
+      "difficulty": 3,
+      "explanation": "主语The cat是第三人称单数，因此用is；地点短语under the table放在后面，句末用句号。",
+      "knowledge_point": "陈述句",
+      "options": [],
+      "question": "用给出的词语组成陈述句：the table / under / The cat / is",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 114
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "陈述句句末通常用句号，不要误用问号。",
+      "be动词或助动词要与主语相搭配；一般现在时中，第三人称单数主语常与is连用，复数主语常与are连用。",
+      "句子中的词要按照英语语序排列，不能照搬中文语序。"
+    ],
+    "core_concept": "陈述句用来说明事实、表达想法或描述事物，通常以句号结尾。小学阶段常见的陈述句语序是“主语+谓语+其他成分”。使用be动词时，常见结构为“主语+be动词+名词、形容词或地点等”；使用实义动词时，常见结构为“主语+动词+其他成分”。",
+    "key_formula": "主语 + 谓语 + 其他成分 + .",
+    "point": "陈述句",
+    "tips": "先找出句子的主语，再判断谓语需要用be动词还是实义动词，接着按英语语序补充其他成分，最后检查句首大写、主谓搭配和句末句号。"
+  }
+}

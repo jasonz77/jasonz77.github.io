@@ -1,0 +1,103 @@
+{
+  "id": "chinese-g4down-u2-kp4",
+  "title": "字音辨析",
+  "bookId": "chinese-g4down",
+  "unitNumber": 2,
+  "unitTitle": "自然奥秘与科技奇观",
+  "kpIndex": 3,
+  "kpTotal": 15,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "“琥珀”的“琥”读作 hǔ，声母是 h，韵母是 u，第三声。",
+      "knowledge_point": "字音辨析",
+      "options": [],
+      "question": "“琥珀”中的“琥”字读作 hǔ。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "“朝阳”中的“朝”读 zhāo；“朝代”中的“朝”读 cháo。",
+      "knowledge_point": "字音辨析",
+      "options": [
+        "A. 朝阳（cháo）",
+        "B. 朝阳（zhāo）",
+        "C. 朝阳（zháo）",
+        "D. 朝阳（zhào）"
+      ],
+      "question": "“朝阳”一词中，“朝”字的正确读音是（　）。",
+      "score": 2,
+      "type": "choice",
+      "id": 32
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "“稍微”的“稍”读 shāo；“稍息”的“稍”读 shào。",
+      "knowledge_point": "字音辨析",
+      "options": [
+        "A. 稍微（shào）",
+        "B. 稍微（shāo）",
+        "C. 稍微（sāo）",
+        "D. 稍微（xiāo）"
+      ],
+      "question": "“稍微”一词中，“稍”字应读作（　）。",
+      "score": 2,
+      "type": "choice",
+      "id": 33
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "“教室”中的“教”读 jiào，不读 jiāo；“教书”中的“教”读 jiāo。",
+      "knowledge_point": "字音辨析",
+      "options": [],
+      "question": "“教室”中的“教”字读作 jiāo。",
+      "score": 2,
+      "type": "true_false",
+      "id": 34
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "“似的”中的“似”读 shì；“似乎”中的“似”读 sì。",
+      "knowledge_point": "字音辨析",
+      "options": [
+        "A. 似的（sì）",
+        "B. 似的（shì）",
+        "C. 似的（sǐ）",
+        "D. 似的（shí）"
+      ],
+      "question": "“好像什么似的”中的“似”字读作（　）。",
+      "score": 2,
+      "type": "choice",
+      "id": 35
+    },
+    {
+      "answer": "sì",
+      "difficulty": 1,
+      "explanation": "“相似”表示彼此相像，“似”在这个词中读 sì。",
+      "knowledge_point": "字音辨析",
+      "options": [],
+      "question": "“相似”中的“似”读作____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 36
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把声母、韵母相同的字误认为读音相同。",
+      "忽略声调差异，或把多音字在不同词语中的读音混淆。",
+      "读轻声词语时，仍按原调读出。"
+    ],
+    "core_concept": "字音辨析就是根据字的声母、韵母和声调，准确区分形近字、同音字及多音字的读音。遇到不熟悉的字，可以结合词语语境，并查字典确认读音。",
+    "key_formula": "读音＝声母＋韵母＋声调；辨音时要逐项核对，不能只看字形或只听声母、韵母。",
+    "point": "字音辨析",
+    "tips": "读字时先读准声母和韵母，再确认声调；把字放进词语中辨认。遇到多音字，可用不同词语组词比较，并及时查字典。"
+  }
+}

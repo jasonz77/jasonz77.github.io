@@ -1,0 +1,118 @@
+{
+  "id": "english-g3down-u4-kp18",
+  "title": "情景交际",
+  "bookId": "english-g3down",
+  "unitNumber": 4,
+  "unitTitle": "Where is my car?",
+  "kpIndex": 17,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "Where is my bag?",
+      "difficulty": 3,
+      "explanation": "找不到书包时，可以询问“我的书包在哪里？”单个物品用“Where is...?”提问。",
+      "knowledge_point": "情景交际",
+      "options": [
+        "Where is my bag?",
+        "Where is my book?",
+        "It's in the bag.",
+        "Is it a bag?"
+      ],
+      "question": "当你找不到书包时，你会说：",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "Good morning.",
+      "difficulty": 1,
+      "explanation": "早上见到老师时，可以用“Good morning.”表示“早上好”。",
+      "knowledge_point": "情景交际",
+      "options": [
+        "Good morning.",
+        "Good night.",
+        "Goodbye.",
+        "Thank you."
+      ],
+      "question": "早上在学校见到老师，你应该说：",
+      "score": 5,
+      "type": "choice",
+      "id": 111
+    },
+    {
+      "answer": "Thank you.",
+      "difficulty": 1,
+      "explanation": "别人帮助了你，应该说“Thank you.”表示感谢。",
+      "knowledge_point": "情景交际",
+      "options": [
+        "Thank you.",
+        "I'm sorry.",
+        "Good morning.",
+        "What's this?"
+      ],
+      "question": "同学帮你捡起了铅笔，你应该说：",
+      "score": 5,
+      "type": "choice",
+      "id": 112
+    },
+    {
+      "answer": "It's under the chair.",
+      "difficulty": 2,
+      "explanation": "问题询问球在哪里，回答可以用“It's under the chair.”表示“它在椅子下面”。",
+      "knowledge_point": "情景交际",
+      "options": [
+        "It's under the chair.",
+        "It's a chair.",
+        "I'm fine.",
+        "Nice to meet you."
+      ],
+      "question": "朋友问你“Where is the ball?”，你看到球在椅子下面，可以回答：",
+      "score": 5,
+      "type": "choice",
+      "id": 113
+    },
+    {
+      "answer": "Goodbye.",
+      "difficulty": 1,
+      "explanation": "离开时可以说“Goodbye.”表示“再见”。",
+      "knowledge_point": "情景交际",
+      "options": [
+        "Goodbye.",
+        "Hello.",
+        "I'm happy.",
+        "Open the door."
+      ],
+      "question": "放学后和老师告别，你可以说：",
+      "score": 5,
+      "type": "choice",
+      "id": 114
+    },
+    {
+      "answer": "I'm fine, thank you.",
+      "difficulty": 2,
+      "explanation": "别人问“How are you?”时，可以用“I'm fine, thank you.”回答，表示“我很好，谢谢”。",
+      "knowledge_point": "情景交际",
+      "options": [
+        "I'm fine, thank you.",
+        "It's on the desk.",
+        "Good night.",
+        "My name is Tom."
+      ],
+      "question": "别人问你“How are you?”，你感觉很好，应该回答：",
+      "score": 5,
+      "type": "choice",
+      "id": 115
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "问单个物品在哪里时用“Where is...?”，不要误用“Where are...?”。",
+      "回答物品的位置时，常用“It’s in/on/under...”描述。",
+      "根据情景选择合适的表达，不能只看句子里是否出现了相同的单词。"
+    ],
+    "core_concept": "情景交际是根据日常生活中的具体情境，选择合适的英语表达。三年级常见情境包括询问物品位置、问候、感谢和道别等。",
+    "key_formula": "询问单个物品的位置：Where is + 单数物品？回答：It’s + in/on/under + 地点。",
+    "point": "情景交际",
+    "tips": "先判断情境中要表达什么，再寻找与之匹配的句子。询问某个物品在哪里时，可以说“Where is my...?”；回答时可以说“It’s on the desk.”等。"
+  }
+}

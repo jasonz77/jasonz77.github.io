@@ -1,0 +1,70 @@
+1:"$Sreact.fragment"
+3:I[1857,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"ThemeProvider"]
+4:I[1312,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"ToastProvider"]
+5:I[5881,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"DailyRewardWatcher"]
+6:I[2812,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"AchievementWatcher"]
+7:I[9392,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"LeagueWatcher"]
+8:I[2327,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"IntroAudioUnlock"]
+9:I[5341,[],""]
+a:I[2510,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","8039","static/chunks/app/error-2438034c232fa80b.js"],"default"]
+b:I[25,[],""]
+c:I[2907,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","4345","static/chunks/app/not-found-096e3fd66aca17db.js"],"Mascot"]
+d:I[9664,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","4345","static/chunks/app/not-found-096e3fd66aca17db.js"],""]
+e:I[7273,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"BottomNav"]
+12:I[4255,["4219","static/chunks/app/global-error-51a7474d83d75251.js"],"default"]
+:HL["/_next/static/media/ee40bb094c99a29a-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/798810a541dc9d84.css","style"]
+:HL["/_next/static/css/5bb9113110164293.css","style"]
+2:T695,
+(function () {
+  
+  var learnerId = "default";
+  try {
+    var selectedLearner = null;
+    try { selectedLearner = sessionStorage.getItem("csf-active-learner-v1"); } catch (e) {}
+    selectedLearner = selectedLearner || localStorage.getItem("csf-active-learner-v1");
+    var learners = JSON.parse(localStorage.getItem("csf-learners-v1") || "[]");
+    if (Array.isArray(learners) && learners.some(function (p) { return p && p.id === selectedLearner && /^[a-zA-Z0-9-]+$/.test(p.id); })) learnerId = selectedLearner;
+  } catch (e) {}
+  function learnerKey(base) { return learnerId === "default" ? base : base + ":learner:" + learnerId; }
+
+  try {
+    var DARK_THEMES = { theme_midnight: "#0F1419", theme_obsidian: "#08090C" };
+    var equipped = "";
+    try {
+      var raw = localStorage.getItem(learnerKey("csf-progress-v1"));
+      if (raw) equipped = (JSON.parse(raw).state || {}).equippedTheme || "";
+    } catch (e) {}
+    var mode = localStorage.getItem(learnerKey("csf-theme-mode"));
+    var sysDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    var cosmeticDark = Object.prototype.hasOwnProperty.call(DARK_THEMES, equipped);
+    var dark = cosmeticDark || mode === "dark" || (mode !== "light" && sysDark);
+    if (dark) {
+      var root = document.documentElement;
+      root.classList.add("theme-dark");
+      root.style.colorScheme = "dark";
+      root.style.backgroundColor = cosmeticDark ? DARK_THEMES[equipped] : "#131F24";
+    }
+  } catch (e) {}
+  if ("serviceWorker" in navigator && true) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register("/sw.js").catch(function () {});
+    });
+  }
+})();
+0:{"P":null,"b":"is_QvDhf3RC-IoWlfeijL","p":"","c":["","lesson","chinese-g5up-2026","chinese-g5up-2026-u7-kp2",""],"i":false,"f":[[["",{"children":["lesson",{"children":[["book","chinese-g5up-2026","d"],{"children":[["lesson","chinese-g5up-2026-u7-kp2","d"],{"children":["__PAGE__",{}]}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/798810a541dc9d84.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/5bb9113110164293.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","className":"__variable_389d7e","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]}],["$","body",null,{"className":"min-h-screen bg-bg","children":["$","$L3",null,{"children":["$","$L4",null,{"children":[["$","$L5",null,{}],["$","$L6",null,{}],["$","$L7",null,{}],["$","$L8",null,{}],["$","$L9",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"min-h-screen bg-bg-soft flex flex-col items-center justify-center px-6 py-12 text-center","children":[["$","$Lc",null,{"size":128,"mood":"think","animate":false}],["$","h1",null,{"className":"text-2xl font-extrabold text-ink mt-6","children":"这页走丢了"}],["$","p",null,{"className":"text-sm text-ink-light leading-relaxed mt-3 max-w-xs","children":"链接可能已更新。回到学习页面，继续刚才的学习吧。"}],["$","$Ld",null,{"href":"/","className":"btn-chunky-primary mt-7","children":"返回学习页面"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$Le",null,{}]]}]}]}]]}]]}],{"children":["lesson",["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["book","chinese-g5up-2026","d"],["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["lesson","chinese-g5up-2026-u7-kp2","d"],["$","$1","c",{"children":[null,"$Lf"]}],{"children":["__PAGE__","$L10",{},null,false]},null,false]},null,false]},null,false]},null,false],"$L11",false]],"m":"$undefined","G":["$12",[]],"s":false,"S":true}
+14:I[5104,[],"OutletBoundary"]
+16:I[7158,[],"AsyncMetadataOutlet"]
+18:I[5104,[],"ViewportBoundary"]
+1a:I[5104,[],"MetadataBoundary"]
+1b:"$Sreact.suspense"
+f:["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]
+10:["$","$1","c",{"children":["$L13",null,["$","$L14",null,{"children":["$L15",["$","$L16",null,{"promise":"$@17"}]]}]]}]
+11:["$","$1","h",{"children":[null,[["$","$L18",null,{"children":"$L19"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L1a",null,{"children":["$","div",null,{"hidden":true,"children":["$","$1b",null,{"fallback":null,"children":"$L1c"}]}]}]]}]
+19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#58CC02"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#131F24"}]]
+15:null
+1d:I[6505,[],"IconMark"]
+17:{"metadata":[["$","title","0",{"children":"聪聪学堂"}],["$","meta","1",{"name":"description","content":"全科免费，人人可学的小学AI学习平台"}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","4",{"name":"apple-mobile-web-app-title","content":"聪聪学堂"}],["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","6",{"rel":"icon","href":"/icons/icon.svg","type":"image/svg+xml"}],["$","link","7",{"rel":"apple-touch-icon","href":"/icons/apple-touch-icon.png","sizes":"180x180"}],["$","$L1d","8",{}]],"error":null,"digest":"$undefined"}
+1c:"$17:metadata"
+1e:I[2532,["5172","static/chunks/app/lesson/%5Bbook%5D/%5Blesson%5D/page-adb9c06260e4f428.js"],"default"]
+13:["$","$L1e",null,{"lesson":{"id":"chinese-g5up-2026-u7-kp2","title":"第一场雪：描写景物的变化","bookId":"chinese-g5up-2026","unitNumber":7,"unitTitle":"第七单元·四时景物皆成趣","kpIndex":1,"kpTotal":4,"questions":[{"answer":"由暖转冷，阴云密布，继而刮起寒风。","difficulty":1,"explanation":"摘要依次写暖和、骤冷、阴云和寒风，表现降雪前天气的明显变化。","knowledge_point":"第一场雪：描写景物的变化","options":["始终晴暖，天空无云，也没有风。","由暖转冷，阴云密布，继而刮起寒风。","由冷转暖，云散天晴，春风吹拂。","由大雪转为小雨，积雪逐渐融化。"],"question":"《第一场雪》内容摘要：前些天还暖和得如同阳春三月，一清早天气骤然变冷，空中布满铅色阴云，中午刮起凛冽的寒风。降雪前的天气怎样变化？","type":"choice","id":70007,"score":10},{"answer":"下雪时伴着小雨→雨住风停、大片雪花飘落→地面变白→夜里枯枝被积雪压断。","difficulty":1,"explanation":"这一顺序与摘要一致，表现降雪持续、积雪逐渐增多的过程。","knowledge_point":"第一场雪：描写景物的变化","options":["雨住风停、大片雪花飘落→夜里枯枝被积雪压断→下雪时伴着小雨→地面变白。","夜里枯枝被积雪压断→地面变白→大片雪花飘落→下雪时伴着小雨。","下雪时伴着小雨→雨住风停、大片雪花飘落→地面变白→夜里枯枝被积雪压断。","地面变白→下雪时伴着小雨→夜里枯枝被积雪压断→大片雪花飘落。"],"question":"《第一场雪》内容摘要：开始下雪时伴着小雨，不久雨住了、风停了，大片雪花飘落，地上一会儿就白了；夜里雪持续下着，偶尔有枯枝被积雪压断。哪一项符合这一过程的先后顺序？","type":"choice","id":70008,"score":10},{"answer":"雪前阴冷多风，雪后天晴且景物披上厚雪。","difficulty":2,"explanation":"这一概括同时涵盖天气和景物两方面的变化，符合两段摘要。","knowledge_point":"第一场雪：描写景物的变化","options":["雪前树木积雪，雪后树木长出新叶。","雪前阴冷多风，雪后天晴且景物披上厚雪。","雪前山村炎热，雪后立即进入盛夏。","雪前雪后都晴朗温暖，景物没有变化。"],"question":"比较《第一场雪》的两段内容摘要：雪前，天气骤冷，阴云密布，寒风呼呼；雪后，太阳出来了，山川、树木、房屋都覆盖厚雪。哪一项最准确地概括了变化？","type":"choice","id":70009,"score":10},{"answer":"对","difficulty":1,"explanation":"“不断下落”写雪花的动态，“咯吱一声响”写枯枝被积雪压断的声音。","knowledge_point":"第一场雪：描写景物的变化","options":[],"question":"《第一场雪》写道：“只听见雪花簌簌地不断下落。偶尔咯吱一声响，树木的枯枝被积雪压断了。”这两句既写雪花的动态，也写了枯枝被压断的声音。","type":"true_false","id":70010,"score":10},{"answer":"柳枝上的积雪像银条，松柏上的积雪像雪球；风一吹，枝条轻摇，雪末随风飘扬。","difficulty":2,"explanation":"“像银条”“像雪球”写出积雪的具体形态，“轻摇”“飘扬”写出风吹后的动态变化。","knowledge_point":"第一场雪：描写景物的变化","options":["山上有树，地上有雪，远处还有几座房屋。","柳枝上的积雪像银条，松柏上的积雪像雪球；风一吹，枝条轻摇，雪末随风飘扬。","树枝上的积雪像一条厚厚的围巾，四周静悄悄的，没有一丝风。","雪后的树木很好看，我站在树下，心里十分开心。"],"question":"下面是四段自编雪景描写。若要求既写出树上积雪的具体形态，又写出风吹后的动态变化，哪段符合全部要求？","type":"choice","id":70011,"score":10},{"answer":"用细微和偶尔出现的声音衬托雪夜的寂静。","difficulty":2,"explanation":"雪夜静得能听到雪花下落的细微声音和偶尔的断枝声。这些听觉细节并非表现喧闹，而是衬托寂静。","knowledge_point":"第一场雪：描写景物的变化","options":["用细微和偶尔出现的声音衬托雪夜的寂静。","用孩子们的欢呼声表现雪地游戏的快乐。","用猛烈的雷声表现夏日暴雨的来势。","用接连不断的叫卖声表现街市的热闹。"],"question":"《第一场雪》写道：“冬天的山村到了夜里格外寂静，只听见雪花簌簌地不断下落。偶尔咯吱一声响，树木的枯枝被积雪压断了。”这里写声音，主要有什么表达效果？","type":"choice","id":70012,"score":10}],"knowledge":{"common_mistakes":["忽略降雪前的天气变化，只记住雪后景色。","只罗列景物名称，不写形态、颜色、声音和变化。","把动态描写误判为静态描写。","把作者对丰收的期待理解成任何情况下下雪都必然丰收。"],"core_concept":"按时间顺序把握雪前、雪中、雪后的变化，联系视觉、听觉和人的活动，体会峻青对瑞雪的赞美及对丰收的希望。","key_formula":"雪前天气变化→雪中景物和声音→雪后景色与活动→瑞雪的益处和丰收愿望。","point":"第一场雪：描写景物的变化","tips":"抓住“一清早”“中午”“黄昏”“第二天早晨”等时间词，用具体细节说明变化。品味“侵入”等词的表达效果，联系语句记录感受；区分眼前景象与对来年收成的期待。"}},"chestSlot":null,"nextLessonId":"chinese-g5up-2026-u7-kp3"}]

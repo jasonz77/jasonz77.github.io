@@ -1,0 +1,93 @@
+{
+  "id": "g5up-54-qingdao-u6-kp3",
+  "title": "整数除以分数",
+  "bookId": "g5up-54-qingdao",
+  "unitNumber": 6,
+  "unitTitle": "六 布艺兴趣小组——分数除法",
+  "kpIndex": 2,
+  "kpTotal": 11,
+  "questions": [
+    {
+      "answer": "12",
+      "difficulty": 1,
+      "explanation": "1里面有4个1/4，3里面有3×4=12个1/4，所以3÷1/4=12。",
+      "knowledge_point": "整数除以分数",
+      "options": [],
+      "question": "计算3÷1/4，答案用整数表示。",
+      "type": "calculation",
+      "id": 60013,
+      "score": 10
+    },
+    {
+      "answer": "12",
+      "difficulty": 1,
+      "explanation": "布袋个数=布的总长度÷每个用布长度，2÷1/6=2×6=12（个）。8、3和1/3均不符合计算结果。",
+      "knowledge_point": "整数除以分数",
+      "options": [
+        "1/3",
+        "3",
+        "12",
+        "8"
+      ],
+      "question": "有2米布，每个布袋用1/6米布。不计损耗，可以正好做多少个布袋？",
+      "type": "choice",
+      "id": 60014,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "除数3/4的倒数是4/3，9÷3/4=9×4/3=12。",
+      "knowledge_point": "整数除以分数",
+      "options": [],
+      "question": "判断：9÷3/4=12。",
+      "type": "true_false",
+      "id": 60015,
+      "score": 10
+    },
+    {
+      "answer": "15",
+      "difficulty": 2,
+      "explanation": "5÷1/3=5×3=15（杯），没有剩余。",
+      "knowledge_point": "整数除以分数",
+      "options": [],
+      "question": "有5升果汁，每杯装1/3升，不计损耗，最多能装满多少杯？答案用整数表示，单位为杯。",
+      "type": "calculation",
+      "id": 60016,
+      "score": 10
+    },
+    {
+      "answer": "9",
+      "difficulty": 2,
+      "explanation": "4÷4/9=4×9/4=9（条）。检验：9×4/9=4（米）。",
+      "knowledge_point": "整数除以分数",
+      "options": [],
+      "question": "有4米布，每条围巾用4/9米布。不计损耗，可以正好做多少条围巾？答案用整数表示，单位为条。",
+      "type": "calculation",
+      "id": 60017,
+      "score": 10
+    },
+    {
+      "answer": "49/6",
+      "difficulty": 3,
+      "explanation": "7÷6/7=7×7/6=49/6。49与6没有大于1的公因数，结果已是最简分数。",
+      "knowledge_point": "整数除以分数",
+      "options": [],
+      "question": "计算7÷6/7，答案用最简分数表示。",
+      "type": "calculation",
+      "id": 60018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把整数除以分数写成整数乘这个分数，没有乘除数的倒数。",
+      "把整数也取倒数，或把除数的分子、分母位置写错。",
+      "认为整数除以分数的结果一定是整数，未根据计算结果判断。"
+    ],
+    "core_concept": "在包含分的情境中，整数除以分数表示求整数总量中包含多少个这样的分数每份量。1里面有b个1/b，所以m÷(1/b)=m×b。除数为非单位分数a/b时，可利用商不变的性质，把被除数和除数同时乘b/a，使除数变为1，得到整数除以分数等于整数乘这个分数的倒数。",
+    "key_formula": "m÷(a/b)=m×(b/a)（m、a、b为正整数）",
+    "point": "整数除以分数",
+    "tips": "先理解总量中包含多少个每份量，再进行乘倒数的计算。用商×除数检验；不要因为被除数是整数，就强行把商写成整数。"
+  }
+}

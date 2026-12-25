@@ -1,0 +1,95 @@
+{
+  "id": "science-g1down-u2-kp4",
+  "title": "动物生存需求与环境搭建",
+  "bookId": "science-g1down",
+  "unitNumber": 2,
+  "unitTitle": "动物",
+  "kpIndex": 3,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "水、食物、空气和适宜的生活环境。",
+      "difficulty": 1,
+      "explanation": "动物需要水和食物维持生命，也需要空气呼吸，还需要适合自己的环境。",
+      "knowledge_point": "动物生存需求与环境搭建",
+      "options": [],
+      "question": "说出动物生存通常需要的两种条件。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 42
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "金鱼生活在水中，鱼缸里应有清洁的水和足够的空间，不能用干燥的沙土代替水。",
+      "knowledge_point": "动物生存需求与环境搭建",
+      "options": [
+        "A. 装满干沙的盒子",
+        "B. 有清洁水和活动空间的鱼缸",
+        "C. 密封的空瓶子"
+      ],
+      "question": "哪种环境更适合金鱼生活？",
+      "score": 2,
+      "type": "choice",
+      "id": 43
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "不同动物的生活习性不同，因此适合它们的环境也不同。",
+      "knowledge_point": "动物生存需求与环境搭建",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "兔子和金鱼需要完全相同的生活环境。",
+      "score": 2,
+      "type": "true_false",
+      "id": 44
+    },
+    {
+      "answer": "食物",
+      "difficulty": 1,
+      "explanation": "按动物的生活习性提供合适的食物，有助于满足它的生存需要。",
+      "knowledge_point": "动物生存需求与环境搭建",
+      "options": [],
+      "question": "搭建动物的生活环境时，除了水和空气，还要为它准备合适的_____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 45
+    },
+    {
+      "answer": "有清洁的水、合适的食物、空气和活动空间，并有便于躲藏的地方。",
+      "difficulty": 2,
+      "explanation": "小兔需要食物、水和空气，也需要能活动的空间；躲藏处能让它感到安全。具体布置还应符合兔子的生活习性。",
+      "knowledge_point": "动物生存需求与环境搭建",
+      "options": [],
+      "question": "你要为一只小兔搭建生活环境，可以准备哪些东西或条件？请写出两项。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 46
+    },
+    {
+      "answer": "不能",
+      "difficulty": 2,
+      "explanation": "把动物放进密封的盒子里，会使空气无法正常流通，动物也可能缺少活动空间，因此不适合长期生活。",
+      "knowledge_point": "动物生存需求与环境搭建",
+      "options": [],
+      "question": "把一只小动物长时间放在密封、没有空气流通的小盒子里，可以满足它的生存需要吗？",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 47
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "以为动物只要有食物就能生存，忽略水、空气、适宜的温度和安全的栖身处。",
+      "认为所有动物都住在同一种环境里；不同动物需要的环境条件不同。",
+      "搭建动物的生活环境时，没有考虑动物的活动空间和生活习性。"
+    ],
+    "core_concept": "动物需要食物、水、空气和适宜的生活环境才能生存。不同动物的生活习性不同，搭建环境时要尽量提供它所需要的条件，并留出适当的活动空间。",
+    "key_formula": "适合动物的环境 = 满足它的基本生存需求 + 符合它的生活习性",
+    "point": "动物生存需求与环境搭建",
+    "tips": "搭建前先观察动物：它生活在陆地还是水中？需要什么食物？喜欢干燥还是潮湿？需要躲藏处吗？照料时要保持环境清洁，不随意把动物放到不适合它的地方。"
+  }
+}

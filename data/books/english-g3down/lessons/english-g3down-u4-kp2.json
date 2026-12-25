@@ -1,0 +1,97 @@
+{
+  "id": "english-g3down-u4-kp2",
+  "title": "询问位置及其一般疑问句回答",
+  "bookId": "english-g3down",
+  "unitNumber": 4,
+  "unitTitle": "Where is my car?",
+  "kpIndex": 1,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "询问单数物品在哪里，用“Where is ...?”，所以选B。",
+      "knowledge_point": "询问位置及其一般疑问句回答",
+      "options": [
+        "A. Where the book is?",
+        "B. Where is the book?",
+        "C. What is the book?"
+      ],
+      "question": "“书在哪里？”用英语怎么说？",
+      "score": 1,
+      "type": "choice",
+      "id": 30
+    },
+    {
+      "answer": "Yes, it is.",
+      "difficulty": 1,
+      "explanation": "问题是“Is the pen in the pencil case?”，肯定回答用“Yes, it is.”",
+      "knowledge_point": "询问位置及其一般疑问句回答",
+      "options": [],
+      "question": "The pen is in the pencil case. 请回答：Is the pen in the pencil case?",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 31
+    },
+    {
+      "answer": "No, it isn’t.",
+      "difficulty": 2,
+      "explanation": "铅笔在桌子上，不在桌子下面，所以回答“No, it isn’t.”。",
+      "knowledge_point": "询问位置及其一般疑问句回答",
+      "options": [],
+      "question": "The pencil is on the desk. 请根据句意回答：Is the pencil under the desk?",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 32
+    },
+    {
+      "answer": "Where is the cat?",
+      "difficulty": 2,
+      "explanation": "询问猫在哪里，用“Where is the cat?”；单数名词the cat前用is。",
+      "knowledge_point": "询问位置及其一般疑问句回答",
+      "options": [],
+      "question": "连词成句：the cat / is / where",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 33
+    },
+    {
+      "answer": "on",
+      "difficulty": 1,
+      "explanation": "“在桌子上”用“on the desk”。",
+      "knowledge_point": "询问位置及其一般疑问句回答",
+      "options": [],
+      "question": "The book is ___ the desk.（书在桌子上。）",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 34
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "一般疑问句“Is it under the chair?”的肯定回答是“Yes, it is.”，所以选B。",
+      "knowledge_point": "询问位置及其一般疑问句回答",
+      "options": [
+        "A. Yes, it isn’t.",
+        "B. Yes, it is.",
+        "C. It under the chair."
+      ],
+      "question": "“Is it under the chair?” 的正确肯定回答是什么？",
+      "score": 1,
+      "type": "choice",
+      "id": 35
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "问某物在哪里用“Where is ...?”，不能把where和is的位置颠倒。",
+      "回答单数物品的位置时，常用“It’s ...”或“It is ...”，不要漏掉be动词。",
+      "回答“Is it ...?”时，肯定回答用“Yes, it is.”，否定回答用“No, it isn’t.”；不要用“Yes, it isn’t.”。",
+      "表示位置时，注意区分in（在……里面）、on（在……上面）和under（在……下面）。"
+    ],
+    "core_concept": "询问单个物品的位置，常用“Where is + 单数物品?”，意思是“……在哪里？”回答时可以说“It’s + 方位词 + 地点”，例如“It’s on the desk.”也可以用一般疑问句“Is it + 方位词 + 地点?”确认位置，肯定回答是“Yes, it is.”，否定回答是“No, it isn’t.”",
+    "key_formula": "Where is + 单数物品? — It’s + 方位词 + 地点.\nIs it + 方位词 + 地点? — Yes, it is. / No, it isn’t.",
+    "point": "询问位置及其一般疑问句回答",
+    "tips": "先看物品是单数还是复数：本课练习单数物品，用is。问位置时记住句型“Where is ...?”；确认位置时把be动词is放在主语it前面，组成“Is it ...?”。回答时用“Yes, it is.”或“No, it isn’t.”。"
+  }
+}

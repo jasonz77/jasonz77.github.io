@@ -1,0 +1,93 @@
+{
+  "id": "science-g5down-u4-kp9",
+  "title": "热的良导体",
+  "bookId": "science-g5down",
+  "unitNumber": 4,
+  "unitTitle": "热",
+  "kpIndex": 8,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "塑料、木头和陶瓷的导热能力通常较弱，属于热的不良导体。",
+      "knowledge_point": "热的良导体",
+      "options": [],
+      "question": "塑料、木头和陶瓷都是热的良导体。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "防止烫手",
+      "difficulty": 2,
+      "explanation": "木头和塑料传热较慢，用作锅柄能减缓热量传到手上。",
+      "knowledge_point": "热的良导体",
+      "options": [
+        "减轻重量",
+        "增加强度",
+        "防止烫手",
+        "更加美观"
+      ],
+      "question": "炒菜锅的把手通常用木头或塑料制造，主要是为了（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "金属",
+      "difficulty": 1,
+      "explanation": "铜、铝、铁等金属通常传热较快，是常见的热的良导体。",
+      "knowledge_point": "热的良导体",
+      "options": [],
+      "question": "铜、铝、铁等材料通常属于热的（填“良导体”或“不良导体”）。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 65
+    },
+    {
+      "answer": "铝勺",
+      "difficulty": 2,
+      "explanation": "铝是金属，传热通常比木头快，因此铝勺更容易把热量传到手握的部分。",
+      "knowledge_point": "热的良导体",
+      "options": [],
+      "question": "把铝勺和木勺的一端同时放进温水中一会儿，哪把勺子的另一端通常会更快变暖？",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 66
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "热的不良导体并非完全不传热，只是传热比较慢。",
+      "knowledge_point": "热的良导体",
+      "options": [],
+      "question": "热的不良导体完全不能传递热量。",
+      "score": 3,
+      "type": "true_false",
+      "id": 67
+    },
+    {
+      "answer": "金属",
+      "difficulty": 2,
+      "explanation": "锅身用金属制作，能较快地把火的热量传给锅内食物。",
+      "knowledge_point": "热的良导体",
+      "options": [],
+      "question": "炒菜锅的锅身常用（填“金属”或“木头”）制作，因为它传热较快。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 68
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把能传热的材料都称为热的良导体；实际上，不同材料传热快慢不同。",
+      "认为热的不良导体完全不传热；它们只是传热比较慢。",
+      "忽视物体不同部分可能使用不同材料，例如锅身用金属，锅柄用木头或塑料。"
+    ],
+    "core_concept": "热的良导体是传热能力较强、传热较快的材料。常见的热的良导体有铜、铝、铁等金属。热的不良导体传热较慢，常见的有木头、塑料、橡胶和空气等。生活中会根据需要选择不同材料：锅身常用金属，便于把热传给食物；锅柄常用木头或塑料，能减缓热传递，减少烫手的风险。",
+    "key_formula": "没有计算公式。可用“传热快慢”判断材料：传热较快的是热的良导体，传热较慢的是热的不良导体。",
+    "point": "热的良导体",
+    "tips": "比较材料的导热能力时，要在相同条件下进行，并注意安全。金属通常是热的良导体，但材料是否适合某种用途，还要结合耐热、强度等特点判断。"
+  }
+}

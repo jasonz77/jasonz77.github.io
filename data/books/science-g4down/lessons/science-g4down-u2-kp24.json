@@ -1,0 +1,96 @@
+{
+  "id": "science-g4down-u2-kp24",
+  "title": "电路故障类型",
+  "bookId": "science-g4down",
+  "unitNumber": 2,
+  "unitTitle": "电路",
+  "kpIndex": 23,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "断路",
+      "difficulty": 2,
+      "explanation": "电路某处断开，电流不能通过，这种现象叫断路。",
+      "knowledge_point": "电路故障类型",
+      "options": [],
+      "question": "电路中导线没连好导致的断开现象称为（ ）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    },
+    {
+      "answer": "断路",
+      "difficulty": 1,
+      "explanation": "开关没有接通时，电路通路被切断，电流不能通过，灯泡不会亮。",
+      "knowledge_point": "电路故障类型",
+      "options": [],
+      "question": "开关处于断开状态，灯泡不亮，这时电路属于（ ）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 140
+    },
+    {
+      "answer": "短路",
+      "difficulty": 2,
+      "explanation": "导线直接连接电池两端，电流没有经过灯泡，形成短路。不要这样连接，短路可能使电池和导线发热。",
+      "knowledge_point": "电路故障类型",
+      "options": [],
+      "question": "用一根导线直接连接电池的两端，可能造成（ ）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 141
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "导线连接松脱会使电路不完整，电流无法通过，属于断路。",
+      "knowledge_point": "电路故障类型",
+      "options": [
+        "A. 短路",
+        "B. 断路",
+        "C. 电路正常",
+        "D. 电池充满电"
+      ],
+      "question": "电路中的一根导线脱落后，灯泡不亮。最可能发生了哪种故障？",
+      "score": 5,
+      "type": "choice",
+      "id": 142
+    },
+    {
+      "answer": "错误",
+      "difficulty": 2,
+      "explanation": "灯泡不亮不一定是灯泡损坏，也可能是电池没电、开关未接通或导线连接不良等原因造成的。",
+      "knowledge_point": "电路故障类型",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "灯泡不亮，就一定是灯泡坏了。",
+      "score": 5,
+      "type": "true_false",
+      "id": 143
+    },
+    {
+      "answer": "检查连接是否牢固，再逐一检查电池、开关和灯泡。",
+      "difficulty": 3,
+      "explanation": "排查时应有顺序地检查电路各部分，逐一寻找原因，不要把导线直接接到电池两端。",
+      "knowledge_point": "电路故障类型",
+      "options": [],
+      "question": "一个简单电路中的灯泡不亮。写出一种安全的排查方法。（ ）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 144
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把断路和短路混为一谈：断路是电路某处断开；短路是电流绕过用电器，形成不正常的通路。",
+      "认为灯泡不亮一定是灯泡坏了；导线、电池或开关连接不当也会造成电路故障。",
+      "排查电路时忽视安全，不应把电池两端直接用导线连接。"
+    ],
+    "core_concept": "电路故障是电路不能按预期工作的情况。常见故障有断路、短路，以及电池没电、灯泡损坏、开关接触不良等。排查时可以逐段检查导线和元件的连接，并一次只检查一个可能原因。",
+    "key_formula": "无",
+    "point": "电路故障类型",
+    "tips": "记忆要点：断路是“路断了”，电流不能通过；短路是“绕过用电器直接连通”，可能使电池或导线发热。观察故障现象后，按顺序检查连接和元件。"
+  }
+}

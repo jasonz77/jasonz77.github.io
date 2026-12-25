@@ -1,0 +1,120 @@
+{
+  "id": "english-g4up-54-luke-u8-kp6",
+  "title": "综合问答闯关",
+  "bookId": "english-g4up-54-luke",
+  "unitNumber": 8,
+  "unitTitle": "Review",
+  "kpIndex": 5,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "Chinese, English, music, PE.",
+      "difficulty": 2,
+      "explanation": "这一组选项恰好列出四门学科；第二组只有三门，第三组混入季节，第四组是运动。",
+      "knowledge_point": "综合问答闯关",
+      "options": [
+        "Chinese, English, music, PE.",
+        "Chinese, English, music.",
+        "Chinese, English, music, winter.",
+        "Football, basketball, swimming, running."
+      ],
+      "question": "游戏要求“Name four subjects.”，即说出四门学科。哪一组完全符合要求？",
+      "type": "choice",
+      "id": 80031,
+      "score": 10
+    },
+    {
+      "answer": "No, I don’t.",
+      "difficulty": 1,
+      "explanation": "Do you like...? 的否定简短回答是 No, I don’t.；其他选项不符合问句结构或不回答是否喜欢。",
+      "knowledge_point": "综合问答闯关",
+      "options": [
+        "No, I’m not.",
+        "No, I don’t.",
+        "It’s Monday.",
+        "He’s singing."
+      ],
+      "question": "虚构人物不喜欢唱歌。别人问他“Do you like singing?”，他应怎样作否定简短回答？",
+      "type": "choice",
+      "id": 80032,
+      "score": 10
+    },
+    {
+      "answer": "I play football on Sunday.",
+      "difficulty": 1,
+      "explanation": "问句询问周日活动，只有这一项说明星期日踢足球；其余选项分别说季节、天气和职业。",
+      "knowledge_point": "综合问答闯关",
+      "options": [
+        "I like winter.",
+        "It’s cloudy.",
+        "I play football on Sunday.",
+        "He’s a gardener."
+      ],
+      "question": "虚构人物每周日踢足球。别人问“What do you do on Sunday?”，他应怎样回答？",
+      "type": "choice",
+      "id": 80033,
+      "score": 10
+    },
+    {
+      "answer": "I like spring.",
+      "difficulty": 1,
+      "explanation": "season 询问季节，spring 是春天；其他选项分别表示爱好、天气和当前动作。",
+      "knowledge_point": "综合问答闯关",
+      "options": [
+        "I like singing.",
+        "It’s windy.",
+        "I’m drawing.",
+        "I like spring."
+      ],
+      "question": "朋友问“What season do you like?”，你要表达“我喜欢春天”。应选哪一句？",
+      "type": "choice",
+      "id": 80034,
+      "score": 10
+    },
+    {
+      "answer": "She’s a farmer.",
+      "difficulty": 2,
+      "explanation": "What does she do? 询问职业，farmer 是农民；其余选项分别描述当前动作、爱好和天气。",
+      "knowledge_point": "综合问答闯关",
+      "options": [
+        "She’s a farmer.",
+        "She’s singing now.",
+        "She likes drawing.",
+        "It’s sunny."
+      ],
+      "question": "已知一位女士的职业是农民。朋友问“What does she do?”，哪一句是正确回答？",
+      "type": "choice",
+      "id": 80035,
+      "score": 10
+    },
+    {
+      "answer": "Football, basketball, swimming.",
+      "difficulty": 2,
+      "explanation": "这一组恰好有三项运动；第一组有四项，第三组混入学科，第四组是季节。",
+      "knowledge_point": "综合问答闯关",
+      "options": [
+        "Football, basketball, swimming, running.",
+        "Football, basketball, swimming.",
+        "Football, English, swimming.",
+        "Spring, summer, winter."
+      ],
+      "question": "游戏要求“Name three sports.”，即说出三项运动。哪一组完全符合要求？",
+      "type": "choice",
+      "id": 80036,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "没有听清问题类别，答非所问。",
+      "混淆 What does he/she do?（问职业）与 What’s he/she doing?（问当前动作）。",
+      "回答第三人称动作问题时误换成 I，导致人物不一致。",
+      "遇到 Name four subjects. 或 Name three sports. 时，没有按数量要求列举。",
+      "将 forward（向前）与 backward（向后）混淆，或把 Go back to 3. 误解成后退三格。"
+    ],
+    "core_concept": "Task 6通过棋盘游戏综合复习学科、爱好、星期、是否喜欢唱歌、周日活动、季节、天气、职业、运动和当前动作。先识别问题所需的信息，再切题回答。游戏中还要理解向前、向后及返回指定格子的指令。",
+    "key_formula": "Do you like singing? — Yes, I do./No, I don’t. What does he/she do? — He/She is a/an + 职业. What’s he/she doing? — He/She is + 动词-ing.",
+    "point": "综合问答闯关",
+    "tips": "hobby 问爱好，season 问季节，weather 问天气；on Sunday 提示周日活动。列举时数清数量；Go back to 3. 表示返回第3格，不是后退3格。"
+  }
+}

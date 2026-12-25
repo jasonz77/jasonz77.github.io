@@ -1,0 +1,99 @@
+{
+  "id": "g4up-54-qingdao-u3-kp9",
+  "title": "乘法与除法的关系",
+  "bookId": "g4up-54-qingdao",
+  "unitNumber": 3,
+  "unitTitle": "三 快乐农场——运算律",
+  "kpIndex": 8,
+  "kpTotal": 16,
+  "questions": [
+    {
+      "answer": "7",
+      "difficulty": 1,
+      "explanation": "由8×7=56可得56÷8=7。",
+      "knowledge_point": "乘法与除法的关系",
+      "options": [],
+      "question": "已知8×7=56，求56÷8的商。填写准确的整数。",
+      "type": "calculation",
+      "id": 30049,
+      "score": 10
+    },
+    {
+      "answer": "9",
+      "difficulty": 1,
+      "explanation": "要求的因数等于72÷8=9，因为8×9=72。",
+      "knowledge_point": "乘法与除法的关系",
+      "options": [],
+      "question": "两个因数的积是72，其中一个因数是8，另一个因数是多少？填写准确的整数。",
+      "type": "calculation",
+      "id": 30050,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "54是积，6是非零因数，所以54÷6等于另一个因数9。",
+      "knowledge_point": "乘法与除法的关系",
+      "options": [],
+      "question": "判断：由6×9=54，可以得到54÷6=9。",
+      "type": "true_false",
+      "id": 30051,
+      "score": 10
+    },
+    {
+      "answer": "商×除数",
+      "difficulty": 1,
+      "explanation": "没有余数时，商与除数相乘应等于被除数。其他三种算式不能表示这一验算关系。",
+      "knowledge_point": "乘法与除法的关系",
+      "options": [
+        "商×除数",
+        "商+除数",
+        "商－除数",
+        "除数÷商"
+      ],
+      "question": "验算一道没有余数的除法时，下面哪个算式的结果应等于被除数？",
+      "type": "choice",
+      "id": 30052,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "0不能作除数。由15×0=0可以得到0÷15=0，但不能写成0÷0=15。",
+      "knowledge_point": "乘法与除法的关系",
+      "options": [],
+      "question": "判断：由15×0=0，可以得到0÷0=15。",
+      "type": "true_false",
+      "id": 30053,
+      "score": 10
+    },
+    {
+      "answer": "96÷16=6",
+      "difficulty": 2,
+      "explanation": "用积96除以非零因数16，得到另一个因数6。其余选项均不符合积与因数的关系，且等式不成立。",
+      "knowledge_point": "乘法与除法的关系",
+      "options": [
+        "96÷16=6",
+        "16÷96=6",
+        "96÷6=6",
+        "16÷6=96"
+      ],
+      "question": "根据16×6=96，下面哪一道除法算式正确？",
+      "type": "choice",
+      "id": 30054,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "没有找准乘法算式中的积和因数，把除法算式中的数放错位置。",
+      "误认为除法也有交换律，随意交换被除数与除数。",
+      "由含有0的乘法算式写出除数为0的除法算式。",
+      "有余数除法验算时漏加余数。"
+    ],
+    "core_concept": "乘法和除法互为逆运算。已知两个因数的积和其中一个非零因数，可以用除法求另一个因数。由一道两个因数都不为0的乘法算式，可以写出相应的两道除法算式；两个因数相同时，写出的两道除法算式相同。除数不能为0。",
+    "key_formula": "a×b=c；当a≠0时，c÷a=b；当b≠0时，c÷b=a",
+    "point": "乘法与除法的关系",
+    "tips": "先找积，再找作为除数的非零因数，按“积÷一个非零因数=另一个因数”列式。没有余数的除法可以用“商×除数=被除数”验算；有余数时还要加上余数。"
+  }
+}

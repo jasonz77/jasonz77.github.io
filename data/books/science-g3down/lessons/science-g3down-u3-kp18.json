@@ -1,0 +1,103 @@
+{
+  "id": "science-g3down-u3-kp18",
+  "title": "月球环境",
+  "bookId": "science-g3down",
+  "unitNumber": 3,
+  "unitTitle": "太阳、地球和月球",
+  "kpIndex": 17,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "空气",
+      "difficulty": 2,
+      "explanation": "月球周围几乎没有大气，因此没有人类可以呼吸的空气。",
+      "knowledge_point": "月球环境",
+      "options": [
+        "土地",
+        "阳光",
+        "引力",
+        "空气"
+      ],
+      "question": "月球上没有（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 18
+    },
+    {
+      "answer": "有",
+      "difficulty": 1,
+      "explanation": "月球有引力，只是引力比地球小。",
+      "knowledge_point": "月球环境",
+      "options": [],
+      "question": "月球有引力吗？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 109
+    },
+    {
+      "answer": "阳光",
+      "difficulty": 1,
+      "explanation": "太阳光可以照到月球表面，所以月球并不是没有阳光。",
+      "knowledge_point": "月球环境",
+      "options": [],
+      "question": "月球表面能被什么照亮？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 110
+    },
+    {
+      "answer": "岩石和尘土",
+      "difficulty": 2,
+      "explanation": "月球表面有岩石和尘土，但没有地球上那样的土壤和植物。",
+      "knowledge_point": "月球环境",
+      "options": [
+        "岩石和尘土",
+        "森林和草地",
+        "河流和湖泊",
+        "大片海洋"
+      ],
+      "question": "月球表面常见的地形物质是（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 111
+    },
+    {
+      "answer": "没有可供呼吸的空气",
+      "difficulty": 2,
+      "explanation": "月球几乎没有大气，人类不能不穿宇航服直接呼吸。",
+      "knowledge_point": "月球环境",
+      "options": [],
+      "question": "人到月球表面活动时，为什么要穿宇航服？请写出一个原因。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 112
+    },
+    {
+      "answer": "昼夜温差很大",
+      "difficulty": 3,
+      "explanation": "月球缺少大气调节和保持热量，因此白天和夜晚的表面温度相差很大。",
+      "knowledge_point": "月球环境",
+      "options": [
+        "昼夜温差很大",
+        "全年温度都一样",
+        "夜晚一定比白天暖和",
+        "没有昼夜变化"
+      ],
+      "question": "月球表面没有大气调节温度，可能会出现什么现象？",
+      "score": 5,
+      "type": "choice",
+      "id": 113
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "误以为月球上没有阳光；实际上阳光可以照到月球表面。",
+      "误以为月球没有引力；月球有引力，只是比地球小。",
+      "把月球表面的昼夜温差大，误解为月球上有空气。"
+    ],
+    "core_concept": "月球表面没有人类可以呼吸的大气，接近真空。月球有岩石、尘土和引力，也能被太阳照亮；但由于没有大气调节温度，月球表面昼夜温差很大。",
+    "key_formula": "月球表面：有岩石和尘土、有引力；没有可供呼吸的空气。",
+    "point": "月球环境",
+    "tips": "判断月球环境时，可以分别想一想空气、阳光、引力和地表：月球没有可供呼吸的空气，但有阳光、有引力，也有岩石和尘土。"
+  }
+}

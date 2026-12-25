@@ -1,0 +1,116 @@
+{
+  "id": "english-g4down-54-luke-u1-kp3",
+  "title": "I live in Beijing.",
+  "bookId": "english-g4down-54-luke",
+  "unitNumber": 1,
+  "unitTitle": "Unit 1 Countries",
+  "kpIndex": 2,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "Where do you live?",
+      "difficulty": 1,
+      "explanation": "要询问居住城市，应选Where do you live?；其余分别询问来源、姓名和女生来源。",
+      "knowledge_point": "I live in Beijing.",
+      "options": [
+        "What's your name?",
+        "Where are you from?",
+        "Where do you live?",
+        "Where's she from?"
+      ],
+      "question": "角色Amy想知道新朋友现在住在哪座城市，而不是来自哪个国家。她应使用哪个问句？",
+      "type": "choice",
+      "id": 10013,
+      "score": 10
+    },
+    {
+      "answer": "in",
+      "difficulty": 1,
+      "explanation": "表达住在某城市用live in；from用于来源，其他选项不能构成这里的正确表达。",
+      "knowledge_point": "I live in Beijing.",
+      "options": [
+        "from",
+        "is",
+        "in",
+        "are"
+      ],
+      "question": "角色Ben住在渥太华。补全他的介绍：I live ______ Ottawa.",
+      "type": "choice",
+      "id": 10014,
+      "score": 10
+    },
+    {
+      "answer": "beautiful",
+      "difficulty": 1,
+      "explanation": "题目明确要求表达美丽，应用beautiful；famous表示有名，live和from都不符合。",
+      "knowledge_point": "I live in Beijing.",
+      "options": [
+        "famous",
+        "beautiful",
+        "from",
+        "live"
+      ],
+      "question": "补全句子，使第二句表示“它很美丽”：I live in Beijing. It's ______.",
+      "type": "choice",
+      "id": 10015,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "from说明来源，live in说明居住地；一个人可以来自一个国家而住在另一个国家的城市。",
+      "knowledge_point": "I live in Beijing.",
+      "options": [],
+      "question": "判断：虚构角色说“I'm from France. I live in London.”，两句分别表达来源和居住地，并不互相矛盾。",
+      "type": "true_false",
+      "id": 10016,
+      "score": 10
+    },
+    {
+      "answer": "Washington D.C.",
+      "difficulty": 1,
+      "explanation": "Washington D.C.是本课城市名称；另外三个选项都是国家名称。",
+      "knowledge_point": "I live in Beijing.",
+      "options": [
+        "India",
+        "Washington D.C.",
+        "France",
+        "Australia"
+      ],
+      "question": "整理“城市名称”卡片时，下列哪一项应放入城市组，而不是国家组？",
+      "type": "choice",
+      "id": 10017,
+      "score": 10
+    },
+    {
+      "answer": "is",
+      "difficulty": 2,
+      "explanation": "London作为单个城市名称，使用is；are不匹配，live和from不能构成这里的评价句。",
+      "knowledge_point": "I live in Beijing.",
+      "options": [
+        "from",
+        "is",
+        "are",
+        "live"
+      ],
+      "question": "补全句子，表达“伦敦很有名”：London ______ famous.",
+      "type": "choice",
+      "id": 10018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "Where do you live?中的do不能省略。",
+      "表达居住地用live in，不能写成live from或漏掉in。",
+      "Where are you from?询问来源，Where do you live?询问居住地，不是同一个问题。",
+      "不能仅根据来源国家推断一个人的现居城市。",
+      "Beijing、Ottawa、London和Washington D.C.都要按教材形式书写。",
+      "评价城市时需要be动词，如London is famous.，不能写成London famous."
+    ],
+    "core_concept": "本课学习Beijing、Ottawa、London、Washington D.C.四个城市名称。用Where do you live?询问对方住在哪里，用I live in...回答；用It's beautiful.表示它很美丽，用城市名加is famous表示某城市很有名。同时区分来源与居住：I'm from...说明来自哪里，I live in...说明住在哪里。",
+    "key_formula": "Where do you live? — I live in + 城市名.；It's beautiful.；城市名 + is famous.",
+    "point": "I live in Beijing.",
+    "tips": "听清问题是在问from还是live。回答居住城市时使用完整的I live in...；书写时核对城市名大小写和Washington D.C.的缩写形式。beautiful是美丽的，famous是有名的，应依据明确语义选用。"
+  }
+}

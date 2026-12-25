@@ -1,0 +1,98 @@
+{
+  "id": "science-g5down-u1-kp11",
+  "title": "食物链",
+  "bookId": "science-g5down",
+  "unitNumber": 1,
+  "unitTitle": "生物与环境",
+  "kpIndex": 10,
+  "kpTotal": 28,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "箭头表示食物和能量流动的方向，从被吃的生物指向捕食者。",
+      "knowledge_point": "食物链",
+      "options": [],
+      "question": "在食物链中，箭头符号应该指向捕食者（吃的一方）。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "草→兔→狼",
+      "difficulty": 2,
+      "explanation": "草是生产者，兔吃草，狼吃兔；箭头从被吃者指向捕食者。阳光不是食物链中的生物。",
+      "knowledge_point": "食物链",
+      "options": [
+        "阳光→草→兔→狼",
+        "草←兔←狼",
+        "草→兔→狼",
+        "落叶→蚯蚓"
+      ],
+      "question": "下列食物链书写规范的是（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "草→蚱蜢→青蛙",
+      "difficulty": 1,
+      "explanation": "草是生产者，蚱蜢吃草，青蛙吃蚱蜢，因此箭头依次指向吃食物的生物。",
+      "knowledge_point": "食物链",
+      "options": [],
+      "question": "根据“蚱蜢吃草，青蛙吃蚱蜢”，写出一条食物链：________。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 81
+    },
+    {
+      "answer": "A",
+      "difficulty": 2,
+      "explanation": "水稻是植物，属于生产者；蝗虫吃水稻，青蛙吃蝗虫，蛇吃青蛙，鹰吃蛇，箭头应沿食物传递方向排列。",
+      "knowledge_point": "食物链",
+      "options": [
+        "水稻→蝗虫→青蛙→蛇→鹰",
+        "鹰→蛇→青蛙→蝗虫→水稻",
+        "水稻→青蛙→蝗虫→蛇→鹰",
+        "水稻→蝗虫→蛇→青蛙→鹰"
+      ],
+      "question": "水稻被蝗虫吃，蝗虫被青蛙吃，青蛙被蛇吃，蛇又被鹰吃。正确的食物链是（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 82
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "阳光是绿色植物制造养分所需的能量来源，但不是生物，通常不写在食物链中。",
+      "knowledge_point": "食物链",
+      "options": [],
+      "question": "食物链通常应该把阳光写在最前面，例如“阳光→草→兔”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 83
+    },
+    {
+      "answer": "草、兔、狼",
+      "difficulty": 2,
+      "explanation": "草是兔的食物，兔是狼的食物。若草的数量减少，兔可能更难获得食物，兔的数量可能减少，狼也可能因猎物减少而受到影响。",
+      "knowledge_point": "食物链",
+      "options": [],
+      "question": "食物链“草→兔→狼”中，如果草大量减少，最先直接受到食物影响的动物是________；这也可能进一步影响________的数量。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 84
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把阳光写进食物链；阳光是能量来源，不是生物。",
+      "把箭头方向写反；箭头表示食物和能量流动的方向，从被吃的生物指向吃它的生物。",
+      "把食物链写成没有起点和终点的环。"
+    ],
+    "core_concept": "食物链表示生物之间“谁被谁吃”的关系。通常从绿色植物等生产者开始，箭头从被吃的生物指向捕食者，表示食物和能量的传递方向。",
+    "key_formula": "生产者→初级消费者→次级消费者；例如：草→兔→狼。",
+    "point": "食物链",
+    "tips": "先找出能自己制造养分的绿色植物作为起点，再按“被谁吃”依次连接。检查箭头：它应从食物指向吃食物的生物。食物链一般不把阳光、空气和水写作链中的生物，也不把分解者随意接在链条末尾。"
+  }
+}

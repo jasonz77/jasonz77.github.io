@@ -1,0 +1,93 @@
+{
+  "id": "science-g1up-u2-kp21",
+  "title": "植物生存需求",
+  "bookId": "science-g1up",
+  "unitNumber": 2,
+  "unitTitle": "校园里的植物",
+  "kpIndex": 20,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "变黄并死亡",
+      "difficulty": 2,
+      "explanation": "多数绿色植物需要阳光来制造生长所需的养料。长期没有阳光，植物会长得不好，可能变黄并死亡。",
+      "knowledge_point": "植物生存需求",
+      "options": [
+        "长得更快",
+        "变红",
+        "变黄并死亡",
+        "没有变化"
+      ],
+      "question": "长期放在没有窗户且完全黑暗的黑屋子里的盆栽会？",
+      "score": 5,
+      "type": "choice",
+      "id": 18
+    },
+    {
+      "answer": "水",
+      "difficulty": 1,
+      "explanation": "植物需要水来维持生命和生长。长期得不到水，植物会枯萎。",
+      "knowledge_point": "植物生存需求",
+      "options": [],
+      "question": "植物长期得不到什么，容易枯萎？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 125
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "植物需要空气。空气中的一些成分参与植物制造养料等生命活动。",
+      "knowledge_point": "植物生存需求",
+      "options": [],
+      "question": "植物生存需要空气。（对或错）",
+      "score": 5,
+      "type": "true_false",
+      "id": 126
+    },
+    {
+      "answer": "适宜的温度",
+      "difficulty": 2,
+      "explanation": "植物通常需要在适合自己的温度下生长。温度太高或太低，都可能影响植物的生长。",
+      "knowledge_point": "植物生存需求",
+      "options": [],
+      "question": "除了水、空气和阳光，植物还需要什么样的温度才能较好地生长？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 127
+    },
+    {
+      "answer": "把植物移到有适当光照的地方，并按需要适量浇水",
+      "difficulty": 2,
+      "explanation": "植物长得不好可能与缺少阳光或水有关。提供适当光照并适量浇水，有助于植物生长；不同植物需要的光照和水量可能不同。",
+      "knowledge_point": "植物生存需求",
+      "options": [],
+      "question": "一盆植物放在暗处，土壤也很干。你可以怎样帮助它？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 128
+    },
+    {
+      "answer": "水太多可能让植物的根无法正常生长，反而伤害植物",
+      "difficulty": 3,
+      "explanation": "植物需要水，但并不是水越多越好。浇水过多时，土壤里空气变少，根可能受损，植物就会长得不好。",
+      "knowledge_point": "植物生存需求",
+      "options": [],
+      "question": "为什么给植物浇水不是越多越好？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 129
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为植物只需要阳光，不需要水和空气。",
+      "认为植物只要浇很多水就能长得好；水太多也可能伤害植物。",
+      "把植物的生存需要和生长条件混为一谈，忽略适宜的温度。"
+    ],
+    "core_concept": "植物生长和生存需要水、空气、阳光以及适宜的温度。不同植物需要的水和阳光多少可能不同，但长期缺少重要条件，植物就会生长不良，甚至死亡。",
+    "key_formula": "植物生存需要：水 + 空气 + 阳光 + 适宜的温度",
+    "point": "植物生存需求",
+    "tips": "观察植物时，可以留意叶片和土壤：土壤太干时适量浇水，把植物放在适合它的光照处，并避免温度过高或过低。不同植物的需要不完全相同，要根据植物的特点照料。"
+  }
+}

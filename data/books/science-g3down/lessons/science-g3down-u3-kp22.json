@@ -1,0 +1,88 @@
+{
+  "id": "science-g3down-u3-kp22",
+  "title": "影子工具",
+  "bookId": "science-g3down",
+  "unitNumber": 3,
+  "unitTitle": "太阳、地球和月球",
+  "kpIndex": 21,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "日晷",
+      "difficulty": 2,
+      "explanation": "日晷利用太阳照射下影子的方向和位置变化来判断时间。",
+      "knowledge_point": "影子工具",
+      "options": [],
+      "question": "古代人利用阳光下物体影子变化的规律制成的计时仪器叫（）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    },
+    {
+      "answer": "光被不透明物体挡住",
+      "difficulty": 1,
+      "explanation": "光沿直线传播时遇到不透明物体，会被挡住，因此在物体背光的一侧形成较暗的影子。",
+      "knowledge_point": "影子工具",
+      "options": [],
+      "question": "影子是因为光被（）而形成的。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 128
+    },
+    {
+      "answer": "影子",
+      "difficulty": 1,
+      "explanation": "不透明物体挡住光后，背光一侧会出现较暗的区域，这就是影子。",
+      "knowledge_point": "影子工具",
+      "options": [],
+      "question": "光照到不透明物体时，物体背光的一侧会出现（）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 129
+    },
+    {
+      "answer": "影子的方向通常与光源所在方向相反",
+      "difficulty": 2,
+      "explanation": "物体挡住光后，影子出现在背光的一侧，因此影子的方向通常与光源所在方向相反。",
+      "knowledge_point": "影子工具",
+      "options": [],
+      "question": "请说一说影子的方向和光源方向通常有什么关系。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 130
+    },
+    {
+      "answer": "影子的大小会变化",
+      "difficulty": 2,
+      "explanation": "改变光源、物体或屏幕之间的位置，影子可能变大或变小。",
+      "knowledge_point": "影子工具",
+      "options": [],
+      "question": "把手电筒靠近一个物体，观察物体在屏幕上的影子，影子的大小可能会怎样？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 131
+    },
+    {
+      "answer": "太阳位置变化，影子的位置和方向也会变化",
+      "difficulty": 3,
+      "explanation": "太阳在天空中的位置会随着时间变化，地面上物体影子的位置和方向也会随之变化。日晷正是利用这种规律计时。",
+      "knowledge_point": "影子工具",
+      "options": [],
+      "question": "日晷为什么能用来判断时间？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 132
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "影子不是物体本身，而是光被物体挡住后形成的较暗区域。",
+      "影子的方向通常与光源所在方向相反；不要把影子的方向和光源的方向混淆。",
+      "影子的大小会随光源、物体和屏幕之间的位置变化，不是固定不变的。"
+    ],
+    "core_concept": "影子工具是利用光和影子的规律制作或使用的工具。光照到不透明物体时，物体会挡住一部分光，在物体背光的一侧形成影子。日晷利用太阳位置变化时影子的方向和长短变化来判断时间；手电筒和屏幕也可以用来观察影子的形成和变化。",
+    "key_formula": "光照到不透明物体时，物体会挡住光，并在背光一侧形成影子。",
+    "point": "影子工具",
+    "tips": "观察影子时，可以改变光源、物体或屏幕的位置，比较影子的方向、大小和形状。制作简易日晷时，要把刻度固定在地面或底板上，并在不同时间观察影子的位置。"
+  }
+}

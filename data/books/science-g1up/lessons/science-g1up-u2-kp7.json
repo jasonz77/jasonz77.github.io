@@ -1,0 +1,96 @@
+{
+  "id": "science-g1up-u2-kp7",
+  "title": "科学观察方法",
+  "bookId": "science-g1up",
+  "unitNumber": 2,
+  "unitTitle": "校园里的植物",
+  "kpIndex": 6,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "科学绘画要根据实际观察到的特征来画，不能为了好看而随意添加或改变。",
+      "knowledge_point": "科学观察方法",
+      "options": [],
+      "question": "画植物时，我们应该把自己看到的细节如实画出来。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "先明确观察对象，再仔细观察并记录，能让观察更有目的，也不容易遗漏。",
+      "knowledge_point": "科学观察方法",
+      "options": [
+        "A. 先随便画一画",
+        "B. 先想好要观察什么，再仔细观察",
+        "C. 只听别人说"
+      ],
+      "question": "观察一片树叶时，怎样做更合适？",
+      "score": 2,
+      "type": "choice",
+      "id": 57
+    },
+    {
+      "answer": "眼睛",
+      "difficulty": 1,
+      "explanation": "观察树叶的颜色和形状，可以用眼睛看。",
+      "knowledge_point": "科学观察方法",
+      "options": [],
+      "question": "观察树叶的颜色和形状，主要用（　　）。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 58
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "观察要记录实际看到的内容；没有观察到的特征不能当作事实写下来。",
+      "knowledge_point": "科学观察方法",
+      "options": [],
+      "question": "观察时没有看清楚，也可以按照自己的想象把结果记录下来。",
+      "score": 2,
+      "type": "true_false",
+      "id": 59
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "记录观察到的实际变化，能帮助我们比较前后的不同；随意猜测不能代替观察记录。",
+      "knowledge_point": "科学观察方法",
+      "options": [
+        "A. 只写“它变了”",
+        "B. 记录前后实际看到的变化",
+        "C. 直接猜它以后会变成什么"
+      ],
+      "question": "观察豆芽的生长时，怎样记录比较好？",
+      "score": 2,
+      "type": "choice",
+      "id": 60
+    },
+    {
+      "answer": "颜色、形状、大小等",
+      "difficulty": 2,
+      "explanation": "观察时可以留意事物的多个特征，并把实际观察到的内容记录下来。",
+      "knowledge_point": "科学观察方法",
+      "options": [],
+      "question": "观察一个物体时，可以把它的哪些特征记录下来？请写出两种或更多。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 61
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只观察整体外形，忽略颜色、大小、形状等细节。",
+      "把猜想或想象当成观察到的事实。",
+      "观察后凭记忆描述，容易遗漏或记错。"
+    ],
+    "core_concept": "科学观察是用眼睛、耳朵、鼻子等感官，有目的地了解事物，并把实际看到、听到或感受到的现象如实记录下来。观察时可以比较、测量和画图；遇到不确定的地方，不要随意猜测。",
+    "key_formula": "科学观察：有目的地看、听、闻、摸（安全时）→注意细节→如实记录",
+    "point": "科学观察方法",
+    "tips": "观察前先想清楚要观察什么；观察时从整体到局部，留意颜色、形状、大小、数量和变化；可以用文字、图画或简单测量记录。观察有危险的物品时不要触碰或闻尝，要请老师帮助。"
+  }
+}

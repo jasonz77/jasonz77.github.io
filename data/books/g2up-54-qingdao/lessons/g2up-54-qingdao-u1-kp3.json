@@ -1,0 +1,98 @@
+{
+  "id": "g2up-54-qingdao-u1-kp3",
+  "title": "2的乘法口诀",
+  "bookId": "g2up-54-qingdao",
+  "unitNumber": 1,
+  "unitTitle": "一 看杂技——表内乘法（一）",
+  "kpIndex": 2,
+  "kpTotal": 11,
+  "questions": [
+    {
+      "answer": "8",
+      "difficulty": 1,
+      "explanation": "用二四得八，2×4=8。",
+      "knowledge_point": "2的乘法口诀",
+      "options": [],
+      "question": "计算2×4，填整数。",
+      "type": "calculation",
+      "id": 10013,
+      "score": 10
+    },
+    {
+      "answer": "二五一十",
+      "difficulty": 1,
+      "explanation": "5×2=10，对应二五一十；其余三句的结果分别为4、6、8。",
+      "knowledge_point": "2的乘法口诀",
+      "options": [
+        "二二得四",
+        "二三得六",
+        "二四得八",
+        "二五一十"
+      ],
+      "question": "计算5×2应使用哪句口诀？",
+      "type": "choice",
+      "id": 10014,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "2×3=6，2+2+2=6，两边相等。",
+      "knowledge_point": "2的乘法口诀",
+      "options": [],
+      "question": "判断：2×3=2+2+2。",
+      "type": "true_false",
+      "id": 10015,
+      "score": 10
+    },
+    {
+      "answer": "10",
+      "difficulty": 1,
+      "explanation": "每双2只，5双共有5个2，5×2=10。",
+      "knowledge_point": "2的乘法口诀",
+      "options": [],
+      "question": "有5双手套，每双2只，一共有多少只手套？以只为单位，填整数。",
+      "type": "calculation",
+      "id": 10016,
+      "score": 10
+    },
+    {
+      "answer": "4×2=8和2×4=8",
+      "difficulty": 2,
+      "explanation": "4辆，每辆2个车轮，共8个，两种因数顺序的乘法都正确。其余三项分别算出6、10、4，均不是4组每组2个的总数。",
+      "knowledge_point": "2的乘法口诀",
+      "options": [
+        "4×2=8和2×4=8",
+        "3×2=6和2×3=6",
+        "5×2=10和2×5=10",
+        "2×2=4和2×2=4"
+      ],
+      "question": "4辆玩具自行车，每辆有2个车轮。哪组乘法算式能求出车轮总数？",
+      "type": "choice",
+      "id": 10017,
+      "score": 10
+    },
+    {
+      "answer": "12",
+      "difficulty": 2,
+      "explanation": "5对有10根，再加1对的2根，10+2=12，也可以把6个2连加求和。",
+      "knowledge_point": "2的乘法口诀",
+      "options": [],
+      "question": "有6对小棒，每对2根。可以先求5对的根数，再加1对的根数。一共有多少根？以根为单位，填整数。",
+      "type": "calculation",
+      "id": 10018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把2×4当作2+4计算。",
+      "连加时漏掉一个2，导致组数与算式不对应。",
+      "成对计数时只数对数，没有求出物品总个数。"
+    ],
+    "core_concept": "每组有2个，1至5组分别有2、4、6、8、10个。对应口诀是一二得二、二二得四、二三得六、二四得八、二五一十。一句口诀可以计算相应的乘法；两个因数不同的，可以写出两种因数顺序的算式。遇到练习中的6个2，可以用连加或在5个2的基础上再加2推想。",
+    "key_formula": "1×2=2；2×2=4；3×2=6；4×2=8；5×2=10",
+    "point": "2的乘法口诀",
+    "tips": "先确定有几对或几组，再把每组2个对应到口诀。需要推想时可以按2、4、6、8、10依次往后数。"
+  }
+}

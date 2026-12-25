@@ -1,0 +1,103 @@
+{
+  "id": "g1up-54-qingdao-u3-kp8",
+  "title": "8、9的减法",
+  "bookId": "g1up-54-qingdao",
+  "unitNumber": 3,
+  "unitTitle": "三 走进花果山——10以内的加减法",
+  "kpIndex": 7,
+  "kpTotal": 19,
+  "questions": [
+    {
+      "answer": "5",
+      "difficulty": 1,
+      "explanation": "8可以分成3和5，所以8-3=5，只有5正确。",
+      "knowledge_point": "8、9的减法",
+      "options": [
+        "6",
+        "7",
+        "4",
+        "5"
+      ],
+      "question": "8颗糖分给同学3颗，还剩几颗糖？",
+      "type": "choice",
+      "id": 30043,
+      "score": 10
+    },
+    {
+      "answer": "3",
+      "difficulty": 1,
+      "explanation": "9可以分成6和3，所以9-6=3。",
+      "knowledge_point": "8、9的减法",
+      "options": [],
+      "question": "盒里有9支蜡笔，取出6支，还剩多少支？以支为单位，只填写整数。",
+      "type": "calculation",
+      "id": 30044,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "8-0=8，减去0时数量不变。",
+      "knowledge_point": "8、9的减法",
+      "options": [],
+      "question": "判断：8-0=0。",
+      "type": "true_false",
+      "id": 30045,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 1,
+      "explanation": "9可以分成5和4，所以9-5=4，只有4正确。",
+      "knowledge_point": "8、9的减法",
+      "options": [
+        "5",
+        "4",
+        "6",
+        "3"
+      ],
+      "question": "一共有9个气球，飞走5个，还剩几个气球？",
+      "type": "choice",
+      "id": 30046,
+      "score": 10
+    },
+    {
+      "answer": "3",
+      "difficulty": 2,
+      "explanation": "想5+3=8，所以8-5=3。",
+      "knowledge_point": "8、9的减法",
+      "options": [],
+      "question": "8本书拿走5本，还剩多少本书？以本为单位，只填写整数。",
+      "type": "calculation",
+      "id": 30047,
+      "score": 10
+    },
+    {
+      "answer": "2+6=8",
+      "difficulty": 2,
+      "explanation": "计算8-6时，可想6加几等于8。2+6=8说明差是2；其余三个等式的总数或已知部分不符合。",
+      "knowledge_point": "8、9的减法",
+      "options": [
+        "3+6=9",
+        "2+6=8",
+        "2+7=9",
+        "3+5=8"
+      ],
+      "question": "想加法计算8-6，下面哪个等式能直接帮助找到得数？",
+      "type": "choice",
+      "id": 30048,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把去掉的数量和剩下的数量混淆。",
+      "倒着数时多退或少退一步。",
+      "列减法时没有把整体放在减号前面。"
+    ],
+    "core_concept": "从8或9中去掉一部分，求剩下的部分，用减法。可以利用8、9的组成，也可以想几加上去掉的数量等于原来的数量。同一幅表示整体与两部分的图，可以联系加法和减法。",
+    "key_formula": "如：2+7=9，7+2=9，9-2=7，9-7=2。",
+    "point": "8、9的减法",
+    "tips": "先说清原来有多少、去掉多少、求什么，再列式。可以圈去相应数量的图形数剩下的，也可以在数线上向左退。最后用剩下的数量加上去掉的数量检查。"
+  }
+}

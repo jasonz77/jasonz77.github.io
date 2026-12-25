@@ -1,0 +1,93 @@
+{
+  "id": "g4up-54-qingdao-u8-kp3",
+  "title": "小数乘小数",
+  "bookId": "g4up-54-qingdao",
+  "unitNumber": 8,
+  "unitTitle": "八 今天我当家——小数乘法",
+  "kpIndex": 2,
+  "kpTotal": 10,
+  "questions": [
+    {
+      "answer": "1.512",
+      "difficulty": 2,
+      "explanation": "先算63×24=1512。0.63有两位小数，2.4有一位小数，共三位，所以积是1.512。",
+      "knowledge_point": "小数乘小数",
+      "options": [],
+      "question": "计算0.63×2.4，填写准确结果。",
+      "type": "calculation",
+      "id": 80013,
+      "score": 10
+    },
+    {
+      "answer": "2.52",
+      "difficulty": 1,
+      "explanation": "28×9=252，两个因数共有两位小数，点上小数点得到2.52。",
+      "knowledge_point": "小数乘小数",
+      "options": [],
+      "question": "计算2.8×0.9，填写准确结果。",
+      "type": "calculation",
+      "id": 80014,
+      "score": 10
+    },
+    {
+      "answer": "0.78",
+      "difficulty": 1,
+      "explanation": "13×6=78，两个因数共有两位小数，所以积为0.78；其余选项均把小数点位置点错。",
+      "knowledge_point": "小数乘小数",
+      "options": [
+        "0.078",
+        "0.78",
+        "7.8",
+        "78"
+      ],
+      "question": "1.3×0.6的准确结果是哪一个？",
+      "type": "choice",
+      "id": 80015,
+      "score": 10
+    },
+    {
+      "answer": "0.21",
+      "difficulty": 2,
+      "explanation": "35×6=210，两个因数共有三位小数，得到0.210，化简为0.21。",
+      "knowledge_point": "小数乘小数",
+      "options": [],
+      "question": "计算0.35×0.6，填写准确结果，并去掉小数末尾多余的0。",
+      "type": "calculation",
+      "id": 80016,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "1.2有一位小数，0.45有两位小数，共三位。整数积为540，点上小数点得到0.540，可化简为0.54。",
+      "knowledge_point": "小数乘小数",
+      "options": [],
+      "question": "判断：计算1.2×0.45时，先按整数乘法算出积，再从整数积的右边起数三位点上小数点。",
+      "type": "true_false",
+      "id": 80017,
+      "score": 10
+    },
+    {
+      "answer": "5.76",
+      "difficulty": 2,
+      "explanation": "总价=单价×质量，4.8×1.2=5.76元。",
+      "knowledge_point": "小数乘小数",
+      "options": [],
+      "question": "梨每千克4.8元，买1.2千克需要多少元？以元为单位，填写准确数值，不写单位。",
+      "type": "calculation",
+      "id": 80018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只数一个因数的小数位数，导致积的小数点位置错误。",
+      "竖式中部分积没有按整数乘法的数位要求对齐。",
+      "把化简前应点出的小数位数与化简后的实际小数位数混为一谈。"
+    ],
+    "core_concept": "小数乘小数可以转化为整数乘法。把两个因数分别扩大为整数，积也相应扩大；因此先按整数乘法计算，再根据两个因数原来共有的小数位数，从整数积的右边起数出相同位数点上小数点。位数不足时在前面补0。点好小数点后，积末尾的0可以化简，所以化简后的积的小数位数不一定等于两个因数的小数位数之和。",
+    "key_formula": "",
+    "point": "小数乘小数",
+    "tips": "先算整数积，再合计两个因数的小数位数，最后点小数点并化简。可用单价×质量的数量关系理解小数乘小数，不必先学习面积测量。"
+  }
+}

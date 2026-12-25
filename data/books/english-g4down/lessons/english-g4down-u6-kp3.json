@@ -1,0 +1,97 @@
+{
+  "id": "english-g4down-u6-kp3",
+  "title": "字母组合le在词尾的发音",
+  "bookId": "english-g4down",
+  "unitNumber": 6,
+  "unitTitle": "Shopping",
+  "kpIndex": 2,
+  "kpTotal": 3,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "apple、table、people 的词尾 le 中，l 通常发 /l/，e 不单独发音。",
+      "knowledge_point": "字母组合le在词尾的发音",
+      "options": [],
+      "question": "单词 apple, table, people 结尾处 le 的发音规律相同。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "let",
+      "difficulty": 2,
+      "explanation": "little、bubble、uncle 的 le 都位于词尾，l 发 /l/；let 中的 l 位于词首，不是词尾的 le。",
+      "knowledge_point": "字母组合le在词尾的发音",
+      "options": [
+        "little",
+        "bubble",
+        "uncle",
+        "let"
+      ],
+      "question": "下列哪个单词中 le 的位置和发音情况与其他三个不同？",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "/l/",
+      "difficulty": 1,
+      "explanation": "在 table 中，词尾 le 的 l 通常发 /l/，e 不单独发音。",
+      "knowledge_point": "字母组合le在词尾的发音",
+      "options": [],
+      "question": "table 这个单词词尾 le 中，字母 l 通常发音为 ____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 25
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "little 以 tle 结尾，词尾 le 中的 l 通常发 /l/，e 不单独发音。",
+      "knowledge_point": "字母组合le在词尾的发音",
+      "options": [],
+      "question": "little 中的 le 位于词尾，l 通常发 /l/。",
+      "score": 2,
+      "type": "true_false",
+      "id": 26
+    },
+    {
+      "answer": "A",
+      "difficulty": 2,
+      "explanation": "pencil 以 il 结尾，不是词尾 le；apple、uncle、table 的 le 都位于词尾，l 通常发 /l/。",
+      "knowledge_point": "字母组合le在词尾的发音",
+      "options": [
+        "apple",
+        "pencil",
+        "uncle",
+        "table"
+      ],
+      "question": "下列哪个单词不含词尾字母组合 le？",
+      "score": 3,
+      "type": "choice",
+      "id": 27
+    },
+    {
+      "answer": "e 不单独发音",
+      "difficulty": 2,
+      "explanation": "词尾 le 中，l 通常发 /l/，末尾的 e 通常不单独发音。",
+      "knowledge_point": "字母组合le在词尾的发音",
+      "options": [],
+      "question": "在 apple 这个单词中，词尾 le 里的字母 e 通常 ____。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 28
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把词尾的 le 看成一个整体发音；通常 e 不单独发音，l 发 /l/。",
+      "let 中的 l 在词首，不是词尾字母组合 le。"
+    ],
+    "core_concept": "许多英语单词以辅音字母加 le 结尾，如 apple、table、little。词尾的 le 中，字母 l 通常发 /l/，字母 e 不单独发音；前面的辅音与 l 连读。",
+    "key_formula": "辅音字母 + le 位于词尾时，通常读作“辅音 + /l/”，e 不单独发音。",
+    "point": "字母组合le在词尾的发音",
+    "tips": "读词时先找词尾的 le，再把前面的辅音与 /l/ 连起来读。可以比较 apple、table、little 等词，注意不要给词尾的 e 另加一个音。"
+  }
+}

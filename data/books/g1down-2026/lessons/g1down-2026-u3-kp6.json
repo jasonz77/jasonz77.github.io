@@ -1,0 +1,94 @@
+{
+  "id": "g1down-2026-u3-kp6",
+  "title": "简单的加、减法",
+  "bookId": "g1down-2026",
+  "unitNumber": 3,
+  "unitTitle": "100以内数的认识",
+  "kpIndex": 5,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "7个十，70",
+      "difficulty": 1,
+      "explanation": "40是4个十，30是3个十。4个十加3个十是7个十，所以40＋30＝70。",
+      "knowledge_point": "简单的加、减法",
+      "options": [
+        "4个十，40",
+        "7个十，70",
+        "3个十，30",
+        "7个一，7"
+      ],
+      "question": "计算40＋30，怎样想是正确的？",
+      "type": "choice",
+      "id": 30031,
+      "score": 10
+    },
+    {
+      "answer": "40",
+      "difficulty": 1,
+      "explanation": "90是9个十，减去5个十，剩4个十，就是40。",
+      "knowledge_point": "简单的加、减法",
+      "options": [],
+      "question": "计算：90－50＝多少？",
+      "type": "calculation",
+      "id": 30032,
+      "score": 10
+    },
+    {
+      "answer": "68",
+      "difficulty": 2,
+      "explanation": "6个盒子里共有60支，另有8支。60＋8＝68，也可以列8＋60＝68。6个十和8个一合起来是68。",
+      "knowledge_point": "简单的加、减法",
+      "options": [],
+      "question": "美术室有6盒蜡笔，每盒10支，另有8支散放的蜡笔。一共有多少支蜡笔？",
+      "type": "calculation",
+      "id": 30033,
+      "score": 10
+    },
+    {
+      "answer": "70",
+      "difficulty": 2,
+      "explanation": "79由7个十和9个一组成。取出9个一，剩7个十。79－9＝70。",
+      "knowledge_point": "简单的加、减法",
+      "options": [],
+      "question": "书架上有79本书，借走9本。还剩多少本？",
+      "type": "calculation",
+      "id": 30034,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 2,
+      "explanation": "从34盏中去掉已经装好的30盏，就是去掉3个十，剩4个一。34－30＝4。",
+      "knowledge_point": "简单的加、减法",
+      "options": [],
+      "question": "游园会要装好34盏小灯，已经装好30盏。还要装多少盏？",
+      "type": "calculation",
+      "id": 30035,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "52是5个十和2个一。52－2是去掉2个一，剩5个十，结果是50；52－50是去掉5个十，结果才是2。",
+      "knowledge_point": "简单的加、减法",
+      "options": [],
+      "question": "小明说：“52－2和52－50的结果相同。”小明说得对吗？",
+      "type": "true_false",
+      "id": 30036,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "算整十数加减法时漏写结果末尾的0。",
+      "把整十数加一位数误算成两个一位数相加。",
+      "从两位数中减去整十数后，错误地保留十位。",
+      "没有看清问题是在求总数、剩余数还是还缺多少。"
+    ],
+    "core_concept": "整十数加减法是几个十相加减。整十数加一位数，是把几个十和几个一合起来。相应的减法可以根据数的组成来想：去掉几个一，剩几个十；去掉几个十，剩几个一。",
+    "key_formula": "例如：20＋40＝60，60－20＝40；50＋7＝57，57－7＝50，57－50＝7。",
+    "point": "简单的加、减法",
+    "tips": "先说清有几个十、几个一，再计算。加法可以交换两个加数的位置；减法不能随意交换两个数的位置。"
+  }
+}

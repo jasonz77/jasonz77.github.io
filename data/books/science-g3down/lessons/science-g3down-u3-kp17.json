@@ -1,0 +1,102 @@
+{
+  "id": "science-g3down-u3-kp17",
+  "title": "水资源",
+  "bookId": "science-g3down",
+  "unitNumber": 3,
+  "unitTitle": "太阳、地球和月球",
+  "kpIndex": 16,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "海洋水",
+      "difficulty": 1,
+      "explanation": "海洋覆盖地球表面的大部分，海水占地球总水量的绝大部分。",
+      "knowledge_point": "水资源",
+      "options": [
+        "陆地水",
+        "海洋水",
+        "淡水",
+        "雨水"
+      ],
+      "question": "地球上的水主要以（）的形式存在。",
+      "score": 5,
+      "type": "choice",
+      "id": 17
+    },
+    {
+      "answer": "含盐较多，不能直接饮用",
+      "difficulty": 1,
+      "explanation": "海水是咸水，含有较多盐分，通常不能直接饮用。",
+      "knowledge_point": "水资源",
+      "options": [
+        "含盐较多，不能直接饮用",
+        "都是纯净水，可以直接饮用",
+        "全都储存在地下",
+        "比淡水更适合饮用"
+      ],
+      "question": "海水的主要特点是什么？",
+      "score": 5,
+      "type": "choice",
+      "id": 104
+    },
+    {
+      "answer": "河流和湖泊中的水",
+      "difficulty": 1,
+      "explanation": "河水、湖水通常属于淡水，是人们生活和生产用水的重要来源。",
+      "knowledge_point": "水资源",
+      "options": [
+        "海洋里的水",
+        "河流和湖泊中的水",
+        "咸水湖中的水",
+        "含盐很多的海水"
+      ],
+      "question": "下面哪一种通常属于淡水资源？",
+      "score": 5,
+      "type": "choice",
+      "id": 105
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "地球上的水虽然很多，但海洋水占大部分，含盐较多，不能直接饮用；可供人们利用的淡水资源有限，因此不能不加节制地使用。",
+      "knowledge_point": "水资源",
+      "options": [],
+      "question": "地球上的水很多，所以人们可以不加节制地使用淡水。（判断正误）",
+      "score": 5,
+      "type": "true_false",
+      "id": 106
+    },
+    {
+      "answer": "关紧水龙头",
+      "difficulty": 1,
+      "explanation": "用完水及时关紧水龙头，可以减少不必要的浪费。",
+      "knowledge_point": "水资源",
+      "options": [],
+      "question": "洗手后要及时（）水龙头。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 107
+    },
+    {
+      "answer": "不向河流、湖泊倾倒垃圾和污水",
+      "difficulty": 2,
+      "explanation": "垃圾和污水会污染水源。保护水资源不仅要节约用水，也要避免污染河流和湖泊。",
+      "knowledge_point": "水资源",
+      "options": [],
+      "question": "写出一种保护水资源的做法。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 108
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把地球上的水都当作可以直接饮用的淡水。",
+      "认为节约用水只需要少用水，不需要防止水污染。"
+    ],
+    "core_concept": "地球上的水资源包括海洋水、陆地水和大气水。海洋水占地球总水量的大部分，但含盐较多，不能直接饮用。人们生活和生产所需的淡水主要来自河流、湖泊和地下水等。淡水资源有限，我们应节约用水并保护水源。",
+    "key_formula": "可直接利用的淡水资源有限；节水与防止水污染都能帮助保护水资源。",
+    "point": "水资源",
+    "tips": "洗手时及时关水龙头；用洗菜水浇花；不向河流、湖泊倾倒垃圾或污水。"
+  }
+}

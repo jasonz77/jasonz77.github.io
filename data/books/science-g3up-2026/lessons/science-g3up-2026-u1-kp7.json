@@ -1,0 +1,107 @@
+{
+  "id": "science-g3up-2026-u1-kp7",
+  "title": "天气预报",
+  "bookId": "science-g3up-2026",
+  "unitNumber": 1,
+  "unitTitle": "天气",
+  "kpIndex": 6,
+  "kpTotal": 8,
+  "questions": [
+    {
+      "answer": "未来一段时间的天气情况",
+      "difficulty": 1,
+      "explanation": "天气预报预测未来天气，帮助人们提前准备。",
+      "knowledge_point": "天气预报",
+      "options": [
+        "昨天的天气记录",
+        "某处地面的形状",
+        "未来一段时间的天气情况",
+        "植物的生长速度"
+      ],
+      "question": "天气预报主要告诉我们什么？",
+      "type": "choice",
+      "id": 10037,
+      "score": 10
+    },
+    {
+      "answer": "最高气温和最低气温",
+      "difficulty": 1,
+      "explanation": "最高气温和最低气温都是天气预报中的气温信息。",
+      "knowledge_point": "天气预报",
+      "options": [
+        "月亮的形状和大小",
+        "河水的深度和宽度",
+        "最高气温和最低气温",
+        "树木的高度和年龄"
+      ],
+      "question": "天气预报中可能包含哪项气温信息？",
+      "type": "choice",
+      "id": 10038,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "广播、电视和手机都可以作为了解天气预报的途径。",
+      "knowledge_point": "天气预报",
+      "options": [],
+      "question": "我们可以通过广播、电视或手机了解天气预报。",
+      "type": "true_false",
+      "id": 10039,
+      "score": 10
+    },
+    {
+      "answer": "收集天气观测数据",
+      "difficulty": 2,
+      "explanation": "制作天气预报先要收集观测数据，再进行科学计算、分析等工作。",
+      "knowledge_point": "天气预报",
+      "options": [
+        "只凭一个人的感觉猜测",
+        "只看某地昨天的天气就发布",
+        "收集天气观测数据",
+        "先发布预报，再收集数据"
+      ],
+      "question": "按照本单元介绍的天气预报制作过程，首先需要做什么？",
+      "type": "choice",
+      "id": 10040,
+      "score": 10
+    },
+    {
+      "answer": "气象预报员讨论预报并作出必要修正",
+      "difficulty": 2,
+      "explanation": "天气会商是气象预报员在发布前讨论预报、作出必要修正的环节。",
+      "knowledge_point": "天气预报",
+      "options": [
+        "气象预报员讨论预报并作出必要修正",
+        "不分析数据就直接发布",
+        "只把昨天的天气复制为明天的预报",
+        "学生按喜好选择天气"
+      ],
+      "question": "制作天气预报时，“天气会商”指下列哪项工作？",
+      "type": "choice",
+      "id": 10041,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "观测记录描述已观测到的天气，预报描述未来可能出现的天气，两者不一定对应同一时间。",
+      "knowledge_point": "天气预报",
+      "options": [],
+      "question": "天气观测记录和天气预报一定完全相同，因为它们总是描述同一时间的天气。",
+      "type": "true_false",
+      "id": 10042,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把实地天气观测记录和未来天气预报当成完全相同的信息。",
+      "认为天气预报只靠计算机完成，不需要气象工作人员参与。"
+    ],
+    "core_concept": "天气预报提供未来一段时间的天气信息，常包含气温、天气现象、风等内容；人们可以据此安排活动。",
+    "key_formula": "无",
+    "point": "天气预报",
+    "tips": "读预报时留意时间、地点和天气信息；根据预报准备，也要留意实际天气变化。"
+  }
+}

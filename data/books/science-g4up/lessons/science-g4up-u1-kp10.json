@@ -1,0 +1,96 @@
+{
+  "id": "science-g4up-u1-kp10",
+  "title": "音高变化",
+  "bookId": "science-g4up",
+  "unitNumber": 1,
+  "unitTitle": "声音",
+  "kpIndex": 9,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "水越多，杯子和水整体振动时参与振动的质量通常越大，振动较慢，因此声音较低。",
+      "knowledge_point": "音高变化",
+      "options": [],
+      "question": "敲击盛水量不同的玻璃杯，水越多，发出的声音越高。",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "高",
+      "difficulty": 1,
+      "explanation": "物体振动越快，发出的声音音高越高。",
+      "knowledge_point": "音高变化",
+      "options": [],
+      "question": "物体振动得越快，发出的声音音调越（填“高”或“低”）。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 71
+    },
+    {
+      "answer": "振动快慢",
+      "difficulty": 1,
+      "explanation": "音高主要与发声物体的振动快慢有关；振动越快音高越高，振动越慢音高越低。",
+      "knowledge_point": "音高变化",
+      "options": [],
+      "question": "声音的高低叫作音高，它主要与发声物体的什么有关？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 72
+    },
+    {
+      "answer": "A",
+      "difficulty": 2,
+      "explanation": "较短的尺子伸出桌面的部分通常振动得更快，因此发出的声音音高较高。",
+      "knowledge_point": "音高变化",
+      "options": [
+        "A. 伸出桌面较短的部分",
+        "B. 伸出桌面较长的部分",
+        "C. 两者音高一定相同"
+      ],
+      "question": "用手拨动压在桌边的尺子，哪种情况下通常会听到较高的声音？",
+      "score": 2,
+      "type": "choice",
+      "id": 73
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "敲得更用力通常会让振动幅度变大，声音更响；音高主要由振动快慢决定，不能只凭敲击力度判断音高变化。",
+      "knowledge_point": "音高变化",
+      "options": [],
+      "question": "同一个物体敲得越用力，声音的音高一定越高。",
+      "score": 2,
+      "type": "true_false",
+      "id": 74
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "较细的橡皮筋通常更容易快速振动，因此拨动时往往发出较高的声音。比较时应尽量保持橡皮筋长度和松紧相同。",
+      "knowledge_point": "音高变化",
+      "options": [
+        "A. 较粗的橡皮筋",
+        "B. 较细的橡皮筋",
+        "C. 两者音高一定相同"
+      ],
+      "question": "两根长度和松紧程度相近的橡皮筋，拨动时哪根通常会发出较高的声音？",
+      "score": 2,
+      "type": "choice",
+      "id": 75
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把声音的高低和声音的强弱混为一谈：音高指声音高低，音量指声音强弱。",
+      "认为物体振动幅度越大，音高就越高；振动幅度主要影响声音强弱。",
+      "认为不同发声物体的音高只由一个因素决定；物体的长短、粗细、松紧，以及振动部分的大小等都可能影响音高。"
+    ],
+    "core_concept": "音高是声音的高低。物体振动得越快，音高越高；振动得越慢，音高越低。敲击或拨动不同物体时，物体的长短、粗细、松紧等会影响振动快慢，从而改变音高。",
+    "key_formula": "振动越快 → 音高越高；振动越慢 → 音高越低。",
+    "point": "音高变化",
+    "tips": "比较音高时，尽量使用同一种材料和相似的敲击力度，只改变一个条件并仔细聆听。可以观察橡皮筋、尺子或装有不同水量的杯子发出的声音。"
+  }
+}

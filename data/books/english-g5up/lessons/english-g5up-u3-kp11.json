@@ -1,0 +1,119 @@
+{
+  "id": "english-g5up-u3-kp11",
+  "title": "名词复数",
+  "bookId": "english-g5up",
+  "unitNumber": 3,
+  "unitTitle": "What would you like?",
+  "kpIndex": 10,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "potatoes",
+      "difficulty": 2,
+      "explanation": "potato 的复数形式是 potatoes，词尾加 es。some 后面可以接可数名词复数。",
+      "knowledge_point": "名词复数",
+      "options": [
+        "potatos",
+        "potato",
+        "potatoes",
+        "a potato"
+      ],
+      "question": "I often eat some _____ for lunch.",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "books",
+      "difficulty": 1,
+      "explanation": "book 是一般情况，复数形式在词尾加 s，变为 books。",
+      "knowledge_point": "名词复数",
+      "options": [
+        "book",
+        "books",
+        "bookes",
+        "a books"
+      ],
+      "question": "There are three _____ on the desk.",
+      "score": 5,
+      "type": "choice",
+      "id": 73
+    },
+    {
+      "answer": "babies",
+      "difficulty": 2,
+      "explanation": "baby 以辅音字母加 y 结尾，变 y 为 i，再加 es，构成 babies。",
+      "knowledge_point": "名词复数",
+      "options": [
+        "babys",
+        "babies",
+        "babyes",
+        "baby"
+      ],
+      "question": "The two _____ are sleeping.",
+      "score": 5,
+      "type": "choice",
+      "id": 74
+    },
+    {
+      "answer": "buses",
+      "difficulty": 2,
+      "explanation": "bus 以 s 结尾，复数形式加 es，变为 buses。",
+      "knowledge_point": "名词复数",
+      "options": [
+        "buss",
+        "buses",
+        "busses",
+        "bus"
+      ],
+      "question": "Many _____ stop near our school.",
+      "score": 5,
+      "type": "choice",
+      "id": 75
+    },
+    {
+      "answer": "children",
+      "difficulty": 3,
+      "explanation": "child 的复数形式是不规则变化 children，不能写成 childs。",
+      "knowledge_point": "名词复数",
+      "options": [
+        "childs",
+        "childes",
+        "children",
+        "child"
+      ],
+      "question": "The _____ are playing in the garden.",
+      "score": 5,
+      "type": "choice",
+      "id": 76
+    },
+    {
+      "answer": "sheep",
+      "difficulty": 2,
+      "explanation": "sheep 的单数和复数形式相同。句中的 two 表示两只，因此仍用 sheep。",
+      "knowledge_point": "名词复数",
+      "options": [
+        "sheeps",
+        "sheep",
+        "sheepes",
+        "a sheep"
+      ],
+      "question": "We saw two _____ on the farm.",
+      "score": 5,
+      "type": "choice",
+      "id": 77
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "以辅音字母加 y 结尾的名词，通常把 y 改成 i 再加 es，如 baby → babies；以元音字母加 y 结尾的名词，直接加 s，如 toy → toys。",
+      "以 s、x、ch、sh 结尾的名词，通常加 es，如 bus → buses。",
+      "有些名词的复数形式不规则，需要单独记忆，如 child → children、man → men。",
+      "有些名词的单复数形式相同，如 sheep → sheep。"
+    ],
+    "core_concept": "名词复数表示两个或两个以上的人、事物或动物。多数可数名词在单数形式后加 s 或 es；部分名词有拼写变化或不规则形式。",
+    "key_formula": "一般情况：名词 + s；以 s、x、ch、sh 结尾：名词 + es；辅音字母 + y 结尾：变 y 为 i，再加 es；以 o 结尾的部分名词加 es，如 potato → potatoes。",
+    "point": "名词复数",
+    "tips": "做题时先判断名词是否需要用复数，再观察词尾并套用相应规则。遇到不规则变化时要记住特殊形式；表示数量的 some、many 等后面通常接可数名词复数。"
+  }
+}

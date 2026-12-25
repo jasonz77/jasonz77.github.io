@@ -1,0 +1,103 @@
+{
+  "id": "english-g5down-54-luke-u2-exam",
+  "title": "第 2 单元挑战",
+  "bookId": "english-g5down-54-luke",
+  "unitNumber": 2,
+  "unitTitle": "Unit 2 Good Behaviour",
+  "kpIndex": 5,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "wait in line",
+      "difficulty": 2,
+      "explanation": "wait in line表示“排队等候”；cross the street表示过街，get off表示下车，take a picture表示拍照，均不符合指定意思。",
+      "knowledge_point": "Lesson 1 Let's stop and wait.",
+      "options": [
+        "cross the street",
+        "get off",
+        "wait in line",
+        "take a picture"
+      ],
+      "question": "选择表示“排队等候”的英语短语，完成文明乘车提示：Please ______. Don't push.",
+      "type": "choice",
+      "id": 29001,
+      "score": 10
+    },
+    {
+      "answer": "Don't put your bag on the seat.",
+      "difficulty": 2,
+      "explanation": "题目要求提醒不要用书包占座，只有Don't put your bag on the seat.准确表达这个意思；其余分别涉及喧哗、跑动和推挤。",
+      "knowledge_point": "Lesson 2 Don't shout, please.",
+      "options": [
+        "Don't shout on the bus.",
+        "Don't run on the bus.",
+        "Don't push other people.",
+        "Don't put your bag on the seat."
+      ],
+      "question": "公共汽车上有人把书包放在座位上占座。选择准确表达“不要把你的书包放在座位上”的提醒。",
+      "type": "choice",
+      "id": 29002,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "Don't feed it.表示不要喂它；Don't feed them too much.表示不要给它们喂得太多，两句的限制程度不同。",
+      "knowledge_point": "Lesson 3 They are in the zoo.",
+      "options": [],
+      "question": "判断正误：“Don't feed it.”和“Don't feed them too much.”都表示“完全不能喂食”。",
+      "type": "true_false",
+      "id": 29003,
+      "score": 10
+    },
+    {
+      "answer": "potato",
+      "difficulty": 2,
+      "explanation": "教材重音标记显示potato的重音在第二个音节；holiday、difficult和hospital的重音都在第一个音节。",
+      "knowledge_point": "Lesson 4 Again, please!",
+      "options": [
+        "holiday",
+        "potato",
+        "difficult",
+        "hospital"
+      ],
+      "question": "按本单元的单词重音练习，下面哪个词的重音在第二个音节？",
+      "type": "choice",
+      "id": 29004,
+      "score": 10
+    },
+    {
+      "answer": "please → thank you",
+      "difficulty": 2,
+      "explanation": "先请求别人递书，用please；对方递来书后表达感谢，用thank you。其余选项的顺序或交际功能不符合题意。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "thank you → please",
+        "please → thank you",
+        "sorry → sorry",
+        "thank you → thank you"
+      ],
+      "question": "你先礼貌地请同伴递给你一本书，收到书后再感谢同伴。两次应依次使用哪组礼貌用语？",
+      "type": "choice",
+      "id": 29005,
+      "score": 10
+    },
+    {
+      "answer": "不拿其他孩子的东西",
+      "difficulty": 2,
+      "explanation": "not to take表示“不拿”，the things of other children表示“其他孩子的东西”；不能理解为不分享、不爱护或不带自己的物品。",
+      "knowledge_point": "Lesson 4 Again, please!",
+      "options": [
+        "不爱护其他孩子的花",
+        "不拿其他孩子的东西",
+        "不和其他孩子分享玩具",
+        "不带自己的东西"
+      ],
+      "question": "阅读句子“There I learned not to take the things of other children.”，选择其中“not to take the things of other children”的正确意思。",
+      "type": "choice",
+      "id": 29006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

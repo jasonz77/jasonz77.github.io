@@ -1,0 +1,96 @@
+{
+  "id": "g2up-2026-u2-kp6",
+  "title": "1～6乘法整理和复习",
+  "bookId": "g2up-2026",
+  "unitNumber": 2,
+  "unitTitle": "1～6的表内乘法",
+  "kpIndex": 5,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "id": 31,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "1～6乘法整理和复习",
+      "question": "每袋4颗糖，买3袋，求共有几颗，应选哪个算式？",
+      "options": [
+        "4×3",
+        "4+3",
+        "4-3",
+        "4×4"
+      ],
+      "answer": "4×3",
+      "explanation": "每份4颗，共3份，用乘法。"
+    },
+    {
+      "id": 32,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "1～6乘法整理和复习",
+      "question": "2×6+3等于多少？",
+      "options": [],
+      "answer": "15",
+      "explanation": "先乘后加：12+3=15。"
+    },
+    {
+      "id": 33,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "1～6乘法整理和复习",
+      "question": "6×6-6等于多少？",
+      "options": [],
+      "answer": "30",
+      "explanation": "36-6=30，也就是5个6。"
+    },
+    {
+      "id": 34,
+      "type": "true_false",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "1～6乘法整理和复习",
+      "question": "有5朵红花和3朵黄花，求总朵数应算5×3。",
+      "options": [],
+      "answer": "错",
+      "explanation": "两种花的数量相加，5+3=8。"
+    },
+    {
+      "id": 35,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "1～6乘法整理和复习",
+      "question": "每条船坐4人，5条船全部坐满，共有几人？",
+      "options": [],
+      "answer": "20",
+      "explanation": "4×5=20。"
+    },
+    {
+      "id": 36,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "1～6乘法整理和复习",
+      "question": "哪两个算式的结果相同？",
+      "options": [
+        "3×4和4×3",
+        "2×3和2+3",
+        "5×2和5+2",
+        "6×2和6-2"
+      ],
+      "answer": "3×4和4×3",
+      "explanation": "交换乘数位置，积不变。"
+    }
+  ],
+  "knowledge": {
+    "point": "1～6乘法整理和复习",
+    "core_concept": "根据每份数和份数选择乘法，把算式、口诀与实际问题联系起来。",
+    "key_formula": "每份数×份数=总数。",
+    "common_mistakes": [
+      "求两个不同数量的和用加法，不要看到两个数就用乘法。"
+    ],
+    "tips": "先说清每个数表示什么，再列式。"
+  }
+}

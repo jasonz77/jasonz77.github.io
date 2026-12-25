@@ -1,0 +1,99 @@
+{
+  "id": "g2down-2026-u5-exam",
+  "title": "复习与关联挑战",
+  "bookId": "g2down-2026",
+  "unitNumber": 5,
+  "unitTitle": "复习与关联",
+  "unitLabel": "复习与关联",
+  "kpIndex": 6,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "3:25",
+      "difficulty": 1,
+      "explanation": "10分加15分是25分，结束时是下午3:25。",
+      "knowledge_point": "综合复习整时、几时几分与经过时间",
+      "options": [
+        "3:15",
+        "3:25",
+        "3:20",
+        "3:30"
+      ],
+      "question": "活动从下午3:10开始，经过15分钟结束。结束时是下午几时几分？",
+      "type": "choice",
+      "id": 59001,
+      "score": 10
+    },
+    {
+      "answer": "7",
+      "difficulty": 1,
+      "explanation": "28÷4＝7，可以装满7盒。",
+      "knowledge_point": "联系平均分、乘除关系和有余数除法",
+      "options": [
+        "6",
+        "7",
+        "9",
+        "8"
+      ],
+      "question": "有28个苹果，每盒装4个。可以装满几盒？",
+      "type": "choice",
+      "id": 59002,
+      "score": 10
+    },
+    {
+      "answer": "4008",
+      "difficulty": 1,
+      "explanation": "4个千是4000，8个一是8，合起来是4008。",
+      "knowledge_point": "复习万以内数的读写、组成与大小比较",
+      "options": [],
+      "question": "写出由4个千和8个一组成的数。",
+      "type": "calculation",
+      "id": 59003,
+      "score": 10
+    },
+    {
+      "answer": "162",
+      "difficulty": 2,
+      "explanation": "借出后剩245－87＝158本，再买进4本，现在有158＋4＝162本。",
+      "knowledge_point": "综合运用万以内加减法解决问题",
+      "options": [
+        "162",
+        "166",
+        "158",
+        "152"
+      ],
+      "question": "图书角原有245本书，借出87本后又买进4本。现在有多少本书？",
+      "type": "choice",
+      "id": 59004,
+      "score": 10
+    },
+    {
+      "answer": "5",
+      "difficulty": 2,
+      "explanation": "只需使用人数：103－98＝5人。开放时间与人数之差无关。",
+      "knowledge_point": "从图表和情境中筛选条件并提出问题",
+      "options": [
+        "3",
+        "103",
+        "5",
+        "98"
+      ],
+      "question": "参观记录：周一有98人，周二有103人；周一开放4小时，周二开放5小时。周二比周一多多少人？",
+      "type": "choice",
+      "id": 59005,
+      "score": 10
+    },
+    {
+      "answer": "4000",
+      "difficulty": 2,
+      "explanation": "按四舍五入法取整千数，1810约是2000，2240约是2000。2000＋2000＝4000，大约共4000张。",
+      "knowledge_point": "万以内数的近似数与加减法估算",
+      "options": [],
+      "question": "印刷室上午印了1810张宣传单，下午印了2240张。先把两个数按四舍五入法取整千数，再估算一天大约印了多少张。",
+      "type": "calculation",
+      "id": 59006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

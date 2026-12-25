@@ -1,0 +1,94 @@
+{
+  "id": "science-g6down-u2-kp18",
+  "title": "动物的变异",
+  "bookId": "science-g6down",
+  "unitNumber": 2,
+  "unitTitle": "生物的多样性",
+  "kpIndex": 17,
+  "kpTotal": 18,
+  "questions": [
+    {
+      "answer": "变异",
+      "difficulty": 1,
+      "explanation": "同一种群中的不同个体在形态特征等方面存在差异，这种现象叫做变异。",
+      "knowledge_point": "动物的变异",
+      "options": [],
+      "question": "同一种群中的不同个体在形态特征上存在的差异叫做（ ）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    },
+    {
+      "answer": "毛色、体形、耳朵形状等（答出一种即可）",
+      "difficulty": 1,
+      "explanation": "同一种动物的不同个体可能在多种特征上有差异，如颜色、体形或器官形状。",
+      "knowledge_point": "动物的变异",
+      "options": [],
+      "question": "举出一种同一种动物不同个体之间可能存在的差异。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 104
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "变异指同一种动物不同个体之间的差异，是生物普遍存在的现象。",
+      "knowledge_point": "动物的变异",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "同一种动物的不同个体之间可能存在差异，这种现象叫做变异。",
+      "score": 5,
+      "type": "true_false",
+      "id": 105
+    },
+    {
+      "answer": "错误",
+      "difficulty": 2,
+      "explanation": "有些变异能遗传给后代，有些变异主要由环境造成，不一定能遗传。",
+      "knowledge_point": "动物的变异",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "动物身上出现的所有变异都一定会遗传给后代。",
+      "score": 5,
+      "type": "true_false",
+      "id": 106
+    },
+    {
+      "answer": "遗传",
+      "difficulty": 2,
+      "explanation": "有些个体差异与遗传有关，能够由亲代传给后代；但并非所有变异都能遗传。",
+      "knowledge_point": "动物的变异",
+      "options": [],
+      "question": "有些动物的变异与（ ）有关，可能传给后代。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 107
+    },
+    {
+      "answer": "小兔子的毛色不同属于同一种动物个体间的差异，因此是变异。",
+      "difficulty": 2,
+      "explanation": "题目比较的是同一种动物——兔子，不同个体的毛色存在差异，符合变异的含义。",
+      "knowledge_point": "动物的变异",
+      "options": [],
+      "question": "同一窝小兔中，有的毛色是白色，有的是灰色。这种差异属于什么现象？为什么？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 108
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把个体间的差异都看作变异：比较时应先确认它们属于同一种动物。",
+      "动物的变异不只体现在外形上，也可以体现在颜色、体形、行为或生理特征上。",
+      "变异有的能遗传给后代，有的主要由环境造成，不一定会遗传。"
+    ],
+    "core_concept": "同一种动物的不同个体之间，常会在毛色、体形、耳朵形状等特征上有所不同，这种现象叫做变异。变异是生物普遍存在的现象。变异可能与遗传有关，也可能受环境影响；有些变异能够遗传，有些则不能。",
+    "key_formula": "变异：同一种动物不同个体之间的差异。",
+    "point": "动物的变异",
+    "tips": "观察动物变异时，先确定比较对象属于同一种动物，再比较同一类特征。例如，比较同一品种猫的毛色或同一群兔子的耳朵长度。讨论变异原因时，可以分别考虑遗传因素和环境因素。"
+  }
+}

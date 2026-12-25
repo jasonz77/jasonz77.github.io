@@ -1,0 +1,103 @@
+{
+  "id": "english-g6up-u7-kp6",
+  "title": "寓言故事要素",
+  "bookId": "english-g6up",
+  "unitNumber": 7,
+  "unitTitle": "Recycle & Summary",
+  "kpIndex": 5,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "Setting 指故事发生的时间和地点或环境；Characters 才是故事中的角色。",
+      "knowledge_point": "寓言故事要素",
+      "options": [],
+      "question": "寓言故事中的 “Setting” 通常指的是故事中的角色。",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "Characters 是故事中参与事件的人物或动物；故事想告诉读者的道理是 Moral。",
+      "knowledge_point": "寓言故事要素",
+      "options": [
+        "A. 故事发生的地点",
+        "B. 故事中的人物或动物",
+        "C. 故事的寓意",
+        "D. 故事发生的时间"
+      ],
+      "question": "“Characters” 在故事要素中指什么？",
+      "score": 2,
+      "type": "choice",
+      "id": 52
+    },
+    {
+      "answer": "Moral",
+      "difficulty": 1,
+      "explanation": "Moral 指寓言故事表达的道理或教训。",
+      "knowledge_point": "寓言故事要素",
+      "options": [],
+      "question": "寓言故事想告诉读者的道理或教训叫作 ______。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 53
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "故事发生的地点和环境属于 Setting；Plot 指故事中发生的事件及其发展。",
+      "knowledge_point": "寓言故事要素",
+      "options": [
+        "A. Characters",
+        "B. Setting",
+        "C. Plot",
+        "D. Moral"
+      ],
+      "question": "“一只乌鸦站在树枝上”主要交代了哪个故事要素？",
+      "score": 2,
+      "type": "choice",
+      "id": 54
+    },
+    {
+      "answer": "狐狸想吃葡萄，但够不到；它离开时说葡萄是酸的。寓意是：得不到的东西，有时会被说成不好。",
+      "difficulty": 2,
+      "explanation": "狐狸是角色，葡萄园是背景，狐狸尝试摘葡萄又放弃是情节；从它的言行可以推断出寓意。",
+      "knowledge_point": "寓言故事要素",
+      "options": [],
+      "question": "一只狐狸在葡萄园里看见一串葡萄，跳了好几次也够不到。它离开时说：“那些葡萄一定是酸的。”请写出故事的主要情节和寓意。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 55
+    },
+    {
+      "answer": "C",
+      "difficulty": 2,
+      "explanation": "故事发生的事件及其先后发展构成 Plot。角色是 Characters，地点或环境是 Setting，道理是 Moral。",
+      "knowledge_point": "寓言故事要素",
+      "options": [
+        "A. Characters",
+        "B. Setting",
+        "C. Plot",
+        "D. Moral"
+      ],
+      "question": "故事中“发生了什么事”以及事件怎样发展，主要属于哪个要素？",
+      "score": 2,
+      "type": "choice",
+      "id": 56
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 Setting（故事背景）误认为 Characters（角色）。",
+      "只复述故事情节，没有指出寓言想告诉读者的道理。",
+      "认为寓言中的人物只能是动物；寓言也可以用人或其他事物作为角色。"
+    ],
+    "core_concept": "寓言故事通常篇幅较短，通过角色经历的事件表达一个道理或教训。阅读时可以关注角色（Characters）、背景（Setting）、情节（Plot）和寓意（Moral）。",
+    "key_formula": "寓言故事要素：Characters（角色）＋ Setting（背景）＋ Plot（情节）＋ Moral（寓意）",
+    "point": "寓言故事要素",
+    "tips": "读完故事后，可以依次思考：谁参加了故事？故事发生在哪里、什么时候？发生了什么事？故事想告诉我们什么道理？寓意有时会直接写出，有时需要根据角色的选择和结果来推断。"
+  }
+}

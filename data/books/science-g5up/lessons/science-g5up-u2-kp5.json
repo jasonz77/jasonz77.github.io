@@ -1,0 +1,92 @@
+{
+  "id": "science-g5up-u2-kp5",
+  "title": "地球内部结构",
+  "bookId": "science-g5up",
+  "unitNumber": 2,
+  "unitTitle": "地球表面的变化",
+  "kpIndex": 4,
+  "kpTotal": 27,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "地壳是地球的最外层；地球中心部分是地核。",
+      "knowledge_point": "地球内部结构",
+      "options": [],
+      "question": "地壳是地球的中心部分，离地面最远。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "地壳、地幔、地核",
+      "difficulty": 1,
+      "explanation": "从地球表面向中心，主要结构依次是地壳、地幔和地核。",
+      "knowledge_point": "地球内部结构",
+      "options": [],
+      "question": "地球内部由外向内主要分为______、______和______。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 48
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "地幔位于地壳下面、地核外面，因此在地壳与地核之间。",
+      "knowledge_point": "地球内部结构",
+      "options": [
+        "A. 地壳",
+        "B. 地幔",
+        "C. 地核"
+      ],
+      "question": "地球内部哪一层位于地壳与地核之间？",
+      "score": 2,
+      "type": "choice",
+      "id": 49
+    },
+    {
+      "answer": "外核和内核",
+      "difficulty": 2,
+      "explanation": "地核是地球的中心部分，可以分为外核和内核。",
+      "knowledge_point": "地球内部结构",
+      "options": [],
+      "question": "地核可以分为哪两部分？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 50
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "地球内部结构图通常是示意图，帮助人们理解各层的位置，并不一定按真实厚度比例绘制。",
+      "knowledge_point": "地球内部结构",
+      "options": [],
+      "question": "地球内部结构示意图中的各层厚度一定按真实比例绘制。",
+      "score": 2,
+      "type": "true_false",
+      "id": 51
+    },
+    {
+      "answer": "地壳 → 地幔 → 地核",
+      "difficulty": 2,
+      "explanation": "从地球外部向中心，先经过地壳，再经过地幔，最后到达地核。",
+      "knowledge_point": "地球内部结构",
+      "options": [],
+      "question": "把地壳、地幔、地核按从外向内的顺序排列。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 52
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把地壳误认为地球最厚或最里面的一层。",
+      "认为地幔是地球中心，或忽略地核还可分为外核和内核。",
+      "把地球内部结构图当作实际大小的比例图。"
+    ],
+    "core_concept": "地球由外向内大致分为地壳、地幔和地核。地壳是最外层，地幔位于地壳与地核之间，地核是地球的中心部分。地核又分为外核和内核。科学家通过地震波等证据研究地球内部；常见结构示意图通常不是按真实厚度比例绘制的。",
+    "key_formula": "由外向内：地壳 → 地幔 → 地核（外核、内核）",
+    "point": "地球内部结构",
+    "tips": "记忆顺序可以从脚下往地心想：先是薄薄的地壳，再到地幔，最后到地核。看结构示意图时，注意图中各层的相对位置，不要把示意图的宽度当成真实厚度。"
+  }
+}

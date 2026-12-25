@@ -1,0 +1,99 @@
+{
+  "id": "g2up-54-qingdao-u3-kp9",
+  "title": "表内乘法竖式",
+  "bookId": "g2up-54-qingdao",
+  "unitNumber": 3,
+  "unitTitle": "三 凯蒂学艺——表内乘法（二）",
+  "kpIndex": 8,
+  "kpTotal": 14,
+  "questions": [
+    {
+      "answer": "21",
+      "difficulty": 1,
+      "explanation": "用口诀“三七二十一”求得7×3=21，竖式横线下写21，个位1与因数个位对齐。",
+      "knowledge_point": "表内乘法竖式",
+      "options": [],
+      "question": "用竖式计算7×3。答案只写积的数字。",
+      "type": "calculation",
+      "id": 30049,
+      "score": 10
+    },
+    {
+      "answer": "第二个因数的左边",
+      "difficulty": 1,
+      "explanation": "乘法竖式的乘号写在第二个因数左边，不写在第一个因数右边、积右边或横线上方正中间。",
+      "knowledge_point": "表内乘法竖式",
+      "options": [
+        "第二个因数的左边",
+        "第一个因数的右边",
+        "积的右边",
+        "横线上方的正中间，代替第二个因数"
+      ],
+      "question": "书写一位数乘一位数的标准乘法竖式时，乘号应写在哪里？",
+      "type": "choice",
+      "id": 30050,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "8×4=32，积的个位2应与因数的个位对齐，不是把十位3与它们对齐。",
+      "knowledge_point": "表内乘法竖式",
+      "options": [],
+      "question": "判断：写8×4的竖式时，应把积32中的3写在因数4的正下方，使3与4对齐。",
+      "type": "true_false",
+      "id": 30051,
+      "score": 10
+    },
+    {
+      "answer": "24",
+      "difficulty": 1,
+      "explanation": "6×4=24，横线下写24，个位4与两个因数的个位对齐。",
+      "knowledge_point": "表内乘法竖式",
+      "options": [],
+      "question": "用竖式计算6×4。答案只写积的数字。",
+      "type": "calculation",
+      "id": 30052,
+      "score": 10
+    },
+    {
+      "answer": "42",
+      "difficulty": 1,
+      "explanation": "6×7=42，横线下写42，个位2与两个因数的个位对齐。",
+      "knowledge_point": "表内乘法竖式",
+      "options": [],
+      "question": "用竖式计算6×7。答案只写积的数字。",
+      "type": "calculation",
+      "id": 30053,
+      "score": 10
+    },
+    {
+      "answer": "因数",
+      "difficulty": 1,
+      "explanation": "相乘的两个数叫因数，5和8都是因数。积是40，乘号和横线都是书写符号，不是这两个数的名称。",
+      "knowledge_point": "表内乘法竖式",
+      "options": [
+        "积",
+        "横线",
+        "乘号",
+        "因数"
+      ],
+      "question": "计算5×8的乘法竖式中，上下排列的5和8都叫什么？",
+      "type": "choice",
+      "id": 30054,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "乘号的位置写错，或漏写横线。",
+      "两个一位数因数没有按个位上下对齐。",
+      "两位数的积写偏，没有把积的个位与因数的个位对齐。",
+      "混淆因数和积，或写好格式后没有用口诀检查计算结果。"
+    ],
+    "core_concept": "一位数乘一位数也可以写成竖式。两个因数上下排列，个位对齐；乘号写在第二个因数的左边；第二个因数下方画横线；积写在横线下方，积的个位与两个因数的个位对齐。若积是两位数，十位写在个位左边。用已学乘法口诀求积。",
+    "key_formula": "",
+    "point": "表内乘法竖式",
+    "tips": "按“写因数、写乘号、画横线、用口诀求积、检查对齐”的顺序完成。横线下方写的是积，不要把积的十位放到因数个位的正下方。横式与竖式只是记录形式不同，计算结果相同。"
+  }
+}

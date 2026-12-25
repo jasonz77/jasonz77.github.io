@@ -1,0 +1,98 @@
+{
+  "id": "science-g2down-u2-kp1",
+  "title": "观察身体的外部结构与对称性",
+  "bookId": "science-g2down",
+  "unitNumber": 2,
+  "unitTitle": "我们自己",
+  "kpIndex": 0,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "观察人体外形，可以大致分为头、颈、躯干和四肢四个部分。",
+      "knowledge_point": "观察身体的外部结构与对称性",
+      "options": [],
+      "question": "人的身体外部结构大致可以分为头、颈、躯干和四肢四个部分。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "左右对称",
+      "difficulty": 1,
+      "explanation": "人的身体左右两边有许多相似的结构，例如两只眼睛和两只手臂，因此外形表现出左右大致对称的特点。",
+      "knowledge_point": "观察身体的外部结构与对称性",
+      "options": [
+        "上下对称",
+        "左右对称",
+        "前后对称",
+        "完全不对称"
+      ],
+      "question": "我们的身体外部形态表现出明显的（___）特征。",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "心脏和肺",
+      "difficulty": 1,
+      "explanation": "躯干包括胸部和腹部，胸腔内有心脏和肺等重要器官。",
+      "knowledge_point": "观察身体的外部结构与对称性",
+      "options": [
+        "心脏和肺",
+        "指甲",
+        "头发",
+        "皮肤表面"
+      ],
+      "question": "人体躯干内部有重要器官，其中包括（___）。",
+      "score": 5,
+      "type": "choice",
+      "id": 17
+    },
+    {
+      "answer": "5",
+      "difficulty": 1,
+      "explanation": "通常一只手有五个手指，包括大拇指和其他四指。",
+      "knowledge_point": "观察身体的外部结构与对称性",
+      "options": [],
+      "question": "人的一只手通常有（___）个手指。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 20
+    },
+    {
+      "answer": "眼睛",
+      "difficulty": 1,
+      "explanation": "人的头部左右两侧各有一只眼睛，它们是身体外部可以观察到的结构。",
+      "knowledge_point": "观察身体的外部结构与对称性",
+      "options": [],
+      "question": "人的头部通常有两只（___），分别在左右两侧。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 24
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "人的身体左右两边有很多相似之处，但不可能完全一样，所以应说左右大致对称。",
+      "knowledge_point": "观察身体的外部结构与对称性",
+      "options": [],
+      "question": "人的身体左右两边完全一样。",
+      "score": 2,
+      "type": "true_false",
+      "id": 25
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把身体外部结构只说成头和四肢，漏掉颈和躯干。",
+      "认为左右两边完全一样。实际上左右两边大致对称，但也有差别。",
+      "把身体外部结构和身体内部器官混为一谈。"
+    ],
+    "core_concept": "观察身体时，可以从外部结构和左右对称性两方面认识。人的身体外部大致分为头、颈、躯干和四肢；左右两边有许多相似的结构，但不是完全相同。",
+    "key_formula": "身体外部结构：头、颈、躯干、四肢；对称性：左右大致相似。",
+    "point": "观察身体的外部结构与对称性",
+    "tips": "可以对着镜子观察，也可以伸开双臂比较左右两边的耳朵、眼睛、手臂和腿。观察时说“大致对称”更准确，因为人的左右两边并非完全一样。"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "g4down-54-qingdao-u104-exam",
+  "title": "回顾整理——总复习挑战",
+  "bookId": "g4down-54-qingdao",
+  "unitNumber": 104,
+  "unitTitle": "回顾整理——总复习",
+  "unitLabel": "总复习",
+  "kpIndex": 15,
+  "kpTotal": 15,
+  "questions": [
+    {
+      "answer": "分数与同分母分数加减法",
+      "difficulty": 1,
+      "explanation": "分数单位说明分数由多少个相同的单位组成，同分母分数加减法计算这些单位的个数，因此这两部分知识直接相关。其余三项不能直接解释分数加减法。",
+      "knowledge_point": "全册知识回顾整理",
+      "options": [
+        "分数与同分母分数加减法",
+        "正负数与轴对称",
+        "统计图与质因数",
+        "图形平移与方程"
+      ],
+      "question": "整理知识时，要解释“同分母分数相加，为什么分母不变”，应重点联系下面哪组知识？",
+      "type": "choice",
+      "id": 1049001,
+      "score": 10
+    },
+    {
+      "answer": "9",
+      "difficulty": 1,
+      "explanation": "27的因数有1、3、9、27，45的因数有1、3、5、9、15、45，共同因数中最大的是9。其余选项均不是最大公因数。",
+      "knowledge_point": "最大公因数与最小公倍数复习",
+      "options": [
+        "3",
+        "9",
+        "27",
+        "135"
+      ],
+      "question": "27和45的最大公因数是多少？",
+      "type": "choice",
+      "id": 1049002,
+      "score": 10
+    },
+    {
+      "answer": "24",
+      "difficulty": 2,
+      "explanation": "能剪出的最大三角形面积是平行四边形面积的一半，即8×6÷2=24平方厘米。沿对角线剪开即可达到这个面积。",
+      "knowledge_point": "剪纸中的三角形面积探究",
+      "options": [],
+      "question": "一张平行四边形纸片的底是8厘米，对应的高是6厘米。从纸片内剪出一个三角形，面积最大是多少平方厘米？填写准确值，只填数字。",
+      "type": "calculation",
+      "id": 1049003,
+      "score": 10
+    },
+    {
+      "answer": "3/8",
+      "difficulty": 2,
+      "explanation": "每段长3÷8=3/8米。题目求的是每段的长度，不是每段占全长的几分之几，因此不是1/8。",
+      "knowledge_point": "分数的意义与性质复习",
+      "options": [],
+      "question": "一根长3米的绳子平均剪成8段，每段长多少米？用最简分数作答，只写数值。",
+      "type": "calculation",
+      "id": 1049004,
+      "score": 10
+    },
+    {
+      "answer": "24",
+      "difficulty": 1,
+      "explanation": "等式两边同时加9，得x=24。检验：24−9=15，因此只有24符合方程。",
+      "knowledge_point": "解方程复习",
+      "options": [
+        "6",
+        "36",
+        "15",
+        "24"
+      ],
+      "question": "方程x−9=15的解是多少？",
+      "type": "choice",
+      "id": 1049005,
+      "score": 10
+    },
+    {
+      "answer": "4月至5月",
+      "difficulty": 2,
+      "explanation": "相邻月份分别增加20、15、35本，增加最多的是4月至5月。",
+      "knowledge_point": "折线统计图整理与应用",
+      "options": [
+        "2月至3月",
+        "3月至4月",
+        "4月至5月",
+        "三个时间段增加得同样多"
+      ],
+      "question": "某班图书角2月、3月、4月、5月的借书量依次为40本、60本、75本、110本。相邻的两个月中，哪个时间段借书量增加最多？",
+      "type": "choice",
+      "id": 1049006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

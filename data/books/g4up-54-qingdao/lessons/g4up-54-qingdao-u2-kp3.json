@@ -1,0 +1,89 @@
+{
+  "id": "g4up-54-qingdao-u2-kp3",
+  "title": "求含字母式子的值",
+  "bookId": "g4up-54-qingdao",
+  "unitNumber": 2,
+  "unitTitle": "二 节能减排——用字母表示数",
+  "kpIndex": 2,
+  "kpTotal": 8,
+  "questions": [
+    {
+      "answer": "42",
+      "difficulty": 1,
+      "explanation": "把x=48代入x-6，得到48-6=42，所以还剩42米。",
+      "knowledge_point": "求含字母式子的值",
+      "options": [],
+      "question": "一根绳子原长x米，用去6米后还剩(x-6)米。当x=48时，还剩多少米？以米为单位填写准确数值。",
+      "type": "calculation",
+      "id": 20013,
+      "score": 10
+    },
+    {
+      "answer": "72",
+      "difficulty": 1,
+      "explanation": "总质量为6×a。代入a=12，得到6×12=72千克。",
+      "knowledge_point": "求含字母式子的值",
+      "options": [],
+      "question": "每袋大米重a千克，6袋共重6×a千克。当a=12时，6袋共重多少千克？以千克为单位填写准确数值。",
+      "type": "calculation",
+      "id": 20014,
+      "score": 10
+    },
+    {
+      "answer": "8",
+      "difficulty": 1,
+      "explanation": "每袋质量为y÷7。代入y=56，得到56÷7=8千克。",
+      "knowledge_point": "求含字母式子的值",
+      "options": [],
+      "question": "把y千克面粉平均装入7个袋子，每袋装y÷7千克。当y=56时，每袋装多少千克？以千克为单位填写准确数值。",
+      "type": "calculation",
+      "id": 20015,
+      "score": 10
+    },
+    {
+      "answer": "35",
+      "difficulty": 2,
+      "explanation": "把a=3、b=4代入(a+b)×5，先算3+4=7，再算7×5=35。",
+      "knowledge_point": "求含字母式子的值",
+      "options": [],
+      "question": "当a=3、b=4时，(a+b)×5的值是多少？填写准确数值。",
+      "type": "calculation",
+      "id": 20016,
+      "score": 10
+    },
+    {
+      "answer": "8",
+      "difficulty": 2,
+      "explanation": "把x=6代入20-2×x，先算2×6=12，再算20-12=8。",
+      "knowledge_point": "求含字母式子的值",
+      "options": [],
+      "question": "当x=6时，20-2×x的值是多少？填写准确数值。",
+      "type": "calculation",
+      "id": 20017,
+      "score": 10
+    },
+    {
+      "answer": "32",
+      "difficulty": 2,
+      "explanation": "树径约为8+3×x厘米。代入x=8，得到8+3×8=32厘米。由于每年增长量是大约数，结果也是大约值。",
+      "knowledge_point": "求含字母式子的值",
+      "options": [],
+      "question": "一棵树栽种时树径为8厘米，以后每年大约增长3厘米。按这一增长量估算，x年后树径约为(8+3×x)厘米。当x=8时，树径大约是多少厘米？以厘米为单位填写估算所得的整数数值。",
+      "type": "calculation",
+      "id": 20018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "代入时只替换一处字母，遗漏同一个式子中的其他相同字母。",
+      "代入后不按运算顺序计算，或漏掉原式中的括号。",
+      "把求式子的值当成求未知数，忽略题目已经给出的字母数值。",
+      "把平均量、总量的单位混淆，或把估计结果说成精确测量结果。"
+    ],
+    "core_concept": "给定字母的数值后，就可以求出相应含字母式子的值。先写出式子，再用给定的数替换字母，最后按运算顺序计算。有括号先算括号，乘除先于加减。情境题的结果要与所求数量及单位对应；依据大约数计算的结果也应说明是大约值。",
+    "key_formula": "",
+    "point": "求含字母式子的值",
+    "tips": "按“写式子—代入—计算—检查”的顺序完成。先确认给定数值对应哪个字母，再检查结果是否符合生活情境。"
+  }
+}

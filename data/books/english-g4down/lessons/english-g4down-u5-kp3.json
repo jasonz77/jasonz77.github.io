@@ -1,0 +1,98 @@
+{
+  "id": "english-g4down-u5-kp3",
+  "title": "名词性物主代词mine与yours",
+  "bookId": "english-g4down",
+  "unitNumber": 5,
+  "unitTitle": "My clothes",
+  "kpIndex": 2,
+  "kpTotal": 21,
+  "questions": [
+    {
+      "answer": "A",
+      "difficulty": 1,
+      "explanation": "“我的”可以用mine表示；mine后面不需要再接名词。",
+      "knowledge_point": "名词性物主代词mine与yours",
+      "options": [
+        "mine",
+        "my",
+        "me"
+      ],
+      "question": "“我的”可以用下面哪个词表示？",
+      "score": 1,
+      "type": "choice",
+      "id": 36
+    },
+    {
+      "answer": "yours",
+      "difficulty": 1,
+      "explanation": "your pencil表示“你的铅笔”，用yours代替时不再说pencil。",
+      "knowledge_point": "名词性物主代词mine与yours",
+      "options": [],
+      "question": "用一个词替换“your pencil”中的“your pencil”，表示“你的”：That pencil is ______.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 37
+    },
+    {
+      "answer": "False",
+      "difficulty": 1,
+      "explanation": "mine是名词性物主代词，可以单独使用，后面不接名词。应说“This book is mine.”",
+      "knowledge_point": "名词性物主代词mine与yours",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "判断正误：This book is mine book.",
+      "score": 1,
+      "type": "true_false",
+      "id": 38
+    },
+    {
+      "answer": "This bag is yours.",
+      "difficulty": 2,
+      "explanation": "“你的书包”可用yours表示，放在系动词is后，表示“这个书包是你的”。",
+      "knowledge_point": "名词性物主代词mine与yours",
+      "options": [],
+      "question": "用yours完成句子：This bag is ______.（这个书包是你的。）",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 39
+    },
+    {
+      "answer": "mine",
+      "difficulty": 2,
+      "explanation": "问句中的your ruler表示“你的尺子”；回答时用mine表示“我的尺子”，避免重复名词。",
+      "knowledge_point": "名词性物主代词mine与yours",
+      "options": [],
+      "question": "补全对话：—Is this your ruler? —No, it’s ______.（不，它是我的。）",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 40
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "mine和yours都可单独表示所属关系；my和your是形容词性物主代词，后面通常要接名词。句中book已经出现，因此应选yours。",
+      "knowledge_point": "名词性物主代词mine与yours",
+      "options": [
+        "A. That is your.",
+        "B. That book is yours.",
+        "C. That is yours book."
+      ],
+      "question": "选出正确的句子。",
+      "score": 1,
+      "type": "choice",
+      "id": 41
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把名词性物主代词和形容词性物主代词混用：mine前不加名词，my后面通常要接名词。",
+      "在mine或yours后面重复写名词，例如说“mine book”。"
+    ],
+    "core_concept": "mine和yours是名词性物主代词，用来表示“我的”或“你的／你们的”，可以代替“形容词性物主代词＋名词”，避免重复名词。",
+    "key_formula": "名词性物主代词 = 形容词性物主代词 + 名词；my book = mine，your book = yours。",
+    "point": "名词性物主代词mine与yours",
+    "tips": "mine表示“我的”，yours表示“你的”或“你们的”。它们可以单独使用，后面不再接名词。例如：This book is mine.（这本书是我的。）Is this your pencil? No, it’s mine.（这是你的铅笔吗？不，是我的。）That ruler is yours.（那把尺子是你的。）"
+  }
+}

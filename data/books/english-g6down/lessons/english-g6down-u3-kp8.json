@@ -1,0 +1,118 @@
+{
+  "id": "english-g6down-u3-kp8",
+  "title": "疑问词辨析",
+  "bookId": "english-g6down",
+  "unitNumber": 3,
+  "unitTitle": "Unit 3 Where did you go?",
+  "kpIndex": 7,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "Where",
+      "difficulty": 1,
+      "explanation": "根据答句地点Sanya可知，提问地点用Where。",
+      "knowledge_point": "疑问词辨析",
+      "options": [
+        "What",
+        "Where",
+        "Who",
+        "How"
+      ],
+      "question": "— ___ did you go? — I went to Sanya.",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "When",
+      "difficulty": 1,
+      "explanation": "答句中的“last Sunday”表示时间，询问时间用When。",
+      "knowledge_point": "疑问词辨析",
+      "options": [
+        "Who",
+        "When",
+        "Where",
+        "Why"
+      ],
+      "question": "— ___ did you visit your grandma? — Last Sunday.",
+      "score": 5,
+      "type": "choice",
+      "id": 61
+    },
+    {
+      "answer": "Who",
+      "difficulty": 1,
+      "explanation": "答句中的“Tom”是人物，询问人物用Who。",
+      "knowledge_point": "疑问词辨析",
+      "options": [
+        "What",
+        "How",
+        "Who",
+        "When"
+      ],
+      "question": "— ___ is your best friend? — Tom is.",
+      "score": 5,
+      "type": "choice",
+      "id": 62
+    },
+    {
+      "answer": "Why",
+      "difficulty": 2,
+      "explanation": "答句说明了迟到的原因，询问原因用Why；回答原因常用because。",
+      "knowledge_point": "疑问词辨析",
+      "options": [
+        "Where",
+        "Why",
+        "Which",
+        "Who"
+      ],
+      "question": "— ___ are you late? — Because the bus was slow.",
+      "score": 5,
+      "type": "choice",
+      "id": 63
+    },
+    {
+      "answer": "How",
+      "difficulty": 2,
+      "explanation": "答句描述了去学校的方式，询问方式用How。",
+      "knowledge_point": "疑问词辨析",
+      "options": [
+        "How",
+        "When",
+        "What",
+        "Whose"
+      ],
+      "question": "— ___ do you go to school? — By bike.",
+      "score": 5,
+      "type": "choice",
+      "id": 64
+    },
+    {
+      "answer": "Whose",
+      "difficulty": 2,
+      "explanation": "答句说明书包属于Amy，询问物品归属用Whose。",
+      "knowledge_point": "疑问词辨析",
+      "options": [
+        "Who",
+        "Whose",
+        "Where",
+        "Which"
+      ],
+      "question": "— ___ schoolbag is this? — It is Amy's.",
+      "score": 5,
+      "type": "choice",
+      "id": 65
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把询问地点的 where 和询问方向或方式的 how 混淆。",
+      "把询问人物的 who 和询问事物的 what 混淆。",
+      "询问时间通常用 when；询问原因用 why，回答常用 because。"
+    ],
+    "core_concept": "疑问词放在句首，用来询问不同的信息。理解答句提供的信息，就能选择合适的疑问词。",
+    "key_formula": "疑问词 + 助动词/情态动词 + 主语 + 动词原形 + …？；疑问词作主语时，常用“疑问词 + 动词 + …？”",
+    "point": "疑问词辨析",
+    "tips": "先看答句的关键信息：人看who，地点看where，时间看when，原因看why，方式或状态看how，事物或事情看what。"
+  }
+}

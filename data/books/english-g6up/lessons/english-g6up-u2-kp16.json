@@ -1,0 +1,108 @@
+{
+  "id": "english-g6up-u2-kp16",
+  "title": "主谓一致",
+  "bookId": "english-g6up",
+  "unitNumber": 2,
+  "unitTitle": "Ways to go to school",
+  "kpIndex": 15,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "does",
+      "difficulty": 3,
+      "explanation": "How 引导的特殊疑问句中，your father 是第三人称单数，询问一般现在时的行为要用 does；does 后的 go 用原形。",
+      "knowledge_point": "主谓一致",
+      "options": [
+        "do",
+        "does",
+        "is",
+        "are"
+      ],
+      "question": "How ___ your father go to work?",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "likes",
+      "difficulty": 2,
+      "explanation": "Tom 是第三人称单数主语。一般现在时肯定句中，实义动词 like 要加 -s。",
+      "knowledge_point": "主谓一致",
+      "options": [
+        "like",
+        "likes",
+        "liking",
+        "is like"
+      ],
+      "question": "Tom ___ reading storybooks.（like）",
+      "score": 5,
+      "type": "choice",
+      "id": 99
+    },
+    {
+      "answer": "are",
+      "difficulty": 2,
+      "explanation": "主语 The students 是复数，be 动词要用 are。",
+      "knowledge_point": "主谓一致",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "question": "The students ___ in the classroom.（be）",
+      "score": 5,
+      "type": "choice",
+      "id": 100
+    },
+    {
+      "answer": "doesn't",
+      "difficulty": 3,
+      "explanation": "主语 My sister 是第三人称单数，否定句用 doesn't；doesn't 后的动词用原形 watch。",
+      "knowledge_point": "主谓一致",
+      "options": [
+        "don't",
+        "doesn't",
+        "isn't",
+        "aren't"
+      ],
+      "question": "My sister ___ watch TV on school nights.",
+      "score": 5,
+      "type": "choice",
+      "id": 101
+    },
+    {
+      "answer": "is",
+      "difficulty": 2,
+      "explanation": "主语 The dog 是第三人称单数，be 动词用 is。",
+      "knowledge_point": "主谓一致",
+      "options": [],
+      "question": "The dog ___ very friendly.（be）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 102
+    },
+    {
+      "answer": "play",
+      "difficulty": 3,
+      "explanation": "主语 Ben and his brother 是复数，肯定句中实义动词用原形 play。",
+      "knowledge_point": "主谓一致",
+      "options": [],
+      "question": "Ben and his brother ___ basketball after school.（play）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 103
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "主语是第三人称单数时，漏掉一般现在时动词的 -s 或 -es。",
+      "在含有 does 的一般疑问句中，误把主要动词也变成第三人称单数形式。",
+      "被主语后面的其他名词干扰，导致谓语动词与主语不一致。"
+    ],
+    "core_concept": "主谓一致是指句子的谓语动词要在人称和数上与主语相匹配。一般现在时中，主语是第三人称单数时，肯定句的实义动词通常加 -s 或 -es；其他主语使用动词原形。含有 be 动词或助动词的句子，也要根据主语选择相应形式。",
+    "key_formula": "一般现在时：第三人称单数主语 + 动词-s/-es；I/you/we/they 或复数主语 + 动词原形。含有 does 的疑问句或否定句中，主要动词用原形。be 动词：I-am，he/she/it-is，you/we/they-are。",
+    "point": "主谓一致",
+    "tips": "做题时可以按三步检查：①圈出真正的主语；②判断主语是单数还是复数、是否为第三人称；③选择相应的动词或助动词形式。注意：does 后用动词原形；主语是复数时，不要因为离动词较近的名词是单数就误选单数谓语。"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "id": "english-g5down-54-luke-u4-kp2",
+  "title": "Is there a gym around?",
+  "bookId": "english-g5down-54-luke",
+  "unitNumber": 4,
+  "unitTitle": "Unit 4 Neighbourhood",
+  "kpIndex": 1,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "bookshop",
+      "difficulty": 1,
+      "explanation": "bookshop表示书店；hospital、supermarket、sports centre分别表示医院、超市、体育中心。",
+      "knowledge_point": "Is there a gym around?",
+      "options": [
+        "bookshop",
+        "hospital",
+        "supermarket",
+        "sports centre"
+      ],
+      "question": "哪个英语词表示“书店”？",
+      "type": "choice",
+      "id": 40007,
+      "score": 10
+    },
+    {
+      "answer": "There is a garden near the school.",
+      "difficulty": 1,
+      "explanation": "一个花园用There is a garden，学校附近用near the school；其他选项搭配错误或改变位置。",
+      "knowledge_point": "Is there a gym around?",
+      "options": [
+        "There is a garden near the school.",
+        "There are a garden near the school.",
+        "There is a garden behind the school.",
+        "There is gardens near the school."
+      ],
+      "question": "要表达“学校附近有一个花园”，选择语法正确且位置符合要求的句子。",
+      "type": "choice",
+      "id": 40008,
+      "score": 10
+    },
+    {
+      "answer": "They are playing Chinese chess.",
+      "difficulty": 2,
+      "explanation": "正在下中国象棋用are playing Chinese chess；其他选项分别表示踢足球、打太极拳和唱京剧。",
+      "knowledge_point": "Is there a gym around?",
+      "options": [
+        "They are playing Chinese chess.",
+        "They are playing football.",
+        "They are doing taijiquan.",
+        "They are singing Beijing Opera."
+      ],
+      "question": "几名男人此刻正在下中国象棋。用They指代这些男人，选择符合情境的句子。",
+      "type": "choice",
+      "id": 40009,
+      "score": 10
+    },
+    {
+      "answer": "Yes, there is.",
+      "difficulty": 1,
+      "explanation": "Is there...?的肯定简答为Yes, there is.；其余答句不符合这个存在句问句的简答形式。",
+      "knowledge_point": "Is there a gym around?",
+      "options": [
+        "Yes, it is.",
+        "Yes, there is.",
+        "Yes, there are.",
+        "Yes, they are."
+      ],
+      "question": "已知某社区里有一家医院。别人问：“Is there a hospital in this neighbourhood?” 选择正确的肯定简答。",
+      "type": "choice",
+      "id": 40010,
+      "score": 10
+    },
+    {
+      "answer": "There is a school behind the garden.",
+      "difficulty": 2,
+      "explanation": "一所学校用There is a school；behind the garden表示在花园后面。其他选项改变位置或主谓、名词形式错误。",
+      "knowledge_point": "Is there a gym around?",
+      "options": [
+        "There is a school behind the garden.",
+        "There is a school beside the garden.",
+        "There are a school behind the garden.",
+        "There is schools behind the garden."
+      ],
+      "question": "要表达“花园后面有一所学校”，选择语法正确且位置符合要求的句子。",
+      "type": "choice",
+      "id": 40011,
+      "score": 10
+    },
+    {
+      "answer": "Ben is skating at the sports centre.",
+      "difficulty": 2,
+      "explanation": "Ben是单数，用is skating；at the sports centre表示在体育中心。其他选项的主谓、动词形式或地点不符合题意。",
+      "knowledge_point": "Is there a gym around?",
+      "options": [
+        "Ben is skating at the sports centre.",
+        "Ben are skating at the sports centre.",
+        "Ben is skate at the sports centre.",
+        "Ben is skating beside the sports centre."
+      ],
+      "question": "Ben此刻正在体育中心滑冰，不是在体育中心旁边。选择语法和地点均符合要求的句子。",
+      "type": "choice",
+      "id": 40012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "用Is there...?询问单数设施，却回答Yes, there are.。",
+      "把beside、near和behind当作相同位置关系。",
+      "描述正在进行的活动时漏写be动词或动词-ing。",
+      "把gym和sports centre视为同一个词，误读教材中“没有gym，但有sports centre”的信息。"
+    ],
+    "core_concept": "本课学习bookshop、supermarket、garden、sports centre、school、hospital等社区设施词语。Is there a gym around?询问附近是否有体育馆，肯定简答为Yes, there is.，否定简答为No, there isn’t.。描述设施可使用There is...，描述位置可使用beside（在旁边）、near（在附近）、behind（在后面）。What are the men doing in the garden?询问男人们正在做什么，回答可用They’re playing Chinese chess.。Chinese chess is different from our chess.说明中国象棋与说话者熟悉的棋不同。Danny is skating there.描述体育中心里的活动。",
+    "key_formula": "Is there + 单数设施 + 地点? — Yes, there is. / No, there isn’t.；There is + 单数设施 + 位置短语；What are ... doing? — They are + 动词-ing。",
+    "point": "Is there a gym around?",
+    "tips": "描述设施时先确定设施和参照物，再选位置词。回答Is there...?要与题目给定的有无情况一致。描述多人活动用are，描述Danny等单个人物用is。"
+  }
+}

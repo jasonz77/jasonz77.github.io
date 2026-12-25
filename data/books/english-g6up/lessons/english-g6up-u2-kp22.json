@@ -1,0 +1,104 @@
+{
+  "id": "english-g6up-u2-kp22",
+  "title": "特殊疑问句",
+  "bookId": "english-g6up",
+  "unitNumber": 2,
+  "unitTitle": "Ways to go to school",
+  "kpIndex": 21,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "How,do,you,go,to,school",
+      "difficulty": 1,
+      "explanation": "询问“怎样”用 How。一般现在时的特殊疑问句语序为“疑问词 + do + 主语 + 动词原形 + 其他”，所以组成 How do you go to school?",
+      "knowledge_point": "特殊疑问句",
+      "options": [
+        "you",
+        "go",
+        "How",
+        "do",
+        "school",
+        "to"
+      ],
+      "question": "连词成句：you, go, How, do, school, to",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "Where",
+      "difficulty": 1,
+      "explanation": "询问地点用 Where。句子结构是“Where + do + you + live?”",
+      "knowledge_point": "特殊疑问句",
+      "options": [
+        "What",
+        "Where",
+        "When"
+      ],
+      "question": "选择合适的疑问词填空：_____ do you live?",
+      "score": 5,
+      "type": "choice",
+      "id": 129
+    },
+    {
+      "answer": "When does the school bus arrive?",
+      "difficulty": 2,
+      "explanation": "询问时间用 When。主语 the school bus 是第三人称单数，因此用 does；does 后的动词 arrive 使用原形。",
+      "knowledge_point": "特殊疑问句",
+      "options": [],
+      "question": "连词成句：the school bus, arrive, When, does",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 130
+    },
+    {
+      "answer": "How can I help you?",
+      "difficulty": 2,
+      "explanation": "有情态动词 can 时，将 can 放在主语 I 前，构成“疑问词 + can + 主语 + 动词原形 + 其他？”",
+      "knowledge_point": "特殊疑问句",
+      "options": [
+        "How can I help you?",
+        "How I can help you?",
+        "How do I can help you?"
+      ],
+      "question": "选择正确的句子。",
+      "score": 5,
+      "type": "choice",
+      "id": 131
+    },
+    {
+      "answer": "Who",
+      "difficulty": 2,
+      "explanation": "Who 在句中作主语，直接接动词 likes，不需要加 do 或 does。",
+      "knowledge_point": "特殊疑问句",
+      "options": [],
+      "question": "填空：_____ likes apples?（谁喜欢苹果？）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 132
+    },
+    {
+      "answer": "What time does your class start?",
+      "difficulty": 2,
+      "explanation": "询问具体时间可以用 What time。主语 your class 是第三人称单数，因此用 does，后面的 start 用动词原形。",
+      "knowledge_point": "特殊疑问句",
+      "options": [],
+      "question": "根据提示词连词成句：your class, start, What time, does",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 133
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把助动词放在主语后面。",
+      "疑问词作主语时，通常不需要再加助动词。",
+      "有 be 动词或情态动词时，直接将它们放到主语前。",
+      "句末要使用问号。"
+    ],
+    "core_concept": "特殊疑问句用疑问词询问具体信息，常见疑问词有 what（什么）、who（谁）、where（哪里）、when（什么时候）、why（为什么）、how（怎样）。",
+    "key_formula": "常见语序：疑问词 + 助动词 + 主语 + 动词原形 + 其他？；含 be 动词或情态动词时：疑问词 + be 动词/情态动词 + 主语 + 其他？疑问词作主语时：疑问词 + 动词 + 其他？",
+    "point": "特殊疑问句",
+    "tips": "先根据要询问的信息选择疑问词，再判断句中是否需要 do/does、be 动词或情态动词，最后检查语序和问号。第三人称单数的一般现在时通常用 does，后面的动词用原形。"
+  }
+}

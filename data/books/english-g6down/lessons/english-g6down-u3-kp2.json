@@ -1,0 +1,97 @@
+{
+  "id": "english-g6down-u3-kp2",
+  "title": "过去旅程及交通方式的询问",
+  "bookId": "english-g6down",
+  "unitNumber": 3,
+  "unitTitle": "Unit 3 Where did you go?",
+  "kpIndex": 1,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "B. went",
+      "difficulty": 1,
+      "explanation": "句子中的 yesterday 表示过去，主语是 I，因此用 go 的过去式 went。",
+      "knowledge_point": "过去旅程及交通方式的询问",
+      "options": [
+        "A. go",
+        "B. went",
+        "C. goes",
+        "D. going"
+      ],
+      "question": "I ___ to the museum yesterday.",
+      "score": 1,
+      "type": "choice",
+      "id": 30
+    },
+    {
+      "answer": "Where did you go?",
+      "difficulty": 1,
+      "explanation": "询问过去去了哪里，用“Where did + 主语 + go?”。did 后的动词用原形 go。",
+      "knowledge_point": "过去旅程及交通方式的询问",
+      "options": [],
+      "question": "用英语写出：你昨天去了哪里？",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 31
+    },
+    {
+      "answer": "by train",
+      "difficulty": 1,
+      "explanation": "询问交通方式常用“How did you get there?”；回答时用“by + 交通工具”，所以是 by train。",
+      "knowledge_point": "过去旅程及交通方式的询问",
+      "options": [],
+      "question": "补全句子：—How did you get to Beijing? —I got there ___ ___.（乘火车）",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 32
+    },
+    {
+      "answer": "F",
+      "difficulty": 1,
+      "explanation": "一般过去时疑问句中，did 后面的动词要用原形，应说“How did they travel...?”，不能用 traveled。",
+      "knowledge_point": "过去旅程及交通方式的询问",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "判断正误：询问过去的旅行方式可以说“How did they traveled to the city?”",
+      "score": 1,
+      "type": "true_false",
+      "id": 33
+    },
+    {
+      "answer": "How did Amy go to the park?",
+      "difficulty": 2,
+      "explanation": "询问过去的交通方式，用“How did + 主语 + go to + 地点?”；did 后用动词原形 go。",
+      "knowledge_point": "过去旅程及交通方式的询问",
+      "options": [],
+      "question": "根据答句写出问句：Amy went to the park by bike.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 34
+    },
+    {
+      "answer": "We went to the beach by bus.",
+      "difficulty": 2,
+      "explanation": "过去发生的事情用 went；交通方式用 by bus。合起来是“We went to the beach by bus.”",
+      "knowledge_point": "过去旅程及交通方式的询问",
+      "options": [],
+      "question": "把词语连成句子：we / go / to the beach / by bus（上周）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 35
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "询问过去的旅程时，忘记使用助动词 did。",
+      "did 后面的动词应使用原形，不要再用过去式。",
+      "回答过去发生的事情时，注意使用动词过去式。",
+      "询问交通方式常用“How did you go/get to...?”，回答时常用“by + 交通工具”，但步行通常说“on foot”。"
+    ],
+    "core_concept": "询问过去去过哪里、怎样到达某地，可以用一般过去时。询问地点常用“Where did you go?”；询问交通方式常用“How did you go/get to + 地点?”。回答时，地点前常用“went to”，交通方式可用“by bus/train/plane”等表达。",
+    "key_formula": "Where did + 主语 + go? — 主语 + went to + 地点.\nHow did + 主语 + go/get to + 地点? — 主语 + went/got there by + 交通工具.\n步行：go/went on foot.",
+    "point": "过去旅程及交通方式的询问",
+    "tips": "did 用来表示过去时，后面的实义动词用原形：Where did you go? / How did you get there? 回答时再根据需要使用过去式：I went to the zoo. / We went there by bus. 注意“by + 交通工具”前通常不加冠词；步行说“on foot”。"
+  }
+}

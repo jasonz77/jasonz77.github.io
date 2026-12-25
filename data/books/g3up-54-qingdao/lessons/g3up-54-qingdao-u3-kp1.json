@@ -1,0 +1,93 @@
+{
+  "id": "g3up-54-qingdao-u3-kp1",
+  "title": "乘法与加减法的混合运算",
+  "bookId": "g3up-54-qingdao",
+  "unitNumber": 3,
+  "unitTitle": "三 采摘节——混合运算",
+  "kpIndex": 0,
+  "kpTotal": 9,
+  "questions": [
+    {
+      "answer": "12×4",
+      "difficulty": 1,
+      "explanation": "算式同时有加法和乘法，应先算12×4。7+12不能先算；7×4和12+4都不是原算式中应先计算的部分。",
+      "knowledge_point": "乘法与加减法的混合运算",
+      "options": [
+        "12+4",
+        "12×4",
+        "7×4",
+        "7+12"
+      ],
+      "question": "计算7+12×4时，应先计算哪一部分？",
+      "type": "choice",
+      "id": 30001,
+      "score": 10
+    },
+    {
+      "answer": "55",
+      "difficulty": 1,
+      "explanation": "先算9×6=54，再算1+54=55。",
+      "knowledge_point": "乘法与加减法的混合运算",
+      "options": [],
+      "question": "计算1+9×6。",
+      "type": "calculation",
+      "id": 30002,
+      "score": 10
+    },
+    {
+      "answer": "48",
+      "difficulty": 2,
+      "explanation": "先算14×8=112，再算160-112=48。112只是乘法的结果，不是整个算式的结果。",
+      "knowledge_point": "乘法与加减法的混合运算",
+      "options": [],
+      "question": "计算160-14×8。",
+      "type": "calculation",
+      "id": 30003,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "应先算20×4=80，再算13+80=93，不能先算13+20。",
+      "knowledge_point": "乘法与加减法的混合运算",
+      "options": [],
+      "question": "判断：计算13+20×4时，应先算13+20。",
+      "type": "true_false",
+      "id": 30004,
+      "score": 10
+    },
+    {
+      "answer": "118",
+      "difficulty": 2,
+      "explanation": "先算17×6=102，再算16+102=118。",
+      "knowledge_point": "乘法与加减法的混合运算",
+      "options": [],
+      "question": "计算16+17×6。",
+      "type": "calculation",
+      "id": 30005,
+      "score": 10
+    },
+    {
+      "answer": "120",
+      "difficulty": 2,
+      "explanation": "先算5×9=45，再算165-45=120。",
+      "knowledge_point": "乘法与加减法的混合运算",
+      "options": [],
+      "question": "计算165-5×9。",
+      "type": "calculation",
+      "id": 30006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "既有乘法又有加减法时，仍一律从左往右计算。",
+      "先算了加减法，改变了原算式的数量关系。",
+      "写下一步算式时，漏写没有参与本步计算的数或运算符号。"
+    ],
+    "core_concept": "一个没有括号的算式里，既有乘法又有加法或减法，要先算乘法，再算加法或减法。列综合算式时，要理解乘法先求出的数量。书写计算过程时，每一步都应与原算式相等。",
+    "key_formula": "",
+    "point": "乘法与加减法的混合运算",
+    "tips": "先找乘号，算出乘积；把没有参与本步计算的部分照写下来，再完成加减。不能因为加减法写在前面就先算它。"
+  }
+}

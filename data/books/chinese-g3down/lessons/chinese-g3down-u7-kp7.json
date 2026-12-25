@@ -1,0 +1,102 @@
+{
+  "id": "chinese-g3down-u7-kp7",
+  "title": "字音辨析",
+  "bookId": "chinese-g3down",
+  "unitNumber": 7,
+  "unitTitle": "奇妙世界",
+  "kpIndex": 6,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "大模大样",
+      "difficulty": 1,
+      "explanation": "“模样”和“大模大样”中的“模”都读 mú；“模型、模仿、模式”中的“模”读 mó。因此，与“模样”读音相同的是“大模大样”。",
+      "knowledge_point": "字音辨析",
+      "options": [
+        "模型",
+        "大模大样",
+        "模仿",
+        "模式"
+      ],
+      "question": "下面词语中，“模”字的读音与“模样”相同的是：",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "“模范”和“模型”中的“模”都读 mó，所以“模范”和“模型”中的“模”都读 mó这一说法正确。",
+      "knowledge_point": "字音辨析",
+      "options": [],
+      "question": "判断：“模范”和“模型”中的“模”都读 mó。（只填“对”或“错”）",
+      "score": 5,
+      "type": "true_false",
+      "id": 51
+    },
+    {
+      "answer": "mú",
+      "difficulty": 1,
+      "explanation": "“模样”中的“模”读 mú，注音时要标出第二声，写作“mú”。",
+      "knowledge_point": "字音辨析",
+      "options": [],
+      "question": "给“模样”中的“模”注音，标出声调。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 52
+    },
+    {
+      "answer": "模仿",
+      "difficulty": 2,
+      "explanation": "“模型”和“模仿”中的“模”都读 mó；“模样”和“大模大样”中的“模”读 mú。因此，在选项中符合“模”读 mó 的词语是“模仿”。",
+      "knowledge_point": "字音辨析",
+      "options": [
+        "模样",
+        "大模大样",
+        "模仿",
+        "模子"
+      ],
+      "question": "小雨知道“模型”中的“模”读 mó。下面哪个词语中的“模”也读 mó？",
+      "score": 5,
+      "type": "choice",
+      "id": 53
+    },
+    {
+      "answer": "模样",
+      "difficulty": 2,
+      "explanation": "“大模大样”中的“模”读 mú；给出的词语中，“模样”中的“模”也读 mú。“模仿”和“模式”中的“模”读 mó。因此应选“模样”。",
+      "knowledge_point": "字音辨析",
+      "options": [],
+      "question": "从“模仿、模样、模式”中选一个与“大模大样”中的“模”读音相同的词语，只填词语。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 54
+    },
+    {
+      "answer": "模仿",
+      "difficulty": 3,
+      "explanation": "“模样”中的“模”读 mú；“模仿”中的“模”读 mó，与“模样”不同；“大模大样”中的“模”读 mú，与“模样”相同；“模式”中的“模”读 mó，也与“模样”不同。因此，符合“哪个词”的单个词语选项是“模仿”。",
+      "knowledge_point": "字音辨析",
+      "options": [
+        "模样",
+        "模仿",
+        "大模大样",
+        "模式"
+      ],
+      "question": "“模样”中的“模”读 mú。下面哪个词中的“模”与“模样”中的“模”读音不同？",
+      "score": 5,
+      "type": "choice",
+      "id": 55
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把“模样”中的“模”读成 mó；“模样、大模大样”中的“模”读 mú。",
+      "以为“模”在所有词语中读音相同；“模型、模仿、模式、模范”中的“模”读 mó。"
+    ],
+    "core_concept": "同一个字在不同词语中有时读音不同。辨音时要把字放在完整词语中判断：“模样、大模大样”中的“模”读 mú；“模型、模仿、模式、模范”中的“模”读 mó。例如，“模样（mú）”和“模型（mó）”中的“模”读音不同。",
+    "key_formula": "辨音方法：先读完整词语，再比较目标字的读音。",
+    "point": "字音辨析",
+    "tips": "先读完整词语，再把目标字的读音与熟悉的词语比较，并注意声调。易错点：一是把“模样”读成 mó yàng；二是以为同一个字在所有词语里都读同一个音。"
+  }
+}

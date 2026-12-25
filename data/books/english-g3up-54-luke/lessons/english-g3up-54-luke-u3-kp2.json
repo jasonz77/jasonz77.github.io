@@ -1,0 +1,109 @@
+{
+  "id": "english-g3up-54-luke-u3-kp2",
+  "title": "He’s my grandpa.",
+  "bookId": "english-g3up-54-luke",
+  "unitNumber": 3,
+  "unitTitle": "Unit 3 Family",
+  "kpIndex": 1,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "grandpa",
+      "difficulty": 1,
+      "explanation": "grandpa表示爷爷或外公；grandma、brother、sister分别表示奶奶或外婆、兄弟、姐妹。",
+      "knowledge_point": "He’s my grandpa.",
+      "options": [
+        "grandma",
+        "brother",
+        "grandpa",
+        "sister"
+      ],
+      "question": "“爷爷、外公”对应的英语称谓是哪一个？",
+      "type": "choice",
+      "id": 30007,
+      "score": 10
+    },
+    {
+      "answer": "她是我的姐姐或妹妹。",
+      "difficulty": 1,
+      "explanation": "She’s表示“她是”，my sister表示“我的姐姐或妹妹”；其余选项改变了性别或亲属关系。",
+      "knowledge_point": "He’s my grandpa.",
+      "options": [
+        "他是我的哥哥或弟弟。",
+        "她是我的姐姐或妹妹。",
+        "她是我的奶奶或外婆。",
+        "他是我的爷爷或外公。"
+      ],
+      "question": "“She’s my sister.”的意思是哪一项？",
+      "type": "choice",
+      "id": 30008,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "grandma可指奶奶，也可指外婆，均为女性家庭成员。",
+      "knowledge_point": "He’s my grandpa.",
+      "options": [],
+      "question": "判断：英语grandma既可以指奶奶，也可以指外婆。",
+      "type": "true_false",
+      "id": 30009,
+      "score": 10
+    },
+    {
+      "answer": "He’s",
+      "difficulty": 2,
+      "explanation": "表达“他是”应选He’s；She’s表示“她是”，I am表示“我是”，my表示“我的”。",
+      "knowledge_point": "He’s my grandpa.",
+      "options": [
+        "She’s",
+        "my",
+        "He’s",
+        "I am"
+      ],
+      "question": "要表达“他是我的弟弟”，在“____ my brother.”中应填哪一项？",
+      "type": "choice",
+      "id": 30010,
+      "score": 10
+    },
+    {
+      "answer": "I am GRANDMA.",
+      "difficulty": 2,
+      "explanation": "介绍自己扮演奶奶，用I am；She’s和He’s介绍他人，GRANDPA表示爷爷角色。",
+      "knowledge_point": "He’s my grandpa.",
+      "options": [
+        "He’s GRANDPA.",
+        "She’s GRANDMA.",
+        "I am GRANDPA.",
+        "I am GRANDMA."
+      ],
+      "question": "角色表演时，小月扮演奶奶。她要说“我是奶奶”，应选择哪一句？",
+      "type": "choice",
+      "id": 30011,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "He’s表示“他是”，She’s才表示“她是”。",
+      "knowledge_point": "He’s my grandpa.",
+      "options": [],
+      "question": "判断：He’s和She’s都表示“她是”，没有区别。",
+      "type": "true_false",
+      "id": 30012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把grandpa和grandma混淆：前者指爷爷或外公，后者指奶奶或外婆。",
+      "介绍男性时误用She’s，介绍女性时误用He’s。",
+      "把表示“我是”的I am用于介绍别人。",
+      "只说He或She，遗漏本课介绍句中表示“是”的部分。"
+    ],
+    "core_concept": "学习grandpa（爷爷、外公）和grandma（奶奶、外婆），复习brother与sister。用“He’s my …”介绍男性家庭成员，用“She’s my …”介绍女性家庭成员。He’s是He is的缩写，She’s是She is的缩写。本课角色表演中的I am表示“我是”，用于表演者介绍自己扮演的身份，与介绍他人的He’s、She’s不同。",
+    "key_formula": "He’s my + 男性家庭成员称谓. She’s my + 女性家庭成员称谓.",
+    "point": "He’s my grandpa.",
+    "tips": "先确定说的是自己还是别人，再确定人物是男性还是女性。爷爷、外公、哥哥、弟弟用He’s；奶奶、外婆、姐姐、妹妹用She’s。角色表演说“I am GRANDPA.”是介绍自己扮演的角色，不是说“他是我的爷爷”。"
+  }
+}

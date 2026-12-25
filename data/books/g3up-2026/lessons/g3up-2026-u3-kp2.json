@@ -1,0 +1,103 @@
+{
+  "id": "g3up-2026-u3-kp2",
+  "title": "千米的认识与长度估测",
+  "bookId": "g3up-2026",
+  "unitNumber": 3,
+  "unitTitle": "毫米、分米和千米",
+  "kpIndex": 1,
+  "kpTotal": 3,
+  "questions": [
+    {
+      "answer": "1000",
+      "difficulty": 1,
+      "explanation": "千米与米之间的进率是1000，所以1千米=1000米。",
+      "knowledge_point": "千米的认识与长度估测",
+      "options": [
+        "1000",
+        "10",
+        "100",
+        "10000"
+      ],
+      "question": "1千米等于多少米？",
+      "type": "choice",
+      "id": 30007,
+      "score": 10
+    },
+    {
+      "answer": "5000",
+      "difficulty": 1,
+      "explanation": "1千米=1000米，5千米是5个1000米，即5000米。",
+      "knowledge_point": "千米的认识与长度估测",
+      "options": [],
+      "question": "5千米=（ ）米。",
+      "type": "calculation",
+      "id": 30008,
+      "score": 10
+    },
+    {
+      "answer": "6",
+      "difficulty": 1,
+      "explanation": "1000米是1千米，6000米里面有6个1000米，所以是6千米。",
+      "knowledge_point": "千米的认识与长度估测",
+      "options": [],
+      "question": "6000米=（ ）千米。",
+      "type": "calculation",
+      "id": 30009,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "两圈长400+400=800米，半圈长400÷2=200米，一共800+200=1000米，即1千米。",
+      "knowledge_point": "千米的认识与长度估测",
+      "options": [],
+      "question": "判断：一条跑道一圈长400米，沿这条跑道跑2圈半，路程正好是1千米。",
+      "type": "true_false",
+      "id": 30010,
+      "score": 10
+    },
+    {
+      "answer": "2",
+      "difficulty": 2,
+      "explanation": "5圈共长400×5=2000米，2000米=2千米。",
+      "knowledge_point": "千米的认识与长度估测",
+      "options": [
+        "5",
+        "1",
+        "2",
+        "20"
+      ],
+      "question": "跑道一圈长400米，小明跑了5圈，一共跑了几千米？",
+      "type": "choice",
+      "id": 30011,
+      "score": 10
+    },
+    {
+      "answer": "约700米",
+      "difficulty": 2,
+      "explanation": "以一分钟大约走70米为标准，10分钟大约走70×10=700米。",
+      "knowledge_point": "千米的认识与长度估测",
+      "options": [
+        "约70米",
+        "约10米",
+        "约700米",
+        "约7000米"
+      ],
+      "question": "小华平均每分钟大约走70米，从家到学校步行约10分钟。估计他家到学校的路程是多少？",
+      "type": "choice",
+      "id": 30012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把1千米误认为100米或10000米。",
+      "估测时没有先选定合适的标准。",
+      "千米和米相加减时忘记统一单位。"
+    ],
+    "core_concept": "千米是计量较长路程的单位，也叫公里，用km表示。1千米等于1000米；估测距离时，可以用熟悉的步长、一定时间内步行的距离或已知路段作参照。",
+    "key_formula": "1千米=1000米；千米数×1000=米数；米数÷1000=千米数。",
+    "point": "千米的认识与长度估测",
+    "tips": "先选择合适的标准，再根据步数、时间或路段数量估算；估算的结果通常用“大约”表述。"
+  }
+}

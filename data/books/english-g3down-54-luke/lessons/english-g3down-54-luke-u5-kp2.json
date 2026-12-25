@@ -1,0 +1,114 @@
+{
+  "id": "english-g3down-54-luke-u5-kp2",
+  "title": "It’s on the first floor.",
+  "bookId": "english-g3down-54-luke",
+  "unitNumber": 5,
+  "unitTitle": "Unit 5 School",
+  "kpIndex": 1,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "third",
+      "difficulty": 1,
+      "explanation": "third表示第三；first、second分别表示第一、第二，music不是楼层序数词。",
+      "knowledge_point": "It’s on the first floor.",
+      "options": [
+        "first",
+        "second",
+        "third",
+        "music"
+      ],
+      "question": "某校教室在三楼。请选择合适的词：The classroom is on the ___ floor.",
+      "type": "choice",
+      "id": 50007,
+      "score": 10
+    },
+    {
+      "answer": "art room",
+      "difficulty": 1,
+      "explanation": "art room表示美术室；其余选项分别是音乐室、教室和操场。",
+      "knowledge_point": "It’s on the first floor.",
+      "options": [
+        "art room",
+        "music room",
+        "classroom",
+        "playground"
+      ],
+      "question": "“美术室”的英语表达是哪一个？",
+      "type": "choice",
+      "id": 50008,
+      "score": 10
+    },
+    {
+      "answer": "It’s on the second floor.",
+      "difficulty": 1,
+      "explanation": "二楼用the second floor表示。其余选项分别表示一楼、三楼或操场，不符合已给位置。",
+      "knowledge_point": "It’s on the first floor.",
+      "options": [
+        "It’s on the first floor.",
+        "It’s on the second floor.",
+        "It’s on the third floor.",
+        "It’s on the playground."
+      ],
+      "question": "一所学校的美术室在二楼。有人问“Where’s the art room?”，应选择哪一句回答？",
+      "type": "choice",
+      "id": 50009,
+      "score": 10
+    },
+    {
+      "answer": "Where’s your classroom?",
+      "difficulty": 2,
+      "explanation": "Where’s your classroom?询问你的教室在哪里；Is this ...?用于辨认场所，另一条Where’s问的是美术室。",
+      "knowledge_point": "It’s on the first floor.",
+      "options": [
+        "Where’s your classroom?",
+        "Is this the music room?",
+        "Is this your classroom?",
+        "Where’s the art room?"
+      ],
+      "question": "要询问“你的教室在哪里？”，应选择哪一句？",
+      "type": "choice",
+      "id": 50010,
+      "score": 10
+    },
+    {
+      "answer": "音乐室",
+      "difficulty": 1,
+      "explanation": "music room表示音乐室；教室、美术室、教师办公室分别有不同的英语名称。",
+      "knowledge_point": "It’s on the first floor.",
+      "options": [
+        "教室",
+        "美术室",
+        "音乐室",
+        "教师办公室"
+      ],
+      "question": "句子“We have a music room.”中的music room是什么意思？",
+      "type": "choice",
+      "id": 50011,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "first floor表示一楼，不是三楼；三楼应说third floor。",
+      "knowledge_point": "It’s on the first floor.",
+      "options": [],
+      "question": "判断正误：在本教材的楼层表达中，It’s on the first floor.表示“它在三楼”。",
+      "type": "true_false",
+      "id": 50012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "本课询问单个场所的位置用Where’s ...?，不能漏写’s。",
+      "楼层表达用on the first/second/third floor，不能在这个句型中把序数词换成one、two、three。",
+      "art room表示美术室，music room表示音乐室，不要混淆。",
+      "某个场所的楼层应依据当前给出的信息判断，不能把课本示例的楼层当作所有学校的固定安排。"
+    ],
+    "core_concept": "用Where’s ...?询问教室或功能室的位置，用It’s on the ... floor.回答。按本教材的楼层表示方式，first floor、second floor、third floor分别是一楼、二楼、三楼。认识art room（美术室）、music room（音乐室），理解And we have a music room.表示我们还有一间音乐室。结合校园楼层图进行问答，通过本页歌曲巩固场所与楼层表达。",
+    "key_formula": "Where’s ...? — It’s on the first/second/third floor.",
+    "point": "It’s on the first floor.",
+    "tips": "回答前先确定所问场所，再找对应楼层；first、second、third依次对应第一、第二、第三。"
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "id": "english-g5up-u1-kp1",
+  "title": "性格与外貌特征词汇",
+  "bookId": "english-g5up",
+  "unitNumber": 1,
+  "unitTitle": "What’s he like?",
+  "kpIndex": 0,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "funny 是形容词，意为有趣的、滑稽的。",
+      "knowledge_point": "性格与外貌特征词汇",
+      "options": [],
+      "question": "'funny' 的意思是'有趣的；滑稽的'。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "strict 意为严格的；kind 才有亲切的、友善的意思。",
+      "knowledge_point": "性格与外貌特征词汇",
+      "options": [],
+      "question": "'strict' 的意思是'温和的'。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "hard-working 意为勤奋的，lazy 意为懒惰的，二者意思相反。",
+      "knowledge_point": "性格与外貌特征词汇",
+      "options": [],
+      "question": "'hard-working' 的对应词是 'lazy'。",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "polite",
+      "difficulty": 1,
+      "explanation": "她总是向老师问好，说明她有礼貌，故选 polite。",
+      "knowledge_point": "性格与外貌特征词汇",
+      "options": [
+        "polite",
+        "strict",
+        "shy",
+        "old"
+      ],
+      "question": "My sister is very ______. She always says 'hello' to teachers.",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "clever",
+      "difficulty": 1,
+      "explanation": "能解决难题说明他聪明，故选 clever。",
+      "knowledge_point": "性格与外貌特征词汇",
+      "options": [
+        "short",
+        "kind",
+        "clever",
+        "funny"
+      ],
+      "question": "Wu Binbin is ______. He can solve difficult math problems.",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "quiet",
+      "difficulty": 1,
+      "explanation": "She doesn't talk much 表示她在课堂上不太说话，quiet 意为安静的。",
+      "knowledge_point": "性格与外貌特征词汇",
+      "options": [
+        "helpful",
+        "quiet",
+        "kind",
+        "polite"
+      ],
+      "question": "Sarah is very _____. She doesn't talk much in class.",
+      "score": 5,
+      "type": "choice",
+      "id": 11
+    },
+    {
+      "answer": "old",
+      "difficulty": 1,
+      "explanation": "not young 意为不年轻，对应 old（年老的）。",
+      "knowledge_point": "性格与外貌特征词汇",
+      "options": [
+        "clever",
+        "funny",
+        "kind",
+        "old"
+      ],
+      "question": "Ms Wang is our new teacher. She is ______, not young.",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "hard",
+      "difficulty": 1,
+      "explanation": "hard-working 是固定搭配，意为勤奋的。",
+      "knowledge_point": "性格与外貌特征词汇",
+      "options": [],
+      "question": "Oliver is a helpful student. He is very _____-working.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 16
+    },
+    {
+      "answer": "kind",
+      "difficulty": 2,
+      "explanation": "kind 意为亲切的、友善的；句意提示老师从不生气，适合用 kind 描述。",
+      "knowledge_point": "性格与外貌特征词汇",
+      "options": [],
+      "question": "Our head teacher is very ______. She never gets angry.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 19
+    },
+    {
+      "answer": "安静的",
+      "difficulty": 1,
+      "explanation": "quiet 的意思是“安静的；不爱说话的”，所以应选“安静的”。polite 是“有礼貌的”，clever 是“聪明的”，strict 是“严格的”。",
+      "knowledge_point": "性格与外貌特征词汇",
+      "options": [
+        "有礼貌的",
+        "聪明的",
+        "严格的",
+        "安静的"
+      ],
+      "question": "quiet 的意思是什么？",
+      "score": 5,
+      "type": "choice",
+      "id": 20
+    },
+    {
+      "answer": "kind",
+      "difficulty": 1,
+      "explanation": "kind 的意思是“亲切的、友善的”。句子描述老师总是乐于帮助学生，最适合用 kind。",
+      "knowledge_point": "性格与外貌特征词汇",
+      "options": [
+        "strict",
+        "kind",
+        "quiet",
+        "thin"
+      ],
+      "question": "Our teacher always helps students with a smile. She is _____.（我们的老师总是微笑着帮助学生。她很_____。）",
+      "score": 5,
+      "type": "choice",
+      "id": 21
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把 strict（严格的）和 kind（亲切的）混淆。",
+      "hard-working（勤奋的）和 lazy（懒惰的）意思相反。",
+      "quiet 表示安静的、不爱说话的；polite 表示有礼貌的。",
+      "thin 表示瘦的，描述外貌；clever、kind 等描述性格或能力。"
+    ],
+    "core_concept": "用形容词描述人的性格和外貌。性格词包括 funny（有趣的；滑稽的）、strict（严格的）、hard-working（勤奋的）、polite（有礼貌的）、clever（聪明的）、quiet（安静的）、kind（亲切的；友善的）；外貌词包括 old（年老的）、thin（瘦的）。",
+    "key_formula": "主语 + be动词（am/is/are）+ 形容词。例：She is kind.（她很亲切。）也可用 and 连接多个形容词：He is funny and clever.（他既有趣又聪明。）",
+    "point": "性格与外貌特征词汇",
+    "tips": "记单词时可以把词义、例句和反义词一起记：hard-working—lazy，old—young；观察句子中的行为或提示语来判断应填的形容词。"
+  }
+}

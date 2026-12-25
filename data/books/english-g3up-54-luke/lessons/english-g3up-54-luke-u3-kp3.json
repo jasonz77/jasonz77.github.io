@@ -1,0 +1,109 @@
+{
+  "id": "english-g3up-54-luke-u3-kp3",
+  "title": "She’s a doctor.",
+  "bookId": "english-g3up-54-luke",
+  "unitNumber": 3,
+  "unitTitle": "Unit 3 Family",
+  "kpIndex": 2,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "farmer",
+      "difficulty": 1,
+      "explanation": "farmer表示农民；doctor表示医生，teacher表示教师，father表示父亲。",
+      "knowledge_point": "She’s a doctor.",
+      "options": [
+        "teacher",
+        "doctor",
+        "father",
+        "farmer"
+      ],
+      "question": "“农民”对应哪个英语单词？",
+      "type": "choice",
+      "id": 30013,
+      "score": 10
+    },
+    {
+      "answer": "She’s a teacher.",
+      "difficulty": 1,
+      "explanation": "She’s对应“她是”，teacher对应教师；其他选项分别改变了人物、职业或说话对象。",
+      "knowledge_point": "She’s a doctor.",
+      "options": [
+        "He’s a teacher.",
+        "She’s a teacher.",
+        "She’s a doctor.",
+        "I’m a teacher."
+      ],
+      "question": "要表达“她是一位教师”，应选择哪一句？",
+      "type": "choice",
+      "id": 30014,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "I’m表示“我是”，a doctor表示“一位医生”，整句用于介绍自己的职业。",
+      "knowledge_point": "She’s a doctor.",
+      "options": [],
+      "question": "判断：说话人可以用“I’m a doctor.”介绍自己的职业是医生。",
+      "type": "true_false",
+      "id": 30015,
+      "score": 10
+    },
+    {
+      "answer": "a",
+      "difficulty": 2,
+      "explanation": "表达“他是一位教师”用“He’s a teacher.”；my会变成“他是我的教师”，too和is均不能这样填入。",
+      "knowledge_point": "She’s a doctor.",
+      "options": [
+        "my",
+        "too",
+        "a",
+        "is"
+      ],
+      "question": "要表达“他是一位教师”，在“He’s ____ teacher.”中应填哪个词？",
+      "type": "choice",
+      "id": 30016,
+      "score": 10
+    },
+    {
+      "answer": "too",
+      "difficulty": 2,
+      "explanation": "too表示“也”；a、my、he均不能在这里表达“也”的意思。",
+      "knowledge_point": "She’s a doctor.",
+      "options": [
+        "too",
+        "a",
+        "my",
+        "he"
+      ],
+      "question": "爷爷是一位农民，奶奶也是一位农民。要表达“她也是一位农民”，在“She’s a farmer, ____.”中应填哪个词？",
+      "type": "choice",
+      "id": 30017,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "本课职业句中doctor前要有a，应说“He’s a doctor.”。",
+      "knowledge_point": "She’s a doctor.",
+      "options": [],
+      "question": "判断：表达“他是一位医生”时，“He’s doctor.”是正确的英语句子。",
+      "type": "true_false",
+      "id": 30018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把farmer（农民）、teacher（教师）和doctor（医生）的词义混淆。",
+      "说“He’s teacher.”或“She’s doctor.”，遗漏a。",
+      "介绍自己时误用He’s或She’s，介绍别人时误用I’m。",
+      "把too理解为职业名称，或在翻译时遗漏它表示的“也”。"
+    ],
+    "core_concept": "学习farmer（农民）、teacher（教师）、doctor（医生）。用“He’s a …”介绍男性的职业，用“She’s a …”介绍女性的职业，用“I’m a …”介绍自己的职业；I’m是I am的缩写。在本课这些句子中，一个职业名词前用a。too表示“也”，教材例句“She’s a farmer, too.”把too放在句尾，并在它前面用逗号。",
+    "key_formula": "He’s a + 职业名词. She’s a + 职业名词. I’m a + 职业名词.",
+    "point": "She’s a doctor.",
+    "tips": "先选表示人物的I’m、He’s或She’s，再加a和职业词。不能从性别或亲属关系猜职业；农民、教师、医生都可以是男性或女性。表达相同情况时，可在句尾使用too。"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "id": "english-g3down-54-luke-u7-kp3",
+  "title": "Review：物品位置",
+  "bookId": "english-g3down-54-luke",
+  "unitNumber": 7,
+  "unitTitle": "Review",
+  "kpIndex": 2,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "Where's the cap?",
+      "difficulty": 1,
+      "explanation": "第一项询问帽子的位置；其他三项分别询问帽子颜色、帽子归属和床的位置。",
+      "knowledge_point": "Review：物品位置",
+      "options": [
+        "Where's the cap?",
+        "What colour is the cap?",
+        "Is this your cap?",
+        "Where's the bed?"
+      ],
+      "question": "小宁找不到帽子，想问“帽子在哪里？”，应选择哪句话？",
+      "type": "choice",
+      "id": 70013,
+      "score": 10
+    },
+    {
+      "answer": "It's in the bag.",
+      "difficulty": 1,
+      "explanation": "书在包的内部，用in the bag；on和under分别表示在上面和下面，最后一项只说明它是包。",
+      "knowledge_point": "Review：物品位置",
+      "options": [
+        "It's on the bag.",
+        "It's in the bag.",
+        "It's under the bag.",
+        "It's a bag."
+      ],
+      "question": "一本书完全装在书包内部。别人问“Where's the book?”，应怎样回答？",
+      "type": "choice",
+      "id": 70014,
+      "score": 10
+    },
+    {
+      "answer": "It's under the chair.",
+      "difficulty": 1,
+      "explanation": "帽子在椅子正下方，用under the chair。其他选项分别表示在椅面上、在书包里或在床上。",
+      "knowledge_point": "Review：物品位置",
+      "options": [
+        "It's on the chair.",
+        "It's in the bag.",
+        "It's under the chair.",
+        "It's on the bed."
+      ],
+      "question": "一顶帽子放在椅子正下方的地板上。别人问“Where's the cap?”，哪句回答符合位置？",
+      "type": "choice",
+      "id": 70015,
+      "score": 10
+    },
+    {
+      "answer": "It's on the desk.",
+      "difficulty": 1,
+      "explanation": "书直接放在书桌表面上，用on the desk。其余选项分别表示在书桌下、在包里或在床上。",
+      "knowledge_point": "Review：物品位置",
+      "options": [
+        "It's under the desk.",
+        "It's in the bag.",
+        "It's on the bed.",
+        "It's on the desk."
+      ],
+      "question": "一本书直接放在书桌的桌面上。别人问“Where's the book?”，应怎样回答？",
+      "type": "choice",
+      "id": 70016,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "on the bed表示在床面上，不是在床下面；床下面应用under the bed表达。",
+      "knowledge_point": "Review：物品位置",
+      "options": [],
+      "question": "一只书包直接放在床面上。用“It's under the bed.”描述它的位置，是否正确？",
+      "type": "true_false",
+      "id": 70017,
+      "score": 10
+    },
+    {
+      "answer": "Where's",
+      "difficulty": 2,
+      "explanation": "回答说明帽子在书包里，因此应询问位置，用Where's。What colour询问颜色，How old询问年龄，I'm不能构成该问句。",
+      "knowledge_point": "Review：物品位置",
+      "options": [
+        "How old",
+        "I'm",
+        "Where's",
+        "What colour"
+      ],
+      "question": "请选择合适的表达补全问句。问：____ the cap? 答：It's in the bag.",
+      "type": "choice",
+      "id": 70018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "Where's询问在哪里，不能与询问颜色的What colour混淆。",
+      "on表示在表面上，in表示在里面，under表示在下面，不能混用。",
+      "回答单件物品的位置时，要说清位置，而不是只说物品名称或颜色。",
+      "Where's和It's中的撇号不能漏写；它们分别是Where is和It is的缩写。"
+    ],
+    "core_concept": "Task 5通过绘画和同伴问答复习房间内物品的位置。用Where's the …?询问单件物品在哪里，用It's加位置表达回答。重点是根据明确位置选择on、in、under等已学表达，而不是把房间图编成故事。例如：Where's the book? It's on the desk.",
+    "key_formula": "",
+    "point": "Review：物品位置",
+    "tips": "先确认询问的物品，再判断它是在表面上、内部还是下方。做文字题时以题干给出的位置为准，不猜想没有提供的图画。"
+  }
+}

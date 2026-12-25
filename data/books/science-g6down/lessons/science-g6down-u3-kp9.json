@@ -1,0 +1,103 @@
+{
+  "id": "science-g6down-u3-kp9",
+  "title": "八颗行星的运行规律",
+  "bookId": "science-g6down",
+  "unitNumber": 3,
+  "unitTitle": "宇宙",
+  "kpIndex": 8,
+  "kpTotal": 9,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "八颗行星的公转周期总体上随它们与太阳距离增加而变长；内侧行星的公转周期较短。",
+      "knowledge_point": "八颗行星的运行规律",
+      "options": [],
+      "question": "太阳系八颗行星中，离太阳越近的行星公转周期通常越短。",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "木星",
+      "difficulty": 1,
+      "explanation": "木星是太阳系中体积最大的行星。",
+      "knowledge_point": "八颗行星的运行规律",
+      "options": [
+        "地球",
+        "火星",
+        "木星",
+        "土星"
+      ],
+      "question": "太阳系八颗行星中，体积最大的是哪一颗？",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "第四位",
+      "difficulty": 2,
+      "explanation": "从太阳向外数，依次是水星、金星、地球、火星，因此火星排第四位。",
+      "knowledge_point": "八颗行星的运行规律",
+      "options": [
+        "第二位",
+        "第三位",
+        "第四位",
+        "第五位"
+      ],
+      "question": "火星在太阳系八颗行星中的位置是第几位？",
+      "score": 5,
+      "type": "choice",
+      "id": 11
+    },
+    {
+      "answer": "火星和木星",
+      "difficulty": 2,
+      "explanation": "小行星带主要位于火星轨道与木星轨道之间。",
+      "knowledge_point": "八颗行星的运行规律",
+      "options": [
+        "地球和火星",
+        "火星和木星",
+        "木星和土星",
+        "水星和金星"
+      ],
+      "question": "哪两颗行星之间有小行星带？",
+      "score": 5,
+      "type": "choice",
+      "id": 16
+    },
+    {
+      "answer": "8",
+      "difficulty": 1,
+      "explanation": "太阳系目前公认有八颗行星，冥王星不属于这八颗行星。",
+      "knowledge_point": "八颗行星的运行规律",
+      "options": [],
+      "question": "目前太阳系公认的行星有（___）颗。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 19
+    },
+    {
+      "answer": "水星、金星、地球、火星、木星、土星、天王星、海王星",
+      "difficulty": 2,
+      "explanation": "按离太阳由近到远排列，八颗行星依次为水星、金星、地球、火星、木星、土星、天王星、海王星。",
+      "knowledge_point": "八颗行星的运行规律",
+      "options": [],
+      "question": "请按离太阳由近到远的顺序写出太阳系的八颗行星。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 54
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把行星距离太阳的远近顺序记错。",
+      "把公转周期和自转周期混淆：公转是绕太阳运行，自转是绕自身轴转动。",
+      "认为行星都以相同速度绕太阳运行，或沿完全相同的轨道运行。"
+    ],
+    "core_concept": "太阳系有八颗行星，它们都绕太阳公转，且按椭圆轨道运行。按距离太阳由近到远的顺序是：水星、金星、地球、火星、木星、土星、天王星、海王星。行星离太阳越远，通常公转轨道越大，公转一周所需时间也越长。",
+    "key_formula": "行星公转周期：从太阳近到远，整体上逐渐变长。记忆顺序：水、金、地、火、木、土、天、海。",
+    "point": "八颗行星的运行规律",
+    "tips": "先熟记八颗行星由近到远的顺序，再联系位置判断相关规律。注意“公转”是绕太阳运行，“自转”是绕自身轴转动；公转周期是行星绕太阳一周所需的时间。木星是体积最大的行星，水星最靠近太阳。"
+  }
+}

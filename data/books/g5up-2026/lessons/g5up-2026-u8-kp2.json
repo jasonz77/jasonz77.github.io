@@ -1,0 +1,103 @@
+{
+  "id": "g5up-2026-u8-kp2",
+  "title": "整理与应用用字母表示数和数量关系",
+  "bookId": "g5up-2026",
+  "unitNumber": 8,
+  "unitTitle": "复习与关联",
+  "kpIndex": 1,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "6x",
+      "difficulty": 1,
+      "explanation": "每盒彩纸x张，6盒共有6×x张，简写为6x。",
+      "knowledge_point": "整理与应用用字母表示数和数量关系",
+      "options": [
+        "x÷6",
+        "x+6",
+        "6x",
+        "6÷x"
+      ],
+      "question": "每盒彩纸有x张，x是正整数，6盒共有多少张？",
+      "type": "choice",
+      "id": 80007,
+      "score": 10
+    },
+    {
+      "answer": "36",
+      "difficulty": 1,
+      "explanation": "把v＝12、t＝3代入s＝vt，得到s＝12×3＝36千米。",
+      "knowledge_point": "整理与应用用字母表示数和数量关系",
+      "options": [],
+      "question": "用s＝vt表示路程、速度和时间的关系，其中s的单位是千米，v的单位是千米/时，t的单位是小时。小车速度v＝12，行驶时间t＝3，共行多少千米？",
+      "type": "calculation",
+      "id": 80008,
+      "score": 10
+    },
+    {
+      "answer": "2×(a+b)",
+      "difficulty": 1,
+      "explanation": "长方形两条长和两条宽的总长度，是长与宽的和的2倍。",
+      "knowledge_point": "整理与应用用字母表示数和数量关系",
+      "options": [
+        "ab",
+        "2a+b",
+        "a+b",
+        "2×(a+b)"
+      ],
+      "question": "长方形的长是a厘米、宽是b厘米，下面哪个式子表示它的周长（单位：厘米）？",
+      "type": "choice",
+      "id": 80009,
+      "score": 10
+    },
+    {
+      "answer": "9",
+      "difficulty": 2,
+      "explanation": "关系式为y＝3.5n＋2。代入n＝2，得y＝3.5×2＋2＝9元。",
+      "knowledge_point": "整理与应用用字母表示数和数量关系",
+      "options": [],
+      "question": "租一辆童车，每小时3.5元，另收一次性清洁费2元。总费用y元与租用时间n小时的关系是y＝3.5n＋2。租用2小时共付多少元？",
+      "type": "calculation",
+      "id": 80010,
+      "score": 10
+    },
+    {
+      "answer": "多12平方厘米",
+      "difficulty": 2,
+      "explanation": "宽不变，长增加2厘米，面积增加2×6＝12平方厘米。",
+      "knowledge_point": "整理与应用用字母表示数和数量关系",
+      "options": [
+        "多6平方厘米",
+        "多12平方厘米",
+        "多2平方厘米",
+        "无法确定"
+      ],
+      "question": "一张长方形卡纸长a厘米、宽6厘米。另一张长方形卡纸长（a＋2）厘米、宽仍是6厘米。第二张比第一张的面积怎样变化？",
+      "type": "choice",
+      "id": 80011,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "路程＝速度×时间，单位配套时应写成s＝vt，不能写成速度加时间。",
+      "knowledge_point": "整理与应用用字母表示数和数量关系",
+      "options": [],
+      "question": "判断：s表示路程，v表示速度，t表示时间，三者使用配套单位，那么s＝v＋t。",
+      "type": "true_false",
+      "id": 80012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把6×x误写成6＋x。",
+      "字母含义不清，或代入数值时忽略单位是否一致。",
+      "漏写括号，导致数量关系发生变化。"
+    ],
+    "core_concept": "用字母可以简洁地表示数、数量关系、运算律和公式。代入给定数值，可以求出对应的数量；还可以研究一个数量变化时另一个数量怎样变化。",
+    "key_formula": "总数＝每份数×份数；路程＝速度×时间；长方形周长＝2×（长＋宽）；正方形面积＝边长×边长。",
+    "point": "整理与应用用字母表示数和数量关系",
+    "tips": "先说明字母表示什么，再列式；数字与字母相乘时，数字通常写在字母前面。"
+  }
+}

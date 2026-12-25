@@ -1,0 +1,106 @@
+{
+  "id": "science-g1down-u2-kp20",
+  "title": "动物的食性",
+  "bookId": "science-g1down",
+  "unitNumber": 2,
+  "unitTitle": "动物",
+  "kpIndex": 19,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "菜叶",
+      "difficulty": 2,
+      "explanation": "蜗牛常吃嫩叶等植物，所以菜叶是合适的选择。",
+      "knowledge_point": "动物的食性",
+      "options": [
+        "小虫子",
+        "菜叶",
+        "肉块",
+        "饼干"
+      ],
+      "question": "蜗牛最喜欢吃的食物是：",
+      "score": 5,
+      "type": "choice",
+      "id": 18
+    },
+    {
+      "answer": "草",
+      "difficulty": 1,
+      "explanation": "兔子主要吃草、菜叶等植物，属于植食性动物。",
+      "knowledge_point": "动物的食性",
+      "options": [
+        "草",
+        "小鱼",
+        "肉块",
+        "奶酪"
+      ],
+      "question": "兔子平时主要吃什么？",
+      "score": 5,
+      "type": "choice",
+      "id": 118
+    },
+    {
+      "answer": "肉食性",
+      "difficulty": 2,
+      "explanation": "猫主要吃鱼、鼠等动物，主要以其他动物为食，属于肉食性动物。",
+      "knowledge_point": "动物的食性",
+      "options": [
+        "植食性",
+        "肉食性",
+        "杂食性",
+        "不吃东西"
+      ],
+      "question": "猫主要吃鱼和老鼠，它属于哪种食性？",
+      "score": 5,
+      "type": "choice",
+      "id": 119
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "牛主要吃草等植物，因此属于植食性动物。",
+      "knowledge_point": "动物的食性",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "牛主要吃草，属于植食性动物。对还是错？",
+      "score": 5,
+      "type": "true_false",
+      "id": 120
+    },
+    {
+      "answer": "杂食性",
+      "difficulty": 2,
+      "explanation": "鸡会吃谷物等植物，也会吃虫子等小动物，所以属于杂食性动物。",
+      "knowledge_point": "动物的食性",
+      "options": [],
+      "question": "鸡既吃谷物，也吃虫子，属于________动物。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 121
+    },
+    {
+      "answer": "植物",
+      "difficulty": 1,
+      "explanation": "主要吃植物的动物属于植食性动物。",
+      "knowledge_point": "动物的食性",
+      "options": [],
+      "question": "主要吃草、树叶等食物的动物，主要吃的是________。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 122
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为所有动物都吃同一种食物。",
+      "把动物偶尔吃到的东西当作它主要的食物。",
+      "认为食肉动物只吃肉，忽略有些动物也会吃其他食物。"
+    ],
+    "core_concept": "动物的食性是指动物主要吃什么食物。动物吃的食物各不相同：有的主要吃植物，有的主要吃其他动物，有的植物和动物都吃。",
+    "key_formula": "主要吃植物：植食性；主要吃其他动物：肉食性；植物和动物都吃：杂食性。",
+    "point": "动物的食性",
+    "tips": "判断动物的食性时，可以观察它平时主要吃什么。比如兔子主要吃草和菜叶，猫主要吃小动物和鱼，鸡会吃谷物、虫子等。"
+  }
+}

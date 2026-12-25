@@ -1,0 +1,94 @@
+{
+  "id": "g4up-54-qingdao-u10-kp12",
+  "title": "小数简便运算与估算",
+  "bookId": "g4up-54-qingdao",
+  "unitNumber": 10,
+  "unitTitle": "十 游三峡——小数除法",
+  "kpIndex": 11,
+  "kpTotal": 15,
+  "questions": [
+    {
+      "answer": "10",
+      "difficulty": 1,
+      "explanation": "交换并结合因数：0.25×10×4＝（0.25×4）×10＝1×10＝10。",
+      "knowledge_point": "小数简便运算与估算",
+      "options": [],
+      "question": "计算0.25×10×4，填写精确结果。",
+      "type": "calculation",
+      "id": 100067,
+      "score": 10
+    },
+    {
+      "answer": "9.8",
+      "difficulty": 1,
+      "explanation": "先把6.4与0.6相加凑成7，再加2.8，得到9.8。",
+      "knowledge_point": "小数简便运算与估算",
+      "options": [],
+      "question": "计算6.4＋2.8＋0.6，填写精确结果。",
+      "type": "calculation",
+      "id": 100068,
+      "score": 10
+    },
+    {
+      "answer": "15",
+      "difficulty": 2,
+      "explanation": "1.5×12－1.5×2＝1.5×（12－2）＝1.5×10＝15。",
+      "knowledge_point": "小数简便运算与估算",
+      "options": [],
+      "question": "计算1.5×12－1.5×2，填写精确结果。",
+      "type": "calculation",
+      "id": 100069,
+      "score": 10
+    },
+    {
+      "answer": "小于40",
+      "difficulty": 2,
+      "explanation": "两个因数都是正数，且4.8小于5、7.9小于8，所以积小于5×8＝40。其余三个选项均不符合这一比较结果。",
+      "knowledge_point": "小数简便运算与估算",
+      "options": [
+        "小于40",
+        "等于40",
+        "大于40",
+        "无法判断"
+      ],
+      "question": "不用求出精确积，4.8×7.9的结果与40有什么大小关系？",
+      "type": "choice",
+      "id": 100070,
+      "score": 10
+    },
+    {
+      "answer": "50",
+      "difficulty": 1,
+      "explanation": "按指定方法把两个因数分别估成10和5，10×5＝50。",
+      "knowledge_point": "小数简便运算与估算",
+      "options": [],
+      "question": "估算9.8×5.1，指定把9.8估成10，把5.1估成5。填写按此方法得到的整数估算值。",
+      "type": "calculation",
+      "id": 100071,
+      "score": 10
+    },
+    {
+      "answer": "17.6",
+      "difficulty": 1,
+      "explanation": "18.6－0.35－0.65＝18.6－（0.35＋0.65）＝18.6－1＝17.6。",
+      "knowledge_point": "小数简便运算与估算",
+      "options": [],
+      "question": "计算18.6－0.35－0.65，填写精确结果。",
+      "type": "calculation",
+      "id": 100072,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "为了凑整随意改变运算符号或括号，导致算式的值改变。",
+      "使用乘法分配律时，只乘括号内的一个数。",
+      "把连续减去两个数改成减去它们的差，而不是减去它们的和。",
+      "估算时不说明取值方法，或把估算结果当成精确结果。"
+    ],
+    "core_concept": "整数的加法、乘法运算律和有关运算性质同样适用于小数。观察算式结构，可以交换、结合能凑整的加数或因数，也可以用乘法分配律计算；连续减去两个数，可以减去这两个数的和。不适合简算时应按运算顺序计算。估算和乘除法的大小关系可以帮助判断结果范围，但估算值不是精确值。",
+    "key_formula": "a＋b＝b＋a；（a＋b）＋c＝a＋（b＋c）；a×b＝b×a；（a×b）×c＝a×（b×c）；a×（b＋c）＝a×b＋a×c；a－b－c＝a－（b＋c）。",
+    "point": "小数简便运算与估算",
+    "tips": "先看运算符号、括号和数的特点，再选简便方法。判断积的范围时注意因数是否都为正数；判断商的大小时注意除数与1的关系。估算要按题目指定的方法取数。"
+  }
+}

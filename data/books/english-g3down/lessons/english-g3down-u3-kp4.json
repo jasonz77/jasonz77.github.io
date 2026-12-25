@@ -1,0 +1,100 @@
+{
+  "id": "english-g3down-u3-kp4",
+  "title": "描述描述身体部位的特征表达",
+  "bookId": "english-g3down",
+  "unitNumber": 3,
+  "unitTitle": "At the zoo",
+  "kpIndex": 3,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "Look at the giraffe.",
+      "difficulty": 2,
+      "explanation": "正确语序是 Look at the giraffe.，意思是“看那只长颈鹿”。Look at...表示“看……”。",
+      "knowledge_point": "描述描述身体部位的特征表达",
+      "options": [
+        "at",
+        "the",
+        "Look",
+        "giraffe"
+      ],
+      "question": "连词成句：(at, the, Look, giraffe)",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "big",
+      "difficulty": 1,
+      "explanation": "形容词放在身体部位 eyes 前面，big eyes 表示“大眼睛”。",
+      "knowledge_point": "描述描述身体部位的特征表达",
+      "options": [],
+      "question": "The elephant has _____ ears.（大象有大耳朵。）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 27
+    },
+    {
+      "answer": "has",
+      "difficulty": 1,
+      "explanation": "It 是单数主语，描述它有某个特征时用 has。",
+      "knowledge_point": "描述描述身体部位的特征表达",
+      "options": [],
+      "question": "It _____ a long nose.（它有一个长鼻子。）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 28
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "big eyes 表示“大眼睛”，形容词 big 放在名词 eyes 前面。",
+      "knowledge_point": "描述描述身体部位的特征表达",
+      "options": [
+        "A. eyes big",
+        "B. big eyes",
+        "C. a big eyes"
+      ],
+      "question": "“大眼睛”用英语怎么说？",
+      "score": 5,
+      "type": "choice",
+      "id": 29
+    },
+    {
+      "answer": "True",
+      "difficulty": 2,
+      "explanation": "The monkey has a long tail. 意思是“猴子有一条长尾巴”，句子表达正确。",
+      "knowledge_point": "描述描述身体部位的特征表达",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "判断句子正误：The monkey has a long tail.",
+      "score": 5,
+      "type": "true_false",
+      "id": 30
+    },
+    {
+      "answer": "The rabbit has long ears.",
+      "difficulty": 2,
+      "explanation": "描述兔子有长耳朵，可以说 The rabbit has long ears. 兔子是单数，所以用 has；ears 是复数，前面不加 a。",
+      "knowledge_point": "描述描述身体部位的特征表达",
+      "options": [],
+      "question": "用英语写出：兔子有长耳朵。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 31
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "描述身体部位时，形容词通常放在身体部位前面，如 big eyes（大眼睛）。",
+      "描述多个部位时，名词要用复数形式，如 long ears（长耳朵）。",
+      "说“看……”时用 Look at...，不要漏掉 at。"
+    ],
+    "core_concept": "描述身体部位的特征时，可以用“形容词 + 身体部位”短语，如 big eyes（大眼睛）、a long nose（长鼻子）。也可以用“主语 + have/has + 特征短语”介绍某人或某种动物的身体特征。",
+    "key_formula": "单数主语 + has + a/an + 形容词 + 单数身体部位；复数主语 + have + 形容词 + 复数身体部位。例：The elephant has a long nose.（大象有长鼻子。）It has big ears.（它有大耳朵。）",
+    "point": "描述描述身体部位的特征表达",
+    "tips": "先找出要描述的身体部位，再选择合适的形容词；注意主语是单数时常用 has，复数时用 have。描述多个身体部位时，名词通常要加 -s。"
+  }
+}

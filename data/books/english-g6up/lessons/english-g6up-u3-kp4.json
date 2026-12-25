@@ -1,0 +1,98 @@
+{
+  "id": "english-g6up-u3-kp4",
+  "title": "时间状语辨析",
+  "bookId": "english-g6up",
+  "unitNumber": 3,
+  "unitTitle": "My weekend plan",
+  "kpIndex": 3,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "tomorrow 的意思是“明天”，yesterday 才是“昨天”。",
+      "knowledge_point": "时间状语辨析",
+      "options": [],
+      "question": "'tomorrow' 的意思是'昨天'。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "昨天",
+      "difficulty": 1,
+      "explanation": "yesterday 表示“昨天”，指过去的时间。",
+      "knowledge_point": "时间状语辨析",
+      "options": [],
+      "question": "填空：I watched a film ______.（我昨天看了一部电影。）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 42
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "tomorrow 表示“明天”，next week 表示“下周”，两者都指将来的时间。",
+      "knowledge_point": "时间状语辨析",
+      "options": [
+        "A. yesterday",
+        "B. tomorrow",
+        "C. last night",
+        "D. two days ago"
+      ],
+      "question": "哪个时间状语表示将来？",
+      "score": 2,
+      "type": "choice",
+      "id": 43
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "last Sunday 表示“上个星期日”，属于过去的时间状语；tomorrow 才表示“明天”。",
+      "knowledge_point": "时间状语辨析",
+      "options": [],
+      "question": "'last Sunday' 表示将来的时间。",
+      "score": 2,
+      "type": "true_false",
+      "id": 44
+    },
+    {
+      "answer": "A",
+      "difficulty": 2,
+      "explanation": "题干中的 yesterday（昨天）表示过去，句子应使用一般过去时。played 是 play 的过去式。",
+      "knowledge_point": "时间状语辨析",
+      "options": [
+        "A. played",
+        "B. play",
+        "C. will play",
+        "D. plays"
+      ],
+      "question": "选择合适的动词：We ______ basketball yesterday.",
+      "score": 2,
+      "type": "choice",
+      "id": 45
+    },
+    {
+      "answer": "next",
+      "difficulty": 2,
+      "explanation": "next year 表示“明年”，指将来的时间；last year 表示“去年”，指过去的时间。",
+      "knowledge_point": "时间状语辨析",
+      "options": [],
+      "question": "填空：My family will travel to Beijing ______ year.（我的家人明年将去北京旅行。）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 46
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "混淆表示过去、现在和将来的时间状语，如 yesterday、today 和 tomorrow。",
+      "把表示时间的词语误当成动作或地点信息。",
+      "注意时间状语所在的句子可能需要使用不同的动词时态。"
+    ],
+    "core_concept": "时间状语表示动作发生的时间，常由单词或短语构成。辨析时先理解其含义，再判断动作发生在过去、现在还是将来。",
+    "key_formula": "yesterday（昨天）、last...（上一个……）→ 过去；today（今天）、now（现在）→ 现在；tomorrow（明天）、next...（下一个……）→ 将来。",
+    "point": "时间状语辨析",
+    "tips": "先找时间状语，再根据它表示的时间判断句意和动词形式。例如：I played football yesterday.（我昨天踢了足球。）I will visit Grandma tomorrow.（我明天将去看望奶奶。）"
+  }
+}

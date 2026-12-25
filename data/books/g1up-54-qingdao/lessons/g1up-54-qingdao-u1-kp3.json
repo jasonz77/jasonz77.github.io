@@ -1,0 +1,109 @@
+{
+  "id": "g1up-54-qingdao-u1-kp3",
+  "title": "0的认识",
+  "bookId": "g1up-54-qingdao",
+  "unitNumber": 1,
+  "unitTitle": "一 快乐的校园——10以内数的认识",
+  "kpIndex": 2,
+  "kpTotal": 10,
+  "questions": [
+    {
+      "answer": "0",
+      "difficulty": 1,
+      "explanation": "盘子里一个梨也没有，梨的数量用0表示；1、2、3都表示还有梨。",
+      "knowledge_point": "0的认识",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "3"
+      ],
+      "question": "盘子里没有梨。盘子里梨的数量用哪个数表示？",
+      "type": "choice",
+      "id": 10013,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "按从小到大的顺序排列为0、1、2、3、4、5，0排在最前面。",
+      "knowledge_point": "0的认识",
+      "options": [],
+      "question": "把0、1、2、3、4、5按从小到大的顺序排列，0排在最前面。",
+      "type": "true_false",
+      "id": 10014,
+      "score": 10
+    },
+    {
+      "answer": "零",
+      "difficulty": 1,
+      "explanation": "数字0读作“零”，不是“一”“二”或“五”。",
+      "knowledge_point": "0的认识",
+      "options": [
+        "零",
+        "五",
+        "二",
+        "一"
+      ],
+      "question": "数字0应该读作什么？",
+      "type": "choice",
+      "id": 10015,
+      "score": 10
+    },
+    {
+      "answer": "0",
+      "difficulty": 1,
+      "explanation": "一个也没投中，就是投中的球数为0；不能把投球次数当成投中的球数。",
+      "knowledge_point": "0的认识",
+      "options": [
+        "2",
+        "0",
+        "3",
+        "1"
+      ],
+      "question": "小林投了3次球，一个也没投中。他投中的球数是几？",
+      "type": "choice",
+      "id": 10016,
+      "score": 10
+    },
+    {
+      "answer": "2",
+      "difficulty": 2,
+      "explanation": "倒着数的顺序是5、4、3、2、1、0，所以空缺的数是2。",
+      "knowledge_point": "0的认识",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "0"
+      ],
+      "question": "从5开始一个一个倒着数：5、4、3、（ ）、1、0。括号里应填几？",
+      "type": "choice",
+      "id": 10017,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "尺子上标有0的刻度可以表示测量的起点，不能解释为没有这把尺子。",
+      "knowledge_point": "0的认识",
+      "options": [],
+      "question": "尺子上标有0的刻度表示这把尺子不存在。",
+      "type": "true_false",
+      "id": 10018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为一个也没有就不用数字表示，忘记可以用0表示。",
+      "把数字0写成不封口的线，或写得有棱角。",
+      "把顺数和倒数混淆，排错0—5的顺序。",
+      "不看情境，把尺子起点处的0也解释成没有尺子。"
+    ],
+    "core_concept": "表示物品数量时，一个也没有用0表示，0读作“零”。写0时从上方起笔，向左下方弯，再向右下方、右上方弯，回到起笔处，写成封口的椭圆形。按从小到大的顺序，0—5排列为0、1、2、3、4、5；倒过来是5、4、3、2、1、0。尺子上标有0的刻度可以表示测量的起点，比赛得分为0可以表示没有得分。观察物品被拿走后的数量时，可以数一数剩下几个。",
+    "key_formula": "",
+    "point": "0的认识",
+    "tips": "先看清正在数什么，再逐个数；一个也没有时写0。写0要圆滑、封口。遇到尺子或记分牌上的0，要结合它所在的位置解释。"
+  }
+}

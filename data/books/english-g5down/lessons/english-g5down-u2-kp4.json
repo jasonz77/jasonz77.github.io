@@ -1,0 +1,97 @@
+{
+  "id": "english-g5down-u2-kp4",
+  "title": "字母组合br和gr的发音规律",
+  "bookId": "english-g5down",
+  "unitNumber": 2,
+  "unitTitle": "My favourite season",
+  "kpIndex": 3,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "bread 和 brown 都含有字母组合 br，通常读作 /br/。",
+      "knowledge_point": "字母组合br和gr的发音规律",
+      "options": [],
+      "question": "单词 'bread' 和 'brown' 中 'br' 的发音相同。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "green",
+      "difficulty": 2,
+      "explanation": "green 中含有 gr，开头读作 /gr/；其余选项开头含有 br。",
+      "knowledge_point": "字母组合br和gr的发音规律",
+      "options": [
+        "brother",
+        "brown",
+        "green",
+        "bread"
+      ],
+      "question": "Which word has the /gr/ sound?",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "brown",
+      "difficulty": 1,
+      "explanation": "brown 以 br 开头，br 通常发 /br/。",
+      "knowledge_point": "字母组合br和gr的发音规律",
+      "options": [
+        "green",
+        "grass",
+        "brown",
+        "grape"
+      ],
+      "question": "Which word begins with the /br/ sound?",
+      "score": 2,
+      "type": "choice",
+      "id": 25
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "grass 含有字母组合 gr，开头通常读作 /gr/。",
+      "knowledge_point": "字母组合br和gr的发音规律",
+      "options": [],
+      "question": "单词 'grass' 中的 'gr' 通常发 /gr/。",
+      "score": 2,
+      "type": "true_false",
+      "id": 26
+    },
+    {
+      "answer": "br",
+      "difficulty": 2,
+      "explanation": "brother 以字母组合 br 开头，通常读作 /br/。",
+      "knowledge_point": "字母组合br和gr的发音规律",
+      "options": [],
+      "question": "在单词 'brother' 中，开头的字母组合是 ____。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 27
+    },
+    {
+      "answer": "green",
+      "difficulty": 2,
+      "explanation": "green 以 gr 开头，通常发 /gr/；bread 以 br 开头，通常发 /br/。",
+      "knowledge_point": "字母组合br和gr的发音规律",
+      "options": [],
+      "question": "从 'bread' 和 'green' 中找出含有字母组合 gr 的单词：____。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 28
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把字母组合 br 和 gr 的首音混淆：br 发 /br/，gr 发 /gr/。",
+      "判断发音时要看字母组合所在的单词，不能只凭单个字母 b 或 g 判断。"
+    ],
+    "core_concept": "在许多英语单词中，辅音字母组合 br 和 gr 分别发 /br/ 和 /gr/。读 br 时，先发 /b/，再连读 /r/；读 gr 时，先发 /g/，再连读 /r/。",
+    "key_formula": "br → /br/；gr → /gr/",
+    "point": "字母组合br和gr的发音规律",
+    "tips": "练习时先分别读 /b/、/g/ 和 /r/，再把它们快速连起来。可以通过 bread、brown、green、grass 等例词辨认 br 和 gr。"
+  }
+}

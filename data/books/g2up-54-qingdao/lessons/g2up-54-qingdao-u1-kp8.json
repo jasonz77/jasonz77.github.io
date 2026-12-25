@@ -1,0 +1,93 @@
+{
+  "id": "g2up-54-qingdao-u1-kp8",
+  "title": "乘加与乘减",
+  "bookId": "g2up-54-qingdao",
+  "unitNumber": 1,
+  "unitTitle": "一 看杂技——表内乘法（一）",
+  "kpIndex": 7,
+  "kpTotal": 11,
+  "questions": [
+    {
+      "answer": "11",
+      "difficulty": 1,
+      "explanation": "2×4=8，8+3=11。",
+      "knowledge_point": "乘加与乘减",
+      "options": [],
+      "question": "计算2×4+3，填整数。",
+      "type": "calculation",
+      "id": 10043,
+      "score": 10
+    },
+    {
+      "answer": "18",
+      "difficulty": 1,
+      "explanation": "5×4=20，20-2=18。",
+      "knowledge_point": "乘加与乘减",
+      "options": [],
+      "question": "计算5×4-2，填整数。",
+      "type": "calculation",
+      "id": 10044,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "应先算3×3=9，再加2得到11；不能先算3+2。",
+      "knowledge_point": "乘加与乘减",
+      "options": [],
+      "question": "判断：计算3×3+2时，应先算3+2，再把结果乘3。",
+      "type": "true_false",
+      "id": 10045,
+      "score": 10
+    },
+    {
+      "answer": "4×3+1",
+      "difficulty": 2,
+      "explanation": "3盒各4枚是4×3，盒外1枚要加上。其余算式分别得到11、7、16，都不符合题意。",
+      "knowledge_point": "乘加与乘减",
+      "options": [
+        "4×3-1",
+        "4+3×1",
+        "4×3+1",
+        "4×4"
+      ],
+      "question": "3盒徽章，每盒4枚，盒外还有1枚。哪个算式能求徽章总数？",
+      "type": "choice",
+      "id": 10046,
+      "score": 10
+    },
+    {
+      "answer": "3",
+      "difficulty": 2,
+      "explanation": "最后一排实际只有2颗，补成5颗时多算5-2=3颗，因此要减3。",
+      "knowledge_point": "乘加与乘减",
+      "options": [],
+      "question": "糖果排成3排，前两排每排5颗，最后一排2颗。把3排都按每排5颗计算后，需要减去多少颗才是实际总数？以颗为单位，填整数。",
+      "type": "calculation",
+      "id": 10047,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 3,
+      "explanation": "3×4+2=14，4×4-2=14。前一种先数完整组再加零散部分，后一种先补齐再减去多算部分。",
+      "knowledge_point": "乘加与乘减",
+      "options": [],
+      "question": "有3排各4张贴画，另有2张。判断：用3×4+2或4×4-2都能求出贴画总数。",
+      "type": "true_false",
+      "id": 10048,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "没有先算乘法，就把加数或减数与一个因数先运算。",
+      "补成整组后，忘记减去多算的数量。",
+      "没有区分原有的零散物品与为了计数而假想补上的物品。"
+    ],
+    "core_concept": "若干个相同数量的完整组之外还有零散物品，可以先用乘法求完整组的总数，再加上零散数量。也可以假想补成完整组，先求补齐后的总数，再减去多算的数量。乘加、乘减算式都先算乘法，再算加法或减法。",
+    "key_formula": "4×3+2=14；4×4-2=14；先算乘法，再算加减。",
+    "point": "乘加与乘减",
+    "tips": "列式前说清每个数的意思。用补齐的方法时，要说明补了几个，最后减去同样的数量；可以用连加核验结果。"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "english-g5down-54-luke-u5-exam",
+  "title": "第 5 单元挑战",
+  "bookId": "english-g5down-54-luke",
+  "unitNumber": 5,
+  "unitTitle": "Unit 5 Country Life",
+  "kpIndex": 5,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "Are there",
+      "difficulty": 2,
+      "explanation": "cows是复数，询问某处是否有牛用Are there；其余选项不能组成正确的存在问句。",
+      "knowledge_point": "There is a river near the village.",
+      "options": [
+        "Are there",
+        "Is there",
+        "There are",
+        "Does there"
+      ],
+      "question": "选择词语补全问句：____ any cows near the river?",
+      "type": "choice",
+      "id": 59001,
+      "score": 10
+    },
+    {
+      "answer": "How many goats does Ben have?",
+      "difficulty": 2,
+      "explanation": "Ben是第三人称单数，用does；does后用have，How many后用复数goats。",
+      "knowledge_point": "How many ducks do you have?",
+      "options": [
+        "How many goats does Ben have?",
+        "How many goats do Ben have?",
+        "How many goat does Ben have?",
+        "How many goats does Ben has?"
+      ],
+      "question": "选择语法正确的问句，询问“本有多少只山羊？”",
+      "type": "choice",
+      "id": 59002,
+      "score": 10
+    },
+    {
+      "answer": "He often helps his parents pick fruit.",
+      "difficulty": 2,
+      "explanation": "He作主语时用helps，help someone do something中的第二个动词用原形pick。",
+      "knowledge_point": "He goes to school by school bus.",
+      "options": [
+        "He often helps his parents pick fruit.",
+        "He often help his parents pick fruit.",
+        "He often helps his parents picks fruit.",
+        "He often helping his parents pick fruit."
+      ],
+      "question": "选择正确的句子，表达“他经常帮助父母摘水果”。",
+      "type": "choice",
+      "id": 59003,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "some表示“一些”，不是“所有”；原句只说明一些马场每年有赛马活动。",
+      "knowledge_point": "Again, please!",
+      "options": [],
+      "question": "已知句子“There are horse races on some horse farms every year.”，判断正误：这句话表示所有马场每年都有赛马活动。",
+      "type": "true_false",
+      "id": 59004,
+      "score": 10
+    },
+    {
+      "answer": "He says he is going to plant corn, but he doesn’t do it.",
+      "difficulty": 3,
+      "explanation": "题干明确说猴子有种玉米的打算，却没有行动；只有第一项同时表达这两点。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "He says he is going to plant corn, but he doesn’t do it.",
+        "He is planting corn now.",
+        "He has lots of corn.",
+        "He helps Cat plant corn."
+      ],
+      "question": "一个故事情节是：猴子说自己要种玉米，但没有去种。哪一句与这个情节一致？",
+      "type": "choice",
+      "id": 59005,
+      "score": 10
+    },
+    {
+      "answer": "There are many flowers near my home.",
+      "difficulty": 2,
+      "explanation": "flowers是复数，用There are；near my home表示“在我家附近”。其余选项存在单复数搭配错误。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "There are many flowers near my home.",
+        "There is many flowers near my home.",
+        "There are many flower near my home.",
+        "There are a flowers near my home."
+      ],
+      "question": "介绍家乡时，选择正确的句子表达“我家附近有许多花”。",
+      "type": "choice",
+      "id": 59006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

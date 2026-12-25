@@ -1,0 +1,114 @@
+{
+  "id": "english-g3up-2026-u2-kp2",
+  "title": "确认人物身份与家庭差异",
+  "bookId": "english-g3up-2026",
+  "unitNumber": 2,
+  "unitTitle": "Different families",
+  "kpIndex": 1,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "Yes, it is.",
+      "difficulty": 1,
+      "explanation": "题面明确人物是你的哥哥，因此对Is this your brother?作肯定回答。",
+      "knowledge_point": "确认人物身份与家庭差异",
+      "options": [
+        "I have a sister.",
+        "No, it’s my cousin.",
+        "This is my grandma.",
+        "Yes, it is."
+      ],
+      "question": "朋友指着你的哥哥问：“Is this your brother?”你应选择哪句回答？",
+      "type": "choice",
+      "id": 20007,
+      "score": 10
+    },
+    {
+      "answer": "No, it’s my cousin.",
+      "difficulty": 2,
+      "explanation": "题面已说明女孩是你的表妹，不是亲妹妹。cousin可表示表妹，所以应否定并说明正确身份。",
+      "knowledge_point": "确认人物身份与家庭差异",
+      "options": [
+        "Yes, it is.",
+        "No, it’s my cousin.",
+        "I have a big family.",
+        "This is my sister."
+      ],
+      "question": "朋友指着你的表妹问：“Is this your sister?”她不是你的亲妹妹。你应怎样回答？",
+      "type": "choice",
+      "id": 20008,
+      "score": 10
+    },
+    {
+      "answer": "small",
+      "difficulty": 1,
+      "explanation": "题面明确给出My family is small.，因此应选small，不需要根据人数推断。",
+      "knowledge_point": "确认人物身份与家庭差异",
+      "options": [
+        "big",
+        "cousin",
+        "small",
+        "uncle"
+      ],
+      "question": "Lily说：“My family is small.”她用哪个词描述自己家庭的大小？",
+      "type": "choice",
+      "id": 20009,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "一个家庭有三人，另一个家庭有六人，人数不同，不能说两个家庭人数相同。",
+      "knowledge_point": "确认人物身份与家庭差异",
+      "options": [],
+      "question": "Lily家有三人，Tom家有六人。判断：这两个家庭的人数相同。",
+      "type": "true_false",
+      "id": 20010,
+      "score": 10
+    },
+    {
+      "answer": "brother",
+      "difficulty": 1,
+      "explanation": "brother可以表示哥哥或弟弟，所以用brother称呼自己的弟弟。",
+      "knowledge_point": "确认人物身份与家庭差异",
+      "options": [
+        "brother",
+        "grandma",
+        "cousin",
+        "aunt"
+      ],
+      "question": "你想告诉朋友，面前这个男孩是你的弟弟。应使用哪个英文亲属称呼？",
+      "type": "choice",
+      "id": 20011,
+      "score": 10
+    },
+    {
+      "answer": "No, it’s my cousin. My family is small.",
+      "difficulty": 2,
+      "explanation": "人物是堂弟，不是亲兄弟，因此用No, it’s my cousin.；题面还指定家庭是small，第二句也必须符合这一信息。",
+      "knowledge_point": "确认人物身份与家庭差异",
+      "options": [
+        "Yes, it is. My family is big.",
+        "No, it’s my cousin. My family is small.",
+        "No, it’s my cousin. My family is big.",
+        "No, it’s my aunt. My family is small."
+      ],
+      "question": "朋友指着你的堂弟问：“Is this your brother?”你要说明他是堂弟，不是亲兄弟，还要说“My family is small.”。选择同时符合这两条信息的回答。",
+      "type": "choice",
+      "id": 20012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "混淆cousin与brother、sister：cousin表示堂亲或表亲，不等同于兄弟姐妹。",
+      "没有核对身份线索就回答Yes；应先判断题目中的人物是否符合问句。",
+      "把家庭大小理解为固定的人数标准，或认为所有家庭都必须有相同的成员。",
+      "把大家庭或小家庭的区别误解为是否彼此关爱。"
+    ],
+    "core_concept": "根据已给出的身份信息回答一般疑问句，理解家庭成员构成可以不同，家庭可以有大有小。",
+    "key_formula": "Is this/that your + 家庭成员称呼? — Yes, it is. / No, it’s my + 正确称呼.",
+    "point": "确认人物身份与家庭差异",
+    "tips": "先核对人物身份，再选择肯定或否定回答；家庭人数和成员构成可以不同，大小家庭都可以彼此关爱。"
+  }
+}

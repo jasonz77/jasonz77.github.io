@@ -1,0 +1,116 @@
+{
+  "id": "english-g5up-jingtong-2026-u3-kp4",
+  "title": "职业与工作场所",
+  "bookId": "english-g5up-jingtong-2026",
+  "unitNumber": 3,
+  "unitTitle": "Workplaces",
+  "kpIndex": 3,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "id": 30022,
+      "type": "choice",
+      "question": "补全句子：The farmer works on a ____.",
+      "options": [
+        "farmer",
+        "job",
+        "farm",
+        "nurse"
+      ],
+      "answer": "farm",
+      "explanation": "farmer 是农民，farm 是农场；on a farm 表示在农场。",
+      "knowledge_point": "职业与工作场所",
+      "difficulty": 1,
+      "score": 10
+    },
+    {
+      "id": 30023,
+      "type": "choice",
+      "question": "Uncle Lin is a worker. He works in a ____.",
+      "options": [
+        "writer",
+        "doctor",
+        "worker",
+        "factory"
+      ],
+      "answer": "factory",
+      "explanation": "factory 是工厂，可用于描述工人的工作场所。",
+      "knowledge_point": "职业与工作场所",
+      "difficulty": 1,
+      "score": 10
+    },
+    {
+      "id": 30024,
+      "type": "choice",
+      "question": "A police officer works at a police station. 哪部分表示场所？",
+      "options": [
+        "works",
+        "police station",
+        "officer",
+        "police officer"
+      ],
+      "answer": "police station",
+      "explanation": "police station 是警察局，police officer 是警察。",
+      "knowledge_point": "职业与工作场所",
+      "difficulty": 1,
+      "score": 10
+    },
+    {
+      "id": 30025,
+      "type": "choice",
+      "question": "选择正确表达“她在一家旅馆工作”的句子。",
+      "options": [
+        "She works at a hotel.",
+        "She is a hotel.",
+        "She work at a hotel.",
+        "She works a hotel at."
+      ],
+      "answer": "She works at a hotel.",
+      "explanation": "She 是第三人称单数，使用 works；at a hotel 表示地点。",
+      "knowledge_point": "职业与工作场所",
+      "difficulty": 1,
+      "score": 10
+    },
+    {
+      "id": 30026,
+      "type": "choice",
+      "question": "The doctor works at a hospital. 医生在哪里工作？",
+      "options": [
+        "农场",
+        "医院",
+        "银行",
+        "电视台"
+      ],
+      "answer": "医院",
+      "explanation": "hospital 表示医院，句子说明医生在医院工作。",
+      "knowledge_point": "职业与工作场所",
+      "difficulty": 1,
+      "score": 10
+    },
+    {
+      "id": 30027,
+      "type": "choice",
+      "question": "想确认对方是否在电视台工作，哪句合适？",
+      "options": [
+        "Do you work at a TV station?",
+        "Whose TV station you?",
+        "Is you work at TV?",
+        "Are you a TV station?"
+      ],
+      "answer": "Do you work at a TV station?",
+      "explanation": "Do you work at ...? 可用于确认工作地点。",
+      "knowledge_point": "职业与工作场所",
+      "difficulty": 1,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "point": "职业与工作场所",
+    "core_concept": "根据上下文区分职业与场所，并用完整句子描述人物在哪里工作。",
+    "key_formula": "",
+    "tips": "farmer 是职业，farm 是场所；worker 是职业，factory 是场所。",
+    "common_mistakes": [
+      "farmer 是职业，farm 是场所；worker 是职业，factory 是场所。"
+    ]
+  }
+}

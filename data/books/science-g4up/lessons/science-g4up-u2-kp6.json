@@ -1,0 +1,98 @@
+{
+  "id": "science-g4up-u2-kp6",
+  "title": "口腔的消化功能",
+  "bookId": "science-g4up",
+  "unitNumber": 2,
+  "unitTitle": "呼吸与消化",
+  "kpIndex": 5,
+  "kpTotal": 9,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "舌头能搅拌食物，也能帮助移动食物、辅助吞咽并感受味道，因此并非只起搅拌作用。",
+      "knowledge_point": "口腔的消化功能",
+      "options": [],
+      "question": "舌头在口腔消化的过程中只起到搅拌食物的作用。",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "门齿",
+      "difficulty": 1,
+      "explanation": "门齿适合切割食物；犬齿适合撕裂食物，臼齿适合磨碎食物。",
+      "knowledge_point": "口腔的消化功能",
+      "options": [
+        "臼齿",
+        "犬齿",
+        "门齿",
+        "槽牙"
+      ],
+      "question": "牙齿中主要起切割食物作用的是（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "淀粉",
+      "difficulty": 3,
+      "explanation": "唾液中的唾液淀粉酶能帮助淀粉发生变化，所以长时间咀嚼馒头可能会尝到甜味。",
+      "knowledge_point": "口腔的消化功能",
+      "options": [
+        "脂肪",
+        "淀粉",
+        "蛋白质",
+        "维生素"
+      ],
+      "question": "咀嚼馒头会感到甜，是因为唾液使其中的（）发生了变化。",
+      "score": 5,
+      "type": "choice",
+      "id": 16
+    },
+    {
+      "answer": "32",
+      "difficulty": 2,
+      "explanation": "成年人的牙齿通常约有32颗；实际数量可能因智齿是否长出等情况而不同。",
+      "knowledge_point": "口腔的消化功能",
+      "options": [],
+      "question": "一个成年人的牙齿通常有（）颗左右。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 20
+    },
+    {
+      "answer": "磨碎",
+      "difficulty": 1,
+      "explanation": "臼齿表面较宽，适合把食物进一步磨碎。",
+      "knowledge_point": "口腔的消化功能",
+      "options": [],
+      "question": "臼齿的主要作用是把食物（）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 42
+    },
+    {
+      "answer": "唾液",
+      "difficulty": 2,
+      "explanation": "唾液能湿润食物，使食物更容易被咀嚼、吞咽；唾液中的酶还会帮助分解淀粉。",
+      "knowledge_point": "口腔的消化功能",
+      "options": [],
+      "question": "食物在口腔中与（）混合后，会变得较湿润，也更容易吞咽。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 43
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为口腔只负责把食物嚼碎；实际上口腔还会使食物与唾液混合，并开始消化淀粉。",
+      "把门齿、犬齿和臼齿的作用混淆：门齿切割，犬齿撕裂，臼齿磨碎。",
+      "认为舌头只负责搅拌食物；舌头还帮助移动食物、辅助吞咽和感受味道。"
+    ],
+    "core_concept": "口腔是消化道的起始部分。牙齿通过咀嚼把食物切割、撕裂和磨碎；舌头帮助搅拌、移动食物，并使食物与唾液充分混合；唾液能湿润食物，其中的唾液淀粉酶还能帮助分解淀粉。因此，口腔既进行物理消化，也开始对淀粉进行化学消化。",
+    "key_formula": "牙齿咀嚼（物理消化）＋唾液湿润并帮助分解淀粉（化学消化）＋舌头搅拌和移动食物 → 形成较易吞咽的食团",
+    "point": "口腔的消化功能",
+    "tips": "观察不同牙齿的形状来记忆作用：门齿较扁平，适合切割；犬齿较尖，适合撕裂；臼齿表面较宽，适合磨碎。咀嚼馒头一段时间后可能感到微甜，这是淀粉在唾液作用下发生变化的表现。"
+  }
+}

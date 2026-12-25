@@ -1,0 +1,104 @@
+{
+  "id": "english-g6down-u1-kp17",
+  "title": "常识推断",
+  "bookId": "english-g6down",
+  "unitNumber": 1,
+  "unitTitle": "Unit 1 How tall are you?",
+  "kpIndex": 16,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "heavier",
+      "difficulty": 3,
+      "explanation": "大象通常比兔子重。结合常识，heavier（更重的）最合适；smaller、shorter 和 thinner 都不符合通常的比较结果。",
+      "knowledge_point": "常识推断",
+      "options": [
+        "smaller",
+        "heavier",
+        "shorter",
+        "thinner"
+      ],
+      "question": "An elephant is ____ than a rabbit.",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "C",
+      "difficulty": 2,
+      "explanation": "天空乌云密布，出门带伞更合理。A项戴太阳镜适合阳光强烈时，B项吃冰淇淋和句意没有直接关系。",
+      "knowledge_point": "常识推断",
+      "options": [
+        "A. I will wear sunglasses.",
+        "B. I will eat some ice cream.",
+        "C. I will take an umbrella."
+      ],
+      "question": "The sky is full of dark clouds. What should I take before I go out?",
+      "score": 5,
+      "type": "choice",
+      "id": 104
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "莉莉口渴时，喝水最合理。阅读时要联系日常生活中的需要与对应做法。",
+      "knowledge_point": "常识推断",
+      "options": [
+        "A. She should go to bed.",
+        "B. She should drink some water.",
+        "C. She should put on her coat."
+      ],
+      "question": "Lily is very thirsty after running. What should she do?",
+      "score": 5,
+      "type": "choice",
+      "id": 105
+    },
+    {
+      "answer": "cold",
+      "difficulty": 2,
+      "explanation": "外面很冷时，人们通常会穿外套保暖。cold（寒冷的）符合句意和生活常识。",
+      "knowledge_point": "常识推断",
+      "options": [],
+      "question": "It is very ____ outside, so Tom puts on his coat.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 106
+    },
+    {
+      "answer": "True",
+      "difficulty": 1,
+      "explanation": "鱼生活在水中，鱼缸里有水是符合常识的。",
+      "knowledge_point": "常识推断",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "Fish live in water.",
+      "score": 5,
+      "type": "true_false",
+      "id": 107
+    },
+    {
+      "answer": "teeth",
+      "difficulty": 3,
+      "explanation": "刷牙通常使用牙刷来清洁牙齿，所以空格处应填 teeth（牙齿）。",
+      "knowledge_point": "常识推断",
+      "options": [],
+      "question": "We use a toothbrush to clean our ____ every day.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 108
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只根据句子的语法选择答案，没有结合生活常识判断。",
+      "忽略比较对象或题目中的关键信息，选出不合常识的答案。",
+      "遇到不熟悉的词时，没有先根据上下文推测词义。"
+    ],
+    "core_concept": "常识推断是结合句子提供的信息、上下文和日常生活经验，推断出最合理答案的阅读与语言理解方法。",
+    "key_formula": "理解句意 + 联系生活常识 + 对比选项 = 最合理答案",
+    "point": "常识推断",
+    "tips": "注意比较级、数量、时间、地点和因果关系等线索。不要只看单词意思，还要判断选项放进句子后是否合乎情理。"
+  }
+}

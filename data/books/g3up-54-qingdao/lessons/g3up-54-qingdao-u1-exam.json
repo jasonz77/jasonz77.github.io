@@ -1,0 +1,83 @@
+{
+  "id": "g3up-54-qingdao-u1-exam",
+  "title": "第 1 单元挑战",
+  "bookId": "g3up-54-qingdao",
+  "unitNumber": 1,
+  "unitTitle": "一 风筝厂见闻——两、三位数除以一位数（一）",
+  "kpIndex": 12,
+  "kpTotal": 12,
+  "questions": [
+    {
+      "answer": "70",
+      "difficulty": 1,
+      "explanation": "420是42个十，42÷6=7，得到7个十，即70。",
+      "knowledge_point": "整十数、几百几十数除以一位数",
+      "options": [],
+      "question": "口算420÷6，结果写整数。",
+      "type": "calculation",
+      "id": 19001,
+      "score": 10
+    },
+    {
+      "answer": "123",
+      "difficulty": 1,
+      "explanation": "492÷4=123，每箱装4盒，123箱恰好装完。",
+      "knowledge_point": "三位数除法的综合应用",
+      "options": [],
+      "question": "有492盒彩笔，每箱装4盒，恰好装完需要多少个箱子？以个为单位，结果写整数。",
+      "type": "calculation",
+      "id": 19002,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 2,
+      "explanation": "最后一步商是6，减去的积是24，因此除数是24÷6=4；完整计算为736÷4=184，符合所有条件。",
+      "knowledge_point": "聪明小屋：除法竖式推理",
+      "options": [],
+      "question": "一个三位数除以一位数，竖式的商是186，最后一步商6时减去的积是24，最后余数为0。求除数，结果写整数。",
+      "type": "calculation",
+      "id": 19003,
+      "score": 10
+    },
+    {
+      "answer": "30",
+      "difficulty": 2,
+      "explanation": "先求纸环总数：360÷3=120（个）；再求每班分到的数量：120÷4=30（个）。",
+      "knowledge_point": "口算除法的实际应用",
+      "options": [],
+      "question": "有360张彩纸，每3张做一个纸环，全部用完。把做好的纸环平均分给4个班，每班分到多少个？以个为单位，结果写整数。",
+      "type": "calculation",
+      "id": 19004,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "百位6÷3=2，十位3÷3=1，个位9÷3=3，所以639÷3=213，判断正确。",
+      "knowledge_point": "三位数除以一位数的笔算",
+      "options": [],
+      "question": "判断：计算639÷3，得到的商是213。",
+      "type": "true_false",
+      "id": 19005,
+      "score": 10
+    },
+    {
+      "answer": "7",
+      "difficulty": 2,
+      "explanation": "十位计算后余下1个十，与个位数字合成的数应是3×5=15，所以个位数字是5。被除数为795，795÷5=159，因此应选5。",
+      "knowledge_point": "聪明小屋：除法竖式推理",
+      "options": [
+        "9",
+        "5",
+        "3",
+        "7"
+      ],
+      "question": "计算三位数79□÷5时，十位计算后余下1个十；商的个位是3，最后余数为0。□里应填哪个数字？",
+      "type": "choice",
+      "id": 19006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

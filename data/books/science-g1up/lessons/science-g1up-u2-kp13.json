@@ -1,0 +1,108 @@
+{
+  "id": "science-g1up-u2-kp13",
+  "title": "植物的组成部分",
+  "bookId": "science-g1up",
+  "unitNumber": 2,
+  "unitTitle": "校园里的植物",
+  "kpIndex": 12,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "根",
+      "difficulty": 1,
+      "explanation": "根通常长在土里，能固定植物，并吸收水分和养分。",
+      "knowledge_point": "植物的组成部分",
+      "options": [
+        "花",
+        "根",
+        "叶",
+        "果实"
+      ],
+      "question": "植物的哪个部分长在土里并吸收水分？",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "茎",
+      "difficulty": 1,
+      "explanation": "茎支撑植物，也连接根和叶，帮助输送水分和养分。",
+      "knowledge_point": "植物的组成部分",
+      "options": [
+        "茎",
+        "花",
+        "果实"
+      ],
+      "question": "植物中，通常负责支撑身体、连接根和叶的部分是什么？",
+      "score": 5,
+      "type": "choice",
+      "id": 86
+    },
+    {
+      "answer": "叶",
+      "difficulty": 1,
+      "explanation": "叶能帮助植物制造生长所需的养分。",
+      "knowledge_point": "植物的组成部分",
+      "options": [
+        "根",
+        "叶",
+        "果实"
+      ],
+      "question": "植物的哪个部分能帮助植物制造养分？",
+      "score": 5,
+      "type": "choice",
+      "id": 87
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "根通常长在土里，能帮助植物固定在土壤中。",
+      "knowledge_point": "植物的组成部分",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "根能帮助植物固定在土壤中。",
+      "score": 5,
+      "type": "true_false",
+      "id": 88
+    },
+    {
+      "answer": "果实",
+      "difficulty": 2,
+      "explanation": "花可以发育成果实，果实里常有种子。",
+      "knowledge_point": "植物的组成部分",
+      "options": [],
+      "question": "植物的______里常有种子。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 89
+    },
+    {
+      "answer": "叶",
+      "difficulty": 1,
+      "explanation": "叶是植物常见的组成部分，通常长在茎上。",
+      "knowledge_point": "植物的组成部分",
+      "options": [
+        "根",
+        "茎",
+        "叶",
+        "石头"
+      ],
+      "question": "哪一个是植物常见的组成部分？",
+      "score": 5,
+      "type": "choice",
+      "id": 90
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把植物的组成部分和动物的身体部分混淆。",
+      "不是所有植物都有明显的花和果实，但根、茎、叶是许多植物常见的组成部分。"
+    ],
+    "core_concept": "植物通常由根、茎、叶、花和果实等部分组成。不同部分的形状和作用不同，它们共同帮助植物生长。",
+    "key_formula": "植物常见组成部分：根、茎、叶、花、果实。",
+    "point": "植物的组成部分",
+    "tips": "观察一株完整的植物时，可以从下往上找：根、茎、叶、花和果实。记住各部分的主要作用：根吸收，茎支撑和输送，叶制造养分，花和果实与繁殖有关。"
+  }
+}

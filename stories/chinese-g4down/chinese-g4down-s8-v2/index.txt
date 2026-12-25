@@ -1,0 +1,70 @@
+1:"$Sreact.fragment"
+3:I[1857,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"ThemeProvider"]
+4:I[1312,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"ToastProvider"]
+5:I[5881,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"DailyRewardWatcher"]
+6:I[2812,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"AchievementWatcher"]
+7:I[9392,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"LeagueWatcher"]
+8:I[2327,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"IntroAudioUnlock"]
+9:I[5341,[],""]
+a:I[2510,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","8039","static/chunks/app/error-2438034c232fa80b.js"],"default"]
+b:I[25,[],""]
+c:I[2907,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","5911","static/chunks/5911-4f6ccd4495ab6dd1.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","6602","static/chunks/6602-35eff4b9cc01c1f0.js","8386","static/chunks/app/stories/%5Bbook%5D/page-e9244d15bb32fbef.js"],"Mascot"]
+d:I[9664,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","4345","static/chunks/app/not-found-096e3fd66aca17db.js"],""]
+e:I[7273,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"BottomNav"]
+12:I[4255,["4219","static/chunks/app/global-error-51a7474d83d75251.js"],"default"]
+:HL["/_next/static/media/ee40bb094c99a29a-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/798810a541dc9d84.css","style"]
+:HL["/_next/static/css/5bb9113110164293.css","style"]
+2:T695,
+(function () {
+  
+  var learnerId = "default";
+  try {
+    var selectedLearner = null;
+    try { selectedLearner = sessionStorage.getItem("csf-active-learner-v1"); } catch (e) {}
+    selectedLearner = selectedLearner || localStorage.getItem("csf-active-learner-v1");
+    var learners = JSON.parse(localStorage.getItem("csf-learners-v1") || "[]");
+    if (Array.isArray(learners) && learners.some(function (p) { return p && p.id === selectedLearner && /^[a-zA-Z0-9-]+$/.test(p.id); })) learnerId = selectedLearner;
+  } catch (e) {}
+  function learnerKey(base) { return learnerId === "default" ? base : base + ":learner:" + learnerId; }
+
+  try {
+    var DARK_THEMES = { theme_midnight: "#0F1419", theme_obsidian: "#08090C" };
+    var equipped = "";
+    try {
+      var raw = localStorage.getItem(learnerKey("csf-progress-v1"));
+      if (raw) equipped = (JSON.parse(raw).state || {}).equippedTheme || "";
+    } catch (e) {}
+    var mode = localStorage.getItem(learnerKey("csf-theme-mode"));
+    var sysDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    var cosmeticDark = Object.prototype.hasOwnProperty.call(DARK_THEMES, equipped);
+    var dark = cosmeticDark || mode === "dark" || (mode !== "light" && sysDark);
+    if (dark) {
+      var root = document.documentElement;
+      root.classList.add("theme-dark");
+      root.style.colorScheme = "dark";
+      root.style.backgroundColor = cosmeticDark ? DARK_THEMES[equipped] : "#131F24";
+    }
+  } catch (e) {}
+  if ("serviceWorker" in navigator && true) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register("/sw.js").catch(function () {});
+    });
+  }
+})();
+0:{"P":null,"b":"is_QvDhf3RC-IoWlfeijL","p":"","c":["","stories","chinese-g4down","chinese-g4down-s8-v2",""],"i":false,"f":[[["",{"children":["stories",{"children":[["book","chinese-g4down","d"],{"children":[["story","chinese-g4down-s8-v2","d"],{"children":["__PAGE__",{}]}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/798810a541dc9d84.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/5bb9113110164293.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","className":"__variable_389d7e","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]}],["$","body",null,{"className":"min-h-screen bg-bg","children":["$","$L3",null,{"children":["$","$L4",null,{"children":[["$","$L5",null,{}],["$","$L6",null,{}],["$","$L7",null,{}],["$","$L8",null,{}],["$","$L9",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"min-h-screen bg-bg-soft flex flex-col items-center justify-center px-6 py-12 text-center","children":[["$","$Lc",null,{"size":128,"mood":"think","animate":false}],["$","h1",null,{"className":"text-2xl font-extrabold text-ink mt-6","children":"这页走丢了"}],["$","p",null,{"className":"text-sm text-ink-light leading-relaxed mt-3 max-w-xs","children":"链接可能已更新。回到学习页面，继续刚才的学习吧。"}],["$","$Ld",null,{"href":"/","className":"btn-chunky-primary mt-7","children":"返回学习页面"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$Le",null,{}]]}]}]}]]}]]}],{"children":["stories",["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["book","chinese-g4down","d"],["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["story","chinese-g4down-s8-v2","d"],["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":"$Lf","templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__","$L10",{},null,false]},null,false]},null,false]},null,false]},null,false],"$L11",false]],"m":"$undefined","G":["$12",[]],"s":false,"S":true}
+14:I[5104,[],"OutletBoundary"]
+16:I[7158,[],"AsyncMetadataOutlet"]
+18:I[5104,[],"ViewportBoundary"]
+1a:I[5104,[],"MetadataBoundary"]
+1b:"$Sreact.suspense"
+f:["$","$Lb",null,{}]
+10:["$","$1","c",{"children":["$L13",null,["$","$L14",null,{"children":["$L15",["$","$L16",null,{"promise":"$@17"}]]}]]}]
+11:["$","$1","h",{"children":[null,[["$","$L18",null,{"children":"$L19"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L1a",null,{"children":["$","div",null,{"hidden":true,"children":["$","$1b",null,{"fallback":null,"children":"$L1c"}]}]}]]}]
+19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#58CC02"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#131F24"}]]
+15:null
+1d:I[6505,[],"IconMark"]
+17:{"metadata":[["$","title","0",{"children":"聪聪学堂"}],["$","meta","1",{"name":"description","content":"全科免费，人人可学的小学AI学习平台"}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","4",{"name":"apple-mobile-web-app-title","content":"聪聪学堂"}],["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","6",{"rel":"icon","href":"/icons/icon.svg","type":"image/svg+xml"}],["$","link","7",{"rel":"apple-touch-icon","href":"/icons/apple-touch-icon.png","sizes":"180x180"}],["$","$L1d","8",{}]],"error":null,"digest":"$undefined"}
+1c:"$17:metadata"
+1e:I[1692,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","5911","static/chunks/5911-4f6ccd4495ab6dd1.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","5316","static/chunks/5316-df8ee07954d7c1f1.js","1648","static/chunks/app/stories/%5Bbook%5D/%5Bstory%5D/page-c5efb81b8cf086e5.js"],"default"]
+13:["$","$L1e",null,{"story":{"id":"chinese-g4down-s8-v2","bookId":"chinese-g4down","unitNumber":4,"unitTitle":"动物朋友","storyIndex":2,"title":"雨棚下的客人","language":"Chinese","sentences":[{"text":"放学时，天忽然下起大雨，我和爷爷躲进河边的小亭子。"},{"text":"亭檐下传来细细的“吱吱”声，像有人用指甲轻轻刮木板。"},{"text":"我掀开墙角的旧纸箱，发现一只灰褐色的小燕子缩在里面，翅膀沾着泥。"},{"text":"它仰着尖尖的嘴，见我靠近，便扑腾两下，撞到箱壁。"},{"text":"“别碰它，”爷爷说，“先看看周围有没有鸟巢。”"},{"text":"我抬头望去，亭梁下的燕巢空着，巢口还挂着一根草。"},{"text":"雨水顺着瓦片往下淌，爷爷把伞递给我，自己踩上矮凳查看。"},{"text":"燕巢边没有别的小燕子，只有一团湿草黏在梁上。"},{"text":"爷爷说，这只小燕子大概被风吹落了，翅膀看着不像折断。"},{"text":"我想把它捧回家，可爷爷摇摇头：“野鸟要是能回巢，最好留在父母身边。”"},{"text":"我们找来干净的布垫在纸箱里，又把箱子放到檐下避雨处。"},{"text":"我蹲在旁边等，雨声里，小燕子一动不动，只偶尔眨一下眼。"},{"text":"天色渐暗，河对岸的树影模糊了，我担心它撑不过这一夜。"},{"text":"正要请爷爷打电话问护鸟的人，亭外忽然掠来一只大燕子。"},{"text":"它绕着纸箱飞了两圈，落在栏杆上，急促地叫着。"},{"text":"小燕子立刻抬起头，也发出短短的回应。"},{"text":"大燕子没有飞走，而是贴着亭檐来回盘旋，翅尖几次擦过雨丝。"},{"text":"爷爷让我把纸箱往里挪一点，又把凳子移到梁下。"},{"text":"大燕子飞上梁，停在空巢边，朝着亭下叫了几声。"},{"text":"它又低头朝纸箱望去，脚步挪了挪，叫声仍很急。"},{"text":"雨势小了些，爷爷托起纸箱，我扶住凳脚，慢慢把箱子举到巢旁。"},{"text":"小燕子蹬了蹬脚，自己爬上巢沿，大燕子立刻张开翅膀挡住它。"},{"text":"我们退到亭外，没多久，巢里传出一阵轻轻的叫声。"},{"text":"回家的路上，我手心还留着纸箱的潮气，心里却踏实了。"},{"text":"第二天，我路过小亭子，听见巢里又响起熟悉的吱吱声。"}],"questions":[{"id":1,"type":"choice","question":"“我”和爷爷先把装着小燕子的纸箱放在哪里？","options":["亭梁下的燕巢旁","檐下避雨的地方","亭子中央的栏杆边","亭外河岸的树下"],"answer":"檐下避雨的地方","explanation":"第11句写道，两人把箱子放到檐下避雨处。其他地点虽也在亭子或河边附近，但不是原文写的安放位置。","skill":"retrieval","evidence_sentence_indices":[11]},{"id":2,"type":"choice","question":"第13句中“树影模糊了”的“模糊”是什么意思？","options":["看起来不太清楚","看起来离得更远","颜色看起来更浅","轮廓看起来更大"],"answer":"看起来不太清楚","explanation":"天色渐暗后，树影“模糊了”，意思是看起来不太清楚，并不是树木真的变远、变浅或变大。","skill":"vocabulary","evidence_sentence_indices":[13]},{"id":3,"type":"choice","question":"从大燕子的动作和叫声看，它当时最可能是什么心情？","options":["疲惫而安心，想回巢休息躲雨","轻松而高兴，想和小燕子玩耍","焦急又担心，想确认纸箱里的小燕子是否平安","警惕又生气，想把爷爷和“我”赶出亭子"],"answer":"焦急又担心，想确认纸箱里的小燕子是否平安","explanation":"大燕子绕着纸箱飞、急促地叫，小燕子回应后它仍在檐下盘旋；停在空巢边时，它又朝纸箱望去，叫声仍很急。这些细节让人推想到它在担心小燕子的情况，文中没有直接说出它的心情。","skill":"inference","evidence_sentence_indices":[15,16,17,19,20]},{"id":4,"type":"choice","question":"第15—17句连续写大燕子的动作和叫声，主要表达了什么？","options":["写出它认出小燕子后很放松，正想靠近逗它玩","写出它正在寻找避雨处，想暂时离开纸箱附近","写出它忙着查看燕巢是否牢固，准备马上修补","写出它寻找小燕子时的急切，动作和叫声连贯而不停"],"answer":"写出它寻找小燕子时的急切，动作和叫声连贯而不停","explanation":"“绕着纸箱飞”“急促地叫”“来回盘旋”等描写接连出现，写出了大燕子的动作和叫声都很急切；小燕子随即回应，也让这一表现更清楚。","skill":"expression","evidence_sentence_indices":[15,16,17]},{"id":5,"type":"fill_blank_text","question":"请照抄第22句中写小燕子到达巢沿的动作（共6个字），填在横线上：小燕子________。","options":[],"answer":"自己爬上巢沿","explanation":"第22句中“自己爬上巢沿”共6个字，准确写出小燕子到达巢沿的动作。","skill":"retrieval","evidence_sentence_indices":[22]}]},"backHref":"/stories/chinese-g4down/"}]

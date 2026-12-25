@@ -1,0 +1,170 @@
+{
+  "id": "english-g4down-u1-kp2",
+  "title": "询问与描述场所方位",
+  "bookId": "english-g4down",
+  "unitNumber": 1,
+  "unitTitle": "My school",
+  "kpIndex": 1,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "楼层要用序数词，且楼层前用 on。“在二楼”应说 on the second floor。",
+      "knowledge_point": "询问与描述场所方位",
+      "options": [],
+      "question": "如果要表达“在二楼”，英文应该是 “on the two floor”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "on",
+      "difficulty": 1,
+      "explanation": "表示在某一层楼时，楼层前用介词 on。",
+      "knowledge_point": "询问与描述场所方位",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "under"
+      ],
+      "question": "The computer room is ________ the second floor.",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "this",
+      "difficulty": 2,
+      "explanation": "this 是单数指示代词，可作 Is 后的主语，意思是“这是……吗？”",
+      "knowledge_point": "询问与描述场所方位",
+      "options": [
+        "these",
+        "this",
+        "those",
+        "they"
+      ],
+      "question": "Is ________ the computer room?",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "next",
+      "difficulty": 2,
+      "explanation": "next to 是固定搭配，表示“紧邻、在……旁边”。",
+      "knowledge_point": "询问与描述场所方位",
+      "options": [
+        "near",
+        "next",
+        "beside",
+        "on"
+      ],
+      "question": "Where's the art room? It's ________ to the gym.",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "first",
+      "difficulty": 1,
+      "explanation": "描述楼层时要用序数词。first 是“第一”，所以说 on the first floor。",
+      "knowledge_point": "询问与描述场所方位",
+      "options": [
+        "one",
+        "two",
+        "first",
+        "three"
+      ],
+      "question": "That's my classroom. It's on the ________ floor.",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "on",
+      "difficulty": 1,
+      "explanation": "表示“在二楼”用 on the second floor。",
+      "knowledge_point": "询问与描述场所方位",
+      "options": [],
+      "question": "Where is the library? It is ________ the second floor.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 17
+    },
+    {
+      "answer": "to",
+      "difficulty": 2,
+      "explanation": "next to 是固定搭配，表示“紧邻、在……旁边”。",
+      "knowledge_point": "询问与描述场所方位",
+      "options": [],
+      "question": "The gym is next ________ the library.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 18
+    },
+    {
+      "answer": "紧邻；在……旁边",
+      "difficulty": 2,
+      "explanation": "next to 表示“紧邻、在……旁边”，因此正确答案是 C。",
+      "knowledge_point": "询问与描述场所方位",
+      "options": [
+        "一楼",
+        "二楼",
+        "紧邻；在……旁边",
+        "美术教室"
+      ],
+      "question": "“next to”是什么意思？",
+      "score": 5,
+      "type": "choice",
+      "id": 21
+    },
+    {
+      "answer": "Where is the library?",
+      "difficulty": 1,
+      "explanation": "询问地点时，语序为 Where + is + the + 场所名称。",
+      "knowledge_point": "询问与描述场所方位",
+      "options": [
+        "the",
+        "Where",
+        "is",
+        "library"
+      ],
+      "question": "连词成句：the, Where, is, library",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "It is on the first floor.",
+      "difficulty": 2,
+      "explanation": "陈述场所位置时，可按“主语 + is + 方位介词短语”排列；first floor 表示一楼。",
+      "knowledge_point": "询问与描述场所方位",
+      "options": [
+        "It",
+        "the",
+        "is",
+        "on",
+        "first",
+        "floor"
+      ],
+      "question": "连词成句：It, the, is, on, first, floor",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "说“在几楼”时，楼层前用 on，不能用 in 或 at。",
+      "楼层要用序数词，如 first、second，不能用 one、two。",
+      "next to 是固定搭配，to 不能省略。",
+      "询问单个场所的位置可用 Where is ...?；回答时可用 It is ...。"
+    ],
+    "core_concept": "询问场所位置常用“Where is the ...?”，回答可用“It is ...”。描述场所所在楼层时用 on the + 序数词 + floor；描述两个场所相邻时用 next to。",
+    "key_formula": "Where is the + 场所？— It is on the + 序数词 + floor. / It is next to the + 场所.",
+    "point": "询问与描述场所方位",
+    "tips": "记住楼层前用 on，楼层名称用序数词；next to 表示“紧邻、在……旁边”。例如：Where is the library? It is on the second floor. The gym is next to the library."
+  }
+}

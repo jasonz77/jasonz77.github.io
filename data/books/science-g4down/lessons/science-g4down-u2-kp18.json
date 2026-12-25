@@ -1,0 +1,106 @@
+{
+  "id": "science-g4down-u2-kp18",
+  "title": "导体应用",
+  "bookId": "science-g4down",
+  "unitNumber": 2,
+  "unitTitle": "电路",
+  "kpIndex": 17,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "不导电",
+      "difficulty": 2,
+      "explanation": "插头外部的塑料通常不容易导电，能隔开内部或插脚附近的带电部分，帮助保护使用者。",
+      "knowledge_point": "导体应用",
+      "options": [
+        "轻便",
+        "硬度高",
+        "不导电",
+        "耐磨"
+      ],
+      "question": "插头外部一般用塑料包裹，因为它（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 16
+    },
+    {
+      "answer": "铜",
+      "difficulty": 1,
+      "explanation": "铜是容易导电的金属，常用作电线的金属芯来传输电流。",
+      "knowledge_point": "导体应用",
+      "options": [
+        "铜",
+        "橡胶",
+        "塑料",
+        "木头"
+      ],
+      "question": "电线内部常用哪种材料来传输电流？（ ）",
+      "score": 5,
+      "type": "choice",
+      "id": 110
+    },
+    {
+      "answer": "金属插脚",
+      "difficulty": 2,
+      "explanation": "插头的金属插脚能与插座内的金属部分接触，使电路连接起来。",
+      "knowledge_point": "导体应用",
+      "options": [
+        "塑料外壳",
+        "金属插脚",
+        "橡胶护套",
+        "木质把手"
+      ],
+      "question": "插头上哪一部分利用导体的性质与插座接触？（ ）",
+      "score": 5,
+      "type": "choice",
+      "id": 111
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "铜、铝等金属容易导电，常用于导线或其他输电部件。",
+      "knowledge_point": "导体应用",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "铜和铝常被用来制作导线，是因为它们容易导电。（ ）",
+      "score": 5,
+      "type": "true_false",
+      "id": 112
+    },
+    {
+      "answer": "绝缘体",
+      "difficulty": 2,
+      "explanation": "塑料通常不容易导电，属于绝缘材料；它常包裹导线外部，帮助减少触电危险。",
+      "knowledge_point": "导体应用",
+      "options": [],
+      "question": "电线外面常包着塑料。塑料通常不容易导电，属于________。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 113
+    },
+    {
+      "answer": "导体",
+      "difficulty": 2,
+      "explanation": "导体容易让电流通过。电线里的金属芯正是利用这一性质来输送电流的。",
+      "knowledge_point": "导体应用",
+      "options": [],
+      "question": "容易导电的材料叫作________。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 114
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把导体和绝缘体混淆：金属通常容易导电，塑料、橡胶通常不容易导电。",
+      "认为导体只能用来传电；实际上导体还用于连接电路、输送电流等。",
+      "使用电器时误以为绝缘外壳就代表可以触碰裸露电线或插头金属部分。"
+    ],
+    "core_concept": "导体是容易导电的材料，常见的有铜、铝、铁等金属。导线的金属芯、插头的金属插脚等部件利用导体的性质，让电流通过或进入电器。塑料、橡胶等通常不容易导电，常用来包裹导线或制作插头外壳，减少触电危险。",
+    "key_formula": "电路中，导体用于连接和输送电流；塑料、橡胶等绝缘材料用于隔开带电部分，提供保护。",
+    "point": "导体应用",
+    "tips": "判断物品中导体的作用时，可以先找金属部分，再想它是否承担连接电路、传输电流或接触电源的任务。导体虽容易导电，但不能因此认为它总是安全；不要用身体或不明物品试验是否导电。"
+  }
+}

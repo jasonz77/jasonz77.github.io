@@ -1,0 +1,99 @@
+{
+  "id": "g3up-54-qingdao-u4-kp1",
+  "title": "认识时和分",
+  "bookId": "g3up-54-qingdao",
+  "unitNumber": 4,
+  "unitTitle": "四 庆元旦——时、分、秒的认识",
+  "kpIndex": 0,
+  "kpTotal": 9,
+  "questions": [
+    {
+      "answer": "60分",
+      "difficulty": 1,
+      "explanation": "分针每走1小格经过1分钟，走60个小格经过60分。12、30、100都不等于这一圈的分钟数。",
+      "knowledge_point": "认识时和分",
+      "options": [
+        "100分",
+        "12分",
+        "60分",
+        "30分"
+      ],
+      "question": "一个正常钟面的分针走完一周的60个小格，经过多长时间？",
+      "type": "choice",
+      "id": 40001,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "钟面有12个大格，每个大格有5个小格，共60个小格，不是12个小格。",
+      "knowledge_point": "认识时和分",
+      "options": [],
+      "question": "判断：一个通常的钟面上有12个大格和12个小格。",
+      "type": "true_false",
+      "id": 40002,
+      "score": 10
+    },
+    {
+      "answer": "5",
+      "difficulty": 1,
+      "explanation": "从数字1顺时针走到相邻的数字2是1个大格，分针经过5分钟。",
+      "knowledge_point": "认识时和分",
+      "options": [],
+      "question": "正常钟面的分针从数字1沿顺时针方向走到相邻的数字2，经过多少分钟？以分钟为单位，只写整数。",
+      "type": "calculation",
+      "id": 40003,
+      "score": 10
+    },
+    {
+      "answer": "时针走1大格",
+      "difficulty": 1,
+      "explanation": "时针走1大格经过1小时。分针走1小格经过1分钟，走1大格经过5分钟；时针走1小格只走了1大格的一部分，不是1小时。",
+      "knowledge_point": "认识时和分",
+      "options": [
+        "分针走1小格",
+        "分针走1大格",
+        "时针走1大格",
+        "时针走1小格"
+      ],
+      "question": "正常钟面上，下面哪一种钟针移动表示经过1小时？",
+      "type": "choice",
+      "id": 40004,
+      "score": 10
+    },
+    {
+      "answer": "30",
+      "difficulty": 1,
+      "explanation": "1小时是60分钟，半小时是60分钟的一半，即30分钟。",
+      "knowledge_point": "认识时和分",
+      "options": [],
+      "question": "半小时是多少分钟？以分钟为单位，只写整数。",
+      "type": "calculation",
+      "id": 40005,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "1分钟的时长相同，但不同的人写字快慢不同，完成的字数可以不同。",
+      "knowledge_point": "认识时和分",
+      "options": [],
+      "question": "判断：两名同学都写字1分钟，他们写出的字数不一定相同。",
+      "type": "true_false",
+      "id": 40006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把钟面上的12个大格误认为12个小格。",
+      "把时针和分针的计时意义弄反。",
+      "把1时误写成100分。",
+      "认为每个人在1分钟内完成的活动数量一定相同。"
+    ],
+    "core_concept": "钟面一周有12个大格，每个大格分成5个小格，共60个小格。分针走1小格经过1分钟，走1大格经过5分钟，走一周经过60分钟；在这段时间里，时针走1大格，经过1小时，所以1时=60分。可以通过写字、走路等活动体验1分钟，通过较长的日常活动体验1小时。",
+    "key_formula": "1时=60分",
+    "point": "认识时和分",
+    "tips": "把钟针的移动和经过时间联系起来记忆：分针一圈、时针一大格，都表示经过1小时。体验时间长短时要实际计时，活动次数因人、因活动而异。"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "g4up-54-qingdao-u2-exam",
+  "title": "第 2 单元挑战",
+  "bookId": "g4up-54-qingdao",
+  "unitNumber": 2,
+  "unitTitle": "二 节能减排——用字母表示数",
+  "kpIndex": 8,
+  "kpTotal": 8,
+  "questions": [
+    {
+      "answer": "12×t",
+      "difficulty": 1,
+      "explanation": "节水量等于每分钟节水量乘时间，因此是12×t；其余选项分别表示相加、相减、相除，不符合关系。",
+      "knowledge_point": "用字母表示数",
+      "options": [
+        "12×t",
+        "12+t",
+        "12-t",
+        "12÷t"
+      ],
+      "question": "一种节水装置每分钟节水12毫升，用t表示使用时间的分钟数。使用t分钟的节水量是多少毫升？",
+      "type": "choice",
+      "id": 29001,
+      "score": 10
+    },
+    {
+      "answer": "60",
+      "difficulty": 2,
+      "explanation": "先求长与宽的和：21+9=30，再乘2，周长为30×2=60厘米。",
+      "knowledge_point": "用字母表示周长和面积公式",
+      "options": [],
+      "question": "长方形相框的长是21厘米，宽是9厘米。它的周长是多少厘米？以厘米为单位填写准确数值。",
+      "type": "calculation",
+      "id": 29002,
+      "score": 10
+    },
+    {
+      "answer": "(m-16)÷4",
+      "difficulty": 2,
+      "explanation": "先从总数m中减去送出的16，再将剩余数量除以4。m-16÷4没有先求剩余数量，另外两项也不符合平均分的过程。",
+      "knowledge_point": "用含字母的式子表示数量",
+      "options": [
+        "(m-16)÷4",
+        "m-16÷4",
+        "(m+16)÷4",
+        "(m-16)×4"
+      ],
+      "question": "有m张彩纸，送出16张后，把剩下的平均分给4个小组，m大于16且剩余张数能被4整除。每组分得多少张？",
+      "type": "choice",
+      "id": 29003,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "正方形面积为a²。代入a=7，得到7×7=49平方厘米；28厘米是它的周长，不能作为面积。",
+      "knowledge_point": "用字母表示周长和面积公式",
+      "options": [],
+      "question": "判断：一个正方形的边长a为7厘米，它的面积是28平方厘米。",
+      "type": "true_false",
+      "id": 29004,
+      "score": 10
+    },
+    {
+      "answer": "64",
+      "difficulty": 2,
+      "explanation": "把m=100代入m-4×9，先算4×9=36，再算100-36=64，剩下64元。",
+      "knowledge_point": "求含字母式子的值",
+      "options": [],
+      "question": "小宁有m元，买4本每本9元的笔记本后，剩余钱数为m-4×9元。当m=100时，还剩多少元？以元为单位填写准确数值。",
+      "type": "calculation",
+      "id": 29005,
+      "score": 10
+    },
+    {
+      "answer": "4×(x-8)",
+      "difficulty": 2,
+      "explanation": "每条毛巾降价后的单价为x-8元，4条的总价为4×(x-8)元。x-8只表示一条的现价；4x-8只减去一次8元；4×(x+8)表示涨价后的总价。",
+      "knowledge_point": "字母式的综合应用",
+      "options": [
+        "4x-8",
+        "4×(x+8)",
+        "x-8",
+        "4×(x-8)"
+      ],
+      "question": "一条毛巾原价x元，x大于8。每条降价8元后，买4条这样的毛巾共需多少元？没有其他费用。",
+      "type": "choice",
+      "id": 29006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

@@ -1,0 +1,104 @@
+{
+  "id": "g4down-54-qingdao-u3-kp9",
+  "title": "分解质因数",
+  "bookId": "g4down-54-qingdao",
+  "unitNumber": 3,
+  "unitTitle": "三 团体操表演——因数与倍数",
+  "kpIndex": 8,
+  "kpTotal": 11,
+  "questions": [
+    {
+      "answer": "2×13",
+      "difficulty": 1,
+      "explanation": "26=2×13，2和13都是质数。1不是质数，26是合数，加法式也不符合要求。",
+      "knowledge_point": "分解质因数",
+      "options": [
+        "1×26",
+        "2+11+13",
+        "1×2×13",
+        "2×13"
+      ],
+      "question": "把26分解质因数，正确的结果是哪一个？",
+      "type": "choice",
+      "id": 30049,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "10是合数，还要拆成2×5，完整结果为40=2×2×2×5。",
+      "knowledge_point": "分解质因数",
+      "options": [],
+      "question": "判断：40=2×2×10已经完成了分解质因数。",
+      "type": "true_false",
+      "id": 30050,
+      "score": 10
+    },
+    {
+      "answer": "3×3×3",
+      "difficulty": 2,
+      "explanation": "27=3×9=3×3×3。3×9仍含合数，含1的乘法式不符合要求，加法式也不是分解质因数。",
+      "knowledge_point": "分解质因数",
+      "options": [
+        "1×3×3×3",
+        "3+3+3",
+        "3×3×3",
+        "3×9"
+      ],
+      "question": "把27分解质因数，正确的结果是哪一个？",
+      "type": "choice",
+      "id": 30051,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "虽然乘积等于33，但1不是质数，应写成33=3×11。",
+      "knowledge_point": "分解质因数",
+      "options": [],
+      "question": "判断：33=1×3×11是33的分解质因数。",
+      "type": "true_false",
+      "id": 30052,
+      "score": 10
+    },
+    {
+      "answer": "5",
+      "difficulty": 2,
+      "explanation": "70÷2=35，35÷7=5，且5是质数；因此70=2×7×5。",
+      "knowledge_point": "分解质因数",
+      "options": [],
+      "question": "用短除法分解70：先用2除70，再用7除所得的商。最后得到的质数商是多少？",
+      "type": "calculation",
+      "id": 30053,
+      "score": 10
+    },
+    {
+      "answer": "2",
+      "difficulty": 2,
+      "explanation": "66的质因数是2、3、11。4、6、22虽然都与66有关，但4不是66的因数，6和22不是质数。",
+      "knowledge_point": "分解质因数",
+      "options": [
+        "22",
+        "4",
+        "2",
+        "6"
+      ],
+      "question": "下面哪个数是66的质因数？",
+      "type": "choice",
+      "id": 30054,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把1写成质因数；1不是质数。",
+      "拆分后仍含合数就停止。",
+      "用加法式代替质数相乘的形式。",
+      "漏写重复出现的质因数，导致乘积改变。"
+    ],
+    "core_concept": "一个合数的因数中，是质数的因数叫作它的质因数。把一个合数用质数相乘的形式表示出来，叫作分解质因数。可以逐步拆分，也可以用短除法：每次用能整除当前数的质数去除，直到所得商是质数，再把各次除数与最后的商相乘。",
+    "key_formula": "",
+    "point": "分解质因数",
+    "tips": "例如44=4×11=2×2×11。检查结果时既要确认每个因数都是质数，也要重新相乘核对原数。质因数的排列顺序可以不同，重复出现的次数不能改变。"
+  }
+}

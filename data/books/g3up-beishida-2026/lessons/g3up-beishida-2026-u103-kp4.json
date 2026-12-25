@@ -1,0 +1,118 @@
+{
+  "id": "g3up-beishida-2026-u103-kp4",
+  "title": "畅谈年月日",
+  "bookId": "g3up-beishida-2026",
+  "unitNumber": 103,
+  "unitTitle": "探索年月日的秘密",
+  "unitLabel": "综合实践",
+  "kpIndex": 3,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "type": "choice",
+      "question": "制作年历时，先要知道什么？",
+      "options": [
+        "天气",
+        "每个人的生日",
+        "学校人数",
+        "这一年1月1日是星期几"
+      ],
+      "answer": "这一年1月1日是星期几",
+      "explanation": "先定1月1日星期几。",
+      "knowledge_point": "畅谈年月日",
+      "difficulty": 1,
+      "score": 10,
+      "id": 1030301
+    },
+    {
+      "type": "choice",
+      "question": "一个星期有几天？",
+      "options": [
+        "7",
+        "10",
+        "6",
+        "5"
+      ],
+      "answer": "7",
+      "explanation": "一周7天。",
+      "knowledge_point": "畅谈年月日",
+      "difficulty": 1,
+      "score": 10,
+      "id": 1030302
+    },
+    {
+      "type": "choice",
+      "question": "平年2月28天，这一年二月最后一天是？",
+      "options": [
+        "2月28日",
+        "2月30日",
+        "2月29日",
+        "3月1日"
+      ],
+      "answer": "2月28日",
+      "explanation": "平年2月到28日。",
+      "knowledge_point": "畅谈年月日",
+      "difficulty": 1,
+      "score": 10,
+      "id": 1030303
+    },
+    {
+      "type": "choice",
+      "question": "妈妈生日在5月，5月有几天？",
+      "options": [
+        "29",
+        "28",
+        "30",
+        "31"
+      ],
+      "answer": "31",
+      "explanation": "5月是大月31天。",
+      "knowledge_point": "畅谈年月日",
+      "difficulty": 1,
+      "score": 10,
+      "id": 1030304
+    },
+    {
+      "type": "choice",
+      "question": "9月有几天？",
+      "options": [
+        "29",
+        "30",
+        "28",
+        "31"
+      ],
+      "answer": "30",
+      "explanation": "9月是小月30天。",
+      "knowledge_point": "畅谈年月日",
+      "difficulty": 1,
+      "score": 10,
+      "id": 1030305
+    },
+    {
+      "type": "choice",
+      "question": "从3月1日到3月31日，一共多少天？",
+      "options": [
+        "31",
+        "28",
+        "32",
+        "30"
+      ],
+      "answer": "31",
+      "explanation": "3月31天。",
+      "knowledge_point": "畅谈年月日",
+      "difficulty": 1,
+      "score": 10,
+      "id": 1030306
+    }
+  ],
+  "knowledge": {
+    "point": "畅谈年月日",
+    "core_concept": "本课学习畅谈年月日，结合教材情境理解方法并能解决简单问题。",
+    "key_formula": "见教材例题",
+    "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+    "common_mistakes": [
+      "没有读清题目条件就列式。",
+      "计算后忘记检查或写单位。"
+    ]
+  }
+}

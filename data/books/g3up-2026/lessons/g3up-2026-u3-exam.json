@@ -1,0 +1,98 @@
+{
+  "id": "g3up-2026-u3-exam",
+  "title": "第 3 单元挑战",
+  "bookId": "g3up-2026",
+  "unitNumber": 3,
+  "unitTitle": "毫米、分米和千米",
+  "kpIndex": 3,
+  "kpTotal": 3,
+  "questions": [
+    {
+      "answer": "600",
+      "difficulty": 2,
+      "explanation": "1分米=100毫米，6分米就是6个100毫米，等于600毫米。",
+      "knowledge_point": "毫米和分米的认识与换算",
+      "options": [
+        "600",
+        "60",
+        "6000",
+        "6"
+      ],
+      "question": "6分米等于多少毫米？",
+      "type": "choice",
+      "id": 39001,
+      "score": 10
+    },
+    {
+      "answer": "3000",
+      "difficulty": 1,
+      "explanation": "1千米=1000米，3千米就是3个1000米，即3000米。",
+      "knowledge_point": "千米的认识与长度估测",
+      "options": [],
+      "question": "3千米=（ ）米。",
+      "type": "calculation",
+      "id": 39002,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "50毫米=5厘米，1分米=10厘米，5厘米小于10厘米，所以说法正确。",
+      "knowledge_point": "选择长度单位与解决问题",
+      "options": [],
+      "question": "判断：50毫米比1分米短。",
+      "type": "true_false",
+      "id": 39003,
+      "score": 10
+    },
+    {
+      "answer": "100",
+      "difficulty": 2,
+      "explanation": "4分米=400毫米。对折两次后，绳子平均分成4段，每段长400÷4=100毫米。",
+      "knowledge_point": "毫米和分米的认识与换算",
+      "options": [
+        "400",
+        "100",
+        "40",
+        "10"
+      ],
+      "question": "一根长4分米的绳子，对折后再对折，每次都将两端对齐。展开后，相邻折痕之间的一段长多少毫米？",
+      "type": "choice",
+      "id": 39004,
+      "score": 10
+    },
+    {
+      "answer": "300",
+      "difficulty": 2,
+      "explanation": "1千米=1000米，1000−700=300，所以结果是300米。",
+      "knowledge_point": "千米的认识与长度估测",
+      "options": [
+        "1700",
+        "200",
+        "700",
+        "300"
+      ],
+      "question": "1千米−700米=（ ）米。",
+      "type": "choice",
+      "id": 39005,
+      "score": 10
+    },
+    {
+      "answer": "米",
+      "difficulty": 1,
+      "explanation": "过街天桥的长度用米作单位比较合适，长约30米符合实际。",
+      "knowledge_point": "选择长度单位与解决问题",
+      "options": [
+        "米",
+        "千米",
+        "毫米",
+        "厘米"
+      ],
+      "question": "一座过街天桥长约30（ ），括号里填哪个长度单位合适？",
+      "type": "choice",
+      "id": 39006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

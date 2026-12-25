@@ -1,0 +1,108 @@
+{
+  "id": "english-g5up-54-luke-u8-kp1",
+  "title": "Task 1：语音归类",
+  "bookId": "english-g5up-54-luke",
+  "unitNumber": 8,
+  "unitTitle": "Review",
+  "kpIndex": 0,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "sky和my中的y都读/aɪ/。",
+      "knowledge_point": "Task 1：语音归类",
+      "options": [],
+      "question": "判断正误：sky和my中的字母y读音相同。",
+      "type": "true_false",
+      "id": 80001,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "head中的ea读/e/，clean中的ea读/iː/，读音不同。",
+      "knowledge_point": "Task 1：语音归类",
+      "options": [],
+      "question": "判断正误：head和clean中的字母组合ea读音相同。",
+      "type": "true_false",
+      "id": 80002,
+      "score": 10
+    },
+    {
+      "answer": "book和foot",
+      "difficulty": 1,
+      "explanation": "book和foot中的oo都读/ʊ/；其他三组的指定字母或字母组合读音各不相同。",
+      "knowledge_point": "Task 1：语音归类",
+      "options": [
+        "head和sea",
+        "sky和happy",
+        "breakfast和teacher",
+        "book和foot"
+      ],
+      "question": "哪一组词中指定部分读音相同？比较book和foot的oo、head和sea的ea、sky和happy的y、breakfast和teacher的ea。",
+      "type": "choice",
+      "id": 80003,
+      "score": 10
+    },
+    {
+      "answer": "about",
+      "difficulty": 2,
+      "explanation": "about和mouth中的ou都读/aʊ/。其他选项不含ou，也不具有这个目标音。",
+      "knowledge_point": "Task 1：语音归类",
+      "options": [
+        "about",
+        "book",
+        "teacher",
+        "my"
+      ],
+      "question": "哪个词中的ou与mouth中的ou读音相同？",
+      "type": "choice",
+      "id": 80004,
+      "score": 10
+    },
+    {
+      "answer": "sweater",
+      "difficulty": 2,
+      "explanation": "sweater中的ea读/e/；sea、clean、teacher中的ea均读/iː/。",
+      "knowledge_point": "Task 1：语音归类",
+      "options": [
+        "sea",
+        "sweater",
+        "teacher",
+        "clean"
+      ],
+      "question": "以下四个词都含ea，哪个词的ea读音与另外三个不同？",
+      "type": "choice",
+      "id": 80005,
+      "score": 10
+    },
+    {
+      "answer": "party",
+      "difficulty": 2,
+      "explanation": "party和busy的词尾y都读/i/；my、fly、sky中的y都读/aɪ/。",
+      "knowledge_point": "Task 1：语音归类",
+      "options": [
+        "fly",
+        "my",
+        "party",
+        "sky"
+      ],
+      "question": "哪个词的词尾y与busy的词尾y读音相同？",
+      "type": "choice",
+      "id": 80006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只看拼写相似，不比较题目指定字母或字母组合的读音。",
+      "认为ea在所有词中读音相同，混淆head和sea中的ea。",
+      "把sky中的y与happy中的词尾y归为同一种读音。"
+    ],
+    "core_concept": "本页按标红字母或字母组合的读音归类。sky、fly、my中的y读/aɪ/；head、breakfast、sweater中的ea读/e/；cook、book、foot中的oo读/ʊ/；mouth、housework、about中的ou读/aʊ/；happy、party、busy中的词尾y读/i/；sea、teacher、clean中的ea读/iː/。比较的是目标部分，不是整个单词。",
+    "key_formula": "",
+    "point": "Task 1：语音归类",
+    "tips": "先明确要比较的字母，再轻声读词、比较目标音。拼写相同不保证发音相同；本页的ea就有两种读音。以下配套题为新编练习，不要求重做教材连线。"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "english-g5down-u6-kp16",
+  "title": "现在进行时否定回答",
+  "bookId": "english-g5down",
+  "unitNumber": 6,
+  "unitTitle": "Work quietly!",
+  "kpIndex": 15,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "No, she isn't",
+      "difficulty": 2,
+      "explanation": "根据后一句“She is drawing.”可知她没有在读书。问句主语是she，否定回答用“No, she isn't.”",
+      "knowledge_point": "现在进行时否定回答",
+      "options": [
+        "Yes, she is",
+        "No, she isn't",
+        "No, she is",
+        "Yes, she isn't"
+      ],
+      "question": "— Is she reading a book? — ________. She is drawing.",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "No, they aren't.",
+      "difficulty": 1,
+      "explanation": "问句主语是they，否定回答中用they和aren't。",
+      "knowledge_point": "现在进行时否定回答",
+      "options": [],
+      "question": "— Are they playing football? — ________. They are playing basketball.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 100
+    },
+    {
+      "answer": "No, he isn't.",
+      "difficulty": 2,
+      "explanation": "问句中的Tom可用he代替；he对应的be动词是is，否定回答为“No, he isn't.”",
+      "knowledge_point": "现在进行时否定回答",
+      "options": [],
+      "question": "— Is Tom sleeping? — ________. He is watching TV.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 101
+    },
+    {
+      "answer": "No, we aren't.",
+      "difficulty": 2,
+      "explanation": "问句主语是we，否定回答用aren't。",
+      "knowledge_point": "现在进行时否定回答",
+      "options": [],
+      "question": "— Are we having an English lesson now? — ________. We are having a music lesson.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 102
+    },
+    {
+      "answer": "No, I am not.",
+      "difficulty": 1,
+      "explanation": "问句主语是you，回答时应从答话者的角度改为I。I的否定回答用“No, I am not.”",
+      "knowledge_point": "现在进行时否定回答",
+      "options": [],
+      "question": "— Are you doing your homework? — ________. I am reading a storybook.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 103
+    },
+    {
+      "answer": "No, the boys aren't.",
+      "difficulty": 3,
+      "explanation": "the boys是复数，否定回答用aren't。回答中可以重复名词短语the boys。",
+      "knowledge_point": "现在进行时否定回答",
+      "options": [],
+      "question": "Complete the answer: — Are the boys running? — No, ________. They are walking.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 104
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "否定回答中，主语要与问句主语一致。",
+      "be动词不能省略：不能只回答“No, she not.”",
+      "be动词形式要与主语一致：I用am，he/she/it及单数名词用is，you/we/they及复数名词用are。"
+    ],
+    "core_concept": "现在进行时的一般疑问句用be动词开头，否定回答用“No, + 主语 + be动词 + not.”。口语中常将is not缩写为isn't，将are not缩写为aren't。",
+    "key_formula": "Is/Are + 主语 + 动词-ing...? — No, + 主语 + am not/isn't/aren't.",
+    "point": "现在进行时否定回答",
+    "tips": "先判断问句的主语，再选择对应的主格代词和be动词否定形式。I问句可回答“No, I'm not.”；he、she、it或单数名词用“No, he/she/it isn't.”；you、we、they或复数名词用“No, you/we/they aren't.”"
+  }
+}

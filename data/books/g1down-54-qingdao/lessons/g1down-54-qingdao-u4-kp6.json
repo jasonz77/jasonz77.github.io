@@ -1,0 +1,93 @@
+{
+  "id": "g1down-54-qingdao-u4-kp6",
+  "title": "两位数减整十数",
+  "bookId": "g1down-54-qingdao",
+  "unitNumber": 4,
+  "unitTitle": "四 绿色行动——100以内的加减法（一）",
+  "kpIndex": 5,
+  "kpTotal": 10,
+  "questions": [
+    {
+      "answer": "26",
+      "difficulty": 1,
+      "explanation": "60－40＝20，20＋6＝26。",
+      "knowledge_point": "两位数减整十数",
+      "options": [],
+      "question": "计算66－40，结果写整数。",
+      "type": "calculation",
+      "id": 40031,
+      "score": 10
+    },
+    {
+      "answer": "31",
+      "difficulty": 1,
+      "explanation": "50－20＝30，30＋1＝31。",
+      "knowledge_point": "两位数减整十数",
+      "options": [],
+      "question": "计算51－20，结果写整数。",
+      "type": "calculation",
+      "id": 40032,
+      "score": 10
+    },
+    {
+      "answer": "十位减少5个十，个位4不变",
+      "difficulty": 2,
+      "explanation": "50表示5个十，因此74－50要在十位上减去5个十，个位4不变，得到24。其余选项分别减错数位、误把减少说成增加，或错误改变个位。",
+      "knowledge_point": "两位数减整十数",
+      "options": [
+        "十位减少5个十，个位4不变",
+        "十位不变，个位减少5个一",
+        "十位增加5个十，个位4不变",
+        "十位减少5个十，个位变成0"
+      ],
+      "question": "用计数器表示74后计算74－50，下面哪种说法正确？",
+      "type": "choice",
+      "id": 40033,
+      "score": 10
+    },
+    {
+      "answer": "17",
+      "difficulty": 2,
+      "explanation": "求多多少，用较大数减较小数：57－40＝17。",
+      "knowledge_point": "两位数减整十数",
+      "options": [],
+      "question": "小明有57枚贴纸，小丽有40枚。小明比小丽多多少枚？以枚为单位，结果写整数。",
+      "type": "calculation",
+      "id": 40034,
+      "score": 10
+    },
+    {
+      "answer": "24",
+      "difficulty": 2,
+      "explanation": "全班人数由男生人数和女生人数合成，男生有44－20＝24名。",
+      "knowledge_point": "两位数减整十数",
+      "options": [],
+      "question": "班里共有44名学生，其中女生20名，其余都是男生。男生有多少名？以名为单位，结果写整数。",
+      "type": "calculation",
+      "id": 40035,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "58－30＝28。5个十减去3个十剩2个十，个位8不变。",
+      "knowledge_point": "两位数减整十数",
+      "options": [],
+      "question": "判断：58－30＝38。",
+      "type": "true_false",
+      "id": 40036,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把减去几个十误当成减去几个一。",
+      "整十部分相减后，忘记加上原来的个位数。",
+      "求另一部分或相差数时，没有根据数量关系选择减法。"
+    ],
+    "core_concept": "两位数减整十数，要从整十部分中减去相应的几个十，个位不变，再把剩下的整十数和个位数合起来。例如，67－30，先算60－30＝30，再算30＋7＝37。摆小棒时拿走整捆，单根不动；拨计数器时减去十位上的相应珠子，个位不动。",
+    "key_formula": "67－30＝37；先算60－30＝30，再算30＋7＝37",
+    "point": "两位数减整十数",
+    "tips": "看清减数表示几个十。求两种数量相差多少，用较大数减较小数；已知总数和其中一部分，求另一部分，用总数减去已知部分。"
+  }
+}

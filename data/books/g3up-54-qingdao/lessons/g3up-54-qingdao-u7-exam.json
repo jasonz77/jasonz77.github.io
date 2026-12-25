@@ -1,0 +1,83 @@
+{
+  "id": "g3up-54-qingdao-u7-exam",
+  "title": "第 7 单元挑战",
+  "bookId": "g3up-54-qingdao",
+  "unitNumber": 7,
+  "unitTitle": "七 美丽的街景——两位数乘两位数",
+  "kpIndex": 10,
+  "kpTotal": 10,
+  "questions": [
+    {
+      "answer": "670",
+      "difficulty": 1,
+      "explanation": "67×10表示67个十，结果是670。",
+      "knowledge_point": "两位数乘10",
+      "options": [],
+      "question": "每包有67张贴纸，10包共有多少张？只写张数。",
+      "type": "calculation",
+      "id": 79001,
+      "score": 10
+    },
+    {
+      "answer": "72",
+      "difficulty": 2,
+      "explanation": "总座位数为41×28=1148个，空座位有1148−1076=72个。",
+      "knowledge_point": "乘法计算解决实际问题",
+      "options": [],
+      "question": "学校安排1076名学生乘坐28辆客车，每辆有41个供学生使用的座位。所有学生上车后共有多少个空座位？只写座位个数。",
+      "type": "calculation",
+      "id": 79002,
+      "score": 10
+    },
+    {
+      "answer": "3200",
+      "difficulty": 1,
+      "explanation": "先算8×4=32，再在32末尾添两个0，得3200。其余三个选项都不等于80×40。",
+      "knowledge_point": "整十数乘整十数",
+      "options": [
+        "320",
+        "3200",
+        "32000",
+        "120"
+      ],
+      "question": "80×40的积是多少？",
+      "type": "choice",
+      "id": 79003,
+      "score": 10
+    },
+    {
+      "answer": "165",
+      "difficulty": 2,
+      "explanation": "先算括号内的加法：286+44=330；再算除法：330÷6=55；最后算乘法：55×3=165。",
+      "knowledge_point": "综合练习：计算与估算",
+      "options": [],
+      "question": "计算（286+44）÷6×3，写出准确结果。",
+      "type": "calculation",
+      "id": 79004,
+      "score": 10
+    },
+    {
+      "answer": "693",
+      "difficulty": 2,
+      "explanation": "先算33×1=33，再算33×20=660，最后算33+660=693；各步均不需要进位。",
+      "knowledge_point": "两位数乘两位数的不进位笔算",
+      "options": [],
+      "question": "用竖式计算33×21，写出积。",
+      "type": "calculation",
+      "id": 79005,
+      "score": 10
+    },
+    {
+      "answer": "720",
+      "difficulty": 2,
+      "explanation": "每双少花48−33=15元，48双共少花15×48=720元。",
+      "knowledge_point": "综合练习：数量关系与应用",
+      "options": [],
+      "question": "一双练功鞋原价48元，降价后33元。学校买48双，与按原价购买相比共少花多少元？只写元数。",
+      "type": "calculation",
+      "id": 79006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

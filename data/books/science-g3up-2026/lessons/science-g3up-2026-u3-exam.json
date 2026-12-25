@@ -1,0 +1,88 @@
+{
+  "id": "science-g3up-2026-u3-exam",
+  "title": "第 3 单元挑战",
+  "bookId": "science-g3up-2026",
+  "unitNumber": 3,
+  "unitTitle": "物体的运动",
+  "kpIndex": 8,
+  "kpTotal": 8,
+  "questions": [
+    {
+      "answer": "相对于车厢静止，相对于站牌运动",
+      "difficulty": 2,
+      "explanation": "乘客与车厢的位置关系不变，与路边站牌的位置关系改变，所以相对于两者的运动状态不同。",
+      "knowledge_point": "运动和位置",
+      "options": [
+        "相对于车厢运动，相对于站牌静止",
+        "相对于车厢静止，相对于站牌运动",
+        "相对于两者都静止",
+        "相对于两者都运动"
+      ],
+      "question": "公交车正在驶离固定站牌，小林坐稳在座位上，没有在车厢内移动。关于小林的运动状态，哪项正确？",
+      "type": "choice",
+      "id": 39001,
+      "score": 10
+    },
+    {
+      "answer": "曲线运动",
+      "difficulty": 1,
+      "explanation": "指针尖端绕固定轴转动，路线是圆形，属于曲线运动。",
+      "knowledge_point": "直线运动和曲线运动",
+      "options": [
+        "无法判断",
+        "直线运动",
+        "静止",
+        "曲线运动"
+      ],
+      "question": "相对于钟面，钟表指针尖端绕固定轴转动，经过圆形路线。这属于哪种运动？",
+      "type": "choice",
+      "id": 39002,
+      "score": 10
+    },
+    {
+      "answer": "2",
+      "difficulty": 1,
+      "explanation": "乙比甲少用的时间是8－6＝2秒。",
+      "knowledge_point": "相同距离比快慢",
+      "options": [],
+      "question": "甲、乙两辆玩具车分别通过同一条长12米的轨道。甲用了8秒，乙用了6秒。乙比甲少用多少秒？",
+      "type": "calculation",
+      "id": 39003,
+      "score": 10
+    },
+    {
+      "answer": "40",
+      "difficulty": 1,
+      "explanation": "两人运动时间相同，乙比甲多走120－80＝40米。",
+      "knowledge_point": "相同时间比快慢",
+      "options": [],
+      "question": "甲和乙都运动了2分钟。甲走了80米，乙走了120米。乙比甲多走多少米？",
+      "type": "calculation",
+      "id": 39004,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "运动的水能推动水车，这是运动物体具有能量的证据。",
+      "knowledge_point": "运动和能量",
+      "options": [],
+      "question": "流动的水推动水车转动，可以作为运动的水具有能量的证据。",
+      "type": "true_false",
+      "id": 39005,
+      "score": 10
+    },
+    {
+      "answer": "21",
+      "difficulty": 2,
+      "explanation": "1米80厘米是180厘米，2米是200厘米。增加20厘米只能达到200厘米；增量限定为整厘米时，至少增加21厘米才能超过2米。",
+      "knowledge_point": "设计和制作“过山车”",
+      "options": [],
+      "question": "一座“过山车”的轨道长1米80厘米。小组另定目标：总长必须超过2米。如果增加的长度只能是整厘米，最少还要增加多少厘米？",
+      "type": "calculation",
+      "id": 39006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

@@ -1,0 +1,97 @@
+{
+  "id": "english-g4up-u5-kp23",
+  "title": "餐具匹配",
+  "bookId": "english-g4up",
+  "unitNumber": 5,
+  "unitTitle": "Dinner's ready",
+  "kpIndex": 22,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "勺子",
+      "difficulty": 2,
+      "explanation": "spoon 的意思是“勺子”，常用来舀汤或舀饭。",
+      "knowledge_point": "餐具匹配",
+      "options": [
+        "叉子",
+        "勺子",
+        "碗",
+        "小刀"
+      ],
+      "question": "“spoon”是什么意思？",
+      "score": 5,
+      "type": "choice",
+      "id": 21
+    },
+    {
+      "answer": "plate—盘子",
+      "difficulty": 1,
+      "explanation": "plate 是“盘子”，常用来盛放食物。",
+      "knowledge_point": "餐具匹配",
+      "options": [],
+      "question": "plate 的中文意思是______。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 136
+    },
+    {
+      "answer": "筷子",
+      "difficulty": 1,
+      "explanation": "chopsticks 是“筷子”，通常用来夹取食物。",
+      "knowledge_point": "餐具匹配",
+      "options": [],
+      "question": "chopsticks 的中文意思是______。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 137
+    },
+    {
+      "answer": "fork",
+      "difficulty": 1,
+      "explanation": "叉子的英文是 fork。",
+      "knowledge_point": "餐具匹配",
+      "options": [],
+      "question": "“叉子”用英文怎么说？______。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 138
+    },
+    {
+      "answer": "spoon",
+      "difficulty": 2,
+      "explanation": "用来舀汤或食物的餐具是勺子，英文是 spoon。",
+      "knowledge_point": "餐具匹配",
+      "options": [
+        "spoon",
+        "fork",
+        "knife"
+      ],
+      "question": "Which utensil do you use to eat soup?（吃汤时通常使用哪种餐具？）",
+      "score": 3,
+      "type": "choice",
+      "id": 139
+    },
+    {
+      "answer": "正确",
+      "difficulty": 2,
+      "explanation": "bowl 的意思是“碗”，所以句子的说法正确。",
+      "knowledge_point": "餐具匹配",
+      "options": [],
+      "question": "判断正误：A bowl is a 碗。",
+      "score": 3,
+      "type": "true_false",
+      "id": 140
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 spoon 和 fork 的意思弄混：spoon 是勺子，fork 是叉子。",
+      "把 bowl 和 plate 弄混：bowl 是碗，plate 是盘子。",
+      "knife 指小刀，不是叉子或勺子。"
+    ],
+    "core_concept": "学习常见餐具的英文名称，并能将英文单词与对应的中文意思匹配。",
+    "key_formula": "spoon—勺子；bowl—碗；fork—叉子；knife—小刀；plate—盘子；chopsticks—筷子。",
+    "point": "餐具匹配",
+    "tips": "可以结合餐具的外形和用途记忆：用 spoon 舀汤，用 fork 叉食物，用 knife 切食物；bowl 盛汤或饭，plate 放食物，chopsticks 夹食物。"
+  }
+}

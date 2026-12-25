@@ -1,0 +1,106 @@
+{
+  "id": "english-g5down-u6-kp9",
+  "title": "现在进行时",
+  "bookId": "english-g5down",
+  "unitNumber": 6,
+  "unitTitle": "Work quietly!",
+  "kpIndex": 8,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "eating",
+      "difficulty": 1,
+      "explanation": "Look!提示动作正在发生。现在进行时结构为be动词+动词-ing，panda是单数，所以用is eating。",
+      "knowledge_point": "现在进行时",
+      "options": [
+        "eat",
+        "eats",
+        "eating",
+        "ate"
+      ],
+      "question": "Look! The panda is ________ bamboo.",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "They are playing football now.",
+      "difficulty": 1,
+      "explanation": "句中的 now 表示动作正在进行。主语 They 是复数，be 动词用 are；play 加 -ing 变为 playing。",
+      "knowledge_point": "现在进行时",
+      "options": [
+        "They are playing football now.",
+        "They is playing football now.",
+        "They playing football now.",
+        "They are play football now."
+      ],
+      "question": "选出正确的句子。",
+      "score": 5,
+      "type": "choice",
+      "id": 65
+    },
+    {
+      "answer": "My sister is reading a book.",
+      "difficulty": 1,
+      "explanation": "Listen! 提示动作正在发生。My sister 是单数，be 动词用 is；read 加 -ing 变为 reading。",
+      "knowledge_point": "现在进行时",
+      "options": [
+        "My sister read a book.",
+        "My sister is reading a book.",
+        "My sister are reading a book.",
+        "My sister is read a book."
+      ],
+      "question": "Listen! My sister ________ a book.",
+      "score": 5,
+      "type": "choice",
+      "id": 66
+    },
+    {
+      "answer": "False",
+      "difficulty": 1,
+      "explanation": "现在进行时的一般疑问句要将be动词提到主语前，应为“Is Tom doing his homework?”",
+      "knowledge_point": "现在进行时",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "“Tom is doing his homework.”变成一般疑问句是“Is Tom doing his homework?”",
+      "score": 5,
+      "type": "true_false",
+      "id": 67
+    },
+    {
+      "answer": "running",
+      "difficulty": 2,
+      "explanation": "run是重读闭音节动词，变为现在分词时要双写末尾辅音字母n，再加-ing。",
+      "knowledge_point": "现在进行时",
+      "options": [],
+      "question": "The boy is ________ (run) in the park now.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 68
+    },
+    {
+      "answer": "They are not swimming now.",
+      "difficulty": 2,
+      "explanation": "主语They对应are；现在进行时的否定句在be动词后加not，swim的-ing形式为swimming。",
+      "knowledge_point": "现在进行时",
+      "options": [],
+      "question": "把句子改为否定句：They are swimming now.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 69
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "漏写be动词，如说成“She reading.”",
+      "be动词与主语不一致，如说成“They is playing.”",
+      "忘记给动词加-ing，如说成“He is play.”"
+    ],
+    "core_concept": "现在进行时表示说话时正在进行的动作，常与now、Look!、Listen!等词语连用。",
+    "key_formula": "主语 + am/is/are + 动词-ing",
+    "point": "现在进行时",
+    "tips": "看到Look!、Listen!、now等提示词时，可以先判断动作是否正在发生，再用“be动词 + 动词-ing”。记得根据主语选择am、is或are。"
+  }
+}

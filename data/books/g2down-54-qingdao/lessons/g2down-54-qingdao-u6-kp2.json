@@ -1,0 +1,109 @@
+{
+  "id": "g2down-54-qingdao-u6-kp2",
+  "title": "千克的认识",
+  "bookId": "g2down-54-qingdao",
+  "unitNumber": 6,
+  "unitTitle": "六 动物趣闻——克、千克、吨的认识",
+  "kpIndex": 1,
+  "kpTotal": 10,
+  "questions": [
+    {
+      "answer": "kg",
+      "difficulty": 1,
+      "explanation": "千克的符号是kg；g表示克，t表示吨，m表示米。",
+      "knowledge_point": "千克的认识",
+      "options": [
+        "kg",
+        "m",
+        "g",
+        "t"
+      ],
+      "question": "下面哪个符号表示千克？",
+      "type": "choice",
+      "id": 60007,
+      "score": 10
+    },
+    {
+      "answer": "公斤",
+      "difficulty": 1,
+      "explanation": "千克又叫公斤；克、吨是另外的质量单位，千米是长度单位。",
+      "knowledge_point": "千克的认识",
+      "options": [
+        "吨",
+        "公斤",
+        "千米",
+        "克"
+      ],
+      "question": "千克的另一个名称是什么？",
+      "type": "choice",
+      "id": 60008,
+      "score": 10
+    },
+    {
+      "answer": "6千克",
+      "difficulty": 1,
+      "explanation": "kg表示千克，因此净重6kg表示袋内豆子的质量是6千克。",
+      "knowledge_point": "千克的认识",
+      "options": [
+        "6千克",
+        "6吨",
+        "6克",
+        "60克"
+      ],
+      "question": "一袋豆子的包装标着“净重：6kg”。袋内豆子重多少？",
+      "type": "choice",
+      "id": 60009,
+      "score": 10
+    },
+    {
+      "answer": "2",
+      "difficulty": 2,
+      "explanation": "1千克=1000克，500+500=1000，所以两袋正好重1千克。",
+      "knowledge_point": "千克的认识",
+      "options": [],
+      "question": "每袋食盐重500克，几袋这样的食盐合起来正好重1千克？答案以袋为单位，只写整数。",
+      "type": "calculation",
+      "id": 60010,
+      "score": 10
+    },
+    {
+      "answer": "电子秤",
+      "difficulty": 1,
+      "explanation": "电子秤可以称质量；尺子量长度，沙漏计时，温度计测温度。",
+      "knowledge_point": "千克的认识",
+      "options": [
+        "沙漏",
+        "尺子",
+        "温度计",
+        "电子秤"
+      ],
+      "question": "下面哪种工具能称出一袋苹果有多重？",
+      "type": "choice",
+      "id": 60011,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "1千克等于1000克，不是100克。",
+      "knowledge_point": "千克的认识",
+      "options": [],
+      "question": "判断：一包重1千克的食盐，也可以说重100克。",
+      "type": "true_false",
+      "id": 60012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把千克的符号kg与克的符号g混淆。",
+      "不知道公斤与千克是同一个质量单位的两种名称。",
+      "把1千克误认为100克，或认为两包物品无论各重多少，合起来都重1千克。",
+      "读取秤或包装标识时只看数字，不看单位。"
+    ],
+    "core_concept": "计量较重物品有多重，通常用千克作单位。千克用符号kg表示，又叫公斤，1千克=1000克。生活中常用盘秤、弹簧秤、电子秤和磅秤等称量物品。可以通过掂量标明1千克的物品，观察简单的称量结果和包装质量标识，建立1千克的初步表象；两袋各重500克的物品合起来重1千克。",
+    "key_formula": "1千克=1000克",
+    "point": "千克的认识",
+    "tips": "先确认单位，再读数值，如4kg读作4千克。认识1千克时，可掂一掂标明1千克的食盐等物品；同样重1千克的不同物品，体积不一定相同。"
+  }
+}

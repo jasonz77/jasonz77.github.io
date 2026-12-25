@@ -1,0 +1,108 @@
+{
+  "id": "english-g4down-u5-kp11",
+  "title": "指示代词",
+  "bookId": "english-g4down",
+  "unitNumber": 5,
+  "unitTitle": "My clothes",
+  "kpIndex": 10,
+  "kpTotal": 21,
+  "questions": [
+    {
+      "answer": "these",
+      "difficulty": 1,
+      "explanation": "socks 是复数，句中指这些袜子，因此用复数指示代词 these。",
+      "knowledge_point": "指示代词",
+      "options": [
+        "these",
+        "this",
+        "that",
+        "it"
+      ],
+      "question": "Are ______ your socks?",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "This",
+      "difficulty": 1,
+      "explanation": "book 是单数，且指离说话人近的一本书，用 This。",
+      "knowledge_point": "指示代词",
+      "options": [
+        "This",
+        "These",
+        "Those",
+        "They"
+      ],
+      "question": "______ is my book here.",
+      "score": 5,
+      "type": "choice",
+      "id": 72
+    },
+    {
+      "answer": "Those",
+      "difficulty": 1,
+      "explanation": "birds 是复数，且指远处的鸟，用 Those。",
+      "knowledge_point": "指示代词",
+      "options": [
+        "That",
+        "Those",
+        "This",
+        "It"
+      ],
+      "question": "______ birds over there are beautiful.",
+      "score": 5,
+      "type": "choice",
+      "id": 73
+    },
+    {
+      "answer": "That",
+      "difficulty": 2,
+      "explanation": "指远处的单数物品用 that；that 作主语时搭配 is。",
+      "knowledge_point": "指示代词",
+      "options": [
+        "These",
+        "Those",
+        "That",
+        "This"
+      ],
+      "question": "______ is a kite in the sky over there.",
+      "score": 5,
+      "type": "choice",
+      "id": 74
+    },
+    {
+      "answer": "these",
+      "difficulty": 1,
+      "explanation": "apples 是复数，且指手边的苹果，用 these。",
+      "knowledge_point": "指示代词",
+      "options": [],
+      "question": "These are ______ apples in my basket.（填入表示“这些”的指示代词）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 75
+    },
+    {
+      "answer": "Those are my shoes.",
+      "difficulty": 2,
+      "explanation": "shoes 是复数，指远处的鞋应使用 those；复数主语搭配 are。",
+      "knowledge_point": "指示代词",
+      "options": [],
+      "question": "把词语排成正确的句子：are / my / those / shoes",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 76
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 this 和 these 混用：this 指一个人或物，these 指两个人或物。",
+      "只看名词是单数还是复数，忽略人或物与说话人的距离。",
+      "把指示代词和名词重复使用，例如误说 these socks are these socks。"
+    ],
+    "core_concept": "指示代词用来指人或物。this（这个）和 these（这些）指离说话人较近的人或物；that（那个）和 those（那些）指离说话人较远的人或物。this、that 用于单数；these、those 用于复数。",
+    "key_formula": "近处：this + 单数，these + 复数；远处：that + 单数，those + 复数。",
+    "point": "指示代词",
+    "tips": "可用“近 this/these，远 that/those；一个 this/that，多个 these/those”来记忆。指示代词作主语时，be 动词通常搭配为：this/that is，these/those are。"
+  }
+}

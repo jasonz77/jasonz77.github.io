@@ -1,0 +1,93 @@
+{
+  "id": "science-g6down-u2-kp6",
+  "title": "植物的遗传与变异",
+  "bookId": "science-g6down",
+  "unitNumber": 2,
+  "unitTitle": "生物的多样性",
+  "kpIndex": 5,
+  "kpTotal": 18,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "生物后代与其亲代在形态结构等方面相似的现象叫做遗传。题目中的绿豆形状相似，体现了遗传。",
+      "knowledge_point": "植物的遗传与变异",
+      "options": [],
+      "question": "亲代绿豆是圆形的，后代绿豆也一定是圆形的，这属于遗传现象。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "遗传",
+      "difficulty": 1,
+      "explanation": "后代与亲代具有相似的特征，这种现象叫做遗传。",
+      "knowledge_point": "植物的遗传与变异",
+      "options": [],
+      "question": "豌豆后代的种子形状与亲代相似，这种现象叫做______。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 54
+    },
+    {
+      "answer": "变异",
+      "difficulty": 1,
+      "explanation": "同种植物的不同个体在特征上出现差异，属于变异现象。",
+      "knowledge_point": "植物的遗传与变异",
+      "options": [],
+      "question": "同一片菜地里的青菜，有的叶片较大，有的叶片较小，这体现了植物的______现象。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 55
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "后代与亲代之间既有相似之处，也可能存在差异。相似体现遗传，差异体现变异。",
+      "knowledge_point": "植物的遗传与变异",
+      "options": [],
+      "question": "植物的后代既可能继承亲代的特征，也可能与亲代存在差异。",
+      "score": 2,
+      "type": "true_false",
+      "id": 56
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "同种植物的不同个体在花色上有差异，属于变异。种子萌发、植物向光生长不是遗传与变异的例子。",
+      "knowledge_point": "植物的遗传与变异",
+      "options": [
+        "A. 种子吸水后开始萌发",
+        "B. 同种花中有的开红花，有的开白花",
+        "C. 植物的茎向着阳光生长",
+        "D. 叶片通过气孔进行气体交换"
+      ],
+      "question": "下面哪种现象最能说明植物存在变异？",
+      "score": 2,
+      "type": "choice",
+      "id": 57
+    },
+    {
+      "answer": "相似；差异",
+      "difficulty": 2,
+      "explanation": "遗传表现为亲代与后代之间的相似，变异表现为同种植物个体之间或亲代与后代之间的差异。",
+      "knowledge_point": "植物的遗传与变异",
+      "options": [],
+      "question": "植物后代与亲代的特征有______，属于遗传；同种植物个体之间存在______，属于变异。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 58
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "遗传不是后代与亲代完全相同，而是后代具有与亲代相似的特征。",
+      "变异不一定都是明显的，也不一定都是有害的。",
+      "同一植物的种子长成的植株可能各有差异，这些差异可能与遗传或环境有关。"
+    ],
+    "core_concept": "植物的遗传是指后代与亲代在形态特征等方面具有相似性；植物的变异是指同种植物的不同个体之间，或同一个体的亲代与后代之间存在差异。遗传使植物保持种类的基本特征，变异使植物个体有所不同。",
+    "key_formula": "遗传：亲代与后代有相似特征；变异：同种植物个体之间存在差异。",
+    "point": "植物的遗传与变异",
+    "tips": "观察植物时，可以比较叶片形状、花色、果实大小和种子形状等特征。判断遗传或变异时，要先看比较对象：相似特征体现遗传，不同个体之间的差异体现变异。植物的生长环境也会影响一些表现出来的特征。"
+  }
+}

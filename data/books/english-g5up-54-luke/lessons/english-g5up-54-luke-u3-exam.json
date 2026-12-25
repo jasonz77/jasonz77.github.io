@@ -1,0 +1,103 @@
+{
+  "id": "english-g5up-54-luke-u3-exam",
+  "title": "第 3 单元挑战",
+  "bookId": "english-g5up-54-luke",
+  "unitNumber": 3,
+  "unitTitle": "Unit 3 Birthday",
+  "kpIndex": 5,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "in",
+      "difficulty": 1,
+      "explanation": "只说生日所在月份时，月份前用in；on用于具体某一天，at和to不符合本句表达。",
+      "knowledge_point": "When is your birthday?",
+      "options": [
+        "in",
+        "at",
+        "to",
+        "on"
+      ],
+      "question": "完成句子：My birthday is ____ September.（我的生日在九月。）",
+      "type": "choice",
+      "id": 39001,
+      "score": 10
+    },
+    {
+      "answer": "Is it in April?",
+      "difficulty": 2,
+      "explanation": "Is it in April?用于猜测生日是否在四月。其他三项分别询问地点、提议拍照和询问能否打开物品。",
+      "knowledge_point": "When is your birthday?",
+      "options": [
+        "Where is it?",
+        "Let’s take a picture.",
+        "Can I open it?",
+        "Is it in April?"
+      ],
+      "question": "Leo让同伴猜他的生日月份。同伴想问“是在四月吗？”，应该选择哪句话？",
+      "type": "choice",
+      "id": 39002,
+      "score": 10
+    },
+    {
+      "answer": "Sure.",
+      "difficulty": 1,
+      "explanation": "Sure.表示同意，可以回答能否打开礼物的请求。其他选项分别表示感谢、生日祝福和邀请吃蛋糕。",
+      "knowledge_point": "Have some cake, please.",
+      "options": [
+        "Thank you.",
+        "Sure.",
+        "Happy birthday.",
+        "Have some cake, please."
+      ],
+      "question": "朋友收到你送的礼物后问：“Can I open it?”你想表示“当然可以”，应选哪句？",
+      "type": "choice",
+      "id": 39003,
+      "score": 10
+    },
+    {
+      "answer": "was",
+      "difficulty": 1,
+      "explanation": "yesterday表示昨天，主语Nina是一个人，表示昨天的状态应选was；is、are表示现在，were不与这里的单数主语搭配。",
+      "knowledge_point": "She had a birthday party.",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "was"
+      ],
+      "question": "选择正确的词：Nina ____ excited yesterday.（Nina昨天很兴奋。）",
+      "type": "choice",
+      "id": 39004,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "gave me a kite表示给了我一只风筝，不是制作了风筝；gave不能理解成made。",
+      "knowledge_point": "Again, please!",
+      "options": [],
+      "question": "判断正误：一篇生日记录写道：“Amy gave me a kite.”仅凭这句话就能确定这只风筝是Amy亲手制作的。",
+      "type": "true_false",
+      "id": 39005,
+      "score": 10
+    },
+    {
+      "answer": "From",
+      "difficulty": 1,
+      "explanation": "From后填写送卡人的名字；To后填写收卡人的名字，Happy和Birthday不能表示送卡人。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "To",
+        "Birthday",
+        "From",
+        "Happy"
+      ],
+      "question": "一张示例生日贺卡由虚构人物Ben送给虚构人物Lucy。若要在Ben的名字前标明“来自谁”，应使用哪个词？",
+      "type": "choice",
+      "id": 39006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

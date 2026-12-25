@@ -1,0 +1,101 @@
+{
+  "id": "g4down-54-qingdao-u104-kp4",
+  "title": "同分母分数加减法复习",
+  "bookId": "g4down-54-qingdao",
+  "unitNumber": 104,
+  "unitTitle": "回顾整理——总复习",
+  "unitLabel": "总复习",
+  "kpIndex": 3,
+  "kpTotal": 15,
+  "questions": [
+    {
+      "answer": "3/7",
+      "difficulty": 1,
+      "explanation": "分母保持7，分子相减得5-2=3，结果为3/7。",
+      "knowledge_point": "同分母分数加减法复习",
+      "options": [],
+      "question": "计算5/7-2/7，结果写成最简分数。",
+      "type": "calculation",
+      "id": 1040019,
+      "score": 10
+    },
+    {
+      "answer": "7/9",
+      "difficulty": 1,
+      "explanation": "2/9+5/9=(2+5)/9=7/9。7/18错误地相加了分母；3/9把加法算成了减法；2/45也不符合加法规则。",
+      "knowledge_point": "同分母分数加减法复习",
+      "options": [
+        "2/45",
+        "3/9",
+        "7/18",
+        "7/9"
+      ],
+      "question": "2/9+5/9的结果是多少？",
+      "type": "choice",
+      "id": 1040020,
+      "score": 10
+    },
+    {
+      "answer": "5/6",
+      "difficulty": 1,
+      "explanation": "1=6/6，所以1-1/6=6/6-1/6=5/6。",
+      "knowledge_point": "同分母分数加减法复习",
+      "options": [],
+      "question": "计算1-1/6，结果写成最简分数。",
+      "type": "calculation",
+      "id": 1040021,
+      "score": 10
+    },
+    {
+      "answer": "4/3",
+      "difficulty": 2,
+      "explanation": "5/9+7/9=12/9=4/3。2/3来自错误地把分母相加；2/9是两个分子的差对应的结果；4/9也不等于原式。",
+      "knowledge_point": "同分母分数加减法复习",
+      "options": [
+        "2/3",
+        "4/9",
+        "2/9",
+        "4/3"
+      ],
+      "question": "计算5/9+7/9，并约成最简分数，结果是哪一个？",
+      "type": "choice",
+      "id": 1040022,
+      "score": 10
+    },
+    {
+      "answer": "5/12",
+      "difficulty": 2,
+      "explanation": "分母保持12，分子计算2+7-4=5，结果为5/12，已经是最简分数。",
+      "knowledge_point": "同分母分数加减法复习",
+      "options": [],
+      "question": "计算2/12+7/12-4/12，结果写成最简分数。",
+      "type": "calculation",
+      "id": 1040023,
+      "score": 10
+    },
+    {
+      "answer": "1/5",
+      "difficulty": 2,
+      "explanation": "把1写成10/10，得到(10-3-5)/10=2/10=1/5。",
+      "knowledge_point": "同分母分数加减法复习",
+      "options": [],
+      "question": "计算1-3/10-5/10，结果写成最简分数。",
+      "type": "calculation",
+      "id": 1040024,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把分母也相加或相减，改变了分数单位。",
+      "遇到整数1时，不会把1改写成相应的同分母分数。",
+      "计算连加、连减时漏项或看错运算符号。",
+      "认为分数相加的结果一定小于1。",
+      "结果能约分却没有约成最简分数。"
+    ],
+    "core_concept": "同分母分数的分数单位相同，加减时只计算分数单位的个数，所以分母不变，分子相加减。计算连加、连减以及加减混合式时，要看清每一项前的运算符号，可以按从左到右的顺序计算。整数1可以改写成分子与分母相等的分数，再与同分母分数加减。结果可能小于1、等于1或大于1，能约分的要约分。",
+    "key_formula": "a/c+b/c=(a+b)/c；a/c-b/c=(a-b)/c；1=c/c（a、b为非负整数，c为正整数；减法中a≥b）。",
+    "point": "同分母分数加减法复习",
+    "tips": "先查分母，再算分子，最后化简。分子等于分母时结果是1，分子是分母的整数倍时可写成整数；分子大于分母但不是整数倍时可保留最简假分数。"
+  }
+}

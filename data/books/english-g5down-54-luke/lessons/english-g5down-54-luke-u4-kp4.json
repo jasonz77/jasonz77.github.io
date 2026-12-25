@@ -1,0 +1,114 @@
+{
+  "id": "english-g5down-54-luke-u4-kp4",
+  "title": "Again, please!",
+  "bookId": "english-g5down-54-luke",
+  "unitNumber": 4,
+  "unitTitle": "Unit 4 Neighbourhood",
+  "kpIndex": 3,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "There is a bookshop beside the supermarket.",
+      "difficulty": 1,
+      "explanation": "bookshop是单数，用There is；beside表示旁边。其余选项分别主谓不一致或改变位置。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "There is a bookshop beside the supermarket.",
+        "There are a bookshop beside the supermarket.",
+        "There is a bookshop behind the supermarket.",
+        "There is a bookshop under the supermarket."
+      ],
+      "question": "要表达“超市旁边有一家书店”，选择语法正确且位置符合要求的句子。",
+      "type": "choice",
+      "id": 40019,
+      "score": 10
+    },
+    {
+      "answer": "Each family has a garden.",
+      "difficulty": 1,
+      "explanation": "所给原句表示每户都有一个花园，并非体育馆、书店或医院。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "Each family has a hospital.",
+        "Each family has a garden.",
+        "Each family has a bookshop.",
+        "Each family has a gym."
+      ],
+      "question": "Nick介绍社区时说：“Each family has a garden.” 哪个选项准确复述了这句话？",
+      "type": "choice",
+      "id": 40020,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "will help them water their gardens表示会帮助他们浇灌花园，因此“不会帮助”的判断错误。",
+      "knowledge_point": "Again, please!",
+      "options": [],
+      "question": "Nick说：“When one family is away, other families will help them water their gardens.” 判断：一个家庭外出时，其他家庭不会帮他们浇灌花园。",
+      "type": "true_false",
+      "id": 40021,
+      "score": 10
+    },
+    {
+      "answer": "They are playing basketball.",
+      "difficulty": 1,
+      "explanation": "They搭配are，正在打篮球用are playing basketball；其他选项漏掉are、误用is或未用playing。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "They are playing basketball.",
+        "They playing basketball.",
+        "They is playing basketball.",
+        "They are play basketball."
+      ],
+      "question": "几名男孩此刻正在打篮球。用They指代这些男孩，选择正确的表达。",
+      "type": "choice",
+      "id": 40022,
+      "score": 10
+    },
+    {
+      "answer": "I am from Canada.",
+      "difficulty": 1,
+      "explanation": "来自某地用be from；其余选项不符合来源地表达。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "I am from Canada.",
+        "I am beside Canada.",
+        "I am doing Canada.",
+        "I am Canada from."
+      ],
+      "question": "在角色扮演中，你扮演一位来自Canada的新邻居。别人问：“Where are you from?” 选择符合角色设定的回答。",
+      "type": "choice",
+      "id": 40023,
+      "score": 10
+    },
+    {
+      "answer": "learn it",
+      "difficulty": 2,
+      "explanation": "learn的词末辅音与it的词首元音相接，应将learn与it连读。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "to learn",
+        "He wants",
+        "wants to",
+        "learn it"
+      ],
+      "question": "朗读“He wants to learn it.”时，按照本课“词末辅音接下一个词开头元音”的连读示例，应连接朗读哪一组词？",
+      "type": "choice",
+      "id": 40024,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把There is用于复数设施前；复数名词作存在句主语时应使用There are。",
+      "把beside、near和behind混为一谈；三者分别侧重旁边、附近和后面。",
+      "连读时漏掉单词或任意连接词语；应按教材标记自然衔接。",
+      "把未提及的信息当作短文事实，例如仅凭邻里友好就断定Nick每周末拜访邻居。"
+    ],
+    "core_concept": "本课综合复习来源地、社区设施与位置，以及人们正在进行的活动。Nick的短文介绍英国社区：每户有花园，环境安静，邻居友善并互相帮助；有家庭外出时，其他家庭会帮助浇灌花园。阅读判断应区分原文明确说明的信息与未提到的信息。语音部分按教材标记练习Come on、learn it、lots of中的连读。趣味漫画中，新邻居的名字是Targer，其他角色误听成Tiger。",
+    "key_formula": "There is + 单数名词 + 地点；There are + 复数名词 + 地点；主语 + am/is/are + 动词-ing。",
+    "point": "Again, please!",
+    "tips": "综合表达时依次说明人物或设施、位置及活动。阅读时圈出原句中的关键词再判断；短文没说的内容不能当作已证实事实。连读保持语流自然，同时让每个词清楚可辨。"
+  }
+}

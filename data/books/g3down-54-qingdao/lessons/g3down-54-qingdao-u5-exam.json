@@ -1,0 +1,88 @@
+{
+  "id": "g3down-54-qingdao-u5-exam",
+  "title": "第 5 单元挑战",
+  "bookId": "g3down-54-qingdao",
+  "unitNumber": 5,
+  "unitTitle": "五 繁忙的工地——线和角",
+  "kpIndex": 9,
+  "kpTotal": 9,
+  "questions": [
+    {
+      "answer": "射线",
+      "difficulty": 1,
+      "explanation": "从一个端点出发，向一个方向无限延伸的直的图形是射线；线段不能无限延伸，直线向两个方向无限延伸，角由两条射线组成。",
+      "knowledge_point": "线段、射线和直线",
+      "options": [
+        "角",
+        "线段",
+        "射线",
+        "直线"
+      ],
+      "question": "一种直的图形有一个端点，并从这个端点向一个方向无限延伸。它是什么图形？",
+      "type": "choice",
+      "id": 59001,
+      "score": 10
+    },
+    {
+      "answer": "105",
+      "difficulty": 2,
+      "explanation": "60°角与45°角共用一条边、内部不重叠，合成角是60°+45°=105°。",
+      "knowledge_point": "用三角板和折纸作角",
+      "options": [],
+      "question": "用一副三角板的60°角和45°角拼角，使顶点重合、共用一条边且内部不重叠。合成角是多少度？以度为单位，只写整数。",
+      "type": "calculation",
+      "id": 59002,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 2,
+      "explanation": "按起点有序数：以A为端点的有AB、AC、AD，其中符合条件的是AC、AD；以B为端点的有BC、BD，均符合条件；CD不符合条件。共4条。",
+      "knowledge_point": "线段、射线和直线",
+      "options": [],
+      "question": "一条直线上从左到右依次有A、B、C、D四个不同的点，AB=2厘米，BC=3厘米，CD=1厘米。以这四个点中的任意两个点为端点，长度大于或等于3厘米的线段共有几条？以条为单位，只写整数。",
+      "type": "calculation",
+      "id": 59003,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "两边重合说明折痕把原角分成两个相等的角，每个是原角的一半，不是与原角相等。",
+      "knowledge_point": "用三角板和折纸作角",
+      "options": [],
+      "question": "判断：把纸上的一个60°角对折，使它的两条边完全重合，展开后，折痕与原来任意一条边形成的较小角仍是60°。",
+      "type": "true_false",
+      "id": 59004,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "描长或描短角的边都不会改变两边张开的程度，所以不能据此比较角的大小。",
+      "knowledge_point": "角的认识与表示",
+      "options": [],
+      "question": "判断：两个角中，纸上两条边都描得较短的那个角一定较小。",
+      "type": "true_false",
+      "id": 59005,
+      "score": 10
+    },
+    {
+      "answer": "65°",
+      "difficulty": 3,
+      "explanation": "两侧相等角的和是180°−50°=130°，每个是130°÷2=65°。其余三个选项均不满足三个角的和为180°。",
+      "knowledge_point": "角的度数简单推算",
+      "options": [
+        "50°",
+        "60°",
+        "65°",
+        "75°"
+      ],
+      "question": "从平角的顶点向平角内部画两条射线，将平角分成三个相邻角。中间的角是50°，两侧的角相等。每个侧角是多少？",
+      "type": "choice",
+      "id": 59006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

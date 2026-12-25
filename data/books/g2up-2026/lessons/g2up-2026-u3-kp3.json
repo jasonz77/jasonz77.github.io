@@ -1,0 +1,96 @@
+{
+  "id": "g2up-2026-u3-kp3",
+  "title": "除法的认识与口诀求商",
+  "bookId": "g2up-2026",
+  "unitNumber": 3,
+  "unitTitle": "1～6的表内除法",
+  "kpIndex": 2,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "id": 13,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "除法的认识与口诀求商",
+      "question": "在18÷3=6中，3叫什么？",
+      "options": [
+        "除数",
+        "被除数",
+        "商",
+        "积"
+      ],
+      "answer": "除数",
+      "explanation": "18是被除数，3是除数，6是商。"
+    },
+    {
+      "id": 14,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "除法的认识与口诀求商",
+      "question": "24÷4等于多少？",
+      "options": [],
+      "answer": "6",
+      "explanation": "想四六二十四，商是6。"
+    },
+    {
+      "id": 15,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "除法的认识与口诀求商",
+      "question": "30÷6等于多少？",
+      "options": [],
+      "answer": "5",
+      "explanation": "想五六三十，商是5。"
+    },
+    {
+      "id": 16,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "除法的认识与口诀求商",
+      "question": "计算12÷3可用哪句口诀？",
+      "options": [
+        "三四十二",
+        "二三得六",
+        "二五一十",
+        "三六十八"
+      ],
+      "answer": "三四十二",
+      "explanation": "3乘4等于12，所以商是4。"
+    },
+    {
+      "id": 17,
+      "type": "true_false",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "除法的认识与口诀求商",
+      "question": "求20÷5的商，可以想5乘几等于20。",
+      "options": [],
+      "answer": "对",
+      "explanation": "四五二十，所以20÷5=4。"
+    },
+    {
+      "id": 18,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "除法的认识与口诀求商",
+      "question": "36÷6等于多少？",
+      "options": [],
+      "answer": "6",
+      "explanation": "六六三十六。"
+    }
+  ],
+  "knowledge": {
+    "point": "除法的认识与口诀求商",
+    "core_concept": "除法表示平均分。用乘法口诀想几乘除数等于被除数，就能求出商。",
+    "key_formula": "被除数÷除数=商；商×除数=被除数。",
+    "common_mistakes": [
+      "除数不能是0；除法算式中各数有自己的名称。"
+    ],
+    "tips": "把除法变成想乘法，用乘法验算。"
+  }
+}

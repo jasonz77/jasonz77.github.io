@@ -1,0 +1,103 @@
+{
+  "id": "english-g4down-54-luke-u5-exam",
+  "title": "第 5 单元挑战",
+  "bookId": "english-g4down-54-luke",
+  "unitNumber": 5,
+  "unitTitle": "Unit 5 Shopping",
+  "kpIndex": 5,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "It goes fast.",
+      "difficulty": 1,
+      "explanation": "fast表示“快”；It goes fast.表示“它跑得快”。其余选项分别表示太大、合身和便宜。",
+      "knowledge_point": "Can I help you?",
+      "options": [
+        "It goes fast.",
+        "It’s too big.",
+        "It fits you well.",
+        "It’s cheap."
+      ],
+      "question": "介绍一辆玩具汽车时，哪句话表示“它跑得快”？",
+      "type": "choice",
+      "id": 59001,
+      "score": 10
+    },
+    {
+      "answer": "This way, please.",
+      "difficulty": 1,
+      "explanation": "This way, please.表示“这边请”，用于引导顾客。",
+      "knowledge_point": "Do you have schoolbags?",
+      "options": [
+        "I’ll take it.",
+        "It’s forty yuan.",
+        "Sorry, we don’t.",
+        "This way, please."
+      ],
+      "question": "店员想请顾客跟着自己到书包货架前，应怎样说“这边请”？",
+      "type": "choice",
+      "id": 59002,
+      "score": 10
+    },
+    {
+      "answer": "They’re fifty yuan.",
+      "difficulty": 2,
+      "explanation": "shoes用复数形式，回答用They’re；50是fifty。",
+      "knowledge_point": "How much is this shirt?",
+      "options": [
+        "They’re fifty yuan.",
+        "They’re forty yuan.",
+        "It’s fifty yuan.",
+        "It’s forty yuan."
+      ],
+      "question": "一双鞋标价50元。顾客问“How much are the shoes?”，店员应选哪句回答？",
+      "type": "choice",
+      "id": 59003,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "meal和clean中的ea在本课例词中都读/iː/。",
+      "knowledge_point": "Again, please!",
+      "options": [],
+      "question": "判断正误：meal和clean这两个词中的字母组合ea发音相同。",
+      "type": "true_false",
+      "id": 59004,
+      "score": 10
+    },
+    {
+      "answer": "月亮",
+      "difficulty": 1,
+      "explanation": "moon表示“月亮”；这里说的是美丽的月亮。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "书包",
+        "商店",
+        "月亮",
+        "衣服"
+      ],
+      "question": "阅读句子：“Look at the beautiful moon,” Mrs Green says. 其中moon是什么意思？",
+      "type": "choice",
+      "id": 59005,
+      "score": 10
+    },
+    {
+      "answer": "a red ruler",
+      "difficulty": 2,
+      "explanation": "red表示红色，ruler表示尺子；a red ruler是“一把红色尺子”。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "a red ruler",
+        "a blue ruler",
+        "a red pen",
+        "a green schoolbag"
+      ],
+      "question": "模拟购物清单中需要写“一把红色尺子”，应选哪一项？",
+      "type": "choice",
+      "id": 59006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

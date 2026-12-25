@@ -1,0 +1,109 @@
+{
+  "id": "english-g4down-u2-kp1",
+  "title": "时间表达与询问",
+  "bookId": "english-g4down",
+  "unitNumber": 2,
+  "unitTitle": "What time is it?",
+  "kpIndex": 0,
+  "kpTotal": 3,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "“What time is it?”是询问现在几点钟的常用句型。",
+      "knowledge_point": "时间表达与询问",
+      "options": [],
+      "question": "当你想问别人“几点了？”可以说：What time is it?",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "o'clock",
+      "difficulty": 1,
+      "explanation": "表达整点时，可以在数字后加o'clock，如“It's seven o'clock.”",
+      "knowledge_point": "时间表达与询问",
+      "options": [
+        "clock",
+        "o'clock",
+        "clocks",
+        "time"
+      ],
+      "question": "It's seven ____.",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "It's 8:00.",
+      "difficulty": 1,
+      "explanation": "回答“What time is it?”时，要说出具体的时间。“It's 8:00.”表示现在是八点。",
+      "knowledge_point": "时间表达与询问",
+      "options": [
+        "It's blue.",
+        "It's 8:00.",
+        "It's a desk.",
+        "It's big."
+      ],
+      "question": "—What time is it? —____",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "go home",
+      "difficulty": 2,
+      "explanation": "“School is over.”表示放学了，接下来可以说“Let's go home.”，意思是“我们回家吧”。",
+      "knowledge_point": "时间表达与询问",
+      "options": [
+        "go home",
+        "go to school",
+        "get up",
+        "have breakfast"
+      ],
+      "question": "School is over. Let's ____.",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "time",
+      "difficulty": 1,
+      "explanation": "询问时间的固定表达是“What time is it?”，所以空格填time。",
+      "knowledge_point": "时间表达与询问",
+      "options": [],
+      "question": "What ___ is it? It's 10:00.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 16
+    },
+    {
+      "answer": "What time is it?",
+      "difficulty": 1,
+      "explanation": "特殊疑问词What置于句首，后接time，再接is it，句末用问号。",
+      "knowledge_point": "时间表达与询问",
+      "options": [
+        "is",
+        "What",
+        "time",
+        "it",
+        "?"
+      ],
+      "question": "连词成句：is, What, time, it, ?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "询问时间用“What time is it?”，不要遗漏is或it。",
+      "回答整点时可以说“It's seven o'clock.”；o'clock用于整点，不能说“seven o'clocks”。",
+      "看清题目中的情境：放学后通常说“go home”，不要与“go to school”混淆。"
+    ],
+    "core_concept": "询问时间常用“What time is it?”，回答时用“It's + 时间”。整点可用“数字 + o'clock”表示，例如“It's seven o'clock.”。也可以直接用数字时间回答，如“It's 8:00.”。",
+    "key_formula": "询问：What time is it? 回答：It's + 时间.；整点：It's + 数字 + o'clock.",
+    "point": "时间表达与询问",
+    "tips": "练习时可以先认读钟面上的数字，再用“It's + 时间”回答。遇到整点时，在数字后加o'clock；提问时记住完整句型“What time is it?”。"
+  }
+}

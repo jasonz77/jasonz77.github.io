@@ -1,0 +1,100 @@
+{
+  "id": "science-g4down-u1-kp14",
+  "title": "花的结构",
+  "bookId": "science-g4down",
+  "unitNumber": 1,
+  "unitTitle": "植物的生长变化",
+  "kpIndex": 13,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "完全花",
+      "difficulty": 1,
+      "explanation": "花萼、花瓣、雄蕊和雌蕊四部分都具备的花叫完全花。",
+      "knowledge_point": "花的结构",
+      "options": [
+        "不完全花",
+        "完全花",
+        "单性花",
+        "雌花"
+      ],
+      "question": "凤仙花由花萼、花瓣、雄蕊和雌蕊四部分组成，它属于（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "花萼、花瓣、雄蕊和雌蕊",
+      "difficulty": 1,
+      "explanation": "典型的花由这四部分组成；四部分齐全时，称为完全花。",
+      "knowledge_point": "花的结构",
+      "options": [],
+      "question": "一朵完全花通常由哪四部分组成？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 91
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "雄蕊是花的雄性结构，通常由花药和花丝组成，花药能产生花粉。",
+      "knowledge_point": "花的结构",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "雄蕊的花药能产生花粉。",
+      "score": 5,
+      "type": "true_false",
+      "id": 92
+    },
+    {
+      "answer": "不完全花",
+      "difficulty": 2,
+      "explanation": "判断完全花要看花萼、花瓣、雄蕊、雌蕊是否齐全。题中缺少花瓣，因此属于不完全花。",
+      "knowledge_point": "花的结构",
+      "options": [
+        "完全花",
+        "不完全花",
+        "单性花",
+        "两性花"
+      ],
+      "question": "一朵花有花萼、雄蕊和雌蕊，但没有花瓣，它属于（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 93
+    },
+    {
+      "answer": "雌蕊",
+      "difficulty": 2,
+      "explanation": "雌蕊是花的雌性结构，通常包括柱头、花柱和子房，子房里有胚珠。",
+      "knowledge_point": "花的结构",
+      "options": [],
+      "question": "花中通常包括柱头、花柱和子房的部分叫作什么？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 94
+    },
+    {
+      "answer": "不完全花",
+      "difficulty": 2,
+      "explanation": "完全花必须同时具备花萼、花瓣、雄蕊和雌蕊。题中的花缺少雄蕊，所以是不完全花。",
+      "knowledge_point": "花的结构",
+      "options": [],
+      "question": "一朵花有花萼、花瓣和雌蕊，但没有雄蕊。它属于什么花？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 95
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把花瓣和花萼混为一谈：花萼通常由萼片组成，常在花的最外层。",
+      "花中只有雄蕊或只有雌蕊，属于单性花；花中同时有雄蕊和雌蕊，不一定就是完全花，还要看花萼和花瓣是否齐全。"
+    ],
+    "core_concept": "一朵典型的花由花萼、花瓣、雄蕊和雌蕊组成。花萼和花瓣主要起保护、吸引传粉者等作用；雄蕊产生花粉；雌蕊接受花粉，子房里有胚珠。四部分都具备的花叫完全花，缺少其中一部分或几部分的花叫不完全花。",
+    "key_formula": "完全花＝花萼＋花瓣＋雄蕊＋雌蕊；缺少其中任一部分＝不完全花。",
+    "point": "花的结构",
+    "tips": "观察花时，可从外向内寻找花萼、花瓣、雄蕊和雌蕊。比较不同花的结构时，注意是否缺少某一部分；判断完全花与不完全花，依据是四部分是否齐全。"
+  }
+}

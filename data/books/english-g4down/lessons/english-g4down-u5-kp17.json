@@ -1,0 +1,88 @@
+{
+  "id": "english-g4down-u5-kp17",
+  "title": "代词搭配",
+  "bookId": "english-g4down",
+  "unitNumber": 5,
+  "unitTitle": "My clothes",
+  "kpIndex": 16,
+  "kpTotal": 21,
+  "questions": [
+    {
+      "answer": "my shorts",
+      "difficulty": 2,
+      "explanation": "my 是形容词性物主代词，放在名词前表示“我的”。shorts 表示“短裤”，常用复数形式；my 不需要随名词变成复数。",
+      "knowledge_point": "代词搭配",
+      "options": [],
+      "question": "Wait! These are ______ (我的短裤).",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 19
+    },
+    {
+      "answer": "her",
+      "difficulty": 1,
+      "explanation": "空格后有名词 book，表示“她的书”，名词前使用形容词性物主代词 her。",
+      "knowledge_point": "代词搭配",
+      "options": [],
+      "question": "This is ______ book. (她的)",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 102
+    },
+    {
+      "answer": "mine",
+      "difficulty": 2,
+      "explanation": "空格后没有名词，表示“这支铅笔是我的”，所以用名词性物主代词 mine，而不是 my。",
+      "knowledge_point": "代词搭配",
+      "options": [],
+      "question": "This pencil is ______. (我的)",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 103
+    },
+    {
+      "answer": "These",
+      "difficulty": 2,
+      "explanation": "shoes 是复数名词，指近处的物品时用 these；this 用于单数名词。",
+      "knowledge_point": "代词搭配",
+      "options": [],
+      "question": "______ shoes are new. (这些)",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 104
+    },
+    {
+      "answer": "their",
+      "difficulty": 2,
+      "explanation": "空格后有 house，表示“他们的房子”，名词前用形容词性物主代词 their。",
+      "knowledge_point": "代词搭配",
+      "options": [],
+      "question": "The children are in ______ house. (他们的)",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 105
+    },
+    {
+      "answer": "yours",
+      "difficulty": 3,
+      "explanation": "问句中的名词 pencil 已经出现，回答时可以用名词性物主代词 yours 单独表示“你的铅笔”，不再重复名词。",
+      "knowledge_point": "代词搭配",
+      "options": [],
+      "question": "—Is this pencil yours? —Yes, it is ______. (你的)",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 106
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把形容词性物主代词误当成名词性物主代词，例如在名词前单独用 mine。",
+      "忘记根据名词的单复数选择相应的指示代词，如把 these 用于单数名词。",
+      "误认为 my、your 等词要随后面的名词变成复数。"
+    ],
+    "core_concept": "代词可以替代名词或与名词搭配使用。形容词性物主代词（如 my、your、his、her、our、their）通常放在名词前，表示所属；名词性物主代词（如 mine、yours、his、hers、ours、theirs）可以单独使用，不再接名词。指示代词 this、that 搭配单数名词，these、those 搭配复数名词。",
+    "key_formula": "形容词性物主代词 + 名词；名词性物主代词单独使用；this/that + 单数名词，these/those + 复数名词。",
+    "point": "代词搭配",
+    "tips": "先找出代词后是否有名词：后面有名词时，常用 my、your、his、her、our、their 等；代词单独使用时，可用 mine、yours、his、hers、ours、theirs。再判断名词是单数还是复数，选择 this/that 或 these/those。"
+  }
+}

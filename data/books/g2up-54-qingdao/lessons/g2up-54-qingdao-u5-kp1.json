@@ -1,0 +1,114 @@
+{
+  "id": "g2up-54-qingdao-u5-kp1",
+  "title": "认识东南西北",
+  "bookId": "g2up-54-qingdao",
+  "unitNumber": 5,
+  "unitTitle": "五 美丽的校园——认识方向",
+  "kpIndex": 0,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "东",
+      "difficulty": 1,
+      "explanation": "太阳升起的一侧是东方，红旗在这一侧，因此红旗在小可的东面。",
+      "knowledge_point": "认识东南西北",
+      "options": [
+        "北",
+        "南",
+        "西",
+        "东"
+      ],
+      "question": "清晨，小可发现一面红旗位于太阳升起的一侧。红旗在小可的哪个方向？",
+      "type": "choice",
+      "id": 50001,
+      "score": 10
+    },
+    {
+      "answer": "西",
+      "difficulty": 1,
+      "explanation": "太阳落下的一侧是西方，钟楼在这一侧，因此在小宁的西面。",
+      "knowledge_point": "认识东南西北",
+      "options": [
+        "东",
+        "北",
+        "南",
+        "西"
+      ],
+      "question": "傍晚，小宁看见钟楼位于太阳落下的一侧。钟楼在小宁的哪个方向？",
+      "type": "choice",
+      "id": 50002,
+      "score": 10
+    },
+    {
+      "answer": "南",
+      "difficulty": 1,
+      "explanation": "面向东方时，右面是南；小鹿在小可右面，所以在小可南面。",
+      "knowledge_point": "认识东南西北",
+      "options": [
+        "东",
+        "北",
+        "南",
+        "西"
+      ],
+      "question": "小可面向东方站立，小鹿站在小可的正右侧。小鹿在小可的哪个方向？",
+      "type": "choice",
+      "id": 50003,
+      "score": 10
+    },
+    {
+      "answer": "北",
+      "difficulty": 1,
+      "explanation": "面向东方时，左面是北；长椅在小安左面，所以在小安北面。",
+      "knowledge_point": "认识东南西北",
+      "options": [
+        "东",
+        "西",
+        "北",
+        "南"
+      ],
+      "question": "小安面向东方站立，一张长椅在他的正左侧。长椅在小安的哪个方向？",
+      "type": "choice",
+      "id": 50004,
+      "score": 10
+    },
+    {
+      "answer": "北",
+      "difficulty": 1,
+      "explanation": "南与北相对，面向南时，背后就是北。",
+      "knowledge_point": "认识东南西北",
+      "options": [
+        "东",
+        "南",
+        "北",
+        "西"
+      ],
+      "question": "小佳面向南方站立，她背后的方向是什么？",
+      "type": "choice",
+      "id": 50005,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "东和西是一组相对方向，南和北也是一组相对方向。",
+      "knowledge_point": "认识东南西北",
+      "options": [],
+      "question": "东与西相对，南与北相对。",
+      "type": "true_false",
+      "id": 50006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把太阳升起的东方和落下的西方记反。",
+      "把面向东方时的左面、右面对应方向记反。",
+      "认为人转身后，东、西、南、北也会跟着改变。",
+      "把东与南或西与北当作相对的方向。"
+    ],
+    "core_concept": "认识东、西、南、北四个基本方向。可以利用太阳升起和落下的方向辨向：太阳升起的方向是东，落下的方向是西。面向东方时，前面是东，后面是西，左面是北，右面是南。东与西相对，南与北相对。人的朝向改变时，前后左右对应的方向会改变，但东、西、南、北不会随人转身而改变。",
+    "key_formula": "",
+    "point": "认识东南西北",
+    "tips": "先确定面向哪个方向，再想相对的方向和左右两侧。辨向活动只需观察环境，不要直视太阳。"
+  }
+}

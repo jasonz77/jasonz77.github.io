@@ -1,0 +1,108 @@
+{
+  "id": "g1up-2026-u4-kp4",
+  "title": "比较20以内数的大小",
+  "bookId": "g1up-2026",
+  "unitNumber": 4,
+  "unitTitle": "11～20的认识",
+  "kpIndex": 3,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "14＜18",
+      "difficulty": 1,
+      "explanation": "14和18的十位相同，个位上4小于8，所以14＜18。其余三个关系都不正确。",
+      "knowledge_point": "比较20以内数的大小",
+      "options": [
+        "14＞20",
+        "14＝18",
+        "14＜18",
+        "14＞18"
+      ],
+      "question": "比较14和18，下面哪个大小关系是正确的？",
+      "type": "choice",
+      "id": 40019,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "16和19都有1个十，6个一比9个一少，所以16小于19。",
+      "knowledge_point": "比较20以内数的大小",
+      "options": [],
+      "question": "判断：16小于19。",
+      "type": "true_false",
+      "id": 40020,
+      "score": 10
+    },
+    {
+      "answer": "红盒",
+      "difficulty": 2,
+      "explanation": "20＞19＞17＞16，红盒里的珠子最多。",
+      "knowledge_point": "比较20以内数的大小",
+      "options": [
+        "红盒",
+        "绿盒",
+        "蓝盒",
+        "黄盒"
+      ],
+      "question": "蓝盒有17颗珠子，红盒有20颗，黄盒有19颗，绿盒有16颗。哪个盒子的珠子最多？",
+      "type": "choice",
+      "id": 40021,
+      "score": 10
+    },
+    {
+      "answer": "11",
+      "difficulty": 2,
+      "explanation": "11、12、15、18与10分别相差1、2、5、8。其中1最小，所以11离10最近。",
+      "knowledge_point": "比较20以内数的大小",
+      "options": [
+        "12",
+        "11",
+        "15",
+        "18"
+      ],
+      "question": "下面哪个数离10最近？这里的“最近”是指与10相差最少。",
+      "type": "choice",
+      "id": 40022,
+      "score": 10
+    },
+    {
+      "answer": "16",
+      "difficulty": 2,
+      "explanation": "从小到大排列是13、16、18，排在中间的是16。",
+      "knowledge_point": "比较20以内数的大小",
+      "options": [],
+      "question": "三张卡片上的数分别是13、16、18。把它们从小到大排列，排在中间的是几？",
+      "type": "calculation",
+      "id": 40023,
+      "score": 10
+    },
+    {
+      "answer": "12",
+      "difficulty": 2,
+      "explanation": "12比11大，也比15小。11不比11大，15不比15小，18比15大。",
+      "knowledge_point": "比较20以内数的大小",
+      "options": [
+        "12",
+        "11",
+        "15",
+        "18"
+      ],
+      "question": "下面哪个数比11大，又比15小？",
+      "type": "choice",
+      "id": 40024,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "比较两位数时只看个位，不先看十位。",
+      "比较一位数和两位数时，只比较其中的一个数字。",
+      "把更接近一个数误认为要选最大的数。"
+    ],
+    "core_concept": "在0～20中，按从小到大的顺序排列，后面的数比前面的数大。两位数比一位数大。比较两位数时，先比较十位；十位相同，再比较个位。判断更接近哪个数，可以数一数到哪个数需要走的步数少。",
+    "key_formula": "先比十位，十位相同再比个位。",
+    "point": "比较20以内数的大小",
+    "tips": "例如，12到10要倒着数2步，到20要接着数8步，所以12更接近10。"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "english-g5down-u4-kp21",
+  "title": "询问活动日期",
+  "bookId": "english-g5down",
+  "unitNumber": 4,
+  "unitTitle": "When is the art show?",
+  "kpIndex": 20,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "When",
+      "difficulty": 2,
+      "explanation": "询问英语考试的日期要用疑问词 When。",
+      "knowledge_point": "询问活动日期",
+      "options": [],
+      "question": "___ is the English test? It's on June 2nd.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 18
+    },
+    {
+      "answer": "When",
+      "difficulty": 1,
+      "explanation": "询问运动会的日期用句型 When is the sports meet?",
+      "knowledge_point": "询问活动日期",
+      "options": [],
+      "question": "___ is the sports meet? It's on May 8th.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 127
+    },
+    {
+      "answer": "It's on October 1st.",
+      "difficulty": 2,
+      "explanation": "回答活动日期时可以用 It’s on + 日期。",
+      "knowledge_point": "询问活动日期",
+      "options": [],
+      "question": "When is the school trip? (October 1st)",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 128
+    },
+    {
+      "answer": "When is the art show?",
+      "difficulty": 2,
+      "explanation": "询问艺术展的日期，用 When is + 活动名称?",
+      "knowledge_point": "询问活动日期",
+      "options": [],
+      "question": "完成问句：___ ___ the art show?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 129
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "When is the singing contest? 意为“歌唱比赛是什么时候？”，回答日期用 It’s on + 日期。",
+      "knowledge_point": "询问活动日期",
+      "options": [
+        "A. It’s in the music room.",
+        "B. It’s on July 12th.",
+        "C. It’s a singing contest."
+      ],
+      "question": "选择合适的回答：When is the singing contest?",
+      "score": 5,
+      "type": "choice",
+      "id": 130
+    },
+    {
+      "answer": "False",
+      "difficulty": 2,
+      "explanation": "When 用来询问时间或日期；句子问校庆日是什么时候，答句应给出日期，例如 It’s on April 15th。",
+      "knowledge_point": "询问活动日期",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "判断正误：When is the school anniversary? — It's in the library.",
+      "score": 5,
+      "type": "true_false",
+      "id": 131
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "询问日期或时间用 when，不用 where（询问地点）或 what（询问事物）。",
+      "回答具体日期时，常用 on，如 on June 2nd。",
+      "询问某项活动的日期时，注意把活动名称放在 be 动词后面。"
+    ],
+    "core_concept": "询问活动日期常用句型：When is + 活动名称? 回答时可用：It’s on + 日期。",
+    "key_formula": "When is + 活动名称? — It’s on + 日期.",
+    "point": "询问活动日期",
+    "tips": "When 用来询问时间或日期。说出具体日期时，通常在日期前加 on，例如：When is the school trip? It’s on May 10th."
+  }
+}

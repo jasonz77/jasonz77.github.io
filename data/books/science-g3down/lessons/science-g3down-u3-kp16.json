@@ -1,0 +1,98 @@
+{
+  "id": "science-g3down-u3-kp16",
+  "title": "天体特征",
+  "bookId": "science-g3down",
+  "unitNumber": 3,
+  "unitTitle": "太阳、地球和月球",
+  "kpIndex": 15,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "太阳太远",
+      "difficulty": 3,
+      "explanation": "太阳真实大小远大于月球，但太阳距离地球也远得多，所以从地球上看，太阳和月球的视大小差不多。",
+      "knowledge_point": "天体特征",
+      "options": [
+        "月球发光",
+        "太阳太远",
+        "地球在中间",
+        "人类错觉"
+      ],
+      "question": "太阳比月亮大得多，但在地球上看它们大小差不多，这是因为（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "太阳",
+      "difficulty": 1,
+      "explanation": "太阳能自己发光、发热，是一颗恒星。",
+      "knowledge_point": "天体特征",
+      "options": [
+        "太阳",
+        "月球",
+        "地球",
+        "彗星"
+      ],
+      "question": "下面哪种天体能够自己发光、发热？（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 99
+    },
+    {
+      "answer": "错误",
+      "difficulty": 1,
+      "explanation": "月球本身不会像太阳那样发光，我们看到的月光主要是月球反射的太阳光。",
+      "knowledge_point": "天体特征",
+      "options": [],
+      "question": "月球看起来明亮，是因为它能像太阳一样自己发光。对还是错？",
+      "score": 5,
+      "type": "true_false",
+      "id": 100
+    },
+    {
+      "answer": "距离",
+      "difficulty": 2,
+      "explanation": "同一个物体离我们越远，看起来通常越小。天体看起来的大小与它离观察者的距离有关。",
+      "knowledge_point": "天体特征",
+      "options": [],
+      "question": "同样大小的物体，离我们越远，看起来通常越小。天体看起来的大小与它和观察者之间的什么有关？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 101
+    },
+    {
+      "answer": "月球",
+      "difficulty": 2,
+      "explanation": "月球是地球的天然卫星，它绕着地球运动。",
+      "knowledge_point": "天体特征",
+      "options": [],
+      "question": "地球的天然卫星是（）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 102
+    },
+    {
+      "answer": "太阳光太强，星星的光被衬得不明显",
+      "difficulty": 3,
+      "explanation": "星星白天仍然在天空中，但太阳光照亮了天空，使星星的光不容易被我们看见。",
+      "knowledge_point": "天体特征",
+      "options": [],
+      "question": "白天通常看不见星星，简单说说这是为什么。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 103
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为所有天体都会自己发光。太阳能发光，月球主要是反射太阳光。",
+      "把天体在天空中看起来的大小，当成它们真实的大小；看起来大小还与距离有关。",
+      "认为星星白天消失了；白天星星仍在，只是太阳光太强，通常看不见。"
+    ],
+    "core_concept": "天体是宇宙中的星球和其他物体，如太阳、月球和星星。不同天体的大小、形状、颜色、亮度和运动情况各不相同；观察到的明暗和大小也会受到光线及距离影响。",
+    "key_formula": "观察到的大小与天体的真实大小、距离有关：天体越远，看起来通常越小。",
+    "point": "天体特征",
+    "tips": "观察天体时，可以比较它们的形状、亮度和位置变化。不要直接用眼睛长时间看太阳；白天看不见星星，通常是因为太阳光太强。"
+  }
+}

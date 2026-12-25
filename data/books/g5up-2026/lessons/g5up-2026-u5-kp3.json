@@ -1,0 +1,113 @@
+{
+  "id": "g5up-2026-u5-kp3",
+  "title": "用字母表示常见数量关系",
+  "bookId": "g5up-2026",
+  "unitNumber": 5,
+  "unitTitle": "用字母表示数和数量关系",
+  "kpIndex": 2,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "a+8",
+      "difficulty": 1,
+      "explanation": "小华比小明多8张，所以有a+8张。",
+      "knowledge_point": "用字母表示常见数量关系",
+      "options": [
+        "8a",
+        "8-a",
+        "a-8",
+        "a+8"
+      ],
+      "question": "小明有a张卡片，小华比小明多8张。小华有多少张？",
+      "type": "choice",
+      "id": 50013,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "制作总数量等于每小时制作数量乘工作时间，因此共制作12t个零件。",
+      "knowledge_point": "用字母表示常见数量关系",
+      "options": [],
+      "question": "机器每小时制作12个零件，连续工作t小时，共制作12t个零件。这个关系正确吗？",
+      "type": "true_false",
+      "id": 50014,
+      "score": 10
+    },
+    {
+      "answer": "8p",
+      "difficulty": 1,
+      "explanation": "总价等于单价乘数量，即p×8=8p元。",
+      "knowledge_point": "用字母表示常见数量关系",
+      "options": [
+        "p+8",
+        "p-8",
+        "8-p",
+        "8p"
+      ],
+      "question": "每本练习册p元，买8本要付多少元？",
+      "type": "choice",
+      "id": 50015,
+      "score": 10
+    },
+    {
+      "answer": "x-6",
+      "difficulty": 1,
+      "explanation": "小盒比大盒少6支，所以有x-6支。",
+      "knowledge_point": "用字母表示常见数量关系",
+      "options": [
+        "6x",
+        "x+6",
+        "6-x",
+        "x-6"
+      ],
+      "question": "大盒有x支铅笔，小盒比大盒少6支，x是大于6的整数。小盒有多少支？",
+      "type": "choice",
+      "id": 50016,
+      "score": 10
+    },
+    {
+      "answer": "a和b都增加1，差仍为6",
+      "difficulty": 2,
+      "explanation": "一年后两人的年龄都增加1岁，年龄差不变，仍是b-a=6。",
+      "knowledge_point": "用字母表示常见数量关系",
+      "options": [
+        "a和b都增加1，差变为7",
+        "只有a增加1，差变为5",
+        "a和b都增加1，差仍为6",
+        "只有b增加1，差变为7"
+      ],
+      "question": "妹妹今年a岁，姐姐今年b岁，b=a+6。一年后，两人的年龄和年龄差怎样变化？",
+      "type": "choice",
+      "id": 50017,
+      "score": 10
+    },
+    {
+      "answer": "a÷5",
+      "difficulty": 2,
+      "explanation": "人数等于卡片总数除以每人分得的张数，所以能分给a÷5人。",
+      "knowledge_point": "用字母表示常见数量关系",
+      "options": [
+        "a+5",
+        "a÷5",
+        "5a",
+        "a-5"
+      ],
+      "question": "有a张卡片，每人分5张，恰好分完。a是5的正整数倍。这些卡片能分给多少人？",
+      "type": "choice",
+      "id": 50018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "混淆相差关系和倍数关系。",
+      "把增加写成减少。",
+      "混淆总价、单价和数量。"
+    ],
+    "core_concept": "用字母表示常见的和、差、倍数及单价、数量、总价之间的关系。一个数量变化时，另一个数量可能跟着变化，但它们之间的关系可以保持不变。",
+    "key_formula": "较大数=较小数+相差数；总量=每份数量×份数；c=an，a=c÷n，n=c÷a，其中c表示总价、a表示单价、n表示数量，作除数的量不为0。",
+    "point": "用字母表示常见数量关系",
+    "tips": "先说清每个字母表示什么，再选择运算。表示物品个数、人数时，要注意整数及实际数量范围。"
+  }
+}

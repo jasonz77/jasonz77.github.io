@@ -1,0 +1,98 @@
+{
+  "id": "chinese-g4down-u8-kp4",
+  "title": "字音辨析",
+  "bookId": "chinese-g4down",
+  "unitNumber": 8,
+  "unitTitle": "童话世界",
+  "kpIndex": 3,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "“矩”读 jǔ，第三声，常见词语有“规矩”。",
+      "knowledge_point": "字音辨析",
+      "options": [],
+      "question": "“矩”字的读音是 jǔ，不读 jù。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "A",
+      "difficulty": 1,
+      "explanation": "“惩罚”的“惩”读 chéng；“澄清”的“澄”读 chéng或dèng，题目中的“惩”应选 chéng。B项“惩”读 chěng错误；C项“惩”读 zhěng错误。",
+      "knowledge_point": "字音辨析",
+      "options": [
+        "A. chéng",
+        "B. chěng",
+        "C. zhěng"
+      ],
+      "question": "“惩罚”的“惩”正确读音是哪一项？",
+      "score": 2,
+      "type": "choice",
+      "id": 40
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "“似”在“似的”中读 shì；在“相似”中读 sì。多音字要结合具体词语辨读。",
+      "knowledge_point": "字音辨析",
+      "options": [],
+      "question": "“好似”的“似”读 sì。",
+      "score": 2,
+      "type": "true_false",
+      "id": 41
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "“剥”在“剥削”中读 bō；在“剥花生”中读 bāo。句子说的是去掉花生外壳，应读 bāo。",
+      "knowledge_point": "字音辨析",
+      "options": [
+        "A. bō",
+        "B. bāo"
+      ],
+      "question": "“奶奶在剥花生。”句中“剥”应读什么音？",
+      "score": 2,
+      "type": "choice",
+      "id": 42
+    },
+    {
+      "answer": "载",
+      "difficulty": 2,
+      "explanation": "“记载”中的“载”读 zǎi，意思是记录；“载重”中的“载”读 zài，意思是装载。",
+      "knowledge_point": "字音辨析",
+      "options": [],
+      "question": "“记（　）”一词中应填哪个字？提示：这个字读 zǎi，表示记录。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 43
+    },
+    {
+      "answer": "A",
+      "difficulty": 2,
+      "explanation": "“投降”的“降”读 xiáng；“降落”的“降”读 jiàng。根据词语“投降”应选 A。",
+      "knowledge_point": "字音辨析",
+      "options": [
+        "A. xiáng",
+        "B. jiàng"
+      ],
+      "question": "“投降”的“降”应读哪一个音？",
+      "score": 2,
+      "type": "choice",
+      "id": 44
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把形近字的读音混淆。",
+      "只看字形猜读音，不结合词语和语境辨认。",
+      "忽略多音字在不同词语中的读音变化。"
+    ],
+    "core_concept": "字音辨析是根据汉字的字形、词语和语境，判断汉字正确读音的学习内容。遇到不确定的字，可以结合常用词语记忆，并注意多音字在不同语境中的读音。",
+    "key_formula": "辨读音：看字形、组词语、辨语境。",
+    "point": "字音辨析",
+    "tips": "读词语时，把目标字放回词语中朗读；遇到多音字，分别用不同读音组词，再结合句意判断。"
+  }
+}

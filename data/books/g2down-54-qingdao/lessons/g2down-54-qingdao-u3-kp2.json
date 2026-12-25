@@ -1,0 +1,98 @@
+{
+  "id": "g2down-54-qingdao-u3-kp2",
+  "title": "两位数不退位减法口算",
+  "bookId": "g2down-54-qingdao",
+  "unitNumber": 3,
+  "unitTitle": "三 勤劳的小蜜蜂——万以内的加减法（一）",
+  "kpIndex": 1,
+  "kpTotal": 14,
+  "questions": [
+    {
+      "answer": "32",
+      "difficulty": 1,
+      "explanation": "60−30=30，8−6=2，30+2=32。",
+      "knowledge_point": "两位数不退位减法口算",
+      "options": [],
+      "question": "口算68−36。",
+      "type": "calculation",
+      "id": 30007,
+      "score": 10
+    },
+    {
+      "answer": "24",
+      "difficulty": 1,
+      "explanation": "90−70=20，20+4=24。",
+      "knowledge_point": "两位数不退位减法口算",
+      "options": [],
+      "question": "口算94−70。",
+      "type": "calculation",
+      "id": 30008,
+      "score": 10
+    },
+    {
+      "answer": "25",
+      "difficulty": 1,
+      "explanation": "先算57−30=27，再算27−2=25。",
+      "knowledge_point": "两位数不退位减法口算",
+      "options": [],
+      "question": "口算57−32。",
+      "type": "calculation",
+      "id": 30009,
+      "score": 10
+    },
+    {
+      "answer": "大于或等于减数的个位数字",
+      "difficulty": 1,
+      "explanation": "个位够减，表示被减数的个位数字不小于减数的个位数字，包括大于和等于两种情况。",
+      "knowledge_point": "两位数不退位减法口算",
+      "options": [
+        "必须比减数的个位数字小1",
+        "大于或等于减数的个位数字",
+        "小于减数的个位数字",
+        "必须等于0"
+      ],
+      "question": "两位数不退位减法中，被减数的个位数字应满足什么条件？",
+      "type": "choice",
+      "id": 30010,
+      "score": 10
+    },
+    {
+      "answer": "23",
+      "difficulty": 2,
+      "explanation": "先减40得24，还要再减1，24−1=23。",
+      "knowledge_point": "两位数不退位减法口算",
+      "options": [
+        "35",
+        "25",
+        "23",
+        "24"
+      ],
+      "question": "口算64−41时，先算64−40=24，再算24−1。最后得多少？",
+      "type": "choice",
+      "id": 30011,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "只算60−30会漏掉个位部分。还要算5−2=3，最后30+3=33。",
+      "knowledge_point": "两位数不退位减法口算",
+      "options": [],
+      "question": "判断：计算65−32时，只计算60−30就能得到正确答案。",
+      "type": "true_false",
+      "id": 30012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "没有检查个位是否够减，就套用不退位方法。",
+      "分别算出整十部分和个位部分后，把两个结果相减而不是合起来。",
+      "分步计算时减完整十部分后，忘记再减个位部分。"
+    ],
+    "core_concept": "求两个数量相差多少，或求去掉一部分后还剩多少，通常用减法。在被减数不小于减数的两位数减法中，个位数字够减时，不需要退位。可以分别计算整十部分之差与个位部分之差，再合起来；也可以先减去减数的整十部分，再减去个位部分。例如87−54，先算80−50=30、7−4=3，再算30+3=33；也可以先算87−50=37，再算37−4=33。",
+    "key_formula": "",
+    "point": "两位数不退位减法口算",
+    "tips": "求相差多少时，用较大数量减较小数量。分步减时要记清已经减了哪一部分；按数位分别减时，最后要把两部分结果相加。"
+  }
+}

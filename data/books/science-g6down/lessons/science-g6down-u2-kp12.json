@@ -1,0 +1,93 @@
+{
+  "id": "science-g6down-u2-kp12",
+  "title": "二歧分类法",
+  "bookId": "science-g6down",
+  "unitNumber": 2,
+  "unitTitle": "生物的多样性",
+  "kpIndex": 11,
+  "kpTotal": 18,
+  "questions": [
+    {
+      "answer": "分成两个对立的类别",
+      "difficulty": 2,
+      "explanation": "二歧分类法每次依据一个明确特征，将生物分成有该特征和无该特征的两类。",
+      "knowledge_point": "二歧分类法",
+      "options": [
+        "按大小分类",
+        "分成两个对立的类别",
+        "按颜色分类",
+        "随机分成若干类"
+      ],
+      "question": "二歧分类法是将特征不同的生物（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "2",
+      "difficulty": 2,
+      "explanation": "一级最多分成2类，二级最多分成4类，因此2级足以区分4种生物。",
+      "knowledge_point": "二歧分类法",
+      "options": [],
+      "question": "在使用二歧分类法将4种不同的生物完全区分开，最少需要进行（ ）级分类。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 19
+    },
+    {
+      "answer": "二歧分类法",
+      "difficulty": 2,
+      "explanation": "二歧分类法每次将对象分成两个类别，并反复选择标准进行分类。",
+      "knowledge_point": "二歧分类法",
+      "options": [],
+      "question": "确定一个标准，将事物分为两类，再确定标准，直到分完为止，这种方法叫（ ）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "有翅和无翅",
+      "difficulty": 2,
+      "explanation": "“是否有翅”是一个可观察、可判断的二分标准，可以将生物分成有翅和无翅两类。",
+      "knowledge_point": "二歧分类法",
+      "options": [],
+      "question": "用一个明确的特征将生物分成两类：一类有翅，另一类（ ）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 77
+    },
+    {
+      "answer": "有毛和无毛",
+      "difficulty": 2,
+      "explanation": "“是否有毛”是明确的单一分类标准，得到的两类分别是有毛和无毛。",
+      "knowledge_point": "二歧分类法",
+      "options": [],
+      "question": "以“是否有毛”为标准，生物可以分为（ ）和（ ）两类。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 78
+    },
+    {
+      "answer": "3",
+      "difficulty": 3,
+      "explanation": "2级最多区分4个对象，不足以区分6个；3级最多区分8个，因此至少需要3级。",
+      "knowledge_point": "二歧分类法",
+      "options": [],
+      "question": "在每一级都将一组分成两类的情况下，要区分6种生物，最少需要（ ）级分类。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 79
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "分类标准不明确或不客观，导致分类结果不容易判断。",
+      "同一级分类中混用多个标准，使分类过程不一致。",
+      "误以为分类到两组就结束；应继续按明确标准分类，直到各个生物都能被区分。"
+    ],
+    "core_concept": "二歧分类法是每次选用一个明确、客观的特征，把生物分成有该特征和无该特征两类，再对各组重复这一过程，直到需要区分的生物都能被识别。",
+    "key_formula": "若每一级都将一组分成两类，n级最多可区分2ⁿ个对象；区分N个对象至少需要满足2ⁿ≥N的最小整数n。",
+    "point": "二歧分类法",
+    "tips": "选用容易观察、判断一致的特征，例如“是否有毛”或“是否有翅”。每次分类只使用一个标准，并检查同组中的对象能否继续区分。"
+  }
+}

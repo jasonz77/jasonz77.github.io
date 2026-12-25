@@ -1,0 +1,94 @@
+{
+  "id": "g1down-54-qingdao-u6-kp12",
+  "title": "加减混合运算",
+  "bookId": "g1down-54-qingdao",
+  "unitNumber": 6,
+  "unitTitle": "六 大海边——100以内的加减法（二）",
+  "kpIndex": 11,
+  "kpTotal": 18,
+  "questions": [
+    {
+      "answer": "37",
+      "difficulty": 1,
+      "explanation": "先算56－24＝32，再算32＋5＝37。",
+      "knowledge_point": "加减混合运算",
+      "options": [],
+      "question": "篮中原有56个橘子，拿走24个后又放入5个，没有其他变化。现在有多少个？以个为单位，结果写整数。",
+      "type": "calculation",
+      "id": 60067,
+      "score": 10
+    },
+    {
+      "answer": "31",
+      "difficulty": 2,
+      "explanation": "48＋16＝64，64－33＝31。",
+      "knowledge_point": "加减混合运算",
+      "options": [],
+      "question": "书箱原来是空的，先放入48本书，又放入16本，随后取出33本，没有其他变化。现在还剩多少本？以本为单位，结果写整数。",
+      "type": "calculation",
+      "id": 60068,
+      "score": 10
+    },
+    {
+      "answer": "47",
+      "difficulty": 1,
+      "explanation": "75－13＝62，62－15＝47。",
+      "knowledge_point": "加减混合运算",
+      "options": [],
+      "question": "盒中原有75颗珠子，先取出13颗，又取出15颗，没有其他变化。还剩多少颗？以颗为单位，结果写整数。",
+      "type": "calculation",
+      "id": 60069,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "62－18＝44，44＋9＝53，不是52。",
+      "knowledge_point": "加减混合运算",
+      "options": [],
+      "question": "判断：62－18＋9＝52。",
+      "type": "true_false",
+      "id": 60070,
+      "score": 10
+    },
+    {
+      "answer": "47－18＋9",
+      "difficulty": 2,
+      "explanation": "取出18颗表示减18，再放入9颗表示加9。其余选项的变化方向或原有数量的位置不符合题意。",
+      "knowledge_point": "加减混合运算",
+      "options": [
+        "47－18＋9",
+        "47＋18－9",
+        "18＋9－47",
+        "47－18－9"
+      ],
+      "question": "盒中原有47颗纽扣，取出18颗后又放入9颗，没有其他变化。哪个算式表示现在纽扣的数量？",
+      "type": "choice",
+      "id": 60071,
+      "score": 10
+    },
+    {
+      "answer": "52",
+      "difficulty": 2,
+      "explanation": "68－27＝41，41＋11＝52。",
+      "knowledge_point": "加减混合运算",
+      "options": [],
+      "question": "展厅原有68位参观者，走了27位，后来又来了11位，没有其他变化。现在有多少位参观者？以位为单位，结果写整数。",
+      "type": "calculation",
+      "id": 60072,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为有加有减就必须先算加法，没有从左到右计算。",
+      "把情境中的增加写成减法，或把减少写成加法。",
+      "后一步没有使用前一步的正确得数。",
+      "退位后忘记十位已经少了1，或进位后忘记加上进位的1。"
+    ],
+    "core_concept": "一道算式中既有加法又有减法，就是加减混合运算。不含括号的加减混合算式按从左到右的顺序计算。数量先减少再增加，可以先减后加；先增加再减少，可以先加后减。每一步的得数要接着用于下一步。相关的连减练习也可以从左到右逐步计算。",
+    "key_formula": "",
+    "point": "加减混合运算",
+    "tips": "读题时依次找出原有数量和两次变化；列式后先算左边的一步，再算下一步。写清中间结果，逐步检查进位和退位，不要把几个步骤混在一起。"
+  }
+}

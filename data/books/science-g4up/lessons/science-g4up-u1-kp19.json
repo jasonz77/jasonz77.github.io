@@ -1,0 +1,97 @@
+{
+  "id": "science-g4up-u1-kp19",
+  "title": "听力保护",
+  "bookId": "science-g4up",
+  "unitNumber": 1,
+  "unitTitle": "声音",
+  "kpIndex": 18,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "长时间戴耳机听歌",
+      "difficulty": 1,
+      "explanation": "长时间听耳机，特别是音量较大时，可能损害听力。远离噪声源、轻声说话和遇到巨响时张开嘴巴，都不是长时间听大音量声音的行为。",
+      "knowledge_point": "听力保护",
+      "options": [
+        "远离噪音源",
+        "长时间戴耳机听歌",
+        "轻声说话",
+        "遇到巨响张开嘴巴"
+      ],
+      "question": "为了保护听力，我们不应该：",
+      "score": 5,
+      "type": "choice",
+      "id": 17
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "过大的声音可能损伤听力。听到巨响时，应尽快远离声源；如果来不及离开，可以捂住耳朵。",
+      "knowledge_point": "听力保护",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "遇到突然的巨大声响时，尽快远离声源有助于保护听力。",
+      "score": 5,
+      "type": "true_false",
+      "id": 116
+    },
+    {
+      "answer": "音量",
+      "difficulty": 1,
+      "explanation": "耳机音量太大可能伤害听力，因此使用耳机时要调低音量。",
+      "knowledge_point": "听力保护",
+      "options": [],
+      "question": "使用耳机听声音时，我们应把______调低。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 117
+    },
+    {
+      "answer": "远离噪声源",
+      "difficulty": 1,
+      "explanation": "离噪声源越近，受到的声音刺激通常越强。尽量远离噪声源可以减少噪声对耳朵的影响。",
+      "knowledge_point": "听力保护",
+      "options": [],
+      "question": "在不影响安全的情况下，保护听力时应尽量______。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 118
+    },
+    {
+      "answer": "把音量调低，并让耳朵休息；如果仍然觉得太吵，就停止使用耳机。",
+      "difficulty": 2,
+      "explanation": "调低音量、缩短连续听的时间并适当休息，可以减少声音对听力的影响。若仍觉得声音太大，应停止使用。",
+      "knowledge_point": "听力保护",
+      "options": [],
+      "question": "小明戴耳机听音乐时，觉得声音很大。请写出一种保护听力的做法。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 119
+    },
+    {
+      "answer": "先告诉家长或老师，不要用尖锐物品掏耳朵；如果不舒服持续存在，请大人带他去看医生。",
+      "difficulty": 2,
+      "explanation": "尖锐物品可能划伤耳道或伤到鼓膜。耳朵不舒服时，应告诉家长或老师，由大人帮助判断是否需要就医。",
+      "knowledge_point": "听力保护",
+      "options": [],
+      "question": "小华觉得耳朵里痒，想用铅笔尖掏耳朵。你会怎样建议他？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 120
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为声音越大听得越清楚，长时间听大音量声音也没关系。",
+      "把耳机音量开得很大，或连续使用很久。",
+      "用尖锐物品掏耳朵，可能伤到耳道或鼓膜。",
+      "遇到突然的巨大声响时没有及时捂住耳朵并远离声源。"
+    ],
+    "core_concept": "耳朵能帮助我们听到声音。过大的声音、长时间听声音或耳朵受伤，都可能影响听力。日常生活中要远离噪声、合理使用耳机，并避免用尖锐物品掏耳朵。",
+    "key_formula": "保护听力：远离噪声＋控制音量和时间＋避免伤害耳朵",
+    "point": "听力保护",
+    "tips": "使用耳机时调低音量、缩短连续使用时间，并适当休息；遇到巨响时尽快远离，来不及离开可捂住耳朵。不要把尖锐物品伸进耳朵，耳朵不舒服时告诉家长或老师。"
+  }
+}

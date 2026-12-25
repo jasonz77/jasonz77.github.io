@@ -1,0 +1,108 @@
+{
+  "id": "english-g3up-2026-u1-kp2",
+  "title": "身体部位和交友行为",
+  "bookId": "english-g3up-2026",
+  "unitNumber": 1,
+  "unitTitle": "Making friends",
+  "kpIndex": 1,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "ear",
+      "difficulty": 1,
+      "explanation": "ear表示耳朵。",
+      "knowledge_point": "身体部位和交友行为",
+      "options": [
+        "ear",
+        "eye",
+        "mouth",
+        "hand"
+      ],
+      "question": "哪个英语单词表示“耳朵”？",
+      "type": "choice",
+      "id": 10007,
+      "score": 10
+    },
+    {
+      "answer": "mouth",
+      "difficulty": 1,
+      "explanation": "mouth表示嘴巴。",
+      "knowledge_point": "身体部位和交友行为",
+      "options": [
+        "arm",
+        "mouth",
+        "ear",
+        "eye"
+      ],
+      "question": "哪个英语单词表示“嘴巴”？",
+      "type": "choice",
+      "id": 10008,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "hand表示手，arm表示手臂，二者不是同一个身体部位。",
+      "knowledge_point": "身体部位和交友行为",
+      "options": [],
+      "question": "判断：hand和arm表示同一个身体部位。",
+      "type": "true_false",
+      "id": 10009,
+      "score": 10
+    },
+    {
+      "answer": "Wave your hand.",
+      "difficulty": 2,
+      "explanation": "“Wave your hand.”表示“挥挥你的手”，与题目中的动作指令一致。",
+      "knowledge_point": "身体部位和交友行为",
+      "options": [
+        "Point to your mouth.",
+        "Wave your hand.",
+        "Point to your ear.",
+        "Look into my eyes."
+      ],
+      "question": "你想请朋友“挥挥你的手”。应使用哪条英语指令？",
+      "type": "choice",
+      "id": 10010,
+      "score": 10
+    },
+    {
+      "answer": "eyes",
+      "difficulty": 2,
+      "explanation": "eyes表示眼睛，是eye的复数形式。“Look into my eyes.”表示“看着我的眼睛”。",
+      "knowledge_point": "身体部位和交友行为",
+      "options": [
+        "eyes",
+        "hands",
+        "ears",
+        "arms"
+      ],
+      "question": "选择表示“眼睛”的词，补全句子：Look into my ____.",
+      "type": "choice",
+      "id": 10011,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "“Point to your ear.”表示“指向你的耳朵”，不是指向嘴巴。",
+      "knowledge_point": "身体部位和交友行为",
+      "options": [],
+      "question": "判断：听到“Point to your ear.”时，应该指向自己的嘴巴。",
+      "type": "true_false",
+      "id": 10012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "混淆ear和eye：ear是耳朵，eye是眼睛。",
+      "混淆hand和arm：hand是手，arm是手臂。",
+      "把“Look into my eyes.”中的复数eyes误写成单数eye。"
+    ],
+    "core_concept": "认识ear、eye、mouth、hand、arm，并理解问好、倾听、微笑等活动中的简单动作指令。",
+    "key_formula": "Point to your ear. / Point to your mouth. / Wave your hand. / Wave your arm. / Look into my eyes.",
+    "point": "身体部位和交友行为",
+    "tips": "point to表示指向，wave表示挥动；eye表示一只眼睛，eyes是复数形式。"
+  }
+}

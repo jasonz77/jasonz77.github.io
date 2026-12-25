@@ -1,0 +1,91 @@
+{
+  "id": "science-g3up-u3-kp26",
+  "title": "风力等级",
+  "bookId": "science-g3up",
+  "unitNumber": 3,
+  "unitTitle": "天气",
+  "kpIndex": 25,
+  "kpTotal": 27,
+  "questions": [
+    {
+      "answer": "13",
+      "difficulty": 2,
+      "explanation": "蒲福风力等级表通常划分为0级到12级，首尾都包含在内，所以共有12－0＋1＝13个等级。",
+      "knowledge_point": "风力等级",
+      "options": [],
+      "question": "蒲福风力等级表将风力共分为（ ___ ）个等级。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 20
+    },
+    {
+      "answer": "0级",
+      "difficulty": 1,
+      "explanation": "蒲福风力等级从0级开始，0级表示无风或风力很弱。",
+      "knowledge_point": "风力等级",
+      "options": [],
+      "question": "蒲福风力等级中，表示无风或风力很弱的是（ ___ ）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 153
+    },
+    {
+      "answer": "越强",
+      "difficulty": 1,
+      "explanation": "风力等级数字越大，表示风通常越强。",
+      "knowledge_point": "风力等级",
+      "options": [],
+      "question": "风力等级的数字越大，风通常（ ___ ）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 154
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "蒲福风力等级包含0级，因此从0级到12级一共有13个等级。",
+      "knowledge_point": "风力等级",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "蒲福风力等级从0级开始。（　　）",
+      "score": 5,
+      "type": "true_false",
+      "id": 155
+    },
+    {
+      "answer": "风力等级较高",
+      "difficulty": 2,
+      "explanation": "旗帜被风吹得越明显，说明风通常越强，因此风力等级也通常较高。",
+      "knowledge_point": "风力等级",
+      "options": [],
+      "question": "两面相同的旗帜在相近条件下，一面几乎不动，另一面被吹得明显飘扬。被吹得明显飘扬的地方，风力等级通常（ ___ ）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 156
+    },
+    {
+      "answer": "风力等级表示风的强弱；风速表示空气流动的快慢。",
+      "difficulty": 3,
+      "explanation": "风力等级是对风强弱的分级描述，风速则是对空气流动速度的测量。二者有关联，但含义不同。",
+      "knowledge_point": "风力等级",
+      "options": [],
+      "question": "风力等级和风速有什么不同？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 157
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把风力等级的数字当成风速的具体数值；风力等级表示风的强弱，风速才表示空气流动的快慢。",
+      "认为风力等级从1级开始；蒲福风力等级包含0级。",
+      "认为等级越高风越弱；风力等级数字越大，风通常越强。"
+    ],
+    "core_concept": "风力等级用来描述风的强弱。常见的蒲福风力等级从0级到12级，共13个等级。等级越高，风越强；不同等级通常会有相应的自然现象或物体变化作为判断依据。",
+    "key_formula": "蒲福风力等级：0级至12级，共12－0＋1＝13个等级。",
+    "point": "风力等级",
+    "tips": "观察风吹动树叶、树枝、旗帜等物体的情况，可以帮助判断风的强弱。判断时注意比较现象：物体被吹动得越明显，风通常越强。"
+  }
+}

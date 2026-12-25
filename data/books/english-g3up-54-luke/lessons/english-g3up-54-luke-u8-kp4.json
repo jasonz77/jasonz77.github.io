@@ -1,0 +1,108 @@
+{
+  "id": "english-g3up-54-luke-u8-kp4",
+  "title": "Task 4 Colour and talk.",
+  "bookId": "english-g3up-54-luke",
+  "unitNumber": 8,
+  "unitTitle": "Review",
+  "kpIndex": 3,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "喜欢什么颜色",
+      "difficulty": 1,
+      "explanation": "What colour询问颜色，do you like在这里询问喜好；整句不是问姓名、数量或身体部位。",
+      "knowledge_point": "Task 4 Colour and talk.",
+      "options": [
+        "有多少本书",
+        "叫什么名字",
+        "喜欢什么颜色",
+        "有几只眼睛"
+      ],
+      "question": "听到“What colour do you like?”时，需要回答的是哪类信息？",
+      "type": "choice",
+      "id": 80019,
+      "score": 10
+    },
+    {
+      "answer": "like",
+      "difficulty": 2,
+      "explanation": "主语是I，表达喜好时用like；likes、is、am都不能正确完成这个句子。",
+      "knowledge_point": "Task 4 Colour and talk.",
+      "options": [
+        "is",
+        "likes",
+        "like",
+        "am"
+      ],
+      "question": "要表达“我喜欢黄色”，句子“I ____ yellow.”的空格应填哪一项？",
+      "type": "choice",
+      "id": 80020,
+      "score": 10
+    },
+    {
+      "answer": "I like",
+      "difficulty": 2,
+      "explanation": "表达“我喜欢……”应先说I like，再接颜色词；其他选项的词序或动词形式不正确。",
+      "knowledge_point": "Task 4 Colour and talk.",
+      "options": [
+        "Like I",
+        "I likes",
+        "My like",
+        "I like"
+      ],
+      "question": "用英语表达“我喜欢某种颜色”，在颜色词之前应使用哪一组词？",
+      "type": "choice",
+      "id": 80021,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "I like表达自己的喜好；这句话没有说明黄色物品的数量。",
+      "knowledge_point": "Task 4 Colour and talk.",
+      "options": [],
+      "question": "“I like yellow.”是在表达颜色喜好，不是在报告黄色物品的数量。",
+      "type": "true_false",
+      "id": 80022,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "颜色喜好可以不同，示范中的yellow不是所有回答的唯一选择。",
+      "knowledge_point": "Task 4 Colour and talk.",
+      "options": [],
+      "question": "在自由交流中，所有人回答“What colour do you like?”时，都必须说自己喜欢黄色。",
+      "type": "true_false",
+      "id": 80023,
+      "score": 10
+    },
+    {
+      "answer": "What colour",
+      "difficulty": 2,
+      "explanation": "询问喜欢什么颜色用What colour；How many询问数量，其他两项不能构成所要求的问句。",
+      "knowledge_point": "Task 4 Colour and talk.",
+      "options": [
+        "How many",
+        "My name",
+        "What colour",
+        "This is"
+      ],
+      "question": "要询问“你喜欢什么颜色？”，问句“____ do you like?”的空格应填哪一项？",
+      "type": "choice",
+      "id": 80024,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把询问颜色喜好的句子当成询问姓名或数量。",
+      "使用I likes而不是I like。",
+      "把开放的颜色喜好回答误认为只能使用示范中的yellow。"
+    ],
+    "core_concept": "在涂色和交流活动中复习颜色及颜色喜好问答。What colour do you like?询问对方喜欢什么颜色；I like + 颜色.表达自己的喜好。教材明确示范I like yellow.，另有留待学生完成的开放表达。",
+    "key_formula": "What colour do you like? — I like + 颜色.",
+    "point": "Task 4 Colour and talk.",
+    "tips": "颜色喜好可以因人而异；做选择题时要依据题目给出的明确条件。I后使用like。I like后接省略号时，不能据此确定角色喜欢哪种颜色。"
+  }
+}

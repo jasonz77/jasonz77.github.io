@@ -1,0 +1,96 @@
+{
+  "id": "science-g4up-u3-kp9",
+  "title": "摩擦力的作用",
+  "bookId": "science-g4up",
+  "unitNumber": 3,
+  "unitTitle": "运动和力",
+  "kpIndex": 8,
+  "kpTotal": 29,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "摩擦力有益也有害，走路时鞋底与地面之间的摩擦力能帮助我们前进。",
+      "knowledge_point": "摩擦力的作用",
+      "options": [],
+      "question": "摩擦力总是阻碍物体向前运动，所以是有害的。",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "有帮助",
+      "difficulty": 1,
+      "explanation": "鞋底与地面之间的摩擦力能防止脚打滑，使我们能够稳稳地走路。",
+      "knowledge_point": "摩擦力的作用",
+      "options": [],
+      "question": "走路时，鞋底与地面之间的摩擦力对我们有什么作用？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 70
+    },
+    {
+      "answer": "减小",
+      "difficulty": 1,
+      "explanation": "给机器转动的部件加润滑油，可以减小接触面间的摩擦，使部件转动更顺畅。",
+      "knowledge_point": "摩擦力的作用",
+      "options": [
+        "增大",
+        "减小",
+        "消除"
+      ],
+      "question": "给自行车链条加润滑油，通常是为了（　　）摩擦力。",
+      "score": 2,
+      "type": "choice",
+      "id": 71
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "轮胎与地面之间的摩擦力能帮助车辆行驶和转弯；轮胎磨损严重时，摩擦力可能不足，容易打滑。",
+      "knowledge_point": "摩擦力的作用",
+      "options": [],
+      "question": "轮胎与地面之间的摩擦力有助于车辆行驶。",
+      "score": 2,
+      "type": "true_false",
+      "id": 72
+    },
+    {
+      "answer": "增大",
+      "difficulty": 2,
+      "explanation": "鞋底的花纹使接触面更加粗糙，可以增大鞋底与地面之间的摩擦力，减少滑倒。",
+      "knowledge_point": "摩擦力的作用",
+      "options": [],
+      "question": "冬天路面结冰时，人们可以穿鞋底有深花纹的鞋来（　　）鞋底与地面之间的摩擦力。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 73
+    },
+    {
+      "answer": "有害",
+      "difficulty": 2,
+      "explanation": "刹车时，车轮与刹车装置之间的摩擦力能让车减速停车，这说明摩擦力不一定有害。",
+      "knowledge_point": "摩擦力的作用",
+      "options": [
+        "有益",
+        "有害",
+        "没有作用"
+      ],
+      "question": "自行车刹车时，刹车装置与车轮之间的摩擦力通常是（　　）。",
+      "score": 2,
+      "type": "choice",
+      "id": 74
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为摩擦力总是有害的，或总是阻碍物体运动。",
+      "认为只有物体滑动时才会有摩擦力；鞋底与地面接触、轮胎与地面接触时也会产生摩擦力。",
+      "认为摩擦力越大越好；摩擦力过大或过小都可能带来不便。"
+    ],
+    "core_concept": "两个相互接触的物体发生相对运动，或有相对运动趋势时，接触面之间会产生摩擦力。摩擦力的方向通常与物体相对运动或相对运动趋势的方向相反。摩擦力有时有益，有时有害。",
+    "key_formula": "小学阶段主要通过现象认识摩擦力，一般不要求计算公式。",
+    "point": "摩擦力的作用",
+    "tips": "摩擦力能帮助我们走路、抓握物品，也会使运动中的物体逐渐减慢，还可能造成零件磨损。可以通过观察鞋底、轮胎、刹车和滑梯等生活现象，判断摩擦力带来的影响；需要时，可用增加接触面粗糙程度或增加压力来增大摩擦，用滚动或润滑等方法来减小摩擦。"
+  }
+}

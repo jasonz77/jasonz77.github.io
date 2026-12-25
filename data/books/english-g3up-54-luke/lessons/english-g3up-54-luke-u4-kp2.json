@@ -1,0 +1,109 @@
+{
+  "id": "english-g3up-54-luke-u4-kp2",
+  "title": "I have a face.",
+  "bookId": "english-g3up-54-luke",
+  "unitNumber": 4,
+  "unitTitle": "Unit 4 Body",
+  "kpIndex": 1,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "I have a nose.",
+      "difficulty": 1,
+      "explanation": "只有I have a nose.准确表示我有一个鼻子；其余分别是指认鼻子、有两个鼻子和摸鼻子的指令。",
+      "knowledge_point": "I have a face.",
+      "options": [
+        "I have a nose.",
+        "This is my nose.",
+        "I have two noses.",
+        "Touch your nose."
+      ],
+      "question": "要表达“我有一个鼻子”，哪句话正确？",
+      "type": "choice",
+      "id": 40007,
+      "score": 10
+    },
+    {
+      "answer": "I have a face.",
+      "difficulty": 1,
+      "explanation": "face表示脸；其余选项分别说尾巴、指认对方的脸和有两张脸。",
+      "knowledge_point": "I have a face.",
+      "options": [
+        "I have a face.",
+        "I have a tail.",
+        "This is your face.",
+        "I have two faces."
+      ],
+      "question": "要表达“我有一张脸”，哪句话正确？",
+      "type": "choice",
+      "id": 40008,
+      "score": 10
+    },
+    {
+      "answer": "I have a tail.",
+      "difficulty": 2,
+      "explanation": "tail表示尾巴；a tail表示一条尾巴。其余选项说的是嘴、两条尾巴或胳膊。",
+      "knowledge_point": "I have a face.",
+      "options": [
+        "I have a tail.",
+        "I have a mouth.",
+        "I have two tails.",
+        "This is my arm."
+      ],
+      "question": "一只小动物要表达“我有一条尾巴”，哪句话正确？",
+      "type": "choice",
+      "id": 40009,
+      "score": 10
+    },
+    {
+      "answer": "I have a nose, too!",
+      "difficulty": 2,
+      "explanation": "too表示也，只有这一项表达我也有一个鼻子；其他选项没有表达这一完整意思。",
+      "knowledge_point": "I have a face.",
+      "options": [
+        "I have a nose, too!",
+        "I have two noses.",
+        "This is my nose.",
+        "Touch your nose."
+      ],
+      "question": "同伴说“I have a nose.”，你也有鼻子。哪句话表示“我也有一个鼻子”？",
+      "type": "choice",
+      "id": 40010,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "mouth表示嘴，不是脸；脸是face。",
+      "knowledge_point": "I have a face.",
+      "options": [],
+      "question": "判断：句子“I have a mouth.”表示“我有一张脸”。",
+      "type": "true_false",
+      "id": 40011,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "Me, too!可以回应相同情况，在这里表示自己也有脸。",
+      "knowledge_point": "I have a face.",
+      "options": [],
+      "question": "判断：别人说“I have a face.”，你也有脸时，可以回答“Me, too!”。",
+      "type": "true_false",
+      "id": 40012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "说I have a nose.时漏掉a。",
+      "混淆nose（鼻子）、mouth（嘴）、face（脸）和tail（尾巴）。",
+      "把too误解成two；too表示也，two表示二。",
+      "不考虑说话对象是否有相同特征，就使用Me, too!。"
+    ],
+    "core_concept": "认识face、nose、mouth、tail，用I have a ...描述自己有一个相应部位。I have a nose, too!表示我也有一个鼻子；Me, too!表示我也一样，适用于确有相同特征的情况。tail用于教材中有尾巴的动物形象，不把它当作人的身体特征。歌曲Head, shoulders用于配合动作感知和复习身体部位，不作为主对话。",
+    "key_formula": "I have a + 本课单数身体部位词.",
+    "point": "I have a face.",
+    "tips": "先确认要表达的部位，再说完整句子。用Me, too!前，先想一想自己是否也有对方所说的特征。歌曲中的词可随动作感知。"
+  }
+}

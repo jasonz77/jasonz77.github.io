@@ -1,0 +1,103 @@
+{
+  "id": "english-g5up-54-luke-u5-exam",
+  "title": "第 5 单元挑战",
+  "bookId": "english-g5up-54-luke",
+  "unitNumber": 5,
+  "unitTitle": "Unit 5 Sports",
+  "kpIndex": 5,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "Swimming Club",
+      "difficulty": 1,
+      "explanation": "Swimming Club表示游泳俱乐部，其他三个选项分别对应足球、篮球和乒乓球。",
+      "knowledge_point": "What club would you like to join?",
+      "options": [
+        "Football Club",
+        "Swimming Club",
+        "Basketball Club",
+        "Table Tennis Club"
+      ],
+      "question": "学校开设四个运动俱乐部。请选择“游泳俱乐部”对应的英文名称。",
+      "type": "choice",
+      "id": 59001,
+      "score": 10
+    },
+    {
+      "answer": "are",
+      "difficulty": 1,
+      "explanation": "主语The girls是复数，描述正在进行的动作时用are playing。",
+      "knowledge_point": "They are having a basketball match.",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "question": "两名女孩此刻正在打乒乓球。选择正确的词：The girls ____ playing table tennis now.",
+      "type": "choice",
+      "id": 59002,
+      "score": 10
+    },
+    {
+      "answer": "We had a football match yesterday.",
+      "difficulty": 2,
+      "explanation": "yesterday表示昨天，have在这里要用过去式had；其他选项的动词形式不符合句意。",
+      "knowledge_point": "We had a football match.",
+      "options": [
+        "We have a football match yesterday.",
+        "We are having a football match yesterday.",
+        "We has a football match yesterday.",
+        "We had a football match yesterday."
+      ],
+      "question": "选择语法正确、表示“我们昨天进行了一场足球比赛”的句子。",
+      "type": "choice",
+      "id": 59003,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "China和chair中的ch都发/tʃ/，所以判断为对。",
+      "knowledge_point": "Again, please!",
+      "options": [],
+      "question": "判断：China和chair中的字母组合ch发音相同。",
+      "type": "true_false",
+      "id": 59004,
+      "score": 10
+    },
+    {
+      "answer": "更远",
+      "difficulty": 1,
+      "explanation": "farther在跳远情境中表示“更远”，不是速度更快。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "更慢",
+        "更快",
+        "更远",
+        "更高"
+      ],
+      "question": "读句子：Monkey jumps far. Kangaroo jumps farther. 其中farther表示什么意思？",
+      "type": "choice",
+      "id": 59005,
+      "score": 10
+    },
+    {
+      "answer": "不能确定",
+      "difficulty": 2,
+      "explanation": "所给句子只说明鱼和鸭子正在游泳，没有说明谁获胜，不能把猜测当作事实。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "不能确定",
+        "鸭子已经获胜",
+        "鱼已经获胜",
+        "双方都已获胜"
+      ],
+      "question": "一段运动会介绍只有这句游泳信息：The fish and the duck are swimming. 根据这句信息，能否确定游泳比赛的获胜者？",
+      "type": "choice",
+      "id": 59006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

@@ -1,0 +1,99 @@
+{
+  "id": "science-g3down-u3-kp19",
+  "title": "地球历史",
+  "bookId": "science-g3down",
+  "unitNumber": 3,
+  "unitTitle": "太阳、地球和月球",
+  "kpIndex": 18,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "3",
+      "difficulty": 1,
+      "explanation": "麦哲伦船队从1519年出发，1522年返回，历时约3年。",
+      "knowledge_point": "地球历史",
+      "options": [],
+      "question": "麦哲伦船队环球航行用了（）年时间，证明了地球是球形的。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 19
+    },
+    {
+      "answer": "约46亿年",
+      "difficulty": 1,
+      "explanation": "科学家根据对地球岩石等证据的研究，推测地球形成于约46亿年前。",
+      "knowledge_point": "地球历史",
+      "options": [],
+      "question": "地球大约有（）年的历史。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 114
+    },
+    {
+      "answer": "化石",
+      "difficulty": 1,
+      "explanation": "化石是古代生物留下的遗迹或遗体，是研究古代生命的重要线索。",
+      "knowledge_point": "地球历史",
+      "options": [],
+      "question": "科学家可以通过研究古代生物留下的（）来了解过去的生命。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 115
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "地球历史非常漫长，地表环境和生命都在不断变化。",
+      "knowledge_point": "地球历史",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "地球形成以后，地表环境和生命一直没有变化。",
+      "score": 5,
+      "type": "true_false",
+      "id": 116
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "麦哲伦船队持续向前航行，最终回到出发地，说明地球表面是弯曲相连的，为认识地球是球形提供了证据。",
+      "knowledge_point": "地球历史",
+      "options": [
+        "A. 船队航行几天后停在原地",
+        "B. 船队沿着一个方向航行，最后回到出发地",
+        "C. 船员看到海面上没有岛屿"
+      ],
+      "question": "麦哲伦船队完成环球航行，最能说明什么？",
+      "score": 5,
+      "type": "choice",
+      "id": 117
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "岩石和化石能够保存地球过去的线索，科学家可以研究它们来了解地球和生命的历史。",
+      "knowledge_point": "地球历史",
+      "options": [
+        "A. 只观察今天的天气",
+        "B. 研究岩石和化石",
+        "C. 只观察植物的颜色"
+      ],
+      "question": "科学家想了解很久以前的地球和生命，下面哪种做法最有帮助？",
+      "score": 5,
+      "type": "choice",
+      "id": 118
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把麦哲伦本人说成完成了环球航行；他在航行途中去世，船队后来完成了航行。",
+      "地球形成于约46亿年前，不要把这个数值误认为精确到某一年。",
+      "地球历史是漫长的变化过程，生命和地表都经历了许多变化。"
+    ],
+    "core_concept": "地球有漫长的历史，科学家通过岩石、化石等线索了解地球和生命的变化。约46亿年前，地球逐渐形成；后来出现了生命，生命种类不断变化。麦哲伦船队在1519年至1522年间完成环球航行，为认识地球形状提供了重要证据。",
+    "key_formula": "麦哲伦船队航行时间：1522－1519＝3（年）",
+    "point": "地球历史",
+    "tips": "记住两个重要信息：地球有约46亿年的历史；麦哲伦船队环球航行历时约3年。观察化石时，可以把它看作古代生物留下的线索；观察环球航行路线时，想一想船队为何能回到出发地点。"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "id": "english-g6down-u4-kp12",
+  "title": "特殊疑问句",
+  "bookId": "english-g6down",
+  "unitNumber": 4,
+  "unitTitle": "Unit 4 Then and now",
+  "kpIndex": 11,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "much",
+      "difficulty": 1,
+      "explanation": "How much 可询问程度或变化的量，句意为“你改变了多少？”。",
+      "knowledge_point": "特殊疑问句",
+      "options": [
+        "many",
+        "much",
+        "old",
+        "often"
+      ],
+      "question": "How ______ did you change?",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "Where",
+      "difficulty": 1,
+      "explanation": "询问地点用 Where。一般过去时的特殊疑问句语序为疑问词 + did + 主语 + 动词原形。",
+      "knowledge_point": "特殊疑问句",
+      "options": [
+        "When",
+        "Where",
+        "Who",
+        "Why"
+      ],
+      "question": "______ did you play football yesterday? — In the park.",
+      "score": 5,
+      "type": "choice",
+      "id": 80
+    },
+    {
+      "answer": "When",
+      "difficulty": 1,
+      "explanation": "询问时间用 When。回答“在七点钟”说明问的是几点做某事。",
+      "knowledge_point": "特殊疑问句",
+      "options": [
+        "What",
+        "When",
+        "Where",
+        "Who"
+      ],
+      "question": "______ do you get up? — At seven o'clock.",
+      "score": 5,
+      "type": "choice",
+      "id": 81
+    },
+    {
+      "answer": "Why",
+      "difficulty": 2,
+      "explanation": "询问原因用 Why，常用 because 引导的句子回答。",
+      "knowledge_point": "特殊疑问句",
+      "options": [
+        "Who",
+        "Why",
+        "When",
+        "Where"
+      ],
+      "question": "______ are you happy? — Because I got a present.",
+      "score": 5,
+      "type": "choice",
+      "id": 82
+    },
+    {
+      "answer": "How many",
+      "difficulty": 2,
+      "explanation": "询问可数名词的数量用 How many，后接可数名词复数 apples。",
+      "knowledge_point": "特殊疑问句",
+      "options": [
+        "How much",
+        "How many",
+        "How old",
+        "How often"
+      ],
+      "question": "______ apples are there in the basket?",
+      "score": 5,
+      "type": "choice",
+      "id": 83
+    },
+    {
+      "answer": "Who",
+      "difficulty": 2,
+      "explanation": "句中 Who 是主语，询问“谁做了这件事”，因此直接接谓语动词，不需要再用 did。",
+      "knowledge_point": "特殊疑问句",
+      "options": [
+        "Who",
+        "What",
+        "Where",
+        "When"
+      ],
+      "question": "______ opened the window?",
+      "score": 5,
+      "type": "choice",
+      "id": 84
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "特殊疑问词后通常要用一般疑问句语序，但如果疑问词本身作主语，则用陈述句语序。",
+      "How many 后接可数名词复数，How much 后接不可数名词，也可询问价格或程度。",
+      "回答特殊疑问句时，通常根据疑问词提供具体信息，而不是只回答 yes 或 no。"
+    ],
+    "core_concept": "特殊疑问句是用疑问词询问具体信息的句子，常见疑问词有 what（什么）、who（谁）、whose（谁的）、which（哪一个）、when（什么时候）、where（在哪里）、why（为什么）、how（怎样）。",
+    "key_formula": "疑问词 + be动词/助动词/情态动词 + 主语 + 其他？若疑问词作主语，则用“疑问词 + 谓语 + 其他？”",
+    "point": "特殊疑问句",
+    "tips": "先根据要询问的信息选择合适的疑问词，再检查语序。询问年龄用 How old，频率用 How often，数量用 How many/How much，原因用 Why，地点用 Where，时间用 When。"
+  }
+}

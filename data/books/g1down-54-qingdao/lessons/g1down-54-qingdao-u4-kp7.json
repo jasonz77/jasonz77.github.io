@@ -1,0 +1,94 @@
+{
+  "id": "g1down-54-qingdao-u4-kp7",
+  "title": "整十数减一位数",
+  "bookId": "g1down-54-qingdao",
+  "unitNumber": 4,
+  "unitTitle": "四 绿色行动——100以内的加减法（一）",
+  "kpIndex": 6,
+  "kpTotal": 10,
+  "questions": [
+    {
+      "answer": "26",
+      "difficulty": 1,
+      "explanation": "把30分成20和10，10－4＝6，20＋6＝26。",
+      "knowledge_point": "整十数减一位数",
+      "options": [],
+      "question": "计算30－4，结果写整数。",
+      "type": "calculation",
+      "id": 40037,
+      "score": 10
+    },
+    {
+      "answer": "38",
+      "difficulty": 1,
+      "explanation": "把40分成30和10，10－2＝8，30＋8＝38。",
+      "knowledge_point": "整十数减一位数",
+      "options": [],
+      "question": "计算40－2，结果写整数。",
+      "type": "calculation",
+      "id": 40038,
+      "score": 10
+    },
+    {
+      "answer": "53",
+      "difficulty": 2,
+      "explanation": "求多多少，用减法：60－7＝53。先算10－7＝3，再算50＋3＝53。",
+      "knowledge_point": "整十数减一位数",
+      "options": [],
+      "question": "大盒有60颗纽扣，小盒有7颗纽扣。大盒比小盒多多少颗？以颗为单位，结果写整数。",
+      "type": "calculation",
+      "id": 40039,
+      "score": 10
+    },
+    {
+      "answer": "44",
+      "difficulty": 2,
+      "explanation": "降价金额等于原价减现价：50－6＝44元。",
+      "knowledge_point": "整十数减一位数",
+      "options": [],
+      "question": "一个玩具原价50元，现价6元。降价多少元？以元为单位，结果写整数。",
+      "type": "calculation",
+      "id": 40040,
+      "score": 10
+    },
+    {
+      "answer": "先算70－10＝60，再算60＋2＝62",
+      "difficulty": 2,
+      "explanation": "减8时先减10，多减了2，要加回2，得到62。加回8得到68，继续减2得到58，只算10－8则漏掉了剩下的60。",
+      "knowledge_point": "整十数减一位数",
+      "options": [
+        "只算10－8＝2，就把2作为结果",
+        "先算70－10＝60，再算60＋8＝68",
+        "先算70－10＝60，再算60－2＝58",
+        "先算70－10＝60，再算60＋2＝62"
+      ],
+      "question": "计算70－8，下面哪种方法正确？",
+      "type": "choice",
+      "id": 40041,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "把80分成70和10，10－3＝7，70＋7＝77，等式正确。",
+      "knowledge_point": "整十数减一位数",
+      "options": [],
+      "question": "判断：80－3＝77。",
+      "type": "true_false",
+      "id": 40042,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为个位是0就不能减，或直接把一位数写在个位。",
+      "拆出1个十后，忘记原来的整十部分要少1个十。",
+      "只算10减一位数，漏掉剩下的整十数。",
+      "先减10后，把多减的部分继续减去。"
+    ],
+    "core_concept": "整十数减1至9中的一个数，个位的0不够减，要把1个十换成10个一。先用10减去这个一位数，再加上剩下的整十数。也可以先减10，再加回多减的部分。例如，20－6，先算10－6＝4，再算10＋4＝14；也可以先算20－10＝10，再算10＋4＝14。",
+    "key_formula": "20－6＝14；先算10－6＝4，再算10＋4＝14",
+    "point": "整十数减一位数",
+    "tips": "用小棒操作时，先拆开一捆，再拿走相应根数，注意还有多少整捆。解决降价问题时，用原价减现价；比较数量时，用较大数减较小数。"
+  }
+}

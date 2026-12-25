@@ -1,0 +1,88 @@
+{
+  "id": "english-g4up-u2-kp2",
+  "title": "询问书包内物品",
+  "bookId": "english-g4up",
+  "unitNumber": 2,
+  "unitTitle": "My schoolbag",
+  "kpIndex": 1,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "in",
+      "difficulty": 2,
+      "explanation": "询问物品在文具盒里面时，使用介词 in。",
+      "knowledge_point": "询问书包内物品",
+      "options": [],
+      "question": "What's _____ your pencil box?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 18
+    },
+    {
+      "answer": "What's in your schoolbag?",
+      "difficulty": 1,
+      "explanation": "询问“你的书包里有什么？”可用 What's in your schoolbag?",
+      "knowledge_point": "询问书包内物品",
+      "options": [],
+      "question": "根据中文写出英文：你的书包里有什么？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 30
+    },
+    {
+      "answer": "A book.",
+      "difficulty": 1,
+      "explanation": "问句询问书包里有什么，可以用物品名称回答；一本书说 A book。",
+      "knowledge_point": "询问书包内物品",
+      "options": [],
+      "question": "— What's in your schoolbag? — _____",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 31
+    },
+    {
+      "answer": "Is there a ruler in your schoolbag?",
+      "difficulty": 2,
+      "explanation": "询问书包里是否有一把尺子，可用 Is there a ruler in your schoolbag?",
+      "knowledge_point": "询问书包内物品",
+      "options": [],
+      "question": "根据中文写出英文：你的书包里有一把尺子吗？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 32
+    },
+    {
+      "answer": "Yes, there is.",
+      "difficulty": 2,
+      "explanation": "问句以 Is there 开头，肯定回答用 Yes, there is.",
+      "knowledge_point": "询问书包内物品",
+      "options": [],
+      "question": "— Is there a pencil in your schoolbag? — _____",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 33
+    },
+    {
+      "answer": "pencils",
+      "difficulty": 2,
+      "explanation": "some 后面可以接可数名词复数；pencil 的复数形式是 pencils。",
+      "knowledge_point": "询问书包内物品",
+      "options": [],
+      "question": "What's in your schoolbag? — Some _____.（铅笔）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 34
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "询问物品在书包或文具盒里时，常用介词 in，不能漏掉。",
+      "What's 是 What is 的缩写；回答时要根据物品的单复数选择 There is 或 There are。",
+      "询问具体物品时，记得在问句中使用 a/an 或复数形式。"
+    ],
+    "core_concept": "询问书包内有什么，常用句型：What's in your schoolbag?（你的书包里有什么？）询问书包内是否有某物，可以说：Is there a/an ... in your schoolbag?（你的书包里有……吗？）",
+    "key_formula": "What's in your schoolbag? — A/an ... / Some ...；Is there a/an ... in your schoolbag? — Yes, there is. / No, there isn't.",
+    "point": "询问书包内物品",
+    "tips": "schoolbag 表示“书包”，pencil box 表示“文具盒”。询问里面有什么时，What's 后接 in；回答多个物品时，名词通常用复数，如 books、pencils。"
+  }
+}

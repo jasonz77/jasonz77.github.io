@@ -1,0 +1,109 @@
+{
+  "id": "g2down-54-qingdao-u6-kp3",
+  "title": "吨的认识",
+  "bookId": "g2down-54-qingdao",
+  "unitNumber": 6,
+  "unitTitle": "六 动物趣闻——克、千克、吨的认识",
+  "kpIndex": 2,
+  "kpTotal": 10,
+  "questions": [
+    {
+      "answer": "t",
+      "difficulty": 1,
+      "explanation": "吨的符号是t；g表示克，kg表示千克，cm表示厘米。",
+      "knowledge_point": "吨的认识",
+      "options": [
+        "g",
+        "t",
+        "kg",
+        "cm"
+      ],
+      "question": "下面哪个符号表示吨？",
+      "type": "choice",
+      "id": 60013,
+      "score": 10
+    },
+    {
+      "answer": "2吨",
+      "difficulty": 1,
+      "explanation": "t表示吨，因此2t读作2吨。",
+      "knowledge_point": "吨的认识",
+      "options": [
+        "2克",
+        "2吨",
+        "2千克",
+        "20吨"
+      ],
+      "question": "一台机器的质量标牌写着“2t”。这台机器重多少？",
+      "type": "choice",
+      "id": 60014,
+      "score": 10
+    },
+    {
+      "answer": "1000千克",
+      "difficulty": 1,
+      "explanation": "1吨=1000千克，其余三个数值都不等于1吨。",
+      "knowledge_point": "吨的认识",
+      "options": [
+        "10千克",
+        "1000千克",
+        "10000千克",
+        "100千克"
+      ],
+      "question": "下面哪个质量与1吨相等？",
+      "type": "choice",
+      "id": 60015,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 2,
+      "explanation": "1吨=1000千克，250×4=1000，所以4桶正好重1吨。",
+      "knowledge_point": "吨的认识",
+      "options": [],
+      "question": "每桶货物连桶重250千克，多少桶这样的货物连桶合起来重1吨？答案以桶为单位，只写整数。",
+      "type": "calculation",
+      "id": 60016,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "100×5=500千克，1吨是1000千克，所以这5袋粮食还不到1吨。",
+      "knowledge_point": "吨的认识",
+      "options": [],
+      "question": "判断：每袋粮食重100千克，5袋这样的粮食正好重1吨。",
+      "type": "true_false",
+      "id": 60017,
+      "score": 10
+    },
+    {
+      "answer": "一座大型桥梁允许通过的车辆总质量",
+      "difficulty": 2,
+      "explanation": "大型桥梁允许通过的车辆总质量较大，通常适合用吨表示；另外三项都是轻小物品的质量。",
+      "knowledge_point": "吨的认识",
+      "options": [
+        "一座大型桥梁允许通过的车辆总质量",
+        "一根普通缝衣针的质量",
+        "一片普通树叶的质量",
+        "一块普通橡皮的质量"
+      ],
+      "question": "下面哪项通常最适合用吨作单位表示？",
+      "type": "choice",
+      "id": 60018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把吨的符号t写成kg或g。",
+      "把1吨误记为100千克或10000千克。",
+      "认为所有运输工具的载重量都是1吨。",
+      "用每份质量判断份数时，没有检查这些份合起来是否为1000千克。"
+    ],
+    "core_concept": "计量很重的物品有多重，通常用吨作单位，吨用符号t表示，1吨=1000千克。货物运输、载重等情境常用吨表示较大的质量。每袋大米重10千克，100袋共重1000千克，就是1吨；若每人按25千克计算，40人的总体重是1000千克，也可帮助体会1吨有多重。",
+    "key_formula": "1吨=1000千克",
+    "point": "吨的认识",
+    "tips": "认识1吨时，先想1000千克。判断多少份合起来是1吨，可以先试算每份质量×份数，再检查结果是否等于1000千克；不要把估计体重说成每个人都相同的实际体重。"
+  }
+}

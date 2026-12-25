@@ -1,0 +1,94 @@
+{
+  "id": "g1down-54-qingdao-u10-kp2",
+  "title": "100以内加减法",
+  "bookId": "g1down-54-qingdao",
+  "unitNumber": 10,
+  "unitTitle": "十 儿童乐园——总复习",
+  "kpIndex": 1,
+  "kpTotal": 10,
+  "questions": [
+    {
+      "answer": "47",
+      "difficulty": 2,
+      "explanation": "个位2不够减5，从十位退1，12−5=7；十位剩7个十，7−3=4，结果是47。",
+      "knowledge_point": "100以内加减法",
+      "options": [],
+      "question": "计算：82−35。",
+      "type": "calculation",
+      "id": 100007,
+      "score": 10
+    },
+    {
+      "answer": "73",
+      "difficulty": 2,
+      "explanation": "个位6+7=13，写3进1；十位2+4+1=7，结果是73。",
+      "knowledge_point": "100以内加减法",
+      "options": [],
+      "question": "计算：26+47。",
+      "type": "calculation",
+      "id": 100008,
+      "score": 10
+    },
+    {
+      "answer": "27",
+      "difficulty": 2,
+      "explanation": "从左到右计算：42−18=24，24+3=27。",
+      "knowledge_point": "100以内加减法",
+      "options": [],
+      "question": "计算：42−18+3。",
+      "type": "calculation",
+      "id": 100009,
+      "score": 10
+    },
+    {
+      "answer": "34",
+      "difficulty": 1,
+      "explanation": "先算58−20=38，再算38−4=34。",
+      "knowledge_point": "100以内加减法",
+      "options": [],
+      "question": "计算：58−20−4。",
+      "type": "calculation",
+      "id": 100010,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "先算45−19=26，再算26+8=34，等式成立。",
+      "knowledge_point": "100以内加减法",
+      "options": [],
+      "question": "判断：45−19+8=34。",
+      "type": "true_false",
+      "id": 100011,
+      "score": 10
+    },
+    {
+      "answer": "6×3",
+      "difficulty": 1,
+      "explanation": "6+6+6是3个6相加，可以用6×3表示。其余选项分别表示6与3相加、两个6相加、6与3相减，都不符合题意。",
+      "knowledge_point": "100以内加减法",
+      "options": [
+        "6×3",
+        "6+3",
+        "6×2",
+        "6−3"
+      ],
+      "question": "下面哪个算式能用乘法表示6+6+6？",
+      "type": "choice",
+      "id": 100012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "列竖式时没有把相同数位对齐。",
+      "个位相加满十后忘记向十位进1，或从十位退1后忘记十位少了1。",
+      "连加、连减和加减混合计算时漏算，或没有按从左到右的顺序计算。",
+      "把几个相同加数的和写成乘法时，混淆相同加数与相同加数的个数。"
+    ],
+    "core_concept": "100以内加减法可以按数位计算。列竖式时相同数位对齐，从个位算起；个位相加满十向十位进1，个位不够减时从十位退1，在个位加10后再减。只有加减法的连算按从左到右的顺序计算。本单元还复习乘法的初步认识：几个相同加数的和可以用乘法表示，例如4+4+4可以写成4×3或3×4。",
+    "key_formula": "相同数位对齐；个位满十进1，不够减从十位退1。4+4+4=4×3=3×4。",
+    "point": "100以内加减法",
+    "tips": "口算可以先分解再合并，笔算要检查进位和退位。连算每算一步就记录中间结果。用乘法表示连加时，先找相同加数，再数有几个这样的加数。"
+  }
+}

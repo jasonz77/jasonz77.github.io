@@ -1,0 +1,101 @@
+{
+  "id": "science-g1down-u2-kp6",
+  "title": "动物的多样性与分类",
+  "bookId": "science-g1down",
+  "unitNumber": 2,
+  "unitTitle": "动物",
+  "kpIndex": 5,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "C",
+      "difficulty": 1,
+      "explanation": "鱼生活在水中，青蛙、兔子和麻雀通常不以水中生活为主。",
+      "knowledge_point": "动物的多样性与分类",
+      "options": [
+        "青蛙",
+        "兔子",
+        "鱼",
+        "麻雀"
+      ],
+      "question": "下面哪种动物主要生活在水里？",
+      "score": 1,
+      "type": "choice",
+      "id": 54
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "蝴蝶和麻雀都有翅膀，可以按“有翅膀”这一共同特点分在一组。",
+      "knowledge_point": "动物的多样性与分类",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "蝴蝶和麻雀都有翅膀，可以按这个特点分在一组。",
+      "score": 1,
+      "type": "true_false",
+      "id": 55
+    },
+    {
+      "answer": "陆地",
+      "difficulty": 1,
+      "explanation": "兔子主要在陆地上生活，可以按照生活环境把它归入陆地动物这一组。",
+      "knowledge_point": "动物的多样性与分类",
+      "options": [],
+      "question": "兔子主要生活在水里还是______上？",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 56
+    },
+    {
+      "answer": "按生活环境分类",
+      "difficulty": 1,
+      "explanation": "把生活在水里的动物分成一组，是根据它们生活的地方来分类。",
+      "knowledge_point": "动物的多样性与分类",
+      "options": [],
+      "question": "把鱼、虾分在一组，主要是按照什么标准分类？",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 57
+    },
+    {
+      "answer": "C",
+      "difficulty": 2,
+      "explanation": "蜜蜂、蝴蝶和麻雀都有翅膀；兔子没有翅膀，因此不能按这个特点和它们分在一组。",
+      "knowledge_point": "动物的多样性与分类",
+      "options": [
+        "蜜蜂",
+        "蝴蝶",
+        "兔子",
+        "麻雀"
+      ],
+      "question": "按“有没有翅膀”分类，哪种动物和其他三种不同？",
+      "score": 1,
+      "type": "choice",
+      "id": 58
+    },
+    {
+      "answer": "分类标准不同，结果可能不同。",
+      "difficulty": 2,
+      "explanation": "例如，青蛙可以按生活环境归入陆地动物，也可以按身体特点归入有四条腿的动物。分类要看使用的标准。",
+      "knowledge_point": "动物的多样性与分类",
+      "options": [],
+      "question": "青蛙可以按生活环境分类，也可以按身体特点分类。这说明什么？",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 59
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为动物只能按生活的地方分类。",
+      "认为外形相似的动物一定属于同一类。",
+      "把分类当成给动物排好坏或大小。"
+    ],
+    "core_concept": "动物种类很多，生活环境、外形和生活方式也各不相同。我们可以根据动物的共同特点，把它们分成不同的类；同一种动物也可能从不同角度进行分类。",
+    "key_formula": "观察动物特点 → 找出相同点 → 按同一标准分类",
+    "point": "动物的多样性与分类",
+    "tips": "分类时先说清楚按什么标准，再观察每种动物是否符合。例如，按生活环境可分为生活在水里的、陆地上的；按身体特点可分为有翅膀的、没有翅膀的。分类标准不同，结果也可能不同。"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "id": "english-g4down-u3-kp10",
+  "title": "Location preposition",
+  "bookId": "english-g4down",
+  "unitNumber": 3,
+  "unitTitle": "Weather",
+  "kpIndex": 9,
+  "kpTotal": 16,
+  "questions": [
+    {
+      "answer": "in",
+      "difficulty": 1,
+      "explanation": "表示在某个城市里，通常用 in，所以说 in Beijing。",
+      "knowledge_point": "Location preposition",
+      "options": [
+        "on",
+        "at",
+        "to",
+        "in"
+      ],
+      "question": "What's the weather like ____ Beijing?",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "on",
+      "difficulty": 1,
+      "explanation": "书本在桌子的表面上，用 on。",
+      "knowledge_point": "Location preposition",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "to"
+      ],
+      "question": "The book is ____ the desk.",
+      "score": 5,
+      "type": "choice",
+      "id": 65
+    },
+    {
+      "answer": "in",
+      "difficulty": 1,
+      "explanation": "表示人在房间里面，用 in。",
+      "knowledge_point": "Location preposition",
+      "options": [
+        "at",
+        "on",
+        "in",
+        "to"
+      ],
+      "question": "The cat is ____ the room.",
+      "score": 5,
+      "type": "choice",
+      "id": 66
+    },
+    {
+      "answer": "at",
+      "difficulty": 2,
+      "explanation": "at school 表示“在学校”，用于指明具体地点。",
+      "knowledge_point": "Location preposition",
+      "options": [
+        "on",
+        "in",
+        "at",
+        "under"
+      ],
+      "question": "The children are ____ school now.",
+      "score": 5,
+      "type": "choice",
+      "id": 67
+    },
+    {
+      "answer": "under",
+      "difficulty": 1,
+      "explanation": "under 表示“在……下面”，球在椅子下面。",
+      "knowledge_point": "Location preposition",
+      "options": [
+        "behind",
+        "under",
+        "on",
+        "in"
+      ],
+      "question": "The ball is ____ the chair.（球在椅子下面。）",
+      "score": 5,
+      "type": "choice",
+      "id": 68
+    },
+    {
+      "answer": "behind",
+      "difficulty": 2,
+      "explanation": "behind 表示“在……后面”，狗在门后面。",
+      "knowledge_point": "Location preposition",
+      "options": [
+        "in front of",
+        "between",
+        "behind",
+        "on"
+      ],
+      "question": "The dog is ____ the door.（狗在门后面。）",
+      "score": 5,
+      "type": "choice",
+      "id": 69
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "表示在城市、国家或较大的区域时，通常用 in。",
+      "表示在具体地点时，常用 at；表示在某物的表面时，常用 on。",
+      "不要只根据中文“在”来选介词，要看地点的范围和特点。"
+    ],
+    "core_concept": "地点介词用于说明人或物在哪里。in 常表示在较大的范围或空间里面；on 常表示在某个表面上；at 常表示在具体地点或位置。",
+    "key_formula": "in + 城市、国家或较大范围；on + 表面；at + 具体地点或位置",
+    "point": "Location preposition",
+    "tips": "先判断地点是较大范围、表面，还是具体位置，再选择 in、on 或 at。例：in Beijing（在北京），on the desk（在书桌上），at school（在学校）。"
+  }
+}

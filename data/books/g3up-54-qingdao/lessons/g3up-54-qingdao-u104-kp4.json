@@ -1,0 +1,96 @@
+{
+  "id": "g3up-54-qingdao-u104-kp4",
+  "title": "四则混合运算",
+  "bookId": "g3up-54-qingdao",
+  "unitNumber": 104,
+  "unitTitle": "回顾整理——总复习",
+  "unitLabel": "总复习",
+  "kpIndex": 3,
+  "kpTotal": 19,
+  "questions": [
+    {
+      "answer": "40",
+      "difficulty": 1,
+      "explanation": "除法和乘法同级，从左往右算：48÷6=8，8×5=40。",
+      "knowledge_point": "四则混合运算",
+      "options": [],
+      "question": "计算48÷6×5。",
+      "type": "calculation",
+      "id": 1040019,
+      "score": 10
+    },
+    {
+      "answer": "37",
+      "difficulty": 1,
+      "explanation": "先算7×4=28，再算9+28=37。",
+      "knowledge_point": "四则混合运算",
+      "options": [],
+      "question": "计算9+7×4。",
+      "type": "calculation",
+      "id": 1040020,
+      "score": 10
+    },
+    {
+      "answer": "36",
+      "difficulty": 1,
+      "explanation": "先算20−8=12，再算3×12=36。",
+      "knowledge_point": "四则混合运算",
+      "options": [],
+      "question": "计算3×（20−8）。",
+      "type": "calculation",
+      "id": 1040021,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "只有加减运算时，应从左往右：25−8=17，17+3=20。先算8+3再用25去减，会得到14，不符合原算式。",
+      "knowledge_point": "四则混合运算",
+      "options": [],
+      "question": "判断：按四则混合运算顺序计算25−8+3，应先算8+3，再用25减去所得的和。",
+      "type": "true_false",
+      "id": 1040022,
+      "score": 10
+    },
+    {
+      "answer": "5",
+      "difficulty": 2,
+      "explanation": "先从左往右算乘除：6×5=30，30÷3=10；再算10−5=5。",
+      "knowledge_point": "四则混合运算",
+      "options": [],
+      "question": "计算6×5÷3−5。",
+      "type": "calculation",
+      "id": 1040023,
+      "score": 10
+    },
+    {
+      "answer": "3",
+      "difficulty": 2,
+      "explanation": "先算小括号里面的8+4=12，再算36÷12=3；只有选项3正确。",
+      "knowledge_point": "四则混合运算",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "question": "36÷（8+4）的结果是多少？",
+      "type": "choice",
+      "id": 1040024,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只有加减或只有乘除时，没有按从左往右的顺序计算。",
+      "把先乘除后加减误记为先乘后除、先加后减。",
+      "没有先计算小括号里面的部分。",
+      "脱式时漏抄尚未计算的数或运算符号。",
+      "将除号看成减号，改变原算式。"
+    ],
+    "core_concept": "只有加减运算或只有乘除运算时，按从左往右的顺序计算；既有乘除又有加减时，先算乘除，再算加减；有小括号时，先算小括号里面的。脱式计算每一步都要保持与原算式相等，未计算的部分照抄。",
+    "key_formula": "同级运算从左往右；先乘除后加减；有小括号先算括号内",
+    "point": "四则混合运算",
+    "tips": "动笔前先找出第一步该算的部分。每算一步，检查剩余数字和符号是否抄全，再继续计算；不要把运算顺序与偶然得到相同结果的其他算法混淆。"
+  }
+}

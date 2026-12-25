@@ -1,0 +1,113 @@
+{
+  "id": "g1down-2026-u3-kp2",
+  "title": "读写100以内的数并认识数的组成",
+  "bookId": "g1down-2026",
+  "unitNumber": 3,
+  "unitTitle": "100以内数的认识",
+  "kpIndex": 1,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "四十六",
+      "difficulty": 1,
+      "explanation": "46由4个十和6个一组成，读作四十六。",
+      "knowledge_point": "读写100以内的数并认识数的组成",
+      "options": [
+        "四十七",
+        "四十",
+        "六十四",
+        "四十六"
+      ],
+      "question": "46应该怎样读？",
+      "type": "choice",
+      "id": 30007,
+      "score": 10
+    },
+    {
+      "answer": "55",
+      "difficulty": 1,
+      "explanation": "五十五由5个十和5个一组成，写作55。",
+      "knowledge_point": "读写100以内的数并认识数的组成",
+      "options": [
+        "5",
+        "15",
+        "55",
+        "50"
+      ],
+      "question": "把“五十五”写成数字。",
+      "type": "choice",
+      "id": 30008,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "30有3个十，个位是0，所以由3个十和0个一组成。",
+      "knowledge_point": "读写100以内的数并认识数的组成",
+      "options": [],
+      "question": "30由3个十和0个一组成。",
+      "type": "true_false",
+      "id": 30009,
+      "score": 10
+    },
+    {
+      "answer": "67",
+      "difficulty": 2,
+      "explanation": "6袋是6个十，散放的7颗是7个一，合起来是67颗。",
+      "knowledge_point": "读写100以内的数并认识数的组成",
+      "options": [
+        "76",
+        "7",
+        "60",
+        "67"
+      ],
+      "question": "每袋有10颗糖。有6袋糖，另有散放的7颗。一共有多少颗糖？",
+      "type": "choice",
+      "id": 30010,
+      "score": 10
+    },
+    {
+      "answer": "3个十和8个一",
+      "difficulty": 2,
+      "explanation": "三十八写作38，由3个十和8个一组成。",
+      "knowledge_point": "读写100以内的数并认识数的组成",
+      "options": [
+        "3个十和0个一",
+        "8个十和0个一",
+        "3个十和8个一",
+        "8个十和3个一"
+      ],
+      "question": "一张数卡的读法是“三十八”。这张数卡表示的数由什么组成？",
+      "type": "choice",
+      "id": 30011,
+      "score": 10
+    },
+    {
+      "answer": "80",
+      "difficulty": 1,
+      "explanation": "8捆就是8个十，合起来是80根。",
+      "knowledge_point": "读写100以内的数并认识数的组成",
+      "options": [
+        "80",
+        "18",
+        "8",
+        "88"
+      ],
+      "question": "有8捆小棒，每捆10根，没有散放的小棒。小棒总数是多少？",
+      "type": "choice",
+      "id": 30012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "读写两位数时把十位和个位颠倒。",
+      "写整十数时漏写个位的0。",
+      "把几个十误当成几个一。"
+    ],
+    "core_concept": "两位数由几个十和几个一组成。读数、写数都从高位起；100读作一百。",
+    "key_formula": "例如：4个十和6个一合起来是46，46＝40＋6。",
+    "point": "读写100以内的数并认识数的组成",
+    "tips": "整十数个位上的0要写出来，但不读出来。例如80读作八十。"
+  }
+}

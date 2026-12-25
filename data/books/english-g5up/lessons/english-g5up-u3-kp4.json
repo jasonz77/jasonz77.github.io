@@ -1,0 +1,100 @@
+{
+  "id": "english-g5up-u3-kp4",
+  "title": "语音：字母组合ow的发音规律",
+  "bookId": "english-g5up",
+  "unitNumber": 3,
+  "unitTitle": "What would you like?",
+  "kpIndex": 3,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "A",
+      "difficulty": 1,
+      "explanation": "cow中的ow发/aʊ/，与how中的ow发音相同。",
+      "knowledge_point": "语音：字母组合ow的发音规律",
+      "options": [
+        "A. how",
+        "B. snow",
+        "C. grow",
+        "D. window"
+      ],
+      "question": "下面哪个单词中的ow与cow中的ow发音相同？",
+      "score": 1,
+      "type": "choice",
+      "id": 42
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "snow中的ow发/əʊ/（美式英语中常读/oʊ/），与yellow中的ow相同；now中的ow发/aʊ/。",
+      "knowledge_point": "语音：字母组合ow的发音规律",
+      "options": [
+        "A. now",
+        "B. snow",
+        "C. brown",
+        "D. how"
+      ],
+      "question": "下面哪个单词中的ow与yellow中的ow发音相同？",
+      "score": 1,
+      "type": "choice",
+      "id": 43
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "how中的ow通常发/aʊ/，snow中的ow通常发/əʊ/（美式英语常读/oʊ/），两者发音不同。",
+      "knowledge_point": "语音：字母组合ow的发音规律",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "判断：how和snow中的ow发音不同。",
+      "score": 1,
+      "type": "true_false",
+      "id": 44
+    },
+    {
+      "answer": "/aʊ/",
+      "difficulty": 2,
+      "explanation": "brown中的ow发/aʊ/，与cow、down中的ow发音相同。",
+      "knowledge_point": "语音：字母组合ow的发音规律",
+      "options": [],
+      "question": "填空：brown中的字母组合ow通常发音为______。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 45
+    },
+    {
+      "answer": "snow",
+      "difficulty": 2,
+      "explanation": "snow中的ow发/əʊ/（美式英语常读/oʊ/）；how、town和cow中的ow发/aʊ/。",
+      "knowledge_point": "语音：字母组合ow的发音规律",
+      "options": [],
+      "question": "从下面的单词中找出ow发/əʊ/（美式英语常读/oʊ/）的单词：how、snow、town、cow。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 46
+    },
+    {
+      "answer": "1. /aʊ/；2. /əʊ/（美式英语常读/oʊ/）",
+      "difficulty": 2,
+      "explanation": "now中的ow发/aʊ/，而window中的ow发/əʊ/（美式英语常读/oʊ/）。",
+      "knowledge_point": "语音：字母组合ow的发音规律",
+      "options": [],
+      "question": "写出下列单词中ow的常见读音：1. now；2. window。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 47
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要认为字母组合ow只有一种发音。",
+      "判断发音时要结合单词的读音和常见规律，不能只看字母。"
+    ],
+    "core_concept": "字母组合ow在小学常见单词中有两种常见发音：/aʊ/，如cow、down；/əʊ/（美式英语中常读作/oʊ/），如snow、yellow。",
+    "key_formula": "ow → /aʊ/：cow, how, now, brown；ow → /əʊ/（美式英语常读/oʊ/）：snow, grow, window, yellow。",
+    "point": "语音：字母组合ow的发音规律",
+    "tips": "可以把常见词分组记忆：how、now、cow、brown一组；snow、grow、window、yellow一组。遇到新词时，先尝试归类，再通过听读或查词典确认。"
+  }
+}

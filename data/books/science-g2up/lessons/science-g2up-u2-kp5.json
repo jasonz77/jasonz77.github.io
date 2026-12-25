@@ -1,0 +1,103 @@
+{
+  "id": "science-g2up-u2-kp5",
+  "title": "物品的组成与功能设计",
+  "bookId": "science-g2up",
+  "unitNumber": 2,
+  "unitTitle": "材料",
+  "kpIndex": 4,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "椅子通常结合多种材料，如木头做支架，海绵做垫子。",
+      "knowledge_point": "物品的组成与功能设计",
+      "options": [],
+      "question": "一把好椅子所有部位都必须用同一种材料做成。",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "有弹性且耐磨",
+      "difficulty": 2,
+      "explanation": "橡胶具备良好的弹性和防滑耐磨性，适合做鞋底。",
+      "knowledge_point": "物品的组成与功能设计",
+      "options": [
+        "颜色漂亮",
+        "容易碎裂",
+        "有弹性且耐磨",
+        "非常沉重"
+      ],
+      "question": "运动鞋的鞋底通常使用橡胶，是因为这种材料（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "防烫手",
+      "difficulty": 2,
+      "explanation": "杯套能隔开杯身与手，减少热量传递，帮助防烫。",
+      "knowledge_point": "物品的组成与功能设计",
+      "options": [
+        "防烫手",
+        "装水多",
+        "让杯子变轻",
+        "变得更硬"
+      ],
+      "question": "保温杯的杯套通常是尼龙或硅胶做的，主要是为了（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 18
+    },
+    {
+      "answer": "伞面",
+      "difficulty": 1,
+      "explanation": "伞面能遮挡雨水；伞柄方便人握住伞。",
+      "knowledge_point": "物品的组成与功能设计",
+      "options": [],
+      "question": "雨伞中主要用来遮挡雨水的部分是____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 33
+    },
+    {
+      "answer": "轻便",
+      "difficulty": 1,
+      "explanation": "书包需要背着或提着，轻便的材料有助于减轻负担；材料还要结实耐用。",
+      "knowledge_point": "物品的组成与功能设计",
+      "options": [],
+      "question": "制作书包时，选择轻便的材料可以让书包更____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 34
+    },
+    {
+      "answer": "玻璃",
+      "difficulty": 2,
+      "explanation": "窗户需要透光，玻璃透明，适合做窗户；窗框还可以选用其他合适的材料。",
+      "knowledge_point": "物品的组成与功能设计",
+      "options": [
+        "玻璃",
+        "棉花",
+        "橡皮泥",
+        "纸巾"
+      ],
+      "question": "为了让窗户透进阳光，窗户的透明部分通常选用（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 35
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为物品只能用一种材料制作。",
+      "只关注材料是否好看，忽略它是否适合物品的用途。",
+      "认为同一种材料适合制作物品的所有部位。"
+    ],
+    "core_concept": "一件物品可以由不同的部分组成，各部分承担不同的功能。设计或制作物品时，要根据每个部分的用途选择合适的材料。",
+    "key_formula": "物品的组成与功能相适应；材料的特点与部件的用途相适应。",
+    "point": "物品的组成与功能设计",
+    "tips": "观察物品时，可以依次思考：它由哪些部分组成？每个部分有什么用？这些部分为什么选用这种材料？"
+  }
+}

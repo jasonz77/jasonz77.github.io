@@ -1,0 +1,97 @@
+{
+  "id": "science-g6up-u4-kp6",
+  "title": "电动机的结构与工作原理",
+  "bookId": "science-g6up",
+  "unitNumber": 4,
+  "unitTitle": "能量",
+  "kpIndex": 5,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "转子包含铁芯和线圈，线圈通电后具有电磁铁的性质，因此可以把转子看作一个电磁铁。",
+      "knowledge_point": "电动机的结构与工作原理",
+      "options": [],
+      "question": "小电动机里的转子其实是一个电磁铁。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "换向器",
+      "difficulty": 1,
+      "explanation": "换向器与电刷接触，能在线圈转过半周时改变线圈中的电流方向，使电动机持续转动。",
+      "knowledge_point": "电动机的结构与工作原理",
+      "options": [
+        "铁芯",
+        "线圈",
+        "外壳",
+        "换向器"
+      ],
+      "question": "电动机中起到接通电流并转换电流方向作用的部件是（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "电能转化为机械能",
+      "difficulty": 1,
+      "explanation": "电动机通电后带动转子转动，把电能转化为机械能。",
+      "knowledge_point": "电动机的结构与工作原理",
+      "options": [],
+      "question": "电动机工作时，主要把______转化为机械能。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 36
+    },
+    {
+      "answer": "电刷",
+      "difficulty": 1,
+      "explanation": "电刷与转动中的换向器接触，使电流能够进入转动的线圈。",
+      "knowledge_point": "电动机的结构与工作原理",
+      "options": [],
+      "question": "小电动机中与换向器接触、帮助接通电流的部件叫______。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 37
+    },
+    {
+      "answer": "线圈",
+      "difficulty": 2,
+      "explanation": "转子中的线圈通电后，在磁场中受到力的作用，带动转子转动。",
+      "knowledge_point": "电动机的结构与工作原理",
+      "options": [
+        "外壳",
+        "线圈",
+        "电刷",
+        "磁铁"
+      ],
+      "question": "小电动机中，通电后在磁场中受力并带动转子转动的主要是（）。",
+      "score": 3,
+      "type": "choice",
+      "id": 38
+    },
+    {
+      "answer": "改变线圈中的电流方向",
+      "difficulty": 2,
+      "explanation": "线圈转过半周后，换向器改变线圈中的电流方向，使线圈继续受到推动，保持转动。",
+      "knowledge_point": "电动机的结构与工作原理",
+      "options": [],
+      "question": "线圈转过半周时，换向器的主要作用是______。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 39
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把换向器和电刷混为一谈：电刷负责与转动的换向器接触，换向器负责改变线圈中的电流方向。",
+      "认为电动机只要有电流就会转动；电动机转动还与磁场及线圈受力有关。"
+    ],
+    "core_concept": "电动机是一种把电能转化为机械能的装置。小学科学常见的小电动机主要由外壳、磁铁、转子、换向器和电刷等组成。转子包含铁芯和线圈，通电后线圈在磁场中受力，带动转子转动；换向器与电刷配合，使线圈转过半周后电流方向改变，从而让转子持续转动。",
+    "key_formula": "电能 → 机械能",
+    "point": "电动机的结构与工作原理",
+    "tips": "观察小电动机时，可先辨认固定部分和转动部分：外壳、磁铁通常不随转子转动；转子、线圈和换向器会转动。记住电刷负责接触换向器，换向器负责改变线圈中的电流方向。"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": "english-g5down-54-luke-u3-exam",
+  "title": "第 3 单元挑战",
+  "bookId": "english-g5down-54-luke",
+  "unitNumber": 3,
+  "unitTitle": "Unit 3 Health",
+  "kpIndex": 5,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "I feel cold.",
+      "difficulty": 1,
+      "explanation": "feel cold表示觉得冷；have a cold表示感冒，不能混同。其他选项分别表示感冒、头痛和好多了。",
+      "knowledge_point": "What's wrong with you?",
+      "options": [
+        "I feel cold.",
+        "I have a cold.",
+        "I have a headache.",
+        "Much better."
+      ],
+      "question": "选择只表达“我觉得冷”、不直接表示患有某种疾病的句子。",
+      "type": "choice",
+      "id": 39001,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "have a look表示看一看，不是好好休息；好好休息可说take a good rest。",
+      "knowledge_point": "What's wrong with you?",
+      "options": [],
+      "question": "判断：医生说“Let me have a look.”，意思是“让我好好休息”。",
+      "type": "true_false",
+      "id": 39002,
+      "score": 10
+    },
+    {
+      "answer": "我的功课",
+      "difficulty": 1,
+      "explanation": "my lessons表示我的功课；句子表达对功课的担忧，没有提到其他三项。",
+      "knowledge_point": "How are you feeling today?",
+      "options": [
+        "我的功课",
+        "我的苹果",
+        "我的电脑",
+        "我的牙齿"
+      ],
+      "question": "Wang Hong说“But I’m worried about my lessons.”。她担心的是什么？",
+      "type": "choice",
+      "id": 39003,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "这句谚语强调良好饮食习惯的重要性，不是保证吃苹果就永远不会生病。",
+      "knowledge_point": "How are you feeling today?",
+      "options": [],
+      "question": "判断：谚语“An apple a day keeps the doctor away.”保证每天吃一个苹果的人永远不会生病。",
+      "type": "true_false",
+      "id": 39004,
+      "score": 10
+    },
+    {
+      "answer": "We shouldn’t play computer games for too long.",
+      "difficulty": 2,
+      "explanation": "shouldn’t表示不应该，for too long表示太久。其他选项分别改变了肯否定意义、活动内容或时间含义。",
+      "knowledge_point": "How can we keep healthy?",
+      "options": [
+        "We shouldn’t play computer games for too long.",
+        "We should play computer games for too long.",
+        "We shouldn’t do sports every day.",
+        "We should play computer games every morning."
+      ],
+      "question": "健康提示卡需要写“我们不应该玩电脑游戏太久”。选择意思准确的句子。",
+      "type": "choice",
+      "id": 39005,
+      "score": 10
+    },
+    {
+      "answer": "跳绳",
+      "difficulty": 2,
+      "explanation": "Mum skips表示妈妈跳绳；打羽毛球的是爸爸和宝宝，另两项没有出现在给出的原句中。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "跳绳",
+        "打羽毛球",
+        "散步",
+        "玩电脑游戏"
+      ],
+      "question": "故事结尾写道：“Dad and Baby play badminton. Mum skips.”大象妈妈做什么运动？",
+      "type": "choice",
+      "id": 39006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

@@ -1,0 +1,101 @@
+{
+  "id": "science-g1down-u1-kp2",
+  "title": "比较物体的轻重",
+  "bookId": "science-g1down",
+  "unitNumber": 1,
+  "unitTitle": "我们周围的物体",
+  "kpIndex": 1,
+  "kpTotal": 10,
+  "questions": [
+    {
+      "answer": "向下降",
+      "difficulty": 2,
+      "explanation": "两端放入不同轻重的物体时，较重的一端会向下倾斜。",
+      "knowledge_point": "比较物体的轻重",
+      "options": [
+        "向上升",
+        "向下降",
+        "保持水平",
+        "来回摆动"
+      ],
+      "question": "在简易天平的两端放入物体，重的一端会（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "丙",
+      "difficulty": 3,
+      "explanation": "甲比乙轻，乙比丙轻，因此轻重顺序是甲、乙、丙，丙最重。",
+      "knowledge_point": "比较物体的轻重",
+      "options": [
+        "甲",
+        "乙",
+        "丙",
+        "一样重"
+      ],
+      "question": "甲物体比乙物体轻，乙物体比丙物体轻，最重的是（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 17
+    },
+    {
+      "answer": "无法确定",
+      "difficulty": 2,
+      "explanation": "题目没有提供大球和小球的实际质量或所用质量单位的数量，不能确定要填多少。比较轻重需要观察、掂量或借助工具测量。",
+      "knowledge_point": "比较物体的轻重",
+      "options": [],
+      "question": "用一个大球和一个小球放在简易天平上，两端平衡一共需要（）个质量单位。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 19
+    },
+    {
+      "answer": "大铁球",
+      "difficulty": 1,
+      "explanation": "物体的大小不能单独决定轻重。不同材料的物体，即使较小，也可能更重；这里大铁球和小棉球相比，大铁球更重。",
+      "knowledge_point": "比较物体的轻重",
+      "options": [],
+      "question": "一个大铁球和一个小棉球放在天平两端，大铁球一端下降。较重的是（）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 30
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "物体大不一定重，物体小也不一定轻，不能只看大小来判断。",
+      "knowledge_point": "比较物体的轻重",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "物体越大就一定越重。判断对错。",
+      "score": 5,
+      "type": "true_false",
+      "id": 31
+    },
+    {
+      "answer": "先预测，再掂一掂，最后用天平称量",
+      "difficulty": 2,
+      "explanation": "先猜一猜轻重，再用手掂量；如果需要更准确地比较，可以用天平称量。",
+      "knowledge_point": "比较物体的轻重",
+      "options": [],
+      "question": "比较两个物体轻重时，可以先（），再（），最后用工具（）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 32
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为物体越大就一定越重。",
+      "只凭眼睛判断轻重，不进行掂量或称量。",
+      "把天平下降的一端误认为较轻的一端。"
+    ],
+    "core_concept": "物体有轻有重，大小不能直接决定轻重。可以先预测，再用手掂一掂，或用天平等工具测量、比较。",
+    "key_formula": "预测 → 掂量 → 称量",
+    "point": "比较物体的轻重",
+    "tips": "使用简易天平时，下降的一端放着较重的物体；若天平平衡，说明两端物体一样重，或在当前测量精度下轻重相同。"
+  }
+}

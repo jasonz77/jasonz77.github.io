@@ -1,0 +1,103 @@
+{
+  "id": "g5up-2026-u3-exam",
+  "title": "第 3 单元挑战",
+  "bookId": "g5up-2026",
+  "unitNumber": 3,
+  "unitTitle": "小数除法",
+  "kpIndex": 6,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "4.7",
+      "difficulty": 1,
+      "explanation": "平均每次用水量是18.8÷4＝4.7升。验算：4.7×4＝18.8。",
+      "knowledge_point": "除数是整数的小数除法",
+      "options": [],
+      "question": "小林给花浇水，4次共用水18.8升。平均每次用水多少升？",
+      "type": "calculation",
+      "id": 39001,
+      "score": 10
+    },
+    {
+      "answer": "4.8",
+      "difficulty": 2,
+      "explanation": "被除数和除数同时扩大到原来的100倍，商不变。1.2÷0.25＝120÷25＝4.8。",
+      "knowledge_point": "一个数除以小数的计算方法",
+      "options": [
+        "48",
+        "8",
+        "0.48",
+        "4.8"
+      ],
+      "question": "计算1.2÷0.25，正确的结果是多少？",
+      "type": "choice",
+      "id": 39002,
+      "score": 10
+    },
+    {
+      "answer": "0.32",
+      "difficulty": 2,
+      "explanation": "被除数不变，除数从5扩大到50，商缩小到原来的十分之一。3.2÷10＝0.32。",
+      "knowledge_point": "商的小数位数与小数点位置",
+      "options": [
+        "32",
+        "0.32",
+        "0.032",
+        "3.2"
+      ],
+      "question": "一个数除以5，商是3.2。被除数不变，改为除以50，商是多少？",
+      "type": "choice",
+      "id": 39003,
+      "score": 10
+    },
+    {
+      "answer": "3.57",
+      "difficulty": 2,
+      "explanation": "2.5÷0.7＝25÷7＝3.571428……。按四舍五入法保留两位小数，看千分位，数字1小于5，结果是3.57。",
+      "knowledge_point": "商的近似数",
+      "options": [
+        "3.57",
+        "3.571",
+        "3.6",
+        "3.58"
+      ],
+      "question": "计算2.5÷0.7，按四舍五入法把商保留两位小数，结果是多少？",
+      "type": "choice",
+      "id": 39004,
+      "score": 10
+    },
+    {
+      "answer": "35",
+      "difficulty": 1,
+      "explanation": "小数部分的数字组35依次不断重复出现，最短的重复数字组是35，所以循环节是35。",
+      "knowledge_point": "循环小数的认识与表示",
+      "options": [
+        "35",
+        "3",
+        "353",
+        "53"
+      ],
+      "question": "循环小数0.353535……（35不断重复）的循环节是什么？",
+      "type": "choice",
+      "id": 39005,
+      "score": 10
+    },
+    {
+      "answer": "5",
+      "difficulty": 2,
+      "explanation": "4辆车最多坐6×4＝24人，不能坐下25人；5辆车最多坐30人，能坐下所有乘客。因此至少需要5辆车。",
+      "knowledge_point": "小数除法的估算与实际应用",
+      "options": [
+        "5",
+        "3",
+        "8",
+        "4"
+      ],
+      "question": "有25名乘客，每辆车最多坐6名乘客。要让所有乘客同时乘车，至少需要几辆车？",
+      "type": "choice",
+      "id": 39006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

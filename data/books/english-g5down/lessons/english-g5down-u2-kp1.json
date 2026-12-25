@@ -1,0 +1,157 @@
+{
+  "id": "english-g5down-u2-kp1",
+  "title": "四季词汇与特征描述",
+  "bookId": "english-g5down",
+  "unitNumber": 2,
+  "unitTitle": "My favourite season",
+  "kpIndex": 0,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "spring 意为“春天”，秋天是 autumn，也可以说 fall。",
+      "knowledge_point": "四季词汇与特征描述",
+      "options": [],
+      "question": "单词 'spring' 的意思是 '秋天'。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "winter 意为“冬天”。",
+      "knowledge_point": "四季词汇与特征描述",
+      "options": [],
+      "question": "单词 'winter' 的意思是 '冬天'。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "season",
+      "difficulty": 1,
+      "explanation": "询问最喜欢的季节使用 season（季节）：Which season do you like best?",
+      "knowledge_point": "四季词汇与特征描述",
+      "options": [
+        "season",
+        "fruit",
+        "food",
+        "animal"
+      ],
+      "question": "Which _______ do you like best?",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "winter",
+      "difficulty": 1,
+      "explanation": "冬天通常很冷，winter 意为“冬天”。",
+      "knowledge_point": "四季词汇与特征描述",
+      "options": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "question": "It's very cold in ________.",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "spring",
+      "difficulty": 1,
+      "explanation": "春天常有美丽的花，spring 意为“春天”。",
+      "knowledge_point": "四季词汇与特征描述",
+      "options": [
+        "spring",
+        "winter",
+        "hot",
+        "cold"
+      ],
+      "question": "The flowers are beautiful in ________.",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "gold",
+      "difficulty": 2,
+      "explanation": "秋天树叶常呈金黄色，因此可以说 Autumn is gold in China.（在中国，秋天是金色的。）",
+      "knowledge_point": "四季词汇与特征描述",
+      "options": [
+        "gold",
+        "green",
+        "white",
+        "pink"
+      ],
+      "question": "Autumn is ________ in China.",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "winter",
+      "difficulty": 1,
+      "explanation": "一年有四个季节：spring、summer、autumn 和 winter。",
+      "knowledge_point": "四季词汇与特征描述",
+      "options": [],
+      "question": "There are four seasons in a year. They are spring, summer, autumn and ________.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 16
+    },
+    {
+      "answer": "hot",
+      "difficulty": 1,
+      "explanation": "夏天通常很热，hot 意为“热的”。",
+      "knowledge_point": "四季词汇与特征描述",
+      "options": [],
+      "question": "The weather is very ________ in summer.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 19
+    },
+    {
+      "answer": "春天",
+      "difficulty": 1,
+      "explanation": "spring 的意思是“春天”，对应选项 A。",
+      "knowledge_point": "四季词汇与特征描述",
+      "options": [
+        "春天",
+        "夏天",
+        "秋天",
+        "冬天"
+      ],
+      "question": "单词 spring 的意思是什么？",
+      "score": 5,
+      "type": "choice",
+      "id": 20
+    },
+    {
+      "answer": "warm",
+      "difficulty": 1,
+      "explanation": "春天天气通常暖和，warm 意为“暖和的”。句子为 It is warm in spring.（春天天气暖和。）",
+      "knowledge_point": "四季词汇与特征描述",
+      "options": [],
+      "question": "It is ________ in spring.（春天天气暖和。）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 24
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 spring（春天）和 autumn（秋天）混淆。",
+      "把 hot（热的）和 cold（冷的）混淆。",
+      "描述季节时忘记在形容词前使用 be 动词，如 It is hot in summer."
+    ],
+    "core_concept": "认识四季的英文名称，并能用简单的天气和景物特征描述季节。",
+    "key_formula": "季节词：spring（春天）、summer（夏天）、autumn/fall（秋天）、winter（冬天）。描述季节：It is + 形容词 + in + 季节.；询问最喜欢的季节：Which season do you like best?",
+    "point": "四季词汇与特征描述",
+    "tips": "记住季节与典型特征的搭配：spring—flowers（花）、summer—hot（炎热）、autumn—gold（金色）、winter—cold（寒冷）。在句子中描述天气时，可以使用“It is ... in ...”。"
+  }
+}

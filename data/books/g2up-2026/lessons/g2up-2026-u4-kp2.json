@@ -1,0 +1,96 @@
+{
+  "id": "g2up-2026-u4-kp2",
+  "title": "米的认识",
+  "bookId": "g2up-2026",
+  "unitNumber": 4,
+  "unitTitle": "厘米和米",
+  "kpIndex": 1,
+  "kpTotal": 3,
+  "questions": [
+    {
+      "id": 7,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "米的认识",
+      "question": "1米等于多少厘米？",
+      "options": [],
+      "answer": "100",
+      "explanation": "米和厘米的进率是100。"
+    },
+    {
+      "id": 8,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "米的认识",
+      "question": "教室长约8什么？",
+      "options": [
+        "米",
+        "厘米",
+        "元",
+        "分"
+      ],
+      "answer": "米",
+      "explanation": "教室较长，用米表示合适。"
+    },
+    {
+      "id": 9,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "米的认识",
+      "question": "2米等于多少厘米？",
+      "options": [],
+      "answer": "200",
+      "explanation": "100+100=200。"
+    },
+    {
+      "id": 10,
+      "type": "true_false",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "米的认识",
+      "question": "1米比90厘米长。",
+      "options": [],
+      "answer": "对",
+      "explanation": "1米是100厘米，100厘米比90厘米长。"
+    },
+    {
+      "id": 11,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "米的认识",
+      "question": "哪一个长度最长？",
+      "options": [
+        "2米",
+        "100厘米",
+        "90厘米",
+        "1米"
+      ],
+      "answer": "2米",
+      "explanation": "2米是200厘米，大于其余三个长度。"
+    },
+    {
+      "id": 12,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "米的认识",
+      "question": "100厘米比60厘米多几厘米？",
+      "options": [],
+      "answer": "40",
+      "explanation": "100-60=40。"
+    }
+  ],
+  "knowledge": {
+    "point": "米的认识",
+    "core_concept": "米适合测量较长物体。1米和100厘米表示相同的长度。",
+    "key_formula": "1米=100厘米。",
+    "common_mistakes": [
+      "比较长度前先统一单位。"
+    ],
+    "tips": "用米尺感受1米的长度，再选择合适单位。"
+  }
+}

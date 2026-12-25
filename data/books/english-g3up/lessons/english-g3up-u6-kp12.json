@@ -1,0 +1,106 @@
+{
+  "id": "english-g3up-u6-kp12",
+  "title": "物品数量",
+  "bookId": "english-g3up",
+  "unitNumber": 6,
+  "unitTitle": "Happy birthday!",
+  "kpIndex": 11,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "plates",
+      "difficulty": 2,
+      "explanation": "How many 用来询问数量，后面接可数名词复数，因此选 plates。",
+      "knowledge_point": "物品数量",
+      "options": [
+        "plate",
+        "plates",
+        "a plate",
+        "the plate"
+      ],
+      "question": "How many _____?",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "books",
+      "difficulty": 1,
+      "explanation": "How many 后面接可数名词复数。book 的复数形式是 books。",
+      "knowledge_point": "物品数量",
+      "options": [
+        "book",
+        "books",
+        "a book",
+        "the book"
+      ],
+      "question": "How many _____ are there?",
+      "score": 5,
+      "type": "choice",
+      "id": 82
+    },
+    {
+      "answer": "boxes",
+      "difficulty": 2,
+      "explanation": "box 以 x 结尾，变复数时加 -es，写作 boxes。",
+      "knowledge_point": "物品数量",
+      "options": [
+        "box",
+        "boxs",
+        "boxes",
+        "a boxes"
+      ],
+      "question": "How many _____ do you see?",
+      "score": 5,
+      "type": "choice",
+      "id": 83
+    },
+    {
+      "answer": "True",
+      "difficulty": 1,
+      "explanation": "How many 后面通常接可数名词复数；apples 是 apple 的复数形式。",
+      "knowledge_point": "物品数量",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "“How many apples?” 这句话中的 apples 用法正确吗？",
+      "score": 5,
+      "type": "true_false",
+      "id": 84
+    },
+    {
+      "answer": "three pens",
+      "difficulty": 1,
+      "explanation": "How many 后面接名词复数。pen 的复数是 pens；数量 three 表示三支。",
+      "knowledge_point": "物品数量",
+      "options": [],
+      "question": "看图填空：桌上有三支笔。How many _____ are there? — There are three _____.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 85
+    },
+    {
+      "answer": "There are four chairs.",
+      "difficulty": 2,
+      "explanation": "chair 的复数形式是 chairs。回答多个物品时用 There are，再加数量和复数名词。",
+      "knowledge_point": "物品数量",
+      "options": [],
+      "question": "用英语回答：房间里有四把椅子。（提示：chairs）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 86
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "How many 后面误用单数名词。",
+      "可数名词变复数时漏掉词尾 -s 或 -es。",
+      "回答数量时忘记名词也要用复数。"
+    ],
+    "core_concept": "用 How many + 可数名词复数？询问物品数量。回答时可说 There are + 数量 + 可数名词复数。",
+    "key_formula": "How many + 可数名词复数 + are there? — There are + 数量 + 可数名词复数.",
+    "point": "物品数量",
+    "tips": "先找出 How many 后面的名词，再把它变成复数。大多数名词加 -s；以 s、x、ch、sh 结尾的名词通常加 -es。"
+  }
+}

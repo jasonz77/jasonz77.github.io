@@ -1,0 +1,83 @@
+{
+  "id": "g2down-54-qingdao-u4-exam",
+  "title": "第 4 单元挑战",
+  "bookId": "g2down-54-qingdao",
+  "unitNumber": 4,
+  "unitTitle": "四 爱心行动——图形与拼组",
+  "kpIndex": 8,
+  "kpTotal": 8,
+  "questions": [
+    {
+      "answer": "7",
+      "difficulty": 2,
+      "explanation": "长方形的对边相等，下边与上边相对，所以也是7厘米。",
+      "knowledge_point": "长方形的特征",
+      "options": [],
+      "question": "一个长方形的上边长7厘米，左边长3厘米。它的下边长多少厘米？只填数字。",
+      "type": "calculation",
+      "id": 49001,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 1,
+      "explanation": "一副七巧板中有5块三角形板，已经选出1块，还剩5－1＝4块三角形板。",
+      "knowledge_point": "七巧板拼图",
+      "options": [],
+      "question": "一副完整的七巧板中，拿出1块三角形板，其余板块不动。剩下几块三角形板？只填数字。",
+      "type": "calculation",
+      "id": 49002,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "还必须检查四个角是否都是直角，不能只根据四条边相等判断。",
+      "knowledge_point": "正方形的特征",
+      "options": [],
+      "question": "一块四边形纸板的四条边一样长，不检查它的角，就一定能确定它是正方形。",
+      "type": "true_false",
+      "id": 49003,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "转动板块只改变它的方向，不改变它的形状；平行四边形板不会因转动变成三角形板。",
+      "knowledge_point": "七巧板拼图",
+      "options": [],
+      "question": "用七巧板拼图时，不剪、不折，只把其中的平行四边形板转个方向，它就能变成一块三角形板。",
+      "type": "true_false",
+      "id": 49004,
+      "score": 10
+    },
+    {
+      "answer": "2",
+      "difficulty": 2,
+      "explanation": "五边形有5条边，六边形有6条边，它们都比四边形的4条边多，共2块。",
+      "knowledge_point": "认识四边形、五边形和六边形",
+      "options": [],
+      "question": "桌上分别放着1块四边形纸板、1块五边形纸板和1块六边形纸板。其中，边数比4多的纸板有几块？只填数字。",
+      "type": "calculation",
+      "id": 49005,
+      "score": 10
+    },
+    {
+      "answer": "圆形、圆形、三角形",
+      "difficulty": 2,
+      "explanation": "第1至第3个是一组，第4至第6个是下一组，第7至第9个又是完整的一组，所以依次是圆形、圆形、三角形。其余选项改变了组内顺序或图形数量。",
+      "knowledge_point": "图形排列的规律",
+      "options": [
+        "圆形、圆形、三角形",
+        "圆形、三角形、圆形",
+        "三角形、圆形、圆形",
+        "三角形、三角形、圆形"
+      ],
+      "question": "从第1个开始，图形按“圆形、圆形、三角形”这一组不断重复。第7、第8、第9个图形依次是什么？",
+      "type": "choice",
+      "id": 49006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

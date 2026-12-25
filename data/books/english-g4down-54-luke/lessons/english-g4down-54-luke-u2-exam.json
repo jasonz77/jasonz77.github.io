@@ -1,0 +1,98 @@
+{
+  "id": "english-g4down-54-luke-u2-exam",
+  "title": "第 2 单元挑战",
+  "bookId": "english-g4down-54-luke",
+  "unitNumber": 2,
+  "unitTitle": "Unit 2 Housework",
+  "kpIndex": 5,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "clean",
+      "difficulty": 1,
+      "explanation": "can后接动词原形，故选clean。cleaning不能直接接在can后；cleans和to clean也不符合此结构。",
+      "knowledge_point": "Can you clean the windows?",
+      "options": [
+        "cleaning",
+        "cleans",
+        "clean",
+        "to clean"
+      ],
+      "question": "选择正确形式补全能力陈述：My friend can _____ the windows.",
+      "type": "choice",
+      "id": 29001,
+      "score": 10
+    },
+    {
+      "answer": "Where’s dad?",
+      "difficulty": 1,
+      "explanation": "题目要求询问爸爸的位置，只有Where’s dad?符合。其余分别询问动作、能力和是否正在做饭。",
+      "knowledge_point": "What are you doing?",
+      "options": [
+        "What’s dad doing?",
+        "Where’s dad?",
+        "Can dad cook?",
+        "Are you cooking, dad?"
+      ],
+      "question": "你不知道爸爸在哪里，想询问他的位置，而不是询问他的动作或能力。应选择哪句话？",
+      "type": "choice",
+      "id": 29002,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "两名孩子一起作答，应用we。aren’t不能与I搭配；否定简答应为No, we aren’t.",
+      "knowledge_point": "What's mum doing?",
+      "options": [],
+      "question": "判断对错：两名孩子都没有在玩电脑游戏，一起回答“Are you playing computer games?”时，可以说“No, I aren’t.”",
+      "type": "true_false",
+      "id": 29003,
+      "score": 10
+    },
+    {
+      "answer": "get",
+      "difficulty": 2,
+      "explanation": "get中的字母e与help中的e均发/e/。其余选项不含字母e，不符合题目要求。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "your",
+        "his",
+        "get",
+        "yellow"
+      ],
+      "question": "单词help中字母e发/e/。下面哪个词也含有发/e/的字母e？",
+      "type": "choice",
+      "id": 29004,
+      "score": 10
+    },
+    {
+      "answer": "Come and help.",
+      "difficulty": 1,
+      "explanation": "Come and help.表示“过来帮忙”。其余分别表示稍等、午饭准备好了、我在这里。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "Wait a minute.",
+        "Lunch is ready.",
+        "I’m here.",
+        "Come and help."
+      ],
+      "question": "你正在做家务，想请同伴“过来帮忙”。哪句话准确表达这一意思？",
+      "type": "choice",
+      "id": 29005,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "can wash表达会洗的能力，am washing表达此刻正在洗的动作，两句意思不同。",
+      "knowledge_point": "Try yourself.",
+      "options": [],
+      "question": "判断对错：“I can wash clothes.”表示我会洗衣服；“I’m washing clothes.”表示我正在洗衣服。",
+      "type": "true_false",
+      "id": 29006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

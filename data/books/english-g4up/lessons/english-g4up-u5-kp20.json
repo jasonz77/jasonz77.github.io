@@ -1,0 +1,88 @@
+{
+  "id": "english-g4up-u5-kp20",
+  "title": "助动词",
+  "bookId": "english-g4up",
+  "unitNumber": 5,
+  "unitTitle": "Dinner's ready",
+  "kpIndex": 19,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "would",
+      "difficulty": 2,
+      "explanation": "Would you like…? 是礼貌询问对方意愿或提供食物时常用的表达，空格填would。",
+      "knowledge_point": "助动词",
+      "options": [],
+      "question": "___ you like some beef?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 18
+    },
+    {
+      "answer": "Does",
+      "difficulty": 2,
+      "explanation": "Tom是第三人称单数，构成一般疑问句用Does；助动词后面的动词用原形like。",
+      "knowledge_point": "助动词",
+      "options": [],
+      "question": "___ Tom like apples?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 121
+    },
+    {
+      "answer": "doesn't",
+      "difficulty": 2,
+      "explanation": "My sister是第三人称单数，否定句用does not，也可缩写为doesn't；doesn't后用动词原形play。",
+      "knowledge_point": "助动词",
+      "options": [],
+      "question": "My sister ___ ___ (not) play football.（填入一个缩写词）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 122
+    },
+    {
+      "answer": "can",
+      "difficulty": 1,
+      "explanation": "can表示能力，can后面的动词用原形swim。",
+      "knowledge_point": "助动词",
+      "options": [],
+      "question": "A fish ___ swim.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 123
+    },
+    {
+      "answer": "Do you like bananas?",
+      "difficulty": 2,
+      "explanation": "一般现在时中，主语you的实义动词疑问句用Do开头，后接动词原形like。",
+      "knowledge_point": "助动词",
+      "options": [],
+      "question": "把句子改成一般疑问句：You like bananas.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 124
+    },
+    {
+      "answer": "Yes, she does.",
+      "difficulty": 2,
+      "explanation": "问句使用Does开头，肯定简答用Yes, 主语 + does。",
+      "knowledge_point": "助动词",
+      "options": [],
+      "question": "—Does Amy read books? —Yes, she ___.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 125
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把助动词和实义动词混淆：助动词帮助构成疑问句、否定句或表达时态、语气，通常不单独表示具体动作。",
+      "一般现在时中，主语是第三人称单数时，实义动词常加-s；但在does后，动词要用原形。",
+      "使用be动词、情态动词或助动词构成否定句和疑问句时，不要重复添加助动词。"
+    ],
+    "core_concept": "助动词是帮助主要动词表达语法意义的词。小学阶段常见的有be动词（am、is、are）、do/does、can、will、would等。它们可以帮助构成否定句和疑问句，也可以表达能力、将来或礼貌请求等意思。",
+    "key_formula": "一般疑问句：助动词 + 主语 + 动词原形（或其他谓语）？；否定句：主语 + 助动词 + not + 动词原形（或其他谓语）。例如：Do you like milk?；She does not like milk.；Can he swim?",
+    "point": "助动词",
+    "tips": "先找句子的主语和主要动词，再判断需要哪种助动词。看到does或can、will、would等情态助动词时，后面的动词通常用原形。回答一般疑问句时，注意助动词与问句保持一致，如Do you…? —Yes, I do."
+  }
+}

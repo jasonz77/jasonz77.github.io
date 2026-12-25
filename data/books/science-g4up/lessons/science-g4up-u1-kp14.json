@@ -1,0 +1,106 @@
+{
+  "id": "science-g4up-u1-kp14",
+  "title": "音高综合",
+  "bookId": "science-g4up",
+  "unitNumber": 1,
+  "unitTitle": "声音",
+  "kpIndex": 13,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "越高",
+      "difficulty": 2,
+      "explanation": "短管中的空气柱较短，振动较快，因此发出的声音音高较高。",
+      "knowledge_point": "音高综合",
+      "options": [
+        "越高",
+        "越低",
+        "越轻",
+        "越响"
+      ],
+      "question": "吹奏排箫时，管子越短，发出的声音：",
+      "score": 5,
+      "type": "choice",
+      "id": 12
+    },
+    {
+      "answer": "振动越快",
+      "difficulty": 1,
+      "explanation": "音高与振动快慢有关。发声物体振动越快，声音的音高越高。",
+      "knowledge_point": "音高综合",
+      "options": [],
+      "question": "发声物体振动得越快，声音的音高就越（填“高”或“低”）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 91
+    },
+    {
+      "answer": "越低",
+      "difficulty": 1,
+      "explanation": "长管中的空气柱较长，振动相对较慢，通常发出较低的声音。",
+      "knowledge_point": "音高综合",
+      "options": [
+        "越高",
+        "越低",
+        "越轻",
+        "越响"
+      ],
+      "question": "吹奏排箫时，管子越长，发出的声音通常：",
+      "score": 5,
+      "type": "choice",
+      "id": 92
+    },
+    {
+      "answer": "错误",
+      "difficulty": 1,
+      "explanation": "声音的响与轻表示音量大小，声音的高与低表示音高。两者不是同一回事。",
+      "knowledge_point": "音高综合",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "声音越响，音高一定越高。",
+      "score": 5,
+      "type": "true_false",
+      "id": 93
+    },
+    {
+      "answer": "拨动较紧的橡皮筋",
+      "difficulty": 2,
+      "explanation": "在其他条件相近时，橡皮筋绷得较紧，振动通常较快，发出的音高较高。橡皮筋的粗细和长度也会影响音高。",
+      "knowledge_point": "音高综合",
+      "options": [
+        "拨动较松的橡皮筋",
+        "拨动较紧的橡皮筋",
+        "用力拍桌面",
+        "轻轻敲击纸张"
+      ],
+      "question": "比较两根粗细和长度相近的橡皮筋，哪种情况通常会发出较高的音？",
+      "score": 5,
+      "type": "choice",
+      "id": 94
+    },
+    {
+      "answer": "音高",
+      "difficulty": 1,
+      "explanation": "声音的高低叫音高；声音的强弱叫音量。",
+      "knowledge_point": "音高综合",
+      "options": [],
+      "question": "声音有高有低，这种性质叫作（　　　）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 95
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把音高和音量混为一谈：音高表示声音的高低，音量表示声音的强弱。",
+      "认为声音越响，音高就一定越高。",
+      "只注意发声物体的大小，忽略振动快慢和空气柱长短等因素。"
+    ],
+    "core_concept": "音高是声音的高低，主要与发声物体振动的快慢有关：振动越快，音越高；振动越慢，音越低。不同发声物体的音高变化方式不同，例如敲击长短不同的音条、拨动粗细不同的橡皮筋，或吹奏长短不同的管子，都可以听到音高变化。",
+    "key_formula": "振动越快，音高越高；振动越慢，音高越低。",
+    "point": "音高综合",
+    "tips": "比较音高时，尽量保持敲击或拨动的力度相同，专心听声音是变高还是变低。制作或使用排箫时，短管中的空气柱较短，通常发出较高的声音；长管中的空气柱较长，通常发出较低的声音。"
+  }
+}

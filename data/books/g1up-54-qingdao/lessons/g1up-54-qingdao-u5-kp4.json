@@ -1,0 +1,113 @@
+{
+  "id": "g1up-54-qingdao-u5-kp4",
+  "title": "20以内数的大小比较",
+  "bookId": "g1up-54-qingdao",
+  "unitNumber": 5,
+  "unitTitle": "五 海鸥回来了——11—20各数的认识",
+  "kpIndex": 3,
+  "kpTotal": 9,
+  "questions": [
+    {
+      "answer": "＜",
+      "difficulty": 1,
+      "explanation": "9比14小，因此应填小于号。",
+      "knowledge_point": "20以内数的大小比较",
+      "options": [
+        "＋",
+        "＞",
+        "＝",
+        "＜"
+      ],
+      "question": "9○14，○里应填哪个比较符号？",
+      "type": "choice",
+      "id": 50019,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "18和16都有1个十，8个一比6个一多，所以18＞16。",
+      "knowledge_point": "20以内数的大小比较",
+      "options": [],
+      "question": "18＜16。",
+      "type": "true_false",
+      "id": 50020,
+      "score": 10
+    },
+    {
+      "answer": "＝",
+      "difficulty": 1,
+      "explanation": "两边都是11，大小相等，应填等号。",
+      "knowledge_point": "20以内数的大小比较",
+      "options": [
+        "＜",
+        "－",
+        "＞",
+        "＝"
+      ],
+      "question": "11○11，○里应填哪个比较符号？",
+      "type": "choice",
+      "id": 50021,
+      "score": 10
+    },
+    {
+      "answer": "20",
+      "difficulty": 2,
+      "explanation": "20比19大且没有超过20；18、17比19小，19与19相等。",
+      "knowledge_point": "20以内数的大小比较",
+      "options": [
+        "19",
+        "17",
+        "20",
+        "18"
+      ],
+      "question": "下面哪个数比19大，又不超过20？",
+      "type": "choice",
+      "id": 50022,
+      "score": 10
+    },
+    {
+      "answer": "17",
+      "difficulty": 2,
+      "explanation": "16＜17＜18。15太小，18不小于18，19比18大。",
+      "knowledge_point": "20以内数的大小比较",
+      "options": [
+        "17",
+        "19",
+        "15",
+        "18"
+      ],
+      "question": "下面哪个数比16大，同时比18小？",
+      "type": "choice",
+      "id": 50023,
+      "score": 10
+    },
+    {
+      "answer": "8、13、14",
+      "difficulty": 2,
+      "explanation": "8、13、14都小于15；其余三组分别含有16、15、18，不符合“每个数都小于15”。",
+      "knowledge_point": "20以内数的大小比较",
+      "options": [
+        "8、13、14",
+        "8、13、16",
+        "8、14、15",
+        "13、14、18"
+      ],
+      "question": "下面哪一组中的每个数都小于15？",
+      "type": "choice",
+      "id": 50024,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只看个位数字，把9看成比十几大。",
+      "把大于号和小于号的方向写反。",
+      "只根据“大得多”就断定一个唯一的数，没有注意还需要其他条件。"
+    ],
+    "core_concept": "比较20以内数的大小，可以想数数时的先后顺序：从小到大数时，后面的数比前面的数大。也可以比较数的组成：先比较有几个十，十的个数相同再比较有几个一。＞表示左边的数大，＜表示左边的数小，＝表示两边相等。“大得多”表示相差较大，但它本身不能确定一个唯一的数。",
+    "key_formula": "",
+    "point": "20以内数的大小比较",
+    "tips": "符号的开口朝大数，尖端朝小数。比较式应从左往右读，例如9＜14读作“9小于14”。按条件选数时，要把每个条件都检查一遍。"
+  }
+}

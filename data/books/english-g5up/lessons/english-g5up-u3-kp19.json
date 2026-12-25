@@ -1,0 +1,118 @@
+{
+  "id": "english-g5up-u3-kp19",
+  "title": "核心词汇匹配",
+  "bookId": "english-g5up",
+  "unitNumber": 3,
+  "unitTitle": "What would you like?",
+  "kpIndex": 18,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "健康的",
+      "difficulty": 1,
+      "explanation": "Healthy 的意思是“健康的”，不是“新鲜的”。",
+      "knowledge_point": "核心词汇匹配",
+      "options": [
+        "健康的",
+        "美味的",
+        "新鲜的",
+        "渴的"
+      ],
+      "question": "healthy 的意思是什么？",
+      "score": 5,
+      "type": "choice",
+      "id": 20
+    },
+    {
+      "answer": "鸡肉",
+      "difficulty": 1,
+      "explanation": "Chicken 的意思是“鸡肉”，不是牛肉、葡萄或洋葱。",
+      "knowledge_point": "核心词汇匹配",
+      "options": [
+        "鸡肉",
+        "牛肉",
+        "葡萄",
+        "洋葱"
+      ],
+      "question": "单词 chicken 的意思是什么？",
+      "score": 5,
+      "type": "choice",
+      "id": 21
+    },
+    {
+      "answer": "胡萝卜",
+      "difficulty": 1,
+      "explanation": "Carrots 的意思是“胡萝卜”，其他选项分别是“鱼肉”“甜的”和“咸的”。",
+      "knowledge_point": "核心词汇匹配",
+      "options": [
+        "鱼肉",
+        "胡萝卜",
+        "甜的",
+        "咸的"
+      ],
+      "question": "单词 carrots 的意思是什么？",
+      "score": 5,
+      "type": "choice",
+      "id": 113
+    },
+    {
+      "answer": "牛奶",
+      "difficulty": 1,
+      "explanation": "milk 的意思是“牛奶”。tomatoes 是“西红柿”，sour 是“酸的”，hot 描述食物时可以表示“辣的”。",
+      "knowledge_point": "核心词汇匹配",
+      "options": [
+        "牛奶",
+        "西红柿",
+        "酸的",
+        "辣的"
+      ],
+      "question": "单词 milk 的意思是什么？",
+      "score": 5,
+      "type": "choice",
+      "id": 114
+    },
+    {
+      "answer": "饿的",
+      "difficulty": 1,
+      "explanation": "hungry 的意思是“饿的”，不是“土豆”或“果汁”。",
+      "knowledge_point": "核心词汇匹配",
+      "options": [
+        "饿的",
+        "土豆",
+        "果汁",
+        "卷心菜"
+      ],
+      "question": "“hungry”是什么意思？",
+      "score": 5,
+      "type": "choice",
+      "id": 115
+    },
+    {
+      "answer": "米饭",
+      "difficulty": 1,
+      "explanation": "Rice 的意思是“米饭”，不是“面包”。",
+      "knowledge_point": "核心词汇匹配",
+      "options": [
+        "茶",
+        "米饭",
+        "面包",
+        "面条"
+      ],
+      "question": "rice 的中文意思是什么？",
+      "score": 5,
+      "type": "choice",
+      "id": 116
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 healthy（健康的）和 fresh（新鲜的）混淆。",
+      "把 chicken（鸡肉）和 beef（牛肉）混淆。",
+      "注意 grapes 是复数形式，意思是“葡萄”。"
+    ],
+    "core_concept": "本课学习描述食物和饮食感受的核心词汇，并将英文单词与对应的中文意思正确匹配。",
+    "key_formula": "英文单词 ↔ 中文意思；匹配时先辨认词义，再核对选项。",
+    "point": "核心词汇匹配",
+    "tips": "可以按词义分类记忆：食物品质与感受，如 healthy（健康的）、delicious（美味的）、fresh（新鲜的）、thirsty（渴的）；食物名称，如 chicken（鸡肉）、onions（洋葱）、grapes（葡萄）、beef（牛肉）。"
+  }
+}

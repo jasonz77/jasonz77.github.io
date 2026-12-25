@@ -1,0 +1,94 @@
+{
+  "id": "g1down-2026-u101-kp1",
+  "title": "认识人民币的单位元、角、分及其关系",
+  "bookId": "g1down-2026",
+  "unitNumber": 101,
+  "unitTitle": "欢乐购物街",
+  "unitLabel": "综合与实践",
+  "kpIndex": 0,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "10",
+      "difficulty": 1,
+      "explanation": "根据单位关系，1元等于10角。",
+      "knowledge_point": "认识人民币的单位元、角、分及其关系",
+      "options": [],
+      "question": "1元等于多少角？",
+      "type": "calculation",
+      "id": 1010001,
+      "score": 10
+    },
+    {
+      "answer": "10",
+      "difficulty": 1,
+      "explanation": "根据单位关系，1角等于10分。",
+      "knowledge_point": "认识人民币的单位元、角、分及其关系",
+      "options": [],
+      "question": "1角等于多少分？",
+      "type": "calculation",
+      "id": 1010002,
+      "score": 10
+    },
+    {
+      "answer": "5",
+      "difficulty": 1,
+      "explanation": "5个1元是5元，所以能换5张1元。",
+      "knowledge_point": "认识人民币的单位元、角、分及其关系",
+      "options": [],
+      "question": "在零钱兑换处，把一张5元换成1元纸币，可以换几张？",
+      "type": "calculation",
+      "id": 1010003,
+      "score": 10
+    },
+    {
+      "answer": "3",
+      "difficulty": 2,
+      "explanation": "先换出10＋5＋2＝17元，还差20－17＝3元，要用3张1元补足。",
+      "knowledge_point": "认识人民币的单位元、角、分及其关系",
+      "options": [],
+      "question": "小东把一张20元换成零钱。已经拿到一张10元、一张5元和两张1元，还应拿几张1元，钱数才不变？",
+      "type": "calculation",
+      "id": 1010004,
+      "score": 10
+    },
+    {
+      "answer": "4角",
+      "difficulty": 2,
+      "explanation": "1角等于10分，40分就是4角。",
+      "knowledge_point": "认识人民币的单位元、角、分及其关系",
+      "options": [
+        "4分",
+        "4元",
+        "40角",
+        "4角"
+      ],
+      "question": "小安有40分，想换成用“角”作单位的同样多的钱。应换成多少？",
+      "type": "choice",
+      "id": 1010005,
+      "score": 10
+    },
+    {
+      "answer": "15",
+      "difficulty": 2,
+      "explanation": "先把1元换成10角，再算10＋5＝15角。",
+      "knowledge_point": "认识人民币的单位元、角、分及其关系",
+      "options": [],
+      "question": "小丽的钱包里有1元和5角，合起来是多少角？",
+      "type": "calculation",
+      "id": 1010006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把元、角、分的大小关系记反。",
+      "误认为1元等于1角。",
+      "兑换时只数张数，不核对总钱数。"
+    ],
+    "core_concept": "人民币的单位有元、角、分。1元等于10角，1角等于10分。换钱前后的总钱数不变，可以换成一种面额，也可以换成几种面额。",
+    "key_formula": "1元＝10角；1角＝10分；兑换前总钱数＝兑换后总钱数",
+    "point": "认识人民币的单位元、角、分及其关系",
+    "tips": "先看单位，再换算。组合兑换时，把换得的钱加起来检查。"
+  }
+}

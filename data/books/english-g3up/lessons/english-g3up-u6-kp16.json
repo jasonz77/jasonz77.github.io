@@ -1,0 +1,103 @@
+{
+  "id": "english-g3up-u6-kp16",
+  "title": "情景应用",
+  "bookId": "english-g3up",
+  "unitNumber": 6,
+  "unitTitle": "Happy birthday!",
+  "kpIndex": 15,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "Thank you.",
+      "difficulty": 2,
+      "explanation": "接受别人的祝福要表达感谢。",
+      "knowledge_point": "情景应用",
+      "options": [
+        "Happy birthday!",
+        "I'm ten.",
+        "Thank you.",
+        "Fine, thanks."
+      ],
+      "question": "今天是你的生日，朋友对你说“Happy birthday!”，你应回答：",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "B. I'm fine, thank you.",
+      "difficulty": 1,
+      "explanation": "“How are you?”是在询问近况，可以回答“I'm fine, thank you.”，意思是“我很好，谢谢”。",
+      "knowledge_point": "情景应用",
+      "options": [
+        "A. Goodbye!",
+        "B. I'm fine, thank you.",
+        "C. Happy birthday!",
+        "D. I'm sorry."
+      ],
+      "question": "早上，老师问你“How are you?”，你应回答：",
+      "score": 5,
+      "type": "choice",
+      "id": 102
+    },
+    {
+      "answer": "C. That's OK.",
+      "difficulty": 2,
+      "explanation": "别人说“I'm sorry.”是在道歉，可以用“That's OK.”表示“没关系”。",
+      "knowledge_point": "情景应用",
+      "options": [
+        "A. Thank you.",
+        "B. Good morning.",
+        "C. That's OK.",
+        "D. You're welcome."
+      ],
+      "question": "同学不小心碰掉了你的铅笔，说“I'm sorry.”，你可以回答：",
+      "score": 5,
+      "type": "choice",
+      "id": 103
+    },
+    {
+      "answer": "Thank you.",
+      "difficulty": 1,
+      "explanation": "别人说“Thank you.”时，可以回答“You're welcome.”，表示“不客气”。",
+      "knowledge_point": "情景应用",
+      "options": [],
+      "question": "补全对话：—Thank you! —________",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 104
+    },
+    {
+      "answer": "Goodbye!",
+      "difficulty": 1,
+      "explanation": "分别时可以说“Goodbye!”，意思是“再见”。",
+      "knowledge_point": "情景应用",
+      "options": [],
+      "question": "放学后和老师分别时，你可以说：________",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 105
+    },
+    {
+      "answer": "You’re welcome.",
+      "difficulty": 2,
+      "explanation": "“Thank you.”表示感谢；回应感谢时，可以说“You’re welcome.”，意思是“不客气”。",
+      "knowledge_point": "情景应用",
+      "options": [],
+      "question": "朋友帮你捡起书本后，你说“Thank you.”。朋友可以回答：________",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 106
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只看单个单词，不结合情境判断对话意思。",
+      "回答时没有回应对方的话，例如受到祝福却没有说谢谢。",
+      "混淆问候、感谢、道歉和告别时的表达。"
+    ],
+    "core_concept": "情景应用是根据对话发生的场合和对方说的话，选择合适、礼貌的英语表达。先弄清楚情境，再判断对方是在问候、祝贺、感谢、道歉，还是告别。",
+    "key_formula": "理解情境 → 判断对方的意图 → 选择恰当、礼貌的回应",
+    "point": "情景应用",
+    "tips": "做题时留意关键词和情境：见面常用“Hello!”；问“How are you?”可答“I'm fine, thank you.”；受到帮助或祝福时说“Thank you.”；听到“I'm sorry.”可答“That's OK.”；分别时可以说“Goodbye!”。"
+  }
+}

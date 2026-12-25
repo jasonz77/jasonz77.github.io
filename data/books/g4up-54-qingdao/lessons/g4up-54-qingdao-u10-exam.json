@@ -1,0 +1,78 @@
+{
+  "id": "g4up-54-qingdao-u10-exam",
+  "title": "第 10 单元挑战",
+  "bookId": "g4up-54-qingdao",
+  "unitNumber": 10,
+  "unitTitle": "十 游三峡——小数除法",
+  "kpIndex": 15,
+  "kpTotal": 15,
+  "questions": [
+    {
+      "answer": "2.36",
+      "difficulty": 1,
+      "explanation": "7.08÷3=2.36，验算2.36×3=7.08。",
+      "knowledge_point": "小数除以整数",
+      "options": [],
+      "question": "计算7.08÷3，写出精确结果。",
+      "type": "calculation",
+      "id": 109001,
+      "score": 10
+    },
+    {
+      "answer": "10.63",
+      "difficulty": 1,
+      "explanation": "85÷8=10.625，保留两位小数看千分位上的5，百分位进1，得到10.63元。",
+      "knowledge_point": "商的近似值",
+      "options": [],
+      "question": "8本同样的笔记本共85元，平均每本多少元？按四舍五入法保留两位小数，以元为单位填写。",
+      "type": "calculation",
+      "id": 109002,
+      "score": 10
+    },
+    {
+      "answer": "18.24",
+      "difficulty": 1,
+      "explanation": "总价＝单价×质量，7.6×2.4＝18.24（元）。",
+      "knowledge_point": "回顾整理与基础计算",
+      "options": [],
+      "question": "一种蔬菜每千克7.6元，购买2.4千克，应付多少元？以元为单位填写精确结果。",
+      "type": "calculation",
+      "id": 109003,
+      "score": 10
+    },
+    {
+      "answer": "0.075",
+      "difficulty": 2,
+      "explanation": "3÷40=0.075。个位、十分位都不够商1，要分别写0占位，再添0继续除。",
+      "knowledge_point": "商的补0与添0续除",
+      "options": [],
+      "question": "计算3÷40，写出精确结果。",
+      "type": "calculation",
+      "id": 109004,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "小数部分从第一位起不断重复数字组24，最短的重复数字组是24，所以循环节是24。",
+      "knowledge_point": "循环小数与循环节",
+      "options": [],
+      "question": "判断：小数3.242424…的小数部分按“24”不断重复，它是循环小数，循环节是24。",
+      "type": "true_false",
+      "id": 109005,
+      "score": 10
+    },
+    {
+      "answer": "16",
+      "difficulty": 2,
+      "explanation": "提取相同因数2.5：2.5×4＋2.5×2.4＝2.5×（4＋2.4）＝2.5×6.4＝16。",
+      "knowledge_point": "小数简便运算与估算",
+      "options": [],
+      "question": "计算2.5×4＋2.5×2.4，填写精确结果。",
+      "type": "calculation",
+      "id": 109006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

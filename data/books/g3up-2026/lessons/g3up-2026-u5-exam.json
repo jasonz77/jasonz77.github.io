@@ -1,0 +1,93 @@
+{
+  "id": "g3up-2026-u5-exam",
+  "title": "第 5 单元挑战",
+  "bookId": "g3up-2026",
+  "unitNumber": 5,
+  "unitTitle": "线和角",
+  "kpIndex": 3,
+  "kpTotal": 3,
+  "questions": [
+    {
+      "answer": "直线",
+      "difficulty": 1,
+      "explanation": "把线段向两端无限延伸，得到一条没有端点的直线。",
+      "knowledge_point": "线段、射线与直线",
+      "options": [
+        "射线",
+        "角",
+        "线段",
+        "直线"
+      ],
+      "question": "把一条线段向两端无限延伸，得到什么图形？",
+      "type": "choice",
+      "id": 59001,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "射线向一端无限延伸，不能量出它的总长度。",
+      "knowledge_point": "线段、射线与直线",
+      "options": [],
+      "question": "判断：射线虽然可以无限延伸，但仍能用尺子量出它的总长度。",
+      "type": "true_false",
+      "id": 59002,
+      "score": 10
+    },
+    {
+      "answer": "7",
+      "difficulty": 1,
+      "explanation": "两点间的距离就是连接这两点的线段的长度。线段MN长7厘米，所以距离是7厘米。",
+      "knowledge_point": "两点间距离与比较线段",
+      "options": [],
+      "question": "线段MN长7厘米。M、N两点间的距离是多少厘米？",
+      "type": "calculation",
+      "id": 59003,
+      "score": 10
+    },
+    {
+      "answer": "AB=CD",
+      "difficulty": 2,
+      "explanation": "将线段AB的长度转移到从C出发、经过D的射线上，另一端恰好落在D，说明两条线段等长。",
+      "knowledge_point": "两点间距离与比较线段",
+      "options": [
+        "AB<CD",
+        "无法比较",
+        "AB=CD",
+        "AB>CD"
+      ],
+      "question": "用圆规取线段AB的长度，保持两脚张开大小不变，把针尖固定在C点，另一脚恰好落在D点。线段AB和CD有什么关系？",
+      "type": "choice",
+      "id": 59004,
+      "score": 10
+    },
+    {
+      "answer": "三角尺上的直角",
+      "difficulty": 1,
+      "explanation": "可以把待判断的角与三角尺上的直角比较，判断它是不是直角。",
+      "knowledge_point": "角与直角、锐角、钝角",
+      "options": [
+        "三角尺上的直角",
+        "尺子上的长度刻度",
+        "线段的端点数",
+        "圆规两脚的长度"
+      ],
+      "question": "要判断一个角是不是直角，下面哪一项可以直接用来与这个角比较？",
+      "type": "choice",
+      "id": 59005,
+      "score": 10
+    },
+    {
+      "answer": "2",
+      "difficulty": 1,
+      "explanation": "组成角的两条射线就是角的两条边，所以一个角有2条边。",
+      "knowledge_point": "角与直角、锐角、钝角",
+      "options": [],
+      "question": "一个角有几条边？",
+      "type": "calculation",
+      "id": 59006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

@@ -1,0 +1,112 @@
+{
+  "id": "chinese-g2down-u7-kp9",
+  "title": "标点符号选择",
+  "bookId": "chinese-g2down",
+  "unitNumber": 7,
+  "unitTitle": "改变",
+  "kpIndex": 8,
+  "kpTotal": 11,
+  "questions": [
+    {
+      "answer": "！",
+      "difficulty": 1,
+      "explanation": "答案是“！”。“多好的地方呀”是在赞叹这个地方好，表达感叹语气，所以句末用感叹号。",
+      "knowledge_point": "标点符号选择",
+      "options": [
+        "？",
+        "。",
+        "！",
+        "；"
+      ],
+      "question": "“多好的地方呀（ ）”括号里应填什么标点？",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "？",
+      "difficulty": 1,
+      "explanation": "答案是“？”。“你喜欢哪一种”是在提出问题，句末应使用问号。",
+      "knowledge_point": "标点符号选择",
+      "options": [
+        "。",
+        "！",
+        "？",
+        "，"
+      ],
+      "question": "“你喜欢哪一种（ ）”括号里应填什么标点？",
+      "score": 5,
+      "type": "choice",
+      "id": 55
+    },
+    {
+      "answer": "。",
+      "difficulty": 1,
+      "explanation": "答案是“。”。句子说明小鸟停在树枝上，没有提问或感叹，属于陈述句，句末用句号。",
+      "knowledge_point": "标点符号选择",
+      "options": [
+        "！",
+        "，",
+        "。",
+        "？"
+      ],
+      "question": "“小鸟停在树枝上（ ）”括号里应填什么标点？",
+      "score": 5,
+      "type": "choice",
+      "id": 56
+    },
+    {
+      "answer": "！",
+      "difficulty": 2,
+      "explanation": "答案是“！”。“真香啊”表达了强烈的赞叹，不是在询问，所以句末用感叹号。",
+      "knowledge_point": "标点符号选择",
+      "options": [
+        "？",
+        "。",
+        "；",
+        "！"
+      ],
+      "question": "读句子，选择合适的句末标点：“这碗汤真香啊（ ）”",
+      "score": 5,
+      "type": "choice",
+      "id": 57
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "答案是“错”。“你把窗户关上了吗”是在询问窗户是否已经关上，句末应使用问号，不应使用句号。",
+      "knowledge_point": "标点符号选择",
+      "options": [],
+      "question": "判断：句子“你把窗户关上了吗。”的句末标点使用正确。",
+      "score": 5,
+      "type": "true_false",
+      "id": 58
+    },
+    {
+      "answer": "！",
+      "difficulty": 3,
+      "explanation": "答案是“！”。“小心”是在提醒别人注意，语气较强，句末用感叹号。句号表示一般陈述，问号表示提问，都不符合这里的提醒语气。",
+      "knowledge_point": "标点符号选择",
+      "options": [
+        "。",
+        "！",
+        "？",
+        "，"
+      ],
+      "question": "小华提醒同学注意前面的水坑，说：“小心（ ）”括号里应填什么标点？",
+      "score": 5,
+      "type": "choice",
+      "id": 59
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把问号、句号和感叹号混用：感叹语气用感叹号，提问用问号，陈述用句号。",
+      "看到句末有“呀”就认为一定用感叹号；还要结合整句话表达的语气和意思。"
+    ],
+    "core_concept": "标点符号要根据句子的意思和语气来选择。陈述一件事情通常用句号；提出问题通常用问号；表达强烈感情或赞叹通常用感叹号。逗号可以表示一句话中短暂的停顿。",
+    "key_formula": "先读懂句意，再听出语气，最后选择合适的标点。常见句末标点：陈述用“。”，提问用“？”，感叹用“！”。",
+    "point": "标点符号选择",
+    "tips": "做题时先把句子完整读一遍，判断是在说明、提问还是感叹；再检查标点是否放在合适的位置。逗号表示句中停顿，句号、问号和感叹号常用在句末。"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "english-g3down-54-luke-u4-exam",
+  "title": "第 4 单元挑战",
+  "bookId": "english-g3down-54-luke",
+  "unitNumber": 4,
+  "unitTitle": "Unit 4 Home",
+  "kpIndex": 4,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "dining room",
+      "difficulty": 1,
+      "explanation": "dining room表示餐厅；living room是客厅，bedroom是卧室，kitchen是厨房。",
+      "knowledge_point": "We have a big living room.",
+      "options": [
+        "kitchen",
+        "living room",
+        "dining room",
+        "bedroom"
+      ],
+      "question": "介绍家里的房间时，要表达“餐厅”，应选择哪个词语？",
+      "type": "choice",
+      "id": 49001,
+      "score": 10
+    },
+    {
+      "answer": "vest",
+      "difficulty": 1,
+      "explanation": "vest的首字母是v，对应大写V；其他三项的首字母分别是w、u、y。",
+      "knowledge_point": "We have a big living room.",
+      "options": [
+        "window",
+        "umbrella",
+        "yellow",
+        "vest"
+      ],
+      "question": "哪个单词的首字母对应大写字母V？",
+      "type": "choice",
+      "id": 49002,
+      "score": 10
+    },
+    {
+      "answer": "read",
+      "difficulty": 2,
+      "explanation": "read表示读书，填入后表示“我在我的卧室里读书”；其他选项不能表达所给中文。",
+      "knowledge_point": "I read in my bedroom.",
+      "options": [
+        "watch",
+        "read",
+        "have",
+        "know"
+      ],
+      "question": "根据中文“我在我的卧室里读书”选择合适的词：I ______ in my bedroom.",
+      "type": "choice",
+      "id": 49003,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "under the bed表示在床下，不是门后；门后应说behind the door。",
+      "knowledge_point": "Where’s Danny?",
+      "options": [],
+      "question": "判断翻译是否正确：“He’s under the bed.”的意思是“他在门后”。",
+      "type": "true_false",
+      "id": 49004,
+      "score": 10
+    },
+    {
+      "answer": "Yes, he is.",
+      "difficulty": 2,
+      "explanation": "题干说明男孩确实在厨房，因此用肯定回答Yes, he is.；否定回答与事实不符，she与男孩不对应。",
+      "knowledge_point": "Where’s Danny?",
+      "options": [
+        "Yes, he is.",
+        "No, he isn’t.",
+        "Yes, she is.",
+        "No, she isn’t."
+      ],
+      "question": "一个男孩确实在厨房。别人用he指代他并问“Is he in the kitchen?”，应如何回答？",
+      "type": "choice",
+      "id": 49005,
+      "score": 10
+    },
+    {
+      "answer": "客厅",
+      "difficulty": 2,
+      "explanation": "所给介绍中的in the living room说明看电视的地点是客厅，不能用其他活动的地点代替。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "客厅",
+        "厨房",
+        "餐厅",
+        "卧室"
+      ],
+      "question": "一位小朋友介绍：“I read in my bedroom. We watch TV in the living room.”根据这两句话，他家看电视的地点是哪里？",
+      "type": "choice",
+      "id": 49006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

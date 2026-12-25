@@ -1,0 +1,108 @@
+{
+  "id": "english-g3up-54-luke-u8-kp3",
+  "title": "Task 3 Find and say.",
+  "bookId": "english-g3up-54-luke",
+  "unitNumber": 8,
+  "unitTitle": "Review",
+  "kpIndex": 2,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "head",
+      "difficulty": 1,
+      "explanation": "head表示头；hand表示手，arm表示手臂，foot表示脚。",
+      "knowledge_point": "Task 3 Find and say.",
+      "options": [
+        "foot",
+        "hand",
+        "arm",
+        "head"
+      ],
+      "question": "词卡游戏中，需要找出表示“头”的单词。应选哪一项？",
+      "type": "choice",
+      "id": 80013,
+      "score": 10
+    },
+    {
+      "answer": "hand",
+      "difficulty": 1,
+      "explanation": "hand表示手；nose、leg、eye分别表示鼻子、腿和眼睛。",
+      "knowledge_point": "Task 3 Find and say.",
+      "options": [
+        "nose",
+        "hand",
+        "leg",
+        "eye"
+      ],
+      "question": "哪张英语词卡与中文“手”对应？",
+      "type": "choice",
+      "id": 80014,
+      "score": 10
+    },
+    {
+      "answer": "I have two ears.",
+      "difficulty": 2,
+      "explanation": "I与have搭配；two后使用复数ears。其余三项分别错在动词、名词单复数或句式。",
+      "knowledge_point": "Task 3 Find and say.",
+      "options": [
+        "I has two ears.",
+        "I have two ear.",
+        "I am two ears.",
+        "I have two ears."
+      ],
+      "question": "一个玩偶有两只耳朵。替它说“我有两只耳朵”，哪句话正确？",
+      "type": "choice",
+      "id": 80015,
+      "score": 10
+    },
+    {
+      "answer": "This is my nose.",
+      "difficulty": 2,
+      "explanation": "介绍自己的一个鼻子使用This is my nose.；其余选项漏掉is、错用am或使用了复数noses。",
+      "knowledge_point": "Task 3 Find and say.",
+      "options": [
+        "This my nose.",
+        "This is my nose.",
+        "This am my nose.",
+        "This is my noses."
+      ],
+      "question": "一个角色指着自己的鼻子说“这是我的鼻子”。哪句话正确？",
+      "type": "choice",
+      "id": 80016,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "two后应使用复数legs，正确表达是I have two legs.",
+      "knowledge_point": "Task 3 Find and say.",
+      "options": [],
+      "question": "一个有两条腿的玩偶说“I have two leg.”，这句话的名词形式正确。",
+      "type": "true_false",
+      "id": 80017,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "foot表示脚，face表示脸，是不同的身体部位。",
+      "knowledge_point": "Task 3 Find and say.",
+      "options": [],
+      "question": "foot和face的意思不同：foot表示“脚”，face表示“脸”。",
+      "type": "true_false",
+      "id": 80018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "混淆head（头）和hand（手），或混淆arm（手臂）和hand（手）。",
+      "在two等数量后仍用eye、leg等单数形式。",
+      "把I have写成I has，或用This is介绍多个部位。"
+    ],
+    "core_concept": "复习head（头）、arm（手臂）、leg（腿）、hand（手）、foot（脚）、nose（鼻子）、eye（眼睛）、mouth（嘴）、ear（耳朵）、face（脸）。用This is my …介绍一个身体部位，用I have …说明拥有的部位及数量。教材在拟人化场景中示范two eyes和four legs，要结合数量理解单复数。",
+    "key_formula": "This is my + 身体部位单数.；I have + 数量 + 身体部位名词.",
+    "point": "Task 3 Find and say.",
+    "tips": "先判断部位名称，再看数量。one后用单数；eye、leg等词在数量大于一时用eyes、legs。不要把所有名词的复数都机械地看成直接加s。"
+  }
+}

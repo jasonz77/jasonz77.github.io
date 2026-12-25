@@ -1,0 +1,101 @@
+{
+  "id": "english-g4down-u5-kp9",
+  "title": "名词复数用法",
+  "bookId": "english-g4down",
+  "unitNumber": 5,
+  "unitTitle": "My clothes",
+  "kpIndex": 8,
+  "kpTotal": 21,
+  "questions": [
+    {
+      "answer": "pants",
+      "difficulty": 1,
+      "explanation": "These 后面通常接复数名词。pants 表示裤子，通常以复数形式使用。",
+      "knowledge_point": "名词复数用法",
+      "options": [
+        "pants",
+        "skirt",
+        "dress",
+        "hat"
+      ],
+      "question": "These ______ are my father's.",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "books",
+      "difficulty": 1,
+      "explanation": "book 是一般规则名词，变复数时在词尾加 -s。",
+      "knowledge_point": "名词复数用法",
+      "options": [],
+      "question": "book 的复数形式是 ______。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 62
+    },
+    {
+      "answer": "boxes",
+      "difficulty": 2,
+      "explanation": "box 以 x 结尾，变复数时通常加 -es，写作 boxes。",
+      "knowledge_point": "名词复数用法",
+      "options": [],
+      "question": "There are three ______ under the table.（box）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 63
+    },
+    {
+      "answer": "babies",
+      "difficulty": 2,
+      "explanation": "baby 以辅音字母加 y 结尾，变复数时去掉 y，加 -ies。",
+      "knowledge_point": "名词复数用法",
+      "options": [],
+      "question": "把 baby 改成复数：______",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 64
+    },
+    {
+      "answer": "children",
+      "difficulty": 2,
+      "explanation": "child 的复数形式不规则，不能在词尾直接加 -s。",
+      "knowledge_point": "名词复数用法",
+      "options": [
+        "childs",
+        "childes",
+        "children",
+        "childrens"
+      ],
+      "question": "Which is the plural form of “child”?",
+      "score": 5,
+      "type": "choice",
+      "id": 65
+    },
+    {
+      "answer": "False",
+      "difficulty": 1,
+      "explanation": "These 表示复数，后面应接 apples，而不是单数 apple。正确句子是 These are red apples.",
+      "knowledge_point": "名词复数用法",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "判断正误：These are red apple.",
+      "score": 5,
+      "type": "true_false",
+      "id": 66
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "忘记给可数名词加复数词尾 -s 或 -es。",
+      "把以辅音字母加 y 结尾的名词直接加 -s；这类名词通常要先把 y 变 i，再加 -es。",
+      "误以为 pants、shoes 等表示成双物品的名词用单数。"
+    ],
+    "core_concept": "名词表示一个人或物时，通常用单数；表示两个或两个以上时，通常用复数。规则变化的名词一般在词尾加 -s 或 -es；也有不规则变化的名词和通常以复数形式出现的名词。",
+    "key_formula": "一个：a/an + 可数名词单数；两个或两个以上：数词或 these/those + 可数名词复数。常见变化：一般加 -s；以 s、x、sh、ch 结尾加 -es；辅音字母 + y 结尾，变 y 为 i 再加 -es。",
+    "point": "名词复数用法",
+    "tips": "先看名词前面的提示词：one、a、an 通常搭配单数；two、three、many、these、those 通常搭配复数。再观察词尾，判断是加 -s、加 -es、改 y 为 -ies，还是使用不规则复数。注意 pants 本身通常用复数，表达数量时可说 a pair of pants。"
+  }
+}

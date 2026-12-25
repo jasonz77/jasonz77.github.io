@@ -1,0 +1,108 @@
+{
+  "id": "chinese-g1down-u1-kp2",
+  "title": "姓氏介绍与拆字法",
+  "bookId": "chinese-g1down",
+  "unitNumber": 1,
+  "unitTitle": "识字（一）",
+  "kpIndex": 1,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "“胡”可以用拆字法介绍为“古月胡”：姓氏“胡”由“古”和“月”组成。因此这个说法正确。",
+      "knowledge_point": "姓氏介绍与拆字法",
+      "options": [],
+      "question": "介绍自己姓“胡”时，可以说“古月胡”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "李",
+      "difficulty": 1,
+      "explanation": "“木子李”中的“木”和“子”合起来组成姓氏“李”，所以答案是“李”。",
+      "knowledge_point": "姓氏介绍与拆字法",
+      "options": [
+        "林",
+        "李",
+        "杰",
+        "村"
+      ],
+      "question": "“木子”合起来是什么姓？",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "吕",
+      "difficulty": 1,
+      "explanation": "姓氏“吕”由两个“口”上下排列组成。“双口”合起来是“吕”，不是外框里面有一个“口”的“回”。",
+      "knowledge_point": "姓氏介绍与拆字法",
+      "options": [
+        "吕",
+        "回",
+        "品",
+        "叶"
+      ],
+      "question": "“双口”合起来是什么姓？",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "张",
+      "difficulty": 2,
+      "explanation": "“弓长张”表示姓氏“张”由“弓”和“长”组成，因此空格里填“张”。",
+      "knowledge_point": "姓氏介绍与拆字法",
+      "options": [],
+      "question": "“弓长”合起来是姓氏（限填1个汉字）：___。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 17
+    },
+    {
+      "answer": "胡",
+      "difficulty": 2,
+      "explanation": "“古月胡”中，姓氏“胡”由“古”和“月”组成；“弓长”对应“张”，“木子”对应“李”，“口天”对应“吴”。因此与“古月”对应的是“胡”。",
+      "knowledge_point": "姓氏介绍与拆字法",
+      "options": [
+        "李",
+        "张",
+        "胡",
+        "吴"
+      ],
+      "question": "哪一个姓氏可以用“古月”来介绍？",
+      "score": 5,
+      "type": "choice",
+      "id": 20
+    },
+    {
+      "answer": "回",
+      "difficulty": 2,
+      "explanation": "题目说明外面是一个框，里面还有一个“口”，这样的字是“回”。“吕”是两个“口”上下排列，形状不同。",
+      "knowledge_point": "姓氏介绍与拆字法",
+      "options": [
+        "吕",
+        "回",
+        "吴",
+        "李"
+      ],
+      "question": "小明要辨认一个字：外面是一个框，里面有一个“口”。这个字是哪个？",
+      "score": 5,
+      "type": "choice",
+      "id": 24
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把“张”拆成“立”和“长”；正确拆法是“弓长张”。",
+      "把“吕”和“回”混淆；“吕”是两个“口”上下排列，“回”是外面一个框、里面一个“口”。",
+      "只看组成部分而忽略排列位置；同样的部件换了位置，可能组成不同的字。"
+    ],
+    "core_concept": "介绍姓氏时，可以用拆字法说出姓氏的组成部分，例如“木子李”“弓长张”“古月胡”“口天吴”；也可以用组词法帮助别人认字。拆字时要说清组成部分，并注意它们在字中的位置。",
+    "key_formula": "拆字介绍示例：木子李、弓长张、古月胡、口天吴；按字的组成部分和排列位置来辨认姓氏。",
+    "point": "姓氏介绍与拆字法",
+    "tips": "先认清姓氏字，再观察它由哪些部分组成，按字形位置说出拆字口诀；最后把部分合起来核对是不是原来的字。"
+  }
+}

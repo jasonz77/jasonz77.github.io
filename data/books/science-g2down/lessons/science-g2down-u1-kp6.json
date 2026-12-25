@@ -1,0 +1,103 @@
+{
+  "id": "science-g2down-u1-kp6",
+  "title": "磁极间的相互作用规律",
+  "bookId": "science-g2down",
+  "unitNumber": 1,
+  "unitTitle": "磁铁",
+  "kpIndex": 5,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "磁极间的相互作用规律是：同极相斥，异极相吸。",
+      "knowledge_point": "磁极间的相互作用规律",
+      "options": [],
+      "question": "两块磁铁相互靠近时，相同的磁极会互相排斥。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "互相排斥",
+      "difficulty": 2,
+      "explanation": "两个N极是同名磁极，同名磁极互相排斥。",
+      "knowledge_point": "磁极间的相互作用规律",
+      "options": [
+        "互相吸引",
+        "互相排斥",
+        "没有反应",
+        "紧紧粘住"
+      ],
+      "question": "把两块磁铁的北极（N）靠近，它们会（    ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 12
+    },
+    {
+      "answer": "地磁场的作用",
+      "difficulty": 1,
+      "explanation": "磁铁静止时指南、指北，是受到地磁场作用的结果。",
+      "knowledge_point": "磁极间的相互作用规律",
+      "options": [
+        "风的影响",
+        "地磁场的作用",
+        "重力的原因",
+        "温度的影响"
+      ],
+      "question": "磁铁静止时一端指南一端指北，是因为（    ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "不同",
+      "difficulty": 2,
+      "explanation": "磁铁互相吸引时，靠近的两端是异名磁极，也就是极性不同。",
+      "knowledge_point": "磁极间的相互作用规律",
+      "options": [],
+      "question": "有两块磁铁，如果它们互相吸引，说明靠近的那两端极性（    ）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 20
+    },
+    {
+      "answer": "吸引",
+      "difficulty": 1,
+      "explanation": "磁极间的基本规律是：同名磁极相斥，异名磁极相吸。",
+      "knowledge_point": "磁极间的相互作用规律",
+      "options": [],
+      "question": "磁铁同极相互排斥，异极相互（    ）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    },
+    {
+      "answer": "互相吸引",
+      "difficulty": 2,
+      "explanation": "S极和N极是异名磁极，异名磁极互相吸引。",
+      "knowledge_point": "磁极间的相互作用规律",
+      "options": [
+        "互相吸引",
+        "互相排斥",
+        "没有反应",
+        "无法判断"
+      ],
+      "question": "把一块磁铁的S极和另一块磁铁的N极靠近，它们会（    ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 36
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把“同极相斥、异极相吸”记反。",
+      "磁铁指南、指北是地磁场作用的结果，不是磁极相互作用规律本身。",
+      "磁铁相吸时，靠近的两端是不同的磁极。"
+    ],
+    "core_concept": "两块磁铁靠近时，同名磁极互相排斥，异名磁极互相吸引。也就是说，N极和N极、S极和S极相斥；N极和S极相吸。",
+    "key_formula": "同极相斥，异极相吸。",
+    "point": "磁极间的相互作用规律",
+    "tips": "记忆口诀：同极相斥，异极相吸。看到两块磁铁互相吸引，就知道靠近的两端是异极；看到它们互相排斥，就知道靠近的两端是同极。"
+  }
+}

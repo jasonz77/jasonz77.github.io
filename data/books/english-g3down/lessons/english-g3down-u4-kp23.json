@@ -1,0 +1,111 @@
+{
+  "id": "english-g3down-u4-kp23",
+  "title": "短语配对",
+  "bookId": "english-g3down",
+  "unitNumber": 4,
+  "unitTitle": "Where is my car?",
+  "kpIndex": 22,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "在玩具盒里",
+      "difficulty": 2,
+      "explanation": "“in the toy box”表示“在玩具盒里”，in 表示“在……里面”。",
+      "knowledge_point": "短语配对",
+      "options": [
+        "在玩具盒上面",
+        "在玩具盒下面",
+        "在玩具盒里",
+        "在玩具盒旁边"
+      ],
+      "question": "“in the toy box”是什么意思？",
+      "score": 5,
+      "type": "choice",
+      "id": 21
+    },
+    {
+      "answer": "在书桌上",
+      "difficulty": 1,
+      "explanation": "“on the desk”表示“在书桌上”，因此选 B。",
+      "knowledge_point": "短语配对",
+      "options": [
+        "在书桌下面",
+        "在书桌上",
+        "在书桌里面",
+        "在书桌旁边"
+      ],
+      "question": "短语“on the desk”是什么意思？",
+      "score": 5,
+      "type": "choice",
+      "id": 136
+    },
+    {
+      "answer": "在墙上",
+      "difficulty": 2,
+      "explanation": "“on the wall”表示“在墙上”，所以正确选项是C。",
+      "knowledge_point": "短语配对",
+      "options": [
+        "在教室里",
+        "在桌子下面",
+        "在墙上",
+        "在桌子上"
+      ],
+      "question": "短语“on the wall”是什么意思？",
+      "score": 5,
+      "type": "choice",
+      "id": 137
+    },
+    {
+      "answer": "在书桌下面",
+      "difficulty": 2,
+      "explanation": "“under the desk”表示“在书桌下面”，所以选项B正确。",
+      "knowledge_point": "短语配对",
+      "options": [
+        "在书桌上",
+        "在书桌下面",
+        "在书桌里",
+        "在书桌旁边"
+      ],
+      "question": "短语“under the desk”是什么意思？",
+      "score": 5,
+      "type": "choice",
+      "id": 138
+    },
+    {
+      "answer": "在猫下面",
+      "difficulty": 1,
+      "explanation": "under 表示“在……下面”，所以 under the cat 是“在猫下面”。",
+      "knowledge_point": "短语配对",
+      "options": [
+        "在猫里面",
+        "在猫上面",
+        "在猫下面"
+      ],
+      "question": "短语 under the cat 的意思是：______。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 139
+    },
+    {
+      "answer": "on the table",
+      "difficulty": 2,
+      "explanation": "“在桌子上”用 on the table 表示。on 表示“在……上面”，the table 表示“桌子”。",
+      "knowledge_point": "短语配对",
+      "options": [],
+      "question": "请用英文写出“在桌子上”：______。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 140
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 in、on、under 的意思混淆：in 表示“在……里面”，on 表示“在……上面”，under 表示“在……下面”。",
+      "只看单个单词，不看整个短语；配对时要把方位词和后面的物品一起理解。"
+    ],
+    "core_concept": "短语配对时，要理解英文短语的整体意思，再找到对应的中文。方位短语通常由方位词和物品组成，例如 in the box（在盒子里）。",
+    "key_formula": "方位词 + the/your + 物品 = 表示位置的短语",
+    "point": "短语配对",
+    "tips": "先认出方位词，再看短语中提到的物品，最后把整个短语翻译成中文。"
+  }
+}

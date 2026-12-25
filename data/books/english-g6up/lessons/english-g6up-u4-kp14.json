@@ -1,0 +1,112 @@
+{
+  "id": "english-g6up-u4-kp14",
+  "title": "Question word",
+  "bookId": "english-g6up",
+  "unitNumber": 4,
+  "unitTitle": "I have a pen pal",
+  "kpIndex": 13,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "Where",
+      "difficulty": 2,
+      "explanation": "询问地点用 Where。",
+      "knowledge_point": "Question word",
+      "options": [
+        "What",
+        "Who",
+        "Where",
+        "How"
+      ],
+      "question": "—________ does he live? —He lives in Canberra.",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "When",
+      "difficulty": 1,
+      "explanation": "答语“On Sunday”表示时间，因此用 When 询问“什么时候”。",
+      "knowledge_point": "Question word",
+      "options": [
+        "Who",
+        "When",
+        "Where",
+        "Why"
+      ],
+      "question": "—________ do you play basketball? —On Sunday.",
+      "score": 5,
+      "type": "choice",
+      "id": 86
+    },
+    {
+      "answer": "Who",
+      "difficulty": 1,
+      "explanation": "答语“my sister”指人物，因此用 Who 询问“谁”。",
+      "knowledge_point": "Question word",
+      "options": [
+        "What",
+        "Who",
+        "When",
+        "How"
+      ],
+      "question": "—________ is that girl? —She is my sister.",
+      "score": 5,
+      "type": "choice",
+      "id": 87
+    },
+    {
+      "answer": "Why",
+      "difficulty": 2,
+      "explanation": "答语说明了原因（因为我累了），所以用 Why 询问“为什么”。",
+      "knowledge_point": "Question word",
+      "options": [
+        "Where",
+        "How",
+        "Why",
+        "Who"
+      ],
+      "question": "—________ are you going to bed early? —Because I am tired.",
+      "score": 5,
+      "type": "choice",
+      "id": 88
+    },
+    {
+      "answer": "What",
+      "difficulty": 2,
+      "explanation": "询问“你最喜欢的颜色是什么”用 What。",
+      "knowledge_point": "Question word",
+      "options": [
+        "What",
+        "When",
+        "Where",
+        "Who"
+      ],
+      "question": "________ is your favourite colour?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 89
+    },
+    {
+      "answer": "How",
+      "difficulty": 2,
+      "explanation": "答语“It is fine”描述天气状况，因此用 How 询问“怎么样”。",
+      "knowledge_point": "Question word",
+      "options": [],
+      "question": "—________ is the weather today? —It is fine.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 90
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把不同疑问词混用：who问人，where问地点，when问时间，why问原因，how问方式或状态。",
+      "疑问词放在句首；如果句中没有be动词或情态动词，通常需要用do、does或did帮助构成疑问句。"
+    ],
+    "core_concept": "疑问词（question words）用于询问特定信息，常见的有what（什么）、who（谁）、where（哪里）、when（什么时候）、why（为什么）和how（怎样）。根据想了解的信息选择合适的疑问词。",
+    "key_formula": "疑问词 + be动词/情态动词 + 主语 + 其他？；疑问词 + do/does/did + 主语 + 动词原形 + 其他？",
+    "point": "Question word",
+    "tips": "先判断题目想询问哪类信息，再选择疑问词。回答地点常用地点名称，回答时间常用时间表达，回答原因常用because引导的句子。"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "id": "english-g5down-u4-kp16",
+  "title": "日常交际",
+  "bookId": "english-g5down",
+  "unitNumber": 4,
+  "unitTitle": "When is the art show?",
+  "kpIndex": 15,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "Yes, it is",
+      "difficulty": 1,
+      "explanation": "问句以“Is”开头，主语是“it”。肯定回答用“Yes, it is.”",
+      "knowledge_point": "日常交际",
+      "options": [
+        "Yes, it is",
+        "Yes, it isn't",
+        "No, it is",
+        "No, it does"
+      ],
+      "question": "Is the singing contest on May 4th? ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "No, it isn't.",
+      "difficulty": 1,
+      "explanation": "问句是“Is it ...?”，否定回答用“No, it isn't.”",
+      "knowledge_point": "日常交际",
+      "options": [
+        "Yes, it is.",
+        "No, it isn't.",
+        "No, it doesn't.",
+        "Yes, it isn't."
+      ],
+      "question": "Is the school trip on June 2nd? No, ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 102
+    },
+    {
+      "answer": "What time",
+      "difficulty": 1,
+      "explanation": "询问具体时间用“What time”，句子可表达为“What time is the party?”",
+      "knowledge_point": "日常交际",
+      "options": [
+        "What time",
+        "What colour",
+        "How many",
+        "Who"
+      ],
+      "question": "你想询问聚会几点开始，应说：______ is the party?",
+      "score": 5,
+      "type": "choice",
+      "id": 103
+    },
+    {
+      "answer": "Thank you.",
+      "difficulty": 1,
+      "explanation": "别人帮助你后，可以礼貌地说“Thank you.”表示感谢。",
+      "knowledge_point": "日常交际",
+      "options": [
+        "Thank you.",
+        "I'm sorry.",
+        "Good night.",
+        "See you."
+      ],
+      "question": "Your friend helps you carry your books. What should you say?",
+      "score": 5,
+      "type": "choice",
+      "id": 104
+    },
+    {
+      "answer": "Can I",
+      "difficulty": 2,
+      "explanation": "请求允许时可以用“Can I ...?”，句首大写，问句末尾用问号。",
+      "knowledge_point": "日常交际",
+      "options": [
+        "Can I",
+        "Do I",
+        "Am I",
+        "Does I"
+      ],
+      "question": "你想借用同学的尺子，可以说：______ use your ruler, please?",
+      "score": 5,
+      "type": "choice",
+      "id": 105
+    },
+    {
+      "answer": "I'd love to.",
+      "difficulty": 2,
+      "explanation": "接受邀请时可以说“I'd love to.”，意思是“我很乐意”。",
+      "knowledge_point": "日常交际",
+      "options": [
+        "I'd love to.",
+        "It's not mine.",
+        "I'm ten.",
+        "You're welcome."
+      ],
+      "question": "“Would you like to play basketball with us?” “______”",
+      "score": 5,
+      "type": "choice",
+      "id": 106
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "一般疑问句的回答要与问句中的主语和助动词保持一致。",
+      "不要把肯定回答写成“Yes, it isn't.”，也不要把“No”与肯定回答搭配。",
+      "在日常交际中，要根据问题内容选择合适、礼貌的表达。"
+    ],
+    "core_concept": "日常交际中，先听懂对方询问的内容，再用合适的句型作答。回答以be动词开头的一般疑问句时，肯定回答常用“Yes, 主语 + be动词.”，否定回答常用“No, 主语 + be动词 + not.”。",
+    "key_formula": "一般疑问句：Be动词 + 主语 + 其他？肯定回答：Yes, 主语 + be动词. 否定回答：No, 主语 + be动词 + not.",
+    "point": "日常交际",
+    "tips": "先找出问句中的主语和be动词，再用相同主语和be动词回答；确认具体信息时，可补充日期、时间或地点。"
+  }
+}

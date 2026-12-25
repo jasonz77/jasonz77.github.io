@@ -1,0 +1,98 @@
+{
+  "id": "g5up-2026-u4-kp6",
+  "title": "旋转的要素与基本特征",
+  "bookId": "g5up-2026",
+  "unitNumber": 4,
+  "unitTitle": "图形的运动",
+  "kpIndex": 5,
+  "kpTotal": 9,
+  "questions": [
+    {
+      "answer": "旋转中心",
+      "difficulty": 1,
+      "explanation": "点O是绕着转动的固定点，叫旋转中心。",
+      "knowledge_point": "旋转的要素与基本特征",
+      "options": [
+        "旋转角度",
+        "平移距离",
+        "旋转中心",
+        "对称轴"
+      ],
+      "question": "描述“指针绕点O顺时针旋转60°”时，点O表示什么？",
+      "type": "choice",
+      "id": 40031,
+      "score": 10
+    },
+    {
+      "answer": "120",
+      "difficulty": 2,
+      "explanation": "从2顺时针到6经过4个大格，4×30＝120°。",
+      "knowledge_point": "旋转的要素与基本特征",
+      "options": [],
+      "question": "普通钟面上，指针从数字2的位置顺时针转到数字6的位置，且不多转一圈。它转了多少度？",
+      "type": "calculation",
+      "id": 40032,
+      "score": 10
+    },
+    {
+      "answer": "90",
+      "difficulty": 2,
+      "explanation": "从9逆时针到6经过9到8、8到7、7到6，共3个大格，3×30＝90°。",
+      "knowledge_point": "旋转的要素与基本特征",
+      "options": [],
+      "question": "一根教学钟面的指针从数字9的位置逆时针转到数字6的位置，且不多转一圈。它转了多少度？",
+      "type": "calculation",
+      "id": 40033,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "旋转不改变图形的形状和大小，所以边长也不变。",
+      "knowledge_point": "旋转的要素与基本特征",
+      "options": [],
+      "question": "一块三角尺绕一个顶点旋转90°后，每条边的长度都不变。这个说法对吗？",
+      "type": "true_false",
+      "id": 40034,
+      "score": 10
+    },
+    {
+      "answer": "2",
+      "difficulty": 2,
+      "explanation": "O是固定端，也是旋转中心。旋转后A到O的距离仍为2米。",
+      "knowledge_point": "旋转的要素与基本特征",
+      "options": [],
+      "question": "一根长2米的直栏杆，一端固定在O，另一端是A。栏杆绕O转过90°后，A到O的距离是多少米？",
+      "type": "calculation",
+      "id": 40035,
+      "score": 10
+    },
+    {
+      "answer": "也绕O顺时针旋转90°",
+      "difficulty": 2,
+      "explanation": "同一次旋转中，各点绕同一中心，按同一方向旋转相同角度。",
+      "knowledge_point": "旋转的要素与基本特征",
+      "options": [
+        "绕O顺时针旋转45°",
+        "只向右平移，不旋转",
+        "绕O逆时针旋转90°",
+        "也绕O顺时针旋转90°"
+      ],
+      "question": "一块硬纸板绕点O顺时针旋转90°。纸板上的红点随纸板转动，纸板上的蓝点不在O处。蓝点怎样运动？",
+      "type": "choice",
+      "id": 40036,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "描述旋转时漏掉中心、方向或角度。",
+      "混淆顺时针和逆时针。",
+      "认为旋转后边长会改变。"
+    ],
+    "core_concept": "描述旋转要说明中心、方向和角度。旋转中心不动，各对应点绕同一个中心按同一方向旋转相同角度；图形形状和大小不变，点到中心的距离不变。",
+    "key_formula": "钟面相邻两个数字之间的夹角为30°。",
+    "point": "旋转的要素与基本特征",
+    "tips": "顺时针与钟表指针正常转动的方向相同；逆时针与它相反。"
+  }
+}

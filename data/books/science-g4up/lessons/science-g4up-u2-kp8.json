@@ -1,0 +1,98 @@
+{
+  "id": "science-g4up-u2-kp8",
+  "title": "食物中的营养成分",
+  "bookId": "science-g4up",
+  "unitNumber": 2,
+  "unitTitle": "呼吸与消化",
+  "kpIndex": 7,
+  "kpTotal": 9,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "维生素和矿物质也是人体必需的营养成分，对调节身体机能很重要。",
+      "knowledge_point": "食物中的营养成分",
+      "options": [],
+      "question": "含有脂肪、蛋白质、糖类的食物才是营养均衡的，维生素不重要。",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "脂肪",
+      "difficulty": 2,
+      "explanation": "脂肪能在纸上留下半透明的油迹，因此可以用这个现象初步判断食物中含有较多脂肪。",
+      "knowledge_point": "食物中的营养成分",
+      "options": [
+        "糖类",
+        "蛋白质",
+        "脂肪",
+        "水"
+      ],
+      "question": "在白纸上涂抹花生种子，留下油迹，说明花生含有较多（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 12
+    },
+    {
+      "answer": "蛋白质",
+      "difficulty": 2,
+      "explanation": "蛋白质是身体生长、构建和修复所需的重要营养成分。",
+      "knowledge_point": "食物中的营养成分",
+      "options": [
+        "糖类",
+        "脂肪",
+        "蛋白质",
+        "矿物质"
+      ],
+      "question": "主要负责构建和修复我们身体的营养成分是（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "脂肪",
+      "difficulty": 1,
+      "explanation": "肥肉中含有较多脂肪，脂肪能在纸上留下油痕。",
+      "knowledge_point": "食物中的营养成分",
+      "options": [],
+      "question": "肥肉里含有丰富的（），能在纸上留下油痕。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "糖类",
+      "difficulty": 1,
+      "explanation": "糖类是身体重要的能量来源之一。米饭、面条等食物中含有较多淀粉，淀粉属于糖类。",
+      "knowledge_point": "食物中的营养成分",
+      "options": [],
+      "question": "米饭中含有较多淀粉，淀粉属于（）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 48
+    },
+    {
+      "answer": "蓝黑色",
+      "difficulty": 2,
+      "explanation": "碘液遇到淀粉会变成蓝黑色，因此滴加碘液可以帮助检验食物中是否含有淀粉。",
+      "knowledge_point": "食物中的营养成分",
+      "options": [],
+      "question": "在食物上滴加碘液，如果出现（），说明食物中含有淀粉。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 49
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "误以为只有糖类、脂肪和蛋白质是营养成分，忽视维生素、矿物质和水。",
+      "把不同营养成分的作用混淆，例如认为脂肪主要负责构建和修复身体。",
+      "误以为一种食物能提供人体所需的全部营养。"
+    ],
+    "core_concept": "食物中含有多种营养成分，主要包括糖类、脂肪、蛋白质、维生素、矿物质和水。不同营养成分对身体的作用不同，均衡摄取各种食物有助于保持健康。",
+    "key_formula": "食物中的主要营养成分：糖类、脂肪、蛋白质、维生素、矿物质和水。",
+    "point": "食物中的营养成分",
+    "tips": "可以用简单实验观察部分营养成分：在白纸上挤压或涂抹食物，留下半透明油迹，说明食物中含有脂肪；用碘液滴在食物上，若变成蓝黑色，说明食物中含有淀粉。糖类可为身体提供能量，脂肪能储存能量，蛋白质有助于身体生长、构建和修复，维生素与矿物质帮助调节身体机能，水也是维持生命活动所必需的。不同食物所含营养成分不同，应合理搭配。"
+  }
+}

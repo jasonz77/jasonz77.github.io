@@ -1,0 +1,116 @@
+{
+  "id": "english-g6down-u5-kp11",
+  "title": "连词用法",
+  "bookId": "english-g6down",
+  "unitNumber": 5,
+  "unitTitle": "Recycle & Review",
+  "kpIndex": 10,
+  "kpTotal": 15,
+  "questions": [
+    {
+      "answer": "After that",
+      "difficulty": 1,
+      "explanation": "叙述事情顺序时，Then之后可以用After that（之后）继续衔接。",
+      "knowledge_point": "连词用法",
+      "options": [
+        "Before",
+        "Yesterday",
+        "After that",
+        "In the morning"
+      ],
+      "question": "____ comes after 'Then' in a story sequence?",
+      "score": 5,
+      "type": "choice",
+      "id": 12
+    },
+    {
+      "answer": "but",
+      "difficulty": 1,
+      "explanation": "前后两部分意思转折：我喜欢苹果，但是我不喜欢香蕉，因此用but。",
+      "knowledge_point": "连词用法",
+      "options": [
+        "and",
+        "but",
+        "because",
+        "or"
+      ],
+      "question": "I like apples, ____ I don't like bananas.",
+      "score": 5,
+      "type": "choice",
+      "id": 66
+    },
+    {
+      "answer": "because",
+      "difficulty": 1,
+      "explanation": "后半句说明他开心的原因，用because连接。",
+      "knowledge_point": "连词用法",
+      "options": [
+        "because",
+        "but",
+        "or",
+        "then"
+      ],
+      "question": "Tom is happy ____ he won the game.",
+      "score": 5,
+      "type": "choice",
+      "id": 67
+    },
+    {
+      "answer": "so",
+      "difficulty": 2,
+      "explanation": "前半句说明原因，后半句说明结果，用so连接，表示“所以”。",
+      "knowledge_point": "连词用法",
+      "options": [
+        "so",
+        "but",
+        "or",
+        "when"
+      ],
+      "question": "It was raining, ____ we stayed at home.",
+      "score": 5,
+      "type": "choice",
+      "id": 68
+    },
+    {
+      "answer": "True",
+      "difficulty": 1,
+      "explanation": "and可以连接意思相近或补充说明的内容，表示“和；并且”。",
+      "knowledge_point": "连词用法",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "在句子“I have a dog and a cat.”中，and表示“和”。",
+      "score": 5,
+      "type": "true_false",
+      "id": 69
+    },
+    {
+      "answer": "or",
+      "difficulty": 1,
+      "explanation": "问对方想要茶还是果汁，是提供选择，因此用or，表示“或者”。",
+      "knowledge_point": "连词用法",
+      "options": [
+        "and",
+        "but",
+        "or",
+        "because"
+      ],
+      "question": "Would you like tea ____ juice?",
+      "score": 5,
+      "type": "choice",
+      "id": 70
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "混淆表示先后顺序的连词和表示原因、转折的连词。",
+      "把because和so在同一句中重复使用，例如：Because it rained, so we stayed home。",
+      "忘记连词连接的句子需要表达清楚、合理的逻辑关系。"
+    ],
+    "core_concept": "连词可以连接单词、短语或句子，帮助表达句子之间的逻辑关系。常见连词包括：and（和；并且）、but（但是）、because（因为）、so（所以）、or（或者）、when（当……时）。叙述事情顺序时，可以使用then（然后）和after that（之后）。",
+    "key_formula": "句子1 + 连词 + 句子2；表达原因时可用“结果 + because + 原因”，表达因果时也可用“原因 + so + 结果”。",
+    "point": "连词用法",
+    "tips": "先判断两部分之间的关系：补充用and，转折用but，选择用or，原因用because，结果用so，时间顺序或时间关系可用then、after that、when。"
+  }
+}

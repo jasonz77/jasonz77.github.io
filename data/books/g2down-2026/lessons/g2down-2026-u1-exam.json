@@ -1,0 +1,93 @@
+{
+  "id": "g2down-2026-u1-exam",
+  "title": "第 1 单元挑战",
+  "bookId": "g2down-2026",
+  "unitNumber": 1,
+  "unitTitle": "有余数的除法",
+  "kpIndex": 6,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "8÷4＝2",
+      "difficulty": 1,
+      "explanation": "总数是8，平均分给4人，求每人几个，用8÷4＝2。",
+      "knowledge_point": "理解平均分与除法算式的联系",
+      "options": [
+        "8÷4＝2",
+        "8÷2＝4",
+        "8＋4＝12",
+        "8－4＝4"
+      ],
+      "question": "8个橘子平均分给4人。求每人分几个，应该列哪个算式？",
+      "type": "choice",
+      "id": 19001,
+      "score": 10
+    },
+    {
+      "answer": "剩下2个梨",
+      "difficulty": 1,
+      "explanation": "14÷3＝4……2，4表示装满4盒，2表示剩下2个梨。",
+      "knowledge_point": "认识有余数的除法及余数",
+      "options": [
+        "每盒装2个梨",
+        "剩下2个梨",
+        "装满2盒",
+        "一共有2个梨"
+      ],
+      "question": "14个梨，每盒装3个，14÷3＝4……2。算式中的余数2表示什么？",
+      "type": "choice",
+      "id": 19002,
+      "score": 10
+    },
+    {
+      "answer": "49",
+      "difficulty": 2,
+      "explanation": "7×7＝49，7×8＝56，超过51，所以商是7。竖式中被除数下面写49，表示7与商7的积；51－49＝2。",
+      "knowledge_point": "用乘法口诀求商并写出商和余数",
+      "options": [],
+      "question": "用竖式计算51÷7，确定商是7后，被除数51下面应写除数与商的积。这个积是多少？",
+      "type": "calculation",
+      "id": 19003,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 1,
+      "explanation": "余数必须小于5，所以最大是4。",
+      "knowledge_point": "理解余数必须小于除数",
+      "options": [],
+      "question": "一道有余数的除法算式中，除数是5，余数最大是多少？只填数字。",
+      "type": "calculation",
+      "id": 19004,
+      "score": 10
+    },
+    {
+      "answer": "5",
+      "difficulty": 2,
+      "explanation": "22÷5＝4……2。4个盒子装满后还剩2辆，还需要1个盒子，共5个。",
+      "knowledge_point": "用有余数除法解决分物与装载问题",
+      "options": [],
+      "question": "22辆玩具车，每个盒子最多装5辆。要全部装下，至少需要几个盒子？只填数字。",
+      "type": "calculation",
+      "id": 19005,
+      "score": 10
+    },
+    {
+      "answer": "圆形",
+      "difficulty": 2,
+      "explanation": "每组有4个图形。28÷4＝7，没有剩余，第28个是第7组的最后一个，是圆形。",
+      "knowledge_point": "用有余数的除法解决周期排列问题",
+      "options": [
+        "五角星",
+        "圆形",
+        "三角形",
+        "正方形"
+      ],
+      "question": "图形从第1个起，按“三角形、正方形、五角星、圆形”一组一组重复排列。第28个是什么图形？",
+      "type": "choice",
+      "id": 19006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

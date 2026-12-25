@@ -1,0 +1,110 @@
+{
+  "id": "english-g5up-u5-kp3",
+  "title": "空间位置的综合描述",
+  "bookId": "english-g5up",
+  "unitNumber": 5,
+  "unitTitle": "There is a big bed",
+  "kpIndex": 2,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "between",
+      "difficulty": 2,
+      "explanation": "表示球在狗和猫这两个参照物之间，用 between；结构为 between A and B。",
+      "knowledge_point": "空间位置的综合描述",
+      "options": [
+        "between",
+        "on",
+        "above",
+        "in"
+      ],
+      "question": "The ball is ______ the dog and the cat.",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "The plant is beside the clock.",
+      "difficulty": 3,
+      "explanation": "连词成句时按“物品 + is + 方位介词 + 参照物”的语序排列：The plant is beside the clock.",
+      "knowledge_point": "空间位置的综合描述",
+      "options": [
+        "The",
+        "is",
+        "plant",
+        "beside",
+        "clock",
+        "the"
+      ],
+      "question": "连词成句：[The, is, plant, beside, clock, the]",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    },
+    {
+      "answer": "behind",
+      "difficulty": 1,
+      "explanation": "behind 表示“在……后面”，句意为书包在椅子后面。",
+      "knowledge_point": "空间位置的综合描述",
+      "options": [
+        "behind",
+        "between",
+        "above",
+        "in"
+      ],
+      "question": "The schoolbag is ______ the chair.（书包在椅子后面。）",
+      "score": 5,
+      "type": "choice",
+      "id": 25
+    },
+    {
+      "answer": "in front of",
+      "difficulty": 2,
+      "explanation": "in front of 表示“在……前面”，句意为自行车在房子前面。",
+      "knowledge_point": "空间位置的综合描述",
+      "options": [
+        "in front of",
+        "beside",
+        "behind",
+        "between"
+      ],
+      "question": "The bike is ______ the house.（自行车在房子前面。）",
+      "score": 5,
+      "type": "choice",
+      "id": 26
+    },
+    {
+      "answer": "The cat is on the box.",
+      "difficulty": 2,
+      "explanation": "表示猫在盒子上面，使用 on；句子按“物品 + is + 方位介词短语 + 参照物”组织。",
+      "knowledge_point": "空间位置的综合描述",
+      "options": [],
+      "question": "连词成句：[the, cat, is, on, the, box]",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 27
+    },
+    {
+      "answer": "The lamp is above the desk.",
+      "difficulty": 3,
+      "explanation": "above 表示“在……上方”，常用于描述物体位于另一物体上方但不强调接触。",
+      "knowledge_point": "空间位置的综合描述",
+      "options": [],
+      "question": "根据中文写句子：台灯在书桌上方。（lamp, above, desk）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 28
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "表示两者之间用 between，通常要搭配 and。",
+      "beside 表示“在……旁边”，不要和 besides（除……之外）混淆。",
+      "描述一个物品的位置时，常用“物品 + is + 方位介词短语”的语序。"
+    ],
+    "core_concept": "用方位介词描述物品之间的位置关系，例如 between（在两者之间）、beside（在……旁边）、in front of（在……前面）、behind（在……后面）和 above（在……上方）。",
+    "key_formula": "物品 + is + 方位介词短语 + 参照物。表示“在A和B之间”时：物品 + is between A and B.",
+    "point": "空间位置的综合描述",
+    "tips": "先找出要描述的物品，再确定它与参照物的关系；最后按“物品 + is + 方位介词短语”的顺序组成句子。between 后面通常连接两个参照物，并用 and 连接。"
+  }
+}

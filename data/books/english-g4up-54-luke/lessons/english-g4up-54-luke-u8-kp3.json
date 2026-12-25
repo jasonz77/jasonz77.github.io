@@ -1,0 +1,115 @@
+{
+  "id": "english-g4up-54-luke-u8-kp3",
+  "title": "读懂天气预报",
+  "bookId": "english-g4up-54-luke",
+  "unitNumber": 8,
+  "unitTitle": "Review",
+  "kpIndex": 2,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "sunny",
+      "difficulty": 1,
+      "explanation": "给定句中的 sunny 表示晴朗；其他三个选项分别表示多云、有风和下雨。",
+      "knowledge_point": "读懂天气预报",
+      "options": [
+        "sunny",
+        "cloudy",
+        "windy",
+        "rain"
+      ],
+      "question": "预报说“It will be sunny in Zhengzhou.”，郑州将是什么天气？",
+      "type": "choice",
+      "id": 80013,
+      "score": 10
+    },
+    {
+      "answer": "Shanghai",
+      "difficulty": 1,
+      "explanation": "多云对应 It will be cloudy in Shanghai.；其余城市分别对应晴、有风和雨。",
+      "knowledge_point": "读懂天气预报",
+      "options": [
+        "Zhengzhou",
+        "Shanghai",
+        "Lanzhou",
+        "Haikou"
+      ],
+      "question": "预报说：“It will be sunny in Zhengzhou. It will be cloudy in Shanghai. It will be windy in Lanzhou. It will rain in Haikou.”哪个城市将多云？",
+      "type": "choice",
+      "id": 80014,
+      "score": 10
+    },
+    {
+      "answer": "几条表示风的斜线",
+      "difficulty": 1,
+      "explanation": "windy 表示有风，应选表示风的符号；太阳、雨滴和雪花分别表示其他天气。",
+      "knowledge_point": "读懂天气预报",
+      "options": [
+        "一个太阳",
+        "云下有雨滴",
+        "几条表示风的斜线",
+        "一片雪花"
+      ],
+      "question": "预报说“It will be windy in Lanzhou.”。若用下列文字描述的符号表示兰州天气，应选哪一种？",
+      "type": "choice",
+      "id": 80015,
+      "score": 10
+    },
+    {
+      "answer": "be",
+      "difficulty": 2,
+      "explanation": "will 后用动词原形 be，构成 will be cloudy；is、are、am 都不是此处所需的原形。",
+      "knowledge_point": "读懂天气预报",
+      "options": [
+        "am",
+        "be",
+        "are",
+        "is"
+      ],
+      "question": "补全句子，表示“上海将多云”：It will ___ cloudy in Shanghai.",
+      "type": "choice",
+      "id": 80016,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "唯一给出的句子只说明海口将下雨，没有提供哈尔滨的天气，不能推出哈尔滨也将下雨。",
+      "knowledge_point": "读懂天气预报",
+      "options": [],
+      "question": "判断正误：如果一份预报只给出“It will rain in Haikou.”，就能确定哈尔滨也将下雨。",
+      "type": "true_false",
+      "id": 80017,
+      "score": 10
+    },
+    {
+      "answer": "rain",
+      "difficulty": 2,
+      "explanation": "rain 在这里作动词，will rain 表示将下雨；其余三个词是形容词，不能直接填入这一结构表达下雨。",
+      "knowledge_point": "读懂天气预报",
+      "options": [
+        "cloudy",
+        "sunny",
+        "rain",
+        "windy"
+      ],
+      "question": "补全预报，表示“海口将下雨”：It will ___ in Haikou.",
+      "type": "choice",
+      "id": 80018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 sunny、cloudy、windy 等形容词直接放在 will 后，漏掉 be。",
+      "把 It will rain. 误写成 It will be rain.；这里 rain 是动词。",
+      "只记住天气词，却将对应城市读错。",
+      "根据城市常见气候猜天气，而不是依据给定预报。",
+      "把地图上标出的全部城市都当成已经有预报；原文没有给哈尔滨补充天气。"
+    ],
+    "core_concept": "Task 3要求理解预报中城市与天气的对应关系，并将信息与地图位置和天气符号匹配。will 表示将来的情况；sunny、cloudy、windy 是天气形容词，要用 will be；rain 在 It will rain. 中作动词。只使用预报明确提供的信息。",
+    "key_formula": "It will be + 天气形容词 + in + 城市. It will rain in + 城市.",
+    "point": "读懂天气预报",
+    "tips": "每读一句就配对记录城市与天气。城市名通常在 in 后，不一定在天气词前面。符号匹配时先辨认晴、多云、有风、雨等含义，不补写原文未说明的预报。"
+  }
+}

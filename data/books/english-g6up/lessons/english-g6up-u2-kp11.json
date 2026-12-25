@@ -1,0 +1,113 @@
+{
+  "id": "english-g6up-u2-kp11",
+  "title": "疑问句",
+  "bookId": "english-g6up",
+  "unitNumber": 2,
+  "unitTitle": "Ways to go to school",
+  "kpIndex": 10,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "How",
+      "difficulty": 2,
+      "explanation": "询问交通方式用How，答语By bike表示“骑自行车”。",
+      "knowledge_point": "疑问句",
+      "options": [
+        "Where",
+        "What",
+        "How",
+        "Who"
+      ],
+      "question": "___ do you go to the park? By bike.",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "Do",
+      "difficulty": 1,
+      "explanation": "主语you的一般现在时一般疑问句用助动词Do开头。",
+      "knowledge_point": "疑问句",
+      "options": [
+        "Do",
+        "Does",
+        "Is",
+        "Are"
+      ],
+      "question": "___ you like English? Yes, I do.",
+      "score": 5,
+      "type": "choice",
+      "id": 74
+    },
+    {
+      "answer": "Where",
+      "difficulty": 1,
+      "explanation": "答语in the library表示地点，询问地点用Where。",
+      "knowledge_point": "疑问句",
+      "options": [
+        "When",
+        "Where",
+        "Who",
+        "Why"
+      ],
+      "question": "___ is your brother? He is in the library.",
+      "score": 5,
+      "type": "choice",
+      "id": 75
+    },
+    {
+      "answer": "Who",
+      "difficulty": 2,
+      "explanation": "答语My mother说明询问的是人物，因此用Who。",
+      "knowledge_point": "疑问句",
+      "options": [
+        "What",
+        "Who",
+        "Where",
+        "How"
+      ],
+      "question": "___ cooks dinner at home? My mother does.",
+      "score": 5,
+      "type": "choice",
+      "id": 76
+    },
+    {
+      "answer": "When",
+      "difficulty": 2,
+      "explanation": "答语At seven o’clock说明时间，询问时间用When。",
+      "knowledge_point": "疑问句",
+      "options": [
+        "Why",
+        "When",
+        "How",
+        "What"
+      ],
+      "question": "___ do you get up? At seven o’clock.",
+      "score": 5,
+      "type": "choice",
+      "id": 77
+    },
+    {
+      "answer": "Does your sister walk to school?",
+      "difficulty": 3,
+      "explanation": "把陈述句改为一般疑问句时，主语your sister是第三人称单数，因此句首用Does；原句中的walk保持原形。",
+      "knowledge_point": "疑问句",
+      "options": [],
+      "question": "将句子改为一般疑问句：Your sister walks to school.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 78
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要混淆疑问词：where问地点，what问事物，how问方式，who问人物，when问时间，why问原因。",
+      "一般疑问句通常用Yes或No回答；特殊疑问句通常需要提供具体信息。",
+      "助动词或be动词已经放在句首时，后面的动词要使用正确形式。"
+    ],
+    "core_concept": "疑问句用于提问。一般疑问句通常以be动词、助动词或情态动词开头；特殊疑问句通常以疑问词开头，再接一般疑问句语序。",
+    "key_formula": "一般疑问句：Be动词/助动词/情态动词 + 主语 + 其他？特殊疑问句：疑问词 + 一般疑问句语序？",
+    "point": "疑问句",
+    "tips": "先判断题目需要询问哪类信息，再选择合适的疑问词；如果是一般疑问句，注意句首使用正确的be动词、助动词或情态动词。"
+  }
+}

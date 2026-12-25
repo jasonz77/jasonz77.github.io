@@ -1,0 +1,93 @@
+{
+  "id": "g2down-54-qingdao-u7-kp3",
+  "title": "两位数乘一位数（一次进位）",
+  "bookId": "g2down-54-qingdao",
+  "unitNumber": 7,
+  "unitTitle": "七 快乐大课间——两位数乘一位数",
+  "kpIndex": 2,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "56",
+      "difficulty": 1,
+      "explanation": "4×4=16，个位写6，向十位进1；1×4+1=5，所以14×4=56。",
+      "knowledge_point": "两位数乘一位数（一次进位）",
+      "options": [],
+      "question": "计算14×4。",
+      "type": "calculation",
+      "id": 70013,
+      "score": 10
+    },
+    {
+      "answer": "92",
+      "difficulty": 1,
+      "explanation": "3×4=12，个位写2，向十位进1；2×4+1=9，所以23×4=92。",
+      "knowledge_point": "两位数乘一位数（一次进位）",
+      "options": [],
+      "question": "计算23×4。",
+      "type": "calculation",
+      "id": 70014,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "8×2=16，向十位进1；4×2+1=9，所以48×2=96，不是86。",
+      "knowledge_point": "两位数乘一位数（一次进位）",
+      "options": [],
+      "question": "判断：48×2=86。",
+      "type": "true_false",
+      "id": 70015,
+      "score": 10
+    },
+    {
+      "answer": "78",
+      "difficulty": 2,
+      "explanation": "9×2=18，个位写8，向十位进1；3×2+1=7，得78。因此两盒共有78张。",
+      "knowledge_point": "两位数乘一位数（一次进位）",
+      "options": [],
+      "question": "每盒有39张卡片，2盒共有多少张？答案以张为单位。",
+      "type": "calculation",
+      "id": 70016,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "7×3=21，个位写1，向十位进2；2×3+2=8，所以27×3=81，不是69。",
+      "knowledge_point": "两位数乘一位数（一次进位）",
+      "options": [],
+      "question": "判断：27×3=69。",
+      "type": "true_false",
+      "id": 70017,
+      "score": 10
+    },
+    {
+      "answer": "十位上，表示3个十",
+      "difficulty": 2,
+      "explanation": "5×6=30，30个一换成3个十，所以应向十位进3。个位写0，1×6+3=9，最终积是90。其余选项的数位或计数单位不正确。",
+      "knowledge_point": "两位数乘一位数（一次进位）",
+      "options": [
+        "个位上，表示3个一",
+        "十位上，表示3个十",
+        "十位上，表示3个一",
+        "百位上，表示3个百"
+      ],
+      "question": "用竖式计算15×6时，先算5×6=30。应向哪个数位进3？这个3表示什么？",
+      "type": "choice",
+      "id": 70018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "个位乘积满十时，只写个位数，忘记向十位进位。",
+      "把个位乘积中的十位数字当成个位数字写下。",
+      "十位乘完后，忘记加上个位进来的数，或把进位数再乘一次。"
+    ],
+    "core_concept": "本小课重点学习积是两位数、个位向十位进位一次的乘法。满10个一可以换成1个十，所以个位乘积满几十，就向十位进几。列竖式时相同数位对齐，从个位乘起；个位写个位乘积的个位数字，再把十位相乘的结果与进位数相加。",
+    "key_formula": "",
+    "point": "两位数乘一位数（一次进位）",
+    "tips": "例如16×4：6×4=24，个位写4，向十位进2；1×4=4，再加2得6，积是64。进位数可以小写在十位旁提醒自己，使用后不要重复加。本小课的练习不混入十位再向百位进位的计算。"
+  }
+}

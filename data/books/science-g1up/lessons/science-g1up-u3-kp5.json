@@ -1,0 +1,97 @@
+{
+  "id": "science-g1up-u3-kp5",
+  "title": "生活中的各种测量工具",
+  "bookId": "science-g1up",
+  "unitNumber": 3,
+  "unitTitle": "比较与测量",
+  "kpIndex": 4,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "地秤是测量体重的工具，测量身高应该使用卷尺。",
+      "knowledge_point": "生活中的各种测量工具",
+      "options": [],
+      "question": "在家里测量爸爸的身高，使用地秤比卷尺更合适。",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "体温枪",
+      "difficulty": 1,
+      "explanation": "体温枪或体温计可以测量人体体温。",
+      "knowledge_point": "生活中的各种测量工具",
+      "options": [
+        "体温枪",
+        "卷尺",
+        "秒表",
+        "天平"
+      ],
+      "question": "医生在给生病的同学检查身体时，通常会用什么来测量体温？",
+      "score": 5,
+      "type": "choice",
+      "id": 11
+    },
+    {
+      "answer": "电子秤",
+      "difficulty": 1,
+      "explanation": "电子秤可以测量蔬菜的质量（生活中常说重量）。",
+      "knowledge_point": "生活中的各种测量工具",
+      "options": [
+        "电子秤",
+        "直尺",
+        "温度计",
+        "纸带"
+      ],
+      "question": "妈妈去菜市场买菜，卖菜的摊主会用什么来测量蔬菜的重量？",
+      "score": 5,
+      "type": "choice",
+      "id": 16
+    },
+    {
+      "answer": "秒表",
+      "difficulty": 1,
+      "explanation": "秒表是测量时间的工具，常用于计量跑步比赛用时。",
+      "knowledge_point": "生活中的各种测量工具",
+      "options": [],
+      "question": "校运会比赛跑步时，老师手里拿着用来计时间的工具叫（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    },
+    {
+      "answer": "直尺",
+      "difficulty": 1,
+      "explanation": "直尺可以测量书本边缘等较短物体的长度。",
+      "knowledge_point": "生活中的各种测量工具",
+      "options": [],
+      "question": "想知道铅笔有多长，可以用（___）来测量。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 29
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "天平是测量物体质量的工具，测量室外温度应该使用温度计。",
+      "knowledge_point": "生活中的各种测量工具",
+      "options": [],
+      "question": "想知道今天有多冷，可以用天平测量温度。",
+      "score": 2,
+      "type": "true_false",
+      "id": 30
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把测量不同事物的工具混用，例如用秤测身高、用尺测体重。",
+      "认为工具越复杂越好；应根据要测量的事物选择合适的工具。"
+    ],
+    "core_concept": "生活中可以用不同工具测量身高、长度、质量（重量）、温度和时间等。测量前要先想清楚测什么，再选择合适的工具。",
+    "key_formula": "测身高或长度用尺；测质量（重量）用秤；测体温或温度用体温计、温度计或体温枪；测时间用钟表或秒表。",
+    "point": "生活中的各种测量工具",
+    "tips": "观察工具的用途：尺上有刻度，常用来量长度；秤用来称质量；温度计用来测温度；秒表常用来测比赛时间。选择工具时，要让工具的用途和测量任务相匹配。"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "english-g5up-54-luke-u8-kp2",
+  "title": "Task 2：周末活动听辨",
+  "bookId": "english-g5up-54-luke",
+  "unitNumber": 8,
+  "unitTitle": "Review",
+  "kpIndex": 1,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "Saturday",
+      "difficulty": 1,
+      "explanation": "Saturday表示星期六；其余选项分别表示星期日、星期一和星期五。",
+      "knowledge_point": "Task 2：周末活动听辨",
+      "options": [
+        "Saturday",
+        "Sunday",
+        "Monday",
+        "Friday"
+      ],
+      "question": "自编听辨材料：I will visit my grandparents on Saturday. 句中表示“星期六”的词是哪一个？",
+      "type": "choice",
+      "id": 80007,
+      "score": 10
+    },
+    {
+      "answer": "看电影",
+      "difficulty": 1,
+      "explanation": "see a film表示看电影；不是踢足球、看望长辈或吃晚饭。",
+      "knowledge_point": "Task 2：周末活动听辨",
+      "options": [
+        "看电影",
+        "踢足球",
+        "看望爷爷奶奶",
+        "吃晚饭"
+      ],
+      "question": "自编听辨材料：On Sunday, I will see a film. 说话人周日将做什么？",
+      "type": "choice",
+      "id": 80008,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "材料明确把play football安排在Saturday，即周六。",
+      "knowledge_point": "Task 2：周末活动听辨",
+      "options": [],
+      "question": "自编听辨材料：I will play football on Saturday. 判断正误：说话人将于周六踢足球。",
+      "type": "true_false",
+      "id": 80009,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "材料中的Sunday是周日，不是周六。",
+      "knowledge_point": "Task 2：周末活动听辨",
+      "options": [],
+      "question": "自编听辨材料：I will have dinner with my family on Sunday. 判断正误：说话人将于周六和家人吃晚饭。",
+      "type": "true_false",
+      "id": 80010,
+      "score": 10
+    },
+    {
+      "answer": "周六看望爷爷奶奶，周日踢足球",
+      "difficulty": 2,
+      "explanation": "Saturday对应visit my grandparents，Sunday对应play football；其余选项交换了时间或改变了活动。",
+      "knowledge_point": "Task 2：周末活动听辨",
+      "options": [
+        "周六看望爷爷奶奶，周日踢足球",
+        "周六踢足球，周日看望爷爷奶奶",
+        "周六看电影，周日踢足球",
+        "周六看望爷爷奶奶，周日看电影"
+      ],
+      "question": "自编听辨材料：On Saturday, I will visit my grandparents. On Sunday, I will play football. 哪项安排与材料完全相符？",
+      "type": "choice",
+      "id": 80011,
+      "score": 10
+    },
+    {
+      "answer": "周日",
+      "difficulty": 2,
+      "explanation": "see a film所在句的时间是Sunday；Saturday安排的是和家人吃晚饭。",
+      "knowledge_point": "Task 2：周末活动听辨",
+      "options": [
+        "周五",
+        "周六",
+        "周日",
+        "周一"
+      ],
+      "question": "自编听辨材料：I will have dinner with my family on Saturday. I will see a film on Sunday. 看电影安排在哪一天？",
+      "type": "choice",
+      "id": 80012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把Saturday与Sunday听混，导致活动与星期对调。",
+      "只记住活动，没有记录活动对应的时间。",
+      "根据教材图片自行认定连线答案，或把自编材料当作教材听力原文。"
+    ],
+    "core_concept": "本任务训练提取周末时间与活动之间的对应关系。Saturday表示星期六，Sunday表示星期日。教材的日期卡为Saturday 9和Sunday 10，活动图涉及看望长辈、看电影、踢足球和家庭用餐；图片本身不能确定音频中的时间分配。听力连线需要根据实际听到的信息作答。",
+    "key_formula": "",
+    "point": "Task 2：周末活动听辨",
+    "tips": "听前辨认星期和活动，听时分别记录“哪一天—做什么”，听后核对是否对调。下面六题均为自编听辨练习的文字版，可由领读者朗读，不是教材音频转写。"
+  }
+}

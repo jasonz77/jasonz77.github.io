@@ -1,0 +1,150 @@
+{
+  "id": "english-g3up-u4-kp1",
+  "title": "动物词汇识记",
+  "bookId": "english-g3up",
+  "unitNumber": 4,
+  "unitTitle": "We love animals",
+  "kpIndex": 0,
+  "kpTotal": 3,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "panda 意为“大熊猫”。",
+      "knowledge_point": "动物词汇识记",
+      "options": [],
+      "question": "单词“panda”的中文意思是“大熊猫”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "pig 意为“猪”，duck 才是“鸭子”。",
+      "knowledge_point": "动物词汇识记",
+      "options": [],
+      "question": "单词“pig”的中文意思是“鸭子”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "green",
+      "difficulty": 1,
+      "explanation": "green 意为“绿色”，是颜色；monkey、tiger 和 bird 都是动物。",
+      "knowledge_point": "动物词汇识记",
+      "options": [
+        "monkey",
+        "tiger",
+        "green",
+        "bird"
+      ],
+      "question": "选出下列单词中不同类的一项：",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "elephant",
+      "difficulty": 1,
+      "explanation": "elephant 意为“大象”，大象有长鼻子。elephant 以元音音素开头，所以前面用 an。",
+      "knowledge_point": "动物词汇识记",
+      "options": [
+        "pig",
+        "elephant",
+        "duck",
+        "cat"
+      ],
+      "question": "Look! It's an ________. It has a long nose.",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "bird",
+      "difficulty": 1,
+      "explanation": "bird 意为“鸟”；bear 意为“熊”，bread 意为“面包”，blue 意为“蓝色”。",
+      "knowledge_point": "动物词汇识记",
+      "options": [
+        "bear",
+        "bird",
+        "bread",
+        "blue"
+      ],
+      "question": "下列哪个单词代表“鸟”？",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "I like pandas.",
+      "difficulty": 1,
+      "explanation": "I like... 表示“我喜欢……”。泛指喜欢熊猫时，可以说 I like pandas.",
+      "knowledge_point": "动物词汇识记",
+      "options": [
+        "I like pandas.",
+        "I have pandas.",
+        "It is a panda.",
+        "Look at the panda."
+      ],
+      "question": "“我喜欢熊猫”用英语表达是：",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "dog",
+      "difficulty": 1,
+      "explanation": "dog 意为“狗”。",
+      "knowledge_point": "动物词汇识记",
+      "options": [],
+      "question": "这是一只狗。It is a ___.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 16
+    },
+    {
+      "answer": "duck",
+      "difficulty": 1,
+      "explanation": "鸭子的叫声常用 quack, quack 来描述，duck 意为“鸭子”。",
+      "knowledge_point": "动物词汇识记",
+      "options": [],
+      "question": "鸭子发出的叫声通常被描述为 quack, quack. 它是 ___。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 19
+    },
+    {
+      "answer": "monkey—猴子；tiger—老虎；panda—熊猫；elephant—大象",
+      "difficulty": 1,
+      "explanation": "monkey 意为“猴子”，tiger 意为“老虎”，panda 意为“熊猫”，elephant 意为“大象”。",
+      "knowledge_point": "动物词汇识记",
+      "options": [
+        "monkey",
+        "tiger",
+        "panda",
+        "elephant",
+        "大象",
+        "熊猫",
+        "老虎",
+        "猴子"
+      ],
+      "question": "将下列英文单词与中文意思匹配：monkey、tiger、panda、elephant。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 20
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 bird（鸟）和 bear（熊）混淆。",
+      "把 pig（猪）和 duck（鸭子）混淆。",
+      "忘记动物单词的拼写，或在句子中漏掉 a/an。"
+    ],
+    "core_concept": "学习并识记常见动物英语单词，理解单词与中文意思的对应关系，并能在简单句子中认读和使用。",
+    "key_formula": "It is a/an + 动物单词.；I like + 动物单词（表示喜欢某类动物时，常用复数形式）。",
+    "point": "动物词汇识记",
+    "tips": "可以把单词和动物图片、叫声或明显特征联系起来记忆。例如，elephant（大象）有长鼻子，duck（鸭子）会 quack。注意辨认单词拼写，并在元音音素开头的单词前使用 an，如 an elephant。"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "id": "english-g4down-54-luke-u6-kp1",
+  "title": "I'm going to Mount Taishan.",
+  "bookId": "english-g4down-54-luke",
+  "unitNumber": 6,
+  "unitTitle": "Unit 6 Travel",
+  "kpIndex": 0,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "I'm going to Shanghai.",
+      "difficulty": 1,
+      "explanation": "该句表达去上海。其余分别表达交通方式、活动和当前月份，不能回答指定目的地。",
+      "knowledge_point": "I'm going to Mount Taishan.",
+      "options": [
+        "I'm going to Shanghai.",
+        "By plane.",
+        "I'm going to learn kung fu.",
+        "It's June now."
+      ],
+      "question": "小美计划去上海。朋友询问她的目的地，她应选哪句话回答？",
+      "type": "choice",
+      "id": 60001,
+      "score": 10
+    },
+    {
+      "answer": "Where",
+      "difficulty": 1,
+      "explanation": "Where询问去哪里；How、What、Who分别询问怎样、什么、谁。",
+      "knowledge_point": "I'm going to Mount Taishan.",
+      "options": [
+        "Where",
+        "How",
+        "What",
+        "Who"
+      ],
+      "question": "要询问今年夏天的目的地，补全问句：“___ are you going this summer?”",
+      "type": "choice",
+      "id": 60002,
+      "score": 10
+    },
+    {
+      "answer": "七月",
+      "difficulty": 1,
+      "explanation": "July表示七月；六月为June，八月为August。",
+      "knowledge_point": "I'm going to Mount Taishan.",
+      "options": [
+        "六月",
+        "八月",
+        "五月",
+        "七月"
+      ],
+      "question": "旅行计划写着“I'm going back to Canada in July.”。这位旅行者计划在几月返回加拿大？",
+      "type": "choice",
+      "id": 60003,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "the Shaolin Temple表示少林寺，不是泰山。",
+      "knowledge_point": "I'm going to Mount Taishan.",
+      "options": [],
+      "question": "“I'm going to the Shaolin Temple.”的意思是“我打算去泰山”。",
+      "type": "true_false",
+      "id": 60004,
+      "score": 10
+    },
+    {
+      "answer": "I'm going back to Canada.",
+      "difficulty": 2,
+      "explanation": "back to表示返回。其余句子分别表示去大连、去加拿大和返回大连，都没有准确表达指定信息。",
+      "knowledge_point": "I'm going to Mount Taishan.",
+      "options": [
+        "I'm going back to Canada.",
+        "I'm going to Dalian.",
+        "I'm going to Canada.",
+        "I'm going back to Dalian."
+      ],
+      "question": "要明确表达“我打算返回加拿大”，地点和“返回”的意思都必须保留，应选哪句？",
+      "type": "choice",
+      "id": 60005,
+      "score": 10
+    },
+    {
+      "answer": "Yes, I am.",
+      "difficulty": 1,
+      "explanation": "问句用Are you开头，肯定回答用Yes, I am。其余分别是否定回答、月份陈述和祝愿。",
+      "knowledge_point": "I'm going to Mount Taishan.",
+      "options": [
+        "Yes, I am.",
+        "No, I'm not.",
+        "It's June now.",
+        "Have a good time!"
+      ],
+      "question": "你已经决定暑假去旅行。朋友问“Are you going to travel?”，你要作肯定回答，应选哪句？",
+      "type": "choice",
+      "id": 60006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把目的地问题回答成交通方式或活动；Where询问去哪里。",
+      "表达去某个地点时漏掉to，如误说“I'm going Dalian.”。",
+      "忽略back的意思；going back to表示返回某地。",
+      "混淆June和July：June是六月，July是七月。"
+    ],
+    "core_concept": "围绕暑假旅行学习询问和表达目的地。“The summer vacation is coming.”表示暑假快到了。“Where are you going this summer?”询问今年夏天去哪里；可回答“I'm going to Dalian.”。询问是否打算旅行可说“Are you going to travel?”，肯定回答为“Yes, I am.”。“I'm going back to Canada in July.”表示打算七月返回加拿大。认识June（六月）和July（七月），结合题目给出的计划判断地点和时间。",
+    "key_formula": "Where are you going this summer? — I'm going to + 地点.",
+    "point": "I'm going to Mount Taishan.",
+    "tips": "回答目的地时用to接地点名；表达“返回”时保留back。月份名称首字母大写，表示“在某月”可用in加月份。"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "english-g3down-u4-kp12",
+  "title": "确认位置",
+  "bookId": "english-g3down",
+  "unitNumber": 4,
+  "unitTitle": "Where is my car?",
+  "kpIndex": 11,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "Yes, it is.",
+      "difficulty": 1,
+      "explanation": "问句是“Is it...?”，肯定回答用“Yes, it is.”",
+      "knowledge_point": "确认位置",
+      "options": [
+        "Yes, it is.",
+        "No, it is.",
+        "Yes, it isn't.",
+        "No, I don't."
+      ],
+      "question": "— Is it in your bag? — ___",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "No, it isn’t.",
+      "difficulty": 1,
+      "explanation": "“Is it...?”的否定回答是“No, it isn’t.”，不能说“No, it is.”",
+      "knowledge_point": "确认位置",
+      "options": [
+        "Yes, it is.",
+        "No, it isn’t.",
+        "Yes, it isn’t.",
+        "No, it don’t."
+      ],
+      "question": "— Is it on the desk?（它不在书桌上。）— ___",
+      "score": 5,
+      "type": "choice",
+      "id": 81
+    },
+    {
+      "answer": "Is it under the chair?",
+      "difficulty": 2,
+      "explanation": "询问“它在椅子下面吗？”可说“Is it under the chair?”，问句以Is开头。",
+      "knowledge_point": "确认位置",
+      "options": [
+        "It is under the chair?",
+        "Is it under the chair?",
+        "Are it under the chair?",
+        "Do it under the chair?"
+      ],
+      "question": "选择正确的问句：它在椅子下面吗？",
+      "score": 5,
+      "type": "choice",
+      "id": 82
+    },
+    {
+      "answer": "on",
+      "difficulty": 1,
+      "explanation": "“on the box”表示“在盒子上面”。",
+      "knowledge_point": "确认位置",
+      "options": [],
+      "question": "The ball is ___ the box.（球在盒子上面。）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 83
+    },
+    {
+      "answer": "Yes, it is.",
+      "difficulty": 1,
+      "explanation": "问句“Is it in the box?”的肯定回答是“Yes, it is.”",
+      "knowledge_point": "确认位置",
+      "options": [],
+      "question": "补全对话：— Is it in the box? — ___",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 84
+    },
+    {
+      "answer": "No, it isn’t. It is under the table.",
+      "difficulty": 2,
+      "explanation": "问句询问物品是否在桌子上；题目说明它在桌子下面，所以先否定回答，再说出实际位置。",
+      "knowledge_point": "确认位置",
+      "options": [],
+      "question": "根据提示补全对话：— Is it on the table? — ___（不在桌子上；它在桌子下面。）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 85
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "肯定回答不能说“Yes, it isn’t.”，否定回答不能说“No, it is.”",
+      "回答时要根据问句中的主语选择相应的代词，如it。",
+      "确认位置时，注意区分in（在……里面）、on（在……上面）和under（在……下面）。"
+    ],
+    "core_concept": "用“Is it + 方位短语？”询问某个物品的位置，并用“Yes, it is.”或“No, it isn’t.”作简短回答。",
+    "key_formula": "— Is it + 方位短语? — Yes, it is. / No, it isn’t.",
+    "point": "确认位置",
+    "tips": "先听清问句中的物品和方位，再根据实际情况选择肯定或否定回答。描述位置时，可用in the bag（在包里）、on the desk（在书桌上）、under the chair（在椅子下面）等短语。"
+  }
+}

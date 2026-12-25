@@ -1,0 +1,93 @@
+{
+  "id": "english-g3down-u4-kp5",
+  "title": "词汇辨析",
+  "bookId": "english-g3down",
+  "unitNumber": 4,
+  "unitTitle": "Where is my car?",
+  "kpIndex": 4,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "desk是书桌，chair才是椅子。",
+      "knowledge_point": "词汇辨析",
+      "options": [],
+      "question": "单词 'desk' 指的是我们坐的椅子。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "cap",
+      "difficulty": 2,
+      "explanation": "cap表示帽子，句子是在询问帽子在哪里。",
+      "knowledge_point": "词汇辨析",
+      "options": [],
+      "question": "Where is my ___? (帽子)",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 19
+    },
+    {
+      "answer": "chair",
+      "difficulty": 1,
+      "explanation": "chair表示椅子，desk表示书桌。",
+      "knowledge_point": "词汇辨析",
+      "options": [
+        "desk",
+        "chair",
+        "cap",
+        "book"
+      ],
+      "question": "Which word means “椅子”?",
+      "score": 2,
+      "type": "choice",
+      "id": 47
+    },
+    {
+      "answer": "书桌",
+      "difficulty": 1,
+      "explanation": "desk的意思是书桌，不是椅子。",
+      "knowledge_point": "词汇辨析",
+      "options": [],
+      "question": "desk的中文意思是____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 48
+    },
+    {
+      "answer": "book",
+      "difficulty": 2,
+      "explanation": "book表示书。句意是“这是我的书”。",
+      "knowledge_point": "词汇辨析",
+      "options": [],
+      "question": "This is my ___. (书)",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 49
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "cap是帽子，chair是椅子，两者表示不同的物品。",
+      "knowledge_point": "词汇辨析",
+      "options": [],
+      "question": "cap和chair都表示椅子。",
+      "score": 2,
+      "type": "true_false",
+      "id": 50
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把desk（书桌）和chair（椅子）混淆。",
+      "把cap（帽子）和其他衣物词汇混淆。",
+      "只记住单词意思，却忽略单词在句子中的用法。"
+    ],
+    "core_concept": "词汇辨析就是分清意思相近或容易混淆的单词，并根据句意选择合适的词。学习时可以把单词和对应的物品、图片或情境联系起来。",
+    "key_formula": "先理解句意，再判断所需词义，最后选择合适的单词。",
+    "point": "词汇辨析",
+    "tips": "用“英文单词—中文意思—生活中的物品”一起记忆。做题时先看句子和括号中的提示，再检查所填单词是否符合句意。"
+  }
+}

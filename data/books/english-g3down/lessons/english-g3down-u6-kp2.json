@@ -1,0 +1,157 @@
+{
+  "id": "english-g3down-u6-kp2",
+  "title": "询问数量的句型应用",
+  "bookId": "english-g3down",
+  "unitNumber": 6,
+  "unitTitle": "How many?",
+  "kpIndex": 1,
+  "kpTotal": 3,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "How many 后面接可数名词复数，应说“How many apples?”。",
+      "knowledge_point": "询问数量的句型应用",
+      "options": [],
+      "question": "How many 后面直接跟名词单数，如：How many apple?",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "birds",
+      "difficulty": 2,
+      "explanation": "How many 用来询问可数事物的数量，后面接名词复数 birds。",
+      "knowledge_point": "询问数量的句型应用",
+      "options": [
+        "bird",
+        "birds",
+        "a bird",
+        "the bird"
+      ],
+      "question": "How many ______ do you see?",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "I have sixteen.",
+      "difficulty": 2,
+      "explanation": "问题用 have 询问拥有的数量，可以用“I have + 数量”回答。",
+      "knowledge_point": "询问数量的句型应用",
+      "options": [
+        "I have sixteen.",
+        "I see sixteen.",
+        "It is sixteen.",
+        "Fine, thanks."
+      ],
+      "question": "—How many balls do you have? —______",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "eleven",
+      "difficulty": 3,
+      "explanation": "表示数量时直接使用基数词 eleven。",
+      "knowledge_point": "询问数量的句型应用",
+      "options": [
+        "no. 11",
+        "eleven",
+        "the eleven",
+        "eleven kite"
+      ],
+      "question": "Look at the kites! I see ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "many",
+      "difficulty": 2,
+      "explanation": "How many 是询问可数事物数量的常用表达。",
+      "knowledge_point": "询问数量的句型应用",
+      "options": [],
+      "question": "How ___ books do you have?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 16
+    },
+    {
+      "type": "matching",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "询问数量的句型应用",
+      "question": "将下列短语与汉语意思配对：",
+      "options": [
+        "how many",
+        "so beautiful",
+        "open it",
+        "have a look",
+        "打开它",
+        "看一看",
+        "多少",
+        "太美了"
+      ],
+      "answer": "A-3,B-4,C-1,D-2",
+      "explanation": "词汇意义配对。",
+      "id": 21
+    },
+    {
+      "answer": "how,many,cats,do,you,see",
+      "difficulty": 2,
+      "explanation": "询问数量的语序是“How many + 名词复数 + do you + 动词原形?”",
+      "knowledge_point": "询问数量的句型应用",
+      "options": [
+        "many",
+        "you",
+        "how",
+        "see",
+        "do",
+        "cats"
+      ],
+      "question": "单词排队：many, you, how, see, do, cats",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "I,have,nineteen,pens",
+      "difficulty": 2,
+      "explanation": "陈述句语序为主语 + 动词 + 数量 + 名词复数。",
+      "knowledge_point": "询问数量的句型应用",
+      "options": [
+        "I",
+        "nineteen",
+        "have",
+        "pens"
+      ],
+      "question": "单词排队：I, nineteen, have, pens",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    },
+    {
+      "answer": "How many apples do you see?",
+      "difficulty": 2,
+      "explanation": "How many 后接可数名词复数 apples，再接 do you 和动词原形 see。",
+      "knowledge_point": "询问数量的句型应用",
+      "options": [],
+      "question": "用所给词语组成正确的句子：see, how, apples, many, you, do",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 24
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "How many 后接可数名词复数，不能直接接单数名词。",
+      "回答数量时通常用基数词；根据问题中的动词选择合适的回答，如 have 对应 have，see 对应 see。",
+      "询问句中注意语序：How many + 名词复数 + do you + 动词原形？"
+    ],
+    "core_concept": "询问可数事物的数量，常用“How many + 可数名词复数 + do/does + 主语 + 动词原形？”回答时可用“主语 + have/see + 数量 + 名词复数”或直接回答数量。",
+    "key_formula": "How many + 可数名词复数 + do/does + 主语 + 动词原形？\n回答：主语 + 动词 + 基数词 + 可数名词复数。",
+    "point": "询问数量的句型应用",
+    "tips": "先找出要询问的可数事物，再用“How many”开头，并将名词变为复数。问句中的 do/does 后接动词原形；回答时根据问题中的动作选择相应动词，并用基数词表示数量。"
+  }
+}

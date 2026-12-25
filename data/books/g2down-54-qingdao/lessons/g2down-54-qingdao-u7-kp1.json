@@ -1,0 +1,98 @@
+{
+  "id": "g2down-54-qingdao-u7-kp1",
+  "title": "整十数乘一位数",
+  "bookId": "g2down-54-qingdao",
+  "unitNumber": 7,
+  "unitTitle": "七 快乐大课间——两位数乘一位数",
+  "kpIndex": 0,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "90",
+      "difficulty": 1,
+      "explanation": "30是3个十，3个十乘3得9个十，就是90。",
+      "knowledge_point": "整十数乘一位数",
+      "options": [],
+      "question": "计算30×3。",
+      "type": "calculation",
+      "id": 70001,
+      "score": 10
+    },
+    {
+      "answer": "320",
+      "difficulty": 1,
+      "explanation": "80是8个十，8个十乘4得32个十，就是320。",
+      "knowledge_point": "整十数乘一位数",
+      "options": [],
+      "question": "计算80×4。",
+      "type": "calculation",
+      "id": 70002,
+      "score": 10
+    },
+    {
+      "answer": "350",
+      "difficulty": 1,
+      "explanation": "5个十乘7得35个十，即350。35漏掉了计数单位“十”，300和400也不等于35个十。",
+      "knowledge_point": "整十数乘一位数",
+      "options": [
+        "300",
+        "400",
+        "35",
+        "350"
+      ],
+      "question": "计算50×7，得数是多少？",
+      "type": "choice",
+      "id": 70003,
+      "score": 10
+    },
+    {
+      "answer": "180",
+      "difficulty": 2,
+      "explanation": "6排共有6个30，列式为30×6。3个十乘6得18个十，即180把。",
+      "knowledge_point": "整十数乘一位数",
+      "options": [],
+      "question": "每排摆30把椅子，摆6排共有多少把？答案以把为单位。",
+      "type": "calculation",
+      "id": 70004,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "80×5得到40个十，就是400，所以等式成立，400末尾的两个0都要保留。",
+      "knowledge_point": "整十数乘一位数",
+      "options": [],
+      "question": "判断：80×5=400。",
+      "type": "true_false",
+      "id": 70005,
+      "score": 10
+    },
+    {
+      "answer": "480",
+      "difficulty": 2,
+      "explanation": "先算40×3=120，再算120×4=480；第二步也可想12个十乘4得48个十。120只完成第一步，160只算了40×4，280不是按顺序计算的结果。",
+      "knowledge_point": "整十数乘一位数",
+      "options": [
+        "120",
+        "160",
+        "280",
+        "480"
+      ],
+      "question": "从40开始，先乘3，再把所得的数乘4，最后得到多少？",
+      "type": "choice",
+      "id": 70006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只算出几个十，直接把这个数当成最后得数，漏掉计数单位“十”。",
+      "认为整十数乘一位数的积一定是两位数。",
+      "积的末尾出现两个0时，误以为多写了0而删去一个。"
+    ],
+    "core_concept": "整十数可以看成几个十。计算整十数乘一位数，就是求几个十的几倍，先算出一共有多少个十，再写出这个数。积可能是两位数，也可能是三位数。乘法还可以用相同加数连加来理解。",
+    "key_formula": "",
+    "point": "整十数乘一位数",
+    "tips": "例如30×3：3个十乘3得9个十，即90；80×5：8个十乘5得40个十，即400。不能只机械地记“添0”，应先说清得到了几个十。连续计算要按题目给定的顺序逐步求出结果。"
+  }
+}

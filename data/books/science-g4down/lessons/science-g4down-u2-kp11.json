@@ -1,0 +1,111 @@
+{
+  "id": "science-g4down-u2-kp11",
+  "title": "电路组件作用",
+  "bookId": "science-g4down",
+  "unitNumber": 2,
+  "unitTitle": "电路",
+  "kpIndex": 10,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "开关",
+      "difficulty": 1,
+      "explanation": "开关通过接通或断开电路，控制电流能否通过。",
+      "knowledge_point": "电路组件作用",
+      "options": [
+        "导线",
+        "开关",
+        "电池",
+        "灯座"
+      ],
+      "question": "电路中控制电流通断的元件是（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "电池",
+      "difficulty": 1,
+      "explanation": "电池是电源，能为电路提供电能；开关负责控制通断。",
+      "knowledge_point": "电路组件作用",
+      "options": [
+        "电池",
+        "导线",
+        "开关",
+        "灯泡"
+      ],
+      "question": "简单电路中，通常负责提供电能的元件是（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 76
+    },
+    {
+      "answer": "导线",
+      "difficulty": 1,
+      "explanation": "导线把电池、开关和灯泡等元件连接起来，形成电流通路。",
+      "knowledge_point": "电路组件作用",
+      "options": [
+        "灯泡",
+        "导线",
+        "开关",
+        "灯座"
+      ],
+      "question": "电路中负责连接各个元件的通常是（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 77
+    },
+    {
+      "answer": "用电器",
+      "difficulty": 2,
+      "explanation": "灯泡是用电器，它使用电能并发光；电池提供电能。",
+      "knowledge_point": "电路组件作用",
+      "options": [
+        "电源",
+        "用电器",
+        "开关",
+        "导线"
+      ],
+      "question": "电路中的灯泡属于（ ），它通电后可以发光。",
+      "score": 5,
+      "type": "choice",
+      "id": 78
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "开关闭合时，电路接通；开关断开时，电路中断。",
+      "knowledge_point": "电路组件作用",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "开关可以控制电路的通断。（ ）",
+      "score": 5,
+      "type": "true_false",
+      "id": 79
+    },
+    {
+      "answer": "电池（或电源）",
+      "difficulty": 2,
+      "explanation": "电池是电源，负责提供电能；导线负责连接，开关负责控制通断。",
+      "knowledge_point": "电路组件作用",
+      "options": [],
+      "question": "电路中，负责提供电能的元件是________。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 80
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为电池负责控制电路通断；电池的作用是提供电能。",
+      "认为灯座能使灯泡发光；灯座主要用于固定灯泡并连接电路。",
+      "忽略导线的作用；导线用来连接电路元件，让电流通过。"
+    ],
+    "core_concept": "简单电路通常由电源、导线、用电器和开关等组成。电源提供电能，导线连接各元件并形成电流通路，用电器把电能转化为光、热等形式，开关控制电路的通断。电路形成闭合回路时，用电器才能工作。",
+    "key_formula": "闭合电路：电流有通路，用电器工作；断开电路：电流通路中断，用电器停止工作。",
+    "point": "电路组件作用",
+    "tips": "观察电路时，可以逐个判断元件的作用：电能从哪里来、各部分怎样连接、哪个元件负责工作、哪个元件控制通断。操作电路时，不要用导线直接连接电池的两端。"
+  }
+}

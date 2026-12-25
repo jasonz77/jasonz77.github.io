@@ -1,0 +1,101 @@
+{
+  "id": "english-g4down-u5-kp20",
+  "title": "特殊疑问句",
+  "bookId": "english-g4down",
+  "unitNumber": 5,
+  "unitTitle": "My clothes",
+  "kpIndex": 19,
+  "kpTotal": 21,
+  "questions": [
+    {
+      "answer": "Whose hat is this?",
+      "difficulty": 2,
+      "explanation": "询问“这是谁的帽子”用 Whose，后面接名词 hat，再按“is + this”的顺序组成句子：Whose hat is this?",
+      "knowledge_point": "特殊疑问句",
+      "options": [
+        "is",
+        "Whose",
+        "this",
+        "hat"
+      ],
+      "question": "连词成句：[is, Whose, this, hat]",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "询问“你叫什么名字”用 What，句子语序为“What + is + your name?”",
+      "knowledge_point": "特殊疑问句",
+      "options": [
+        "A. Where is your name?",
+        "B. What is your name?",
+        "C. Who is your name?"
+      ],
+      "question": "想询问对方的名字，应该说哪一句？",
+      "score": 2,
+      "type": "choice",
+      "id": 117
+    },
+    {
+      "answer": "Where",
+      "difficulty": 1,
+      "explanation": "询问地点用 Where。句子意思是“你的书包在哪里？”",
+      "knowledge_point": "特殊疑问句",
+      "options": [],
+      "question": "填入合适的疑问词：_____ is your schoolbag?",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 118
+    },
+    {
+      "answer": "False",
+      "difficulty": 2,
+      "explanation": "特殊疑问句通常以特殊疑问词开头，并询问具体信息，不能只用 Yes 或 No 作完整回答。",
+      "knowledge_point": "特殊疑问句",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "判断正误：特殊疑问句通常可以只用 Yes 或 No 作完整回答。",
+      "score": 2,
+      "type": "true_false",
+      "id": 119
+    },
+    {
+      "answer": "When does Tom get up?",
+      "difficulty": 2,
+      "explanation": "询问时间用 When。含实义动词的一般现在时特殊疑问句，主语是 Tom 时用 does，后面的动词 get 用原形。",
+      "knowledge_point": "特殊疑问句",
+      "options": [],
+      "question": "将句子改成询问时间的特殊疑问句：Tom gets up at seven.",
+      "score": 4,
+      "type": "fill_blank_text",
+      "id": 120
+    },
+    {
+      "answer": "Who",
+      "difficulty": 2,
+      "explanation": "询问“谁”做了这件事，用 Who。Who 在这里作主语，因此直接接动词 helped。",
+      "knowledge_point": "特殊疑问句",
+      "options": [],
+      "question": "填入合适的疑问词：_____ helped you with your homework?",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 121
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把特殊疑问词放在句子中间，而不是句首。",
+      "忘记在疑问词后使用助动词或 be 动词。",
+      "把特殊疑问句的语序写成陈述句语序。",
+      "回答特殊疑问句时只回答 Yes 或 No，没有提供具体信息。"
+    ],
+    "core_concept": "特殊疑问句用特殊疑问词询问具体信息，通常不能用 Yes 或 No 作完整回答。常见疑问词有 what（什么）、who（谁）、whose（谁的）、where（在哪里）、when（什么时候）和 how（怎样）。",
+    "key_formula": "疑问词 + be 动词/助动词 + 主语 + 其他？；疑问词作主语时，通常用“疑问词 + 动词 + 其他？”",
+    "point": "特殊疑问句",
+    "tips": "先想清楚要询问什么信息，再选择合适的疑问词；接着检查句子中的动词和主语顺序。询问物品所属时，whose 后面可以直接接名词，如 Whose hat is this?"
+  }
+}

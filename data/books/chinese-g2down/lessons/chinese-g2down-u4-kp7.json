@@ -1,0 +1,103 @@
+{
+  "id": "chinese-g2down-u4-kp7",
+  "title": "多音字读音选择",
+  "bookId": "chinese-g2down",
+  "unitNumber": 4,
+  "unitTitle": "童心与想象",
+  "kpIndex": 6,
+  "kpTotal": 9,
+  "questions": [
+    {
+      "answer": "称量重量",
+      "difficulty": 1,
+      "explanation": "“称量重量”中，“称量”的“量”读liáng，表示用秤测定；“重量”的“量”读liàng，表示物体的分量。其余“降雨量、力量、胆量”中的“量”都读liàng。因此，与“降雨量”中的“量”读音不同的是“称量重量”。",
+      "knowledge_point": "多音字读音选择",
+      "options": [
+        "称量重量",
+        "降雨量",
+        "力量",
+        "胆量"
+      ],
+      "question": "下面哪个选项中，出现了读liáng的“量”？",
+      "score": 5,
+      "type": "choice",
+      "id": 11
+    },
+    {
+      "answer": "liàng",
+      "difficulty": 1,
+      "explanation": "“音量”表示声音的大小，“量”表示大小，读liàng，第四声。",
+      "knowledge_point": "多音字读音选择",
+      "options": [],
+      "question": "“音量”中的“量”读______。（只填liáng或liàng）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 41
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "“估量”表示估计、衡量，其中“量”读liáng；“重量”表示物体的分量，其中“量”读liàng。两处读音不同，所以“读音相同”的说法是错的。",
+      "knowledge_point": "多音字读音选择",
+      "options": [],
+      "question": "判断：“估量”和“重量”中的“量”读音相同。",
+      "score": 5,
+      "type": "true_false",
+      "id": 42
+    },
+    {
+      "answer": "饭量",
+      "difficulty": 2,
+      "explanation": "“饭量”表示一个人能吃多少，其中“量”表示分量，读liàng。 “丈量、衡量、测量”中的“量”都表示测量或衡量，读liáng。因此答案是“饭量”。",
+      "knowledge_point": "多音字读音选择",
+      "options": [
+        "丈量",
+        "饭量",
+        "衡量",
+        "测量"
+      ],
+      "question": "下面哪个词语中的“量”读liàng？",
+      "score": 5,
+      "type": "choice",
+      "id": 43
+    },
+    {
+      "answer": "liáng",
+      "difficulty": 2,
+      "explanation": "“测量”表示测定长短、高低等，其中“量”表示测量，读liáng，第二声。",
+      "knowledge_point": "多音字读音选择",
+      "options": [],
+      "question": "“测量”中的“量”读______。（只填liáng或liàng）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 44
+    },
+    {
+      "answer": "衡量",
+      "difficulty": 3,
+      "explanation": "“衡量”表示比较、评定，其中“量”读liáng；“流量”表示流动的数量，“音量”表示声音大小，“饭量”表示能吃的分量，这三个词中的“量”都读liàng。因此，读liáng的是“衡量”。",
+      "knowledge_point": "多音字读音选择",
+      "options": [
+        "流量",
+        "音量",
+        "衡量",
+        "饭量"
+      ],
+      "question": "下面哪个词语中的“量”读liáng？",
+      "score": 5,
+      "type": "choice",
+      "id": 45
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只看“量”字，不联系整个词语的意思判断读音。",
+      "把表示测量、估量的“量”读成liàng；如“丈量”中的“量”读liáng。",
+      "把表示数量、分量或大小的“量”读成liáng；如“饭量”中的“量”读liàng。"
+    ],
+    "core_concept": "“量”是多音字。表示测量、估量时，常读liáng，如“测量、估量”；表示数量、分量或大小时，常读liàng，如“饭量、音量”。判断时要联系词语意思。",
+    "key_formula": "先读完整个词语，再看“量”表示测量、估量，还是数量、分量、大小，最后判断读音。例：“衡量”读liáng，“流量”读liàng。",
+    "point": "多音字读音选择",
+    "tips": "liáng读第二声，liàng读第四声。可以先说词语的意思，再辨读音；不要只凭字形猜读音。"
+  }
+}

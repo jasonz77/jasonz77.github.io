@@ -1,0 +1,110 @@
+{
+  "id": "english-g4up-u2-kp20",
+  "title": "核心词汇译义",
+  "bookId": "english-g4up",
+  "unitNumber": 2,
+  "unitTitle": "My schoolbag",
+  "kpIndex": 19,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "A-4，B-1，C-3，D-2",
+      "difficulty": 1,
+      "explanation": "storybook 是故事书，English book 是英语书，schoolbag 是书包，key 是钥匙。",
+      "knowledge_point": "核心词汇译义",
+      "options": [
+        "storybook",
+        "English book",
+        "schoolbag",
+        "key",
+        "英语书",
+        "钥匙",
+        "书包",
+        "故事书"
+      ],
+      "question": "将下列英文与中文意思连线：A. storybook；B. English book；C. schoolbag；D. key。选项中的中文依次编号为1—4。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 20
+    },
+    {
+      "answer": "故事书",
+      "difficulty": 1,
+      "explanation": "storybook 的意思是“故事书”。",
+      "knowledge_point": "核心词汇译义",
+      "options": [],
+      "question": "storybook 的中文意思是______。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 119
+    },
+    {
+      "answer": "English book",
+      "difficulty": 1,
+      "explanation": "“英语书”用英语说是 English book。",
+      "knowledge_point": "核心词汇译义",
+      "options": [],
+      "question": "“英语书”的英文是______。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 120
+    },
+    {
+      "answer": "书包",
+      "difficulty": 1,
+      "explanation": "schoolbag 的意思是“书包”。",
+      "knowledge_point": "核心词汇译义",
+      "options": [
+        "A. 钥匙",
+        "B. 书包",
+        "C. 故事书",
+        "D. 英语书"
+      ],
+      "question": "schoolbag 的中文意思是什么？",
+      "score": 1,
+      "type": "choice",
+      "id": 121
+    },
+    {
+      "answer": "key",
+      "difficulty": 1,
+      "explanation": "“钥匙”用英语说是 key。",
+      "knowledge_point": "核心词汇译义",
+      "options": [
+        "A. storybook",
+        "B. English book",
+        "C. schoolbag",
+        "D. key"
+      ],
+      "question": "哪个英文单词的意思是“钥匙”？",
+      "score": 1,
+      "type": "choice",
+      "id": 122
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "English book 表示“英语书”，storybook 表示“故事书”，两者意思不同。",
+      "knowledge_point": "核心词汇译义",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "判断正误：English book 的意思是“英语书”。",
+      "score": 1,
+      "type": "true_false",
+      "id": 123
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 storybook（故事书）和 English book（英语书）混淆。",
+      "把 schoolbag（书包）和 key（钥匙）混淆。",
+      "记单词时只记英文或中文，不能准确说出对应意思。"
+    ],
+    "core_concept": "学习并准确理解常见英语词汇的中文意思，能看到英文说出中文，也能根据中文认出英文。",
+    "key_formula": "英文单词 ↔ 中文意思",
+    "point": "核心词汇译义",
+    "tips": "可以把单词写在卡片一面、中文意思写在另一面，先看英文说中文，再看中文回忆英文。遇到容易混淆的词，可把单词与具体物品联系起来记忆。"
+  }
+}

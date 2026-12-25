@@ -1,0 +1,118 @@
+{
+  "id": "english-g4up-u2-kp10",
+  "title": "词义辨析",
+  "bookId": "english-g4up",
+  "unitNumber": 2,
+  "unitTitle": "My schoolbag",
+  "kpIndex": 9,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "storybook",
+      "difficulty": 1,
+      "explanation": "storybook 是“故事书”。故事书里通常有图画和故事，所以符合句意。",
+      "knowledge_point": "词义辨析",
+      "options": [
+        "maths book",
+        "pencil box",
+        "storybook",
+        "ruler"
+      ],
+      "question": "We read pictures and stories in a ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "apple",
+      "difficulty": 1,
+      "explanation": "apple 是“苹果”，是可以吃的水果，符合句意。",
+      "knowledge_point": "词义辨析",
+      "options": [
+        "apple",
+        "chair",
+        "crayon",
+        "clock"
+      ],
+      "question": "I am hungry. I want to eat an ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 69
+    },
+    {
+      "answer": "bed",
+      "difficulty": 1,
+      "explanation": "bed 是“床”。晚上睡觉通常会躺在床上。",
+      "knowledge_point": "词义辨析",
+      "options": [
+        "desk",
+        "bed",
+        "door",
+        "bag"
+      ],
+      "question": "I sleep in my ______ at night.",
+      "score": 5,
+      "type": "choice",
+      "id": 70
+    },
+    {
+      "answer": "rainy",
+      "difficulty": 2,
+      "explanation": "rainy 意为“下雨的”。句子说人们要带雨伞，说明天气可能在下雨。",
+      "knowledge_point": "词义辨析",
+      "options": [
+        "sunny",
+        "rainy",
+        "cold",
+        "warm"
+      ],
+      "question": "It is ______ today. People are carrying umbrellas.",
+      "score": 5,
+      "type": "choice",
+      "id": 71
+    },
+    {
+      "answer": "library",
+      "difficulty": 2,
+      "explanation": "library 是“图书馆”，可以在里面借书。",
+      "knowledge_point": "词义辨析",
+      "options": [
+        "library",
+        "classroom",
+        "kitchen",
+        "playground"
+      ],
+      "question": "We can borrow books from the ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 72
+    },
+    {
+      "answer": "small",
+      "difficulty": 2,
+      "explanation": "small 意为“小的”。句子说盒子装不下这本大书，因此盒子应该很小。",
+      "knowledge_point": "词义辨析",
+      "options": [
+        "big",
+        "small",
+        "long",
+        "new"
+      ],
+      "question": "The box is too ______ for this big book. The book cannot fit inside.",
+      "score": 5,
+      "type": "choice",
+      "id": 73
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只看句子中的单个词，不结合整句意思判断。",
+      "把意思相近或同一类别的单词混淆。",
+      "不注意单词的搭配，例如 read a storybook。"
+    ],
+    "core_concept": "词义辨析就是根据单词本身的意思和句子语境，判断哪个词最符合句意。做题时先读懂整句，再逐一比较选项。",
+    "key_formula": "读懂句意 → 判断所需词义 → 比较选项 → 检查搭配",
+    "point": "词义辨析",
+    "tips": "遇到选择题时，可以先想一想句子描述的是什么事物，再排除意思不符的选项。选好后，把答案放回句子中读一遍，确认意思通顺、搭配自然。"
+  }
+}

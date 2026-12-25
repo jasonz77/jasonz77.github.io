@@ -1,0 +1,114 @@
+{
+  "id": "g6up-2026-u101-kp3",
+  "title": "认识正数、负数和0",
+  "bookId": "g6up-2026",
+  "unitNumber": 101,
+  "unitTitle": "生活中的负数",
+  "unitLabel": "综合与实践",
+  "kpIndex": 2,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "负数",
+      "difficulty": 1,
+      "explanation": "-9是负数，不是正数，也不是0。",
+      "knowledge_point": "认识正数、负数和0",
+      "options": [
+        "既是正数又是负数",
+        "0",
+        "负数",
+        "正数"
+      ],
+      "question": "-9属于下面哪一类？",
+      "type": "choice",
+      "id": 1010013,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "0既不是正数，也不是负数。",
+      "knowledge_point": "认识正数、负数和0",
+      "options": [],
+      "question": "判断：0是正数。",
+      "type": "true_false",
+      "id": 1010014,
+      "score": 10
+    },
+    {
+      "answer": "-2",
+      "difficulty": 1,
+      "explanation": "-2是负数，0既不是正数也不是负数，3和2是正数。",
+      "knowledge_point": "认识正数、负数和0",
+      "options": [
+        "3",
+        "2",
+        "0",
+        "-2"
+      ],
+      "question": "在-2、0、3、2中，哪一个是负数？",
+      "type": "choice",
+      "id": 1010015,
+      "score": 10
+    },
+    {
+      "answer": "0",
+      "difficulty": 1,
+      "explanation": "0既不是正数，也不是负数。-4和-1是负数，2是正数。",
+      "knowledge_point": "认识正数、负数和0",
+      "options": [
+        "0",
+        "-4",
+        "2",
+        "-1"
+      ],
+      "question": "在-4、-1、0、2中，哪一个既不是正数，也不是负数？",
+      "type": "choice",
+      "id": 1010016,
+      "score": 10
+    },
+    {
+      "answer": "低于海平面5米",
+      "difficulty": 1,
+      "explanation": "低于海平面的海拔记作负数，因此海拔-5米表示低于海平面5米。",
+      "knowledge_point": "认识正数、负数和0",
+      "options": [
+        "低于海平面5米",
+        "位于海平面",
+        "低于海平面50米",
+        "高于海平面5米"
+      ],
+      "question": "以海平面为海拔的基准，高于海平面记作正数，低于海平面记作负数。观测点的海拔是-5米，表示什么？",
+      "type": "choice",
+      "id": 1010017,
+      "score": 10
+    },
+    {
+      "answer": "零摄氏度",
+      "difficulty": 1,
+      "explanation": "0℃表示零摄氏度，是零上温度和零下温度的分界，不表示没有温度。",
+      "knowledge_point": "认识正数、负数和0",
+      "options": [
+        "零下2℃",
+        "没有温度",
+        "零摄氏度",
+        "零上2℃"
+      ],
+      "question": "温度计显示0℃，它表示什么？",
+      "type": "choice",
+      "id": 1010018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把0当作正数或负数。",
+      "认为负数的负号可以省略。",
+      "把0℃理解成没有温度。"
+    ],
+    "core_concept": "6、4.7、1/2等是正数，-6、-4.7、-1/2等是负数。正数前的正号可以省略，负数前的负号不能省略。0既不是正数，也不是负数。负号读作“负”，如-4.7读作“负四点七”。",
+    "key_formula": "",
+    "point": "认识正数、负数和0",
+    "tips": "遇到0要单独判断。0℃表示零摄氏度，海拔0米表示位于海平面。正文还介绍了刘徽用红色算筹表示正数、黑色算筹表示负数的方法。"
+  }
+}

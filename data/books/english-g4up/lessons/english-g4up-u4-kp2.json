@@ -1,0 +1,136 @@
+{
+  "id": "english-g4up-u4-kp2",
+  "title": "一般疑问句确认位置",
+  "bookId": "english-g4up",
+  "unitNumber": 4,
+  "unitTitle": "My home",
+  "kpIndex": 1,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "问句中的主语是 she，回答也要用 she。正确回答是“Yes, she is.”",
+      "knowledge_point": "一般疑问句确认位置",
+      "options": [],
+      "question": "回答 'Is she in the study?' 可以用 'Yes, it is.'",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "They are",
+      "difficulty": 2,
+      "explanation": "keys 是复数名词，用 they 指代；复数主语搭配 are。",
+      "knowledge_point": "一般疑问句确认位置",
+      "options": [
+        "It is",
+        "They are",
+        "She is",
+        "He is"
+      ],
+      "question": "—Where are the keys? —______ in the door.",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "No, it isn't.",
+      "difficulty": 2,
+      "explanation": "cat 是单数动物名词，通常用 it 指代。否定回答的结构是“No, 主语 + isn't.”",
+      "knowledge_point": "一般疑问句确认位置",
+      "options": [
+        "No, it is.",
+        "Yes, it isn't.",
+        "No, it isn't.",
+        "Yes, it is not."
+      ],
+      "question": "—Is your cat in the kitchen? —______",
+      "score": 5,
+      "type": "choice",
+      "id": 11
+    },
+    {
+      "answer": "are",
+      "difficulty": 2,
+      "explanation": "books 是复数名词，应搭配 are，因此句子是“Where are my books?”",
+      "knowledge_point": "一般疑问句确认位置",
+      "options": [
+        "is",
+        "am",
+        "are",
+        "be"
+      ],
+      "question": "Where ______ my books?",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "isn't",
+      "difficulty": 2,
+      "explanation": "she 与 is 搭配；否定回答“No, she isn't.”中的 isn't 是 is not 的缩写。",
+      "knowledge_point": "一般疑问句确认位置",
+      "options": [],
+      "question": "Is she in the kitchen? No, she ______.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 17
+    },
+    {
+      "answer": "Where",
+      "difficulty": 2,
+      "explanation": "询问人或物在哪里用疑问词 where。句子是“Where is the cat?”",
+      "knowledge_point": "一般疑问句确认位置",
+      "options": [],
+      "question": "______ is the cat? It's under the bed.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 19
+    },
+    {
+      "answer": "Is she in the study?",
+      "difficulty": 2,
+      "explanation": "一般疑问句中，be 动词放在主语 she 前面，后接地点 in the study。",
+      "knowledge_point": "一般疑问句确认位置",
+      "options": [
+        "she",
+        "in",
+        "the",
+        "Is",
+        "study?"
+      ],
+      "question": "将单词连成句子（注意标点）：",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "No, they aren't.",
+      "difficulty": 3,
+      "explanation": "否定回答中，No 后接主语 they 和 are 的否定形式 aren't。",
+      "knowledge_point": "一般疑问句确认位置",
+      "options": [
+        "No",
+        "they",
+        "aren't."
+      ],
+      "question": "将单词连成句子：",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "回答一般疑问句时，主语要与问句中的主语保持一致；例如问句中的 she，回答也用 she。",
+      "不要混淆单复数：单数名词通常用 it 和 is，复数名词通常用 they 和 are。",
+      "否定回答中，No 后要使用与主语相配的 be 动词形式，如 No, she isn't. 或 No, they aren't。",
+      "询问地点用 where；where 引导的特殊疑问句不使用 Yes 或 No 作答。"
+    ],
+    "core_concept": "用 be 动词的一般疑问句确认人或物是否在某处：把 am、is 或 are 放在句首，后接主语和地点。肯定回答用“Yes, 主语 + be 动词.”；否定回答用“No, 主语 + be 动词 + not.”。询问具体位置时用 Where is/are...?",
+    "key_formula": "确认位置：Is/Are + 主语 + in/on/under... + 地点？— Yes, 主语 + is/are. / No, 主语 + isn't/aren't.；询问位置：Where + is/are + 主语？",
+    "point": "一般疑问句确认位置",
+    "tips": "回答前先看问句中的主语，再判断单复数并选择对应的 be 动词：I 用 am；he、she、it 或单数名词用 is；you、we、they 或复数名词用 are。回答时通常用相应的人称代词代替名词。"
+  }
+}

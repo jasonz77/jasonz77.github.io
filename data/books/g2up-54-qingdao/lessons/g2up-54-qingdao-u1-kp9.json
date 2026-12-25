@@ -1,0 +1,98 @@
+{
+  "id": "g2up-54-qingdao-u1-kp9",
+  "title": "乘法与口诀综合练习",
+  "bookId": "g2up-54-qingdao",
+  "unitNumber": 1,
+  "unitTitle": "一 看杂技——表内乘法（一）",
+  "kpIndex": 8,
+  "kpTotal": 11,
+  "questions": [
+    {
+      "answer": "10",
+      "difficulty": 1,
+      "explanation": "5个2相加是2×5=10。",
+      "knowledge_point": "乘法与口诀综合练习",
+      "options": [],
+      "question": "计算2+2+2+2+2，填整数。",
+      "type": "calculation",
+      "id": 10049,
+      "score": 10
+    },
+    {
+      "answer": "3×4=12，4×3=12",
+      "difficulty": 1,
+      "explanation": "三四十二对应3与4相乘，交换位置后积仍是12。其余选项至少有一道算式的得数错误。",
+      "knowledge_point": "乘法与口诀综合练习",
+      "options": [
+        "3×4=7，4×3=7",
+        "3×4=12，4×3=7",
+        "3×4=7，4×3=12",
+        "3×4=12，4×3=12"
+      ],
+      "question": "哪一组中的两道算式都正确，并且都直接对应口诀“三四十二”？",
+      "type": "choice",
+      "id": 10050,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "3个2相加等于6，3+2等于5，两者不相等。",
+      "knowledge_point": "乘法与口诀综合练习",
+      "options": [],
+      "question": "判断：2+2+2与3+2的结果相同。",
+      "type": "true_false",
+      "id": 10051,
+      "score": 10
+    },
+    {
+      "answer": "5",
+      "difficulty": 2,
+      "explanation": "从2组增加到3组，多了1组，每组5个，所以多5个。",
+      "knowledge_point": "乘法与口诀综合练习",
+      "options": [],
+      "question": "圆片原来有2组，每组5个；现在增加到3组，每组仍有5个。比原来多多少个圆片？以个为单位，填整数。",
+      "type": "calculation",
+      "id": 10052,
+      "score": 10
+    },
+    {
+      "answer": "13",
+      "difficulty": 2,
+      "explanation": "先算2×5=10，再算10+3=13。",
+      "knowledge_point": "乘法与口诀综合练习",
+      "options": [],
+      "question": "计算2×5+3，填整数。",
+      "type": "calculation",
+      "id": 10053,
+      "score": 10
+    },
+    {
+      "answer": "4×5",
+      "difficulty": 2,
+      "explanation": "4个4再加1个4，就是5个4，可写成4×5，结果是20。其他三个算式的结果分别是17、16、25。",
+      "knowledge_point": "乘法与口诀综合练习",
+      "options": [
+        "4×4+1",
+        "4×4",
+        "4×5",
+        "5×5"
+      ],
+      "question": "4+4+4+4+4的结果与哪个算式相同？",
+      "type": "choice",
+      "id": 10054,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "数错连加算式中相同加数的个数。",
+      "没有核对口诀中的两个数和积，就套用相邻口诀。",
+      "增加一整组时只给总数加1，而没有加上每组的数量。"
+    ],
+    "core_concept": "把相同加数连加、乘法算式和乘法口诀联系起来，既理解分组计数，又能用本单元1—5的口诀计算。比较增加一组前后的总数，可以发现总数增加了每组的数量；乘加计算仍应先算乘法。",
+    "key_formula": "2+2+2=2×3=6；3×4+3=3×5=15",
+    "point": "乘法与口诀综合练习",
+    "tips": "先说清有几个相同加数，再列乘法并选口诀。比较两个总数时，先看增加了几组、每组几个。可借助摆学具、涂色和数量儿歌说明理由，不只背得数。"
+  }
+}

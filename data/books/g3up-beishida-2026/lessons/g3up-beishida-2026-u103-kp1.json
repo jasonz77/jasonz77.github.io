@@ -1,0 +1,118 @@
+{
+  "id": "g3up-beishida-2026-u103-kp1",
+  "title": "走进年月日",
+  "bookId": "g3up-beishida-2026",
+  "unitNumber": 103,
+  "unitTitle": "探索年月日的秘密",
+  "unitLabel": "综合实践",
+  "kpIndex": 0,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "type": "choice",
+      "question": "一年有几个月？",
+      "options": [
+        "11",
+        "13",
+        "10",
+        "12"
+      ],
+      "answer": "12",
+      "explanation": "一年12个月。",
+      "knowledge_point": "走进年月日",
+      "difficulty": 1,
+      "score": 10,
+      "id": 1030001
+    },
+    {
+      "type": "choice",
+      "question": "一年有几个季度？",
+      "options": [
+        "3",
+        "12",
+        "4",
+        "6"
+      ],
+      "answer": "4",
+      "explanation": "一年4个季度。",
+      "knowledge_point": "走进年月日",
+      "difficulty": 1,
+      "score": 10,
+      "id": 1030002
+    },
+    {
+      "type": "choice",
+      "question": "平年全年有多少天？",
+      "options": [
+        "354",
+        "365",
+        "366",
+        "360"
+      ],
+      "answer": "365",
+      "explanation": "平年365天。",
+      "knowledge_point": "走进年月日",
+      "difficulty": 1,
+      "score": 10,
+      "id": 1030003
+    },
+    {
+      "type": "choice",
+      "question": "闰年全年有多少天？",
+      "options": [
+        "366",
+        "364",
+        "365",
+        "360"
+      ],
+      "answer": "366",
+      "explanation": "闰年366天。",
+      "knowledge_point": "走进年月日",
+      "difficulty": 1,
+      "score": 10,
+      "id": 1030004
+    },
+    {
+      "type": "choice",
+      "question": "大月有几天？",
+      "options": [
+        "31",
+        "29",
+        "28",
+        "30"
+      ],
+      "answer": "31",
+      "explanation": "大月31天。",
+      "knowledge_point": "走进年月日",
+      "difficulty": 1,
+      "score": 10,
+      "id": 1030005
+    },
+    {
+      "type": "choice",
+      "question": "小月有几天？",
+      "options": [
+        "28",
+        "31",
+        "29",
+        "30"
+      ],
+      "answer": "30",
+      "explanation": "小月30天。",
+      "knowledge_point": "走进年月日",
+      "difficulty": 1,
+      "score": 10,
+      "id": 1030006
+    }
+  ],
+  "knowledge": {
+    "point": "走进年月日",
+    "core_concept": "本课学习走进年月日，结合教材情境理解方法并能解决简单问题。",
+    "key_formula": "见教材例题",
+    "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+    "common_mistakes": [
+      "没有读清题目条件就列式。",
+      "计算后忘记检查或写单位。"
+    ]
+  }
+}

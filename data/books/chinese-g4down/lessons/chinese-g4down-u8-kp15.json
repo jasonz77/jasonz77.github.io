@@ -1,0 +1,108 @@
+{
+  "id": "chinese-g4down-u8-kp15",
+  "title": "词语结构",
+  "bookId": "chinese-g4down",
+  "unitNumber": 8,
+  "unitTitle": "童话世界",
+  "kpIndex": 14,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "平平安安",
+      "difficulty": 2,
+      "explanation": "“平平安安”中第一、二字相同，第三、四字相同，结构是AABB。",
+      "knowledge_point": "词语结构",
+      "options": [
+        "昏头昏脑",
+        "一五一十",
+        "平平安安",
+        "可圈可点"
+      ],
+      "question": "下列属于“AABB”式结构的词语是：",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "白发苍苍",
+      "difficulty": 2,
+      "explanation": "“白发苍苍”末尾两个字相同，结构是ABCC。",
+      "knowledge_point": "词语结构",
+      "options": [
+        "高高兴兴",
+        "白发苍苍",
+        "讨论讨论",
+        "自言自语"
+      ],
+      "question": "下列属于“ABCC”式结构的词语是：",
+      "score": 5,
+      "type": "choice",
+      "id": 94
+    },
+    {
+      "answer": "讨论讨论",
+      "difficulty": 2,
+      "explanation": "“讨论讨论”由“讨论”重复两次组成，属于ABAB式结构。",
+      "knowledge_point": "词语结构",
+      "options": [
+        "红彤彤",
+        "讨论讨论",
+        "来来往往",
+        "无边无际"
+      ],
+      "question": "下列属于“ABAB”式结构的词语是：",
+      "score": 5,
+      "type": "choice",
+      "id": 95
+    },
+    {
+      "answer": "自言自语",
+      "difficulty": 2,
+      "explanation": "“自言自语”中第一、三字相同，第二、四字相同，属于ABAC式结构。",
+      "knowledge_point": "词语结构",
+      "options": [
+        "清清楚楚",
+        "白雪皑皑",
+        "自言自语",
+        "研究研究"
+      ],
+      "question": "下列属于“ABAC”式结构的词语是：",
+      "score": 5,
+      "type": "choice",
+      "id": 96
+    },
+    {
+      "answer": "AABB",
+      "difficulty": 1,
+      "explanation": "“干干净净”中第一、二字都是“干”，第三、四字都是“净”，所以是AABB式。",
+      "knowledge_point": "词语结构",
+      "options": [],
+      "question": "“干干净净”的结构可以写作____。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 97
+    },
+    {
+      "answer": "AABB",
+      "difficulty": 2,
+      "explanation": "“明明白白”中前两个字相同，后两个字相同，属于AABB式结构。",
+      "knowledge_point": "词语结构",
+      "options": [],
+      "question": "“明明白白”属于____式结构。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 98
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只看词语字数，不看字词的排列和重复规律。",
+      "把“AABB”与“ABAB”等重叠形式混淆。",
+      "认为所有四字词语都是一种结构。"
+    ],
+    "core_concept": "词语结构是词语中各部分的组合或重复方式。观察字词是否重复、重复的位置以及词语内部的组合规律，可以辨认常见结构，如AABB、ABAB、ABCC和ABAC等。",
+    "key_formula": "AABB：前两个字相同，后两个字相同，如“平平安安”；ABAB：前后两组分别重复，如“讨论讨论”；ABCC：末两个字相同，如“白发苍苍”；ABAC：第一个和第三个字相同，如“自言自语”。",
+    "point": "词语结构",
+    "tips": "遇到陌生词语，可以从左到右逐字比较：第一、二字是否相同，第三、四字是否相同，或是第一、三字、第二、四字是否相同。不要只凭词语意思或字数判断结构。"
+  }
+}

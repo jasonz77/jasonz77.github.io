@@ -1,0 +1,118 @@
+{
+  "id": "english-g6down-u1-kp15",
+  "title": "逻辑理解",
+  "bookId": "english-g6down",
+  "unitNumber": 1,
+  "unitTitle": "Unit 1 How tall are you?",
+  "kpIndex": 14,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "taller",
+      "difficulty": 2,
+      "explanation": "1.6米比1.55米高，因此A比B高，填比较级 taller。",
+      "knowledge_point": "逻辑理解",
+      "options": [
+        "shorter",
+        "taller",
+        "smaller",
+        "thin"
+      ],
+      "question": "A is 1.6m. B is 1.55m. So A is ____ than B.",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "because",
+      "difficulty": 2,
+      "explanation": "后半句说明他没去公园的原因，因此用 because 表示“因为”。",
+      "knowledge_point": "逻辑理解",
+      "options": [
+        "because",
+        "but",
+        "or",
+        "so"
+      ],
+      "question": "Tom stayed at home ____ it was raining.",
+      "score": 5,
+      "type": "choice",
+      "id": 94
+    },
+    {
+      "answer": "but",
+      "difficulty": 2,
+      "explanation": "前半句说天冷，后半句说他们仍然去踢足球，意思发生转折，用 but。",
+      "knowledge_point": "逻辑理解",
+      "options": [
+        "and",
+        "but",
+        "because",
+        "so"
+      ],
+      "question": "It was cold, ____ we still went out to play football.",
+      "score": 5,
+      "type": "choice",
+      "id": 95
+    },
+    {
+      "answer": "Lucy is taller than Amy.",
+      "difficulty": 2,
+      "explanation": "Lucy 身高145厘米，Amy 身高140厘米，145大于140，所以 Lucy 比 Amy 高。",
+      "knowledge_point": "逻辑理解",
+      "options": [
+        "Lucy is shorter than Amy.",
+        "Lucy is taller than Amy.",
+        "Amy is taller than Lucy.",
+        "Lucy and Amy are the same height."
+      ],
+      "question": "Amy is 140 cm tall. Lucy is 145 cm tall. Which sentence is true?",
+      "score": 5,
+      "type": "choice",
+      "id": 96
+    },
+    {
+      "answer": "so",
+      "difficulty": 2,
+      "explanation": "前句说Ben很累，后句说他早早睡觉，后句是前句导致的结果，用 so 表示“所以”。",
+      "knowledge_point": "逻辑理解",
+      "options": [
+        "but",
+        "because",
+        "so",
+        "or"
+      ],
+      "question": "Ben was very tired, ____ he went to bed early.",
+      "score": 5,
+      "type": "choice",
+      "id": 97
+    },
+    {
+      "answer": "doesn't",
+      "difficulty": 2,
+      "explanation": "句子说Mary喜欢苹果，但不喜欢香蕉。主语Mary是第三人称单数，否定句用 doesn't。",
+      "knowledge_point": "逻辑理解",
+      "options": [
+        "don't",
+        "doesn't",
+        "isn't",
+        "aren't"
+      ],
+      "question": "Mary likes apples, but she ____ like bananas.",
+      "score": 5,
+      "type": "choice",
+      "id": 98
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只看数字的小数位数，不按数值大小比较。",
+      "混淆比较级的含义，例如把 taller（更高）误用为 shorter（更矮）。",
+      "忽略句子中的线索词，如 than（比）和 so（所以）。"
+    ],
+    "core_concept": "逻辑理解是根据句子中的事实和线索，判断信息之间的关系，并选择能使句意成立的答案。做题时先找出已知条件，再判断比较、因果或转折等关系。",
+    "key_formula": "比较身高：数值较大者更高。形容词比较级 + than 表示“比……更……”。",
+    "point": "逻辑理解",
+    "tips": "先圈出关键信息，再判断句子表达的关系；比较数字时看实际数值；最后把选项代入句子，检查意思是否通顺、前后是否一致。"
+  }
+}

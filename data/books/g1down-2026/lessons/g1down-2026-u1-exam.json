@@ -1,0 +1,93 @@
+{
+  "id": "g1down-2026-u1-exam",
+  "title": "第 1 单元挑战",
+  "bookId": "g1down-2026",
+  "unitNumber": 1,
+  "unitTitle": "认识平面图形",
+  "kpIndex": 3,
+  "kpTotal": 3,
+  "questions": [
+    {
+      "answer": "正方形",
+      "difficulty": 1,
+      "explanation": "正方形的4条边一样长，4个角都像方格纸的角。颜色不同不影响图形的名称。长边比短边长的长方形不满足4条边一样长的条件。",
+      "knowledge_point": "辨认长方形、正方形、平行四边形、三角形和圆",
+      "options": [
+        "正方形",
+        "圆",
+        "三角形",
+        "长边比短边长的长方形"
+      ],
+      "question": "小雨把边一样长、角都像方格纸的角的四边形卡片放进同一个盒子。盒子里的卡片颜色各不相同，它们都是什么图形？",
+      "type": "choice",
+      "id": 19001,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 1,
+      "explanation": "正方形有4条边。转动卡片不会改变边的条数。",
+      "knowledge_point": "辨认长方形、正方形、平行四边形、三角形和圆",
+      "options": [],
+      "question": "把一张正方形卡片转动一下，它现在有几条边？",
+      "type": "calculation",
+      "id": 19002,
+      "score": 10
+    },
+    {
+      "answer": "底面是圆的积木",
+      "difficulty": 2,
+      "explanation": "沿圆形底面的边描一圈，可以得到圆。",
+      "knowledge_point": "在生活物体上寻找并描述平面图形",
+      "options": [
+        "底面是长方形的积木",
+        "底面是圆的积木",
+        "底面是三角形的积木",
+        "底面是正方形的积木"
+      ],
+      "question": "下面四块积木的底面都是平的。小安想把一块积木的底面贴在纸上，沿底面的边描出圆，应选哪一块？",
+      "type": "choice",
+      "id": 19003,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "正方形不仅要求4条边一样长，还要求4个角都像方格纸的角。这张卡片的角不满足条件，所以不是正方形。",
+      "knowledge_point": "在生活物体上寻找并描述平面图形",
+      "options": [],
+      "question": "判断对错：一张平整卡片的边界由4条直边围成，4条边一样长，但4个角都不像方格纸的角。这张卡片的形状是正方形。",
+      "type": "true_false",
+      "id": 19004,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 2,
+      "explanation": "每条小鱼用2个三角形，2条小鱼共用2＋2＝4个三角形。",
+      "knowledge_point": "用平面图形进行拼组和图案创作",
+      "options": [],
+      "question": "拼一条小鱼用2个三角形和1个圆。照这样拼2条小鱼，一共要用几个三角形？",
+      "type": "calculation",
+      "id": 19005,
+      "score": 10
+    },
+    {
+      "answer": "2块",
+      "difficulty": 2,
+      "explanation": "一套标准七巧板有7块，其中5块是三角形，另外是1块正方形和1块平行四边形。拿走三角形后，剩下1＋1＝2块。",
+      "knowledge_point": "用平面图形进行拼组和图案创作",
+      "options": [
+        "3块",
+        "2块",
+        "5块",
+        "1块"
+      ],
+      "question": "一套标准七巧板中，小星拿走了全部三角形板。盒子里还剩几块板？",
+      "type": "choice",
+      "id": 19006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

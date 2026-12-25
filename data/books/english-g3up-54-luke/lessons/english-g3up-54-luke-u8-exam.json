@@ -1,0 +1,103 @@
+{
+  "id": "english-g3up-54-luke-u8-exam",
+  "title": "第 8 单元挑战",
+  "bookId": "english-g3up-54-luke",
+  "unitNumber": 8,
+  "unitTitle": "Review",
+  "kpIndex": 6,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "My name’s Tom.",
+      "difficulty": 2,
+      "explanation": "角色姓名是Tom，介绍自己应说“My name’s Tom.”；其余选项分别是在询问姓名、表达喜好或介绍身体部位。",
+      "knowledge_point": "Task 1 Ask and answer.",
+      "options": [
+        "What’s your name?",
+        "I like yellow.",
+        "My name’s Tom.",
+        "This is my face."
+      ],
+      "question": "角色卡上的名字是Tom。扮演这个角色时，哪句话能正确介绍自己的姓名？",
+      "type": "choice",
+      "id": 89001,
+      "score": 10
+    },
+    {
+      "answer": "Nine six one.",
+      "difficulty": 2,
+      "explanation": "按从左到右的顺序，9、6、1分别读作nine、six、one；其余选项都改变了数字顺序。",
+      "knowledge_point": "Task 2 Read and find more.",
+      "options": [
+        "Six nine one.",
+        "Nine one six.",
+        "One six nine.",
+        "Nine six one."
+      ],
+      "question": "一个练习用编号是961。要求从左到右逐位读出，正确读法是哪一项？",
+      "type": "choice",
+      "id": 89002,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "mouth表示嘴，ear表示耳朵，两者意思不同。",
+      "knowledge_point": "Task 3 Find and say.",
+      "options": [],
+      "question": "单词mouth和ear都表示“嘴”。",
+      "type": "true_false",
+      "id": 89003,
+      "score": 10
+    },
+    {
+      "answer": "黄色",
+      "difficulty": 1,
+      "explanation": "yellow表示黄色；这句话表达说话人喜欢黄色，并不是在说明物品数量或姓名。",
+      "knowledge_point": "Task 4 Colour and talk.",
+      "options": [
+        "蓝色",
+        "黄色",
+        "红色",
+        "绿色"
+      ],
+      "question": "一个角色说：“I like yellow.”这个角色明确说自己喜欢哪种颜色？",
+      "type": "choice",
+      "id": 89004,
+      "score": 10
+    },
+    {
+      "answer": "One book and six pens.",
+      "difficulty": 2,
+      "explanation": "一本书用one book，六支钢笔用six pens；其余选项存在单复数或数量对应错误。",
+      "knowledge_point": "Task 5 Read and act.",
+      "options": [
+        "One books and six pen.",
+        "One book and six pens.",
+        "Six books and one pen.",
+        "One book and six pen."
+      ],
+      "question": "捐赠登记卡写着“1本书、6支钢笔”。哪一项与登记内容相符且单复数正确？",
+      "type": "choice",
+      "id": 89005,
+      "score": 10
+    },
+    {
+      "answer": "K, L, M",
+      "difficulty": 2,
+      "explanation": "字母表中K后面依次是L、M；其他选项均调换了这三个字母的顺序。",
+      "knowledge_point": "Task 6 Let’s sing.",
+      "options": [
+        "M, L, K",
+        "K, M, L",
+        "L, K, M",
+        "K, L, M"
+      ],
+      "question": "把字母卡M、K、L按英语字母表的先后顺序排列，应选哪一项？",
+      "type": "choice",
+      "id": 89006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

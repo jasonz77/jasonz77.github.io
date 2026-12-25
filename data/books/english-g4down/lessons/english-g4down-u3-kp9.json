@@ -1,0 +1,111 @@
+{
+  "id": "english-g4down-u3-kp9",
+  "title": "Sentence logic",
+  "bookId": "english-g4down",
+  "unitNumber": 3,
+  "unitTitle": "Weather",
+  "kpIndex": 8,
+  "kpTotal": 16,
+  "questions": [
+    {
+      "answer": "windy",
+      "difficulty": 3,
+      "explanation": "放风筝通常需要有风。句子说天气凉爽并邀请大家去放风筝，因此 windy（有风的）最符合情境。",
+      "knowledge_point": "Sentence logic",
+      "options": [
+        "snowy",
+        "windy",
+        "hot",
+        "rainy"
+      ],
+      "question": "It's cool and ____. Let's fly a kite.",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "umbrella",
+      "difficulty": 2,
+      "explanation": "下雨时带伞可以遮雨，所以 umbrella（雨伞）符合句意。",
+      "knowledge_point": "Sentence logic",
+      "options": [
+        "sunglasses",
+        "umbrella",
+        "skateboard",
+        "kite"
+      ],
+      "question": "It's raining outside. Take your ____ with you.",
+      "score": 5,
+      "type": "choice",
+      "id": 60
+    },
+    {
+      "answer": "hungry",
+      "difficulty": 2,
+      "explanation": "午饭时间到了，大家通常会感到饿，因此 hungry（饿的）最符合情境。",
+      "knowledge_point": "Sentence logic",
+      "options": [
+        "hungry",
+        "sleepy",
+        "thirsty",
+        "cold"
+      ],
+      "question": "It's lunchtime. I'm ____. Let's eat.",
+      "score": 5,
+      "type": "choice",
+      "id": 61
+    },
+    {
+      "answer": "because",
+      "difficulty": 3,
+      "explanation": "后半句说明了不能去公园的原因，用 because（因为）连接原因和结果。",
+      "knowledge_point": "Sentence logic",
+      "options": [
+        "but",
+        "because",
+        "or",
+        "and"
+      ],
+      "question": "We can't go to the park ____ it's raining.",
+      "score": 5,
+      "type": "choice",
+      "id": 62
+    },
+    {
+      "answer": "True",
+      "difficulty": 2,
+      "explanation": "句子说天冷，穿上外套可以保暖，前后意思合理。",
+      "knowledge_point": "Sentence logic",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "It's cold today, so I will wear my coat.",
+      "score": 5,
+      "type": "true_false",
+      "id": 63
+    },
+    {
+      "answer": "so",
+      "difficulty": 3,
+      "explanation": "句子先说 Lucy 很累，再说她早早上床睡觉，后半句是前半句带来的结果，用 so（所以）连接。",
+      "knowledge_point": "Sentence logic",
+      "options": [],
+      "question": "Lucy is very tired, ____ she goes to bed early.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 64
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只看单个词的意思，没有联系整句话的情境。",
+      "忽略句子前后内容之间的逻辑关系。",
+      "选择语法上看似正确、但不符合常识或上下文的答案。"
+    ],
+    "core_concept": "Sentence logic（句子逻辑）是根据句子中的词语、上下文和生活常识，判断句意是否合理，并选择最符合语境的表达。",
+    "key_formula": "读懂句意 → 找出上下文线索 → 联系常识 → 选择逻辑最通顺的答案",
+    "point": "Sentence logic",
+    "tips": "先读完整句话，不要急着选答案。注意 and、but、because 等词提示的关系，也要留意活动、天气、地点和人物之间是否搭配合理。"
+  }
+}

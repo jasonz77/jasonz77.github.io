@@ -1,0 +1,886 @@
+{
+  "bookId": "english-g5down",
+  "subject": "english",
+  "textbook": "英语五年级下册",
+  "stories": [
+    {
+      "id": "english-g5down-s1",
+      "bookId": "english-g5down",
+      "unitNumber": 1,
+      "unitTitle": "My day",
+      "storyIndex": 1,
+      "title": "A Busy Morning for Oliver",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Oliver is a clever puppy and he has a busy day."
+        },
+        {
+          "text": "He usually gets up at 6:30 in the morning."
+        },
+        {
+          "text": "Then he does morning exercises with his owner in the park."
+        },
+        {
+          "text": "Oliver often eats breakfast at 7:30 a.m."
+        },
+        {
+          "text": "After that, he helps clean the floor with a big cloth."
+        },
+        {
+          "text": "When do you go to school, Oliver?"
+        },
+        {
+          "text": "He doesn't go to school, but he plays with a plastic ball."
+        },
+        {
+          "text": "Sometimes he sleeps under the table in the afternoon."
+        },
+        {
+          "text": "He is always happy because he likes his life."
+        },
+        {
+          "text": "Oliver is a very good helper at home."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "Oliver usually gets up at 7:30.",
+          "options": [],
+          "answer": "False",
+          "explanation": "The story says Oliver usually gets up at 6:30, not 7:30."
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "What does Oliver do in the park?",
+          "options": [
+            "He eats a big breakfast.",
+            "He does morning exercises.",
+            "He cleans the floor.",
+            "He goes to school."
+          ],
+          "answer": "He does morning exercises.",
+          "explanation": "The story mentions he does morning exercises with his owner in the park."
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "Oliver cleans the floor with a big ________.",
+          "options": [],
+          "answer": "cloth",
+          "explanation": "The text states he helps clean the floor with a big cloth."
+        }
+      ]
+    },
+    {
+      "id": "english-g5down-s2",
+      "bookId": "english-g5down",
+      "unitNumber": 1,
+      "unitTitle": "My day",
+      "storyIndex": 2,
+      "title": "Zhang Peng's Weekend",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Today is Saturday and Zhang Peng is very busy."
+        },
+        {
+          "text": "He often cleans his room at 9:00 a.m."
+        },
+        {
+          "text": "Usually, he goes for a walk after that."
+        },
+        {
+          "text": "He plays football with his friends in the afternoon."
+        },
+        {
+          "text": "When do you do your homework, Zhang Peng?"
+        },
+        {
+          "text": "I usually do my homework at 7:00 p.m."
+        },
+        {
+          "text": "Sometimes I watch TV with my parents in the evening."
+        },
+        {
+          "text": "I always go to bed at 9:30."
+        },
+        {
+          "text": "My weekend is very hard but fun."
+        },
+        {
+          "text": "I like my busy Saturdays very much."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "fill_blank_text",
+          "question": "Zhang Peng cleans his room at ________ a.m.",
+          "options": [],
+          "answer": "9:00",
+          "explanation": "The text says he often cleans his room at 9:00 a.m."
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "What does Zhang Peng do in the afternoon?",
+          "options": [
+            "He watches TV.",
+            "He goes to bed.",
+            "He plays football.",
+            "He does homework."
+          ],
+          "answer": "He plays football.",
+          "explanation": "The story says he plays football with his friends in the afternoon."
+        },
+        {
+          "id": 3,
+          "type": "true_false",
+          "question": "Zhang Peng always goes to bed at nine thirty.",
+          "options": [],
+          "answer": "True",
+          "explanation": "The story confirms he always goes to bed at 9:30."
+        }
+      ]
+    },
+    {
+      "id": "english-g5down-s3",
+      "bookId": "english-g5down",
+      "unitNumber": 2,
+      "unitTitle": "My favourite season",
+      "storyIndex": 1,
+      "title": "Zhang Peng's Color Palette",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Zhang Peng likes painting pictures of the four seasons."
+        },
+        {
+          "text": "In spring, he paints green grass and beautiful flowers."
+        },
+        {
+          "text": "Today is a sunny day in summer."
+        },
+        {
+          "text": "Which season do you like best?"
+        },
+        {
+          "text": "I like summer best because I can go swimming in the lake."
+        },
+        {
+          "text": "Everything is bright and the trees are green."
+        },
+        {
+          "text": "But my brother likes autumn best."
+        },
+        {
+          "text": "He likes to pick apples with our grandparents on the farm."
+        },
+        {
+          "text": "The brown bread and grapes there are very delicious."
+        },
+        {
+          "text": "He thinks autumn is the best season of all."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "Zhang Peng likes summer because he can go swimming.",
+          "options": [],
+          "answer": "True",
+          "explanation": "The story says 'I like summer best because I can go swimming in the lake.'"
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "What does Zhang Peng's brother like to do in autumn?",
+          "options": [
+            "Go swimming in the lake",
+            "Pick apples on the farm",
+            "Make a big snowman",
+            "Paint green grass"
+          ],
+          "answer": "Pick apples on the farm",
+          "explanation": "The story mentions: 'He likes to pick apples with our grandparents on the farm.'"
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "The story says the grapes and ____ ____ are very delicious.",
+          "options": [],
+          "answer": "brown bread",
+          "explanation": "The text states: 'The brown bread and grapes there are very delicious.'"
+        }
+      ]
+    },
+    {
+      "id": "english-g5down-s4",
+      "bookId": "english-g5down",
+      "unitNumber": 2,
+      "unitTitle": "My favourite season",
+      "storyIndex": 2,
+      "title": "Sarah and the Snowman",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Winter comes and it is very cold now."
+        },
+        {
+          "text": "The ground is all white and beautiful."
+        },
+        {
+          "text": "Sarah puts on her warm clothes."
+        },
+        {
+          "text": "Which season do you like best, Sarah?"
+        },
+        {
+          "text": "I like winter best because I like the snow."
+        },
+        {
+          "text": "I can make a snowman with my friends."
+        },
+        {
+          "text": "Look! My snowman has a big nose and green eyes."
+        },
+        {
+          "text": "We also go on a picnic in the snow."
+        },
+        {
+          "text": "It is great fun to play outside."
+        },
+        {
+          "text": "My mother says spring is too wet for her."
+        },
+        {
+          "text": "She likes the golden colors of autumn."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "Sarah's mother likes spring best.",
+          "options": [],
+          "answer": "False",
+          "explanation": "The story says her mother thinks spring is too wet and she likes autumn."
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "Why does Sarah like winter best?",
+          "options": [
+            "Because she likes the snow",
+            "Because she can pick apples",
+            "Because the flowers are pretty",
+            "Because she likes swimming"
+          ],
+          "answer": "Because she likes the snow",
+          "explanation": "Sarah says: 'I like winter best because I like the snow.'"
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "Sarah and her friends ____ ____ ____ ____ in the snow.",
+          "options": [],
+          "answer": "go on a picnic",
+          "explanation": "The story mentions 'We also go on a picnic in the snow.'"
+        }
+      ]
+    },
+    {
+      "id": "english-g5down-s5",
+      "bookId": "english-g5down",
+      "unitNumber": 3,
+      "unitTitle": "My school calendar",
+      "storyIndex": 1,
+      "title": "Sarah's Busy Year",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Sarah is looking at her new school calendar on the wall."
+        },
+        {
+          "text": "There are many fun things to do this year."
+        },
+        {
+          "text": "The school sports meet is in April."
+        },
+        {
+          "text": "Sarah wants to run and jump in the sun."
+        },
+        {
+          "text": "When is the school trip?"
+        },
+        {
+          "text": "It is in May and the weather is warm."
+        },
+        {
+          "text": "In June, she will have a party for Children's Day."
+        },
+        {
+          "text": "She likes to eat chocolate and chicken for lunch at the party."
+        },
+        {
+          "text": "Summer vacation starts in July and August."
+        },
+        {
+          "text": "She will visit her grandma and wash her clothes."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "The school sports meet is in April.",
+          "options": [],
+          "answer": "True",
+          "explanation": "The story explicitly states 'The school sports meet is in April.'"
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "What is in May according to Sarah's calendar?",
+          "options": [
+            "The school trip",
+            "The sports meet",
+            "Children's Day",
+            "Summer vacation"
+          ],
+          "answer": "The school trip",
+          "explanation": "The text says 'It is in May' referring to the school trip."
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "Sarah likes to eat ____ and chicken for lunch at the party.",
+          "options": [],
+          "answer": "chocolate",
+          "explanation": "The sentence in the story is 'She likes to eat chocolate and chicken for lunch at the party.'"
+        }
+      ]
+    },
+    {
+      "id": "english-g5down-s6",
+      "bookId": "english-g5down",
+      "unitNumber": 3,
+      "unitTitle": "My school calendar",
+      "storyIndex": 2,
+      "title": "Zhang Peng's Favorite Holidays",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Zhang Peng loves Chinese festivals and holidays."
+        },
+        {
+          "text": "New Year's Day is in January."
+        },
+        {
+          "text": "He often goes to the park with his family then."
+        },
+        {
+          "text": "Teachers' Day is in September."
+        },
+        {
+          "text": "He gives his teacher a beautiful shirt and a card."
+        },
+        {
+          "text": "When is China's National Day?"
+        },
+        {
+          "text": "It is in October."
+        },
+        {
+          "text": "His mother says, 'We can go to the beach.'"
+        },
+        {
+          "text": "They see many shells on the sand."
+        },
+        {
+          "text": "Zhang Peng is very happy in autumn."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "Teachers' Day is in October.",
+          "options": [],
+          "answer": "False",
+          "explanation": "The story states Teachers' Day is in September."
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "What does Zhang Peng give his teacher?",
+          "options": [
+            "Some chocolate",
+            "A shirt and a card",
+            "A big cake",
+            "A new calendar"
+          ],
+          "answer": "A shirt and a card",
+          "explanation": "The story says 'He gives his teacher a beautiful shirt and a card.'"
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "National Day is in ____.",
+          "options": [],
+          "answer": "October",
+          "explanation": "The text answers the question 'When is China's National Day?' with 'It is in October.'"
+        }
+      ]
+    },
+    {
+      "id": "english-g5down-s7",
+      "bookId": "english-g5down",
+      "unitNumber": 4,
+      "unitTitle": "When is the art show?",
+      "storyIndex": 1,
+      "title": "Zhu Hui's Special Calendar",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Zhu Hui has a very busy calendar at school."
+        },
+        {
+          "text": "The English party is on April 3rd."
+        },
+        {
+          "text": "The big art show is on May 5th."
+        },
+        {
+          "text": "Zhu Hui needs to draw three beautiful pictures for the show."
+        },
+        {
+          "text": "His mother's birthday is also in May."
+        },
+        {
+          "text": "It is on May 21st."
+        },
+        {
+          "text": "Zhu Hui wants to make a thin card for her."
+        },
+        {
+          "text": "When is the school sports meet?"
+        },
+        {
+          "text": "It is on June 12th."
+        },
+        {
+          "text": "Zhu Hui is happy because he likes these special days."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "The art show is in April.",
+          "options": [],
+          "answer": "False",
+          "explanation": "The story says the art show is on May 5th."
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "When is Zhu Hui's mother's birthday?",
+          "options": [
+            "June 12th",
+            "May 5th",
+            "May 21st",
+            "April 3rd"
+          ],
+          "answer": "May 21st",
+          "explanation": "The text states his mother's birthday is on May 21st."
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "The English party is on _______.",
+          "options": [],
+          "answer": "April 3rd",
+          "explanation": "According to the second sentence, the party is on April 3rd."
+        }
+      ]
+    },
+    {
+      "id": "english-g5down-s8",
+      "bookId": "english-g5down",
+      "unitNumber": 4,
+      "unitTitle": "When is the art show?",
+      "storyIndex": 2,
+      "title": "The Singing Contest",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Zhang Peng and Sarah are good friends."
+        },
+        {
+          "text": "Today is March 1st."
+        },
+        {
+          "text": "They are talking about the school singing contest."
+        },
+        {
+          "text": "When is the singing contest?"
+        },
+        {
+          "text": "It is on March 20th."
+        },
+        {
+          "text": "Sarah's birthday is on the same day."
+        },
+        {
+          "text": "She will be thirteen years old."
+        },
+        {
+          "text": "Zhang Peng will sing a song for her."
+        },
+        {
+          "text": "They both like the music teacher, Miss White."
+        },
+        {
+          "text": "The students are excited for the twentieth of March."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "Sarah's birthday is on March 20th.",
+          "options": [],
+          "answer": "True",
+          "explanation": "The story says the contest is March 20th and her birthday is on the same day."
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "How old will Sarah be?",
+          "options": [
+            "twelve",
+            "thirteen",
+            "twenty",
+            "three"
+          ],
+          "answer": "thirteen",
+          "explanation": "The text mentions she will be thirteen years old."
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "Today is _______.",
+          "options": [],
+          "answer": "March 1st",
+          "explanation": "The second sentence identifies today as March 1st."
+        }
+      ]
+    },
+    {
+      "id": "english-g5down-s9",
+      "bookId": "english-g5down",
+      "unitNumber": 5,
+      "unitTitle": "Whose dog is it?",
+      "storyIndex": 1,
+      "title": "A Day at the Dog Show",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Zhang Peng and Sarah are at a big dog show today."
+        },
+        {
+          "text": "They see many cute dogs run around the park."
+        },
+        {
+          "text": "Look at that small white dog."
+        },
+        {
+          "text": "Whose dog is it?"
+        },
+        {
+          "text": "Sarah says it is hers."
+        },
+        {
+          "text": "The dog is drinking water now."
+        },
+        {
+          "text": "Is that black dog yours, Zhang Peng?"
+        },
+        {
+          "text": "No, it is not mine."
+        },
+        {
+          "text": "The black dog is jump-rope jumping and playing with a ball."
+        },
+        {
+          "text": "Its tail is long and it looks very happy."
+        },
+        {
+          "text": "Oh, those yellow dogs are theirs."
+        },
+        {
+          "text": "They are all having a lot of fun together."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "The small white dog belongs to Sarah.",
+          "options": [],
+          "answer": "True",
+          "explanation": "In the story, Sarah says 'it is hers' referring to the small white dog."
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "What is the black dog doing?",
+          "options": [
+            "It is drinking water.",
+            "It is sleeping under a tree.",
+            "It is jumping and playing with a ball.",
+            "It is eating a big bone."
+          ],
+          "answer": "It is jumping and playing with a ball.",
+          "explanation": "The text states the black dog is 'jump-rope jumping and playing with a ball.'"
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "Whose dogs are the yellow ones?",
+          "options": [],
+          "answer": "theirs",
+          "explanation": "The story says 'those yellow dogs are theirs'."
+        }
+      ]
+    },
+    {
+      "id": "english-g5down-s10",
+      "bookId": "english-g5down",
+      "unitNumber": 5,
+      "unitTitle": "Whose dog is it?",
+      "storyIndex": 2,
+      "title": "The Singing Contest",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Chen Jie is walking in the garden with her friends."
+        },
+        {
+          "text": "Suddenly, they hear a beautiful sound."
+        },
+        {
+          "text": "Is someone singing a song?"
+        },
+        {
+          "text": "Yes, a little bird is singing in the tree."
+        },
+        {
+          "text": "Oliver finds a colorful bag on the pink bench."
+        },
+        {
+          "text": "Whose bag is this?"
+        },
+        {
+          "text": "Is it yours, Chen Jie?"
+        },
+        {
+          "text": "No, my bag is green, so it is not mine."
+        },
+        {
+          "text": "Wu Binbin says, 'It is ours! We forgot it here.'"
+        },
+        {
+          "text": "They are thinking about their lunch inside the bag."
+        },
+        {
+          "text": "Now they are eating and drinking under the tree."
+        },
+        {
+          "text": "They are very happy to find the bag."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "Chen Jie's bag is colorful.",
+          "options": [],
+          "answer": "False",
+          "explanation": "Chen Jie says her bag is green, not the colorful one found on the bench."
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "Who does the bag belong to?",
+          "options": [
+            "Chen Jie",
+            "The bird",
+            "Oliver's teacher",
+            "Wu Binbin and his friend"
+          ],
+          "answer": "Wu Binbin and his friend",
+          "explanation": "Wu Binbin says 'It is ours!', meaning it belongs to him and his group."
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "What is the bird doing in the tree?",
+          "options": [],
+          "answer": "singing",
+          "explanation": "The story mentions 'a little bird is singing in the tree'."
+        }
+      ]
+    },
+    {
+      "id": "english-g5down-s11",
+      "bookId": "english-g5down",
+      "unitNumber": 6,
+      "unitTitle": "Work quietly!",
+      "storyIndex": 1,
+      "title": "A Quiet Visit to the Library",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Today is Sunday morning and the sun is shining."
+        },
+        {
+          "text": "Zhang Peng and John are at the school library."
+        },
+        {
+          "text": "They are looking for some books about space."
+        },
+        {
+          "text": "Zhang Peng sees a sign on the white wall."
+        },
+        {
+          "text": "The sign says, 'Talk quietly' and 'Keep your desk clean'."
+        },
+        {
+          "text": "John is talking to Zhang Peng about a robot."
+        },
+        {
+          "text": "Zhang Peng says, 'Shh, we must follow the rules'."
+        },
+        {
+          "text": "Are they playing games in the library?"
+        },
+        {
+          "text": "No, they are reading silently at the desk."
+        },
+        {
+          "text": "They want to be good students today."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "Zhang Peng and John are in the school library.",
+          "options": [],
+          "answer": "True",
+          "explanation": "The second sentence says they are at the school library."
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "What does the sign on the wall say?",
+          "options": [
+            "No eating",
+            "Talk quietly",
+            "Run fast",
+            "Listen to music"
+          ],
+          "answer": "Talk quietly",
+          "explanation": "The story mentions the sign says 'Talk quietly' and 'Keep your desk clean'."
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "Where are they reading their books?",
+          "options": [],
+          "answer": "at the desk",
+          "explanation": "The text states they are reading silently at the desk."
+        }
+      ]
+    },
+    {
+      "id": "english-g5down-s12",
+      "bookId": "english-g5down",
+      "unitNumber": 6,
+      "unitTitle": "Work quietly!",
+      "storyIndex": 2,
+      "title": "Fun at the Science Museum",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Whose bag is this on the floor?"
+        },
+        {
+          "text": "It is Sarah's, but she is busy now."
+        },
+        {
+          "text": "She is visiting the museum with her brother."
+        },
+        {
+          "text": "They see many people and many cool things."
+        },
+        {
+          "text": "Is her brother running in the hall?"
+        },
+        {
+          "text": "No, he is walking slowly on the right."
+        },
+        {
+          "text": "A teacher says, 'Keep to the right, please'."
+        },
+        {
+          "text": "They also see a sign that says, 'Take turns'."
+        },
+        {
+          "text": "They are waiting for their turn to see the stars."
+        },
+        {
+          "text": "They are having a great time at the museum."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "Sarah's brother is running in the hall.",
+          "options": [],
+          "answer": "False",
+          "explanation": "He is walking slowly on the right, not running."
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "What rule does the teacher say to them?",
+          "options": [
+            "Keep to the right",
+            "Work quietly",
+            "No photos",
+            "Clean the room"
+          ],
+          "answer": "Keep to the right",
+          "explanation": "The teacher explicitly says 'Keep to the right, please' in the story."
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "What does the second sign say?",
+          "options": [],
+          "answer": "Take turns",
+          "explanation": "The text says they see a sign that says 'Take turns'."
+        }
+      ]
+    }
+  ]
+}

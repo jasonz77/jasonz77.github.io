@@ -1,0 +1,98 @@
+{
+  "id": "science-g4up-u3-kp22",
+  "title": "气球动力",
+  "bookId": "science-g4up",
+  "unitNumber": 3,
+  "unitTitle": "运动和力",
+  "kpIndex": 21,
+  "kpTotal": 29,
+  "questions": [
+    {
+      "answer": "减小小车重量",
+      "difficulty": 2,
+      "explanation": "小车较轻时，通常更容易被气球喷气产生的推力带动；在其他条件相同的情况下，减小重量可能帮助小车行驶更远。车轮和地面等因素也会影响结果。",
+      "knowledge_point": "气球动力",
+      "options": [
+        "减小小车重量",
+        "换个更小的气球",
+        "在粗糙地面上跑",
+        "把喷气管折断"
+      ],
+      "question": "气球驱动的小车，如果想让它行驶更远，可以（___）。",
+      "score": 5,
+      "type": "choice",
+      "id": 16
+    },
+    {
+      "answer": "向前",
+      "difficulty": 1,
+      "explanation": "气球里的空气向后喷出，小车受到的推力方向与喷气方向相反，因此向前运动。",
+      "knowledge_point": "气球动力",
+      "options": [],
+      "question": "气球小车的空气向后喷出，小车受到的推力使它向（___）运动。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 135
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "喷出的空气向后，小车受到向前的推力，这是气球小车运动的基本原理。",
+      "knowledge_point": "气球动力",
+      "options": [],
+      "question": "气球小车是靠喷出的空气向后运动时产生的推力向前行驶的。（对或错）",
+      "score": 5,
+      "type": "true_false",
+      "id": 136
+    },
+    {
+      "answer": "C",
+      "difficulty": 2,
+      "explanation": "平整的地面通常比粗糙地面带来更小的摩擦阻力，车轮也更容易滚动；还要注意喷气口朝后。",
+      "knowledge_point": "气球动力",
+      "options": [
+        "把喷气口朝前",
+        "让车轮卡住",
+        "选择较平整的地面",
+        "用手按住小车"
+      ],
+      "question": "下面哪种做法更有利于气球小车顺利前进？",
+      "score": 5,
+      "type": "choice",
+      "id": 137
+    },
+    {
+      "answer": "喷气口朝前",
+      "difficulty": 2,
+      "explanation": "喷气口朝前时，空气向前喷出，小车受到的推力方向会朝后，不利于小车向前行驶。",
+      "knowledge_point": "气球动力",
+      "options": [],
+      "question": "把气球固定在小车上时，如果希望小车向前运动，喷气口不能朝（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 138
+    },
+    {
+      "answer": "小车A",
+      "difficulty": 2,
+      "explanation": "在气球大小、地面和其他条件相同的情况下，车轮转动灵活的小车受到的阻碍较小，通常更容易行驶得远。",
+      "knowledge_point": "气球动力",
+      "options": [],
+      "question": "两辆气球小车使用相同大小的气球，在同一平整地面上行驶。小车A的车轮转动灵活，小车B的车轮较紧。通常哪辆车更容易行驶得远？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 139
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为气球小车是被气球“拉”着前进的。",
+      "认为气球越大，小车一定跑得越远，忽略了小车重量、轮子和地面等因素。",
+      "忽略地面和车轮之间的摩擦会影响小车行驶。"
+    ],
+    "core_concept": "气球里的空气从喷气口向后喷出时，会给小车一个向前的推力，使小车前进。这是气球动力的基本原理。气球小车行驶的距离还会受到气球大小、喷气口方向、小车重量、车轮转动是否灵活以及地面摩擦等因素影响。",
+    "key_formula": "气体向后喷出 → 小车受到向前的推力 → 小车前进",
+    "point": "气球动力",
+    "tips": "做实验时，每次只改变一个条件，例如气球大小或小车重量，并在相同地面上多次测量行驶距离，这样更容易判断该条件的影响。"
+  }
+}

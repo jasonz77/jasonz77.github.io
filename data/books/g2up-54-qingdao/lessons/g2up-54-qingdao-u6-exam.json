@@ -1,0 +1,98 @@
+{
+  "id": "g2up-54-qingdao-u6-exam",
+  "title": "第 6 单元挑战",
+  "bookId": "g2up-54-qingdao",
+  "unitNumber": 6,
+  "unitTitle": "六 制作标本——表内除法",
+  "kpIndex": 14,
+  "kpTotal": 14,
+  "questions": [
+    {
+      "answer": "3",
+      "difficulty": 1,
+      "explanation": "三三得九，9÷3=3。其余选项与3相乘都不等于9。",
+      "knowledge_point": "用2—5的乘法口诀求商",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "question": "9枚棋子，每盒放3枚，全部装完需要几盒？",
+      "type": "choice",
+      "id": 69001,
+      "score": 10
+    },
+    {
+      "answer": "8",
+      "difficulty": 1,
+      "explanation": "每袋装9粒，求袋数，用总粒数除以每袋粒数：72÷9=8，需要8袋。",
+      "knowledge_point": "表内除法的生活应用",
+      "options": [],
+      "question": "把72粒种子全部装袋，每袋装9粒，需要几袋？以袋为单位，只填写整数。",
+      "type": "calculation",
+      "id": 69002,
+      "score": 10
+    },
+    {
+      "answer": "7",
+      "difficulty": 1,
+      "explanation": "求每组人数，用总人数除以组数：35÷5=7（人）。",
+      "knowledge_point": "热闹的公园：回顾整理",
+      "options": [
+        "7",
+        "5",
+        "6",
+        "8"
+      ],
+      "question": "35名同学平均分成5组做游戏，每组有多少人？",
+      "type": "choice",
+      "id": 69003,
+      "score": 10
+    },
+    {
+      "answer": "被除数",
+      "difficulty": 1,
+      "explanation": "10是被除数，写在竖式除号里面；2是除数，5是商。除数与商的积写在被除数下面，不能与被除数的位置混淆。",
+      "knowledge_point": "除法竖式",
+      "options": [
+        "除数与商的积",
+        "除数",
+        "商",
+        "被除数"
+      ],
+      "question": "用竖式计算10÷2时，最先写在竖式除号里面的10叫作什么？",
+      "type": "choice",
+      "id": 69004,
+      "score": 10
+    },
+    {
+      "answer": "6倍",
+      "difficulty": 1,
+      "explanation": "把黄珠子的颗数作为比较标准，42÷7=6，所以蓝珠子的颗数是黄珠子的6倍。其余三个选项均不符合计算结果。",
+      "knowledge_point": "认识倍并用除法求倍数",
+      "options": [
+        "5倍",
+        "6倍",
+        "7倍",
+        "8倍"
+      ],
+      "question": "盒子里有42颗蓝珠子和7颗黄珠子。蓝珠子的颗数是黄珠子的几倍？",
+      "type": "choice",
+      "id": 69005,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "除号前面是被除数，除号后面是除数，等号后面的结果是商，所以商是8。",
+      "knowledge_point": "热闹的公园：回顾整理",
+      "options": [],
+      "question": "在算式48÷6=8中，商是8。",
+      "type": "true_false",
+      "id": 69006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

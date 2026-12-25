@@ -1,0 +1,119 @@
+{
+  "id": "english-g6up-u5-kp9",
+  "title": "代词与谓语一致性",
+  "bookId": "english-g6up",
+  "unitNumber": 5,
+  "unitTitle": "What does he do?",
+  "kpIndex": 8,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "does",
+      "difficulty": 1,
+      "explanation": "your father 是第三人称单数。一般现在时的特殊疑问句使用 does，后面的 do 用原形。",
+      "knowledge_point": "代词与谓语一致性",
+      "options": [
+        "do",
+        "does",
+        "is",
+        "are"
+      ],
+      "question": "What ______ your father do?",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "likes",
+      "difficulty": 1,
+      "explanation": "She 是第三人称单数，肯定句中的一般现在时实义动词 like 要加 -s。",
+      "knowledge_point": "代词与谓语一致性",
+      "options": [
+        "like",
+        "likes",
+        "liking",
+        "is like"
+      ],
+      "question": "She ______ reading storybooks.",
+      "score": 5,
+      "type": "choice",
+      "id": 66
+    },
+    {
+      "answer": "play",
+      "difficulty": 1,
+      "explanation": "主语 They 是复数，肯定句中一般现在时的实义动词用原形 play。",
+      "knowledge_point": "代词与谓语一致性",
+      "options": [
+        "plays",
+        "play",
+        "playing",
+        "is play"
+      ],
+      "question": "They ______ football after school.",
+      "score": 5,
+      "type": "choice",
+      "id": 67
+    },
+    {
+      "answer": "doesn't",
+      "difficulty": 2,
+      "explanation": "Tom 是第三人称单数，否定句使用 doesn't；助动词后面的实义动词用原形 watch。",
+      "knowledge_point": "代词与谓语一致性",
+      "options": [
+        "don't",
+        "doesn't",
+        "isn't",
+        "aren't"
+      ],
+      "question": "Tom ______ watch TV on school nights.",
+      "score": 5,
+      "type": "choice",
+      "id": 68
+    },
+    {
+      "answer": "is",
+      "difficulty": 1,
+      "explanation": "主语 He 是第三人称单数，be 动词应使用 is。",
+      "knowledge_point": "代词与谓语一致性",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "question": "He ______ my best friend.",
+      "score": 5,
+      "type": "choice",
+      "id": 69
+    },
+    {
+      "answer": "Do",
+      "difficulty": 2,
+      "explanation": "主语 you 搭配助动词 do，构成一般现在时的一般疑问句；主语后的实义动词用原形 have。",
+      "knowledge_point": "代词与谓语一致性",
+      "options": [
+        "Do",
+        "Does",
+        "Is",
+        "Are"
+      ],
+      "question": "______ you have a pet?",
+      "score": 5,
+      "type": "choice",
+      "id": 70
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把单数代词 he、she、it 或单数人名与动词原形搭配，如 he play；一般现在时中应在动词后加 -s 或 -es。",
+      "把复数代词 they、we、you 与动词的第三人称单数形式搭配。",
+      "在 does 或 doesn't 后仍给实义动词加 -s，如 does likes；助动词后应使用动词原形。",
+      "忘记 be 动词也要与主语一致：I am，he/she/it is，you/we/they are。"
+    ],
+    "core_concept": "谓语动词的形式要与主语的人称和单复数保持一致。一般现在时中，he、she、it 及单数人名作主语时，肯定句的实义动词通常加 -s 或 -es；否定句和一般疑问句使用 does/doesn't，后面的实义动词用原形。I、you、we、they 及复数名词作主语时，通常使用动词原形，否定句和一般疑问句使用 do/don't。be 动词则根据主语选择 am、is 或 are。",
+    "key_formula": "一般现在时：I/you/we/they + 动词原形；he/she/it/单数名词 + 动词-s/-es。疑问句：Do/Does + 主语 + 动词原形？否定句：主语 + don't/doesn't + 动词原形。be 动词：I am；he/she/it is；you/we/they are。",
+    "point": "代词与谓语一致性",
+    "tips": "做题时先圈出主语，再判断人称和单复数；若句中已有 does、doesn't、do 或 don't，后面的实义动词用原形；主语是 and 连接的两个人或事物时，通常视为复数。"
+  }
+}

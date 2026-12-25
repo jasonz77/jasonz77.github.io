@@ -1,0 +1,96 @@
+{
+  "id": "science-g1down-u2-kp1",
+  "title": "动物的基本特征与辨别",
+  "bookId": "science-g1down",
+  "unitNumber": 2,
+  "unitTitle": "动物",
+  "kpIndex": 0,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "动物是有生命的生物，通常会生长，需要食物和水，也能对周围变化作出反应。",
+      "difficulty": 1,
+      "explanation": "这些都是动物常见的生命特征。",
+      "knowledge_point": "动物的基本特征与辨别",
+      "options": [],
+      "question": "写出动物的一种基本特征。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 24
+    },
+    {
+      "answer": "A",
+      "difficulty": 1,
+      "explanation": "小狗是有生命的动物；风扇和汽车是物品，不是动物。",
+      "knowledge_point": "动物的基本特征与辨别",
+      "options": [
+        "A. 小狗",
+        "B. 风扇",
+        "C. 汽车"
+      ],
+      "question": "下面哪一个是动物？",
+      "score": 1,
+      "type": "choice",
+      "id": 25
+    },
+    {
+      "answer": "错误",
+      "difficulty": 1,
+      "explanation": "动物的身体各不相同。鱼有鳍，蛇没有腿，鸟有翅膀，并非所有动物都有四条腿。",
+      "knowledge_point": "动物的基本特征与辨别",
+      "options": [],
+      "question": "所有动物都有四条腿。（判断对错）",
+      "score": 1,
+      "type": "true_false",
+      "id": 26
+    },
+    {
+      "answer": "鳍",
+      "difficulty": 1,
+      "explanation": "鱼通常用鳍帮助游动，用鳃呼吸。",
+      "knowledge_point": "动物的基本特征与辨别",
+      "options": [],
+      "question": "鱼通常用什么帮助自己在水里游动？",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 27
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "鸟通常有羽毛、翅膀和喙。翅膀是辨认鸟类时可以观察的身体特征之一。",
+      "knowledge_point": "动物的基本特征与辨别",
+      "options": [
+        "A. 有鳞片和鳍",
+        "B. 有羽毛和翅膀",
+        "C. 有轮子和车门"
+      ],
+      "question": "哪组特征最像鸟？",
+      "score": 1,
+      "type": "choice",
+      "id": 28
+    },
+    {
+      "answer": "鱼",
+      "difficulty": 2,
+      "explanation": "鱼生活在水里，通常用鳍游动；观察生活环境和运动方式，可以帮助辨认动物。",
+      "knowledge_point": "动物的基本特征与辨别",
+      "options": [],
+      "question": "一种动物生活在水里，通常用鳍游动。它可能是什么动物？",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 29
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把会动的物体都当成动物，例如汽车和风扇。",
+      "认为所有动物都有四条腿，忽略鱼、鸟和蛇等动物的不同。",
+      "只凭动物生活的地方或颜色辨认动物，忽略身体特征和活动方式。"
+    ],
+    "core_concept": "动物是有生命的生物，通常能够生长、需要食物和水，也能对周围的变化作出反应。不同动物的身体特征和活动方式不同：有的有腿，有的有翅膀或鳍；有的生活在陆地上，有的生活在水里。辨别动物时，可以观察它的身体、运动方式和生活环境。",
+    "key_formula": "辨别动物：观察身体特征 + 运动方式 + 生活环境。",
+    "point": "动物的基本特征与辨别",
+    "tips": "观察时可以先看动物有没有头、身体、腿、翅膀或鳍，再看它怎样运动、生活在哪里。不要只看一个特征，也不要把汽车、玩具等非生物误认为动物。"
+  }
+}

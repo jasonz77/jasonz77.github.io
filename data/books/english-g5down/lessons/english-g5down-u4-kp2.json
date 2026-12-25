@@ -1,0 +1,103 @@
+{
+  "id": "english-g5down-u4-kp2",
+  "title": "具体日期的表达法",
+  "bookId": "english-g5down",
+  "unitNumber": 4,
+  "unitTitle": "When is the art show?",
+  "kpIndex": 1,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "on",
+      "difficulty": 1,
+      "explanation": "具体到4月1日这个日期，日期前用介词 on。",
+      "knowledge_point": "具体日期的表达法",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "to"
+      ],
+      "question": "When is the party? It's ______ April 1st.",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "on",
+      "difficulty": 1,
+      "explanation": "October 5th 是具体日期，因此前面用 on。",
+      "knowledge_point": "具体日期的表达法",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "for"
+      ],
+      "question": "My birthday is ______ October 5th.",
+      "score": 5,
+      "type": "choice",
+      "id": 30
+    },
+    {
+      "answer": "in",
+      "difficulty": 1,
+      "explanation": "这里只说月份，没有具体到某一天，所以月份前用 in。",
+      "knowledge_point": "具体日期的表达法",
+      "options": [
+        "on",
+        "in",
+        "at",
+        "by"
+      ],
+      "question": "We have a school trip ______ May.",
+      "score": 5,
+      "type": "choice",
+      "id": 31
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "June 12th 是具体日期，前面用介词 on，句子正确。",
+      "knowledge_point": "具体日期的表达法",
+      "options": [],
+      "question": "判断正误：The meeting is on June 12th. True / False",
+      "score": 5,
+      "type": "true_false",
+      "id": 32
+    },
+    {
+      "answer": "on",
+      "difficulty": 2,
+      "explanation": "问具体活动在哪一天，回答时用 on；完整句子为“It's on March 3rd.”",
+      "knowledge_point": "具体日期的表达法",
+      "options": [],
+      "question": "填入适当的介词：When is the art show? It's ______ March 3rd.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 33
+    },
+    {
+      "answer": "on",
+      "difficulty": 2,
+      "explanation": "具体到12月25日时，日期前用 on。完整句子为“The holiday is on December 25th.”",
+      "knowledge_point": "具体日期的表达法",
+      "options": [],
+      "question": "用一个介词补全句子：The holiday is ______ December 25th.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 34
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "具体到某一天（包括日期）通常用介词 on，不用 in 或 at。",
+      "月份前通常用 in，例如 in April；不要把月份和具体日期的介词混淆。",
+      "日期可以写作 April 1st，也可以说 April first。"
+    ],
+    "core_concept": "表达具体日期时，通常在日期前使用介词 on。询问日期可以说“When is ...?”，回答时用“It's on ...”。",
+    "key_formula": "It's on + 月份 + 序数词。例：It's on April 1st.",
+    "point": "具体日期的表达法",
+    "tips": "日期中的数字通常用序数词形式，如 1st、2nd、3rd、4th。读日期时，April 1st 可读作 April first。"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "g3down-2026-u6-exam",
+  "title": "第 6 单元挑战",
+  "bookId": "g3down-2026",
+  "unitNumber": 6,
+  "unitTitle": "小数的初步认识",
+  "kpIndex": 4,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "三点零六",
+      "difficulty": 1,
+      "explanation": "小数点读作“点”，小数部分依次读出每个数字，所以3.06读作三点零六。",
+      "knowledge_point": "小数的意义和读写",
+      "options": [
+        "三点零六",
+        "三十点六",
+        "三点六",
+        "三点零零六"
+      ],
+      "question": "小数3.06读作什么？",
+      "type": "choice",
+      "id": 69001,
+      "score": 10
+    },
+    {
+      "answer": "1.45",
+      "difficulty": 2,
+      "explanation": "1元等于100分，45分是0.45元，所以1元45分是1.45元。",
+      "knowledge_point": "小数的意义和读写",
+      "options": [],
+      "question": "一张卡片的价格是1元45分。用“元”作单位写成小数是多少？",
+      "type": "calculation",
+      "id": 69002,
+      "score": 10
+    },
+    {
+      "answer": "9.85元",
+      "difficulty": 2,
+      "explanation": "9.6元是960分，9.85元是985分，都小于10元；10.05元超过10元。985分比960分多，所以符合要求的最贵价格是9.85元。",
+      "knowledge_point": "小数的大小比较",
+      "options": [
+        "9.85元",
+        "没有符合要求的文具",
+        "9.6元",
+        "10.05元"
+      ],
+      "question": "三件文具分别标价9.6元、9.85元和10.05元。价格小于10元的文具中，最贵的一件是多少钱？",
+      "type": "choice",
+      "id": 69003,
+      "score": 10
+    },
+    {
+      "answer": "6.2",
+      "difficulty": 2,
+      "explanation": "十分位上7加5得12，写2，向个位进1；个位上2加3再加1得6，结果是6.2。",
+      "knowledge_point": "计算一位小数加减法",
+      "options": [],
+      "question": "计算：2.7＋3.5。",
+      "type": "calculation",
+      "id": 69004,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "把6写成6.0。十分位不够减，从个位退1，10减4得6；个位剩5，5减2得3。所以6－2.4＝3.6。",
+      "knowledge_point": "计算一位小数加减法",
+      "options": [],
+      "question": "判断：6－2.4＝4.4。",
+      "type": "true_false",
+      "id": 69005,
+      "score": 10
+    },
+    {
+      "answer": "3.9",
+      "difficulty": 3,
+      "explanation": "竹竿总长分为水面以上和水面以下两部分。水深是4.8－0.9＝3.9米。",
+      "knowledge_point": "用小数解决实际问题",
+      "options": [],
+      "question": "一根4.8米长的竹竿竖直插到河底，底端刚好接触河底，露出水面的部分长0.9米。这里的河水深多少米？",
+      "type": "calculation",
+      "id": 69006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

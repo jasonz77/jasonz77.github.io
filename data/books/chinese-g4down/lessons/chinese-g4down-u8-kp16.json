@@ -1,0 +1,92 @@
+{
+  "id": "chinese-g4down-u8-kp16",
+  "title": "课内常识",
+  "bookId": "chinese-g4down",
+  "unitNumber": 8,
+  "unitTitle": "童话世界",
+  "kpIndex": 15,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "宝葫芦",
+      "difficulty": 1,
+      "explanation": "课文围绕王葆和神奇的宝葫芦展开，宝葫芦是他最想得到的宝贝。",
+      "knowledge_point": "课内常识",
+      "options": [],
+      "question": "王葆最想得到的宝贝是神奇的（    ）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 16
+    },
+    {
+      "answer": "《宝葫芦的秘密》",
+      "difficulty": 1,
+      "explanation": "这篇课文节选自张天翼的童话作品《宝葫芦的秘密》。",
+      "knowledge_point": "课内常识",
+      "options": [],
+      "question": "王葆的故事出自童话《（    ）》。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 99
+    },
+    {
+      "answer": "张天翼",
+      "difficulty": 1,
+      "explanation": "《宝葫芦的秘密》的作者是张天翼。",
+      "knowledge_point": "课内常识",
+      "options": [],
+      "question": "童话《宝葫芦的秘密》的作者是（    ）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 100
+    },
+    {
+      "answer": "王葆",
+      "difficulty": 1,
+      "explanation": "王葆是《宝葫芦的秘密》中的主人公，课文讲述了他与宝葫芦有关的故事。",
+      "knowledge_point": "课内常识",
+      "options": [],
+      "question": "《宝葫芦的秘密》中的主人公叫（    ）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 101
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "王葆是《宝葫芦的秘密》中的主人公。",
+      "knowledge_point": "课内常识",
+      "options": [],
+      "question": "判断：王葆是《宝葫芦的秘密》中的主人公。",
+      "score": 5,
+      "type": "true_false",
+      "id": 102
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "《宝葫芦的秘密》是一部童话作品，张天翼是它的作者。",
+      "knowledge_point": "课内常识",
+      "options": [
+        "A. 叶圣陶",
+        "B. 张天翼",
+        "C. 冰心",
+        "D. 老舍"
+      ],
+      "question": "《宝葫芦的秘密》的作者是谁？",
+      "score": 5,
+      "type": "choice",
+      "id": 103
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把课内常识只当作死记课文标题，忽略人物、情节和作品信息之间的联系。",
+      "回答时混淆人物姓名、作品名称和关键物品。"
+    ],
+    "core_concept": "课内常识是对课文中重要人物、作品、情节和事物的了解。学习时要联系课文内容记忆，并能准确说出关键信息。",
+    "key_formula": "回忆课文内容 → 找出人物、作品或关键事物 → 用准确的词语作答",
+    "point": "课内常识",
+    "tips": "遇到课内常识题，先回想课文讲了什么，再辨认题目问的是人物、作品还是关键事物；填空时注意答案完整、准确。"
+  }
+}

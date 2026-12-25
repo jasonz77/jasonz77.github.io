@@ -1,0 +1,107 @@
+{
+  "id": "g2up-2026-u101-kp2",
+  "title": "校园导游与小讲堂",
+  "bookId": "g2up-2026",
+  "unitNumber": 101,
+  "unitTitle": "校园小导游",
+  "unitLabel": "综合与实践",
+  "kpIndex": 1,
+  "kpTotal": 2,
+  "questions": [
+    {
+      "id": 7,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "校园导游与小讲堂",
+      "question": "一张校园图标明上方是北，图的右方是什么方向？",
+      "options": [
+        "东",
+        "西",
+        "南",
+        "北"
+      ],
+      "answer": "东",
+      "explanation": "上北下南时，左西右东。"
+    },
+    {
+      "id": 8,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "校园导游与小讲堂",
+      "question": "图书馆在操场北面，站在操场去图书馆应向哪里走？",
+      "options": [
+        "北",
+        "南",
+        "东",
+        "西"
+      ],
+      "answer": "北",
+      "explanation": "目标在北面，就向北走。"
+    },
+    {
+      "id": 9,
+      "type": "true_false",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "校园导游与小讲堂",
+      "question": "介绍路线时，应该先说清从哪里出发。",
+      "options": [],
+      "answer": "对",
+      "explanation": "没有起点，听的人就无法确定路线。"
+    },
+    {
+      "id": 10,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "校园导游与小讲堂",
+      "question": "教学楼在食堂西面，食堂在教学楼的什么方向？",
+      "options": [
+        "东",
+        "西",
+        "南",
+        "北"
+      ],
+      "answer": "东",
+      "explanation": "互相观察时，相对位置的方向相反。"
+    },
+    {
+      "id": 11,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "校园导游与小讲堂",
+      "question": "校园图上有方向标志，确定方向时应依据什么？",
+      "options": [
+        "图中的方向标志",
+        "纸张的颜色",
+        "字的大小",
+        "画得最高的建筑"
+      ],
+      "answer": "图中的方向标志",
+      "explanation": "有方向标志时，以标志为准。"
+    },
+    {
+      "id": 12,
+      "type": "true_false",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "校园导游与小讲堂",
+      "question": "小讲堂分享路线时，只说向左走就一定清楚，不必说明面向哪里。",
+      "options": [],
+      "answer": "错",
+      "explanation": "左右随面向改变，说明起点和方向才清楚。"
+    }
+  ],
+  "knowledge": {
+    "point": "校园导游与小讲堂",
+    "core_concept": "校园平面图上要说明方向。用位置、方向和有序路线向别人介绍校园。",
+    "key_formula": "读图先看方向标志，再确定从哪里出发。",
+    "common_mistakes": [
+      "图的上方不一定是北方，要以方向标志为准。"
+    ],
+    "tips": "介绍路线时先说起点，再按行进顺序讲清方向和地点。"
+  }
+}

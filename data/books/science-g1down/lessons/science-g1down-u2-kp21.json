@@ -1,0 +1,96 @@
+{
+  "id": "science-g1down-u2-kp21",
+  "title": "校园动物观察",
+  "bookId": "science-g1down",
+  "unitNumber": 2,
+  "unitTitle": "动物",
+  "kpIndex": 20,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "3",
+      "difficulty": 1,
+      "explanation": "蚂蚁属于昆虫，昆虫的身体通常分为头、胸、腹三部分。",
+      "knowledge_point": "校园动物观察",
+      "options": [],
+      "question": "我们观察校园小动物时，发现蚂蚁身体通常分为（___）部分。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 20
+    },
+    {
+      "answer": "安静地在旁边观察并记录，不追赶或伤害它。",
+      "difficulty": 1,
+      "explanation": "安静观察能减少对小动物的惊扰，也能帮助我们看到它原来的活动情况。",
+      "knowledge_point": "校园动物观察",
+      "options": [],
+      "question": "看到一只蜗牛在花坛边爬行，我们怎样观察比较合适？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 123
+    },
+    {
+      "answer": "眼睛、触角、腿",
+      "difficulty": 1,
+      "explanation": "观察蚂蚁时，可以记录看见的身体部位，例如眼睛、触角和腿。",
+      "knowledge_point": "校园动物观察",
+      "options": [],
+      "question": "观察蚂蚁时，我们可以看看它有没有（___）、（___）和（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 124
+    },
+    {
+      "answer": "错误",
+      "difficulty": 1,
+      "explanation": "观察动物时不能为了看清楚而抓捏、踩踏或破坏它们的生活环境。",
+      "knowledge_point": "校园动物观察",
+      "options": [],
+      "question": "观察校园小动物时，可以把它抓起来捏一捏，看看它会不会动。（对或错）",
+      "score": 5,
+      "type": "true_false",
+      "id": 125
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "观察记录应写自己实际看到的内容，例如在哪里发现、身体有什么特征、正在做什么。",
+      "knowledge_point": "校园动物观察",
+      "options": [
+        "A. 它一定很喜欢我",
+        "B. 它有六条腿，正在地上爬",
+        "C. 它今天心情很好"
+      ],
+      "question": "下面哪一项是比较合适的动物观察记录？",
+      "score": 5,
+      "type": "choice",
+      "id": 126
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "校园里的动物需要安全的生活环境。观察结束后不带走动物，也不破坏它们的住所。",
+      "knowledge_point": "校园动物观察",
+      "options": [
+        "A. 把动物带回家",
+        "B. 不打扰动物，离开时不破坏它的住所",
+        "C. 把它的巢穴拆开看看"
+      ],
+      "question": "观察完一只小动物后，我们应该怎么做？",
+      "score": 5,
+      "type": "choice",
+      "id": 127
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把观察到的动物特征当成所有同类动物都完全一样的特征。",
+      "观察动物时追赶、抓捏或喂食，可能会伤害动物。",
+      "只记录动物的名字，忽略它的外形、活动和所在位置。"
+    ],
+    "core_concept": "观察校园动物时，可以留意它们的外形、大小、颜色、运动方式和生活地点，并用图画或简单文字记录。观察要安静、仔细，不伤害动物，也不随意改变它们的生活环境。",
+    "key_formula": "观察记录＝动物名称＋外形特征＋活动情况＋发现地点",
+    "point": "校园动物观察",
+    "tips": "可以从校园里常见的小动物开始观察，如蚂蚁、蝴蝶、蜗牛和麻雀。观察时先远远看，再记录看到的事实；不要只凭猜测判断动物在想什么。结束后不带走动物，不破坏它们的巢穴。"
+  }
+}

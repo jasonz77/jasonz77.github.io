@@ -1,0 +1,98 @@
+{
+  "id": "english-g3up-54-luke-u5-exam",
+  "title": "第 5 单元挑战",
+  "bookId": "english-g3up-54-luke",
+  "unitNumber": 5,
+  "unitTitle": "Unit 5 Classroom",
+  "kpIndex": 4,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "This is my desk.",
+      "difficulty": 1,
+      "explanation": "题目明确要求表达“这是我的课桌”。this对应“这”，my对应“我的”，desk对应“课桌”；其余选项分别改变了远近、所属或物品名称。",
+      "knowledge_point": "This is my desk.",
+      "options": [
+        "This is my desk.",
+        "That’s my desk.",
+        "This is your desk.",
+        "This is my chair."
+      ],
+      "question": "你和朋友站在自己的课桌旁。请选择准确表达“这是我的课桌”的句子。",
+      "type": "choice",
+      "id": 59001,
+      "score": 10
+    },
+    {
+      "answer": "schoolbag",
+      "difficulty": 1,
+      "explanation": "schoolbag表示书包；book表示书，pen表示钢笔，pencil表示铅笔。题干指定了物品是书包，因此答案唯一。",
+      "knowledge_point": "I have a new pen.",
+      "options": [
+        "schoolbag",
+        "pen",
+        "book",
+        "pencil"
+      ],
+      "question": "你展示自己的一个书包，说“我有一个书包”。请选择合适的词补全句子：I have a _____.",
+      "type": "choice",
+      "id": 59002,
+      "score": 10
+    },
+    {
+      "answer": "It’s an eraser.",
+      "difficulty": 2,
+      "explanation": "题干指定物品是橡皮，应该用eraser；eraser以元音音素开头，前面用an。其余选项或冠词错误，或物品不符。",
+      "knowledge_point": "What’s this?",
+      "options": [
+        "It’s an eraser.",
+        "It’s a eraser.",
+        "It’s a ruler.",
+        "It’s a pencil-case."
+      ],
+      "question": "朋友指着远处的一块橡皮问“What’s that?”。请选择物品名称和英语表达都正确的回答。",
+      "type": "choice",
+      "id": 59003,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "大写字母J对应的小写字母是j，不是i；i对应的大写字母是I。",
+      "knowledge_point": "This is my desk.",
+      "options": [],
+      "question": "判断大小写字母配对是否正确：J—i。",
+      "type": "true_false",
+      "id": 59004,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "句子表示“我有一支新钢笔”。new表示“新的”，放在pen前面修饰pen。",
+      "knowledge_point": "I have a new pen.",
+      "options": [],
+      "question": "在“I have a new pen.”中，new说明钢笔是新的。",
+      "type": "true_false",
+      "id": 59005,
+      "score": 10
+    },
+    {
+      "answer": "This is our classroom.",
+      "difficulty": 2,
+      "explanation": "our表示“我们的”，classroom表示“教室”。其他选项分别表示你的教室、我们的课桌、我的椅子，均不符合指定意思。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "This is our classroom.",
+        "This is your classroom.",
+        "This is our desk.",
+        "This is my chair."
+      ],
+      "question": "参观学校时，你要向来访者表达“这是我们的教室”。请选择意思准确的句子。",
+      "type": "choice",
+      "id": 59006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

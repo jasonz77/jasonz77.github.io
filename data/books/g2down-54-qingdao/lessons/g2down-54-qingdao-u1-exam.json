@@ -1,0 +1,88 @@
+{
+  "id": "g2down-54-qingdao-u1-exam",
+  "title": "第 1 单元挑战",
+  "bookId": "g2down-54-qingdao",
+  "unitNumber": 1,
+  "unitTitle": "一 游览北京——万以内数的认识",
+  "kpIndex": 14,
+  "kpTotal": 14,
+  "questions": [
+    {
+      "answer": "706",
+      "difficulty": 1,
+      "explanation": "7个百是700，6个一是6，十位没有计数单位，写0占位，合起来是706。",
+      "knowledge_point": "千以内数的组成与读写",
+      "options": [
+        "607",
+        "760",
+        "670",
+        "706"
+      ],
+      "question": "一个数由7个百和6个一组成，这个数是哪个？",
+      "type": "choice",
+      "id": 19001,
+      "score": 10
+    },
+    {
+      "answer": "四千零七",
+      "difficulty": 2,
+      "explanation": "千位是4，个位是7，中间连续两个0只读一个“零”，读作四千零七，其余三个选项均不符合数位。",
+      "knowledge_point": "万以内数的读写",
+      "options": [
+        "四千零七",
+        "四千零零七",
+        "四千七",
+        "四百零七"
+      ],
+      "question": "数位表上千位是4、百位是0、十位是0、个位是7。这个数读作什么？",
+      "type": "choice",
+      "id": 19002,
+      "score": 10
+    },
+    {
+      "answer": "1200",
+      "difficulty": 1,
+      "explanation": "求总数用加法。700＋500＝1200，所以一共收集1200张。",
+      "knowledge_point": "用口算解决实际问题",
+      "options": [],
+      "question": "二年级收集了700张废纸，三年级收集了500张废纸。两个年级一共收集多少张？答案以张为单位。",
+      "type": "calculation",
+      "id": 19003,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "1000的1在千位，表示1个千，也就是10个百，不是100个百。",
+      "knowledge_point": "认识一千",
+      "options": [],
+      "question": "1000里面有100个百。",
+      "type": "true_false",
+      "id": 19004,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "从右边起依次是个位、十位、百位、千位、万位，第四位是千位。",
+      "knowledge_point": "万以内数的读写",
+      "options": [],
+      "question": "从右边数，万以内数的第四位是百位。",
+      "type": "true_false",
+      "id": 19005,
+      "score": 10
+    },
+    {
+      "answer": "80",
+      "difficulty": 2,
+      "explanation": "两本书总页数相同且都从第一页开始读，剩得少的读得多。两人已读页数相差的数量等于剩余页数之差：170－90＝80。",
+      "knowledge_point": "用口算解决实际问题",
+      "options": [],
+      "question": "小安和小平各读一本总页数相同的书，都从第一页开始连续阅读。小安还剩170页，小平还剩90页。小平比小安多读多少页？答案以页为单位。",
+      "type": "calculation",
+      "id": 19006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

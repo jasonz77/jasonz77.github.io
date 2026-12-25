@@ -1,0 +1,100 @@
+{
+  "id": "g2up-54-qingdao-u3-kp12",
+  "title": "综合练习：口诀与乘加乘减",
+  "bookId": "g2up-54-qingdao",
+  "unitNumber": 3,
+  "unitTitle": "三 凯蒂学艺——表内乘法（二）",
+  "kpIndex": 11,
+  "kpTotal": 14,
+  "questions": [
+    {
+      "answer": "三十二",
+      "difficulty": 1,
+      "explanation": "4×8=32，所以口诀“四八三十二”应补“三十二”。",
+      "knowledge_point": "综合练习：口诀与乘加乘减",
+      "options": [
+        "三十六",
+        "二十四",
+        "三十二",
+        "二十八"
+      ],
+      "question": "把乘法口诀“四八（ ）”补充完整，括号里应填什么？",
+      "type": "choice",
+      "id": 30067,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "0乘6得0，任何一个数与0相乘都得0。",
+      "knowledge_point": "综合练习：口诀与乘加乘减",
+      "options": [],
+      "question": "判断：0×6=0。",
+      "type": "true_false",
+      "id": 30068,
+      "score": 10
+    },
+    {
+      "answer": "33",
+      "difficulty": 2,
+      "explanation": "先算4×7=28，再算28+5=33。",
+      "knowledge_point": "综合练习：口诀与乘加乘减",
+      "options": [],
+      "question": "计算4×7+5，答案只写数字。",
+      "type": "calculation",
+      "id": 30069,
+      "score": 10
+    },
+    {
+      "answer": "40",
+      "difficulty": 2,
+      "explanation": "先算8×6=48，再算48−8=40。",
+      "knowledge_point": "综合练习：口诀与乘加乘减",
+      "options": [],
+      "question": "计算8×6−8，答案只写数字。",
+      "type": "calculation",
+      "id": 30070,
+      "score": 10
+    },
+    {
+      "answer": "5×4+2",
+      "difficulty": 2,
+      "explanation": "4盒中的小球共有5×4个，再加散放的2个，用5×4+2表示。其余算式分别多算或少算，不符合分组情况。",
+      "knowledge_point": "综合练习：口诀与乘加乘减",
+      "options": [
+        "5×4+2",
+        "5×4−2",
+        "5×2+4",
+        "5+4+2"
+      ],
+      "question": "桌上有4盒小球，每盒5个，盒外另有2个小球。哪个算式能求出全部小球的个数？",
+      "type": "choice",
+      "id": 30071,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "7×8=56，56小于57，所以应判断为7×8<57。",
+      "knowledge_point": "综合练习：口诀与乘加乘减",
+      "options": [],
+      "question": "判断：7×8>57。",
+      "type": "true_false",
+      "id": 30072,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "口诀中的两个数与乘积记忆不对应。",
+      "乘加、乘减算式中，错误地先算加法或减法。",
+      "把0乘一个数误算成这个数。",
+      "比较乘积与另一个数时，不计算就根据数字大小判断。",
+      "把整组与零散数量重复计算，或减去的缺少数量不正确。"
+    ],
+    "core_concept": "利用1—9的乘法口诀进行口算、补全口诀、匹配乘积和判断订正，并复习0与一个数相乘得0。比较乘积和其他数时，先求出积再比较。只有乘法和加法或减法的算式，先算乘法，再算加法或减法。计数时，完整的相同组先用乘法计算，再加上零散数量；也可以先按每组完整的数量计算，再减去缺少的数量。",
+    "key_formula": "0×一个数=0；乘加、乘减先算乘法，再算加法或减法。",
+    "point": "综合练习：口诀与乘加乘减",
+    "tips": "先找乘法部分，用口诀算准积，再完成加减。判断等式时自己重算；比较大小时先算再比。描述分组时要说明每组有多少、完整组有几组以及零散或缺少多少。"
+  }
+}

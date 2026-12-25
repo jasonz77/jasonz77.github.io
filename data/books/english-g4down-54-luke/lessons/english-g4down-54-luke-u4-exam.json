@@ -1,0 +1,103 @@
+{
+  "id": "english-g4down-54-luke-u4-exam",
+  "title": "第 4 单元挑战",
+  "bookId": "english-g4down-54-luke",
+  "unitNumber": 4,
+  "unitTitle": "Unit 4 Weekend",
+  "kpIndex": 5,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "You, too!",
+      "difficulty": 1,
+      "explanation": "对别人说的周末祝愿表示“你也一样”，用You, too!；其余三项分别表示道歉、否定回答和询问活动，不符合指定意思。",
+      "knowledge_point": "Sometimes I do housework.",
+      "options": [
+        "You, too!",
+        "Sorry.",
+        "No, I don’t.",
+        "What do you do?"
+      ],
+      "question": "朋友说“Have a nice weekend!”。你想回答“你也一样！”，应选哪一句？",
+      "type": "choice",
+      "id": 49001,
+      "score": 10
+    },
+    {
+      "answer": "goes",
+      "difficulty": 2,
+      "explanation": "主语My mother是第三人称单数，陈述习惯用goes。go是原形；going不能单独作这里的谓语；does不能与shopping组成所需表达。",
+      "knowledge_point": "He often plays football.",
+      "options": [
+        "go",
+        "goes",
+        "going",
+        "does"
+      ],
+      "question": "选择正确的词：My mother often ____ shopping at the weekend.",
+      "type": "choice",
+      "id": 49002,
+      "score": 10
+    },
+    {
+      "answer": "Does",
+      "difficulty": 2,
+      "explanation": "主语your brother是第三人称单数，询问习惯用Does，后接动词原形write。Do不与该主语匹配；Is和Are不能这样连接write。",
+      "knowledge_point": "Does he often play the violin?",
+      "options": [
+        "Do",
+        "Does",
+        "Is",
+        "Are"
+      ],
+      "question": "选择正确的词：____ your brother often write emails at the weekend?",
+      "type": "choice",
+      "id": 49003,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "play the drums表示打鼓；dance on the drums表示在鼓上跳舞，两者不是同一活动。",
+      "knowledge_point": "Again, please!",
+      "options": [],
+      "question": "判断正误：“play the drums”和“dance on the drums”都表示“打鼓”。",
+      "type": "true_false",
+      "id": 49004,
+      "score": 10
+    },
+    {
+      "answer": "下一个周末",
+      "difficulty": 1,
+      "explanation": "next表示下一个的，所以next weekend是下一个周末；不是这个周末、每天或一天。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "这个周末",
+        "每天",
+        "下一个周末",
+        "一天"
+      ],
+      "question": "一个孩子邀请爸爸这个周末一起玩，爸爸回答“Sorry. Next weekend.”。其中next weekend表示什么？",
+      "type": "choice",
+      "id": 49005,
+      "score": 10
+    },
+    {
+      "answer": "She sometimes goes to the cinema.",
+      "difficulty": 2,
+      "explanation": "题目要求转述妹妹有时去电影院，应用she、sometimes和goes。其他选项分别改变了频率、主语或活动。",
+      "knowledge_point": "He often plays football.",
+      "options": [
+        "She sometimes goes to the cinema.",
+        "She often goes to the cinema.",
+        "He sometimes goes to the cinema.",
+        "She sometimes goes fishing."
+      ],
+      "question": "你的妹妹说：“Sometimes I go to the cinema.” 你向朋友介绍妹妹的这项活动，哪一句准确保留了人物、活动和频率？",
+      "type": "choice",
+      "id": 49006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

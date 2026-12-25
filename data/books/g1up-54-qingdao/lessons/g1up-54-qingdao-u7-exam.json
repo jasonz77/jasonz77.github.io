@@ -1,0 +1,88 @@
+{
+  "id": "g1up-54-qingdao-u7-exam",
+  "title": "第 7 单元挑战",
+  "bookId": "g1up-54-qingdao",
+  "unitNumber": 7,
+  "unitTitle": "七 小小运动会——20以内的进位加法和退位减法",
+  "kpIndex": 14,
+  "kpTotal": 14,
+  "questions": [
+    {
+      "answer": "16",
+      "difficulty": 2,
+      "explanation": "两盒合起来用加法。把7分成1和6，9+1=10，10+6=16。",
+      "knowledge_point": "9加几的进位加法",
+      "options": [],
+      "question": "红盒装9枚棋子，蓝盒装7枚棋子。两盒共装多少枚棋子？以枚为单位，只写整数。",
+      "type": "calculation",
+      "id": 79001,
+      "score": 10
+    },
+    {
+      "answer": "8",
+      "difficulty": 1,
+      "explanation": "总数减去借出的数量，16-8=8，所以还剩8本。",
+      "knowledge_point": "十几减8",
+      "options": [],
+      "question": "图书角原有16本故事书，借出8本，没有新添图书。还剩多少本？以本为单位，只写整数。",
+      "type": "calculation",
+      "id": 79002,
+      "score": 10
+    },
+    {
+      "answer": "14",
+      "difficulty": 1,
+      "explanation": "把红花和黄花合并，用加法：8＋6＝14，所以共有14朵。",
+      "knowledge_point": "合并与求剩余的综合应用",
+      "options": [],
+      "question": "花坛里只有8朵红花和6朵黄花。花坛里一共有多少朵花？以朵为单位，只写整数。",
+      "type": "calculation",
+      "id": 79003,
+      "score": 10
+    },
+    {
+      "answer": "先算8+2=10，再算10+3=13",
+      "difficulty": 2,
+      "explanation": "5分成2和3，8与2凑成10，还要加剩下的3。其余选项分别得到12、14、15，都不是8+5的结果。",
+      "knowledge_point": "8加几的进位加法",
+      "options": [
+        "先算8+2=10，再算10+2=12",
+        "先算8+2=10，再算10+3=13",
+        "先算8+2=10，再算10+4=14",
+        "先算8+2=10，再算10+5=15"
+      ],
+      "question": "计算8+5时，把5分成2和3。下面哪种计算过程正确？",
+      "type": "choice",
+      "id": 79004,
+      "score": 10
+    },
+    {
+      "answer": "7+5=12",
+      "difficulty": 1,
+      "explanation": "想7加几等于12。7+5=12，所以12-7=5。其余三个选项的和分别是11、13、14，不能直接帮助求出12-7。",
+      "knowledge_point": "十几减7与加减联系",
+      "options": [
+        "7+4=11",
+        "7+5=12",
+        "7+6=13",
+        "7+7=14"
+      ],
+      "question": "用想加算减的方法计算12-7，下面哪个加法算式能直接帮助求出结果？",
+      "type": "choice",
+      "id": 79005,
+      "score": 10
+    },
+    {
+      "answer": "8",
+      "difficulty": 1,
+      "explanation": "原有数量减去取出数量就是剩余数量：15－7＝8。",
+      "knowledge_point": "合并与求剩余的综合应用",
+      "options": [],
+      "question": "篮子里原有15个橘子，取出7个后没有再放入。篮子里还剩多少个橘子？以个为单位，只写整数。",
+      "type": "calculation",
+      "id": 79006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

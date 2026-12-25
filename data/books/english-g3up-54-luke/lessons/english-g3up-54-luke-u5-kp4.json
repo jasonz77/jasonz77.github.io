@@ -1,0 +1,109 @@
+{
+  "id": "english-g3up-54-luke-u5-kp4",
+  "title": "Again, please!",
+  "bookId": "english-g3up-54-luke",
+  "unitNumber": 5,
+  "unitTitle": "Unit 5 Classroom",
+  "kpIndex": 3,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "This is Mr Wood.",
+      "difficulty": 1,
+      "explanation": "This is Mr Wood.用于介绍伍德先生。其余选项分别介绍课桌、教室和文具盒，不能介绍这位男士。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "This is Mr Wood.",
+        "This is my desk.",
+        "This is our classroom.",
+        "This is a pencil-case."
+      ],
+      "question": "你想向妈妈介绍伍德先生。请选择表达“这是伍德先生”的句子。",
+      "type": "choice",
+      "id": 50019,
+      "score": 10
+    },
+    {
+      "answer": "Nice to meet you.",
+      "difficulty": 1,
+      "explanation": "Nice to meet you.表示“很高兴认识你”。其他选项分别表示称赞物品、我也是、询问物品，不符合指定意思。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "Nice to meet you.",
+        "It’s nice!",
+        "Me, too.",
+        "What’s this?"
+      ],
+      "question": "第一次见到来访的老师，你要说“很高兴认识你”。应选择哪句话？",
+      "type": "choice",
+      "id": 50020,
+      "score": 10
+    },
+    {
+      "answer": "This is our new classroom.",
+      "difficulty": 2,
+      "explanation": "our、new、classroom分别对应“我们的”“新的”“教室”。其余选项的所属或物品名称不符合指定意思。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "This is our new classroom.",
+        "This is my new classroom.",
+        "This is your new classroom.",
+        "This is our new desk."
+      ],
+      "question": "请选择准确表达“这是我们的新教室”的句子。",
+      "type": "choice",
+      "id": 50021,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "Nice to meet you.是初次见面时的问候语，双方都可以使用。",
+      "knowledge_point": "Again, please!",
+      "options": [],
+      "question": "两个人初次见面时，可以互相说“Nice to meet you.”。",
+      "type": "true_false",
+      "id": 50022,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "my表示“我的”，our表示“我们的”。两个句子都可以成立，但意思不完全相同。",
+      "knowledge_point": "Again, please!",
+      "options": [],
+      "question": "“This is my classroom.”与“This is our classroom.”的中文意思完全相同。",
+      "type": "true_false",
+      "id": 50023,
+      "score": 10
+    },
+    {
+      "answer": "It’s a pencil-case.",
+      "difficulty": 2,
+      "explanation": "pencil-case表示文具盒。其余选项分别是椅子、书包和教室，均与题干指定的物品不符。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "It’s a pencil-case.",
+        "It’s a chair.",
+        "It’s a schoolbag.",
+        "It’s a classroom."
+      ],
+      "question": "来访者指着你身旁的一个文具盒问“What’s this?”。请选择正确回答。",
+      "type": "choice",
+      "id": 50024,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把介绍人物的“This is…”与询问物品的“What’s this?”混淆。",
+      "把our译成“你的”；our表示“我们的”。",
+      "把my classroom一概判错；它可以表示“我的教室”，但不等于“我们的教室”。",
+      "把a pencil-case误写成an pencil-case。"
+    ],
+    "core_concept": "本课通过家长参观教室的对话综合复习：用“Mum, this is Mr Wood.”介绍人物，用“Nice to meet you.”进行初次见面的问候；用“This is our new classroom.”介绍教室，用“This is my desk. This is my chair.”介绍自己的桌椅；用“What’s this?”询问物品，并用“It’s a pencil-case.”回答。字母格找词活动帮助辨认已学词汇，也可联系前课口头复习“I have a…”；这些活动不构成新的语法教学。",
+    "key_formula": "介绍：This is…；询问近处物品：What’s this?；回答：It’s a/an + 物品名称.",
+    "point": "Again, please!",
+    "tips": "角色表演时按“介绍人物—互相问候—介绍教室与桌椅—询问物品”的顺序交流。my是“我的”，our是“我们的”，要按想表达的意思选择，不能仅因教室由多人使用就认定my错误。找词时注意辨认完整单词，不把活动字母格当作课文朗读。"
+  }
+}

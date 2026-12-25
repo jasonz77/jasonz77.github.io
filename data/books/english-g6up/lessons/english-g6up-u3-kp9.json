@@ -1,0 +1,118 @@
+{
+  "id": "english-g6up-u3-kp9",
+  "title": "人称代词与be动词匹配",
+  "bookId": "english-g6up",
+  "unitNumber": 3,
+  "unitTitle": "My weekend plan",
+  "kpIndex": 8,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "are",
+      "difficulty": 1,
+      "explanation": "主语是 you，be 动词用 are。",
+      "knowledge_point": "人称代词与be动词匹配",
+      "options": [
+        "is",
+        "am",
+        "are",
+        "be"
+      ],
+      "question": "What ______ you going to do this evening?",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "am",
+      "difficulty": 1,
+      "explanation": "主语是 I，be 动词用 am。",
+      "knowledge_point": "人称代词与be动词匹配",
+      "options": [
+        "is",
+        "am",
+        "are",
+        "be"
+      ],
+      "question": "I ______ a student.",
+      "score": 5,
+      "type": "choice",
+      "id": 66
+    },
+    {
+      "answer": "is",
+      "difficulty": 1,
+      "explanation": "主语是 she，属于第三人称单数，be 动词用 is。",
+      "knowledge_point": "人称代词与be动词匹配",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "question": "She ______ my sister.",
+      "score": 5,
+      "type": "choice",
+      "id": 67
+    },
+    {
+      "answer": "are",
+      "difficulty": 1,
+      "explanation": "主语是 they，表示复数，be 动词用 are。",
+      "knowledge_point": "人称代词与be动词匹配",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "question": "They ______ in the classroom.",
+      "score": 5,
+      "type": "choice",
+      "id": 68
+    },
+    {
+      "answer": "is",
+      "difficulty": 1,
+      "explanation": "it 是第三人称单数，be 动词用 is。",
+      "knowledge_point": "人称代词与be动词匹配",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "question": "It ______ a sunny day.",
+      "score": 5,
+      "type": "choice",
+      "id": 69
+    },
+    {
+      "answer": "are",
+      "difficulty": 1,
+      "explanation": "you 表示“你”或“你们”时，be 动词都用 are。",
+      "knowledge_point": "人称代词与be动词匹配",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "question": "You ______ my good friends.",
+      "score": 5,
+      "type": "choice",
+      "id": 70
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 he、she、it 和 are 搭配；第三人称单数通常用 is。",
+      "把 I 和 is 或 are 搭配；I 应与 am 搭配。",
+      "误以为 you 只有“你们”的意思；you 表示“你”或“你们”时都用 are。"
+    ],
+    "core_concept": "英语中 be 动词要根据主语的人称和单复数变化：I 用 am；he、she、it 及单数名词用 is；you、we、they 及复数名词用 are。",
+    "key_formula": "I am；you/we/they are；he/she/it is",
+    "point": "人称代词与be动词匹配",
+    "tips": "先找句子的主语，再判断它的人称和单复数，最后选择相应的 be 动词。"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "science-g4up-u3-kp26",
+  "title": "力的测量",
+  "bookId": "science-g4up",
+  "unitNumber": 3,
+  "unitTitle": "运动和力",
+  "kpIndex": 25,
+  "kpTotal": 29,
+  "questions": [
+    {
+      "answer": "100",
+      "difficulty": 1,
+      "explanation": "在地球表面，约100克物体受到的重力约为1牛顿。",
+      "knowledge_point": "力的测量",
+      "options": [],
+      "question": "1牛顿的力相当于（___）克物体的重力。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 20
+    },
+    {
+      "answer": "牛顿，N",
+      "difficulty": 1,
+      "explanation": "力的单位是牛顿，简称牛，符号是N。",
+      "knowledge_point": "力的测量",
+      "options": [],
+      "question": "力的单位是（___），符号是（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 155
+    },
+    {
+      "answer": "弹簧测力计",
+      "difficulty": 1,
+      "explanation": "弹簧测力计是常用来测量力大小的工具。",
+      "knowledge_point": "力的测量",
+      "options": [],
+      "question": "测量力的大小，常用的工具是（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 156
+    },
+    {
+      "answer": "√",
+      "difficulty": 1,
+      "explanation": "读数时应等指针稳定，并从与指针相平的视线方向观察刻度。",
+      "knowledge_point": "力的测量",
+      "options": [
+        "√",
+        "×"
+      ],
+      "question": "使用弹簧测力计读数时，视线应与指针相平。（判断对错）",
+      "score": 5,
+      "type": "true_false",
+      "id": 157
+    },
+    {
+      "answer": "检查指针是否指在零刻度处",
+      "difficulty": 2,
+      "explanation": "测量前检查零刻度，可以发现指针是否有零点偏差，避免影响测量结果。",
+      "knowledge_point": "力的测量",
+      "options": [],
+      "question": "使用弹簧测力计测量前，应先检查什么？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 158
+    },
+    {
+      "answer": "3牛顿",
+      "difficulty": 2,
+      "explanation": "弹簧测力计上每一小格表示1牛顿，指针指到第3小格，因此读数为3牛顿。",
+      "knowledge_point": "力的测量",
+      "options": [],
+      "question": "一个弹簧测力计的刻度从0到5牛顿，共分成5个相等的小格。指针稳定后指在第3个小格处，读数是多少？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 159
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把力的大小和物体的质量混为一谈：质量常用克或千克表示，力用牛顿表示。",
+      "使用弹簧测力计时，未先检查指针是否指零，或读数时视线没有与指针相平。",
+      "测量时用力拉扯测力计，或超过测力计的测量范围。"
+    ],
+    "core_concept": "力可以用弹簧测力计测量，力的单位是牛顿，简称牛，符号是N。测量时让测力计的挂钩与被测物体相连，沿受力方向平稳拉动，待指针稳定后读数。",
+    "key_formula": "力的大小用牛顿（N）表示；在地球表面，约100克物体受到的重力约为1牛顿（1 N）。",
+    "point": "力的测量",
+    "tips": "使用前先看量程与零刻度；读数时等指针稳定，眼睛与刻度保持水平；不要超过量程，也不要用弹簧测力计测量无法安全悬挂的物体。"
+  }
+}

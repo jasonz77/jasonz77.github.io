@@ -1,0 +1,93 @@
+{
+  "id": "g1up-2026-u3-kp3",
+  "title": "按立体图形的特征分类和计数",
+  "bookId": "g1up-2026",
+  "unitNumber": 3,
+  "unitTitle": "认识立体图形",
+  "kpIndex": 2,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "3",
+      "difficulty": 1,
+      "explanation": "题目给出的球有3个，其他形状不用算。",
+      "knowledge_point": "按立体图形的特征分类和计数",
+      "options": [],
+      "question": "桌上有2个圆柱、3个球和1个正方体。球有多少个？",
+      "type": "calculation",
+      "id": 30013,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 2,
+      "explanation": "长方体有2个，正方体有2个，2＋2＝4。",
+      "knowledge_point": "按立体图形的特征分类和计数",
+      "options": [],
+      "question": "一盒积木按形状分成四类：2个长方体、2个正方体、1个圆柱和1个球。长方体和正方体一共有多少个？",
+      "type": "calculation",
+      "id": 30014,
+      "score": 10
+    },
+    {
+      "answer": "圆柱",
+      "difficulty": 2,
+      "explanation": "圆柱有4个，比长方体的2个、正方体的1个和球的3个都多。",
+      "knowledge_point": "按立体图形的特征分类和计数",
+      "options": [
+        "长方体",
+        "正方体",
+        "球",
+        "圆柱"
+      ],
+      "question": "整理玩具时，按形状分成四类，数出长方体2个、正方体1个、圆柱4个、球3个。哪一类最多？",
+      "type": "choice",
+      "id": 30015,
+      "score": 10
+    },
+    {
+      "answer": "2",
+      "difficulty": 2,
+      "explanation": "原来有5个球，拿走3个，5－3＝2。",
+      "knowledge_point": "按立体图形的特征分类和计数",
+      "options": [],
+      "question": "盒中有5个球和2个圆柱。小安只拿走了3个球。盒中还剩多少个球？",
+      "type": "calculation",
+      "id": 30016,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "按形状分类只看形状，颜色不同不影响归为同一类。",
+      "knowledge_point": "按立体图形的特征分类和计数",
+      "options": [],
+      "question": "判断：只按形状分类，红色的球和蓝色的球应放在同一类。",
+      "type": "true_false",
+      "id": 30017,
+      "score": 10
+    },
+    {
+      "answer": "8",
+      "difficulty": 2,
+      "explanation": "把三类积木的数量相加，3＋2＋3＝8。",
+      "knowledge_point": "按立体图形的特征分类和计数",
+      "options": [],
+      "question": "小丽把积木分成三类：3个长方体、2个圆柱、3个球，没有其他积木。一共有多少个积木？",
+      "type": "calculation",
+      "id": 30018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "没有按题目指定的类别计数。",
+      "漏数或重复数同一个物体。",
+      "把颜色不同但形状相同的物体分成不同的形状类别。"
+    ],
+    "core_concept": "先按形状分类，再逐类计数。本单元把长方体和正方体分别归类。",
+    "key_formula": "总个数＝各类个数相加",
+    "point": "按立体图形的特征分类和计数",
+    "tips": "看清要数哪一类，再有顺序地数；求总数时不要漏掉任何一类。"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "english-g6down-u1-kp6",
+  "title": "比较级句型",
+  "bookId": "english-g6down",
+  "unitNumber": 1,
+  "unitTitle": "Unit 1 How tall are you?",
+  "kpIndex": 5,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "than后可以接宾格me，也可以接主格I；使用主格时，后面常省略与前文相同的谓语，完整形式可理解为“You are taller than I am.”。",
+      "knowledge_point": "比较级句型",
+      "options": [],
+      "question": "句子“You are taller than I.”是错误的，than后面只能接me。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "A",
+      "difficulty": 1,
+      "explanation": "tall是一般情况下在词尾加-er构成比较级，故为taller；比较时用than连接对象。",
+      "knowledge_point": "比较级句型",
+      "options": [
+        "A. taller",
+        "B. tall",
+        "C. tallest",
+        "D. more tall"
+      ],
+      "question": "My brother is _____ than me.（tall）",
+      "score": 2,
+      "type": "choice",
+      "id": 51
+    },
+    {
+      "answer": "bigger",
+      "difficulty": 1,
+      "explanation": "big是重读闭音节词，词末只有一个辅音字母g，变比较级时要双写g再加-er。",
+      "knowledge_point": "比较级句型",
+      "options": [],
+      "question": "The elephant is _____ than the dog.（big）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 52
+    },
+    {
+      "answer": "more beautiful",
+      "difficulty": 2,
+      "explanation": "beautiful是较长的形容词，通常在前面加more构成比较级。",
+      "knowledge_point": "比较级句型",
+      "options": [],
+      "question": "This flower is _____ than that one.（beautiful）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 53
+    },
+    {
+      "answer": "better",
+      "difficulty": 2,
+      "explanation": "good的比较级是不规则变化better，不能写成gooder。",
+      "knowledge_point": "比较级句型",
+      "options": [],
+      "question": "This book is _____ than that one.（good）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 54
+    },
+    {
+      "answer": "The red pencil is shorter than the blue pencil.",
+      "difficulty": 2,
+      "explanation": "比较两支铅笔的长度，short要用比较级shorter，并用than连接比较对象。",
+      "knowledge_point": "比较级句型",
+      "options": [],
+      "question": "用short和than把下面的信息连成一句话：The red pencil is short. The blue pencil is long.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 55
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "比较级通常由形容词或副词变化构成，不能把比较级和原级混用。",
+      "than表示“比”，比较对象要对应；不能将人和其身体部位等不相称的对象直接比较。",
+      "比较级前通常不加 very；表示“……得多”时可用 much 或 a lot。"
+    ],
+    "core_concept": "比较级用于比较两个人或事物在某方面的差异。常见句型是“A + be动词/实义动词 + 形容词或副词比较级 + than + B”，意思是“A比B更……”。形容词和副词的比较级常见构成：一般在词尾加-er，如 tall—taller；以不发音的字母e结尾加-r，如 nice—nicer；以“辅音字母+y”结尾，变y为i再加-er，如 happy—happier；重读闭音节词末尾只有一个辅音字母时，双写该字母再加-er，如 big—bigger。较长的形容词或副词通常在前面加more，如 beautiful—more beautiful。也有不规则变化，如 good/well—better，bad/badly—worse。比较对象为代词时，than后可用主格或宾格：You are taller than I (am). 和 You are taller than me. 都可以。",
+    "key_formula": "A + be动词/实义动词 + 比较级 + than + B.；表示“和……一样……”用 A + be动词 + as + 原级 + as + B.",
+    "point": "比较级句型",
+    "tips": "先找出句中的比较对象，再判断需要比较的性质或动作；接着把形容词或副词变为正确的比较级，并用than引出另一比较对象。记住常见不规则变化good—better、bad—worse。"
+  }
+}

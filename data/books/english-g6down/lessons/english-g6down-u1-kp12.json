@@ -1,0 +1,103 @@
+{
+  "id": "english-g6down-u1-kp12",
+  "title": "询问体重",
+  "bookId": "english-g6down",
+  "unitNumber": 1,
+  "unitTitle": "Unit 1 How tall are you?",
+  "kpIndex": 11,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "heavy",
+      "difficulty": 2,
+      "explanation": "回答用了tons（吨），表示重量，因此用How heavy询问；How tall询问身高，How strong询问力量。",
+      "knowledge_point": "询问体重",
+      "options": [
+        "tall",
+        "heavy",
+        "big",
+        "strong"
+      ],
+      "question": "How ____ is the dinosaur? — It is 5 tons.",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "heavy",
+      "difficulty": 1,
+      "explanation": "询问一个人的体重用“How heavy is...?”，意为“……有多重？”。",
+      "knowledge_point": "询问体重",
+      "options": [],
+      "question": "How ____ is your brother?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 79
+    },
+    {
+      "answer": "How heavy is the box?",
+      "difficulty": 2,
+      "explanation": "询问单数物品的重量用“How heavy is + 单数主语?”。",
+      "knowledge_point": "询问体重",
+      "options": [],
+      "question": "把下列词语连成句子：heavy / is / the box / How",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 80
+    },
+    {
+      "answer": "are",
+      "difficulty": 2,
+      "explanation": "people是复数名词，be动词用are，所以句子是“How heavy are these people?”。",
+      "knowledge_point": "询问体重",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "question": "How heavy ____ these people?",
+      "score": 5,
+      "type": "choice",
+      "id": 81
+    },
+    {
+      "answer": "It is 8 kilograms.",
+      "difficulty": 2,
+      "explanation": "回答单数物品的重量时，用“It is + 数字 + 重量单位.”。",
+      "knowledge_point": "询问体重",
+      "options": [],
+      "question": "回答：How heavy is the watermelon?（8 kilograms）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 82
+    },
+    {
+      "answer": "How heavy are the elephants?",
+      "difficulty": 3,
+      "explanation": "elephants是复数，因此用are；询问重量的固定表达是How heavy。",
+      "knowledge_point": "询问体重",
+      "options": [
+        "How heavy are the elephants?",
+        "How tall are the elephants?",
+        "How much heavy are the elephants?",
+        "How heavy is the elephants?"
+      ],
+      "question": "选出询问“这些大象有多重？”的正确句子。",
+      "score": 5,
+      "type": "choice",
+      "id": 83
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "询问重量时误用How tall（多高）或How long（多长）。",
+      "回答重量时混淆kilograms（千克）和meters（米）等单位。",
+      "把How heavy is...?误写为How much heavy...?"
+    ],
+    "core_concept": "询问人或物的重量，常用句型“How heavy is/are ...?”，意思是“……有多重？”。回答时可用“主语 + be动词 + 数字 + 重量单位”，如“It is 5 tons.”（它有5吨重。）",
+    "key_formula": "How heavy is + 单数主语? / How heavy are + 复数主语? — 主语 + be动词 + 数字 + 重量单位.",
+    "point": "询问体重",
+    "tips": "看到回答中的kilograms、grams或tons等重量单位，通常是在回答“How heavy...?”。注意be动词要与主语保持一致：单数用is，复数用are；不要在heavy前加much。"
+  }
+}

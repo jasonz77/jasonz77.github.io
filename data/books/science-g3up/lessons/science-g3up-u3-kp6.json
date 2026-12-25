@@ -1,0 +1,96 @@
+{
+  "id": "science-g3up-u3-kp6",
+  "title": "天气与气候的差异",
+  "bookId": "science-g3up",
+  "unitNumber": 3,
+  "unitTitle": "天气",
+  "kpIndex": 5,
+  "kpTotal": 27,
+  "questions": [
+    {
+      "answer": "天气",
+      "difficulty": 1,
+      "explanation": "“今天”表示较短时间，“晴朗”描述当时的大气状况，所以这是天气。",
+      "knowledge_point": "天气与气候的差异",
+      "options": [
+        "天气",
+        "气候"
+      ],
+      "question": "“今天阳光明媚，气温很高”描述的是天气还是气候？",
+      "score": 1,
+      "type": "choice",
+      "id": 54
+    },
+    {
+      "answer": "气候",
+      "difficulty": 1,
+      "explanation": "“通常”表示长期、多次出现的特点；一个地区夏季通常炎热多雨，描述的是气候。",
+      "knowledge_point": "天气与气候的差异",
+      "options": [
+        "天气",
+        "气候"
+      ],
+      "question": "“南方一些地区夏季通常炎热多雨”描述的是天气还是气候？",
+      "score": 1,
+      "type": "choice",
+      "id": 55
+    },
+    {
+      "answer": "错误",
+      "difficulty": 1,
+      "explanation": "天气是短时间的大气状况，气候是地区较长时间的天气平均状况和特点，二者有关联，但含义不同。",
+      "knowledge_point": "天气与气候的差异",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "天气和气候都是指某一天的大气状况。",
+      "score": 1,
+      "type": "true_false",
+      "id": 56
+    },
+    {
+      "answer": "气候",
+      "difficulty": 2,
+      "explanation": "“每年冬季通常寒冷”说的是一个地区在较长时间里反复出现的季节特点，属于气候。",
+      "knowledge_point": "天气与气候的差异",
+      "options": [],
+      "question": "“这个地区每年冬季通常比较寒冷”描述的是________。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 57
+    },
+    {
+      "answer": "天气",
+      "difficulty": 2,
+      "explanation": "“明天”指较短时间，“可能有雨”描述对近期大气状况的预报，因此属于天气预报。",
+      "knowledge_point": "天气与气候的差异",
+      "options": [],
+      "question": "气象预报说“明天可能有雨”，这里预报的是________。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 58
+    },
+    {
+      "answer": "天气",
+      "difficulty": 2,
+      "explanation": "下雨是某地在较短时间内发生的大气现象，所以它描述的是天气。一个地方偶尔下雨，并不能单独说明当地的气候特点。",
+      "knowledge_point": "天气与气候的差异",
+      "options": [],
+      "question": "小明说：“我们这里今天下雨，所以这里的气候就是多雨。”他的说法正确吗？请写出判断，并说明理由。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 59
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把某一天的天气当作一个地区长期的气候。",
+      "认为天气和气候完全没有关系；其实气候是一个地区长期天气状况的特征。"
+    ],
+    "core_concept": "天气指一个地方在较短时间里大气的状况，比如今天是否下雨、气温高不高、风大不大。气候指一个地区较长时间里天气的平均状况和特点，比如某地夏季通常炎热多雨。",
+    "key_formula": "天气＝某地短时间的大气状况；气候＝某地区较长时间的天气平均状况和特点。",
+    "point": "天气与气候的差异",
+    "tips": "判断时先看时间：说“今天、明天、这几天”，通常是在说天气；说“常年、通常、每年某个季节”，通常是在说气候。气候需要观察和统计较长时间的天气，不能只凭一天来判断。"
+  }
+}

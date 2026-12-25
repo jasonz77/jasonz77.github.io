@@ -1,0 +1,94 @@
+{
+  "id": "english-g3up-u6-kp25",
+  "title": "年龄表达",
+  "bookId": "english-g3up",
+  "unitNumber": 6,
+  "unitTitle": "Happy birthday!",
+  "kpIndex": 24,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "I,am,six,years,old",
+      "difficulty": 2,
+      "explanation": "正确语序是“I am six years old.”，意为“我六岁了”。",
+      "knowledge_point": "年龄表达",
+      "options": [
+        "I",
+        "six",
+        "am",
+        "years",
+        "old"
+      ],
+      "question": "连词成句：",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "How old are you?",
+      "difficulty": 1,
+      "explanation": "询问对方年龄常说“How old are you?”，意为“你几岁了？”",
+      "knowledge_point": "年龄表达",
+      "options": [],
+      "question": "把单词连成句子：old / How / are / you",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 147
+    },
+    {
+      "answer": "I am seven years old.",
+      "difficulty": 1,
+      "explanation": "回答年龄时可以说“I am + 年龄 + years old.”，七岁是 seven years old。",
+      "knowledge_point": "年龄表达",
+      "options": [],
+      "question": "你七岁了。用英语写出这句话。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 148
+    },
+    {
+      "answer": "years",
+      "difficulty": 1,
+      "explanation": "“我八岁了”可以说“I am eight years old.”，数字后接 years old。",
+      "knowledge_point": "年龄表达",
+      "options": [],
+      "question": "填空：I am eight ___ old.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 149
+    },
+    {
+      "answer": "How old is Tom?",
+      "difficulty": 2,
+      "explanation": "询问Tom的年龄时，Tom是第三人称单数，因此用 is。",
+      "knowledge_point": "年龄表达",
+      "options": [],
+      "question": "把单词连成句子：Tom / old / is / How",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 150
+    },
+    {
+      "answer": "She is nine years old.",
+      "difficulty": 2,
+      "explanation": "She指一位女孩，后面用 is；年龄表达为“nine years old”。",
+      "knowledge_point": "年龄表达",
+      "options": [],
+      "question": "看句意写英语：她九岁了。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 151
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "表达年龄时不要漏掉 years old 中的 years。",
+      "询问年龄时，How old 后面要接 be 动词和人。",
+      "回答年龄时，I am 后面接数字，再接 years old。"
+    ],
+    "core_concept": "用英语询问年龄，常说“How old are you?”；回答时常说“I am + 数字 + years old.”。询问他人年龄时，根据人物选择 is 或 are。",
+    "key_formula": "How old + be动词 + 人？\nI am + 数字 + years old.\nHe/She is + 数字 + years old.",
+    "point": "年龄表达",
+    "tips": "记住：How old 用来询问年龄；回答时数字后通常接 years old。例如：How old are you? I am eight years old. 日常口语中也可以简短地说“I’m eight.”"
+  }
+}

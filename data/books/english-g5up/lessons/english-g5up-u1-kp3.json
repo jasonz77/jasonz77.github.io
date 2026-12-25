@@ -1,0 +1,104 @@
+{
+  "id": "english-g5up-u1-kp3",
+  "title": "确认特征的一般疑问句",
+  "bookId": "english-g5up",
+  "unitNumber": 1,
+  "unitTitle": "What’s he like?",
+  "kpIndex": 2,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "“Is he...?”的肯定回答是“Yes, he is.”，主语和 be 动词与问句保持一致。",
+      "knowledge_point": "确认特征的一般疑问句",
+      "options": [],
+      "question": "当回答“Is he polite?”时，可以用“Yes, he is.”",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "No, she isn't.",
+      "difficulty": 1,
+      "explanation": "否定回答使用“No, 主语 + isn't.”；问句主语是 she，回答也要用 she。",
+      "knowledge_point": "确认特征的一般疑问句",
+      "options": [
+        "Yes, she isn't.",
+        "No, she is.",
+        "No, she isn't.",
+        "No, he isn't."
+      ],
+      "question": "— Is she quiet? — ______",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "he's",
+      "difficulty": 2,
+      "explanation": "your father 指男性，回答时用 he；“he is”可以缩写为“he's”。",
+      "knowledge_point": "确认特征的一般疑问句",
+      "options": [
+        "he's",
+        "she's",
+        "it's",
+        "they're"
+      ],
+      "question": "— Is your father strict? — Yes, ______ very strict.",
+      "score": 5,
+      "type": "choice",
+      "id": 12
+    },
+    {
+      "answer": "isn't",
+      "difficulty": 2,
+      "explanation": "“No, he isn't.”是“Is he funny?”的否定回答。注意缩写中有撇号。",
+      "knowledge_point": "确认特征的一般疑问句",
+      "options": [],
+      "question": "— Is he funny? — No, he ______.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 18
+    },
+    {
+      "answer": "Is she kind?",
+      "difficulty": 1,
+      "explanation": "确认特征的一般疑问句结构是“Be 动词 + 主语 + 形容词？”，因此排列为“Is she kind?”。",
+      "knowledge_point": "确认特征的一般疑问句",
+      "options": [
+        "Is",
+        "kind",
+        "she",
+        "?"
+      ],
+      "question": "连词成句：Is, kind, she, ?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    },
+    {
+      "answer": "Yes, it is.",
+      "difficulty": 2,
+      "explanation": "问句主语是单数名词“My dog”，回答时可用 it 代替，肯定回答为“Yes, it is.”。",
+      "knowledge_point": "确认特征的一般疑问句",
+      "options": [],
+      "question": "补全对话：— Is your dog friendly? — Yes, ______.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 25
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "回答时主语和 be 动词要与问句保持一致：Is he...? 对应 he，Is she...? 对应 she。",
+      "肯定回答用 Yes, 主语 + is；否定回答用 No, 主语 + isn't。",
+      "回答中不能把 Yes 和否定形式搭配，也不能把 No 和肯定形式搭配。",
+      "确认特征的一般疑问句要将 be 动词放在主语前面，句末使用问号。"
+    ],
+    "core_concept": "用 be 动词引导的一般疑问句确认某人的特征，常见结构是“Is + 主语 + 形容词？”。肯定回答为“Yes, 主语 + is.”，否定回答为“No, 主语 + isn't.”",
+    "key_formula": "Is + he/she/单数名词 + 形容词? — Yes, he/she/it is. / No, he/she/it isn't.",
+    "point": "确认特征的一般疑问句",
+    "tips": "先看问句中的主语，再选择对应的代词回答；注意问句中 Is 提前，答句中 is 放在主语后。"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "chinese-g4down-u5-kp23",
+  "title": "景物及其所在地",
+  "bookId": "chinese-g4down",
+  "unitNumber": 5,
+  "unitTitle": "妙笔写美景",
+  "kpIndex": 22,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "内洞",
+      "difficulty": 2,
+      "explanation": "溪水汇入外洞口，仰卧通过孔隙，石钟乳在内洞，映山红可在路上看到。因此，石钟乳所在的地点是内洞。",
+      "knowledge_point": "景物及其所在地",
+      "options": [
+        "路上",
+        "孔隙",
+        "内洞",
+        "外洞口"
+      ],
+      "question": "游览过程中，石钟乳通常在哪里看到？",
+      "score": 5,
+      "type": "choice",
+      "id": 20
+    },
+    {
+      "answer": "内洞",
+      "difficulty": 1,
+      "explanation": "石钟乳是内洞中可见的景物。",
+      "knowledge_point": "景物及其所在地",
+      "options": [],
+      "question": "石钟乳所在的地点是______。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 137
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "游览途中可以看到映山红，地点是路上。",
+      "knowledge_point": "景物及其所在地",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "游览路上可以看到映山红。",
+      "score": 1,
+      "type": "true_false",
+      "id": 138
+    },
+    {
+      "answer": "孔隙",
+      "difficulty": 2,
+      "explanation": "经过孔隙时，游客需要仰卧进入。",
+      "knowledge_point": "景物及其所在地",
+      "options": [],
+      "question": "仰卧入洞发生在______。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 139
+    },
+    {
+      "answer": "外洞口",
+      "difficulty": 2,
+      "explanation": "溪水汇入外洞口，可据此把溪水入洞和外洞口对应起来。",
+      "knowledge_point": "景物及其所在地",
+      "options": [],
+      "question": "溪水汇入的地点是______。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 140
+    },
+    {
+      "answer": "路上—映山红；孔隙—仰卧入洞；外洞口—溪水入洞；内洞—石钟乳。",
+      "difficulty": 3,
+      "explanation": "按游览路线整理：路上看到映山红，经过孔隙时仰卧入洞，溪水汇入外洞口，内洞有石钟乳。",
+      "knowledge_point": "景物及其所在地",
+      "options": [],
+      "question": "请按“地点—景物或游览内容”的形式，写出路上、孔隙、外洞口和内洞各自对应的内容。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 141
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把游览路线上的景物和洞内景物混淆。",
+      "只记住景物名称，没有说清楚它所在的位置。"
+    ],
+    "core_concept": "学习按游览顺序辨认景物及其所在地，能把看到的景物与相应地点对应起来。",
+    "key_formula": "景物 + 所在地，例如：石钟乳—内洞。",
+    "point": "景物及其所在地",
+    "tips": "可以先梳理游览顺序，再逐一回想每个地点看到的景物：路上看映山红，经过孔隙时仰卧入洞，溪水汇入外洞口，内洞里有石钟乳。"
+  }
+}

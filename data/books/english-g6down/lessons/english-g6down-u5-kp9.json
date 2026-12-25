@@ -1,0 +1,118 @@
+{
+  "id": "english-g6down-u5-kp9",
+  "title": "词汇分类",
+  "bookId": "english-g6down",
+  "unitNumber": 5,
+  "unitTitle": "Recycle & Review",
+  "kpIndex": 8,
+  "kpTotal": 15,
+  "questions": [
+    {
+      "answer": "summer",
+      "difficulty": 1,
+      "explanation": "scientist（科学家）、pilot（飞行员）和 coach（教练）都是职业；summer（夏天）是季节。",
+      "knowledge_point": "词汇分类",
+      "options": [
+        "scientist",
+        "pilot",
+        "coach",
+        "summer"
+      ],
+      "question": "Which word doesn't belong to the others?（哪一个单词不属于同一类？）",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "carrot",
+      "difficulty": 1,
+      "explanation": "apple、banana 和 pear 都是水果；carrot（胡萝卜）是蔬菜。",
+      "knowledge_point": "词汇分类",
+      "options": [
+        "apple",
+        "banana",
+        "carrot",
+        "pear"
+      ],
+      "question": "Which word doesn't belong to the others?（哪一个单词不属于同一类？）",
+      "score": 5,
+      "type": "choice",
+      "id": 56
+    },
+    {
+      "answer": "tiger",
+      "difficulty": 1,
+      "explanation": "bus、train 和 plane 都是交通工具；tiger（老虎）是动物。",
+      "knowledge_point": "词汇分类",
+      "options": [
+        "bus",
+        "train",
+        "tiger",
+        "plane"
+      ],
+      "question": "Which word doesn't belong to the others?（哪一个单词不属于同一类？）",
+      "score": 5,
+      "type": "choice",
+      "id": 57
+    },
+    {
+      "answer": "hospital",
+      "difficulty": 2,
+      "explanation": "doctor、nurse 和 teacher 都是职业；hospital（医院）是地点。",
+      "knowledge_point": "词汇分类",
+      "options": [
+        "doctor",
+        "hospital",
+        "nurse",
+        "teacher"
+      ],
+      "question": "Which word doesn't belong to the others?（哪一个单词不属于同一类？）",
+      "score": 5,
+      "type": "choice",
+      "id": 58
+    },
+    {
+      "answer": "winter",
+      "difficulty": 1,
+      "explanation": "Monday、Friday 和 Sunday 都是星期名称；winter（冬天）是季节。",
+      "knowledge_point": "词汇分类",
+      "options": [
+        "Monday",
+        "winter",
+        "Friday",
+        "Sunday"
+      ],
+      "question": "Which word doesn't belong to the others?（哪一个单词不属于同一类？）",
+      "score": 5,
+      "type": "choice",
+      "id": 59
+    },
+    {
+      "answer": "sleep",
+      "difficulty": 2,
+      "explanation": "run、jump 和 swim 都是活动或运动动作；sleep（睡觉）通常表示休息，不属于这组运动动作。",
+      "knowledge_point": "词汇分类",
+      "options": [
+        "run",
+        "jump",
+        "sleep",
+        "swim"
+      ],
+      "question": "Which word doesn't belong to the others?（哪一个单词不属于同一类？）",
+      "score": 5,
+      "type": "choice",
+      "id": 60
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只看单词的中文意思，忽略它们所属的类别。",
+      "把同一主题下的词误认为同一类别，例如“医生”和“医院”都与医疗有关，但一个是职业，一个是地点。",
+      "分类时没有说明共同点，导致判断依据不清楚。"
+    ],
+    "core_concept": "词汇分类是根据单词的共同特征或含义，把它们归为一类。常见类别包括职业、季节、动物、食物、交通工具、地点和动作等。判断时先找出几个词的共同点，再找出不符合这一特点的词。",
+    "key_formula": "找出共同类别 → 判断每个词是否属于该类别 → 选出不属于的一项",
+    "point": "词汇分类",
+    "tips": "读懂每个单词的意思后，尝试用一句话概括大多数词的共同点。例如 scientist、pilot、coach 都是职业，而 summer 是季节。注意不要只凭单词拼写或字母特征判断。"
+  }
+}

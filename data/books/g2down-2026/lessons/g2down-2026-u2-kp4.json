@@ -1,0 +1,97 @@
+{
+  "id": "g2down-2026-u2-kp4",
+  "title": "理解乘除法之间的互逆关系",
+  "bookId": "g2down-2026",
+  "unitNumber": 2,
+  "unitTitle": "数量间的乘除关系",
+  "kpIndex": 3,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "12÷3＝4",
+      "difficulty": 1,
+      "explanation": "已知3×4＝12，用积12除以因数3，就能求出另一个因数4。",
+      "knowledge_point": "理解乘除法之间的互逆关系",
+      "options": [
+        "12÷3＝4",
+        "12×3＝4",
+        "3÷12＝4",
+        "12÷4＝4"
+      ],
+      "question": "已知3×4＝12，下面哪个算式能用除法求出因数4？",
+      "type": "choice",
+      "id": 20019,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "商3乘除数5，得到被除数15，所以可以用5×3＝15来检验。",
+      "knowledge_point": "理解乘除法之间的互逆关系",
+      "options": [],
+      "question": "判断：15÷5＝3，可以用5×3＝15来检验。",
+      "type": "true_false",
+      "id": 20020,
+      "score": 10
+    },
+    {
+      "answer": "7",
+      "difficulty": 1,
+      "explanation": "因为5×7＝35，所以35÷5＝7。",
+      "knowledge_point": "理解乘除法之间的互逆关系",
+      "options": [],
+      "question": "已知5×7＝35，35÷5等于多少？",
+      "type": "calculation",
+      "id": 20021,
+      "score": 10
+    },
+    {
+      "answer": "6",
+      "difficulty": 2,
+      "explanation": "方框里的数乘4等于24。因为6×4＝24，所以方框里填6。",
+      "knowledge_point": "理解乘除法之间的互逆关系",
+      "options": [],
+      "question": "24÷□＝4。方框里应填几？",
+      "type": "calculation",
+      "id": 20022,
+      "score": 10
+    },
+    {
+      "answer": "20÷4＝5",
+      "difficulty": 2,
+      "explanation": "买4本，每本5元，共付5×4＝20元。用总价20除以本数4，得到每本5元，可以检验结果。",
+      "knowledge_point": "理解乘除法之间的互逆关系",
+      "options": [
+        "20－4＝5",
+        "20÷5＝5",
+        "20＋4＝5",
+        "20÷4＝5"
+      ],
+      "question": "每本练习本5元，买4本。小明算出共付20元。下面哪个算式能用除法检验这个结果？",
+      "type": "choice",
+      "id": 20023,
+      "score": 10
+    },
+    {
+      "answer": "6",
+      "difficulty": 2,
+      "explanation": "每排有42÷7＝6人。用乘法检验：6×7＝42，总人数符合题意。",
+      "knowledge_point": "理解乘除法之间的互逆关系",
+      "options": [],
+      "question": "42名同学平均排成7排，每排人数相同。每排有多少人？",
+      "type": "calculation",
+      "id": 20024,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "检验时没有检查结果是否符合原来的数量关系。",
+      "把除法中被除数和除数的位置弄反。"
+    ],
+    "core_concept": "乘法和除法互为逆运算。在本单元的正整数计算中，积除以一个因数，得到另一个因数。可以用这种关系检验答案。",
+    "key_formula": "甲×乙＝丙，则丙÷甲＝乙，丙÷乙＝甲（甲、乙均不为0）。",
+    "point": "理解乘除法之间的互逆关系",
+    "tips": "可以用乘法检验除法，也可以用除法检验乘法；还要看答案是否符合题意。"
+  }
+}

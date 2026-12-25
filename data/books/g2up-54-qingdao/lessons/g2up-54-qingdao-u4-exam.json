@@ -1,0 +1,88 @@
+{
+  "id": "g2up-54-qingdao-u4-exam",
+  "title": "第 4 单元挑战",
+  "bookId": "g2up-54-qingdao",
+  "unitNumber": 4,
+  "unitTitle": "四 森林里的故事——除法的初步认识",
+  "kpIndex": 10,
+  "kpTotal": 10,
+  "questions": [
+    {
+      "answer": "第三份也有4个",
+      "difficulty": 1,
+      "explanation": "平均分要求每份数量相同。前两份各有4个，第三份也必须有4个。",
+      "knowledge_point": "认识平均分",
+      "options": [
+        "第三份也有4个",
+        "第三份有3个",
+        "第三份有5个",
+        "第三份有6个"
+      ],
+      "question": "一些纽扣分成三份，第一份和第二份各有4个。下面哪种情况能使这三份成为平均分？",
+      "type": "choice",
+      "id": 49001,
+      "score": 10
+    },
+    {
+      "answer": "24÷3=8",
+      "difficulty": 1,
+      "explanation": "总数是24枚，平均分成3份，求每份多少，用24÷3=8。24÷8=3求的是每份8枚时的份数；乘法和加法均不符合所求。",
+      "knowledge_point": "认识除法：求每份多少",
+      "options": [
+        "24÷3=8",
+        "24+3=27",
+        "24×3=72",
+        "24÷8=3"
+      ],
+      "question": "24枚奖章全部平均分给3个小队，求每队分到多少枚。哪个算式符合题意？",
+      "type": "choice",
+      "id": 49002,
+      "score": 10
+    },
+    {
+      "answer": "6",
+      "difficulty": 1,
+      "explanation": "把18张卡片轮流分给3人，每人分到6张，6+6+6=18。",
+      "knowledge_point": "按份数平均分",
+      "options": [],
+      "question": "18张卡片全部平均分给3名同学，每人分到多少张？以张为单位，只填整数。",
+      "type": "calculation",
+      "id": 49003,
+      "score": 10
+    },
+    {
+      "answer": "28",
+      "difficulty": 1,
+      "explanation": "每袋7颗，4袋共有7×4=28颗。",
+      "knowledge_point": "用乘除法表达分物问题",
+      "options": [],
+      "question": "每袋装7颗弹珠，4袋一共装多少颗？以颗为单位，只填整数。",
+      "type": "calculation",
+      "id": 49004,
+      "score": 10
+    },
+    {
+      "answer": "7",
+      "difficulty": 1,
+      "explanation": "每2颗装一袋，分成2、2、2、2、2、2、2，共7袋。",
+      "knowledge_point": "按每份数量平均分",
+      "options": [],
+      "question": "14颗珠子，每2颗装一袋，全部装完可以装几袋？以袋为单位，只填整数。",
+      "type": "calculation",
+      "id": 49005,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "0张贴纸平均分给6人，每人仍是0张，因此0÷6=0，不是6。",
+      "knowledge_point": "0除以非0的数",
+      "options": [],
+      "question": "判断：0张贴纸平均分给6人，每人能分到6张。",
+      "type": "true_false",
+      "id": 49006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

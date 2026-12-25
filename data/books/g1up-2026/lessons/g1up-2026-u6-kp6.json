@@ -1,0 +1,89 @@
+{
+  "id": "g1up-2026-u6-kp6",
+  "title": "观察数表与算式表并发现排列规律",
+  "bookId": "g1up-2026",
+  "unitNumber": 6,
+  "unitTitle": "复习与关联",
+  "unitLabel": "复习与关联",
+  "kpIndex": 5,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "8",
+      "difficulty": 1,
+      "explanation": "每次增加1，7后面应填8。",
+      "knowledge_point": "观察数表与算式表并发现排列规律",
+      "options": [],
+      "question": "一行数每次增加1：4、5、6、7、□。□里填几？",
+      "type": "calculation",
+      "id": 60031,
+      "score": 10
+    },
+    {
+      "answer": "12",
+      "difficulty": 2,
+      "explanation": "每一站比前一站多2人，10＋2＝12。",
+      "knowledge_point": "观察数表与算式表并发现排列规律",
+      "options": [],
+      "question": "小火车从第1站到第5站的乘客人数，每一站都比前一站多2人。人数记录是4、6、8、10、□。第5站有多少人？",
+      "type": "calculation",
+      "id": 60032,
+      "score": 10
+    },
+    {
+      "answer": "6",
+      "difficulty": 2,
+      "explanation": "第一个加数依次是2、3、4、5、6，第二个加数不变，所以填6。",
+      "knowledge_point": "观察数表与算式表并发现排列规律",
+      "options": [],
+      "question": "一行算式的第一个加数每次增加1，第二个加数都是4：2＋4、3＋4、4＋4、5＋4、□＋4。□里填几？",
+      "type": "calculation",
+      "id": 60033,
+      "score": 10
+    },
+    {
+      "answer": "14",
+      "difficulty": 2,
+      "explanation": "每摆下一排多用1块，13＋1＝14。",
+      "knowledge_point": "观察数表与算式表并发现排列规律",
+      "options": [],
+      "question": "小乐摆积木，每摆下一排都比前一排多用1块。前四排分别用11、12、13、□块。第四排用多少块？",
+      "type": "calculation",
+      "id": 60034,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "向右看，第二个加数由2变3，和增加1。向下看，第一个加数由1变2，和也增加1。",
+      "knowledge_point": "观察数表与算式表并发现排列规律",
+      "options": [],
+      "question": "一个两行两列的加法表：第一行是1＋2、1＋3；第二行是2＋2、2＋3。判断：每行从左往右，和增加1；每列从上往下，和也增加1。",
+      "type": "true_false",
+      "id": 60035,
+      "score": 10
+    },
+    {
+      "answer": "7",
+      "difficulty": 2,
+      "explanation": "前三个算式的和都是10，所以□＋3＝10，填7。7＋3也等于10。",
+      "knowledge_point": "观察数表与算式表并发现排列规律",
+      "options": [],
+      "question": "观察算式：3＋7、4＋6、5＋5、□＋3。每个算式的和都相同，□里填几？",
+      "type": "calculation",
+      "id": 60036,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只看两个数，没有检查整个排列。",
+      "忽略另一个加数的变化，误判和的变化。",
+      "观察表格时弄混行和列。"
+    ],
+    "core_concept": "按明确给出的行、列和排列规则读数表、补数。在加法表中观察加数与和的变化，整理和相同或加数相同的算式。",
+    "key_formula": "一个加数不变，另一个加数增加1，和也增加1；一个加数增加1，另一个减少1，和不变。",
+    "point": "观察数表与算式表并发现排列规律",
+    "tips": "先看横着怎样变，再看竖着怎样变；观察算式时分别看两个加数和得数。"
+  }
+}

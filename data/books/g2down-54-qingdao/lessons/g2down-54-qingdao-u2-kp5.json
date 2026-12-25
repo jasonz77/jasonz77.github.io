@@ -1,0 +1,98 @@
+{
+  "id": "g2down-54-qingdao-u2-kp5",
+  "title": "认识千米",
+  "bookId": "g2down-54-qingdao",
+  "unitNumber": 2,
+  "unitTitle": "二 甜甜的梦——毫米、分米、千米的认识",
+  "kpIndex": 4,
+  "kpTotal": 8,
+  "questions": [
+    {
+      "answer": "公里",
+      "difficulty": 1,
+      "explanation": "千米又叫公里。米、分米、厘米都不是千米的别称。",
+      "knowledge_point": "认识千米",
+      "options": [
+        "公里",
+        "分米",
+        "厘米",
+        "米"
+      ],
+      "question": "路牌上写着“距离展馆5千米”。这里的“千米”还可以叫作什么？",
+      "type": "choice",
+      "id": 20025,
+      "score": 10
+    },
+    {
+      "answer": "km",
+      "difficulty": 1,
+      "explanation": "km表示千米；m、dm、mm分别表示米、分米、毫米。",
+      "knowledge_point": "认识千米",
+      "options": [
+        "m",
+        "km",
+        "dm",
+        "mm"
+      ],
+      "question": "记录一条长12千米的公路时，哪个符号可以表示千米？",
+      "type": "choice",
+      "id": 20026,
+      "score": 10
+    },
+    {
+      "answer": "5000",
+      "difficulty": 1,
+      "explanation": "5千米是5个1000米，共5000米。",
+      "knowledge_point": "认识千米",
+      "options": [],
+      "question": "一条步道长5千米，合多少米？以米为单位，只写准确的整数。",
+      "type": "calculation",
+      "id": 20027,
+      "score": 10
+    },
+    {
+      "answer": "8",
+      "difficulty": 2,
+      "explanation": "8000米里面有8个1000米，所以是8千米。",
+      "knowledge_point": "认识千米",
+      "options": [],
+      "question": "一条公路长8000米，合多少千米？以千米为单位，只写准确的整数。",
+      "type": "calculation",
+      "id": 20028,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "步行速度会因人和情况而异，走1千米不一定都用15分钟。",
+      "knowledge_point": "认识千米",
+      "options": [],
+      "question": "判断：每个人步行1千米都一定正好用15分钟。",
+      "type": "true_false",
+      "id": 20029,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "4千米=4000米，4000米比3500米长。",
+      "knowledge_point": "认识千米",
+      "options": [],
+      "question": "判断：一条长4千米的路线比一条长3500米的路线长。",
+      "type": "true_false",
+      "id": 20030,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把1千米误记为100米，或把公里当成另一种不同大小的单位。",
+      "比较千米和米时只比较数字，没有统一单位。",
+      "把某个人步行1千米的用时或步数当成人人相同的固定标准。"
+    ],
+    "core_concept": "千米是表示较长距离的长度单位，又叫公里，用km表示。1千米=1000米，1千米可以写成1km。几个1000米就是几千米。可以借助熟悉的路线或多段相同长度的路程体会1千米有多远；不同人的步长、步行速度不同，用时和步数不能作为固定标准。本单元认识的长度单位从小到大是毫米、厘米、分米、米、千米。",
+    "key_formula": "1千米=1000米；1km=1000m",
+    "point": "认识千米",
+    "tips": "几千米换成米，就想几个1000米；整千米数的米换成千米，就数其中有几个1000米。城市间的较长路程常用千米表示，不用步行时间代替距离。"
+  }
+}

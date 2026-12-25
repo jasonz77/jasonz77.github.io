@@ -1,0 +1,96 @@
+{
+  "id": "g2up-2026-u4-kp3",
+  "title": "长度估测与整理复习",
+  "bookId": "g2up-2026",
+  "unitNumber": 4,
+  "unitTitle": "厘米和米",
+  "kpIndex": 2,
+  "kpTotal": 3,
+  "questions": [
+    {
+      "id": 13,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "长度估测与整理复习",
+      "question": "一根跳绳长约2什么？",
+      "options": [
+        "米",
+        "厘米",
+        "克",
+        "秒"
+      ],
+      "answer": "米",
+      "explanation": "跳绳通常较长，用米合适。"
+    },
+    {
+      "id": 14,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "长度估测与整理复习",
+      "question": "1米长的绳子剪去30厘米，还剩几厘米？",
+      "options": [],
+      "answer": "70",
+      "explanation": "先把1米换成100厘米，再算100-30=70。"
+    },
+    {
+      "id": 15,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "长度估测与整理复习",
+      "question": "一条彩带长40厘米，另一条长25厘米，一共几厘米？",
+      "options": [],
+      "answer": "65",
+      "explanation": "40+25=65。"
+    },
+    {
+      "id": 16,
+      "type": "true_false",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "长度估测与整理复习",
+      "question": "80厘米比1米长。",
+      "options": [],
+      "answer": "错",
+      "explanation": "1米是100厘米，80厘米更短。"
+    },
+    {
+      "id": 17,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "长度估测与整理复习",
+      "question": "估测一本练习本的长度，哪一个结果较合理？",
+      "options": [
+        "约20厘米",
+        "约20米",
+        "约2米",
+        "约200米"
+      ],
+      "answer": "约20厘米",
+      "explanation": "练习本的长度通常是几十厘米中的较小数值。"
+    },
+    {
+      "id": 18,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "长度估测与整理复习",
+      "question": "两段木条分别长18厘米和12厘米，长的比短的长几厘米？",
+      "options": [],
+      "answer": "6",
+      "explanation": "18-12=6。"
+    }
+  ],
+  "knowledge": {
+    "point": "长度估测与整理复习",
+    "core_concept": "选择合适的长度单位，用测量或估测解决问题。比较和计算时先统一单位。",
+    "key_formula": "1米=100厘米；同单位才能直接加减。",
+    "common_mistakes": [
+      "估测要有参照，不能随便猜一个数。"
+    ],
+    "tips": "先想熟悉物品的长度，再判断估测结果是否合理。"
+  }
+}

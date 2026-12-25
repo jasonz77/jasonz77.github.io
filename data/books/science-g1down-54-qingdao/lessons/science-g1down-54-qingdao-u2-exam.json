@@ -1,0 +1,98 @@
+{
+  "id": "science-g1down-54-qingdao-u2-exam",
+  "title": "第 2 单元挑战",
+  "bookId": "science-g1down-54-qingdao",
+  "unitNumber": 2,
+  "unitTitle": "第二单元 认识周围的动物",
+  "kpIndex": 5,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "金鱼和虾都生活在水里",
+      "difficulty": 1,
+      "explanation": "金鱼和虾都生活在水中；兔子、麻雀和山羊不以水中为生活环境，其余三个对应不正确。",
+      "knowledge_point": "常见的动物",
+      "options": [
+        "金鱼和虾都生活在水里",
+        "麻雀和兔子都生活在水里",
+        "山羊和麻雀都生活在水里",
+        "兔子和山羊都生活在水里"
+      ],
+      "question": "下面哪一组动物与生活环境的对应正确？",
+      "type": "choice",
+      "id": 29001,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "一次观察只能说明当时观察到的情况，不能据此断定所有蚂蚁每次都会作出相同选择。",
+      "knowledge_point": "动物的反应",
+      "options": [],
+      "question": "小宁观察到几只蚂蚁爬向面包，就说：“所有蚂蚁每次都会选择面包。”这样的结论可靠。",
+      "type": "true_false",
+      "id": 29002,
+      "score": 10
+    },
+    {
+      "answer": "小兔、小龟、蜗牛",
+      "difficulty": 2,
+      "explanation": "按题目给出的观察结果，小兔最快，蜗牛最慢，小龟在中间。这只是本次观察的排序，不代表每次都如此。",
+      "knowledge_point": "动物的运动",
+      "options": [
+        "小兔、蜗牛、小龟",
+        "小龟、小兔、蜗牛",
+        "蜗牛、小龟、小兔",
+        "小兔、小龟、蜗牛"
+      ],
+      "question": "一次活动中，小兔、小龟和蜗牛沿同样长的路线移动，小兔最先到达，蜗牛最后到达。按这次运动从快到慢排列，正确的是哪一项？",
+      "type": "choice",
+      "id": 29003,
+      "score": 10
+    },
+    {
+      "answer": "母鸡",
+      "difficulty": 1,
+      "explanation": "小鸡是鸡的幼体，妈妈应是母鸡；公鸡是雄性，母鸭和母鹅则是其他种类的动物。",
+      "knowledge_point": "小动物找妈妈",
+      "options": [
+        "母鹅",
+        "母鸭",
+        "母鸡",
+        "公鸡"
+      ],
+      "question": "为小鸡制作“幼体和妈妈”配对卡，应选择哪一种动物作为它的妈妈？",
+      "type": "choice",
+      "id": 29004,
+      "score": 10
+    },
+    {
+      "answer": "做出反应",
+      "difficulty": 1,
+      "explanation": "题目明确描述鱼在投食后的变化，体现动物对食物作出反应，没有描述产生后代或飞行、奔跑。",
+      "knowledge_point": "单元复习与评价",
+      "options": [
+        "在陆地奔跑",
+        "做出反应",
+        "在空中飞行",
+        "产生后代"
+      ],
+      "question": "小雨记录：“投食前，鱼分散在水中；投食后，几条鱼游向食物。”这条记录最直接体现了动物的哪一项表现？",
+      "type": "choice",
+      "id": 29005,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "教材要求观察和活动中不伤害小动物，不能为了使动物运动而用棍子驱赶它。",
+      "knowledge_point": "动物的运动",
+      "options": [],
+      "question": "观察蜗牛怎样运动时，应让它自然活动，不用棍子戳它来催它前进。",
+      "type": "true_false",
+      "id": 29006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

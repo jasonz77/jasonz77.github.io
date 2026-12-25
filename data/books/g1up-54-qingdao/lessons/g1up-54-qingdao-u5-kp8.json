@@ -1,0 +1,99 @@
+{
+  "id": "g1up-54-qingdao-u5-kp8",
+  "title": "数的多种表示与计算巩固",
+  "bookId": "g1up-54-qingdao",
+  "unitNumber": 5,
+  "unitTitle": "五 海鸥回来了——11—20各数的认识",
+  "kpIndex": 7,
+  "kpTotal": 9,
+  "questions": [
+    {
+      "answer": "18",
+      "difficulty": 1,
+      "explanation": "10与8合起来是18。",
+      "knowledge_point": "数的多种表示与计算巩固",
+      "options": [],
+      "question": "计算10＋8，答案只写数字。",
+      "type": "calculation",
+      "id": 50043,
+      "score": 10
+    },
+    {
+      "answer": "10",
+      "difficulty": 1,
+      "explanation": "18由1个十和8个一组成，去掉8个一，还剩1个十，即10。",
+      "knowledge_point": "数的多种表示与计算巩固",
+      "options": [],
+      "question": "计算18－8，答案只写数字。",
+      "type": "calculation",
+      "id": 50044,
+      "score": 10
+    },
+    {
+      "answer": "6",
+      "difficulty": 1,
+      "explanation": "16有1个十和6个一，减去10就是去掉1个十，还剩6。",
+      "knowledge_point": "数的多种表示与计算巩固",
+      "options": [],
+      "question": "计算16－10，答案只写数字。",
+      "type": "calculation",
+      "id": 50045,
+      "score": 10
+    },
+    {
+      "answer": "13＋4",
+      "difficulty": 2,
+      "explanation": "13＋4＝17；12＋4＝16，18－2＝16，19－1＝18，因此只有13＋4符合要求。",
+      "knowledge_point": "数的多种表示与计算巩固",
+      "options": [
+        "13＋4",
+        "19－1",
+        "18－2",
+        "12＋4"
+      ],
+      "question": "哪个算式能表示“1个十和7个一合起来的数”？",
+      "type": "choice",
+      "id": 50046,
+      "score": 10
+    },
+    {
+      "answer": "等于10",
+      "difficulty": 2,
+      "explanation": "17－7＝10，所以得数等于10；不是小于10、大于10或等于17。",
+      "knowledge_point": "数的多种表示与计算巩固",
+      "options": [
+        "大于10",
+        "等于10",
+        "等于17",
+        "小于10"
+      ],
+      "question": "先计算17－7，再选择对它的得数描述正确的一项。",
+      "type": "choice",
+      "id": 50047,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "6＋2＝8，8小于10，因此应归入得数小于10的一类。",
+      "knowledge_point": "数的多种表示与计算巩固",
+      "options": [],
+      "question": "判断：把算式按得数“小于10”“等于10”“大于10”分类时，6＋2应放入得数小于10的一类。",
+      "type": "true_false",
+      "id": 50048,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为一个数只能用一种算式表示。",
+      "用组成或算式表示一个数时，表示出的数量与目标数不一致。",
+      "没有算出得数，就根据算式中某个数的大小分类。",
+      "把得数等于10的算式放进小于10或大于10的一类。"
+    ],
+    "core_concept": "同一个数可以用几个十和几个一、加法算式、减法算式等不同方式表示，但表示出的数量必须相同。计算巩固包括10以内加减、十加几、十几加一位数的不进位加法、十几减一位数的不退位减法，以及教材出现的减10和减0。按得数与10的关系分类时，要先计算，再判断得数小于10、等于10还是大于10。",
+    "key_formula": "",
+    "point": "数的多种表示与计算巩固",
+    "tips": "例如16可以表示为1个十和6个一，也可以表示为13＋3或19－3。分类时可以把得数写在算式旁边，再与10比较；不要只看算式里的某个数字。"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "english-g6up-u4-kp10",
+  "title": "Interrogative pronoun",
+  "bookId": "english-g6up",
+  "unitNumber": 4,
+  "unitTitle": "I have a pen pal",
+  "kpIndex": 9,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "What",
+      "difficulty": 1,
+      "explanation": "询问爱好是什么，用疑问代词 what。句意是：“彼得的爱好是什么？”",
+      "knowledge_point": "Interrogative pronoun",
+      "options": [
+        "Who",
+        "Where",
+        "When",
+        "What"
+      ],
+      "question": "—_______ are Peter's hobbies? —He likes reading.",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "Who",
+      "difficulty": 1,
+      "explanation": "询问人的身份用 who。句意是：“谁是你的英语老师？”",
+      "knowledge_point": "Interrogative pronoun",
+      "options": [
+        "Who",
+        "What",
+        "Whose",
+        "Which"
+      ],
+      "question": "_______ is your English teacher?",
+      "score": 5,
+      "type": "choice",
+      "id": 66
+    },
+    {
+      "answer": "Whose",
+      "difficulty": 1,
+      "explanation": "询问物品属于谁，用 whose。句意是：“这是谁的书包？”",
+      "knowledge_point": "Interrogative pronoun",
+      "options": [
+        "Who",
+        "Whose",
+        "What",
+        "Where"
+      ],
+      "question": "_______ is this schoolbag?",
+      "score": 5,
+      "type": "choice",
+      "id": 67
+    },
+    {
+      "answer": "Which",
+      "difficulty": 2,
+      "explanation": "句中给出了两本书这一选择范围，因此用 which 询问“哪一本”。",
+      "knowledge_point": "Interrogative pronoun",
+      "options": [
+        "What",
+        "Who",
+        "Which",
+        "Whose"
+      ],
+      "question": "_______ is your book, the red one or the blue one?",
+      "score": 5,
+      "type": "choice",
+      "id": 68
+    },
+    {
+      "answer": "What",
+      "difficulty": 1,
+      "explanation": "疑问代词 what 在句中作主语，询问发生了什么。句意是：“出了什么事？”",
+      "knowledge_point": "Interrogative pronoun",
+      "options": [],
+      "question": "_______ happened yesterday?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 69
+    },
+    {
+      "answer": "Who",
+      "difficulty": 2,
+      "explanation": "疑问代词 who 作介词 for 的宾语，询问对象是人。句意是：“你在等谁？”",
+      "knowledge_point": "Interrogative pronoun",
+      "options": [],
+      "question": "_______ are you waiting for?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 70
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把 who、what 和 which 混用：who 问人，what 问事物或内容，which 常用于从给定范围中选择。",
+      "疑问代词在句中通常代替被询问的人或事物，后面不再接它所代替的名词。",
+      "询问主语时，疑问代词本身就是主语，后面的动词要根据句意和时态正确使用。"
+    ],
+    "core_concept": "疑问代词用于提问，通常代替句子中的人或事物。常见的有 who（谁）、whom（谁，作宾语）、whose（谁的）、what（什么）和 which（哪一个）。",
+    "key_formula": "疑问代词 + 一般疑问句语序？；疑问代词作主语时：疑问代词 + 谓语动词……？",
+    "point": "Interrogative pronoun",
+    "tips": "先判断要问的是人、物品或所属关系：问“谁”用 who，问“谁的”用 whose，问“什么”用 what；在明确的选择范围中问“哪一个”用 which。若疑问代词作宾语，通常使用一般疑问句语序；若它作主语，则直接放在谓语动词前。"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "id": "g3up-beishida-2026-u101-kp3",
+  "title": "有趣的“几点钟方向”",
+  "bookId": "g3up-beishida-2026",
+  "unitNumber": 101,
+  "unitTitle": "记录我们的校园",
+  "unitLabel": "综合实践",
+  "kpIndex": 2,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "type": "choice",
+      "question": "以自己为中心，正前方可以说成几点钟方向？",
+      "options": [
+        "6点钟方向",
+        "3点钟方向",
+        "9点钟方向",
+        "12点钟方向"
+      ],
+      "answer": "12点钟方向",
+      "explanation": "正前方是12点钟方向。",
+      "knowledge_point": "有趣的“几点钟方向”",
+      "difficulty": 1,
+      "score": 10,
+      "id": 1010201
+    },
+    {
+      "type": "choice",
+      "question": "正后方是几点钟方向？",
+      "options": [
+        "6点钟方向",
+        "12点钟方向",
+        "3点钟方向",
+        "1点钟方向"
+      ],
+      "answer": "6点钟方向",
+      "explanation": "正后方是6点钟。",
+      "knowledge_point": "有趣的“几点钟方向”",
+      "difficulty": 1,
+      "score": 10,
+      "id": 1010202
+    },
+    {
+      "type": "choice",
+      "question": "右手边正侧方是几点钟方向？",
+      "options": [
+        "12点钟方向",
+        "6点钟方向",
+        "9点钟方向",
+        "3点钟方向"
+      ],
+      "answer": "3点钟方向",
+      "explanation": "右侧是3点钟。",
+      "knowledge_point": "有趣的“几点钟方向”",
+      "difficulty": 1,
+      "score": 10,
+      "id": 1010203
+    },
+    {
+      "type": "choice",
+      "question": "左手边正侧方是几点钟方向？",
+      "options": [
+        "6点钟方向",
+        "9点钟方向",
+        "12点钟方向",
+        "3点钟方向"
+      ],
+      "answer": "9点钟方向",
+      "explanation": "左侧是9点钟。",
+      "knowledge_point": "有趣的“几点钟方向”",
+      "difficulty": 1,
+      "score": 10,
+      "id": 1010204
+    },
+    {
+      "type": "choice",
+      "question": "说几点钟方向时，要先确定什么？",
+      "options": [
+        "鞋子颜色",
+        "时间几点",
+        "天气",
+        "观察者面向哪里"
+      ],
+      "answer": "观察者面向哪里",
+      "explanation": "方向随面向改变。",
+      "knowledge_point": "有趣的“几点钟方向”",
+      "difficulty": 1,
+      "score": 10,
+      "id": 1010205
+    },
+    {
+      "type": "choice",
+      "question": "面向北时，3点钟方向是？",
+      "options": [
+        "西",
+        "南",
+        "东",
+        "北"
+      ],
+      "answer": "东",
+      "explanation": "面向北，右侧是东。",
+      "knowledge_point": "有趣的“几点钟方向”",
+      "difficulty": 1,
+      "score": 10,
+      "id": 1010206
+    }
+  ],
+  "knowledge": {
+    "point": "有趣的“几点钟方向”",
+    "core_concept": "本课学习有趣的“几点钟方向”，结合教材情境理解方法并能解决简单问题。",
+    "key_formula": "见教材例题",
+    "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+    "common_mistakes": [
+      "没有读清题目条件就列式。",
+      "计算后忘记检查或写单位。"
+    ]
+  }
+}

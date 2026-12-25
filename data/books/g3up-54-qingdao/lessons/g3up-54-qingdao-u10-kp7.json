@@ -1,0 +1,89 @@
+{
+  "id": "g3up-54-qingdao-u10-kp7",
+  "title": "简单同分母分数减法",
+  "bookId": "g3up-54-qingdao",
+  "unitNumber": 10,
+  "unitTitle": "十 我当小厨师——分数的初步认识",
+  "kpIndex": 6,
+  "kpTotal": 9,
+  "questions": [
+    {
+      "answer": "3/8",
+      "difficulty": 1,
+      "explanation": "分母8不变，分子相减，7－4＝3，所以结果是3/8。",
+      "knowledge_point": "简单同分母分数减法",
+      "options": [],
+      "question": "计算7/8－4/8。答案用a/b形式表示。",
+      "type": "calculation",
+      "id": 100037,
+      "score": 10
+    },
+    {
+      "answer": "5/9",
+      "difficulty": 1,
+      "explanation": "9个九分之一减去4个九分之一，剩5个九分之一，即5/9。",
+      "knowledge_point": "简单同分母分数减法",
+      "options": [],
+      "question": "计算9/9－4/9。答案用a/b形式表示。",
+      "type": "calculation",
+      "id": 100038,
+      "score": 10
+    },
+    {
+      "answer": "3/7",
+      "difficulty": 1,
+      "explanation": "分母不变，分子相减：6－3＝3，结果为3/7。",
+      "knowledge_point": "简单同分母分数减法",
+      "options": [],
+      "question": "计算6/7－3/7。答案用a/b形式表示。",
+      "type": "calculation",
+      "id": 100039,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "8个八分之一减去5个八分之一，剩3个八分之一，所以8/8－5/8＝3/8。",
+      "knowledge_point": "简单同分母分数减法",
+      "options": [],
+      "question": "判断：8/8－5/8＝3/8。",
+      "type": "true_false",
+      "id": 100040,
+      "score": 10
+    },
+    {
+      "answer": "4/10",
+      "difficulty": 2,
+      "explanation": "指定绳段原来占全长的5/10，从这段剪去全长的1/10，剩下的指定绳段占全长的5/10－1/10＝4/10。",
+      "knowledge_point": "简单同分母分数减法",
+      "options": [],
+      "question": "一条完整绳子平均分成10段等长的小段。先取出其中5段，再从取出的部分中剪走1段。取出的部分还剩原来完整绳子全长的几分之几？答案用分母为10的a/b形式表示。",
+      "type": "calculation",
+      "id": 100041,
+      "score": 10
+    },
+    {
+      "answer": "2/9",
+      "difficulty": 2,
+      "explanation": "求两个完成部分相差多少，用7/9－5/9＝2/9。",
+      "knowledge_point": "简单同分母分数减法",
+      "options": [],
+      "question": "甲、乙各有一张完全相同的练习单。甲完成了自己练习单的7/9，乙完成了自己练习单的5/9。甲比乙多完成的题量占一张练习单总题量的几分之几？答案用a/b形式表示。",
+      "type": "calculation",
+      "id": 100042,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把分子和分母同时相减。",
+      "把求剩余或相差多少的题误列成加法。",
+      "求两个部分相差多少时，用较小的分数减较大的分数。",
+      "没有说明剪去的分数以哪条绳子或哪张纸为整体，造成数量关系混乱。"
+    ],
+    "core_concept": "分母相同的分数，分数单位相同。相减时，只把分数单位的个数相减，分母保持不变。借助平均分的图形，可以把减法理解为从若干份中去掉一些份，也可以理解为比较两部分相差几份。本课只计算简单的同分母分数减法，差不小于0。",
+    "key_formula": "同分母分数相减，分母不变，分子相减。",
+    "point": "简单同分母分数减法",
+    "tips": "把算式说成“几个几分之一减去几个几分之一”。求相差多少，用较大的部分减较小的部分；求剩余，先确认原有部分和去掉部分分别是多少。涉及实物时，两个分数应以同一个整体为依据。"
+  }
+}

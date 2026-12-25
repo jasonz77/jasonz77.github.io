@@ -1,0 +1,84 @@
+{
+  "id": "g1down-54-qingdao-u101-exam",
+  "title": "智慧广场挑战",
+  "bookId": "g1down-54-qingdao",
+  "unitNumber": 101,
+  "unitTitle": "智慧广场",
+  "unitLabel": "智慧广场",
+  "kpIndex": 4,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "8",
+      "difficulty": 2,
+      "explanation": "个位上的4出现在4、14、24中，共3次；十位上的4出现在40、41、42、43、44中，共5次。44中的两个4分别计数，合计8次。",
+      "knowledge_point": "按数位有序列举",
+      "options": [],
+      "question": "从1依次写到44（包括44），数字4一共写了多少次？填写次数。",
+      "type": "calculation",
+      "id": 1019001,
+      "score": 10
+    },
+    {
+      "answer": "8",
+      "difficulty": 2,
+      "explanation": "左盒依次放0、1、2、3、4、5、6、7块，右盒相应放7、6、5、4、3、2、1、0块，共8种。",
+      "knowledge_point": "有序列举算式与分法",
+      "options": [],
+      "question": "把7块相同的积木全部放进左、右两个盒子，允许一个盒子为空。只按左盒和右盒各有几块区分放法，一共有多少种放法？填写种数。",
+      "type": "calculation",
+      "id": 1019002,
+      "score": 10
+    },
+    {
+      "answer": "8",
+      "difficulty": 1,
+      "explanation": "从1到16的双数是2、4、6、8、10、12、14、16，共8个。",
+      "knowledge_point": "单数和双数的列举",
+      "options": [],
+      "question": "从1到16（包括16），有多少个双数？填写个数。",
+      "type": "calculation",
+      "id": 1019003,
+      "score": 10
+    },
+    {
+      "answer": "5",
+      "difficulty": 2,
+      "explanation": "先列同色：红红、蓝蓝；再列不同色：红蓝、红黄、蓝黄。黄色只有1个，不能选黄黄，共5种。",
+      "knowledge_point": "搭配列举与单元回顾",
+      "options": [],
+      "question": "有红色气球2个、蓝色气球2个、黄色气球1个。选出两个气球，只按颜色搭配区分选法，同色气球不区分个体，也不考虑拿取先后。一共有多少种选法？填写种数。",
+      "type": "calculation",
+      "id": 1019004,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "22虽然是一个数，但个位和十位各写了一个2。统计数字出现次数时，22中的2要计2次。",
+      "knowledge_point": "按数位有序列举",
+      "options": [],
+      "question": "从1依次写到30，统计数字2出现的次数时，22中的2只需要计1次。",
+      "type": "true_false",
+      "id": 1019005,
+      "score": 10
+    },
+    {
+      "answer": "先确定左盘最少放几个，再让左盘每次增加1个，右盘相应减少1个",
+      "difficulty": 2,
+      "explanation": "先明确起点，再保持总数不变有序列举，才能逐项检查。只写想到的情况、随意列举或不检查终点，都可能遗漏。",
+      "knowledge_point": "有序列举算式与分法",
+      "options": [
+        "只写左右两盘数量相同的放法",
+        "先确定左盘最少放几个，再让左盘每次增加1个，右盘相应减少1个",
+        "想到哪一种就写哪一种，不用检查",
+        "只写左盘比右盘多的放法"
+      ],
+      "question": "把8个相同的苹果全部放进左、右两个盘子，每盘至少放1个，按两盘各有几个区分放法。下面哪种做法能完整列出所有放法？",
+      "type": "choice",
+      "id": 1019006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

@@ -1,0 +1,108 @@
+{
+  "id": "english-g3up-54-luke-u4-kp4",
+  "title": "Again, please!",
+  "bookId": "english-g3up-54-luke",
+  "unitNumber": 4,
+  "unitTitle": "Unit 4 Body",
+  "kpIndex": 3,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "Touch your nose.",
+      "difficulty": 1,
+      "explanation": "Touch your nose.表示摸你的鼻子；head是头，另两项是陈述句，不是摸鼻子的指令。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "Touch your nose.",
+        "Touch your head.",
+        "I have a mouth.",
+        "This is my leg."
+      ],
+      "question": "老师要你摸自己的鼻子，应该说哪句话？",
+      "type": "choice",
+      "id": 40019,
+      "score": 10
+    },
+    {
+      "answer": "This is my nose.",
+      "difficulty": 1,
+      "explanation": "介绍自己的鼻子用This is my nose.；其他选项分别涉及胳膊、两只手和摸嘴的指令。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "This is my nose.",
+        "This is my arm.",
+        "I have two hands.",
+        "Touch your mouth."
+      ],
+      "question": "你指着自己的鼻子，想说“这是我的鼻子”，哪句话正确？",
+      "type": "choice",
+      "id": 40020,
+      "score": 10
+    },
+    {
+      "answer": "I have a mouth. I have two eyes.",
+      "difficulty": 2,
+      "explanation": "应先保留原句，再添加指定的新句；其余选项颠倒顺序、漏句或改变了新增内容。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "I have a mouth. I have two eyes.",
+        "I have two eyes. I have a mouth.",
+        "I have two eyes.",
+        "I have a mouth. I have a nose."
+      ],
+      "question": "一次新接龙已有“I have a mouth.”，下一位须先重复原句，再添加“I have two eyes.”。应说什么？",
+      "type": "choice",
+      "id": 40021,
+      "score": 10
+    },
+    {
+      "answer": "This is my arm. I have a nose. I have two hands.",
+      "difficulty": 2,
+      "explanation": "完整保留原有两句及其顺序，再添加指定句，才符合规则。其他选项分别换序、漏句或换了新增句。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "This is my arm. I have a nose. I have two hands.",
+        "I have a nose. This is my arm. I have two hands.",
+        "This is my arm. I have two hands.",
+        "This is my arm. I have a nose. I have two ears."
+      ],
+      "question": "接龙已有“This is my arm. I have a nose.”，下一位须按原顺序重复，再添加“I have two hands.”。应说什么？",
+      "type": "choice",
+      "id": 40022,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "Touch your nose.是摸鼻子的指令，听到后应摸自己的鼻子。",
+      "knowledge_point": "Again, please!",
+      "options": [],
+      "question": "判断：听到“Touch your nose.”，应摸自己的鼻子。",
+      "type": "true_false",
+      "id": 40023,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "I have two eyes.表示我有两只眼睛；This is my head.才表示这是我的头。",
+      "knowledge_point": "Again, please!",
+      "options": [],
+      "question": "判断：“I have two eyes.”的意思是“这是我的头”。",
+      "type": "true_false",
+      "id": 40024,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把Touch your nose.误当作介绍鼻子的句子；它是让对方摸鼻子的指令。",
+      "接龙时只说新增句，漏掉已有内容，或打乱已有句子的顺序。",
+      "在two后误用eye等单数形式。"
+    ],
+    "core_concept": "综合运用This is my ...介绍自己的身体部位，用I have a ...表达自己有一个部位，用I have two ...表达自己有两个部位。口语接龙要先按顺序重复已有内容，再增加一句。听懂Touch your nose.，摸自己的鼻子，并可用This is my nose.介绍。结合前课复习Aa—Gg；本页不新增字母。",
+    "key_formula": "This is my + 单数身体部位词.；I have a + 本单元适用的单数身体部位词.；I have two + 身体部位复数词.",
+    "point": "Again, please!",
+    "tips": "接龙时先听清、记住已有内容，再依次重复并增加新句。Touch your nose.中的your指听指令的人；介绍自己的鼻子时用my。"
+  }
+}

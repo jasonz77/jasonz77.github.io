@@ -1,0 +1,93 @@
+{
+  "id": "g4down-54-qingdao-u3-exam",
+  "title": "第 3 单元挑战",
+  "bookId": "g4down-54-qingdao",
+  "unitNumber": 3,
+  "unitTitle": "三 团体操表演——因数与倍数",
+  "kpIndex": 11,
+  "kpTotal": 11,
+  "questions": [
+    {
+      "answer": "56是8的倍数，8是56的因数",
+      "difficulty": 1,
+      "explanation": "8×7=56，所以第一项正确。第二项把关系说反；7是56的因数而不是倍数；8不能整除7。",
+      "knowledge_point": "因数与倍数的意义",
+      "options": [
+        "56是8的倍数，8是56的因数",
+        "56是8的因数，8是56的倍数",
+        "7是56的倍数",
+        "8是7的因数"
+      ],
+      "question": "根据8×7=56，下面哪项说法正确？",
+      "type": "choice",
+      "id": 39001,
+      "score": 10
+    },
+    {
+      "answer": "7",
+      "difficulty": 2,
+      "explanation": "大于10且小于50的6的倍数是12、18、24、30、36、42、48，共7个。",
+      "knowledge_point": "倍数特征的综合应用",
+      "options": [],
+      "question": "大于10且小于50的整数中，6的倍数共有多少个？",
+      "type": "calculation",
+      "id": 39002,
+      "score": 10
+    },
+    {
+      "answer": "54",
+      "difficulty": 2,
+      "explanation": "54的个位是4，是2的倍数；各数位数字之和为9，是3的倍数；个位不是0或5，不是5的倍数。45不是2的倍数，50不是3的倍数，60是5的倍数。因此只有54符合全部条件。",
+      "knowledge_point": "单元复习与自我评价",
+      "options": [
+        "60",
+        "54",
+        "50",
+        "45"
+      ],
+      "question": "下面哪个数是2和3的倍数，但不是5的倍数？",
+      "type": "choice",
+      "id": 39003,
+      "score": 10
+    },
+    {
+      "answer": "5",
+      "difficulty": 2,
+      "explanation": "81=1×81=3×27=9×9，全部正因数是1、3、9、27、81，共5个，9只计一次。",
+      "knowledge_point": "找因数及其特征",
+      "options": [],
+      "question": "81有多少个不同的正因数？",
+      "type": "calculation",
+      "id": 39004,
+      "score": 10
+    },
+    {
+      "answer": "120",
+      "difficulty": 2,
+      "explanation": "120是偶数，数字和为3，个位为0，同时满足三个条件。105不是2的倍数；110不是3的倍数；126不是5的倍数。",
+      "knowledge_point": "倍数特征的综合应用",
+      "options": [
+        "110",
+        "120",
+        "126",
+        "105"
+      ],
+      "question": "一批彩旗按每包2面、每包3面或每包5面包装，都没有剩余。彩旗总数可能是下面哪一个数？",
+      "type": "choice",
+      "id": 39005,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "例如35是奇数，同时也是5的倍数。因此，奇数也可能是5的倍数。",
+      "knowledge_point": "单元复习与自我评价",
+      "options": [],
+      "question": "判断：一个正整数如果是奇数，就一定不是5的倍数。",
+      "type": "true_false",
+      "id": 39006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

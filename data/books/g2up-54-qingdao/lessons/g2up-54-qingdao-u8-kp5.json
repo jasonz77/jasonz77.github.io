@@ -1,0 +1,88 @@
+{
+  "id": "g2up-54-qingdao-u8-kp5",
+  "title": "解决最多能有多少的问题",
+  "bookId": "g2up-54-qingdao",
+  "unitNumber": 8,
+  "unitTitle": "八 野营——有余数的除法",
+  "kpIndex": 4,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "4",
+      "difficulty": 1,
+      "explanation": "19÷4＝4……3，剩3块不足以再搭一个，最多搭4个。",
+      "knowledge_point": "解决最多能有多少的问题",
+      "options": [],
+      "question": "搭一个完整的小塔需要4块积木，19块积木最多能搭多少个这样的小塔？各小塔不共用积木，以个为单位填写。",
+      "type": "calculation",
+      "id": 80025,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 1,
+      "explanation": "14÷3＝4……2，剩2张不足以再做一个，最多做4个。",
+      "knowledge_point": "解决最多能有多少的问题",
+      "options": [],
+      "question": "做一个纸花需要3张彩纸，14张彩纸最多能做多少个完整纸花？以个为单位填写。",
+      "type": "calculation",
+      "id": 80026,
+      "score": 10
+    },
+    {
+      "answer": "5",
+      "difficulty": 2,
+      "explanation": "32÷6＝5……2，买5个用30元，剩2元不足以再买一个。",
+      "knowledge_point": "解决最多能有多少的问题",
+      "options": [],
+      "question": "玩具每个6元，没有优惠。小林有32元，最多能买多少个？以个为单位填写。",
+      "type": "calculation",
+      "id": 80027,
+      "score": 10
+    },
+    {
+      "answer": "2",
+      "difficulty": 2,
+      "explanation": "23÷5＝4……3，做4个后剩3根；再做一个需要5根，还缺5－3＝2根。",
+      "knowledge_point": "解决最多能有多少的问题",
+      "options": [],
+      "question": "做一个装饰品需要5根同样的彩带，每根只能用一次。用23根彩带尽可能多地做好装饰品后，若想再做一个，还缺多少根这样的彩带？以根为单位填写。",
+      "type": "calculation",
+      "id": 80028,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "17÷4＝4……1，最多装满4盒；剩下1个不能再装满一盒。",
+      "knowledge_point": "解决最多能有多少的问题",
+      "options": [],
+      "question": "判断：17个橘子，每盒必须装4个，最多能装满5盒。",
+      "type": "true_false",
+      "id": 80029,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 2,
+      "explanation": "21÷5＝4……1，最多做4个，剩下1张不够再做一个。",
+      "knowledge_point": "解决最多能有多少的问题",
+      "options": [],
+      "question": "做一个完整作品需要5张卡纸，21张卡纸最多能做多少个这样的作品？以个为单位填写。",
+      "type": "calculation",
+      "id": 80030,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "看到有余数就把商加1，忽略剩余量不足以再完成一个。",
+      "把剩余的钱数或材料数量当作能够完成的个数。",
+      "计算再多做一个还缺多少时，直接用每个用量作答，没有减去已有余量。"
+    ],
+    "core_concept": "制作或购买完整物品时，用总量除以每个所需的数量，商表示最多能完成或购买的个数。剩余量不足以再完成一个，不能把商加1。如果问再增加一个还缺多少，就用每个所需的数量减去剩余量。",
+    "key_formula": "最多完成的数量＝总量÷每个用量所得的商；再完成一个还缺的量＝每个用量－余数。",
+    "point": "解决最多能有多少的问题",
+    "tips": "先确认每件物品需要多少材料或钱，再计算最多能做或买几个。余数和每个用量使用相同单位；问还缺多少时，记得利用已经剩下的部分。"
+  }
+}

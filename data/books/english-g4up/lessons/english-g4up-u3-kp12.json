@@ -1,0 +1,118 @@
+{
+  "id": "english-g4up-u3-kp12",
+  "title": "疑问句回答",
+  "bookId": "english-g4up",
+  "unitNumber": 3,
+  "unitTitle": "My friends",
+  "kpIndex": 11,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "He is Tim.",
+      "difficulty": 1,
+      "explanation": "Who’s he? 意为“他是谁？”，询问男性人物的身份，答语可用 He is 加姓名。选项中 He is Tim. 合适。",
+      "knowledge_point": "疑问句回答",
+      "options": [
+        "He is a boy.",
+        "He is Tim.",
+        "It is a desk.",
+        "She is Lily."
+      ],
+      "question": "-Who’s he? -______",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "She is Lily.",
+      "difficulty": 1,
+      "explanation": "Who’s she? 意为“她是谁？”，答语中的人称要用 She，再说出姓名。",
+      "knowledge_point": "疑问句回答",
+      "options": [
+        "He is Tom.",
+        "She is Lily.",
+        "It is a cat.",
+        "He is a teacher."
+      ],
+      "question": "-Who’s she? -______",
+      "score": 5,
+      "type": "choice",
+      "id": 82
+    },
+    {
+      "answer": "He is a doctor.",
+      "difficulty": 1,
+      "explanation": "Who’s he? 是询问“他是谁？”，可以回答姓名，也可以回答身份。He 与问句中的 he 对应。",
+      "knowledge_point": "疑问句回答",
+      "options": [
+        "She is a doctor.",
+        "He is a doctor.",
+        "It is a doctor.",
+        "She is Amy."
+      ],
+      "question": "-Who’s he? -______",
+      "score": 5,
+      "type": "choice",
+      "id": 83
+    },
+    {
+      "answer": "Yes, I am.",
+      "difficulty": 1,
+      "explanation": "Are you ...? 的肯定回答是 Yes, I am. 问句中的 you 是对说话者的称呼，回答时要改用 I。",
+      "knowledge_point": "疑问句回答",
+      "options": [
+        "Yes, I am.",
+        "Yes, he is.",
+        "No, it isn’t.",
+        "She is Lily."
+      ],
+      "question": "-Are you a student? -______",
+      "score": 5,
+      "type": "choice",
+      "id": 84
+    },
+    {
+      "answer": "Is she your sister?",
+      "difficulty": 2,
+      "explanation": "回答“她是我的姐姐/妹妹吗？”可用 Is she your sister? 作一般疑问句。Is 放在主语 she 前面，句末用问号。",
+      "knowledge_point": "疑问句回答",
+      "options": [
+        "She is your sister.",
+        "Is she your sister?",
+        "Are she your sister?",
+        "Who she is your sister?"
+      ],
+      "question": "选出正确的一般疑问句：她是你的姐姐/妹妹吗？",
+      "score": 5,
+      "type": "choice",
+      "id": 85
+    },
+    {
+      "answer": "Yes, it is.",
+      "difficulty": 1,
+      "explanation": "Is it a ball? 的肯定回答是 Yes, it is. 回答时用 it 指代问句中的物品。",
+      "knowledge_point": "疑问句回答",
+      "options": [
+        "Yes, it is.",
+        "Yes, she is.",
+        "Yes, I am.",
+        "He is a ball."
+      ],
+      "question": "-Is it a ball? -______",
+      "score": 5,
+      "type": "choice",
+      "id": 86
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "答语中的人称代词要和问句中的人物相符：Who’s he? 应用 he 回答。",
+      "Who’s ...? 询问是谁，回答通常是姓名或身份；不能用 It 指人。",
+      "问句中的 he 和 she 不要混淆，答语也要保持一致。"
+    ],
+    "core_concept": "回答疑问句时，先看疑问词和问句中的人称，再选择合适的信息作答。Who’s he? 用来询问“他是谁？”，可回答 He is + 姓名/身份。Who’s she? 用来询问“她是谁？”，可回答 She is + 姓名/身份。",
+    "key_formula": "Who’s he? — He is + 姓名/身份.；Who’s she? — She is + 姓名/身份.",
+    "point": "疑问句回答",
+    "tips": "先判断问句问的是谁，再核对 he（他）或 she（她），最后选择姓名或身份作为回答。回答 Who’s he? 时，可缩写为 He’s + 姓名/身份；回答 Who’s she? 时，可缩写为 She’s + 姓名/身份。"
+  }
+}

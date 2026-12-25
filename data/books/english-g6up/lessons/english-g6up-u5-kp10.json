@@ -1,0 +1,118 @@
+{
+  "id": "english-g6up-u5-kp10",
+  "title": "职业词汇辨析",
+  "bookId": "english-g6up",
+  "unitNumber": 5,
+  "unitTitle": "What does he do?",
+  "kpIndex": 9,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "postman",
+      "difficulty": 1,
+      "explanation": "在邮局（post office）工作的人通常是邮递员（postman）。",
+      "knowledge_point": "职业词汇辨析",
+      "options": [
+        "cook",
+        "doctor",
+        "postman",
+        "driver"
+      ],
+      "question": "He works in a post office. He is a ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "teacher",
+      "difficulty": 1,
+      "explanation": "在学校教学生的人是教师（teacher）。",
+      "knowledge_point": "职业词汇辨析",
+      "options": [
+        "teacher",
+        "farmer",
+        "driver",
+        "cook"
+      ],
+      "question": "She teaches children at school. She is a ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 71
+    },
+    {
+      "answer": "doctor",
+      "difficulty": 1,
+      "explanation": "医生照顾病人并帮助他们恢复健康；句中 sick people（病人）是提示。",
+      "knowledge_point": "职业词汇辨析",
+      "options": [
+        "nurse",
+        "doctor",
+        "worker",
+        "postman"
+      ],
+      "question": "He works in a hospital and helps sick people. He is a ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 72
+    },
+    {
+      "answer": "driver",
+      "difficulty": 1,
+      "explanation": "驾驶公交车的人是司机（driver）；句中的 drives 和 bus 提供了线索。",
+      "knowledge_point": "职业词汇辨析",
+      "options": [
+        "farmer",
+        "driver",
+        "teacher",
+        "cook"
+      ],
+      "question": "My uncle drives a bus every day. He is a ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 73
+    },
+    {
+      "answer": "farmer",
+      "difficulty": 1,
+      "explanation": "在农场种植庄稼或饲养动物的人是农民（farmer）。",
+      "knowledge_point": "职业词汇辨析",
+      "options": [
+        "farmer",
+        "doctor",
+        "postman",
+        "nurse"
+      ],
+      "question": "He grows vegetables on a farm. He is a ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 74
+    },
+    {
+      "answer": "cook",
+      "difficulty": 1,
+      "explanation": "在餐馆为顾客做饭的人是厨师（cook）；make meals（做饭）是关键词。",
+      "knowledge_point": "职业词汇辨析",
+      "options": [
+        "cook",
+        "driver",
+        "teacher",
+        "worker"
+      ],
+      "question": "She makes meals in a restaurant. She is a ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 75
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只根据职业名称的字面意思猜测，不结合工作地点或工作内容。",
+      "混淆相近职业，例如在医院工作的医生（doctor）和护士（nurse）。",
+      "忽略句子中的关键词，如 teach、drive、cook 等。"
+    ],
+    "core_concept": "职业词汇用来描述人们的工作。辨认职业时，可以结合工作地点、工作内容和句子中的提示词。例如，post office（邮局）对应 postman（邮递员）；school（学校）和 teach（教书）常与 teacher（教师）相关。",
+    "key_formula": "工作地点或工作内容的线索 + 职业词汇 = 判断正确职业",
+    "point": "职业词汇辨析",
+    "tips": "先找句子中描述工作地点或工作内容的关键词，再从选项中选择最符合的职业。常见词汇：teacher（教师）、doctor（医生）、nurse（护士）、cook（厨师）、driver（司机）、farmer（农民）、postman（邮递员）、worker（工人）。"
+  }
+}

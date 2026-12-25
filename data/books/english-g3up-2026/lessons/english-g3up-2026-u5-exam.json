@@ -1,0 +1,103 @@
+{
+  "id": "english-g3up-2026-u5-exam",
+  "title": "第 5 单元挑战",
+  "bookId": "english-g3up-2026",
+  "unitNumber": 5,
+  "unitTitle": "The colourful world",
+  "kpIndex": 4,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "purple",
+      "difficulty": 2,
+      "explanation": "题干规定红色与蓝色颜料调成紫色，因此缺少的颜色词是purple。",
+      "knowledge_point": "描述颜色与调色",
+      "options": [
+        "green",
+        "brown",
+        "purple",
+        "orange"
+      ],
+      "question": "按本单元的颜料调色规则，红色与蓝色调成紫色。补全句子：Red and blue make ____.",
+      "type": "choice",
+      "id": 59001,
+      "score": 10
+    },
+    {
+      "answer": "green and yellow",
+      "difficulty": 1,
+      "explanation": "说话者用“I like green and yellow.”表示喜欢绿色和黄色。",
+      "knowledge_point": "表达颜色喜好与用途",
+      "options": [
+        "purple and brown",
+        "red and pink",
+        "black and white",
+        "green and yellow"
+      ],
+      "question": "Read: “What colours do you like?” “I like green and yellow.” 说话者喜欢哪些颜色？",
+      "type": "choice",
+      "id": 59002,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "Q的字母名称读音与quiet中qu的发音不同；quiet开头的qu通常发/kw/。",
+      "knowledge_point": "字母Qq—Uu的音形与发音",
+      "options": [],
+      "question": "判断：字母Q的名称读音与quiet中开头qu的发音相同。",
+      "type": "true_false",
+      "id": 59003,
+      "score": 10
+    },
+    {
+      "answer": "green and yellow",
+      "difficulty": 2,
+      "explanation": "Then后面的句子说明，向日葵接下来是绿色和黄色的。",
+      "knowledge_point": "颜色变化与阅读理解",
+      "options": [
+        "red and blue",
+        "green and brown",
+        "green and yellow",
+        "yellow and black"
+      ],
+      "question": "Read: “I am a sunflower. I am tall and green. Then I am green and yellow.” 向日葵由最初的绿色变成了哪些颜色？",
+      "type": "choice",
+      "id": 59004,
+      "score": 10
+    },
+    {
+      "answer": "Bananas are yellow.",
+      "difficulty": 2,
+      "explanation": "Bananas是复数主语，应与are搭配；描述颜色时将yellow放在are后。",
+      "knowledge_point": "表达颜色喜好与用途",
+      "options": [
+        "Banana are yellow.",
+        "Bananas are yellow.",
+        "Bananas is yellow.",
+        "Bananas yellow are."
+      ],
+      "question": "选择语法正确、表示“香蕉是黄色的”的句子。",
+      "type": "choice",
+      "id": 59005,
+      "score": 10
+    },
+    {
+      "answer": "yellow",
+      "difficulty": 2,
+      "explanation": "给定文本中，yellow对应“Be careful!”，意思是“小心！”。",
+      "knowledge_point": "颜色变化与阅读理解",
+      "options": [
+        "green",
+        "yellow",
+        "red",
+        "blue"
+      ],
+      "question": "Read: Red says “No!” Green says “Go!” Blue says “Use again!” Yellow says “Be careful!” 根据这段文字，哪种颜色提醒人们小心？",
+      "type": "choice",
+      "id": 59006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

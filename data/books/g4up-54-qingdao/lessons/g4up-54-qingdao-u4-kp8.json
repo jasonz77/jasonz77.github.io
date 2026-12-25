@@ -1,0 +1,99 @@
+{
+  "id": "g4up-54-qingdao-u4-kp8",
+  "title": "平行四边形的特征与高",
+  "bookId": "g4up-54-qingdao",
+  "unitNumber": 4,
+  "unitTitle": "四 巧手小工匠——认识多边形",
+  "kpIndex": 7,
+  "kpTotal": 12,
+  "questions": [
+    {
+      "answer": "AB与CD平行，BC与AD平行",
+      "difficulty": 1,
+      "explanation": "AB与CD、BC与AD分别是两组对边，两组分别平行符合定义。第一、二项都只有一组对边平行；第四项只给出一组对边相等，都不能按定义确认是平行四边形。",
+      "knowledge_point": "平行四边形的特征与高",
+      "options": [
+        "只有AB与CD平行",
+        "只有BC与AD平行",
+        "AB与CD平行，BC与AD平行",
+        "只有AB与CD长度相等"
+      ],
+      "question": "四边形ABCD的顶点按边界顺序排列。哪组条件能直接依据定义确认它是平行四边形？",
+      "type": "choice",
+      "id": 40043,
+      "score": 10
+    },
+    {
+      "answer": "13",
+      "difficulty": 1,
+      "explanation": "AB与CD是一组对边，平行四边形的对边相等，所以CD长13厘米。",
+      "knowledge_point": "平行四边形的特征与高",
+      "options": [],
+      "question": "平行四边形ABCD的顶点按边界顺序排列，AB长13厘米，BC长8厘米。CD长多少厘米？答案只写数字。",
+      "type": "calculation",
+      "id": 40044,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "平行四边形的两组对边分别相等，但相邻边不一定相等，所以四条边不一定都一样长。",
+      "knowledge_point": "平行四边形的特征与高",
+      "options": [],
+      "question": "每个平行四边形的四条边都一样长。",
+      "type": "true_false",
+      "id": 40045,
+      "score": 10
+    },
+    {
+      "answer": "68",
+      "difficulty": 1,
+      "explanation": "角A与角C是一组对角，平行四边形的对角相等，所以角C是68°。",
+      "knowledge_point": "平行四边形的特征与高",
+      "options": [],
+      "question": "平行四边形ABCD的顶点按边界顺序排列，角A是68°。角C是多少度？答案只写数字。",
+      "type": "calculation",
+      "id": 40046,
+      "score": 10
+    },
+    {
+      "answer": "过D作AB的垂线，垂足为H，画线段DH",
+      "difficulty": 2,
+      "explanation": "D在底AB的对边CD上，DH垂直于AB，符合高的要求。DA和DB未必垂直于AB，不能直接标为高；与AB平行的线段也不能作为以AB为底的高。",
+      "knowledge_point": "平行四边形的特征与高",
+      "options": [
+        "过D画一条与AB平行的线段",
+        "直接把DA标为高，不检查是否垂直",
+        "连接D与B，把DB标为高",
+        "过D作AB的垂线，垂足为H，画线段DH"
+      ],
+      "question": "平行四边形ABCD的顶点按边界顺序排列，以AB为底，必要时可以延长AB。要从顶点D画出对应的高，哪种方法正确？",
+      "type": "choice",
+      "id": 40047,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "AB与CD平行。从CD上的不同点向AB所在直线作垂线段，得到的都是这两条平行线之间的垂直线段，长度相等。",
+      "knowledge_point": "平行四边形的特征与高",
+      "options": [],
+      "question": "平行四边形ABCD的顶点按边界顺序排列，以AB为底。从对边CD上的不同点向AB所在直线作垂线段，可以得到多条高，这些高一样长。",
+      "type": "true_false",
+      "id": 40048,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只确认一组对边平行，就断定是平行四边形。",
+      "把两组对边分别相等误说成四条边一定都相等。",
+      "把两组对角分别相等误说成四个角一定都相等。",
+      "把不垂直于指定底边的斜边或对角线直接当作高。"
+    ],
+    "core_concept": "两组对边分别平行的四边形叫作平行四边形。平行四边形的两组对边分别相等，两组对角分别相等。从一条边上的一点到它对边的垂直线段叫作平行四边形的高，这条对边就是对应的底。指定一条边为底后，应从对边上的一点向这条底作垂线段；垂足不在底边上时，可以延长底边。高必须与指定的底垂直，不能凭线段的倾斜程度判断。同一条底所对应的高可以画出多条，它们一样长。",
+    "key_formula": "",
+    "point": "平行四边形的特征与高",
+    "tips": "先确定底，再找它的对边，从对边上的点作垂线，并标明直角符号。顶点按边界顺序命名时，AB与CD相对，BC与AD相对；不要把相邻边或对角线误当成对边。"
+  }
+}

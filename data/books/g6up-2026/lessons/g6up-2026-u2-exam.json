@@ -1,0 +1,93 @@
+{
+  "id": "g6up-2026-u2-exam",
+  "title": "第 2 单元挑战",
+  "bookId": "g6up-2026",
+  "unitNumber": 2,
+  "unitTitle": "分数乘法",
+  "kpIndex": 5,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "四分之三×4",
+      "difficulty": 1,
+      "explanation": "做4朵需要4个四分之三张纸相加，列式为四分之三×4，结果是3张。",
+      "knowledge_point": "分数乘整数的意义与计算",
+      "options": [
+        "四分之三×4",
+        "三分之四×4",
+        "四分之三＋4",
+        "4－四分之三"
+      ],
+      "question": "做一朵纸花用四分之三张纸，做4朵用多少张纸？选择正确的算式。",
+      "type": "choice",
+      "id": 29001,
+      "score": 10
+    },
+    {
+      "answer": "六分之一",
+      "difficulty": 2,
+      "explanation": "长方形面积等于长乘宽。三分之二×四分之一＝十二分之二＝六分之一，面积是六分之一平方米。",
+      "knowledge_point": "一个数乘分数的意义与计算",
+      "options": [
+        "十二分之五",
+        "六分之一",
+        "七分之二",
+        "八分之三"
+      ],
+      "question": "一块长方形布长三分之二米，宽四分之一米，面积是多少平方米？",
+      "type": "choice",
+      "id": 29002,
+      "score": 10
+    },
+    {
+      "answer": "100",
+      "difficulty": 2,
+      "explanation": "运用乘法结合律，先算五分之四×5＝4，再算25×4＝100。",
+      "knowledge_point": "分数混合运算与简便计算",
+      "options": [],
+      "question": "用简便方法计算：25×五分之四×5。",
+      "type": "calculation",
+      "id": 29003,
+      "score": 10
+    },
+    {
+      "answer": "15",
+      "difficulty": 2,
+      "explanation": "种菜面积是90×三分之二＝60平方米，种番茄的面积是60×四分之一＝15平方米。",
+      "knowledge_point": "连续求一个数的几分之几",
+      "options": [],
+      "question": "一块地面积是90平方米，其中三分之二用来种菜，种菜面积的四分之一种番茄。种番茄的面积是多少平方米？",
+      "type": "calculation",
+      "id": 29004,
+      "score": 10
+    },
+    {
+      "answer": "0.35",
+      "difficulty": 2,
+      "explanation": "五分之二＝0.4，所以0.875×五分之二＝0.875×0.4＝0.35。",
+      "knowledge_point": "分数、小数混合乘法及求比一个数多（少）几分之几的数",
+      "options": [],
+      "question": "计算：0.875×五分之二。",
+      "type": "calculation",
+      "id": 29005,
+      "score": 10
+    },
+    {
+      "answer": "42",
+      "difficulty": 2,
+      "explanation": "剪去的长度是56×四分之一＝14米，剩下56－14＝42米，也可以列式为56×（1－四分之一）。",
+      "knowledge_point": "分数、小数混合乘法及求比一个数多（少）几分之几的数",
+      "options": [
+        "14",
+        "56",
+        "70",
+        "42"
+      ],
+      "question": "一根绳子原来长56米，剪去原来长度的四分之一。现在这根绳子长多少米？",
+      "type": "choice",
+      "id": 29006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

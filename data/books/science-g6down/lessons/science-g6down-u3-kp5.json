@@ -1,0 +1,101 @@
+{
+  "id": "science-g6down-u3-kp5",
+  "title": "银河系及浩瀚的宇宙",
+  "bookId": "science-g6down",
+  "unitNumber": 3,
+  "unitTitle": "宇宙",
+  "kpIndex": 4,
+  "kpTotal": 9,
+  "questions": [
+    {
+      "answer": "旋转的旋涡",
+      "difficulty": 2,
+      "explanation": "银河系从上方看呈旋涡状，拥有由中心向外伸展的旋臂。",
+      "knowledge_point": "银河系及浩瀚的宇宙",
+      "options": [
+        "球形",
+        "巨大的圆盘",
+        "旋转的旋涡",
+        "不规则云雾"
+      ],
+      "question": "从俯视的角度看，银河系的形状像什么？",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "距离",
+      "difficulty": 1,
+      "explanation": "光年表示光在真空中一年所走的距离，是长度单位，不是时间单位。",
+      "knowledge_point": "银河系及浩瀚的宇宙",
+      "options": [
+        "时间",
+        "光速",
+        "天体亮度",
+        "距离"
+      ],
+      "question": "光年是用来衡量什么的单位？",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "河外星系",
+      "difficulty": 2,
+      "explanation": "银河系以外还有许多由大量恒星等组成的星系，统称为河外星系。",
+      "knowledge_point": "银河系及浩瀚的宇宙",
+      "options": [],
+      "question": "像银河系一样由千亿计恒星组成的星系，统称为（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "银河系",
+      "difficulty": 1,
+      "explanation": "太阳系位于银河系中，银河系包含大量恒星、气体和尘埃等。",
+      "knowledge_point": "银河系及浩瀚的宇宙",
+      "options": [],
+      "question": "太阳系所在的星系是（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 42
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "光年是长度单位，表示光在真空中一年所走的距离。",
+      "knowledge_point": "银河系及浩瀚的宇宙",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "光年是距离单位，不是时间单位。（判断对错）",
+      "score": 5,
+      "type": "true_false",
+      "id": 43
+    },
+    {
+      "answer": "不正确。太阳系只是银河系的一小部分，银河系包含大量恒星和其他物质。",
+      "difficulty": 2,
+      "explanation": "太阳系由太阳及其周围的天体组成；银河系是规模更大的星系，太阳系位于其中。",
+      "knowledge_point": "银河系及浩瀚的宇宙",
+      "options": [],
+      "question": "小明说：“银河系就是太阳系。”他的说法正确吗？请说明理由。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 44
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把光年误认为时间单位；光年是距离单位。",
+      "认为太阳系就是银河系；太阳系只是银河系中的一小部分。",
+      "把银河系外的星系称为银河系内部的恒星云；它们统称为河外星系。"
+    ],
+    "core_concept": "宇宙中有许多星系，银河系是其中之一。银河系由大量恒星、气体和尘埃等组成，从侧面看像中间厚、四周薄的圆盘，从上方看呈旋涡状。太阳系位于银河系中，地球只是太阳系中的一颗行星。银河系之外还有许多星系，统称为河外星系。由于天体之间的距离非常遥远，常用光年表示距离。",
+    "key_formula": "1光年＝光在真空中1年所走的距离（约9.46万亿千米）。",
+    "point": "银河系及浩瀚的宇宙",
+    "tips": "观察银河系形状时，注意区分从侧面和从上方观察的样子；理解“光年”时抓住“光在一年内走过的距离”，不要把它当成时间。"
+  }
+}

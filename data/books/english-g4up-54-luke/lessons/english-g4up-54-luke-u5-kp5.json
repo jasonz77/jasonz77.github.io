@@ -1,0 +1,115 @@
+{
+  "id": "english-g4up-54-luke-u5-kp5",
+  "title": "Try yourself.",
+  "bookId": "english-g4up-54-luke",
+  "unitNumber": 5,
+  "unitTitle": "Unit 5 Weather",
+  "kpIndex": 4,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "Autumn.",
+      "difficulty": 1,
+      "explanation": "原句直接说明in autumn，即在秋天；其他三个季节不符合原句。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "Summer.",
+        "Winter.",
+        "Spring.",
+        "Autumn."
+      ],
+      "question": "阅读原句：“It is a sunny day in autumn.”问：Which season is it?",
+      "type": "choice",
+      "id": 50025,
+      "score": 10
+    },
+    {
+      "answer": "Hot.",
+      "difficulty": 1,
+      "explanation": "原句中的very hot说明中午很热；cold、cool、windy分别表示冷、凉爽和有风。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "Cold.",
+        "Hot.",
+        "Cool.",
+        "Windy."
+      ],
+      "question": "阅读原句：“It is very hot at noon.”问：How is the weather at noon?",
+      "type": "choice",
+      "id": 50026,
+      "score": 10
+    },
+    {
+      "answer": "Grapes and watermelons.",
+      "difficulty": 1,
+      "explanation": "给出的原句明确写着grapes and watermelons，即葡萄和西瓜；其余组合都改变了水果信息。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "Bananas and watermelons.",
+        "Grapes and watermelons.",
+        "Apples and bananas.",
+        "Apples and grapes."
+      ],
+      "question": "阅读原句：“They are eating grapes and watermelons.”其中They指Alim和Hana。问：What are they eating?",
+      "type": "choice",
+      "id": 50027,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "已给原句说明早晨很冷，中午很热，因此不能概括为两个时段都很热。",
+      "knowledge_point": "Try yourself.",
+      "options": [],
+      "question": "阅读原句：“It is very cold in the morning.”和“It is very hot at noon.”判断：早晨和中午都很热。",
+      "type": "true_false",
+      "id": 50028,
+      "score": 10
+    },
+    {
+      "answer": "morning → noon → evening",
+      "difficulty": 2,
+      "explanation": "给出的三句依次描述早晨、中午、晚上；其他选项都改变了顺序。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "noon → morning → evening",
+        "morning → evening → noon",
+        "morning → noon → evening",
+        "evening → noon → morning"
+      ],
+      "question": "阅读按顺序排列的三句：“It is very cold in the morning.”“It is very hot at noon.”“It is cold in the evening.”选择这三句介绍时段的顺序。",
+      "type": "choice",
+      "id": 50029,
+      "score": 10
+    },
+    {
+      "answer": "他们的",
+      "difficulty": 1,
+      "explanation": "their表示他们的；他们、我的、你的均不符合该词在句中的意思。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "你的",
+        "我的",
+        "他们",
+        "他们的"
+      ],
+      "question": "阅读原句：“Alim and Hana are wearing their coats.”其中their是什么意思？",
+      "type": "choice",
+      "id": 50030,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "早晨、中午、晚上的天气和衣着要分别对应，不能把外套、衬衫和毛衣的时段对调。",
+      "早晨用in the morning，中午用at noon，晚上用in the evening。",
+      "their表示他们的；They are wearing their coats.中的wearing描述穿着状态，不等于命令对方穿上衣服。",
+      "教材提出Where is it?，但没有给出明确的文字地点答案，不把推测写成阅读事实。",
+      "天气信息转述要保留时间和城市，不能把今天的信息改说成明天。"
+    ],
+    "core_concept": "阅读Where is it?，按早晨、中午、晚上理解同一天的冷暖变化及衣着：秋日晴朗，早晨很冷，Alim和Hana穿外套；中午很热，穿衬衫；晚上冷，穿毛衣并吃葡萄和西瓜。理解their、noon等词。结合单元自评复习天气词语、短语和今天、明天的天气问答，学习先获取天气信息，再用英语准确转述。",
+    "key_formula": "时间表达：in the morning；at noon；in the evening。穿着表达：They are wearing their + 衣物复数.",
+    "point": "Try yourself.",
+    "tips": "阅读时先找时间，再核对天气、衣物和活动；答题只依赖题目提供的原句。学习转述时核对城市、时间、天气三项信息，必要时查阅天气信息，不凭想象补写。"
+  }
+}

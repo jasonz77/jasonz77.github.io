@@ -1,0 +1,88 @@
+{
+  "id": "g3down-54-qingdao-u4-exam",
+  "title": "第 4 单元挑战",
+  "bookId": "g3down-54-qingdao",
+  "unitNumber": 4,
+  "unitTitle": "四 家居中的学问——小数的初步认识",
+  "kpIndex": 9,
+  "kpTotal": 9,
+  "questions": [
+    {
+      "answer": "四点零六",
+      "difficulty": 2,
+      "explanation": "整数部分4读作“四”，小数点读作“点”，小数部分的0和6逐个读出，所以读作“四点零六”。",
+      "knowledge_point": "认识小数与读写小数",
+      "options": [
+        "四点零六",
+        "四十点六",
+        "四点六",
+        "零点四六"
+      ],
+      "question": "小数4.06的正确读法是哪一个？",
+      "type": "choice",
+      "id": 49001,
+      "score": 10
+    },
+    {
+      "answer": "3.3",
+      "difficulty": 2,
+      "explanation": "十分位上7加6得13，向个位进1；个位上1加1再加进来的1得3，所以1.7+1.6=3.3。",
+      "knowledge_point": "一位小数加法",
+      "options": [],
+      "question": "计算1.7+1.6，填写准确结果，保留一位小数。",
+      "type": "calculation",
+      "id": 49002,
+      "score": 10
+    },
+    {
+      "answer": "0.12",
+      "difficulty": 2,
+      "explanation": "1米平均分成100份，每份是1厘米。12厘米是12/100米，写成小数是0.12米。",
+      "knowledge_point": "小数的意义与长度表示",
+      "options": [],
+      "question": "一段细绳长12厘米。用米作单位，它的长度是多少？填写准确的小数数值，不带单位。",
+      "type": "calculation",
+      "id": 49003,
+      "score": 10
+    },
+    {
+      "answer": "1.8",
+      "difficulty": 2,
+      "explanation": "十分位上3不够减5，从个位退1后，13减5得8；个位退位后，3减2得1，结果是1.8。四个选项中只有1.8正确。",
+      "knowledge_point": "一位小数减法",
+      "options": [
+        "1.2",
+        "1.8",
+        "2.2",
+        "2.8"
+      ],
+      "question": "4.3-2.5的结果是多少？",
+      "type": "choice",
+      "id": 49004,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "0.04元是4分，0.4元才是4角。",
+      "knowledge_point": "用小数表示金额",
+      "options": [],
+      "question": "判断：0.04元和4角表示同样多的钱。",
+      "type": "true_false",
+      "id": 49005,
+      "score": 10
+    },
+    {
+      "answer": "3.2",
+      "difficulty": 2,
+      "explanation": "先算总价：3.2+3.6=6.8元；再算找回的钱：10-6.8=3.2元。",
+      "knowledge_point": "小数加减法解决问题",
+      "options": [],
+      "question": "一盒彩笔售价3.2元，一本画册售价3.6元。各买一件，付给售货员10元，应找回多少元？以元为单位填写准确数值，保留一位小数。",
+      "type": "calculation",
+      "id": 49006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

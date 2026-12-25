@@ -1,0 +1,97 @@
+{
+  "id": "chinese-g4down-u4-kp4",
+  "title": "词语字音",
+  "bookId": "chinese-g4down",
+  "unitNumber": 4,
+  "unitTitle": "动物朋友",
+  "kpIndex": 3,
+  "kpTotal": 18,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "“看守”的“看”读 kān，表示守护，不读 kàn。",
+      "knowledge_point": "词语字音",
+      "options": [],
+      "question": "“看守”中的“看”字读音是 kàn。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "A",
+      "difficulty": 1,
+      "explanation": "“困难”的“难”读 nán，表示不容易；“灾难”的“难”读 nàn。",
+      "knowledge_point": "词语字音",
+      "options": [
+        "A. 困难（nán）",
+        "B. 灾难（nán）",
+        "C. 难民（nán）",
+        "D. 难友（nán）"
+      ],
+      "question": "下面词语中，“难”的读音标注正确的一项是（ ）。",
+      "score": 2,
+      "type": "choice",
+      "id": 34
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "“重量”中的“重”读 zhòng，表示分量大。",
+      "knowledge_point": "词语字音",
+      "options": [],
+      "question": "“重量”中的“重”读 zhòng。",
+      "score": 2,
+      "type": "true_false",
+      "id": 35
+    },
+    {
+      "answer": "kān",
+      "difficulty": 1,
+      "explanation": "“看书”中的“看”表示用眼睛阅读，读 kàn。",
+      "knowledge_point": "词语字音",
+      "options": [],
+      "question": "“看书”中的“看”读 ______。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 36
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "“朝阳”中的“朝”读 zhāo，指早晨；“朝代”中的“朝”读 cháo。",
+      "knowledge_point": "词语字音",
+      "options": [
+        "A. 朝代（zhāo）",
+        "B. 朝阳（zhāo）",
+        "C. 朝向（zhāo）",
+        "D. 朝见（zhāo）"
+      ],
+      "question": "下面词语中，“朝”的读音标注正确的一项是（ ）。",
+      "score": 2,
+      "type": "choice",
+      "id": 37
+    },
+    {
+      "answer": "重（chóng）：重复；重（zhòng）：重要",
+      "difficulty": 2,
+      "explanation": "“重”是多音字。“重复”表示再来一次，读 chóng；“重要”表示有重大意义，读 zhòng。",
+      "knowledge_point": "词语字音",
+      "options": [],
+      "question": "给“重”注音，并分别组一个词：表示“再来一次”时读 ______，组词 ______；表示“有重大意义”时读 ______，组词 ______。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 38
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "同一个字在不同词语中可能有不同读音，要结合词义和语境判断。",
+      "不要只凭字形猜读音；遇到不熟悉的词，可以查字典或向老师请教。"
+    ],
+    "core_concept": "词语字音是词语中每个字的读音。学习时要注意多音字在不同词语中的读音，并结合词义辨别。",
+    "key_formula": "辨认词语字音：读词语 → 联系词义和语境 → 判断每个字的读音。",
+    "point": "词语字音",
+    "tips": "读词语时，可以把词语放进句子里理解，再判断多音字的读音。例如“看守”的“看”读 kān，表示守护；“看书”的“看”读 kàn，表示用眼睛阅读。"
+  }
+}

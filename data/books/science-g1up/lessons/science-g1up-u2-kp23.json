@@ -1,0 +1,98 @@
+{
+  "id": "science-g1up-u2-kp23",
+  "title": "植物的药用价值",
+  "bookId": "science-g1up",
+  "unitNumber": 2,
+  "unitTitle": "校园里的植物",
+  "kpIndex": 22,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "青蒿",
+      "difficulty": 2,
+      "explanation": "屠呦呦和科研团队从青蒿中提取出青蒿素，并将其用于治疗疟疾。",
+      "knowledge_point": "植物的药用价值",
+      "options": [],
+      "question": "屠呦呦从（___）这种植物中提取出青蒿素用于治疗疟疾。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "经过科学研究和加工制成的药物",
+      "difficulty": 1,
+      "explanation": "有些植物含有可用于制药的成分，但通常需要科学研究和加工，才能制成药物。",
+      "knowledge_point": "植物的药用价值",
+      "options": [],
+      "question": "有些植物可以为人类提供制药原料，经过科学研究和加工后制成（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 135
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "植物能为制药提供原料，帮助人类维护健康。植物本身不一定能直接治病。",
+      "knowledge_point": "植物的药用价值",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "有些植物能为制药提供原料，帮助人类维护健康。",
+      "score": 5,
+      "type": "true_false",
+      "id": 136
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "不认识的植物可能有毒或有刺激性，不能随意采摘、品尝或使用。",
+      "knowledge_point": "植物的药用价值",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "看到不认识的植物，可以摘下来尝一尝，看看能不能治病。",
+      "score": 5,
+      "type": "true_false",
+      "id": 137
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "药用植物需要经过科学研究和加工，不能把植物随意当作药物使用。",
+      "knowledge_point": "植物的药用价值",
+      "options": [
+        "A. 自己采摘植物来治病",
+        "B. 生病时听从医生建议，不随意使用植物",
+        "C. 把所有植物都当作药物"
+      ],
+      "question": "下面哪种做法比较安全？",
+      "score": 5,
+      "type": "choice",
+      "id": 138
+    },
+    {
+      "answer": "青蒿",
+      "difficulty": 2,
+      "explanation": "青蒿中提取的青蒿素可用于治疗疟疾，是植物应用于医疗的例子。",
+      "knowledge_point": "植物的药用价值",
+      "options": [],
+      "question": "青蒿素是从（___）中提取出来的。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 139
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把植物的药用价值理解为所有植物都能直接食用或治病。",
+      "把药用植物当作普通食物随意采摘、尝试或使用。",
+      "忘记药物需要经过专业加工，并在医生或家长指导下使用。"
+    ],
+    "core_concept": "有些植物含有可用于制药的成分，经过科学研究和加工后，能帮助预防或治疗疾病。植物本身不等于药物，不能随意采摘、食用或拿来治病。",
+    "key_formula": "药用植物中的成分 → 科学研究与加工 → 制成药物",
+    "point": "植物的药用价值",
+    "tips": "记住“植物可提供制药原料，但不能随意当药用”。遇到不认识的植物，不要采摘、品尝或涂抹；用药要遵医嘱。"
+  }
+}

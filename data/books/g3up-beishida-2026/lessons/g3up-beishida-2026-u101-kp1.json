@@ -1,0 +1,118 @@
+{
+  "id": "g3up-beishida-2026-u101-kp1",
+  "title": "美丽的校园",
+  "bookId": "g3up-beishida-2026",
+  "unitNumber": 101,
+  "unitTitle": "记录我们的校园",
+  "unitLabel": "综合实践",
+  "kpIndex": 0,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "type": "choice",
+      "question": "记录校园时，先做什么最合适？",
+      "options": [
+        "只写自己的名字",
+        "先随便涂颜色",
+        "先观察并画出主要建筑的位置",
+        "把校园搬回家"
+      ],
+      "answer": "先观察并画出主要建筑的位置",
+      "explanation": "先观察位置再记录。",
+      "knowledge_point": "美丽的校园",
+      "difficulty": 1,
+      "score": 10,
+      "id": 1010001
+    },
+    {
+      "type": "choice",
+      "question": "画校园平面图时，教学楼和操场的位置关系应该怎样画？",
+      "options": [
+        "想画哪就画哪",
+        "按实际方位画",
+        "不用画操场",
+        "都画在同一个点"
+      ],
+      "answer": "按实际方位画",
+      "explanation": "平面图要反映实际方位。",
+      "knowledge_point": "美丽的校园",
+      "difficulty": 1,
+      "score": 10,
+      "id": 1010002
+    },
+    {
+      "type": "choice",
+      "question": "校园平面图上通常要标什么？",
+      "options": [
+        "体重",
+        "方向标",
+        "温度",
+        "价格"
+      ],
+      "answer": "方向标",
+      "explanation": "方向标帮助看懂方位。",
+      "knowledge_point": "美丽的校园",
+      "difficulty": 1,
+      "score": 10,
+      "id": 1010003
+    },
+    {
+      "type": "choice",
+      "question": "从校门进校园，正前方是教学楼，教学楼在校门的哪个方向要看什么？",
+      "options": [
+        "看颜色",
+        "看方向标确定的方位",
+        "看天气",
+        "看人数"
+      ],
+      "answer": "看方向标确定的方位",
+      "explanation": "结合方向标判断。",
+      "knowledge_point": "美丽的校园",
+      "difficulty": 1,
+      "score": 10,
+      "id": 1010004
+    },
+    {
+      "type": "choice",
+      "question": "记录校园可以用哪种方式？",
+      "options": [
+        "闭着眼睛猜",
+        "只数台阶",
+        "量体重",
+        "画平面图"
+      ],
+      "answer": "画平面图",
+      "explanation": "画平面图能记录位置。",
+      "knowledge_point": "美丽的校园",
+      "difficulty": 1,
+      "score": 10,
+      "id": 1010005
+    },
+    {
+      "type": "choice",
+      "question": "平面图画得太小看不清，应该怎么办？",
+      "options": [
+        "放大比例重新画",
+        "涂黑",
+        "扔掉",
+        "不标名称"
+      ],
+      "answer": "放大比例重新画",
+      "explanation": "放大并标清名称。",
+      "knowledge_point": "美丽的校园",
+      "difficulty": 1,
+      "score": 10,
+      "id": 1010006
+    }
+  ],
+  "knowledge": {
+    "point": "美丽的校园",
+    "core_concept": "本课学习美丽的校园，结合教材情境理解方法并能解决简单问题。",
+    "key_formula": "见教材例题",
+    "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+    "common_mistakes": [
+      "没有读清题目条件就列式。",
+      "计算后忘记检查或写单位。"
+    ]
+  }
+}

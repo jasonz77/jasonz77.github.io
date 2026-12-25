@@ -1,0 +1,115 @@
+{
+  "id": "english-g5down-54-luke-u5-kp2",
+  "title": "How many ducks do you have?",
+  "bookId": "english-g5down-54-luke",
+  "unitNumber": 5,
+  "unitTitle": "Unit 5 Country Life",
+  "kpIndex": 1,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "How many cows do you have?",
+      "difficulty": 1,
+      "explanation": "How many后接复数cows，主语you前用do；其余选项有单复数、疑问词或助动词错误。",
+      "knowledge_point": "How many ducks do you have?",
+      "options": [
+        "How many cows do you have?",
+        "How many cow do you have?",
+        "How much cows do you have?",
+        "How many cows does you have?"
+      ],
+      "question": "选择正确的英语问句，询问“你有多少头奶牛？”",
+      "type": "choice",
+      "id": 50007,
+      "score": 10
+    },
+    {
+      "answer": "does",
+      "difficulty": 2,
+      "explanation": "the boy是第三人称单数，数量问句用does，后面的have保持原形；其他选项不能正确构成此句。",
+      "knowledge_point": "How many ducks do you have?",
+      "options": [
+        "does",
+        "do",
+        "is",
+        "are"
+      ],
+      "question": "选择正确的词补全问句：How many ducks ____ the boy have?",
+      "type": "choice",
+      "id": 50008,
+      "score": 10
+    },
+    {
+      "answer": "Eight.",
+      "difficulty": 1,
+      "explanation": "已知有八只鸭子，数量回答应为Eight；Eighteen是十八，Eighty是八十，Eighth是序数词第八。",
+      "knowledge_point": "How many ducks do you have?",
+      "options": [
+        "Eight.",
+        "Eighteen.",
+        "Eighty.",
+        "Eighth."
+      ],
+      "question": "你养了八只鸭子。别人问“How many ducks do you have?”，请选择正确的数量回答。",
+      "type": "choice",
+      "id": 50009,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "sheep单复数同形，所以three sheep是正确表达。",
+      "knowledge_point": "How many ducks do you have?",
+      "options": [],
+      "question": "判断正误：“三只绵羊”可以写成“three sheep”。",
+      "type": "true_false",
+      "id": 50010,
+      "score": 10
+    },
+    {
+      "answer": "They’re in the soil.",
+      "difficulty": 2,
+      "explanation": "potatoes是复数，用They’re；in the soil表示在土壤里，其他选项的主语或位置不符合要求。",
+      "knowledge_point": "How many ducks do you have?",
+      "options": [
+        "They’re in the soil.",
+        "It’s in the soil.",
+        "They’re in the trees.",
+        "They’re in the river."
+      ],
+      "question": "菜园里的土豆长在土壤里。别人问“Where are the potatoes?”，选择符合这一情况的回答。",
+      "type": "choice",
+      "id": 50011,
+      "score": 10
+    },
+    {
+      "answer": "We have many tomato plants.",
+      "difficulty": 2,
+      "explanation": "主语We后用have，many后接复数plants，名词tomato在这里修饰plants；其余选项有主谓或名词形式错误。",
+      "knowledge_point": "How many ducks do you have?",
+      "options": [
+        "We have many tomato plants.",
+        "We has many tomato plants.",
+        "We have many tomato plant.",
+        "We have many tomatoes plants."
+      ],
+      "question": "小组介绍自己的菜园。选择正确的句子表达“我们有许多西红柿植株”。",
+      "type": "choice",
+      "id": 50012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "How many后误用单数duck、goat，应使用复数ducks、goats。",
+      "sheep单复数同形，不能把复数写成sheeps。",
+      "第三人称单数问句中误用do，或在does后写has，应使用does...have。",
+      "混淆sheep与goat，或将potato plants与土壤里的potatoes混为一谈。",
+      "用Where is询问复数potatoes的位置，或用It’s回答，应使用Where are和They’re。"
+    ],
+    "core_concept": "用How many加可数名词复数询问数量。询问对方时使用do you have，询问the girl等第三人称单数时使用does...have，does后用动词原形。sheep表示绵羊且单复数同形，goat表示山羊。结合院子和菜园情境，认识鸭子、羊及蔬菜；potato plants指土豆植株，potatoes在对话中位于土壤里。询问复数事物的位置用Where are...?，回答用They’re...。介绍小组菜园时，可用There are...和We have...说明种植的蔬菜。",
+    "key_formula": "How many + 可数名词复数 + do/does + 主语 + have?",
+    "point": "How many ducks do you have?",
+    "tips": "先确定询问谁，再选择do或does，并检查have是否保持原形。回答数量可以直接使用数字词。介绍菜园时先说地点，再说蔬菜或植株；注意potato的复数potatoes和tomato的复数tomatoes。"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "science-g6up-u4-kp3",
+  "title": "奥斯特实验：电生磁现象",
+  "bookId": "science-g6up",
+  "unitNumber": 4,
+  "unitTitle": "能量",
+  "kpIndex": 2,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "奥斯特实验说明的是通电导线周围存在磁场并使磁针偏转；导线不通电时，不会产生由电流引起的这种偏转。",
+      "knowledge_point": "奥斯特实验：电生磁现象",
+      "options": [],
+      "question": "奥斯特实验证明了导线只要靠近指南针，指南针就会发生偏转，不需要通电。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "平行指南针",
+      "difficulty": 2,
+      "explanation": "将通电导线平行放在指南针上方并靠近磁针，电流产生的磁场会使磁针偏转，现象较容易观察。",
+      "knowledge_point": "奥斯特实验：电生磁现象",
+      "options": [
+        "垂直指南针",
+        "平行指南针",
+        "乱七八糟",
+        "远离指南针"
+      ],
+      "question": "做奥斯特实验时，导线（）放置在指南针上方最容易观察到偏转。",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "电流",
+      "difficulty": 1,
+      "explanation": "奥斯特实验发现，通电导线周围存在磁场，因此电流具有磁效应。",
+      "knowledge_point": "奥斯特实验：电生磁现象",
+      "options": [],
+      "question": "奥斯特实验表明，通电导线周围存在______。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 26
+    },
+    {
+      "answer": "通电后，指南针磁针发生偏转；断电后，偏转现象消失或明显减弱。",
+      "difficulty": 2,
+      "explanation": "通电导线周围产生磁场，影响磁针的指向；断电后，电流产生的磁场消失，因此这种影响随之消失或减弱。",
+      "knowledge_point": "奥斯特实验：电生磁现象",
+      "options": [],
+      "question": "简述奥斯特实验中，接通和断开电路时指南针分别有什么变化。",
+      "score": 4,
+      "type": "fill_blank_text",
+      "id": 27
+    },
+    {
+      "answer": "改变",
+      "difficulty": 2,
+      "explanation": "电流方向改变后，导线周围磁场方向也会改变，因此磁针的偏转方向会改变。",
+      "knowledge_point": "奥斯特实验：电生磁现象",
+      "options": [],
+      "question": "如果改变通电导线中的电流方向，指南针磁针的偏转方向通常也会______。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 28
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "奥斯特实验的关键现象是通电导线使附近磁针偏转，说明电流周围存在磁场；不能据此说所有导线无论通电与否都会使磁针偏转。",
+      "knowledge_point": "奥斯特实验：电生磁现象",
+      "options": [],
+      "question": "只要导线靠近指南针，无论是否通电，磁针都会因奥斯特实验所研究的现象而偏转。",
+      "score": 3,
+      "type": "true_false",
+      "id": 29
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "误以为导线不通电也能使指南针偏转。",
+      "忽略指南针和通电导线之间的相对位置，导致现象不明显。",
+      "误以为电流方向改变后，指南针偏转方向不变。"
+    ],
+    "core_concept": "奥斯特实验表明，通电导线周围存在磁场，能使附近的磁针发生偏转，说明电流具有磁效应。改变电流方向，磁针偏转方向也会改变。",
+    "key_formula": "无",
+    "point": "奥斯特实验：电生磁现象",
+    "tips": "实验时可将指南针放在水平桌面上，把直导线平行放在指南针上方并靠近磁针，再短暂接通电路观察偏转。比较通电与断电、改变电流方向前后的现象；注意避免导线长时间短路，以免电池或导线发热。"
+  }
+}

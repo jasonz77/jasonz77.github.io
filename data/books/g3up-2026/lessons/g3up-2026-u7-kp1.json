@@ -1,0 +1,98 @@
+{
+  "id": "g3up-2026-u7-kp1",
+  "title": "数与运算的联系",
+  "bookId": "g3up-2026",
+  "unitNumber": 7,
+  "unitTitle": "复习与关联",
+  "kpIndex": 0,
+  "kpTotal": 3,
+  "questions": [
+    {
+      "answer": "900",
+      "difficulty": 1,
+      "explanation": "300是3个百，3个百乘3等于9个百，也就是900。",
+      "knowledge_point": "数与运算的联系",
+      "options": [
+        "90",
+        "2700",
+        "900",
+        "300"
+      ],
+      "question": "计算300×3，结果是多少？",
+      "type": "choice",
+      "id": 70001,
+      "score": 10
+    },
+    {
+      "answer": "26",
+      "difficulty": 1,
+      "explanation": "只有加减法，从左往右计算：18-7=11，11+15=26。",
+      "knowledge_point": "数与运算的联系",
+      "options": [],
+      "question": "计算18-7+15。",
+      "type": "calculation",
+      "id": 70002,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "没有括号且同时有乘法和加法时，先算乘法，所以应先算4×5。",
+      "knowledge_point": "数与运算的联系",
+      "options": [],
+      "question": "算式7+4×5应先算4×5。",
+      "type": "true_false",
+      "id": 70003,
+      "score": 10
+    },
+    {
+      "answer": "6",
+      "difficulty": 2,
+      "explanation": "先算括号里的加法：20+4=24；再算除法：24÷4=6。",
+      "knowledge_point": "数与运算的联系",
+      "options": [
+        "36",
+        "4",
+        "24",
+        "6"
+      ],
+      "question": "计算（20+4）÷4，结果是多少？",
+      "type": "choice",
+      "id": 70004,
+      "score": 10
+    },
+    {
+      "answer": "1304",
+      "difficulty": 2,
+      "explanation": "把326分成300、20和6，分别乘4，得到1200、80和24；合起来：1200+80+24=1304。",
+      "knowledge_point": "数与运算的联系",
+      "options": [],
+      "question": "计算326×4。",
+      "type": "calculation",
+      "id": 70005,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "12+8×5=12+40=52；（12+8）×5=20×5=100。52不等于100，所以两个算式的结果不同。",
+      "knowledge_point": "数与运算的联系",
+      "options": [],
+      "question": "算式12+8×5与（12+8）×5的结果相同。",
+      "type": "true_false",
+      "id": 70006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "混合运算中不按顺序计算，误把加减法放在乘除法之前。",
+      "忘记先计算括号里的部分。",
+      "多位数乘一位数时，漏加进位数或把数位对错。"
+    ],
+    "core_concept": "理解数与运算之间的联系，掌握多位数乘一位数的计算方法及混合运算顺序；认识分数表示平均分后的部分与整体的关系。",
+    "key_formula": "只有加减法或只有乘除法时，从左往右计算；有括号先算括号里面；没有括号时先算乘除，后算加减。",
+    "point": "数与运算的联系",
+    "tips": "先辨认括号和运算符号，再按顺序计算。多位数乘一位数时，应对齐数位，注意进位；可用估算检查结果是否合理。"
+  }
+}

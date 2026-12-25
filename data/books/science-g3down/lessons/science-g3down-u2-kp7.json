@@ -1,0 +1,103 @@
+{
+  "id": "science-g3down-u2-kp7",
+  "title": "动物的繁殖方式",
+  "bookId": "science-g3down",
+  "unitNumber": 2,
+  "unitTitle": "动物的一生",
+  "kpIndex": 6,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "蝙蝠属于哺乳动物，靠胎生繁殖；会飞不代表它是鸟类。",
+      "knowledge_point": "动物的繁殖方式",
+      "options": [],
+      "question": "蝙蝠会飞，因此它属于鸟类，是通过产卵繁殖后代的。",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "大熊猫",
+      "difficulty": 1,
+      "explanation": "大熊猫是哺乳动物，直接产下幼崽，属于胎生动物。",
+      "knowledge_point": "动物的繁殖方式",
+      "options": [
+        "金鱼",
+        "燕子",
+        "大熊猫",
+        "鳄鱼"
+      ],
+      "question": "下列动物中，属于胎生动物的是（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 12
+    },
+    {
+      "answer": "胎生动物",
+      "difficulty": 1,
+      "explanation": "狗是哺乳动物，直接产下幼崽，属于胎生动物。",
+      "knowledge_point": "动物的繁殖方式",
+      "options": [
+        "卵生动物",
+        "胎生动物",
+        "两栖动物",
+        "变态发育动物"
+      ],
+      "question": "小明家养了一只狗，它属于（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 17
+    },
+    {
+      "answer": "卵生",
+      "difficulty": 1,
+      "explanation": "动物通过产卵繁殖后代，这种方式叫卵生。",
+      "knowledge_point": "动物的繁殖方式",
+      "options": [],
+      "question": "靠产卵繁殖后代的繁殖方式叫（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "卵生动物",
+      "difficulty": 1,
+      "explanation": "鸡通过产卵繁殖后代，所以属于卵生动物。",
+      "knowledge_point": "动物的繁殖方式",
+      "options": [
+        "胎生动物",
+        "卵生动物",
+        "哺乳动物",
+        "食肉动物"
+      ],
+      "question": "鸡属于哪一种繁殖方式的动物？（ ）",
+      "score": 5,
+      "type": "choice",
+      "id": 43
+    },
+    {
+      "answer": "胎生",
+      "difficulty": 1,
+      "explanation": "猫的幼崽由母体直接产下，因此猫通过胎生繁殖后代。",
+      "knowledge_point": "动物的繁殖方式",
+      "options": [],
+      "question": "猫的幼崽由母体直接产下，这种繁殖方式叫（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 44
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要只根据动物是否会飞判断它是鸟类；蝙蝠会飞，但属于哺乳动物。",
+      "不要把卵生和胎生混为一谈：卵生动物产卵，胎生动物由母体直接产下幼崽。",
+      "不是所有动物的繁殖过程都完全相同；本课主要认识常见的卵生和胎生动物。"
+    ],
+    "core_concept": "动物会通过繁殖产生后代。常见的繁殖方式有卵生和胎生：卵生动物通过产卵繁殖后代，如鸡、鱼、青蛙；胎生动物由母体直接产下幼崽，如狗、猫和大熊猫。哺乳动物通常是胎生，幼崽出生后会吃奶。",
+    "key_formula": "卵生：产卵繁殖；胎生：母体直接产下幼崽。",
+    "point": "动物的繁殖方式",
+    "tips": "判断时可以观察动物怎样产生后代：产卵的是卵生，直接产下幼崽的是胎生。记住蝙蝠虽然会飞，却是胎生的哺乳动物。"
+  }
+}

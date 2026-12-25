@@ -1,0 +1,96 @@
+{
+  "id": "science-g1up-u2-kp16",
+  "title": "科学观察技巧",
+  "bookId": "science-g1up",
+  "unitNumber": 2,
+  "unitTitle": "校园里的植物",
+  "kpIndex": 15,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "用手扇动气味",
+      "difficulty": 2,
+      "explanation": "扇闻法能让气味轻轻飘向鼻子，避免把鼻子凑近物品猛吸。",
+      "knowledge_point": "科学观察技巧",
+      "options": [
+        "鼻子贴上去猛吸",
+        "用手扇动气味",
+        "直接把叶子揉碎",
+        "用嘴巴尝尝"
+      ],
+      "question": "闻植物的气味时，科学的方法是？",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "眼睛",
+      "difficulty": 1,
+      "explanation": "颜色和形状是物体外观的特点，可以用眼睛观察。",
+      "knowledge_point": "科学观察技巧",
+      "options": [],
+      "question": "观察苹果的颜色和形状，主要使用哪种感官？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 101
+    },
+    {
+      "answer": "错误",
+      "difficulty": 1,
+      "explanation": "不认识的东西可能有毒或有害，不能用嘴品尝。",
+      "knowledge_point": "科学观察技巧",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "判断：观察一种不认识的植物时，可以摘一小片叶子尝一尝。",
+      "score": 5,
+      "type": "true_false",
+      "id": 102
+    },
+    {
+      "answer": "用耳朵听声音",
+      "difficulty": 1,
+      "explanation": "耳朵可以帮助我们发现物体发出的声音，例如声音大小和高低。",
+      "knowledge_point": "科学观察技巧",
+      "options": [],
+      "question": "观察小铃铛发出的声音，可以用什么感官？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 103
+    },
+    {
+      "answer": "叶子是绿色的，边缘有小锯齿。",
+      "difficulty": 2,
+      "explanation": "描述观察发现时，说出具体特点会比只说“叶子很好看”更清楚。答案示例合理即可。",
+      "knowledge_point": "科学观察技巧",
+      "options": [],
+      "question": "观察一片叶子后，请写出两个你看到的具体特点。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 104
+    },
+    {
+      "answer": "看一看它的颜色和形状，并在确认安全后轻轻摸一摸；不认识的东西不品尝。",
+      "difficulty": 2,
+      "explanation": "观察可以使用不同感官，但要先选择安全的方法，不能随意品尝不认识的东西。",
+      "knowledge_point": "科学观察技巧",
+      "options": [],
+      "question": "想了解一个不认识的小物品，可以怎样安全地观察它？写出一种或两种方法。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 105
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "观察时只用眼睛，忽略听、闻、摸等感官；触摸物品前没有先确认是否安全。",
+      "闻气味时把鼻子凑近猛吸，或用嘴巴尝不认识的东西。",
+      "观察后只说“很漂亮”“很奇怪”，没有描述看到、听到或感受到的具体特点。"
+    ],
+    "core_concept": "科学观察是有目的地运用感官发现事物特点，并用清楚的语言或图画记录下来。观察时要认真、细致，选择安全的方法；不能随意品尝不认识的东西，也不能触摸可能有危险的物品。",
+    "key_formula": "提出观察目的 → 选择安全的观察方法 → 仔细观察 → 描述或记录发现",
+    "point": "科学观察技巧",
+    "tips": "观察前先想一想要了解什么；观察时一次关注一两个特点；用“颜色、形状、大小、声音、气味、软硬”等词描述；有疑问或不确定是否安全时，先请老师或家长帮助。"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "english-g4up-u6-kp17",
+  "title": "询问人数词组",
+  "bookId": "english-g4up",
+  "unitNumber": 6,
+  "unitTitle": "Meet my family!",
+  "kpIndex": 16,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "many",
+      "difficulty": 2,
+      "explanation": "apples 是可数名词复数，询问其数量用 how many。",
+      "knowledge_point": "询问人数词组",
+      "options": [],
+      "question": "How ______ apples are on the table?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 17
+    },
+    {
+      "answer": "many",
+      "difficulty": 1,
+      "explanation": "students 是可数名词复数，询问学生人数用 How many。",
+      "knowledge_point": "询问人数词组",
+      "options": [],
+      "question": "How ______ students are in your class?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 104
+    },
+    {
+      "answer": "many",
+      "difficulty": 1,
+      "explanation": "How many 后接可数名词复数，询问有多少本书。",
+      "knowledge_point": "询问人数词组",
+      "options": [],
+      "question": "______ ______ books do you have?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 105
+    },
+    {
+      "answer": "How many",
+      "difficulty": 2,
+      "explanation": "people 表示人数，是可数名词复数，因此用 How many 提问。",
+      "knowledge_point": "询问人数词组",
+      "options": [],
+      "question": "______ ______ people are there in the room?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 106
+    },
+    {
+      "answer": "How much",
+      "difficulty": 2,
+      "explanation": "water 是不可数名词，询问水的数量用 How much。",
+      "knowledge_point": "询问人数词组",
+      "options": [],
+      "question": "______ ______ water is there in the bottle?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 107
+    },
+    {
+      "answer": "many",
+      "difficulty": 2,
+      "explanation": "bananas 是可数名词复数，因此用 How many 询问数量。",
+      "knowledge_point": "询问人数词组",
+      "options": [],
+      "question": "How ______ bananas does Tom have?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 108
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "询问可数名词的数量用“How many…?”；询问不可数名词的数量用“How much…?”。",
+      "many 后接可数名词复数；不要在名词前漏掉 many。"
+    ],
+    "core_concept": "询问“有多少……”时，若后面是可数名词复数，用“How many + 可数名词复数 + …?”。若后面是不可数名词，用“How much + 不可数名词 + …?”。",
+    "key_formula": "How many + 可数名词复数 + are there…? / How many + 可数名词复数 + do/does + 主语 + have?；How much + 不可数名词 + is there…?",
+    "point": "询问人数词组",
+    "tips": "先判断要询问的名词是否可数，再选择 how many 或 how much。people、students、children 等表示人数的词通常用 how many。回答时可说“There are…”或直接给出数量。"
+  }
+}

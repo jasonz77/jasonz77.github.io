@@ -1,0 +1,89 @@
+{
+  "id": "g2up-54-qingdao-u9-kp5",
+  "title": "两步问题综合练习",
+  "bookId": "g2up-54-qingdao",
+  "unitNumber": 9,
+  "unitTitle": "九 休闲假日——解决问题",
+  "kpIndex": 4,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "27",
+      "difficulty": 1,
+      "explanation": "先求发圈的钱：7×3=21（元）；再加发夹的钱：21+6=27（元）。",
+      "knowledge_point": "两步问题综合练习",
+      "options": [],
+      "question": "每个发圈7元，每个发夹6元。买3个发圈和1个发夹，共需多少元？",
+      "type": "calculation",
+      "id": 90025,
+      "score": 10
+    },
+    {
+      "answer": "14",
+      "difficulty": 1,
+      "explanation": "先求费用：9×4=36（元）；再求找零：50-36=14（元）。",
+      "knowledge_point": "两步问题综合练习",
+      "options": [],
+      "question": "每个蝴蝶结9元，买4个，付出50元。应找回多少元？",
+      "type": "calculation",
+      "id": 90026,
+      "score": 10
+    },
+    {
+      "answer": "22",
+      "difficulty": 2,
+      "explanation": "先求每支笔的价钱：28÷4=7（元）；再加画册的钱：7+15=22（元）。",
+      "knowledge_point": "两步问题综合练习",
+      "options": [],
+      "question": "4支相同的笔共28元，一本画册15元。买1支这样的笔和1本画册，共需多少元？",
+      "type": "calculation",
+      "id": 90027,
+      "score": 10
+    },
+    {
+      "answer": "23",
+      "difficulty": 2,
+      "explanation": "先算输入算式：4×6=24；再减少1：24-1=23。例子中6×3=18，18-1=17，符合规则。",
+      "knowledge_point": "两步问题综合练习",
+      "options": [],
+      "question": "魔术箱每次先算出输入算式的结果，再减去1输出。例如输入6×3，输出17。输入4×6，输出多少？",
+      "type": "calculation",
+      "id": 90028,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "先算32÷4=8；8-3=5，应输出5，不是11。",
+      "knowledge_point": "两步问题综合练习",
+      "options": [],
+      "question": "一个魔术箱的规则是：先算出输入算式的结果，再减去3输出。判断：输入32÷4，应输出11。",
+      "type": "true_false",
+      "id": 90029,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 2,
+      "explanation": "先求小禾分到的饼干：48÷6=8（块）；再求吃掉的数量：8-4=4（块）。",
+      "knowledge_point": "两步问题综合练习",
+      "options": [],
+      "question": "48块饼干平均分给6个小朋友。小禾分到一份，吃了一些后还剩4块。小禾吃了多少块？",
+      "type": "calculation",
+      "id": 90030,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "没有先找中间问题，只把题中的数随意运算。",
+      "把乘法求出的总价当作单价，或把除法求出的每份数量当作总数。",
+      "把不同单位的数量相加减。",
+      "只凭一组数猜魔术箱规律，忽略其他已知对应关系。"
+    ],
+    "core_concept": "根据最终问题选择必要条件，先求中间数量，再用中间数量求最终结果。购物、数量变化和数学故事都要说明每一步的意义。魔术箱活动先算输入算式的结果，再比较它与输出数相差多少。",
+    "key_formula": "",
+    "point": "两步问题综合练习",
+    "tips": "用“先求什么，再求什么”讲清过程。讲数学故事时写全总数、分法和后续变化；规律题要核对所有给定例子，不能把猜测说成唯一规律。"
+  }
+}

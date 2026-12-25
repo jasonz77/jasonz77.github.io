@@ -1,0 +1,105 @@
+{
+  "id": "english-g5down-u6-kp12",
+  "title": "wh发音规律",
+  "bookId": "english-g5down",
+  "unitNumber": 6,
+  "unitTitle": "Work quietly!",
+  "kpIndex": 11,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "whose",
+      "difficulty": 2,
+      "explanation": "whose 中 wh 发 /h/ 音；what、where 和 when 中 wh 通常发 /w/ 音。",
+      "knowledge_point": "wh发音规律",
+      "options": [
+        "what",
+        "where",
+        "whose",
+        "when"
+      ],
+      "question": "Which word has a different sound for 'wh'?",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "who",
+      "difficulty": 1,
+      "explanation": "who 中 wh 发 /h/ 音，读音开头与 /h/ 相同；其余三个单词中的 wh 通常发 /w/ 音。",
+      "knowledge_point": "wh发音规律",
+      "options": [
+        "what",
+        "when",
+        "who",
+        "where"
+      ],
+      "question": "Which word begins with the /h/ sound?",
+      "score": 5,
+      "type": "choice",
+      "id": 80
+    },
+    {
+      "answer": "w",
+      "difficulty": 1,
+      "explanation": "when 中 wh 通常发 /w/ 音，所以它的首音是 /w/。",
+      "knowledge_point": "wh发音规律",
+      "options": [],
+      "question": "In the word “when,” wh usually sounds like ____.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 81
+    },
+    {
+      "answer": "True",
+      "difficulty": 2,
+      "explanation": "whole 中的 wh 发 /h/ 音，w 不单独发音。",
+      "knowledge_point": "wh发音规律",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "In the word “whole,” wh sounds like /h/. ",
+      "score": 5,
+      "type": "true_false",
+      "id": 82
+    },
+    {
+      "answer": "which",
+      "difficulty": 2,
+      "explanation": "which 中 wh 通常发 /w/ 音，与 what、when、where 的开头读音相同。",
+      "knowledge_point": "wh发音规律",
+      "options": [],
+      "question": "Which word begins with the same wh sound as “what”: “whose” or “which”?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 83
+    },
+    {
+      "answer": "whose",
+      "difficulty": 2,
+      "explanation": "whose 中 wh 发 /h/ 音；white 中 wh 通常发 /w/ 音。两词的 wh 发音不同。",
+      "knowledge_point": "wh发音规律",
+      "options": [
+        "white",
+        "whose",
+        "wheel",
+        "whale"
+      ],
+      "question": "Which word has the /h/ sound at the beginning?",
+      "score": 5,
+      "type": "choice",
+      "id": 84
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要认为所有 wh 单词都发同一个音；whose 中的 wh 通常发 /h/。",
+      "在 what、when、where 等词中，wh 通常发 /w/，不要把字母 h 单独读出来。"
+    ],
+    "core_concept": "wh 常见有两种读音：在 what、when、where、which 等词中，通常发 /w/；在 who、whose、whom、whole 等词中，通常发 /h/。",
+    "key_formula": "wh + 常见疑问词：多数发 /w/；who、whose、whom、whole 中发 /h/。",
+    "point": "wh发音规律",
+    "tips": "记住常见的 /h/ 例外词：who、whose、whom、whole。遇到不熟悉的 wh 单词时，可查词典或听标准发音，因为拼写规律存在例外。"
+  }
+}

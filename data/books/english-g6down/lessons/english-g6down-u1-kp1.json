@@ -1,0 +1,95 @@
+{
+  "id": "english-g6down-u1-kp1",
+  "title": "形容词比较级的规则构成",
+  "bookId": "english-g6down",
+  "unitNumber": 1,
+  "unitTitle": "Unit 1 How tall are you?",
+  "kpIndex": 0,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "taller",
+      "difficulty": 1,
+      "explanation": "tall 是一般以字母组合结尾的短形容词，比较级通常加 er：tall → taller。",
+      "knowledge_point": "形容词比较级的规则构成",
+      "options": [],
+      "question": "把 tall 变成比较级：tall → ____。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 24
+    },
+    {
+      "answer": "larger",
+      "difficulty": 1,
+      "explanation": "large 以不发音的 e 结尾，只需加 r：large → larger。",
+      "knowledge_point": "形容词比较级的规则构成",
+      "options": [],
+      "question": "把 large 变成比较级：large → ____。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 25
+    },
+    {
+      "answer": "happier",
+      "difficulty": 2,
+      "explanation": "happy 以“辅音字母+y”结尾，变比较级时先把 y 改成 i，再加 er，写作 happier。",
+      "knowledge_point": "形容词比较级的规则构成",
+      "options": [
+        "happier",
+        "happyer",
+        "more happy",
+        "happiest"
+      ],
+      "question": "选择形容词 happy 的正确比较级。",
+      "score": 1,
+      "type": "choice",
+      "id": 26
+    },
+    {
+      "answer": "hotter",
+      "difficulty": 2,
+      "explanation": "hot 是重读闭音节词，末尾符合“辅音-元音-辅音”结构，需双写末尾的 t 再加 er：hot → hotter。",
+      "knowledge_point": "形容词比较级的规则构成",
+      "options": [],
+      "question": "把 hot 变成比较级：hot → ____。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 27
+    },
+    {
+      "answer": "more beautiful",
+      "difficulty": 2,
+      "explanation": "beautiful 是较长的形容词，通常在原形前加 more 构成比较级。",
+      "knowledge_point": "形容词比较级的规则构成",
+      "options": [],
+      "question": "beautiful 的比较级是 ____。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 28
+    },
+    {
+      "answer": "than",
+      "difficulty": 1,
+      "explanation": "比较两个人或事物时，常用“比较级 + than”表示“比……更……”。",
+      "knowledge_point": "形容词比较级的规则构成",
+      "options": [],
+      "question": "This book is thicker ____ that one.（比那本书厚）",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 29
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "比较两个对象时，通常在形容词比较级前加 than。",
+      "以不发音的字母 e 结尾的形容词只加 r，不要重复加 e。",
+      "以“辅音字母+y”结尾的形容词，先把 y 改成 i，再加 er。",
+      "重读闭音节且末尾只有一个辅音字母的形容词，通常双写末尾辅音字母再加 er。",
+      "较长的形容词通常在前面加 more，不要同时再加 er。"
+    ],
+    "core_concept": "形容词比较级用于比较两个人或事物，表示“一方比另一方……”。规则变化主要看形容词的拼写和音节。",
+    "key_formula": "A + be动词 + 形容词比较级 + than + B.",
+    "point": "形容词比较级的规则构成",
+    "tips": "先看形容词的结尾和音节：一般短词加 er；以 e 结尾加 r；辅音字母+y 结尾改 y 为 i 再加 er；重读闭音节且末尾为“辅音-元音-辅音”时，双写末尾辅音字母再加 er；较长的形容词通常用 more + 原形。比较两者时常用 than。"
+  }
+}

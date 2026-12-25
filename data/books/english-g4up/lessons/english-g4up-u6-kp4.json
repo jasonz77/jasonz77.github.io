@@ -1,0 +1,96 @@
+{
+  "id": "english-g4up-u6-kp4",
+  "title": "家庭成员词汇",
+  "bookId": "english-g4up",
+  "unitNumber": 6,
+  "unitTitle": "Meet my family!",
+  "kpIndex": 3,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "parents 表示父母，包括 father（父亲）和 mother（母亲）。",
+      "knowledge_point": "家庭成员词汇",
+      "options": [],
+      "question": "'parents' 的意思是“父母”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "A",
+      "difficulty": 1,
+      "explanation": "mother 的意思是“母亲、妈妈”。",
+      "knowledge_point": "家庭成员词汇",
+      "options": [
+        "A. mother",
+        "B. brother",
+        "C. father"
+      ],
+      "question": "“妈妈”用英语怎么说？",
+      "score": 2,
+      "type": "choice",
+      "id": 42
+    },
+    {
+      "answer": "brother",
+      "difficulty": 1,
+      "explanation": "brother 表示“兄弟、哥哥或弟弟”。",
+      "knowledge_point": "家庭成员词汇",
+      "options": [],
+      "question": "“兄弟”用英语怎么说？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 43
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "sister 表示姐妹；brother 表示兄弟。",
+      "knowledge_point": "家庭成员词汇",
+      "options": [],
+      "question": "'sister' 的意思是“兄弟”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 44
+    },
+    {
+      "answer": "A",
+      "difficulty": 2,
+      "explanation": "grandparents 表示祖父母或外祖父母；grandfather 是祖父或外祖父，grandmother 是祖母或外祖母。",
+      "knowledge_point": "家庭成员词汇",
+      "options": [
+        "A. grandparents",
+        "B. parents",
+        "C. sister"
+      ],
+      "question": "Which word means “祖父母或外祖父母”？",
+      "score": 2,
+      "type": "choice",
+      "id": 45
+    },
+    {
+      "answer": "family",
+      "difficulty": 2,
+      "explanation": "family 的意思是“家庭”或“家人”。句子 I love my family. 表示“我爱我的家人”。",
+      "knowledge_point": "家庭成员词汇",
+      "options": [],
+      "question": "填空：I love my ______.（我爱我的家人。）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 46
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "注意区分单数和复数：parent 是父亲或母亲中的一位，parents 是父母。",
+      "grandparents 表示祖父母或外祖父母，通常指两位长辈；grandfather 和 grandmother 分别表示祖父或外祖父、祖母或外祖母。",
+      "sister 是姐妹，brother 是兄弟；不要把 family（家庭、家人）和其中某一位家庭成员混淆。"
+    ],
+    "core_concept": "学习常见家庭成员的英文名称，并能根据单词理解家庭关系、在简单句子中介绍家人。",
+    "key_formula": "This is my + 家庭成员.（这是我的……。）\nI have a + 单数家庭成员.（我有一位……。）\nI have two + 复数家庭成员.（我有两位……。）",
+    "point": "家庭成员词汇",
+    "tips": "可以按关系记忆词汇：父母是 parents，祖父母是 grandparents；男性家庭成员常见词有 father、brother、grandfather，女性家庭成员常见词有 mother、sister、grandmother。练习时可用 This is my ... 介绍家人。"
+  }
+}

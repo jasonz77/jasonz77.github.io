@@ -1,0 +1,100 @@
+{
+  "id": "english-g5down-u1-kp7",
+  "title": "字母组合cl的发音规律",
+  "bookId": "english-g5down",
+  "unitNumber": 1,
+  "unitTitle": "My day",
+  "kpIndex": 6,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "clean",
+      "difficulty": 1,
+      "explanation": "clean中的字母组合cl发/kl/音；其余选项没有cl这个字母组合。",
+      "knowledge_point": "字母组合cl的发音规律",
+      "options": [
+        "plate",
+        "clean",
+        "play",
+        "please"
+      ],
+      "question": "Which word has the /kl/ sound?",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "clock",
+      "difficulty": 1,
+      "explanation": "clock以cl开头，cl通常发/kl/音。",
+      "knowledge_point": "字母组合cl的发音规律",
+      "options": [
+        "clock",
+        "frog",
+        "black",
+        "train"
+      ],
+      "question": "Which word begins with the /kl/ sound?",
+      "score": 5,
+      "type": "choice",
+      "id": 45
+    },
+    {
+      "answer": "True",
+      "difficulty": 1,
+      "explanation": "class中的cl通常发/kl/音，发音时把/k/和/l/连起来。",
+      "knowledge_point": "字母组合cl的发音规律",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "The letters cl in “class” usually make the /kl/ sound.",
+      "score": 5,
+      "type": "true_false",
+      "id": 46
+    },
+    {
+      "answer": "clap",
+      "difficulty": 1,
+      "explanation": "clap以cl开头，符合cl通常发/kl/的规律。",
+      "knowledge_point": "字母组合cl的发音规律",
+      "options": [],
+      "question": "Complete the word: ___ap. It means to hit your hands together.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 47
+    },
+    {
+      "answer": "/kl/",
+      "difficulty": 2,
+      "explanation": "在常见单词中，字母组合cl通常读作/kl/，由/k/和/l/连读而成。",
+      "knowledge_point": "字母组合cl的发音规律",
+      "options": [],
+      "question": "What sound does the letter combination cl usually make in words like “clean” and “clock”?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 48
+    },
+    {
+      "answer": "cloud",
+      "difficulty": 2,
+      "explanation": "cloud以cl开头，cl发/kl/音；flower以fl开头，发/fl/音；tree以tr开头，发/tr/音。",
+      "knowledge_point": "字母组合cl的发音规律",
+      "options": [],
+      "question": "Which word begins with the /kl/ sound: cloud, flower, or tree?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 49
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把字母组合cl拆开读成字母名称的读音。",
+      "cl通常读作辅音连缀/k/+/l/，要把两个音连起来读。"
+    ],
+    "core_concept": "在许多英语单词中，字母组合cl表示辅音连缀/kl/：先发/k/，紧接着发/l/，例如clean、clock、clap。",
+    "key_formula": "cl → /kl/",
+    "point": "字母组合cl的发音规律",
+    "tips": "练习时先慢读/k/和/l/，再把两个音连起来：/k/—/l/→/kl/。随后朗读cl开头的单词，如clap、close、cloud。"
+  }
+}

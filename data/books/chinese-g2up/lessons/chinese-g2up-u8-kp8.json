@@ -1,0 +1,99 @@
+{
+  "id": "chinese-g2up-u8-kp8",
+  "title": "字音辨析",
+  "bookId": "chinese-g2up",
+  "unitNumber": 8,
+  "unitTitle": "相处",
+  "kpIndex": 7,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "答案是“错”。“奶酪”的“酪”读 lào，不读 luò，所以题干所说的读音不正确。",
+      "knowledge_point": "字音辨析",
+      "options": [],
+      "question": "“奶酪”的“酪”读 luò。这句话说得对吗？",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "chóng",
+      "difficulty": 1,
+      "explanation": "答案是“chóng”。“重新”表示再来一次，其中“重”读 chóng；“重要”中的“重”读 zhòng。",
+      "knowledge_point": "字音辨析",
+      "options": [
+        "zhòng",
+        "chóng",
+        "cóng",
+        "zhōng"
+      ],
+      "question": "“重新”中的“重”读哪个音？",
+      "score": 2,
+      "type": "choice",
+      "id": 62
+    },
+    {
+      "answer": "jiāo",
+      "difficulty": 2,
+      "explanation": "答案是“jiāo”。句子说王老师教学生读书，“教书”中的“教”读 jiāo；“教室”中的“教”读 jiào。",
+      "knowledge_point": "字音辨析",
+      "options": [
+        "jiào",
+        "xiāo",
+        "jiāo",
+        "jiǎo"
+      ],
+      "question": "王老师在学校教书。句子中“教”的正确读音是哪个？",
+      "score": 2,
+      "type": "choice",
+      "id": 63
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "答案是“错”。“长大”表示成长，其中“长”读 zhǎng，不读 cháng；“长短”中的“长”读 cháng。",
+      "knowledge_point": "字音辨析",
+      "options": [],
+      "question": "“小树慢慢长大”中的“长”读 cháng。这句话说得对吗？",
+      "score": 2,
+      "type": "true_false",
+      "id": 64
+    },
+    {
+      "answer": "音乐",
+      "difficulty": 2,
+      "explanation": "答案是“音乐”。句意是欣赏歌曲和乐曲，“音乐”中的“乐”读 yuè；“快乐”表示高兴，不符合句意。",
+      "knowledge_point": "字音辨析",
+      "options": [],
+      "question": "听________可以欣赏歌曲和乐曲。（从“快乐、音乐”中选词，只填一个词。）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 65
+    },
+    {
+      "answer": "不同",
+      "difficulty": 2,
+      "explanation": "答案是“不同”。“长短”表示长度，其中“长”读 cháng；“长大”表示成长，其中“长”读 zhǎng。因此这两个词中的“长”读音不同。",
+      "knowledge_point": "字音辨析",
+      "options": [],
+      "question": "比较“长短”和“长大”中“长”的读音，只填“相同”或“不同”。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 66
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把“奶酪”的“酪”读成 luò；正确读音是 lào。",
+      "只看字形猜读音，不结合词语意思；“重新”的“重”读 chóng，“重要”的“重”读 zhòng。",
+      "把“教书”的“教”读成 jiào；“教书”读 jiāo，“教室”读 jiào。",
+      "把“长大”的“长”读成 cháng；表示成长时读 zhǎng，“长短”的“长”读 cháng。"
+    ],
+    "core_concept": "字音辨析，就是把容易读错的字放进词语或句子中，结合词语意思读准字音和声调。同一个字在不同词语中可能有不同读音，例如“重新”的“重”读 chóng，“重要”的“重”读 zhòng。",
+    "key_formula": "方法：先读完整词语并想一想意思，再判断目标字的读音，最后带着声调读完整词语。例：“教书”读 jiāo shū；“教室”读 jiào shì。",
+    "point": "字音辨析",
+    "tips": "把意思不同、读音也不同的词放在一起记，如“重新—重要”“教书—教室”“长大—长短”。读拼音时注意声调，不要只看字形猜音。"
+  }
+}

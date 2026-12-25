@@ -1,0 +1,98 @@
+{
+  "id": "science-g3down-u3-kp10",
+  "title": "海陆分布",
+  "bookId": "science-g3down",
+  "unitNumber": 3,
+  "unitTitle": "太阳、地球和月球",
+  "kpIndex": 9,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "在地球仪上，蓝色通常用来表示海洋等水域。",
+      "knowledge_point": "海陆分布",
+      "options": [],
+      "question": "在观察地球仪时，蓝色的部分代表海洋。",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "海洋面积大",
+      "difficulty": 3,
+      "explanation": "地球表面约71%是海洋，约29%是陆地，因此海洋面积比陆地面积大。",
+      "knowledge_point": "海陆分布",
+      "options": [
+        "陆地面积大",
+        "海洋面积大",
+        "面积一样大",
+        "无法判断"
+      ],
+      "question": "在“数格子”实验中，如果我们比较地球表面的陆地和海洋面积，结果会是（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 11
+    },
+    {
+      "answer": "海洋",
+      "difficulty": 1,
+      "explanation": "地球表面大部分被海洋覆盖，海洋约占地球表面的71%。",
+      "knowledge_point": "海陆分布",
+      "options": [],
+      "question": "地球表面面积较大的一部分是（　　）。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 72
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "地球表面既有海洋，也有陆地；海洋面积比陆地面积大。",
+      "knowledge_point": "海陆分布",
+      "options": [],
+      "question": "地球表面只有海洋，没有陆地。",
+      "score": 2,
+      "type": "true_false",
+      "id": 73
+    },
+    {
+      "answer": "海洋",
+      "difficulty": 2,
+      "explanation": "观察地球仪时，通常可以用蓝色部分表示海洋，用其他颜色表示陆地。",
+      "knowledge_point": "海陆分布",
+      "options": [
+        "海洋",
+        "陆地",
+        "山脉",
+        "沙漠"
+      ],
+      "question": "地球仪上通常用蓝色表示（　　）。",
+      "score": 3,
+      "type": "choice",
+      "id": 74
+    },
+    {
+      "answer": "29",
+      "difficulty": 3,
+      "explanation": "地球表面约71%是海洋，约29%是陆地，因此陆地约占地球表面的29%。",
+      "knowledge_point": "海陆分布",
+      "options": [],
+      "question": "地球表面的陆地面积约占地球表面的（　　）%。",
+      "score": 3,
+      "type": "fill_blank",
+      "id": 75
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把地球仪上的蓝色部分误认为陆地；蓝色通常表示海洋或其他水域。",
+      "认为陆地和海洋面积差不多；实际上地球表面海洋面积明显更大。",
+      "只看地球仪的一面就判断海陆分布；应观察整个地球表面，或通过转动地球仪、数格子来比较。"
+    ],
+    "core_concept": "地球表面由海洋和陆地组成。观察地球仪或地图时，蓝色通常表示海洋，其他颜色常用来表示陆地。地球表面海洋面积约占71%，陆地面积约占29%，所以海洋面积比陆地面积大得多。",
+    "key_formula": "地球表面：海洋约占71%，陆地约占29%；海洋面积 > 陆地面积。",
+    "point": "海陆分布",
+    "tips": "观察地球仪时，可以先辨认蓝色海洋和其他颜色的陆地，再转动地球仪或用“数格子”的方法比较两者面积。数格子时要观察地球的多个部分，不能只凭某一面作判断。"
+  }
+}

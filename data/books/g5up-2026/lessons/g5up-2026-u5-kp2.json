@@ -1,0 +1,103 @@
+{
+  "id": "g5up-2026-u5-kp2",
+  "title": "含有字母的式子的求值",
+  "bookId": "g5up-2026",
+  "unitNumber": 5,
+  "unitTitle": "用字母表示数和数量关系",
+  "kpIndex": 1,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "18",
+      "difficulty": 1,
+      "explanation": "把a=5代入，得2a+8=2×5+8=18。",
+      "knowledge_point": "含有字母的式子的求值",
+      "options": [],
+      "question": "当a=5时，2a+8的值是多少？",
+      "type": "calculation",
+      "id": 50007,
+      "score": 10
+    },
+    {
+      "answer": "15",
+      "difficulty": 1,
+      "explanation": "把x=4代入，得5x-5=5×4-5=20-5=15。",
+      "knowledge_point": "含有字母的式子的求值",
+      "options": [
+        "15",
+        "5",
+        "25",
+        "20"
+      ],
+      "question": "当x=4时，5x-5的值是多少？",
+      "type": "choice",
+      "id": 50008,
+      "score": 10
+    },
+    {
+      "answer": "27",
+      "difficulty": 2,
+      "explanation": "把a=3、b=6代入，得2(a+b)+9=2×(3+6)+9=18+9=27。",
+      "knowledge_point": "含有字母的式子的求值",
+      "options": [],
+      "question": "当a=3、b=6时，2(a+b)+9的值是多少？",
+      "type": "calculation",
+      "id": 50009,
+      "score": 10
+    },
+    {
+      "answer": "相等",
+      "difficulty": 2,
+      "explanation": "当x=4时，x²=4×4=16，4x=4×4=16，所以两者相等。这里只比较x=4时的值，不能认为两个式子总是相等。",
+      "knowledge_point": "含有字母的式子的求值",
+      "options": [
+        "x²大",
+        "相等",
+        "无法比较",
+        "4x大"
+      ],
+      "question": "当x=4时，x²与4x的值是什么关系？",
+      "type": "choice",
+      "id": 50010,
+      "score": 10
+    },
+    {
+      "answer": "33",
+      "difficulty": 2,
+      "explanation": "把a=6、b=9代入，得4a+b=4×6+9=24+9=33，共需33元。",
+      "knowledge_point": "含有字母的式子的求值",
+      "options": [
+        "33",
+        "69",
+        "60",
+        "39"
+      ],
+      "question": "每盒彩笔a元，每本练习本b元。买4盒彩笔和1本练习本共需4a+b元。当a=6、b=9时，共需多少元？",
+      "type": "choice",
+      "id": 50011,
+      "score": 10
+    },
+    {
+      "answer": "24",
+      "difficulty": 2,
+      "explanation": "把m=8、n=4代入，得2m+2n=2×8+2×4=16+8=24，周长是24厘米。",
+      "knowledge_point": "含有字母的式子的求值",
+      "options": [],
+      "question": "长方形的长是m厘米，宽是n厘米，周长为2m+2n厘米。当m=8、n=4时，周长是多少厘米？",
+      "type": "calculation",
+      "id": 50012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "代入时漏掉乘法。",
+      "没有按照运算顺序计算。",
+      "同一个字母代入了不同的数。"
+    ],
+    "core_concept": "把字母所表示的数代入式子，再按运算顺序计算，就能求出式子的值。同一个字母在同一个式子中要代入同一个数。",
+    "key_formula": "例如：当a=5时，2a+8=2×5+8=18。",
+    "point": "含有字母的式子的求值",
+    "tips": "先准确抄写式子，再替换字母；代入后补写乘号，有括号的先算括号里面。平方要算两个相同的数相乘。"
+  }
+}

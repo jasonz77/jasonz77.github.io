@@ -1,0 +1,112 @@
+{
+  "id": "english-g3up-u6-kp15",
+  "title": "词义辨析",
+  "bookId": "english-g3up",
+  "unitNumber": 6,
+  "unitTitle": "Happy birthday!",
+  "kpIndex": 14,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "eight",
+      "difficulty": 1,
+      "explanation": "括号里的中文是“8件礼物”，数字8的英文是eight。",
+      "knowledge_point": "词义辨析",
+      "options": [
+        "seven",
+        "nine",
+        "eight",
+        "ten"
+      ],
+      "question": "I have _____ gifts. (我有8件礼物)",
+      "score": 5,
+      "type": "choice",
+      "id": 12
+    },
+    {
+      "answer": "red",
+      "difficulty": 1,
+      "explanation": "句意是“苹果是红色的”，表示“红色”的英文是red。",
+      "knowledge_point": "词义辨析",
+      "options": [
+        "blue",
+        "red",
+        "green",
+        "black"
+      ],
+      "question": "The apple is _____. (苹果是红色的)",
+      "score": 5,
+      "type": "choice",
+      "id": 97
+    },
+    {
+      "answer": "cat",
+      "difficulty": 1,
+      "explanation": "句意是“我喜欢猫”，表示“猫”的英文是cat。",
+      "knowledge_point": "词义辨析",
+      "options": [
+        "dog",
+        "bird",
+        "cat",
+        "fish"
+      ],
+      "question": "I like the _____. (我喜欢猫)",
+      "score": 5,
+      "type": "choice",
+      "id": 98
+    },
+    {
+      "answer": "book",
+      "difficulty": 1,
+      "explanation": "句意是“这是一本书”，表示“书”的英文是book。",
+      "knowledge_point": "词义辨析",
+      "options": [
+        "pen",
+        "book",
+        "bag",
+        "desk"
+      ],
+      "question": "This is a _____. (这是一本书)",
+      "score": 5,
+      "type": "choice",
+      "id": 99
+    },
+    {
+      "answer": "three",
+      "difficulty": 1,
+      "explanation": "three的意思是“三”，与中文提示一致。",
+      "knowledge_point": "词义辨析",
+      "options": [],
+      "question": "数字3的英文是_____。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 100
+    },
+    {
+      "answer": "happy",
+      "difficulty": 2,
+      "explanation": "句意是“她很开心”，表示“开心的”的英文是happy。",
+      "knowledge_point": "词义辨析",
+      "options": [
+        "sad",
+        "happy",
+        "tired",
+        "hungry"
+      ],
+      "question": "She is _____. (她很开心)",
+      "score": 5,
+      "type": "choice",
+      "id": 101
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把数字英文拼写混淆，如 eight（八）和 nine（九）。",
+      "只看句子的一部分，不结合括号中的中文意思判断词义。"
+    ],
+    "core_concept": "词义辨析就是根据句子和语境，选出意思最合适的英文单词。做题时先理解句意，再比较选项的含义。",
+    "key_formula": "理解句意 → 判断所需词义 → 选择意思匹配的单词",
+    "point": "词义辨析",
+    "tips": "遇到不会的词，可以先看句子中的线索和中文提示；选好后再把单词放回句子里读一遍，检查意思是否通顺。"
+  }
+}

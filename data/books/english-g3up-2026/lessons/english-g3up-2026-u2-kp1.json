@@ -1,0 +1,119 @@
+{
+  "id": "english-g3up-2026-u2-kp1",
+  "title": "介绍家庭成员",
+  "bookId": "english-g3up-2026",
+  "unitNumber": 2,
+  "unitTitle": "Different families",
+  "kpIndex": 0,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "This is my mum.",
+      "difficulty": 1,
+      "explanation": "mum表示妈妈；This is my mum.表示“这是我的妈妈”。",
+      "knowledge_point": "介绍家庭成员",
+      "options": [
+        "I am your mum.",
+        "This is my mum.",
+        "This is my cousin.",
+        "Is this my mum?"
+      ],
+      "question": "选择用于介绍自己妈妈的句子。",
+      "type": "choice",
+      "id": 20001,
+      "score": 10
+    },
+    {
+      "answer": "I have an aunt.",
+      "difficulty": 2,
+      "explanation": "aunt的读音以元音音素开头，前面用an；I have an aunt.符合题意。",
+      "knowledge_point": "介绍家庭成员",
+      "options": [
+        "I have an aunt.",
+        "I am an aunt.",
+        "I have an uncle.",
+        "This is my aunt."
+      ],
+      "question": "选择与“我有一个姨妈”意思相符的句子。",
+      "type": "choice",
+      "id": 20002,
+      "score": 10
+    },
+    {
+      "answer": "grandpa",
+      "difficulty": 2,
+      "explanation": "爸爸的爸爸是爷爷，英语可称为grandpa。",
+      "knowledge_point": "介绍家庭成员",
+      "options": [
+        "sister",
+        "cousin",
+        "grandpa",
+        "grandma"
+      ],
+      "question": "选择合适的词填空：My father’s father is my ___.",
+      "type": "choice",
+      "id": 20003,
+      "score": 10
+    },
+    {
+      "answer": "I have two cousins.",
+      "difficulty": 2,
+      "explanation": "two表示两个，后面用复数cousins；整句表示“我有两个堂亲或表亲”。",
+      "knowledge_point": "介绍家庭成员",
+      "options": [
+        "This is my cousin.",
+        "I have two cousins.",
+        "I have a cousin.",
+        "I have two brothers."
+      ],
+      "question": "你有两个表亲，选择能准确表达这一信息的句子。",
+      "type": "choice",
+      "id": 20004,
+      "score": 10
+    },
+    {
+      "answer": "aunt",
+      "difficulty": 2,
+      "explanation": "妈妈的姐妹是姨妈，英语称为aunt。",
+      "knowledge_point": "介绍家庭成员",
+      "options": [
+        "grandpa",
+        "aunt",
+        "brother",
+        "uncle"
+      ],
+      "question": "你的妈妈有一个妹妹。用英语称呼这位亲属，应选择哪个词？",
+      "type": "choice",
+      "id": 20005,
+      "score": 10
+    },
+    {
+      "answer": "This is my grandpa. I have a sister.",
+      "difficulty": 2,
+      "explanation": "grandpa对应爷爷；I have a sister.表示自己有一个姐姐或妹妹。两句话都符合题意。",
+      "knowledge_point": "介绍家庭成员",
+      "options": [
+        "This is my grandma. I have a brother.",
+        "This is my grandpa. I have a brother.",
+        "This is my uncle. I have a sister.",
+        "This is my grandpa. I have a sister."
+      ],
+      "question": "选择与“这是我的爷爷。我有一个姐姐。”两条信息都相符的一组句子。",
+      "type": "choice",
+      "id": 20006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "混淆grandma和grandpa：grandma指祖母或外祖母，grandpa指祖父或外祖父。",
+      "把“I have an aunt.”写成“I have a aunt.”；aunt前应使用an。",
+      "two后仍用单数cousin，应改为two cousins。",
+      "本单元介绍家人时重点使用“This is my mum.”；但“This is Mum.”在把Mum用作称呼的语境中也可以成立，不能一概判错。"
+    ],
+    "core_concept": "用“This is my …”介绍家庭成员，用“I have …”说明自己有哪些家庭成员。",
+    "key_formula": "This is my + 家庭成员称呼. / I have a/an + 单数家庭成员名词. / I have two + 复数家庭成员名词.",
+    "point": "介绍家庭成员",
+    "tips": "mother和mum都可表示妈妈，father和dad都可表示爸爸；brother本身不区分哥哥和弟弟，sister本身不区分姐姐和妹妹。"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "science-g5down-u4-kp18",
+  "title": "保温杯设计",
+  "bookId": "science-g5down",
+  "unitNumber": 4,
+  "unitTitle": "热",
+  "kpIndex": 17,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "热的不良导体",
+      "difficulty": 2,
+      "explanation": "塑料传热较慢，做杯盖有助于减慢杯口附近的热量传递。杯盖也能减少空气流动和热水蒸气逸出。",
+      "knowledge_point": "保温杯设计",
+      "options": [
+        "热的良导体",
+        "热的不良导体",
+        "极其坚固的材料",
+        "能产生热量的材料"
+      ],
+      "question": "保温杯杯盖通常是塑料材质，因为塑料是（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 18
+    },
+    {
+      "answer": "真空",
+      "difficulty": 1,
+      "explanation": "真空中几乎没有物质，热量难以通过传导和对流传递，因此双层杯壁之间抽成真空可以减慢热量散失。",
+      "knowledge_point": "保温杯设计",
+      "options": [],
+      "question": "双层保温杯的夹层常抽成（），以减慢热传导和热对流。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 106
+    },
+    {
+      "answer": "热辐射",
+      "difficulty": 2,
+      "explanation": "光亮的反光层能反射一部分热辐射，从而减慢热量通过辐射方式散失。",
+      "knowledge_point": "保温杯设计",
+      "options": [],
+      "question": "保温杯内壁采用光亮的反光材料，主要是为了减慢热量通过（）散失。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 107
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "保温杯不能自己产生热量，主要作用是减慢杯内物体与周围环境之间的热量传递。",
+      "knowledge_point": "保温杯设计",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "保温杯可以自己产生热量，让杯内的水一直保持原来的温度。",
+      "score": 5,
+      "type": "true_false",
+      "id": 108
+    },
+    {
+      "answer": "用塑料或其他热的不良导体制作杯盖，并加上密封圈；盖紧杯盖可以减少热量从杯口传递和逸出。",
+      "difficulty": 2,
+      "explanation": "塑料传热较慢，密封圈能减小杯口缝隙中的空气流动。盖紧杯盖能够减少热对流以及热水蒸气带走的热量。",
+      "knowledge_point": "保温杯设计",
+      "options": [],
+      "question": "请说出一种杯盖或杯口的设计，并说明它怎样帮助保温。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 109
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "双层杯壁间的真空层能减弱热传导和热对流；反光内壁能减弱热辐射，因此这两种设计都能减慢热量散失。",
+      "knowledge_point": "保温杯设计",
+      "options": [
+        "只把杯子做得更重",
+        "采用双层杯壁并在夹层抽成真空，同时使用反光内壁",
+        "在杯身开孔，让空气自由流动",
+        "用金属网替代杯盖"
+      ],
+      "question": "以下哪种设计最有利于减慢热水的热量散失？",
+      "score": 5,
+      "type": "choice",
+      "id": 110
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为保温杯能自己产生热量；实际上它主要是减慢热量传递。",
+      "认为杯壁越厚就一定越保温；保温效果还与材料、夹层和杯口设计有关。",
+      "认为杯盖只用于防漏；杯盖也能减少杯口处的热量散失。"
+    ],
+    "core_concept": "保温杯通过减少热传导、热对流和热辐射来减慢热量散失。常见设计包括双层杯壁与中间的真空层、内壁的反光层，以及用热的不良导体制作的杯盖和密封圈。",
+    "key_formula": "保温效果的关键是减慢热量传递；没有需要记忆的计算公式。",
+    "point": "保温杯设计",
+    "tips": "观察保温杯的结构时，可以依次想一想：哪里可能发生热传导、热对流或热辐射？相应的结构怎样减慢这些热量传递？"
+  }
+}

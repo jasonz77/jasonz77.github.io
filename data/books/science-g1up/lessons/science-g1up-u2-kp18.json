@@ -1,0 +1,98 @@
+{
+  "id": "science-g1up-u2-kp18",
+  "title": "植物与季节",
+  "bookId": "science-g1up",
+  "unitNumber": 2,
+  "unitTitle": "校园里的植物",
+  "kpIndex": 17,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "春季",
+      "difficulty": 2,
+      "explanation": "春季气温回升，柳树常会长出新芽。",
+      "knowledge_point": "植物与季节",
+      "options": [
+        "春季",
+        "夏季",
+        "秋季",
+        "冬季"
+      ],
+      "question": "柳树通常在什么时候开始发芽？",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "夏天",
+      "difficulty": 1,
+      "explanation": "夏天阳光充足、气温较高，许多植物枝叶茂盛。",
+      "knowledge_point": "植物与季节",
+      "options": [],
+      "question": "许多植物在哪个季节枝叶长得很茂盛？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 111
+    },
+    {
+      "answer": "秋季",
+      "difficulty": 1,
+      "explanation": "许多植物的果实会在秋季成熟，但不同植物成熟的时间可能不同。",
+      "knowledge_point": "植物与季节",
+      "options": [
+        "春季",
+        "夏季",
+        "秋季",
+        "冬季"
+      ],
+      "question": "许多植物的果实常在什么季节成熟？",
+      "score": 5,
+      "type": "choice",
+      "id": 112
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "有些植物会在秋天落叶，减少水分散失；也有一些植物在冬天仍保持绿色。",
+      "knowledge_point": "植物与季节",
+      "options": [],
+      "question": "秋天有些树的叶子会变色并落下来。",
+      "score": 5,
+      "type": "true_false",
+      "id": 113
+    },
+    {
+      "answer": "休眠",
+      "difficulty": 2,
+      "explanation": "一些植物冬天生长变慢，进入休眠状态，天气转暖后又会继续生长。",
+      "knowledge_point": "植物与季节",
+      "options": [],
+      "question": "一些植物冬天生长缓慢，进入（　　）状态。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 114
+    },
+    {
+      "answer": "不一定",
+      "difficulty": 2,
+      "explanation": "不同植物的生长习性不同，开花时间也可能不同。有些植物春天开花，有些则在其他季节开花。",
+      "knowledge_point": "植物与季节",
+      "options": [],
+      "question": "所有植物都在春天开花吗？请回答“是”或“不一定”。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 115
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为所有植物都会在同一个季节开花或结果。",
+      "认为冬天植物都死了；有些植物会落叶休眠，也有些植物仍然常绿。",
+      "把植物的变化只归因于季节，忽略水分、阳光和温度等条件。"
+    ],
+    "core_concept": "季节变化会影响植物的生长。春天许多植物发芽、长叶；夏天枝叶茂盛，有些植物开花结果；秋天一些植物果实成熟、树叶变色或飘落；冬天一些植物生长缓慢或休眠，而常绿植物仍保持绿色。不同植物的变化并不完全相同。",
+    "key_formula": "季节变化 → 温度、日照等条件变化 → 植物的生长和外形发生变化",
+    "point": "植物与季节",
+    "tips": "观察同一株植物时，可以留意它的芽、叶、花和果实，并记录观察日期。不要只凭某一个季节的样子判断植物是否存活；冬天落叶的植物可能只是进入休眠。"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": "science-g2down-54-qingdao-u1-exam",
+  "title": "第 1 单元挑战",
+  "bookId": "science-g2down-54-qingdao",
+  "unitNumber": 1,
+  "unitTitle": "第一单元 位置与方向",
+  "kpIndex": 4,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "后面",
+      "difficulty": 2,
+      "explanation": "小舟原来面对书架，向后转后背对书架，所以书架在他的后面。",
+      "knowledge_point": "前后左右",
+      "options": [
+        "前面",
+        "右边",
+        "后面",
+        "左边"
+      ],
+      "question": "小舟面对书架站立，随后原地向后转，书架没有移动。转身后，书架在小舟的哪一边？",
+      "type": "choice",
+      "id": 19001,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "照片中的人物面对拍照者时，人物自身的右边对应画面的左侧，不能直接把画面右侧当成人物自身的右边。",
+      "knowledge_point": "前后左右",
+      "options": [],
+      "question": "一张照片中的小朋友正面朝向拍照者。照片画面右侧一定就是这个小朋友自身的右边。",
+      "type": "true_false",
+      "id": 19002,
+      "score": 10
+    },
+    {
+      "answer": "南",
+      "difficulty": 2,
+      "explanation": "面向东时，左边是北，右边是南。",
+      "knowledge_point": "太阳的位置与方向",
+      "options": [
+        "西",
+        "南",
+        "东",
+        "北"
+      ],
+      "question": "早晨，小禾根据太阳升起的位置确定东方，然后面朝东站好。他的右边是什么方向？",
+      "type": "choice",
+      "id": 19003,
+      "score": 10
+    },
+    {
+      "answer": "小芳",
+      "difficulty": 2,
+      "explanation": "先用“旗杆东边”排除西边的小齐，再用“离旗杆较远”选出小芳。",
+      "knowledge_point": "我在哪里",
+      "options": [
+        "小安",
+        "小乐",
+        "小芳",
+        "小齐"
+      ],
+      "question": "小齐站在旗杆西边；小安和小芳站在旗杆东边，小芳比小安离旗杆远；小乐站在旗杆南边。要找“旗杆东边的两人中离旗杆较远的人”，应该找谁？",
+      "type": "choice",
+      "id": 19004,
+      "score": 10
+    },
+    {
+      "answer": "模型小屋在邮局的北边，离邮局比离车站近",
+      "difficulty": 2,
+      "explanation": "这句话既说明了相对于邮局的方向，也说明了与邮局、车站相比的远近关系，符合全部条件。",
+      "knowledge_point": "单元复习与评价",
+      "options": [
+        "模型小屋在邮局的北边，离邮局比离车站近",
+        "模型小屋在邮局的北边，离车站比离邮局近",
+        "模型小屋在邮局的南边，离邮局比离车站近",
+        "模型小屋在邮局的西边，离车站比离邮局近"
+      ],
+      "question": "搭建模型街区时，小屋位于邮局北边，并且离邮局比离车站近。哪句话完整、准确地描述了模型小屋的位置？",
+      "type": "choice",
+      "id": 19005,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "傍晚太阳在西边落下。面朝西时，前面是西，背后就是东。",
+      "knowledge_point": "太阳的位置与方向",
+      "options": [],
+      "question": "傍晚，小川根据太阳落下的位置确定西方，再面朝西站好。他的背后是东。",
+      "type": "true_false",
+      "id": 19006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

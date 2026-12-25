@@ -1,0 +1,103 @@
+{
+  "id": "english-g5up-u4-kp4",
+  "title": "语音：字母组合oo的发音辨析",
+  "bookId": "english-g5up",
+  "unitNumber": 4,
+  "unitTitle": "What can you do?",
+  "kpIndex": 3,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "cook 中的 oo 发短音 /ʊ/，cool 中的 oo 发长音 /uː/，两者不同。",
+      "knowledge_point": "语音：字母组合oo的发音辨析",
+      "options": [],
+      "question": "单词 'cook' 和 'cool' 中的 'oo' 发音相同。",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "book",
+      "difficulty": 2,
+      "explanation": "book 中的 oo 发短音 /ʊ/；food、cool、zoo 中的 oo 发长音 /uː/。",
+      "knowledge_point": "语音：字母组合oo的发音辨析",
+      "options": [
+        "food",
+        "cool",
+        "zoo",
+        "book"
+      ],
+      "question": "Which word has a different sound for 'oo'?",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "/ʊ/",
+      "difficulty": 1,
+      "explanation": "look 中的 oo 发短音 /ʊ/，与 book、cook 中的 oo 发音相同。",
+      "knowledge_point": "语音：字母组合oo的发音辨析",
+      "options": [],
+      "question": "look 中的字母组合 oo 通常发____音。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 26
+    },
+    {
+      "answer": "moon",
+      "difficulty": 2,
+      "explanation": "moon 中的 oo 发长音 /uː/，与 food 和 zoo 中的 oo 发音相同。",
+      "knowledge_point": "语音：字母组合oo的发音辨析",
+      "options": [
+        "good",
+        "moon",
+        "cook",
+        "look"
+      ],
+      "question": "Which word has the same 'oo' sound as 'food'?",
+      "score": 3,
+      "type": "choice",
+      "id": 27
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "“zoo”中的字母组合 oo 发长音 /uː/，不是短音 /ʊ/，所以判断为错误。",
+      "knowledge_point": "语音：字母组合oo的发音辨析",
+      "options": [],
+      "question": "判断正误：单词“zoo”中的“oo”发短音 /ʊ/。",
+      "score": 2,
+      "type": "true_false",
+      "id": 28
+    },
+    {
+      "answer": "good",
+      "difficulty": 2,
+      "explanation": "good 中的 oo 发短音 /ʊ/；其他三个单词中的 oo 发长音 /uː/。",
+      "knowledge_point": "语音：字母组合oo的发音辨析",
+      "options": [
+        "food",
+        "good",
+        "moon",
+        "school"
+      ],
+      "question": "Which word has a different sound for 'oo'?",
+      "score": 3,
+      "type": "choice",
+      "id": 29
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把所有含有 oo 的单词都读成同一种音。",
+      "混淆 book、cook 中的短音 /ʊ/ 与 food、cool 中的长音 /uː/。",
+      "只看字母组合，不结合具体单词辨音。"
+    ],
+    "core_concept": "字母组合 oo 常见两种发音：短音 /ʊ/，如 book、cook、look、good；长音 /uː/，如 food、cool、zoo、moon。学习时要通过单词和例词辨认，不能只凭 oo 判断发音。",
+    "key_formula": "oo → /ʊ/（如 book）；oo → /uː/（如 food）",
+    "point": "语音：字母组合oo的发音辨析",
+    "tips": "把单词按 oo 的读音分类记忆：book、cook、look、good 读 /ʊ/；food、cool、zoo、moon 读 /uː/。遇到新单词时，可以先试读，再用熟悉的例词对照。"
+  }
+}

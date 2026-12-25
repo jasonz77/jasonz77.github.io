@@ -1,0 +1,103 @@
+{
+  "id": "english-g4down-u5-kp15",
+  "title": "所有格辨析",
+  "bookId": "english-g4down",
+  "unitNumber": 5,
+  "unitTitle": "My clothes",
+  "kpIndex": 14,
+  "kpTotal": 21,
+  "questions": [
+    {
+      "answer": "Chen Jie's",
+      "difficulty": 3,
+      "explanation": "名词后加's表示所属关系。",
+      "knowledge_point": "所有格辨析",
+      "options": [
+        "Chen Jie's",
+        "Chen Jie",
+        "Chen Jies",
+        "Chen Jies'"
+      ],
+      "question": "These are ______ pants.",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "Mike's",
+      "difficulty": 2,
+      "explanation": "表示“迈克的”时，在单数人名 Mike 后加 ’s。",
+      "knowledge_point": "所有格辨析",
+      "options": [
+        "Mike",
+        "Mikes",
+        "Mike's",
+        "Mikes'"
+      ],
+      "question": "This is ______ book.",
+      "score": 5,
+      "type": "choice",
+      "id": 92
+    },
+    {
+      "answer": "the girls' classroom",
+      "difficulty": 3,
+      "explanation": "girls 是以 s 结尾的复数名词，表示“女孩们的”时只在词尾加 ’。",
+      "knowledge_point": "所有格辨析",
+      "options": [
+        "the girl's classroom",
+        "the girls classroom",
+        "the girls' classroom",
+        "the girls's classroom"
+      ],
+      "question": "Which phrase means “女孩们的教室”?",
+      "score": 5,
+      "type": "choice",
+      "id": 93
+    },
+    {
+      "answer": "Tom's",
+      "difficulty": 2,
+      "explanation": "Tom 是单数人名，表示“汤姆的”要在词尾加 ’s。",
+      "knowledge_point": "所有格辨析",
+      "options": [],
+      "question": "This is ______ (Tom) pencil.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 94
+    },
+    {
+      "answer": "children's",
+      "difficulty": 4,
+      "explanation": "children 是不以 s 结尾的不规则复数名词，所有格要加 ’s。",
+      "knowledge_point": "所有格辨析",
+      "options": [],
+      "question": "The ______ (children) toys are on the floor.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 95
+    },
+    {
+      "answer": "The books belong to the boys.",
+      "difficulty": 3,
+      "explanation": "boys 是以 s 结尾的复数名词，所有格写作 boys'；“男孩们的书”可以表达为 The boys' books。",
+      "knowledge_point": "所有格辨析",
+      "options": [],
+      "question": "用所有格改写句子：The books belong to the boys.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 96
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把表示所属的名词写成普通名词，漏掉所有格标记。",
+      "把单数名词的所有格误写成只加 s，正确形式通常是在名词后加 ’s。",
+      "看到名词以 s 结尾就一律加 ’，但单数名词即使以 s 结尾，通常也加 ’s。"
+    ],
+    "core_concept": "名词所有格用来表示“谁的”。单数人名或名词通常在词尾加 ’s；复数名词若以 s 结尾，通常只加 ’。",
+    "key_formula": "单数名词 + ’s；以 s 结尾的复数名词 + ’",
+    "point": "所有格辨析",
+    "tips": "先找出“谁的”这一所属者，再判断它是单数还是复数；例如 Chen Jie’s pants（陈洁的裤子），the girls’ books（女孩们的书）。"
+  }
+}

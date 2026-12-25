@@ -1,0 +1,98 @@
+{
+  "id": "science-g1up-u2-kp17",
+  "title": "植物分类",
+  "bookId": "science-g1up",
+  "unitNumber": 2,
+  "unitTitle": "校园里的植物",
+  "kpIndex": 16,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "睡莲",
+      "difficulty": 1,
+      "explanation": "睡莲生长在水里，属于水生植物。",
+      "knowledge_point": "植物分类",
+      "options": [
+        "向日葵",
+        "凤仙花",
+        "睡莲",
+        "松树"
+      ],
+      "question": "下列哪种植物生长在水里？",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "陆生植物",
+      "difficulty": 1,
+      "explanation": "通常生长在陆地上的植物，叫陆生植物。",
+      "knowledge_point": "植物分类",
+      "options": [],
+      "question": "通常生长在陆地上的植物叫作什么？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 106
+    },
+    {
+      "answer": "水生植物",
+      "difficulty": 1,
+      "explanation": "荷花生活在水里，属于水生植物。",
+      "knowledge_point": "植物分类",
+      "options": [],
+      "question": "荷花生活在水里，它属于（　　）植物。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 107
+    },
+    {
+      "answer": "false",
+      "difficulty": 1,
+      "explanation": "松树通常生长在陆地上，不是水生植物。",
+      "knowledge_point": "植物分类",
+      "options": [],
+      "question": "松树是水生植物。（　）",
+      "score": 5,
+      "type": "true_false",
+      "id": 108
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "金鱼藻生活在水中，属于水生植物。",
+      "knowledge_point": "植物分类",
+      "options": [
+        "A. 松树",
+        "B. 金鱼藻",
+        "C. 向日葵",
+        "D. 凤仙花"
+      ],
+      "question": "哪种植物通常生活在水中？",
+      "score": 5,
+      "type": "choice",
+      "id": 109
+    },
+    {
+      "answer": "陆地",
+      "difficulty": 1,
+      "explanation": "向日葵通常生长在陆地上，所以它是陆生植物。",
+      "knowledge_point": "植物分类",
+      "options": [],
+      "question": "向日葵通常生长在（　　）上。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 110
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要只按植物的大小或颜色分类。",
+      "不是所有植物都生活在陆地上，睡莲等植物生活在水里。",
+      "同一类植物可以有不同的外形。"
+    ],
+    "core_concept": "植物可以根据生活环境等特点进行分类。例如，生活在陆地上的植物叫陆生植物，生活在水里的植物叫水生植物。",
+    "key_formula": "按生活环境分类：生活在陆地上的是陆生植物；生活在水里的是水生植物。",
+    "point": "植物分类",
+    "tips": "观察植物主要生活在哪里，可以帮助我们分类。向日葵、松树和凤仙花通常生长在陆地上；睡莲通常生长在水里。"
+  }
+}

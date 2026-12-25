@@ -1,0 +1,96 @@
+{
+  "id": "science-g3up-u3-kp16",
+  "title": "制作雨量器",
+  "bookId": "science-g3up",
+  "unitNumber": 3,
+  "unitTitle": "天气",
+  "kpIndex": 15,
+  "kpTotal": 27,
+  "questions": [
+    {
+      "answer": "直筒透明杯子",
+      "difficulty": 2,
+      "explanation": "直筒容器上下粗细均匀，水面高度与雨水深度相对应，透明材质便于观察水位。",
+      "knowledge_point": "制作雨量器",
+      "options": [
+        "上大下小的圆锥形",
+        "不规则形状",
+        "直筒透明杯子",
+        "球形杯子"
+      ],
+      "question": "制作简易雨量器时，容器的形状应该是（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "等间隔",
+      "difficulty": 1,
+      "explanation": "在直筒容器上标出等间隔刻度，便于比较水位高度。",
+      "knowledge_point": "制作雨量器",
+      "options": [],
+      "question": "在直筒容器外壁标刻度时，各条刻度线之间的距离应当（填“相等”或“不相等”）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 104
+    },
+    {
+      "answer": "平坦、开阔且无遮挡的地方",
+      "difficulty": 2,
+      "explanation": "树木、屋檐等会挡住雨水，倾斜或不平的地面也会影响测量，因此应选平坦、开阔、无遮挡的位置。",
+      "knowledge_point": "制作雨量器",
+      "options": [],
+      "question": "简易雨量器应该放在什么样的地方，才能较准确地收集雨水？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 105
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "容器保持竖直并放在水平地面上，能使水位读数更可靠。",
+      "knowledge_point": "制作雨量器",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "放置雨量器时，应让容器竖直并放在平坦的地方。（判断）",
+      "score": 5,
+      "type": "true_false",
+      "id": 106
+    },
+    {
+      "answer": "视线应与水面齐平",
+      "difficulty": 2,
+      "explanation": "俯视或仰视都会造成读数偏差；视线与水面齐平有助于准确读取刻度。",
+      "knowledge_point": "制作雨量器",
+      "options": [],
+      "question": "读取雨量器中的水位时，眼睛的视线应怎样与水面保持关系？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 107
+    },
+    {
+      "answer": "8毫米",
+      "difficulty": 2,
+      "explanation": "水面对应刻度为8毫米，因此记录的降雨量是8毫米。",
+      "knowledge_point": "制作雨量器",
+      "options": [],
+      "question": "雨停后，雨量器中的水面对应刻度为8毫米，这次测得的降雨量是多少？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 108
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把容器做成上宽下窄或形状不规则，导致水位变化与刻度不对应。",
+      "读数时没有让视线与水面齐平，或没有从统一的起始刻度读数。",
+      "把雨量器放在屋檐、树下等遮挡处，测得的雨量不准确。"
+    ],
+    "core_concept": "雨量器用来收集降水，并测量一段时间内降水的多少。简易雨量器可以用透明、上下粗细均匀的直筒容器制作；在容器外壁标出刻度，放在开阔、水平且无遮挡的地方。降雨后观察并记录水面对应的刻度。",
+    "key_formula": "降雨量＝雨水在直筒容器中的高度。相同时间、相同地点进行测量和记录，结果更便于比较。",
+    "point": "制作雨量器",
+    "tips": "制作时选用透明直筒容器，在外壁贴上刻度纸，并用尺子从容器底部向上标出等间隔刻度。使用前将雨量器放在平坦、开阔处，确保容器竖直；读数时视线与水面齐平。雨停后及时记录水位，并注意每次测量使用相同的读数方法。"
+  }
+}

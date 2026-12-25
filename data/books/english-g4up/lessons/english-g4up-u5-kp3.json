@@ -1,0 +1,101 @@
+{
+  "id": "english-g4up-u5-kp3",
+  "title": "字母e在单词结尾的发音规律",
+  "bookId": "english-g4up",
+  "unitNumber": 5,
+  "unitTitle": "Dinner's ready",
+  "kpIndex": 2,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "不发音",
+      "difficulty": 1,
+      "explanation": "cape 末尾的 e 不发音，但会使前面的 a 读字母音 /eɪ/。",
+      "knowledge_point": "字母e在单词结尾的发音规律",
+      "options": [
+        "读 /iː/",
+        "读 /æ/",
+        "不发音",
+        "读 /ɛ/"
+      ],
+      "question": "单词 cape 末尾的字母 e 通常怎样发音？",
+      "score": 1,
+      "type": "choice",
+      "id": 36
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "he、she、we 是常见例词，末尾的 e 发长音 /iː/。",
+      "knowledge_point": "字母e在单词结尾的发音规律",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "判断正误：在单词 she 中，词尾 e 发 /iː/。",
+      "score": 1,
+      "type": "true_false",
+      "id": 37
+    },
+    {
+      "answer": "不发音",
+      "difficulty": 1,
+      "explanation": "make 的词尾 e 通常不发音；它使前面的 a 读字母音 /eɪ/。",
+      "knowledge_point": "字母e在单词结尾的发音规律",
+      "options": [],
+      "question": "填空：单词 make 中，最后一个字母 e 通常________。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 38
+    },
+    {
+      "answer": "/iː/",
+      "difficulty": 2,
+      "explanation": "we 是常见例词，词尾 e 发 /iː/，与 bike、home 等词中不发音的词尾 e 不同。",
+      "knowledge_point": "字母e在单词结尾的发音规律",
+      "options": [],
+      "question": "单词 we 中，词尾 e 通常发什么音？",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 39
+    },
+    {
+      "answer": "kite",
+      "difficulty": 2,
+      "explanation": "kit 加上词尾 e 变成 kite，末尾 e 不发音，并使 i 读字母音 /aɪ/。",
+      "knowledge_point": "字母e在单词结尾的发音规律",
+      "options": [],
+      "question": "给单词 kit 加上一个不发音的词尾字母，使 i 读字母音，组成表示“风筝”的单词：________。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 40
+    },
+    {
+      "answer": "不发音",
+      "difficulty": 2,
+      "explanation": "home 的词尾 e 通常不发音；在这个单词中，词尾 e 也帮助前面的 o 读字母音 /oʊ/。",
+      "knowledge_point": "字母e在单词结尾的发音规律",
+      "options": [
+        "读 /iː/",
+        "读 /eɪ/",
+        "不发音",
+        "读 /ɒ/"
+      ],
+      "question": "单词 home 中，末尾的 e 通常怎样发音？",
+      "score": 1,
+      "type": "choice",
+      "id": 41
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "看到词尾字母 e 就认为它一定发音；多数情况下，词尾 e 不发音。",
+      "把“词尾 e 通常不发音”误认为所有单词都适用；如 he、she、we 中的 e 发 /iː/。",
+      "把词尾不发音的 e 当成完全没有作用；它有时会让前面的元音读字母音，如 cap→cape。"
+    ],
+    "core_concept": "英语单词末尾的 e 有不同读法。许多常见单词中的词尾 e 不发音；在一些“元音字母 + 辅音字母 + e”的单词中，词尾 e 不发音，却会使前面的元音读字母音，例如 cap /kæp/ 与 cape /keɪp/。但在 he、she、we 等词中，词尾 e 发 /iː/。要结合单词整体和例词判断，不能只看最后一个字母。",
+    "key_formula": "常见规律：元音字母 + 辅音字母 + 不发音的 e，前面的元音常读字母音（如 cap→cape、kit→kite）；he、she、we 等词的词尾 e 则读 /iː/。",
+    "point": "字母e在单词结尾的发音规律",
+    "tips": "先听或读完整单词，再观察词尾 e：若是 he、she、we 这类常见词，e 通常读 /iː/；若是 make、bike、home 等词，e 通常不发音，但常会影响前面的元音。可把有无词尾 e 的单词配对记忆，如 cap/cape、kit/kite。"
+  }
+}

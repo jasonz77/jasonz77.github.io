@@ -1,0 +1,109 @@
+{
+  "id": "english-g3up-54-luke-u1-kp1",
+  "title": "Lesson 1 Hello!",
+  "bookId": "english-g3up-54-luke",
+  "unitNumber": 1,
+  "unitTitle": "Unit 1 Greetings",
+  "kpIndex": 0,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "Hello!",
+      "difficulty": 1,
+      "explanation": "Hello!表示你好；其余三项都是教材人物的姓名，不是问候语。",
+      "knowledge_point": "Lesson 1 Hello!",
+      "options": [
+        "Jenny",
+        "Hello!",
+        "Danny",
+        "Li Ming"
+      ],
+      "question": "下面哪一项是表示“你好”的英语问候语，而不是人物姓名？",
+      "type": "choice",
+      "id": 10001,
+      "score": 10
+    },
+    {
+      "answer": "你好！",
+      "difficulty": 1,
+      "explanation": "Hi!用于打招呼，意思是你好，不包含自我介绍、致谢或告别的意思。",
+      "knowledge_point": "Lesson 1 Hello!",
+      "options": [
+        "我叫珍妮。",
+        "谢谢你。",
+        "你好！",
+        "再见！"
+      ],
+      "question": "同伴见面时说“Hi!”，这里的意思是哪一个？",
+      "type": "choice",
+      "id": 10002,
+      "score": 10
+    },
+    {
+      "answer": "I'm",
+      "difficulty": 1,
+      "explanation": "介绍自己使用I'm加姓名。其余词不能放在这里组成题目要求的自我介绍。",
+      "knowledge_point": "Lesson 1 Hello!",
+      "options": [
+        "Jenny",
+        "I'm",
+        "Hello",
+        "Hi"
+      ],
+      "question": "扮演Danny的同学要说“你好！我叫Danny。”请选择合适的部分补全：“Hello! ______ Danny.”",
+      "type": "choice",
+      "id": 10003,
+      "score": 10
+    },
+    {
+      "answer": "Hi! I'm Lily.",
+      "difficulty": 2,
+      "explanation": "Hi!用于问候，I'm Lily.介绍自己的姓名。其余选项缺少必要成分或词序不正确。",
+      "knowledge_point": "Lesson 1 Hello!",
+      "options": [
+        "Hi! I'm Lily.",
+        "Hi! I Lily.",
+        "Hi! I'm.",
+        "Hi! Lily I'm."
+      ],
+      "question": "角色扮演中，一个虚构角色叫Lily。她要先打招呼，再完整介绍自己的姓名，哪一句正确？",
+      "type": "choice",
+      "id": 10004,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "Hello!和Hi!都是本课的问候语，可以用于同伴见面时打招呼。",
+      "knowledge_point": "Lesson 1 Hello!",
+      "options": [],
+      "question": "判断正误：同伴见面打招呼时，可以说“Hello!”，也可以说“Hi!”。",
+      "type": "true_false",
+      "id": 10005,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "I'm中的撇号是缩写的一部分，不能省去写成Im。",
+      "knowledge_point": "Lesson 1 Hello!",
+      "options": [],
+      "question": "判断正误：抄写“I'm Jenny.”时，可以把I'm写成Im。",
+      "type": "true_false",
+      "id": 10006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把Hello!或Hi!误当成姓名介绍；它们用于打招呼。",
+      "介绍自己时只说姓名而漏掉I'm；本课练习使用I'm加姓名。",
+      "把I'm写成Im；规范写法中的撇号不能漏掉。",
+      "把I'm后面的姓名误认为被问候者的姓名；它表示说话者自己的姓名。"
+    ],
+    "core_concept": "用Hello!和Hi!打招呼，用I'm加姓名介绍自己，例如：Hello! I'm Li Ming.。Hello!与Hi!在同伴见面的情境中都可以使用，不能把其中一个判为错误。",
+    "key_formula": "",
+    "point": "Lesson 1 Hello!",
+    "tips": "可用角色扮演先问候、再介绍姓名。I'm是I am的缩写，I要大写并保留撇号。练习可以使用教材角色姓名或虚构姓名，不必提供学生真实姓名。"
+  }
+}

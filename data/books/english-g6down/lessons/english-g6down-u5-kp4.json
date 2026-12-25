@@ -1,0 +1,97 @@
+{
+  "id": "english-g6down-u5-kp4",
+  "title": "词汇逻辑分类",
+  "bookId": "english-g6down",
+  "unitNumber": 5,
+  "unitTitle": "Recycle & Review",
+  "kpIndex": 3,
+  "kpTotal": 15,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "plane（飞机）、train（火车）和 taxi（出租车）都是交通工具。",
+      "knowledge_point": "词汇逻辑分类",
+      "options": [],
+      "question": "单词“plane”“train”“taxi”都属于交通工具类词汇。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "水果",
+      "difficulty": 1,
+      "explanation": "apple（苹果）、banana（香蕉）和 orange（橙子）都属于水果。",
+      "knowledge_point": "词汇逻辑分类",
+      "options": [],
+      "question": "填空：apple、banana、orange 都属于______类词汇。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 42
+    },
+    {
+      "answer": "A",
+      "difficulty": 1,
+      "explanation": "doctor（医生）、teacher（教师）和 farmer（农民）都是职业；其余选项是动物、水果或交通工具。",
+      "knowledge_point": "词汇逻辑分类",
+      "options": [
+        "A. doctor",
+        "B. tiger",
+        "C. grape",
+        "D. bus"
+      ],
+      "question": "下列哪个单词和其他三个不属于同一类别？",
+      "score": 2,
+      "type": "choice",
+      "id": 43
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "Monday（星期一）、Tuesday（星期二）和 Friday（星期五）都是一周中的日子。",
+      "knowledge_point": "词汇逻辑分类",
+      "options": [],
+      "question": "Monday、Tuesday 和 Friday 都属于表示星期的词汇。",
+      "score": 2,
+      "type": "true_false",
+      "id": 44
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "shirt（衬衫）、coat（外套）和 skirt（裙子）都是衣物；其他选项分别是食物、家具和动物。",
+      "knowledge_point": "词汇逻辑分类",
+      "options": [
+        "A. bread",
+        "B. shirt",
+        "C. chair",
+        "D. rabbit"
+      ],
+      "question": "下列哪组单词都属于衣物？",
+      "score": 2,
+      "type": "choice",
+      "id": 45
+    },
+    {
+      "answer": "食物",
+      "difficulty": 2,
+      "explanation": "rice（米饭）、bread（面包）和 noodles（面条）都是食物。分类依据是它们都可以作为食物，而不是拼写或读音。",
+      "knowledge_point": "词汇逻辑分类",
+      "options": [],
+      "question": "填空：rice、bread、noodles 都属于______类词汇。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 46
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只看单词的某一个字母或读音来分类，而忽略词义。",
+      "把可以同时属于不同类别的词硬分成唯一一类；分类时要根据题目指定的标准。"
+    ],
+    "core_concept": "词汇逻辑分类就是根据单词的意思、用途或共同特征，把词语归到合适的类别中。例如，plane、train、taxi 都是交通工具；apple、banana、orange 都是水果。",
+    "key_formula": "根据分类标准判断共同特征 → 找出符合特征的单词 → 将单词归入相应类别。",
+    "point": "词汇逻辑分类",
+    "tips": "做题时先翻译或理解单词，再找出它们的共同点。遇到“哪个不属于这一类”时，逐个检查，并说明其他词共享的类别特征。"
+  }
+}

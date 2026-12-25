@@ -1,0 +1,83 @@
+{
+  "id": "g3up-54-qingdao-u8-exam",
+  "title": "第 8 单元挑战",
+  "bookId": "g3up-54-qingdao",
+  "unitNumber": 8,
+  "unitTitle": "八 绿色生态园——解决问题",
+  "kpIndex": 6,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "168",
+      "difficulty": 1,
+      "explanation": "先求一种颜色的盆数：7×6=42盆；再求4种颜色的总数：42×4=168盆。",
+      "knowledge_point": "用连乘解决问题",
+      "options": [],
+      "question": "花圃有4种颜色的花，每种颜色摆6行，每行7盆。一共多少盆？答案以盆为单位。",
+      "type": "calculation",
+      "id": 89001,
+      "score": 10
+    },
+    {
+      "answer": "9",
+      "difficulty": 2,
+      "explanation": "先求每个班分到多少本：216÷6=36本；再求每组分到多少本：36÷4=9本。",
+      "knowledge_point": "用连除解决问题",
+      "options": [],
+      "question": "216本图书平均分给6个班，每班再平均分给4个小组。每组分到多少本？答案以本为单位。",
+      "type": "calculation",
+      "id": 89002,
+      "score": 10
+    },
+    {
+      "answer": "8",
+      "difficulty": 2,
+      "explanation": "第一张坐4人，还需安排18－4=14人。以后每张增加2个座位，需要再拼14÷2=7张，共8张。",
+      "knowledge_point": "拼桌中的座位规律",
+      "options": [],
+      "question": "相同的长方形桌子短边朝上、下，长边朝左、右，左右排成直线，相邻长边完全贴合。每张桌子的上、下短边各设1个座位，整排最左、最右的外侧长边各设1个座位，贴合处不设座位，每座坐1人。要让18人全部坐下，至少需要几张桌子？答案以张为单位。",
+      "type": "calculation",
+      "id": 89003,
+      "score": 10
+    },
+    {
+      "answer": "先算每支笔的价格",
+      "difficulty": 1,
+      "explanation": "单价不变，应先用28÷4求每支笔的价格，再乘9。另三项都不能求出所需的中间量。",
+      "knowledge_point": "先求一份再求总量",
+      "options": [
+        "先算每支笔的价格",
+        "先算9支比4支多几支",
+        "先算28×4",
+        "先算28＋9"
+      ],
+      "question": "4支同样的笔共28元，单价不变。用先求一份量的方法计算买9支需要多少钱，第一步应做什么？",
+      "type": "choice",
+      "id": 89004,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "原有总人数为8×15=120人，改排后每列120÷6=20人，判断正确。",
+      "knowledge_point": "先求总量再重新分配",
+      "options": [],
+      "question": "一队学生原来排成8列，每列15人。人数不变，改成6列且每列人数相同，每列应有20人。",
+      "type": "true_false",
+      "id": 89005,
+      "score": 10
+    },
+    {
+      "answer": "8",
+      "difficulty": 2,
+      "explanation": "先求每瓶价格：30÷6=5元；再求40元能买多少瓶：40÷5=8瓶。",
+      "knowledge_point": "我学会了吗？",
+      "options": [],
+      "question": "一种饮料每包6瓶，每包30元，也按相同单价零售。40元可以买多少瓶？答案以瓶为单位。",
+      "type": "calculation",
+      "id": 89006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

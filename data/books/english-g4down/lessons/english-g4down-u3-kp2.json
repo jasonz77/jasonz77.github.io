@@ -1,0 +1,99 @@
+{
+  "id": "english-g4down-u3-kp2",
+  "title": "询问天气状况",
+  "bookId": "english-g4down",
+  "unitNumber": 3,
+  "unitTitle": "Weather",
+  "kpIndex": 1,
+  "kpTotal": 16,
+  "questions": [
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "询问天气常说“How’s the weather?”，意思是“天气怎么样？”。",
+      "knowledge_point": "询问天气状况",
+      "options": [
+        "How are you weather?",
+        "How’s the weather?",
+        "What weather are?"
+      ],
+      "question": "想问“天气怎么样？”，应说：",
+      "score": 1,
+      "type": "choice",
+      "id": 30
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "sunny是“晴朗的”，描述天气时说“It’s sunny.”。",
+      "knowledge_point": "询问天气状况",
+      "options": [
+        "It’s sun.",
+        "It’s sunny.",
+        "It sunny."
+      ],
+      "question": "外面阳光明媚。别人问“How’s the weather?”，你可以回答：",
+      "score": 1,
+      "type": "choice",
+      "id": 31
+    },
+    {
+      "answer": "True",
+      "difficulty": 1,
+      "explanation": "“What’s the weather like?”也可以用来询问天气状况。",
+      "knowledge_point": "询问天气状况",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "“What’s the weather like?”可以用来询问天气。",
+      "score": 1,
+      "type": "true_false",
+      "id": 32
+    },
+    {
+      "answer": "It’s rainy.",
+      "difficulty": 2,
+      "explanation": "rainy表示“下雨的”。回答天气状况时用“It’s + 天气形容词”。",
+      "knowledge_point": "询问天气状况",
+      "options": [],
+      "question": "补全答句：How’s the weather? — ________（下雨的）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 33
+    },
+    {
+      "answer": "cloudy",
+      "difficulty": 2,
+      "explanation": "cloudy表示“多云的”，完整句子是“It’s cloudy.”。",
+      "knowledge_point": "询问天气状况",
+      "options": [],
+      "question": "补全句子：It’s ________.（多云的）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 34
+    },
+    {
+      "answer": "It’s snowy.",
+      "difficulty": 2,
+      "explanation": "snowy表示“下雪的”。描述天气时用“It’s + snowy”。",
+      "knowledge_point": "询问天气状况",
+      "options": [],
+      "question": "看见雪花正在飘落。请用英语回答“How’s the weather?”。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 35
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "询问天气时常用“How’s the weather?”，不要说“How’s weather?”。",
+      "回答天气状况时常用“It’s...”开头，例如“It’s sunny.”。",
+      "描述天气用形容词，如sunny、rainy、cloudy；不要把名词rain直接当作形容词说“It’s rain.”。"
+    ],
+    "core_concept": "本课学习用英语询问和描述天气。常见问句是“How’s the weather?”或“What’s the weather like?”，回答时可说“It’s sunny/rainy/cloudy/windy/snowy.”。",
+    "key_formula": "询问：How’s the weather? / What’s the weather like? 回答：It’s + 天气形容词.",
+    "point": "询问天气状况",
+    "tips": "看到天气图片或听到天气提示时，先判断天气，再用“It’s + 形容词”回答。例：How’s the weather? — It’s windy. 也可以加上地点或时间：How’s the weather in Beijing today? — It’s sunny."
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "id": "english-g6down-u5-kp8",
+  "title": "叙事连接词",
+  "bookId": "english-g6down",
+  "unitNumber": 5,
+  "unitTitle": "Recycle & Review",
+  "kpIndex": 7,
+  "kpTotal": 15,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "Finally 表示“最后”，通常用于介绍叙述中的最后一件事，而不是段落开头。",
+      "knowledge_point": "叙事连接词",
+      "options": [],
+      "question": "在描述事情经过时，'Finally' 通常放在段落的最开头。",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "First",
+      "difficulty": 2,
+      "explanation": "句子接着用 Then 表示“然后”，所以空格应填表示第一步的 First。",
+      "knowledge_point": "叙事连接词",
+      "options": [
+        "Finally",
+        "After that",
+        "First",
+        "Next"
+      ],
+      "question": "____, he got up. Then, he brushed his teeth.",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "After",
+      "difficulty": 2,
+      "explanation": "After that 是固定表达，意思是“在那之后”；句子中的 that 已给出，因此填 After。",
+      "knowledge_point": "叙事连接词",
+      "options": [],
+      "question": "First, I wash my face. ____ that, I have breakfast.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 17
+    },
+    {
+      "answer": "最后",
+      "difficulty": 2,
+      "explanation": "Finally 意为“最后”，通常用于介绍一系列事情中最后发生的一步。",
+      "knowledge_point": "叙事连接词",
+      "options": [
+        "首先",
+        "然后",
+        "最后",
+        "昨天"
+      ],
+      "question": "讲述做三明治的步骤时，要介绍最后一步，应该选哪个词？",
+      "score": 5,
+      "type": "choice",
+      "id": 21
+    },
+    {
+      "answer": "Next",
+      "difficulty": 2,
+      "explanation": "Next 表示“接下来”，可用于介绍紧接着发生的下一件事。",
+      "knowledge_point": "叙事连接词",
+      "options": [],
+      "question": "First, we made a paper boat. ____, we put it in the water.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 54
+    },
+    {
+      "answer": "Finally",
+      "difficulty": 2,
+      "explanation": "Finally 表示“最后”，适合引出故事中最后发生的事情。",
+      "knowledge_point": "叙事连接词",
+      "options": [
+        "First",
+        "Finally",
+        "Yesterday",
+        "In the morning"
+      ],
+      "question": "We cleaned the room. Then, we put the books away. ____, we went out to play.",
+      "score": 5,
+      "type": "choice",
+      "id": 55
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 First、Then、Finally 当作可以随意互换的词，导致事件顺序不清楚。",
+      "混淆 Then 和 After that 的用法；两者都可表示“然后、之后”，After that 后面常接逗号或名词短语。",
+      "把 Finally 放在第一步之前。它通常用于叙述最后发生的事情。",
+      "忘记在句首连接词后加逗号，例如：First, I got up."
+    ],
+    "core_concept": "叙事连接词用于按时间顺序组织事件，让故事或事情经过表达得清楚、连贯。常见表达有 First（首先）、Then（然后）、Next（接下来）、After that（在那之后）和 Finally（最后）。时间短语如 In the morning（在早上）和 Yesterday（昨天）也能帮助交代事情发生的时间。",
+    "key_formula": "First, + 第一步。Then/Next/After that, + 后续事件。Finally, + 最后一步。",
+    "point": "叙事连接词",
+    "tips": "先找出事件的先后顺序，再选择合适的连接词。讲述步骤时可用 First、Then/Next、After that、Finally；句首使用这些连接表达时，通常在后面加逗号。"
+  }
+}

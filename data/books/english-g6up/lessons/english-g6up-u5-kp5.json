@@ -1,0 +1,96 @@
+{
+  "id": "english-g6up-u5-kp5",
+  "title": "工作地点辨析",
+  "bookId": "english-g6up",
+  "unitNumber": 5,
+  "unitTitle": "What does he do?",
+  "kpIndex": 4,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "工人通常在工厂（factory）工作；医生或护士通常在医院（hospital）工作。",
+      "knowledge_point": "工作地点辨析",
+      "options": [],
+      "question": "A worker usually works in a hospital.",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "老师通常在学校（school）工作。A项医院通常是医生或护士工作的地方。",
+      "knowledge_point": "工作地点辨析",
+      "options": [
+        "A. hospital",
+        "B. school",
+        "C. farm"
+      ],
+      "question": "Where does a teacher usually work?",
+      "score": 2,
+      "type": "choice",
+      "id": 46
+    },
+    {
+      "answer": "A",
+      "difficulty": 1,
+      "explanation": "医生通常在医院（hospital）工作。",
+      "knowledge_point": "工作地点辨析",
+      "options": [
+        "A. hospital",
+        "B. factory",
+        "C. farm"
+      ],
+      "question": "A doctor usually works in a _____.",
+      "score": 2,
+      "type": "choice",
+      "id": 47
+    },
+    {
+      "answer": "farm",
+      "difficulty": 1,
+      "explanation": "农民通常在农场（farm）工作。",
+      "knowledge_point": "工作地点辨析",
+      "options": [],
+      "question": "A farmer usually works on a _____.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 48
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "厨师通常在餐馆（restaurant）工作，因此句子正确。",
+      "knowledge_point": "工作地点辨析",
+      "options": [],
+      "question": "A cook usually works in a restaurant.",
+      "score": 2,
+      "type": "true_false",
+      "id": 49
+    },
+    {
+      "answer": "factory",
+      "difficulty": 2,
+      "explanation": "工人通常在工厂工作，英文是 factory。完整句子是：A worker usually works in a factory.",
+      "knowledge_point": "工作地点辨析",
+      "options": [],
+      "question": "A worker usually works in a _____.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 50
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把职业和工作地点混淆：worker（工人）通常在 factory（工厂）工作；doctor（医生）和 nurse（护士）通常在 hospital（医院）工作。",
+      "表示某人在某地工作，常用 work in a/an + 地点。",
+      "有些职业可能在多个地点工作，题目中的 usually 表示“通常”，应根据常见职业特点判断。"
+    ],
+    "core_concept": "认识常见职业及其通常的工作地点，并能用简单英语描述职业与工作地点的关系。",
+    "key_formula": "职业 + usually works in a/an + 工作地点.\n例：A teacher usually works in a school.（老师通常在学校工作。）",
+    "point": "工作地点辨析",
+    "tips": "先找出句子中的职业，再判断它通常在哪里工作。常见搭配：teacher—school，doctor/nurse—hospital，worker—factory，farmer—farm，cook—restaurant，driver—bus/taxi。注意 a/an 的用法，如 a school、an office。"
+  }
+}

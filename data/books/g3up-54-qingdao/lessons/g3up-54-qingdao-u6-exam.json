@@ -1,0 +1,78 @@
+{
+  "id": "g3up-54-qingdao-u6-exam",
+  "title": "第 6 单元挑战",
+  "bookId": "g3up-54-qingdao",
+  "unitNumber": 6,
+  "unitTitle": "六 采访果蔬会——两、三位数除以一位数（二）",
+  "kpIndex": 10,
+  "kpTotal": 10,
+  "questions": [
+    {
+      "answer": "240",
+      "difficulty": 1,
+      "explanation": "720是72个十，72÷3＝24，24个十是240。",
+      "knowledge_point": "几百几十数除以一位数的口算",
+      "options": [],
+      "question": "口算：720÷3。",
+      "type": "calculation",
+      "id": 69001,
+      "score": 10
+    },
+    {
+      "answer": "140",
+      "difficulty": 1,
+      "explanation": "560÷4＝140，平均每分钟生产140瓶。商的个位上的0不能省略。",
+      "knowledge_point": "商末尾有0的除法",
+      "options": [],
+      "question": "工厂4分钟生产560瓶果汁，平均每分钟生产多少瓶？以瓶为单位，只写数值。",
+      "type": "calculation",
+      "id": 69002,
+      "score": 10
+    },
+    {
+      "answer": "23",
+      "difficulty": 1,
+      "explanation": "40÷2＝20，6÷2＝3，20＋3＝23。",
+      "knowledge_point": "两位数除以一位数的口算",
+      "options": [],
+      "question": "口算：46÷2。",
+      "type": "calculation",
+      "id": 69003,
+      "score": 10
+    },
+    {
+      "answer": "106",
+      "difficulty": 2,
+      "explanation": "848÷8＝106，平均每分钟装好106个零件。",
+      "knowledge_point": "含0除法的应用与综合练习",
+      "options": [],
+      "question": "机器8分钟装好848个零件，平均每分钟装好多少个？以个为单位，只写数值。",
+      "type": "calculation",
+      "id": 69004,
+      "score": 10
+    },
+    {
+      "answer": "104",
+      "difficulty": 2,
+      "explanation": "百位4÷4＝1，十位1不够除以4，商的十位写0；16÷4＝4，所以商是104。",
+      "knowledge_point": "商中间有0的除法",
+      "options": [],
+      "question": "计算：416÷4。",
+      "type": "calculation",
+      "id": 69005,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "918÷9＝102，不是12。商的十位必须写0占位。",
+      "knowledge_point": "回顾整理与计算巩固",
+      "options": [],
+      "question": "判断：918÷9＝12。",
+      "type": "true_false",
+      "id": 69006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

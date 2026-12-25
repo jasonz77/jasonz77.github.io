@@ -1,0 +1,102 @@
+{
+  "id": "chinese-g3down-u2-kp9",
+  "title": "多音字",
+  "bookId": "chinese-g3down",
+  "unitNumber": 2,
+  "unitTitle": "寓言故事",
+  "kpIndex": 8,
+  "kpTotal": 21,
+  "questions": [
+    {
+      "answer": "称赞",
+      "difficulty": 1,
+      "explanation": "“称赞”中的“称”读chēng；“匀称、称职、对称”中的“称”都读chèn。因此，读音与其他三项不同的是“称赞”。",
+      "knowledge_point": "多音字",
+      "options": [
+        "称赞",
+        "匀称",
+        "称职",
+        "对称"
+      ],
+      "question": "下列词语中“称”字的读音与其他三项不同的是：",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "chèn",
+      "difficulty": 1,
+      "explanation": "“称心”表示合乎心意，其中“称”读chèn。因此，“称心”中的“称”注音为chèn。",
+      "knowledge_point": "多音字",
+      "options": [],
+      "question": "给“称心”中的“称”注音，只写拼音，不标声调符号（限填1个拼音）：称（　）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 62
+    },
+    {
+      "answer": "称赞",
+      "difficulty": 2,
+      "explanation": "“称赞”中的“称”读chēng；“匀称、称心、对称”中的“称”读chèn。题目要求选出“称”读chēng的词语，所以答案是“称赞”。",
+      "knowledge_point": "多音字",
+      "options": [
+        "称赞",
+        "匀称",
+        "称心",
+        "对称"
+      ],
+      "question": "下面哪一个词语中的“称”读chēng？",
+      "score": 5,
+      "type": "choice",
+      "id": 63
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "“称职”中的“称”读chèn，“称赞”中的“称”读chēng，两者读音不同。因此，题干中的判断是错的。",
+      "knowledge_point": "多音字",
+      "options": [],
+      "question": "判断：“称职”和“称赞”中的“称”读音相同。答案只写“对”或“错”。",
+      "score": 5,
+      "type": "true_false",
+      "id": 64
+    },
+    {
+      "answer": "称号",
+      "difficulty": 3,
+      "explanation": "“称赞”中的“称”读chēng。“称心”和“匀称”中的“称”都读chèn；“称号”中的“称”读chēng。与“称赞”读音不同的是“称心”和“匀称”中的“称”，但题目问哪一个词读chēng时，只有“称号”符合。",
+      "knowledge_point": "多音字",
+      "options": [
+        "称心",
+        "称号",
+        "匀称",
+        "称职"
+      ],
+      "question": "“称赞”中的“称”读chēng。下面哪个词语中的“称”也读chēng？",
+      "score": 5,
+      "type": "choice",
+      "id": 65
+    },
+    {
+      "answer": "2",
+      "difficulty": 3,
+      "explanation": "“称赞”中的“称”读chēng；“匀称”和“称职”中的“称”都读chèn；“称号”中的“称”读chēng。三个词中，与“称赞”读音不同的有“匀称”和“称职”，共2个。",
+      "knowledge_point": "多音字",
+      "options": [],
+      "question": "“称赞”中的“称”读chēng。下面三个词语中，“称”与“称赞”读音不同的有几个？只填一个数字：匀称、称职、称号。（　）",
+      "score": 5,
+      "type": "calculation",
+      "id": 66
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把“称赞”中的“称”读成chèn；这里读chēng。",
+      "以为同一个字在不同词语里读音一定相同；要结合具体词语辨读。"
+    ],
+    "core_concept": "多音字是有两个或两个以上读音的字。同一个字在不同词语中，读音可能不同。例如，“称赞”中的“称”读chēng，“匀称”中的“称”读chèn。",
+    "key_formula": "辨读方法：先读完整词语，再联系词义辨认多音字的读音，最后比较读音。",
+    "point": "多音字",
+    "tips": "遇到多音字，先放回词语中读，再根据词语的意思判断。易错点：1. 不要把“称赞”的“称”读成chèn。2. 不要因为字形相同，就认为不同词语中的读音也相同。"
+  }
+}

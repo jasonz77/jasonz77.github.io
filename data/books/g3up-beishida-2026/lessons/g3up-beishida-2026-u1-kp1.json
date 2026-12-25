@@ -1,0 +1,117 @@
+{
+  "id": "g3up-beishida-2026-u1-kp1",
+  "title": "小熊购物",
+  "bookId": "g3up-beishida-2026",
+  "unitNumber": 1,
+  "unitTitle": "混合运算",
+  "kpIndex": 0,
+  "kpTotal": 3,
+  "questions": [
+    {
+      "type": "choice",
+      "question": "一支笔4元，买6支，又买一个34元的文具盒，一共多少元？",
+      "options": [
+        "62",
+        "58",
+        "52",
+        "68"
+      ],
+      "answer": "58",
+      "explanation": "先算4×6=24，再加34，得58元。",
+      "knowledge_point": "小熊购物",
+      "difficulty": 1,
+      "score": 10,
+      "id": 10001
+    },
+    {
+      "type": "choice",
+      "question": "一支笔4元，买8支，又买一个30元的文具盒，一共多少元？",
+      "options": [
+        "72",
+        "66",
+        "62",
+        "54"
+      ],
+      "answer": "62",
+      "explanation": "先算4×8=32，再加30，得62元。",
+      "knowledge_point": "小熊购物",
+      "difficulty": 1,
+      "score": 10,
+      "id": 10002
+    },
+    {
+      "type": "choice",
+      "question": "一支笔7元，买6支，又买一个37元的文具盒，一共多少元？",
+      "options": [
+        "89",
+        "79",
+        "73",
+        "86"
+      ],
+      "answer": "79",
+      "explanation": "先算7×6=42，再加37，得79元。",
+      "knowledge_point": "小熊购物",
+      "difficulty": 1,
+      "score": 10,
+      "id": 10003
+    },
+    {
+      "type": "choice",
+      "question": "一支笔3元，买7支，又买一个12元的文具盒，一共多少元？",
+      "options": [
+        "33",
+        "36",
+        "43",
+        "26"
+      ],
+      "answer": "33",
+      "explanation": "先算3×7=21，再加12，得33元。",
+      "knowledge_point": "小熊购物",
+      "difficulty": 1,
+      "score": 10,
+      "id": 10004
+    },
+    {
+      "type": "choice",
+      "question": "一支笔3元，买8支，又买一个34元的文具盒，一共多少元？",
+      "options": [
+        "68",
+        "50",
+        "61",
+        "58"
+      ],
+      "answer": "58",
+      "explanation": "先算3×8=24，再加34，得58元。",
+      "knowledge_point": "小熊购物",
+      "difficulty": 1,
+      "score": 10,
+      "id": 10005
+    },
+    {
+      "type": "choice",
+      "question": "一支笔6元，买3支，又买一个18元的文具盒，一共多少元？",
+      "options": [
+        "42",
+        "33",
+        "36",
+        "46"
+      ],
+      "answer": "36",
+      "explanation": "先算6×3=18，再加18，得36元。",
+      "knowledge_point": "小熊购物",
+      "difficulty": 1,
+      "score": 10,
+      "id": 10006
+    }
+  ],
+  "knowledge": {
+    "point": "小熊购物",
+    "core_concept": "本课学习小熊购物，结合教材情境理解方法并能解决简单问题。",
+    "key_formula": "见教材例题",
+    "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+    "common_mistakes": [
+      "没有读清题目条件就列式。",
+      "计算后忘记检查或写单位。"
+    ]
+  }
+}

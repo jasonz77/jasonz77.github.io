@@ -1,0 +1,108 @@
+{
+  "id": "english-g5up-u1-kp2",
+  "title": "询问人物特征的特殊疑问句",
+  "bookId": "english-g5up",
+  "unitNumber": 1,
+  "unitTitle": "What’s he like?",
+  "kpIndex": 1,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "Who",
+      "difficulty": 1,
+      "explanation": "回答是人名，询问人物身份或“谁”用 Who。",
+      "knowledge_point": "询问人物特征的特殊疑问句",
+      "options": [
+        "What",
+        "Where",
+        "Who",
+        "How"
+      ],
+      "question": "— ______ is your music teacher? — Mr Young.",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "She is very kind.",
+      "difficulty": 2,
+      "explanation": "What is she like? 询问她的性格或外貌特征；very kind 描述性格。",
+      "knowledge_point": "询问人物特征的特殊疑问句",
+      "options": [
+        "She is 10.",
+        "She is very kind.",
+        "She is a doctor.",
+        "She likes cats."
+      ],
+      "question": "— What's she like? — ______",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "What's he like?",
+      "difficulty": 3,
+      "explanation": "tall and strong 描述外貌和身材，因此用 What's he like? 提问。",
+      "knowledge_point": "询问人物特征的特殊疑问句",
+      "options": [
+        "Who is he?",
+        "What's he like?",
+        "How is he?",
+        "Is he friendly?"
+      ],
+      "question": "— ______ — He is tall and strong.",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "Who",
+      "difficulty": 1,
+      "explanation": "询问谁是英语老师，用 Who；句首首字母大写。",
+      "knowledge_point": "询问人物特征的特殊疑问句",
+      "options": [],
+      "question": "______ is your English teacher? Mr Smith is.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 17
+    },
+    {
+      "answer": "What is he like?",
+      "difficulty": 2,
+      "explanation": "想询问一个人的性格或外貌特征，用“What + be 动词 + 主语 + like?”。句子“What is he like?”意为“他是什么样的人？”",
+      "knowledge_point": "询问人物特征的特殊疑问句",
+      "options": [
+        "Who is he?",
+        "What is he like?",
+        "What does he like?",
+        "Who he is?"
+      ],
+      "question": "你想知道一位男老师的性格或外貌特征，应该怎样提问？",
+      "score": 5,
+      "type": "choice",
+      "id": 22
+    },
+    {
+      "answer": "What is your sister like?",
+      "difficulty": 2,
+      "explanation": "询问你姐姐的性格或外貌特征，用“What + is + 人物 + like?”。",
+      "knowledge_point": "询问人物特征的特殊疑问句",
+      "options": [],
+      "question": "连词成句：your, sister, like, What, is, ?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 24
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "Who 用来询问“谁”，回答通常是人物；What is ... like? 用来询问一个人的性格或外貌特征。",
+      "What is he like? 不能理解为“他喜欢什么”；询问喜好通常说 What does he like?",
+      "What's 是 What is 的缩写；疑问句中注意 be 动词放在主语前。"
+    ],
+    "core_concept": "询问人物时，若想知道“是谁”，用 Who；若想了解某人的性格或外貌特征，用“What + be 动词 + 主语 + like?”。回答时可用 kind、funny 等词描述性格，也可用 tall、strong 等词描述外貌或身材。",
+    "key_formula": "询问人物：Who + be 动词 + ...?；询问人物特征：What + be 动词 + 主语 + like?（如：What is he like? / What's she like?）",
+    "point": "询问人物特征的特殊疑问句",
+    "tips": "先看问题想了解什么：问“谁”选 Who；问性格或外貌选 What ... like? 回答人物特征时，可用“He/She is + 形容词.”。注意问喜好要用“What does ... like?”，不要与“What is ... like?”混淆。"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "science-g3down-u2-kp2",
+  "title": "蚕的生长发育阶段（变态发育）",
+  "bookId": "science-g3down",
+  "unitNumber": 2,
+  "unitTitle": "动物的一生",
+  "kpIndex": 1,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "蚕的一生依次经过卵、幼虫、蛹、成虫四个阶段。",
+      "knowledge_point": "蚕的生长发育阶段（变态发育）",
+      "options": [
+        "卵→蛹→幼虫→成虫",
+        "卵→幼虫→蛹→成虫",
+        "幼虫→卵→成虫→蛹",
+        "卵→成虫→蛹→幼虫"
+      ],
+      "question": "蚕的一生通常要经过哪几个阶段？",
+      "score": 1,
+      "type": "choice",
+      "id": 26
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "蚕蛾是蚕的成虫，蚕吐丝结茧后会在茧内发育成蛹。",
+      "knowledge_point": "蚕的生长发育阶段（变态发育）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "蚕蛾是蚕的成虫，蚕茧中的蛹会羽化成蚕蛾。",
+      "score": 1,
+      "type": "true_false",
+      "id": 27
+    },
+    {
+      "answer": "蛹",
+      "difficulty": 1,
+      "explanation": "蚕结茧后，在茧内由幼虫发育成蛹。",
+      "knowledge_point": "蚕的生长发育阶段（变态发育）",
+      "options": [],
+      "question": "蚕吐丝结茧后，会在茧内变成______。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 28
+    },
+    {
+      "answer": "卵→幼虫（蚕）→蛹→成虫（蚕蛾）",
+      "difficulty": 2,
+      "explanation": "蚕卵孵化出幼虫；幼虫长大、结茧后成为蛹；蛹羽化成蚕蛾。",
+      "knowledge_point": "蚕的生长发育阶段（变态发育）",
+      "options": [],
+      "question": "按先后顺序写出蚕从出生到成为蚕蛾的发育阶段。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 29
+    },
+    {
+      "answer": "幼虫（蚕）",
+      "difficulty": 2,
+      "explanation": "蚕会在幼虫阶段取食桑叶、不断长大，并经历蜕皮。",
+      "knowledge_point": "蚕的生长发育阶段（变态发育）",
+      "options": [
+        "卵",
+        "幼虫（蚕）",
+        "蛹",
+        "成虫（蚕蛾）"
+      ],
+      "question": "蚕主要在哪个阶段吃桑叶并不断长大？",
+      "score": 1,
+      "type": "choice",
+      "id": 30
+    },
+    {
+      "answer": "蚕属于完全变态发育，因为它的一生经历卵、幼虫、蛹、成虫四个明显不同的阶段。",
+      "difficulty": 2,
+      "explanation": "完全变态发育具有卵、幼虫、蛹、成虫四个阶段，蚕符合这一特点。",
+      "knowledge_point": "蚕的生长发育阶段（变态发育）",
+      "options": [],
+      "question": "为什么说蚕属于完全变态发育？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 31
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把蚕蛾当作蚕的幼虫阶段；蚕蛾是成虫。",
+      "认为蚕会直接从蚕变成蚕蛾；蚕还要经过蛹期。",
+      "把蚕卵、幼虫、蛹、成虫的顺序弄混。"
+    ],
+    "core_concept": "蚕的一生要经过卵、幼虫、蛹、成虫四个阶段，属于完全变态发育。蚕卵孵化出幼虫，幼虫就是常说的蚕；蚕吐丝结茧后，在茧内变成蛹；蛹羽化成蚕蛾。蚕蛾交配产卵，开始新一轮生命循环。",
+    "key_formula": "蚕的一生：卵 → 幼虫（蚕）→ 蛹 → 成虫（蚕蛾）→ 产卵",
+    "point": "蚕的生长发育阶段（变态发育）",
+    "tips": "记住“卵、幼虫、蛹、成虫”的顺序。蚕在幼虫阶段会取食、长大并蜕皮；结茧后进入蛹期；蛹羽化后成为蚕蛾。蚕蛾主要负责交配和产卵，通常不取食。"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "id": "english-g4down-u5-kp21",
+  "title": "肯定句",
+  "bookId": "english-g4down",
+  "unitNumber": 5,
+  "unitTitle": "My clothes",
+  "kpIndex": 20,
+  "kpTotal": 21,
+  "questions": [
+    {
+      "answer": "They are mine.",
+      "difficulty": 2,
+      "explanation": "肯定句的语序是“主语 + 谓语 + 其他部分”。They 作主语，are 作谓语，mine 表示“我的（东西）”。",
+      "knowledge_point": "肯定句",
+      "options": [
+        "They",
+        "are",
+        "mine"
+      ],
+      "question": "连词成句：[They, are, mine]",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "I 与 be 动词 am 搭配，完整的肯定句是“I am a pupil.”",
+      "knowledge_point": "肯定句",
+      "options": [
+        "A. I is a pupil.",
+        "B. I am a pupil.",
+        "C. I are a pupil."
+      ],
+      "question": "选择正确的肯定句。",
+      "score": 5,
+      "type": "choice",
+      "id": 122
+    },
+    {
+      "answer": "She likes apples.",
+      "difficulty": 2,
+      "explanation": "一般现在时中，主语 She 是第三人称单数，行为动词 like 要加 -s，变为 likes。",
+      "knowledge_point": "肯定句",
+      "options": [
+        "She",
+        "likes",
+        "apples"
+      ],
+      "question": "连词成句：[likes, She, apples]",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 123
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "主语 They 是复数，搭配 are 正确；句子按“主语 + be 动词 + 其他部分”的顺序排列，是肯定句。",
+      "knowledge_point": "肯定句",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "判断正误：They are happy.",
+      "score": 5,
+      "type": "true_false",
+      "id": 124
+    },
+    {
+      "answer": "are",
+      "difficulty": 2,
+      "explanation": "We 是复数人称代词，be 动词用 are，因此句子是“We are friends.”",
+      "knowledge_point": "肯定句",
+      "options": [],
+      "question": "填空：We _____ friends.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 125
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "Tom 是单数主语，在一般现在时中行为动词 play 要加 -s，写作 plays。A 中的 play 未变形；C 中同时使用 is 和行为动词原形，结构不正确。",
+      "knowledge_point": "肯定句",
+      "options": [
+        "A. Tom play football.",
+        "B. Tom plays football.",
+        "C. Tom is play football."
+      ],
+      "question": "选择正确的肯定句。",
+      "score": 5,
+      "type": "choice",
+      "id": 126
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把肯定句和疑问句的语序混淆。一般肯定句通常是“主语 + 谓语 + 其他部分”。",
+      "忘记第三人称单数主语后，部分一般现在时动词需要加 -s 或 -es。",
+      "把 be 动词和行为动词错误地同时用作谓语，例如误写为“He is likes apples.”"
+    ],
+    "core_concept": "肯定句用来说明某人、某物或某种情况是什么样、做什么或处于什么状态。小学阶段常见的结构有“主语 + be 动词 + 其他部分”和“主语 + 行为动词 + 其他部分”。",
+    "key_formula": "常见结构：主语 + 谓语 + 其他部分。be 动词句：主语 + am/is/are + 其他部分；行为动词句：主语 + 动词（注意主语和时态）+ 其他部分。",
+    "point": "肯定句",
+    "tips": "先找句子的主语，再判断谓语用 be 动词还是行为动词。I 通常搭配 am；he、she、it 或单数名词通常搭配 is；you、we、they 或复数名词通常搭配 are。一般现在时中，he、she、it 或单数名词作主语时，行为动词通常要加 -s 或 -es。"
+  }
+}

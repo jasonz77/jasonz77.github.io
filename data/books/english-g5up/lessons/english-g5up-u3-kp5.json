@@ -1,0 +1,98 @@
+{
+  "id": "english-g5up-u3-kp5",
+  "title": "饮食名词词汇",
+  "bookId": "english-g5up",
+  "unitNumber": 3,
+  "unitTitle": "What would you like?",
+  "kpIndex": 4,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "sandwich以ch结尾，变为复数时加-es，所以复数形式是sandwiches。",
+      "knowledge_point": "饮食名词词汇",
+      "options": [],
+      "question": "单词“sandwich”的复数形式是“sandwiches”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "salad",
+      "difficulty": 1,
+      "explanation": "Salad意为“沙拉”，句中用some表示一些沙拉；其他选项与句意搭配不如salad合适。",
+      "knowledge_point": "饮食名词词汇",
+      "options": [
+        "salad",
+        "hamburgers",
+        "ice cream",
+        "coke"
+      ],
+      "question": "I'd like some _____. They are healthy.",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "milk",
+      "difficulty": 1,
+      "explanation": "Milk意为“牛奶”，通常作不可数名词，表示想喝一些牛奶时可以说some milk。",
+      "knowledge_point": "饮食名词词汇",
+      "options": [],
+      "question": "I drink some _____ every morning.（牛奶）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 48
+    },
+    {
+      "answer": "apples",
+      "difficulty": 1,
+      "explanation": "Apple意为“苹果”，是可数名词；three后要用复数形式。一般直接加-s，因此是apples。",
+      "knowledge_point": "饮食名词词汇",
+      "options": [],
+      "question": "There are three _____ on the table.（apple）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 49
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "Rice（米饭）通常是不可数名词，不能直接加-s表示复数。",
+      "knowledge_point": "饮食名词词汇",
+      "options": [],
+      "question": "判断：Rice（米饭）通常是可数名词。",
+      "score": 2,
+      "type": "true_false",
+      "id": 50
+    },
+    {
+      "answer": "bread",
+      "difficulty": 1,
+      "explanation": "Bread意为“面包”，通常作不可数名词；some bread表示“一些面包”。",
+      "knowledge_point": "饮食名词词汇",
+      "options": [
+        "bread",
+        "eggs",
+        "oranges",
+        "carrots"
+      ],
+      "question": "Which word usually names an uncountable food?",
+      "score": 3,
+      "type": "choice",
+      "id": 51
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "sandwich以ch结尾，复数形式加-es：sandwiches。",
+      "salad通常作不可数名词，表示“一份沙拉”时也可说a salad。",
+      "不可数食物名词前通常用some，不直接加-s表示复数。"
+    ],
+    "core_concept": "学习常见饮食名词的拼写和意思，并了解它们的基本用法，特别是可数与不可数名词的区别及部分名词的复数变化。",
+    "key_formula": "可数名词复数：一般加-s；以s、x、ch、sh等结尾通常加-es。不可数名词表示数量时，可用some或量词短语。",
+    "point": "饮食名词词汇",
+    "tips": "结合食物图片或日常用餐情境记忆词汇。记忆名词时留意它是可数还是不可数；表达食物数量时，可数名词通常使用a/an或数词，不可数名词可使用some或量词短语。"
+  }
+}

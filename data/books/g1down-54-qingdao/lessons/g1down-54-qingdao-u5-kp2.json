@@ -1,0 +1,98 @@
+{
+  "id": "g1down-54-qingdao-u5-kp2",
+  "title": "元、角、分的关系",
+  "bookId": "g1down-54-qingdao",
+  "unitNumber": 5,
+  "unitTitle": "五 小小存钱罐——人民币的认识",
+  "kpIndex": 1,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "40分",
+      "difficulty": 1,
+      "explanation": "1角是10分，4角就是10分、20分、30分、40分，所以选40分。",
+      "knowledge_point": "元、角、分的关系",
+      "options": [
+        "14分",
+        "4分",
+        "40角",
+        "40分"
+      ],
+      "question": "4角与下面哪个金额相等？",
+      "type": "choice",
+      "id": 50007,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "每10角是1元，30角有三组10角，正好是3元。",
+      "knowledge_point": "元、角、分的关系",
+      "options": [],
+      "question": "判断：30角和3元同样多。",
+      "type": "true_false",
+      "id": 50008,
+      "score": 10
+    },
+    {
+      "answer": "80",
+      "difficulty": 1,
+      "explanation": "按每角10分数，8角是80分。",
+      "knowledge_point": "元、角、分的关系",
+      "options": [],
+      "question": "8角等于多少分？以分为单位，只填写整数。",
+      "type": "calculation",
+      "id": 50009,
+      "score": 10
+    },
+    {
+      "answer": "40角",
+      "difficulty": 1,
+      "explanation": "1元是10角，4元是10角加10角加10角加10角，合起来是40角。",
+      "knowledge_point": "元、角、分的关系",
+      "options": [
+        "4角",
+        "14角",
+        "40分",
+        "40角"
+      ],
+      "question": "4元与下面哪个金额相等？",
+      "type": "choice",
+      "id": 50010,
+      "score": 10
+    },
+    {
+      "answer": "9",
+      "difficulty": 2,
+      "explanation": "每10角合成1元，90角可以合成9元。",
+      "knowledge_point": "元、角、分的关系",
+      "options": [],
+      "question": "90角等于多少元？以元为单位，只填写整数。",
+      "type": "calculation",
+      "id": 50011,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "1元等于10角，10角比8角多，不能只看8比1大。",
+      "knowledge_point": "元、角、分的关系",
+      "options": [],
+      "question": "判断：8角比1元多。",
+      "type": "true_false",
+      "id": 50012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把1元误记成100角，把1角误记成100分。",
+      "换算后仍沿用原来的单位，造成数值与单位不对应。",
+      "只比较数值大小，误以为8角比1元多。"
+    ],
+    "core_concept": "元、角、分是人民币的单位。1元和10角同样多，1角和10分同样多。换成较小单位时，可以按每份10个来数；换成较大单位时，可以把每10个小单位合成1个相邻的大单位。换算只改变表示方法，不改变总金额。",
+    "key_formula": "1元＝10角；1角＝10分",
+    "point": "元、角、分的关系",
+    "tips": "先看清原来的单位和要换成的单位。元换角时十角十角地数，角换分时十分十分地数；角换元时，把每10角圈成一组。不使用乘法、除法或分数术语讲解换算。"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": "g3up-2026-u2-kp3",
+  "title": "小括号改变运算顺序",
+  "bookId": "g3up-2026",
+  "unitNumber": 2,
+  "unitTitle": "混合运算",
+  "kpIndex": 2,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "5＋3",
+      "difficulty": 1,
+      "explanation": "先算小括号里的5＋3＝8，再算20－8＝12。",
+      "knowledge_point": "小括号改变运算顺序",
+      "options": [
+        "20－5",
+        "20－3",
+        "3×5",
+        "5＋3"
+      ],
+      "question": "算式20－（5＋3）中，第一步应算哪一步？",
+      "type": "choice",
+      "id": 20013,
+      "score": 10
+    },
+    {
+      "answer": "36",
+      "difficulty": 1,
+      "explanation": "先算括号里的12－6＝6，再算6×6＝36。",
+      "knowledge_point": "小括号改变运算顺序",
+      "options": [],
+      "question": "计算：（12－6）×6。",
+      "type": "calculation",
+      "id": 20014,
+      "score": 10
+    },
+    {
+      "answer": "7",
+      "difficulty": 2,
+      "explanation": "先算括号里的3＋5＝8，再算56÷8＝7。小括号使加法先于除法计算。",
+      "knowledge_point": "小括号改变运算顺序",
+      "options": [],
+      "question": "计算：56÷（3＋5）。",
+      "type": "calculation",
+      "id": 20015,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "先算括号里的4＋6＝10，再算10×3＝30，所以判断正确。",
+      "knowledge_point": "小括号改变运算顺序",
+      "options": [],
+      "question": "判断：（4＋6）×3的结果是30。",
+      "type": "true_false",
+      "id": 20016,
+      "score": 10
+    },
+    {
+      "answer": "21",
+      "difficulty": 2,
+      "explanation": "先算括号里的6＋18＝24，再算45－24＝21。",
+      "knowledge_point": "小括号改变运算顺序",
+      "options": [],
+      "question": "计算：45－（6＋18）。",
+      "type": "calculation",
+      "id": 20017,
+      "score": 10
+    },
+    {
+      "answer": "（6＋4）×3",
+      "difficulty": 2,
+      "explanation": "每组包含1本本子和1块橡皮，先求每组价钱6＋4＝10元，再求3组价钱10×3＝30元。",
+      "knowledge_point": "小括号改变运算顺序",
+      "options": [
+        "（6＋4）×3",
+        "6×（4＋3）",
+        "6＋4×3",
+        "（6×4）＋3"
+      ],
+      "question": "本子每本6元，橡皮每块4元。每组买1本本子和1块橡皮，买3组。下面哪道算式能求总共要付多少钱？",
+      "type": "choice",
+      "id": 20018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "有小括号时没有先算括号里面。",
+      "去掉小括号后没有重新按运算规则判断顺序。",
+      "算完括号内的部分后，忽略括号外的乘除优先规则。"
+    ],
+    "core_concept": "算式里有小括号，要先算括号里面的；小括号可以改变运算顺序。括号内的部分算完后，括号外仍要遵守先乘除后加减、同级运算从左往右的规则。",
+    "key_formula": "先算括号里面，再按运算规则计算括号外面。",
+    "point": "小括号改变运算顺序",
+    "tips": "先标出括号内的部分，求出结果后写回原式，再判断下一步先算什么。"
+  }
+}

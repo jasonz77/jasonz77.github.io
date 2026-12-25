@@ -1,0 +1,96 @@
+{
+  "id": "english-g6up-u6-kp13",
+  "title": "语法结构",
+  "bookId": "english-g6up",
+  "unitNumber": 6,
+  "unitTitle": "How do you feel?",
+  "kpIndex": 12,
+  "kpTotal": 21,
+  "questions": [
+    {
+      "answer": "happy",
+      "difficulty": 2,
+      "explanation": "遵守规则，老师会高兴。will 后接 be，be 后可以接形容词 happy。",
+      "knowledge_point": "语法结构",
+      "options": [
+        "angry",
+        "happy",
+        "bad",
+        "sad"
+      ],
+      "question": "If you follow the rules, the teachers will be ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "gets",
+      "difficulty": 2,
+      "explanation": "这是 if 引导的条件句，条件部分通常用一般现在时。主语 he 是第三人称单数，因此用 gets。",
+      "knowledge_point": "语法结构",
+      "options": [],
+      "question": "If he ______ (get) up early, he will catch the bus.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 83
+    },
+    {
+      "answer": "True",
+      "difficulty": 1,
+      "explanation": "在常见的真实条件句中，if 从句通常用一般现在时，主句可以用 will 加动词原形。",
+      "knowledge_point": "语法结构",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "判断正误：If it rains tomorrow, we will stay at home.",
+      "score": 5,
+      "type": "true_false",
+      "id": 84
+    },
+    {
+      "answer": "She doesn't like apples.",
+      "difficulty": 2,
+      "explanation": "一般现在时中，主语 she 是第三人称单数，否定句用 doesn't；助动词后面的动词用原形 like。",
+      "knowledge_point": "语法结构",
+      "options": [],
+      "question": "把句子改成否定句：She likes apples.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 85
+    },
+    {
+      "answer": "playing",
+      "difficulty": 2,
+      "explanation": "enjoy 后面通常接动词的 -ing 形式，因此用 playing。",
+      "knowledge_point": "语法结构",
+      "options": [],
+      "question": "My friends enjoy ______ (play) basketball after school.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 86
+    },
+    {
+      "answer": "Do",
+      "difficulty": 2,
+      "explanation": "主语 you 的一般现在时疑问句用 Do 开头，后面的动词保持原形。",
+      "knowledge_point": "语法结构",
+      "options": [],
+      "question": "______ you walk to school every day?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 87
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要只凭句意选词，还要看句子中的语法结构。",
+      "条件句中，if 引导的条件部分通常用一般现在时；主句可以用 will 加动词原形。",
+      "be 动词后可以接形容词，描述人物或事物的状态。"
+    ],
+    "core_concept": "根据句子结构判断词语和动词形式。常见结构包括：if 引导的条件句、主语加动词、be 动词加形容词，以及一般疑问句和否定句。",
+    "key_formula": "If + 主语 + 一般现在时，主语 + will + 动词原形。例：If you follow the rules, the teachers will be happy.",
+    "point": "语法结构",
+    "tips": "做题时先找主语和谓语，再观察时间词、助动词或连词。看到 if 表示条件时，注意条件部分通常用一般现在时；看到 will 时，后面的动词用原形。"
+  }
+}

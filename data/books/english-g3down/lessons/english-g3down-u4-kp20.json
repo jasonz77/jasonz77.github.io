@@ -1,0 +1,88 @@
+{
+  "id": "english-g3down-u4-kp20",
+  "title": "疑问句回答",
+  "bookId": "english-g3down",
+  "unitNumber": 4,
+  "unitTitle": "Where is my car?",
+  "kpIndex": 19,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "isn't",
+      "difficulty": 1,
+      "explanation": "问句以 Is 开头，否定回答用 No, it isn't。",
+      "knowledge_point": "疑问句回答",
+      "options": [],
+      "question": "— Is it in the box? — No, it ___.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 17
+    },
+    {
+      "answer": "Yes, I am.",
+      "difficulty": 1,
+      "explanation": "问句以 Are 开头，回答也用 are；对方问“你”时，答句用 I am。",
+      "knowledge_point": "疑问句回答",
+      "options": [],
+      "question": "— Are you happy? — ___",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 121
+    },
+    {
+      "answer": "No, he isn't.",
+      "difficulty": 1,
+      "explanation": "问句以 Is 开头，否定回答用 No, he isn't。",
+      "knowledge_point": "疑问句回答",
+      "options": [],
+      "question": "— Is Tom at home? — ___",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 122
+    },
+    {
+      "answer": "Yes, they are.",
+      "difficulty": 2,
+      "explanation": "问句以 Are 开头，肯定回答用 Yes, they are。",
+      "knowledge_point": "疑问句回答",
+      "options": [],
+      "question": "— Are the cats under the chair? — ___",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 123
+    },
+    {
+      "answer": "do",
+      "difficulty": 2,
+      "explanation": "问句以 Do 开头，肯定回答也用 do：Yes, I do。",
+      "knowledge_point": "疑问句回答",
+      "options": [],
+      "question": "— Do you like apples? — Yes, I ___.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 124
+    },
+    {
+      "answer": "doesn't",
+      "difficulty": 2,
+      "explanation": "问句以 Does 开头，否定回答用 doesn't：No, she doesn't。",
+      "knowledge_point": "疑问句回答",
+      "options": [],
+      "question": "— Does Lily have a dog? — No, she ___.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 125
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "回答一般疑问句时，注意问句中的 be 动词或助动词要与答句保持一致。",
+      "肯定回答用 Yes，否定回答用 No；否定回答中的 be 动词或助动词后要加 not。",
+      "回答含有 it 的问句时，通常用 it 回答，不要误用 this 或 that。"
+    ],
+    "core_concept": "一般疑问句通常可以用 Yes 或 No 回答。问句以 be 动词开头时，回答也要用相同的 be 动词；问句以 do 或 does 开头时，回答要用相应的 do 或 does。肯定回答用“Yes, 主语 + 动词”，否定回答用“No, 主语 + 动词 + not”。",
+    "key_formula": "Is it...? — Yes, it is. / No, it isn't.；Are you...? — Yes, I am. / No, I'm not.；Do you...? — Yes, I do. / No, I don't.",
+    "point": "疑问句回答",
+    "tips": "先看问句的第一个词：Is 用 is 回答，Are 用 are 回答，Do 用 do 回答，Does 用 does 回答。否定时在相应动词后加 not；口语中常用 isn't、aren't、don't 和 doesn't。"
+  }
+}

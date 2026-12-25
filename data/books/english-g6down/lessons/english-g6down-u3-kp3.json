@@ -1,0 +1,105 @@
+{
+  "id": "english-g6down-u3-kp3",
+  "title": "过去发生事件的逻辑叙述",
+  "bookId": "english-g6down",
+  "unitNumber": 3,
+  "unitTitle": "Unit 3 Where did you go?",
+  "kpIndex": 2,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "这句话讲昨天发生的事，动词应使用过去式。go的过去式是went。",
+      "knowledge_point": "过去发生事件的逻辑叙述",
+      "options": [
+        "go",
+        "went",
+        "goes",
+        "going"
+      ],
+      "question": "Yesterday, Lily ___ to the park with her brother.",
+      "score": 1,
+      "type": "choice",
+      "id": 36
+    },
+    {
+      "answer": "A",
+      "difficulty": 1,
+      "explanation": "先吃早餐，再去上学，因此First放在吃早餐的句子前，Then放在去上学的句子前。",
+      "knowledge_point": "过去发生事件的逻辑叙述",
+      "options": [
+        "First; Then",
+        "Finally; First",
+        "Because; But",
+        "Next; Finally"
+      ],
+      "question": "Choose the best words: ___, we ate breakfast. ___, we went to school.",
+      "score": 1,
+      "type": "choice",
+      "id": 37
+    },
+    {
+      "answer": "True",
+      "difficulty": 1,
+      "explanation": "Yesterday表示过去时间，讲述过去发生的事件时，通常使用一般过去时。",
+      "knowledge_point": "过去发生事件的逻辑叙述",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "When we tell a story about yesterday, we usually use the simple past tense.",
+      "score": 1,
+      "type": "true_false",
+      "id": 38
+    },
+    {
+      "answer": "saw",
+      "difficulty": 2,
+      "explanation": "句中Last Saturday表示过去时间；see是不规则动词，过去式是saw。",
+      "knowledge_point": "过去发生事件的逻辑叙述",
+      "options": [],
+      "question": "Last Saturday, we ___ (see) a big dog near the lake.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 39
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "合理顺序是先醒来（C），然后穿衣服（A），最后吃早餐（B）。因此第三件事是吃早餐。",
+      "knowledge_point": "过去发生事件的逻辑叙述",
+      "options": [
+        "I woke up.",
+        "I got dressed.",
+        "I ate breakfast."
+      ],
+      "question": "Tom woke up, got dressed, and ate breakfast. Which event happened third?",
+      "score": 1,
+      "type": "choice",
+      "id": 40
+    },
+    {
+      "answer": "First, we packed our bags. Then, we went to the bus stop. Finally, we got on the bus.",
+      "difficulty": 2,
+      "explanation": "按先后顺序组织句子，并将提示动词改为过去式：pack→packed，go→went，get→got。First、Then和Finally分别标出开始、接着和最后发生的事。",
+      "knowledge_point": "过去发生事件的逻辑叙述",
+      "options": [],
+      "question": "Use the words to write three sentences in the correct order: pack our bags / go to the bus stop / get on the bus. Start with First, Then, and Finally.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 41
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "按中文语序逐句翻译，导致事件先后不清楚。",
+      "叙述过去发生的事时忘记使用过去时，如把went写成go。",
+      "把所有连接词都当作表示先后；but表示转折，because表示原因。"
+    ],
+    "core_concept": "讲述过去发生的事件时，先理清事件发生的先后顺序，再用一般过去时和合适的时间、顺序连接词组织句子，让听者明白事情怎样开始、发展和结束。常用连接词有first（首先）、then（然后）、next（接下来）、after that（之后）、finally（最后）；表示同时、原因或转折时，可用while（当……时）、because（因为）、but（但是）。",
+    "key_formula": "First, + 过去时句子. Then/Next/After that, + 过去时句子. Finally, + 过去时句子.",
+    "point": "过去发生事件的逻辑叙述",
+    "tips": "写或说之前，先按时间顺序列出事件；每件事用简短句子表达，并检查动词是否用了过去式。使用first、then、finally等词时要确保它们与事件顺序相符。常见不规则过去式包括go→went、see→saw、eat→ate、have→had。"
+  }
+}

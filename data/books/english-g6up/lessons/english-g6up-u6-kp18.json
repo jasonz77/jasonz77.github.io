@@ -1,0 +1,95 @@
+{
+  "id": "english-g6up-u6-kp18",
+  "title": "身体健康与建议",
+  "bookId": "english-g6up",
+  "unitNumber": 6,
+  "unitTitle": "How do you feel?",
+  "kpIndex": 17,
+  "kpTotal": 21,
+  "questions": [
+    {
+      "answer": "doctor",
+      "difficulty": 2,
+      "explanation": "生病时应该看医生，固定表达是see a doctor。",
+      "knowledge_point": "身体健康与建议",
+      "options": [],
+      "question": "If you are ill, you should see a ______.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 18
+    },
+    {
+      "answer": "You should drink some water.",
+      "difficulty": 2,
+      "explanation": "should用于提出建议，后面接动词原形drink。",
+      "knowledge_point": "身体健康与建议",
+      "options": [],
+      "question": "你渴了。请用should写一句建议：喝些水。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 107
+    },
+    {
+      "answer": "shouldn't",
+      "difficulty": 2,
+      "explanation": "牙痛时不应该吃太多糖果；shouldn't后接动词原形eat。",
+      "knowledge_point": "身体健康与建议",
+      "options": [],
+      "question": "You have a toothache. You ______ eat too many sweets.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 108
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "发烧时应休息。should后接动词原形rest，因此选B。",
+      "knowledge_point": "身体健康与建议",
+      "options": [
+        "You should run fast.",
+        "You should have a rest.",
+        "You shouldn't tell anyone."
+      ],
+      "question": "If you have a fever, what should you do?",
+      "score": 5,
+      "type": "choice",
+      "id": 109
+    },
+    {
+      "answer": "headache",
+      "difficulty": 2,
+      "explanation": "headache表示“头痛”；have a headache表示“头痛”。",
+      "knowledge_point": "身体健康与建议",
+      "options": [],
+      "question": "I have a ______. My head hurts.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 110
+    },
+    {
+      "answer": "True",
+      "difficulty": 2,
+      "explanation": "should后面接动词原形，句中的see是原形；生病时看医生也是合理的建议。",
+      "knowledge_point": "身体健康与建议",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "判断正误：If you are ill, you should see a doctor.",
+      "score": 5,
+      "type": "true_false",
+      "id": 111
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把should后面的动词写成第三人称形式；should后接动词原形。",
+      "混淆身体部位和症状表达，如headache（头痛）与head（头）。",
+      "给建议时忘记使用should或shouldn't，或误把shouldn't当作“应该”。"
+    ],
+    "core_concept": "学习描述常见身体不适，并用should或shouldn't提出简单的健康建议。常见表达有have a cold（感冒）、have a fever（发烧）、have a headache（头痛）、have a toothache（牙痛）；建议可使用You should...（你应该……）和You shouldn't...（你不应该……）。",
+    "key_formula": "描述不适：主语 + have/has + 症状；提出建议：主语 + should/shouldn't + 动词原形。",
+    "point": "身体健康与建议",
+    "tips": "记住should后接动词原形，例如You should rest.（你应该休息。）谈到明显或严重的不适时，可以建议对方告诉家长并寻求医生帮助。"
+  }
+}

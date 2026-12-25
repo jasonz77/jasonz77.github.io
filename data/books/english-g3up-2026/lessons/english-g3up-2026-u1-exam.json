@@ -1,0 +1,98 @@
+{
+  "id": "english-g3up-2026-u1-exam",
+  "title": "第 1 单元挑战",
+  "bookId": "english-g3up-2026",
+  "unitNumber": 1,
+  "unitTitle": "Making friends",
+  "kpIndex": 4,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "I'm Sarah.",
+      "difficulty": 2,
+      "explanation": "对方询问姓名，回答者是Sarah，因此应说“I'm Sarah.”，意思是“我是Sarah”。",
+      "knowledge_point": "问候、自我介绍与询问姓名",
+      "options": [
+        "Thank you.",
+        "I'm Sarah.",
+        "Nice to meet you too.",
+        "Hello, Mike."
+      ],
+      "question": "你是Sarah。Mike问你：“What's your name?”你应怎样回答？",
+      "type": "choice",
+      "id": 19001,
+      "score": 10
+    },
+    {
+      "answer": "hand",
+      "difficulty": 1,
+      "explanation": "“Wave your hand.”表示“挥挥你的手”，hand表示手。",
+      "knowledge_point": "身体部位和交友行为",
+      "options": [
+        "mouth",
+        "hand",
+        "ear",
+        "eye"
+      ],
+      "question": "选择表示“手”的词，补全挥手问好的指令：Wave your ____.",
+      "type": "choice",
+      "id": 19002,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "D是大写字母，d是它对应的小写形式。",
+      "knowledge_point": "字母Aa—Dd的音形与发音",
+      "options": [],
+      "question": "判断：D和d是同一个字母的大写和小写形式。",
+      "type": "true_false",
+      "id": 19003,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "listen表示倾听，share表示分享。“I listen.”表示“我倾听”，不是“我分享”。",
+      "knowledge_point": "倾听、帮助、分享与友好交往",
+      "options": [],
+      "question": "判断：朋友认真听你讲故事，可以用“I share.”描述他此时的倾听行为。",
+      "type": "true_false",
+      "id": 19004,
+      "score": 10
+    },
+    {
+      "answer": "Nice to meet you.",
+      "difficulty": 2,
+      "explanation": "“Nice to meet you.”表示“很高兴认识你”，适合在初次认识时表达友好。",
+      "knowledge_point": "问候、自我介绍与询问姓名",
+      "options": [
+        "Thank you.",
+        "What's your name?",
+        "My name is Amy.",
+        "Nice to meet you."
+      ],
+      "question": "你刚认识一位新同学，想表达“很高兴认识你”。应选哪句话？",
+      "type": "choice",
+      "id": 19005,
+      "score": 10
+    },
+    {
+      "answer": "share",
+      "difficulty": 2,
+      "explanation": "商量着轮流使用玩具体现分享，share表示分享。",
+      "knowledge_point": "倾听、帮助、分享与友好交往",
+      "options": [
+        "smile",
+        "help",
+        "share",
+        "listen"
+      ],
+      "question": "两位朋友都想玩同一个玩具，他们商量着轮流玩。哪个词最直接表示这种分享行为？",
+      "type": "choice",
+      "id": 19006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

@@ -1,0 +1,93 @@
+{
+  "id": "science-g2down-u1-kp2",
+  "title": "磁铁的非接触吸引与隔物吸铁",
+  "bookId": "science-g2down",
+  "unitNumber": 1,
+  "unitTitle": "磁铁",
+  "kpIndex": 1,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "磁铁不需要接触铁制品也能吸引它。把磁铁放入水中，通常仍能隔着水吸引铁制的大头针。",
+      "knowledge_point": "磁铁的非接触吸引与隔物吸铁",
+      "options": [],
+      "question": "把磁铁放入水中，它就不能再吸引大头针了。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "很薄的纸",
+      "difficulty": 2,
+      "explanation": "磁铁可以隔着很薄的纸吸引铁质物体。隔物的材料和厚度会影响吸引效果，并不是隔着任何物体都一定能吸起来。",
+      "knowledge_point": "磁铁的非接触吸引与隔物吸铁",
+      "options": [
+        "厚木板",
+        "很薄的纸",
+        "铁板",
+        "砖头"
+      ],
+      "question": "磁铁隔着（    ）也能吸起铁质物体。",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "磁性",
+      "difficulty": 2,
+      "explanation": "磁铁能够吸引铁等物质的性质叫磁性。",
+      "knowledge_point": "磁铁的非接触吸引与隔物吸铁",
+      "options": [],
+      "question": "磁铁能吸引铁的性质，我们科学上称之为（    ）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "磁铁不必碰到铁制物体，靠近时也可能吸引它。",
+      "knowledge_point": "磁铁的非接触吸引与隔物吸铁",
+      "options": [],
+      "question": "磁铁不碰到铁钉，也可能把铁钉吸过来。",
+      "score": 2,
+      "type": "true_false",
+      "id": 25
+    },
+    {
+      "answer": "纸片",
+      "difficulty": 1,
+      "explanation": "纸片不是铁制品，磁铁通常能隔着一张薄纸吸引纸另一侧的铁制回形针。",
+      "knowledge_point": "磁铁的非接触吸引与隔物吸铁",
+      "options": [],
+      "question": "在磁铁和回形针之间放一张薄（    ），磁铁仍可能吸引回形针。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 26
+    },
+    {
+      "answer": "吸引效果通常会变弱",
+      "difficulty": 2,
+      "explanation": "磁铁与铁制品之间的距离增大，吸引作用通常减弱；距离太远时，可能吸不起来。",
+      "knowledge_point": "磁铁的非接触吸引与隔物吸铁",
+      "options": [],
+      "question": "磁铁和铁制品之间的距离变远时，吸引效果通常会（    ）。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 27
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "误以为磁铁必须碰到铁制物体才能吸引它。",
+      "误以为磁铁隔着任何材料、任何厚度都能吸铁。",
+      "把磁铁吸引铁制品的能力说成只在空气中才有。"
+    ],
+    "core_concept": "磁铁不接触铁制物体也能对它产生吸引作用；磁铁隔着一些物体仍能吸引铁制品，这叫隔物吸铁。隔着的材料、厚度和距离会影响吸引效果。",
+    "key_formula": "磁铁可以隔着一些物体吸引铁制品；隔得越厚、距离越远，吸引效果通常越弱。",
+    "point": "磁铁的非接触吸引与隔物吸铁",
+    "tips": "可以用磁铁隔着纸片、薄木片或水观察它能否吸引回形针。比较时保持磁铁和铁制品不变，只改变中间隔着的材料或厚度。注意并非所有材料、厚度和距离下都能吸起来。"
+  }
+}

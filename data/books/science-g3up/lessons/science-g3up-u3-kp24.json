@@ -1,0 +1,106 @@
+{
+  "id": "science-g3up-u3-kp24",
+  "title": "二十四节气",
+  "bookId": "science-g3up",
+  "unitNumber": 3,
+  "unitTitle": "天气",
+  "kpIndex": 23,
+  "kpTotal": 27,
+  "questions": [
+    {
+      "answer": "国庆",
+      "difficulty": 3,
+      "explanation": "国庆是公历节日，不属于传统农耕二十四节气。",
+      "knowledge_point": "二十四节气",
+      "options": [
+        "夏至",
+        "大寒",
+        "国庆",
+        "惊蛰"
+      ],
+      "question": "下列哪个选项不属于二十四节气？（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 18
+    },
+    {
+      "answer": "立春",
+      "difficulty": 2,
+      "explanation": "立春是春季的第一个节气，通常被看作春季开始的标志。",
+      "knowledge_point": "二十四节气",
+      "options": [
+        "立春",
+        "立夏",
+        "立秋",
+        "立冬"
+      ],
+      "question": "通常表示春季开始的节气是（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 143
+    },
+    {
+      "answer": "夏至",
+      "difficulty": 2,
+      "explanation": "夏至前后，北半球白昼时间较长；它是二十四节气之一。",
+      "knowledge_point": "二十四节气",
+      "options": [
+        "冬至",
+        "夏至",
+        "霜降",
+        "小寒"
+      ],
+      "question": "在我国，通常一年中白昼较长的时节与哪个节气有关？（ ）",
+      "score": 5,
+      "type": "choice",
+      "id": 144
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "二十四节气反映季节、气候和自然现象的变化，也与传统农事活动有关。",
+      "knowledge_point": "二十四节气",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "二十四节气可以帮助人们了解季节和气候的变化。（ ）",
+      "score": 5,
+      "type": "true_false",
+      "id": 145
+    },
+    {
+      "answer": "国庆节",
+      "difficulty": 2,
+      "explanation": "国庆节是节日，不是节气。端午节、中秋节等也属于传统节日，而不是二十四节气。",
+      "knowledge_point": "二十四节气",
+      "options": [],
+      "question": "国庆节属于传统节日，不属于二十四________。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 146
+    },
+    {
+      "answer": "春雨惊春清谷天，夏满芒夏暑相连；秋处露秋寒霜降，冬雪雪冬小大寒。",
+      "difficulty": 3,
+      "explanation": "这首口诀按照春、夏、秋、冬的顺序，概括了每个季节的六个节气。",
+      "knowledge_point": "二十四节气",
+      "options": [],
+      "question": "请写出帮助记忆二十四节气顺序的口诀。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 147
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把端午节、国庆节等节日误认为节气。",
+      "认为节气只表示天气变化；节气也反映季节和自然现象的变化，并与传统农事活动有关。",
+      "混淆相邻节气的名称和大致时令。"
+    ],
+    "core_concept": "二十四节气是我国古人根据太阳在一年中的位置变化，以及气温、降水、物候等自然现象总结出来的时间知识，用来反映季节变化并指导农事。二十四节气按一年顺序排列，每个节气约相隔半个月。",
+    "key_formula": "春雨惊春清谷天，夏满芒夏暑相连；秋处露秋寒霜降，冬雪雪冬小大寒。",
+    "point": "二十四节气",
+    "tips": "学习时可按春、夏、秋、冬四季记忆，每季六个节气；结合身边的气温、雨雪和植物变化观察节气。节气日期每年可能略有变化，记忆时不必把它们当作固定不变的公历节日。"
+  }
+}

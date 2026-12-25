@@ -1,0 +1,96 @@
+{
+  "id": "science-g3down-u3-kp15",
+  "title": "影子特征",
+  "bookId": "science-g3down",
+  "unitNumber": 3,
+  "unitTitle": "太阳、地球和月球",
+  "kpIndex": 14,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "方向与长度",
+      "difficulty": 1,
+      "explanation": "光源的位置或照射角度改变时，光线被挡住的方向和范围会变化，因此影子的方向与长度可能发生改变。",
+      "knowledge_point": "影子特征",
+      "options": [
+        "方向与长度",
+        "颜色",
+        "虚实",
+        "重量"
+      ],
+      "question": "改变光源的照射角度，影子的（）会发生改变。",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "光被物体挡住",
+      "difficulty": 1,
+      "explanation": "影子是光照射时被不透明物体挡住后形成的较暗区域。",
+      "knowledge_point": "影子特征",
+      "options": [],
+      "question": "影子形成的主要原因是光被物体（）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 94
+    },
+    {
+      "answer": "错误",
+      "difficulty": 1,
+      "explanation": "影子不是物体本身，也没有重量；它是光被挡住后形成的较暗区域。",
+      "knowledge_point": "影子特征",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "影子是一个有重量的物体。（）",
+      "score": 5,
+      "type": "true_false",
+      "id": 95
+    },
+    {
+      "answer": "光源在物体左边，影子通常出现在物体的右边。",
+      "difficulty": 2,
+      "explanation": "影子通常出现在物体背向光源的一侧。光源从左边照来时，物体挡住光，右侧较容易形成影子。",
+      "knowledge_point": "影子特征",
+      "options": [],
+      "question": "光源在物体左边照射时，影子通常出现在物体的哪一边？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 96
+    },
+    {
+      "answer": "变长",
+      "difficulty": 2,
+      "explanation": "光源较低时，光线斜着照向物体，影子通常会变长；实际观察时还要注意物体和接收影子的表面位置。",
+      "knowledge_point": "影子特征",
+      "options": [],
+      "question": "保持物体不动，把手电筒从较高处移到较低处照射，影子通常会（）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 97
+    },
+    {
+      "answer": "物体的形状",
+      "difficulty": 2,
+      "explanation": "影子的形状通常与挡光物体的外形有关。物体转动或光源位置改变时，影子的形状也可能随之改变。",
+      "knowledge_point": "影子特征",
+      "options": [],
+      "question": "在光源和物体位置合适时，影子的形状通常与（）有关。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 98
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为影子有颜色或重量；影子是光被物体挡住后形成的较暗区域。",
+      "认为物体的位置改变，影子的方向和长短一定不变；影子会随光源、物体和接收影子的表面的位置变化。",
+      "把影子看成物体本身；影子的形状通常与物体的外形有关，但不一定完全相同。"
+    ],
+    "core_concept": "光照到物体时，如果物体挡住了一部分光，物体后方或旁边较暗的区域就形成影子。影子具有方向、形状和大小等特征，会随光源、物体和接收影子的表面的位置变化。",
+    "key_formula": "影子形成：光源发光 → 物体挡光 → 在物体后方的表面上形成较暗区域。",
+    "point": "影子特征",
+    "tips": "观察影子时，可以固定物体和接收影子的表面，只改变光源的位置或角度，比较影子的方向、长短和形状。要形成清楚的影子，需要有光源、不透明物体和能接收影子的表面。"
+  }
+}

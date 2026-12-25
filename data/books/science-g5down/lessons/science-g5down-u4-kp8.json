@@ -1,0 +1,98 @@
+{
+  "id": "science-g5down-u4-kp8",
+  "title": "凝结",
+  "bookId": "science-g5down",
+  "unitNumber": 4,
+  "unitTitle": "热",
+  "kpIndex": 7,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "冬天室内空气中的水蒸气遇到较冷的玻璃，会凝结成小水珠。",
+      "knowledge_point": "凝结",
+      "options": [],
+      "question": "冬天窗户玻璃上的水珠通常出现在室内的一面。",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "空气中的水蒸气遇冷凝结的",
+      "difficulty": 2,
+      "explanation": "空气中的水蒸气遇到较冷的杯壁，变成液态的小水珠附着在杯子外侧。",
+      "knowledge_point": "凝结",
+      "options": [
+        "杯子里的冰融化流出的",
+        "从杯壁渗出来的",
+        "空气中的水蒸气遇冷凝结的",
+        "冰直接变成的"
+      ],
+      "question": "盛有冰块的杯子外壁会出现小水珠，这些水珠来自（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "凝结",
+      "difficulty": 2,
+      "explanation": "水蒸气是气态的水，遇冷变成液态的小水珠，这种变化叫作凝结。",
+      "knowledge_point": "凝结",
+      "options": [],
+      "question": "空气中的水蒸气受冷变成液态的小水珠，这种现象叫作（）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 21
+    },
+    {
+      "answer": "水蒸气遇冷变成液态水",
+      "difficulty": 1,
+      "explanation": "凝结是水蒸气由气态变成液态的过程。",
+      "knowledge_point": "凝结",
+      "options": [],
+      "question": "凝结是水蒸气遇冷变成（）。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 62
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "冷饮料杯的外壁温度较低，周围空气中的水蒸气遇冷凝结成小水珠。",
+      "knowledge_point": "凝结",
+      "options": [
+        "杯里的饮料穿过杯壁",
+        "周围空气中的水蒸气遇冷变成水珠",
+        "杯子自己产生了水",
+        "空气中的氧气变成了水"
+      ],
+      "question": "夏天，冷饮料杯外壁出现小水珠，主要是因为（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 63
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "蒸发是液态水变成水蒸气；凝结是水蒸气遇冷变成液态水，二者方向相反。",
+      "knowledge_point": "凝结",
+      "options": [],
+      "question": "液态水变成水蒸气的现象叫作凝结。",
+      "score": 3,
+      "type": "true_false",
+      "id": 64
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把杯子外壁的水珠误认为是杯内的水渗出来的。",
+      "把凝结和蒸发混淆：凝结是水蒸气遇冷变成液态水，蒸发是液态水变成水蒸气。",
+      "认为水蒸气凝结成水珠时不需要温度变化。"
+    ],
+    "core_concept": "空气中的水蒸气遇冷，会变成液态的小水珠，这种现象叫作凝结。凝结是水的一种状态变化。",
+    "key_formula": "水蒸气（气态）—遇冷→水（液态）",
+    "point": "凝结",
+    "tips": "观察凝结现象时，可以留意冷物体表面附近的水珠，例如冰饮料杯外壁、冬天的窗玻璃。水珠来自空气中的水蒸气，而不是物体内部渗出的水。"
+  }
+}

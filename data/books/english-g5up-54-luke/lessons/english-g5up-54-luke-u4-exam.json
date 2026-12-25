@@ -1,0 +1,98 @@
+{
+  "id": "english-g5up-54-luke-u4-exam",
+  "title": "第 4 单元挑战",
+  "bookId": "english-g5up-54-luke",
+  "unitNumber": 4,
+  "unitTitle": "Unit 4 School in Canada",
+  "kpIndex": 5,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "What subjects does Amy have?",
+      "difficulty": 2,
+      "explanation": "询问Amy有哪些课程，用What subjects；主语Amy是第三人称单数，用does，后接动词原形have。",
+      "knowledge_point": "Lesson 1 Lucy is in a new school.",
+      "options": [
+        "What subjects does Amy have?",
+        "What subjects do Amy have?",
+        "What subjects does Amy has?",
+        "What subjects is Amy have?"
+      ],
+      "question": "你想询问Amy有哪些课程。选择语法正确的问句。",
+      "type": "choice",
+      "id": 49001,
+      "score": 10
+    },
+    {
+      "answer": "There is a new gym.",
+      "difficulty": 1,
+      "explanation": "a new gym表示一座新体育馆，是单数名词短语，与There is搭配。",
+      "knowledge_point": "Lesson 2 There is an old building in my school.",
+      "options": [
+        "There is a new gym.",
+        "There are a new gym.",
+        "There is new gyms.",
+        "There are a new gyms."
+      ],
+      "question": "要表达“有一座新体育馆”，哪句英语正确？",
+      "type": "choice",
+      "id": 49002,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "原句说学生正在分组坐着，不是正在围成一圈坐着；in groups与in a circle含义不同。",
+      "knowledge_point": "Lesson 3 There are twenty pupils in my class.",
+      "options": [],
+      "question": "一句照片说明写着：“We are sitting in groups.” 把它理解为“我们正在围成一圈坐着”，对吗？",
+      "type": "true_false",
+      "id": 49003,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "Sometimes表示有时，不表示每天；parents表示家长，不是学生。",
+      "knowledge_point": "Lesson 4 Again, please!",
+      "options": [],
+      "question": "Lily介绍教室时说：“Sometimes our parents come to the classroom to help.” 这句话表示“我们的家长每天都来教室帮忙”，对吗？",
+      "type": "true_false",
+      "id": 49004,
+      "score": 10
+    },
+    {
+      "answer": "dog → bird → Tom and Jerry",
+      "difficulty": 2,
+      "explanation": "先和狗玩，再去看鸟，最后想看Tom and Jerry；应严格按题干给出的事件先后排序。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "dog → Tom and Jerry → bird",
+        "Tom and Jerry → dog → bird",
+        "dog → bird → Tom and Jerry",
+        "bird → dog → Tom and Jerry"
+      ],
+      "question": "John做作业时，先和来到身边的狗玩，接着去看花园里的鸟，后来想看Tom and Jerry。选择与这段叙述一致的顺序。",
+      "type": "choice",
+      "id": 49005,
+      "score": 10
+    },
+    {
+      "answer": "There are three trees.",
+      "difficulty": 1,
+      "explanation": "three trees表示三棵树，是复数名词短语，应用There are。",
+      "knowledge_point": "Lesson 2 There is an old building in my school.",
+      "options": [
+        "There is a three trees.",
+        "There is three trees.",
+        "There are three trees.",
+        "There are three tree."
+      ],
+      "question": "校园里有三棵树。选择语法和意思都正确的英语句子。",
+      "type": "choice",
+      "id": 49006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

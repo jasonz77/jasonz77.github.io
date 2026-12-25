@@ -1,0 +1,96 @@
+{
+  "id": "english-g3down-u4-kp7",
+  "title": "交际用语",
+  "bookId": "english-g3down",
+  "unitNumber": 4,
+  "unitTitle": "Where is my car?",
+  "kpIndex": 6,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "Can I use...? 是请求许可使用某物的礼貌用语。",
+      "knowledge_point": "交际用语",
+      "options": [],
+      "question": "向别人借东西时，可以说：'Can I use your pencil?'",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "A",
+      "difficulty": 1,
+      "explanation": "Can I borrow your ruler? 意为“我可以借你的尺子吗？”，适合借东西时使用。",
+      "knowledge_point": "交际用语",
+      "options": [
+        "A. Can I borrow your ruler?",
+        "B. Thank you for your ruler.",
+        "C. I’m sorry, ruler."
+      ],
+      "question": "你想借同学的尺子，应该怎么说？",
+      "score": 2,
+      "type": "choice",
+      "id": 56
+    },
+    {
+      "answer": "Yes, you can.",
+      "difficulty": 2,
+      "explanation": "对方询问是否可以使用蜡笔，表示同意时可以说 Yes, you can.。",
+      "knowledge_point": "交际用语",
+      "options": [],
+      "question": "同学问：“Can I use your crayons?” 你愿意借给他，可以回答：“__________”",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 57
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "别人帮助你后，应说 Thank you.；You’re welcome. 是对感谢的回应。",
+      "knowledge_point": "交际用语",
+      "options": [
+        "A. I’m sorry.",
+        "B. You’re welcome.",
+        "C. Good night."
+      ],
+      "question": "别人对你说“Thank you.”，你可以回答：",
+      "score": 2,
+      "type": "choice",
+      "id": 58
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "I’m sorry. 是表达道歉的常用语。",
+      "knowledge_point": "交际用语",
+      "options": [],
+      "question": "不小心碰到别人时，可以说：“I’m sorry.”",
+      "score": 2,
+      "type": "true_false",
+      "id": 59
+    },
+    {
+      "answer": "Can you help me?",
+      "difficulty": 3,
+      "explanation": "Can you help me? 意为“你能帮帮我吗？”，可用于礼貌地请求帮助。",
+      "knowledge_point": "交际用语",
+      "options": [],
+      "question": "请用英语写一句话，礼貌地请求别人帮助你。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 60
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "请求别人做某事时，注意使用礼貌表达。",
+      "回答请求时，Yes, you can. 表示允许；Sorry, you can’t. 表示不允许。",
+      "借东西时要说清楚想借什么，并记得归还。"
+    ],
+    "core_concept": "交际用语是日常交流中用来表达请求、询问、感谢、道歉和回应的常用句子。说话时要根据场景选择合适的表达，并保持礼貌。",
+    "key_formula": "请求许可：Can I + 动词原形 ...?；回应：Yes, you can. / Sorry, you can’t.；询问或提出请求：Can you ...?；感谢：Thank you.；回应感谢：You’re welcome.",
+    "point": "交际用语",
+    "tips": "可以用角色扮演练习常见场景：借文具、请求帮助、表达感谢和道歉。先判断自己要表达什么，再选择合适的句子。"
+  }
+}

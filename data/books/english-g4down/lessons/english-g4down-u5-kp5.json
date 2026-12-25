@@ -1,0 +1,91 @@
+{
+  "id": "english-g4down-u5-kp5",
+  "title": "单复数搭配",
+  "bookId": "english-g4down",
+  "unitNumber": 5,
+  "unitTitle": "My clothes",
+  "kpIndex": 4,
+  "kpTotal": 21,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "hat 是可数名词，表示两个时用复数 hats，因此说 two hats。",
+      "knowledge_point": "单复数搭配",
+      "options": [],
+      "question": "当描述两个及以上的“帽子”时，应该说 “two hats”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "A",
+      "difficulty": 1,
+      "explanation": "one 表示一个，后面通常接可数名词单数，所以应说 one book。",
+      "knowledge_point": "单复数搭配",
+      "options": [
+        "A. one book",
+        "B. one books"
+      ],
+      "question": "选出正确的表达。",
+      "score": 2,
+      "type": "choice",
+      "id": 44
+    },
+    {
+      "answer": "boxes",
+      "difficulty": 2,
+      "explanation": "box 以 x 结尾，变复数时通常加 -es，所以是 boxes。",
+      "knowledge_point": "单复数搭配",
+      "options": [],
+      "question": "补全句子：I have three ____.（box）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 45
+    },
+    {
+      "answer": "children",
+      "difficulty": 2,
+      "explanation": "child 的复数形式是不规则变化 children，不能写成 childs。",
+      "knowledge_point": "单复数搭配",
+      "options": [],
+      "question": "补全句子：There are two ____.（child）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 46
+    },
+    {
+      "answer": "is",
+      "difficulty": 2,
+      "explanation": "one cat 表示一只猫，是单数；be 动词要用 is。",
+      "knowledge_point": "单复数搭配",
+      "options": [],
+      "question": "补全句子：There ____ one cat under the table.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 47
+    },
+    {
+      "answer": "Toms",
+      "difficulty": 2,
+      "explanation": "当表示多个 Tom 所拥有的包时，Toms 表示复数的人；bags 也用复数。句子中 two 表示两个，因此应说 two Toms have two bags。",
+      "knowledge_point": "单复数搭配",
+      "options": [],
+      "question": "改正句子中的单复数错误：Two Tom have two bag.",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 48
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把可数名词复数的 -s 漏掉，例如把 two cats 写成 two cat。",
+      "看到名词前有数字就一律加 -s；但 one 后面通常接单数，如 one book。",
+      "忘记有些复数形式不规则，如 child 的复数是 children。"
+    ],
+    "core_concept": "名词的单复数要和表示数量的词搭配。表示一个人或物时，通常用单数名词；表示两个或更多可数的人或物时，通常用复数名词。多数名词在词尾加 -s；以 s、sh、ch、x 结尾的名词通常加 -es；部分名词有不规则复数形式。",
+    "key_formula": "one + 可数名词单数；two or more + 可数名词复数（通常加 -s 或 -es）。",
+    "point": "单复数搭配",
+    "tips": "先找数量词，再判断名词是单数还是复数。看到 one，通常用单数；看到 two、three、many 等，通常用复数。最后检查复数拼写，特别留意 -es 和不规则变化。"
+  }
+}

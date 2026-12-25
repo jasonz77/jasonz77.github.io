@@ -1,0 +1,103 @@
+{
+  "id": "science-g4up-u2-kp7",
+  "title": "食物分类",
+  "bookId": "science-g4up",
+  "unitNumber": 2,
+  "unitTitle": "呼吸与消化",
+  "kpIndex": 6,
+  "kpTotal": 9,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "按食物来源，可以把食物分为植物类食物和动物类食物。",
+      "knowledge_point": "食物分类",
+      "options": [],
+      "question": "根据食物来源，我们可以把食物分为植物类食物和动物类食物。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "米饭",
+      "difficulty": 1,
+      "explanation": "米饭主要由稻米制成，稻米属于谷类，因此米饭是常见主食。",
+      "knowledge_point": "食物分类",
+      "options": [
+        "红烧肉",
+        "炒青菜",
+        "米饭",
+        "苹果"
+      ],
+      "question": "下列属于主食的是（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 17
+    },
+    {
+      "answer": "植物类食物",
+      "difficulty": 1,
+      "explanation": "大米来自稻谷，稻谷是植物，因此大米属于植物类食物。",
+      "knowledge_point": "食物分类",
+      "options": [],
+      "question": "大米按来源分类，属于哪一类食物？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 44
+    },
+    {
+      "answer": "动物类食物",
+      "difficulty": 1,
+      "explanation": "鸡蛋由鸡产出，来源于动物，所以属于动物类食物。",
+      "knowledge_point": "食物分类",
+      "options": [
+        "植物类食物",
+        "动物类食物",
+        "主食",
+        "水果"
+      ],
+      "question": "鸡蛋按来源分类，属于（）。",
+      "score": 2,
+      "type": "choice",
+      "id": 45
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "土豆属于植物类食物；它也是薯类，在日常饮食中可以作为主食。植物来源和是否为主食是不同的分类角度。",
+      "knowledge_point": "食物分类",
+      "options": [],
+      "question": "土豆既是植物类食物，也可以作为主食。",
+      "score": 3,
+      "type": "true_false",
+      "id": 46
+    },
+    {
+      "answer": "苹果",
+      "difficulty": 2,
+      "explanation": "苹果属于水果，按来源是植物类食物；牛奶和鸡肉来自动物，属于动物类食物。",
+      "knowledge_point": "食物分类",
+      "options": [
+        "苹果",
+        "牛奶",
+        "鸡肉",
+        "鸡蛋"
+      ],
+      "question": "下列食物中，按来源分类与其他三种不同的是（）。",
+      "score": 3,
+      "type": "choice",
+      "id": 47
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把食物来源分类和营养分类混为一谈：前者看食物来自植物还是动物，后者看食物主要含有什么营养成分。",
+      "认为一种食物只能归入一种营养类别。许多食物同时含有多种营养成分。",
+      "把所有植物类食物都当成主食。主食通常以谷类、薯类为主，蔬菜和水果虽多来自植物，但通常不作为主食。"
+    ],
+    "core_concept": "食物可以按照不同标准分类。按来源，可分为植物类食物和动物类食物；按主要营养成分或作用，也可以分为谷薯类、蔬菜水果类、肉蛋奶豆类等。分类时要先明确依据，同一种食物可能按照不同依据属于不同类别。",
+    "key_formula": "按来源分类：食物 → 植物类食物、动物类食物。",
+    "point": "食物分类",
+    "tips": "判断题目中的分类依据：问“来自哪里”时看植物或动物来源；问“主要是什么食物”或“属于哪类膳食”时，根据题目给出的分类标准判断。辨认主食时，可先留意米、面、谷物和薯类。"
+  }
+}

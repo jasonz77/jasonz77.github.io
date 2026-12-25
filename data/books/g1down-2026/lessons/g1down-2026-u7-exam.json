@@ -1,0 +1,94 @@
+{
+  "id": "g1down-2026-u7-exam",
+  "title": "复习与关联挑战",
+  "bookId": "g1down-2026",
+  "unitNumber": 7,
+  "unitTitle": "复习与关联",
+  "unitLabel": "复习与关联",
+  "kpIndex": 5,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "正方形",
+      "difficulty": 1,
+      "explanation": "四条边一样长，四个角都和方格纸的角一样，这样的图形是正方形。",
+      "knowledge_point": "整理平面图形的辨认与拼组方法",
+      "options": [
+        "长方形（相邻两条边不一样长）",
+        "三角形",
+        "正方形",
+        "圆"
+      ],
+      "question": "一张纸片有四条一样长的边，四个角都和方格纸的角一样。它是什么图形？",
+      "type": "choice",
+      "id": 79001,
+      "score": 10
+    },
+    {
+      "answer": "5",
+      "difficulty": 1,
+      "explanation": "58由5个十和8个一组成，十位上的5表示5个十。",
+      "knowledge_point": "综合运用100以内数的读写、组成、顺序和比较",
+      "options": [],
+      "question": "58里面有几个十？",
+      "type": "calculation",
+      "id": 79002,
+      "score": 10
+    },
+    {
+      "answer": "82",
+      "difficulty": 2,
+      "explanation": "个位7＋5＝12，写2，向十位进1；十位3＋4＋1＝8，所以得82。",
+      "knowledge_point": "综合运用100以内口算与笔算加减法",
+      "options": [
+        "92",
+        "80",
+        "82",
+        "72"
+      ],
+      "question": "计算：37＋45＝？",
+      "type": "choice",
+      "id": 79003,
+      "score": 10
+    },
+    {
+      "answer": "11",
+      "difficulty": 1,
+      "explanation": "求小红比小明多几张，用32－21＝11。",
+      "knowledge_point": "根据数量关系解决求相差数和求未知数问题",
+      "options": [],
+      "question": "小明有21张贴纸，小红有32张。小红比小明多几张？",
+      "type": "calculation",
+      "id": 79004,
+      "score": 10
+    },
+    {
+      "answer": "40",
+      "difficulty": 2,
+      "explanation": "28＋12＝40，40小于50，不能减10元，应付40元。",
+      "knowledge_point": "结合购物情境解决简单的人民币计算问题",
+      "options": [],
+      "question": "商店规定：一次购物总价满50元减10元。小乐买一个28元的玩具和一本12元的书，一共应付多少元？",
+      "type": "calculation",
+      "id": 79005,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 2,
+      "explanation": "每张剪成2个三角形，2张共剪成2＋2＝4个三角形。",
+      "knowledge_point": "整理平面图形的辨认与拼组方法",
+      "options": [
+        "6",
+        "4",
+        "3",
+        "2"
+      ],
+      "question": "有2张正方形纸片。每张都沿连接两个相对顶点的直线剪开，分成2个三角形。一共得到几个三角形？",
+      "type": "choice",
+      "id": 79006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

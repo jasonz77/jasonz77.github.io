@@ -1,0 +1,98 @@
+{
+  "id": "english-g3up-54-luke-u3-exam",
+  "title": "第 3 单元挑战",
+  "bookId": "english-g3up-54-luke",
+  "unitNumber": 3,
+  "unitTitle": "Unit 3 Family",
+  "kpIndex": 4,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "家庭",
+      "difficulty": 1,
+      "explanation": "family表示“家庭”；母亲、父亲、兄弟分别对应mother、father、brother，均不符合题意。",
+      "knowledge_point": "This is my mother.",
+      "options": [
+        "母亲",
+        "家庭",
+        "父亲",
+        "兄弟"
+      ],
+      "question": "在“This is my family.”中，family的中文意思是什么？",
+      "type": "choice",
+      "id": 39001,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "sister表示姐姐或妹妹，brother才表示哥哥或弟弟。",
+      "knowledge_point": "This is my mother.",
+      "options": [],
+      "question": "判断：“This is my sister.”可以表示“这是我的弟弟”。",
+      "type": "true_false",
+      "id": 39002,
+      "score": 10
+    },
+    {
+      "answer": "She’s",
+      "difficulty": 2,
+      "explanation": "grandma是女性称谓，应用She’s；He’s用于男性，I am表示“我是”，This不含这里需要的is。",
+      "knowledge_point": "He’s my grandpa.",
+      "options": [
+        "He’s",
+        "I am",
+        "She’s",
+        "This"
+      ],
+      "question": "要表达“她是我的外婆”，在“____ my grandma.”中应填入哪一项？",
+      "type": "choice",
+      "id": 39003,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "He’s表示“他是”，I am表示“我是”，二者不能互换来表达同一意思。",
+      "knowledge_point": "He’s my grandpa.",
+      "options": [],
+      "question": "判断：介绍哥哥时，把“He’s my brother.”中的He’s换成I am，句意不变。",
+      "type": "true_false",
+      "id": 39004,
+      "score": 10
+    },
+    {
+      "answer": "她也是一位农民。",
+      "difficulty": 2,
+      "explanation": "She’s表示“她是”，farmer表示“农民”，too表示“也”；其余选项分别改变了职业、人物或遗漏了“也”。",
+      "knowledge_point": "She’s a doctor.",
+      "options": [
+        "她也是一位医生。",
+        "他也是一位农民。",
+        "她是一位农民。",
+        "她也是一位农民。"
+      ],
+      "question": "“She’s a farmer, too.”的完整中文意思是哪一项？",
+      "type": "choice",
+      "id": 39005,
+      "score": 10
+    },
+    {
+      "answer": "This is my mother. She’s a farmer.",
+      "difficulty": 3,
+      "explanation": "mother对应母亲，介绍她用She’s，farmer对应农民；其余选项分别错在称谓、代词或职业。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "This is my father. He’s a farmer.",
+        "This is my mother. He’s a farmer.",
+        "This is my mother. She’s a farmer.",
+        "This is my mother. She’s a doctor."
+      ],
+      "question": "小雨的妈妈是一位农民。小雨介绍“这是我的妈妈。她是一位农民”，应选择哪组英语句子？",
+      "type": "choice",
+      "id": 39006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

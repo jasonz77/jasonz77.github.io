@@ -1,0 +1,97 @@
+{
+  "id": "english-g5up-u6-kp4",
+  "title": "语音：字母组合ou的发音规律",
+  "bookId": "english-g5up",
+  "unitNumber": 6,
+  "unitTitle": "In a nature park",
+  "kpIndex": 3,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "house 和 mouse 中的 ou 都发 /aʊ/。",
+      "knowledge_point": "语音：字母组合ou的发音规律",
+      "options": [],
+      "question": "单词 house 和 mouse 中字母组合 ou 的发音是一样的。",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "count",
+      "difficulty": 1,
+      "explanation": "sound 和 count 中的 ou 都发 /aʊ/；young 和 touch 中发 /ʌ/，soup 中发 /uː/。",
+      "knowledge_point": "语音：字母组合ou的发音规律",
+      "options": [
+        "young",
+        "count",
+        "soup",
+        "touch"
+      ],
+      "question": "Which word has the same sound as “sound”?",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "mouse",
+      "difficulty": 1,
+      "explanation": "mouse 中的 ou 发 /aʊ/，与 house 中的 ou 发音相同。",
+      "knowledge_point": "语音：字母组合ou的发音规律",
+      "options": [
+        "young",
+        "mouse",
+        "soup",
+        "touch"
+      ],
+      "question": "Which word has the same sound as “house”?",
+      "score": 2,
+      "type": "choice",
+      "id": 27
+    },
+    {
+      "answer": "/ʌ/",
+      "difficulty": 1,
+      "explanation": "young 中的 ou 发 /ʌ/，例如 touch 中的 ou 也发这个音。",
+      "knowledge_point": "语音：字母组合ou的发音规律",
+      "options": [],
+      "question": "In the word “young”, ou is pronounced ______.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 28
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "soup 中的 ou 发 /uː/，而 house 中的 ou 发 /aʊ/，两者不同。",
+      "knowledge_point": "语音：字母组合ou的发音规律",
+      "options": [],
+      "question": "单词 soup 和 house 中字母组合 ou 的发音相同。",
+      "score": 2,
+      "type": "true_false",
+      "id": 29
+    },
+    {
+      "answer": "/aʊ/",
+      "difficulty": 2,
+      "explanation": "count 中的 ou 发 /aʊ/，与 sound、house 中的 ou 发音相同。",
+      "knowledge_point": "语音：字母组合ou的发音规律",
+      "options": [],
+      "question": "单词 count 中的 ou 发什么音？",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 30
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要认为字母组合 ou 在所有单词中都发同一个音。",
+      "注意区分 /aʊ/（如 house）和 /ʌ/（如 young）、/uː/（如 soup）。"
+    ],
+    "core_concept": "字母组合 ou 在不同单词中可以发不同的音。五年级常见发音有：/aʊ/，如 house、mouse、sound、count；/ʌ/，如 young、touch；/uː/，如 soup。可以通过比较熟悉的单词来辨认 ou 的发音。",
+    "key_formula": "ou 常见发音：/aʊ/（house, mouse, sound）；/ʌ/（young, touch）；/uː/（soup）。",
+    "point": "语音：字母组合ou的发音规律",
+    "tips": "学习时把发音相同的单词归类朗读，例如 house、mouse、sound、count；遇到新单词时，结合单词记忆，不要只凭 ou 的拼写猜发音。"
+  }
+}

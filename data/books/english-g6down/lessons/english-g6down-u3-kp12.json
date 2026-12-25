@@ -1,0 +1,93 @@
+{
+  "id": "english-g6down-u3-kp12",
+  "title": "动词过去式",
+  "bookId": "english-g6down",
+  "unitNumber": 3,
+  "unitTitle": "Unit 3 Where did you go?",
+  "kpIndex": 11,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "rode",
+      "difficulty": 1,
+      "explanation": "last Saturday 表示过去的时间，ride 的过去式是 rode。",
+      "knowledge_point": "动词过去式",
+      "options": [
+        "ride",
+        "rode",
+        "rid",
+        "rides"
+      ],
+      "question": "I ___ a horse last Saturday.",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "ate",
+      "difficulty": 2,
+      "explanation": "last night 表示过去，eat 的过去式是 ate。",
+      "knowledge_point": "动词过去式",
+      "options": [],
+      "question": "We ___ (eat) fresh food last night.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 17
+    },
+    {
+      "answer": "saw",
+      "difficulty": 2,
+      "explanation": "yesterday 表示过去，see 的过去式是 saw。",
+      "knowledge_point": "动词过去式",
+      "options": [],
+      "question": "She ___ (see) a film yesterday.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 19
+    },
+    {
+      "answer": "played",
+      "difficulty": 1,
+      "explanation": "yesterday 表示过去。play 是规则动词，直接在词尾加 -ed，变为 played。",
+      "knowledge_point": "动词过去式",
+      "options": [],
+      "question": "Tom ___ (play) football yesterday.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 81
+    },
+    {
+      "answer": "went",
+      "difficulty": 2,
+      "explanation": "last weekend 表示过去，go 是不规则动词，过去式是 went。",
+      "knowledge_point": "动词过去式",
+      "options": [],
+      "question": "They ___ (go) to the park last weekend.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 82
+    },
+    {
+      "answer": "didn't watch",
+      "difficulty": 2,
+      "explanation": "描述过去的否定动作时，用 didn't + 动词原形，因此填 didn't watch，而不是 didn't watched。",
+      "knowledge_point": "动词过去式",
+      "options": [],
+      "question": "I ___ (not watch) TV last night.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 83
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要给所有动词都直接加 -ed；不规则动词有各自的过去式。",
+      "注意区分动词原形和过去式，例如 go 的过去式是 went，不是 goed。",
+      "句子中有明确的过去时间时，动词通常要用过去式。"
+    ],
+    "core_concept": "动词过去式用于描述过去发生的动作或状态。常见过去时间提示词有 yesterday、last night、last week、ago 等。规则动词通常在词尾加 -ed；不规则动词需要记住其特殊变化。",
+    "key_formula": "过去发生的动作：主语 + 动词过去式 + 其他；规则动词通常加 -ed，不规则动词按其变化形式使用。",
+    "point": "动词过去式",
+    "tips": "先找句中的过去时间提示词，再判断动词应使用过去式。规则动词通常直接加 -ed，如 play → played；以不发音的 e 结尾通常加 -d，如 live → lived；部分动词需变 y 为 i 再加 -ed，如 study → studied。常见不规则变化包括 go → went、eat → ate、see → saw、ride → rode。"
+  }
+}

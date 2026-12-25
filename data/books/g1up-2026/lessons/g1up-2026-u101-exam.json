@@ -1,0 +1,99 @@
+{
+  "id": "g1up-2026-u101-exam",
+  "title": "数学游戏挑战",
+  "bookId": "g1up-2026",
+  "unitNumber": 101,
+  "unitTitle": "数学游戏",
+  "unitLabel": "起始活动",
+  "kpIndex": 4,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "从右边数第3个",
+      "difficulty": 2,
+      "explanation": "从右边开始，依次是小宁、小河、小竹，所以小竹是从右边数第3个。",
+      "knowledge_point": "在校园和教室里发现数学",
+      "options": [
+        "从右边数第4个",
+        "从右边数第1个",
+        "从右边数第3个",
+        "从右边数第2个"
+      ],
+      "question": "4个孩子面向黑板站成一排。从他们的左边到右边，依次是小禾、小竹、小河、小宁。从他们的右边开始数，小竹在第几个？",
+      "type": "choice",
+      "id": 1019001,
+      "score": 10
+    },
+    {
+      "answer": "圆形",
+      "difficulty": 2,
+      "explanation": "两张卡片的颜色不同，但题目说明它们都是圆形。",
+      "knowledge_point": "观察和辨认物品的形状",
+      "options": [
+        "三角形",
+        "圆形",
+        "圆柱",
+        "长方形"
+      ],
+      "question": "小桃拿着一张红色圆形卡片，小树拿着一张蓝色圆形卡片。这两张卡片的形状都是什么？",
+      "type": "choice",
+      "id": 1019002,
+      "score": 10
+    },
+    {
+      "answer": "5",
+      "difficulty": 2,
+      "explanation": "先数左边的2条，再接着数右边的3条，数到3、4、5，一共有5条。",
+      "knowledge_point": "数一数并说出物品的数量",
+      "options": [],
+      "question": "鱼缸左边有2条鱼，右边有3条鱼，没有其他鱼。鱼缸里一共有几条鱼？",
+      "type": "calculation",
+      "id": 1019003,
+      "score": 10
+    },
+    {
+      "answer": "小帆",
+      "difficulty": 2,
+      "explanation": "要求笔袋在右上角。只有小帆按这个位置放好了。",
+      "knowledge_point": "数学学习准备与课堂常规",
+      "options": [
+        "小雨",
+        "小贝",
+        "小石",
+        "小帆"
+      ],
+      "question": "老师要求：“坐好后，以自己的左右为准，把笔袋放在桌面右上角。”小帆放在右上角，小雨放在左上角，小贝放在右下角，小石放在左下角。谁放对了？",
+      "type": "choice",
+      "id": 1019004,
+      "score": 10
+    },
+    {
+      "answer": "2",
+      "difficulty": 2,
+      "explanation": "先给4个班各配一面旗，还有2个班没有旗，所以还差2面。",
+      "knowledge_point": "数一数并说出物品的数量",
+      "options": [],
+      "question": "一年级有6个班，每班需要一面小旗。老师已有4面小旗，还差几面？",
+      "type": "calculation",
+      "id": 1019005,
+      "score": 10
+    },
+    {
+      "answer": "先举起右手，等老师请自己再说",
+      "difficulty": 2,
+      "explanation": "题目要求先举右手，再等老师请自己。第一个做法符合这两个要求。",
+      "knowledge_point": "数学学习准备与课堂常规",
+      "options": [
+        "先离开座位，再说",
+        "不举手，直接大声说",
+        "先举起右手，等老师请自己再说",
+        "一边和同桌聊天，一边说"
+      ],
+      "question": "课堂要求：发言先举右手，老师请到自己后再说。小苗想告诉大家自己的数数方法，应该怎样做？",
+      "type": "choice",
+      "id": 1019006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

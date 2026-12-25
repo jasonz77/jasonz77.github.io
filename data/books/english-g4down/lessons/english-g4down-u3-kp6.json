@@ -1,0 +1,92 @@
+{
+  "id": "english-g4down-u3-kp6",
+  "title": "Grammar usage",
+  "bookId": "english-g4down",
+  "unitNumber": 3,
+  "unitTitle": "Weather",
+  "kpIndex": 5,
+  "kpTotal": 16,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "“What is the weather like?”是询问天气情况的常用表达。",
+      "knowledge_point": "Grammar usage",
+      "options": [],
+      "question": "询问天气可以用“What is the weather like?”",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "C",
+      "difficulty": 1,
+      "explanation": "主语是第三人称单数的“He”，一般现在时动词“like”要加 -s，变为“likes”。",
+      "knowledge_point": "Grammar usage",
+      "options": [
+        "like",
+        "likes",
+        "liking"
+      ],
+      "question": "Choose the correct word: He ___ apples.",
+      "score": 2,
+      "type": "choice",
+      "id": 45
+    },
+    {
+      "answer": "Does",
+      "difficulty": 2,
+      "explanation": "主语“she”是第三人称单数，一般现在时疑问句用“Does”开头；助动词后面的动词用原形“play”。",
+      "knowledge_point": "Grammar usage",
+      "options": [],
+      "question": "___ she play football after school?",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 46
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "句子主语是“I”，对应的 be 动词是“am”，所以“I am a student.”正确。",
+      "knowledge_point": "Grammar usage",
+      "options": [],
+      "question": "“I am a student.”是正确的句子。",
+      "score": 2,
+      "type": "true_false",
+      "id": 47
+    },
+    {
+      "answer": "goes",
+      "difficulty": 2,
+      "explanation": "主语“My brother”是第三人称单数；一般现在时中，“go”要加 -es，变为“goes”。",
+      "knowledge_point": "Grammar usage",
+      "options": [],
+      "question": "Complete the sentence: My brother ___ to school by bus every day. (go)",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 48
+    },
+    {
+      "answer": "does not like",
+      "difficulty": 3,
+      "explanation": "主语“Tom”是第三人称单数，否定句使用“does not”；助动词“does”后面的行为动词用原形“like”。",
+      "knowledge_point": "Grammar usage",
+      "options": [],
+      "question": "Complete the sentence: Tom ___ milk. (not like)",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 49
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "第三人称单数主语后，动词常需加 -s 或 -es。",
+      "询问天气时，注意使用“What is the weather like?”或“How is the weather?”，不能遗漏 be 动词。",
+      "一般疑问句通常要把 be 动词或助动词放到主语前。"
+    ],
+    "core_concept": "英语语法帮助我们正确组织单词和句子。本课练习常见的日常表达、一般疑问句和第三人称单数动词形式。",
+    "key_formula": "What is the weather like? = How is the weather?；一般现在时中，主语为 he、she、it 或单数名词时，行为动词通常加 -s 或 -es。",
+    "point": "Grammar usage",
+    "tips": "先找句子的主语，再判断动词形式；提问时留意句首是否需要使用 be 动词或助动词。读完整句话，检查语序和动词是否匹配。"
+  }
+}

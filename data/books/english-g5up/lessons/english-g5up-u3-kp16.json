@@ -1,0 +1,101 @@
+{
+  "id": "english-g5up-u3-kp16",
+  "title": "句意理解",
+  "bookId": "english-g5up",
+  "unitNumber": 3,
+  "unitTitle": "What would you like?",
+  "kpIndex": 15,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "salty",
+      "difficulty": 2,
+      "explanation": "句子说鱼太咸了，所以需要水。salty 意为“咸的”。",
+      "knowledge_point": "句意理解",
+      "options": [
+        "sweet",
+        "salty",
+        "fresh",
+        "delicious"
+      ],
+      "question": "The fish is too _____. Please give me some water.",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "句子说今天很冷，因此人们穿上了外套。wear 意为“穿”。",
+      "knowledge_point": "句意理解",
+      "options": [
+        "A. It is very hot today.",
+        "B. It is very cold today.",
+        "C. It is time to go to bed.",
+        "D. The sun is very bright."
+      ],
+      "question": "People are wearing coats. Which sentence best explains why?",
+      "score": 5,
+      "type": "choice",
+      "id": 98
+    },
+    {
+      "answer": "T",
+      "difficulty": 1,
+      "explanation": "句子说莉莉六点半起床，意思是她早晨起床的时间是六点半。",
+      "knowledge_point": "句意理解",
+      "options": [
+        "T",
+        "F"
+      ],
+      "question": "Lily gets up at half past six. This means Lily wakes up at 6:30 in the morning.",
+      "score": 5,
+      "type": "true_false",
+      "id": 99
+    },
+    {
+      "answer": "because",
+      "difficulty": 2,
+      "explanation": "后半句说明了汤姆喜欢狗的原因，因此用 because（因为）连接。",
+      "knowledge_point": "句意理解",
+      "options": [],
+      "question": "Tom likes dogs _____ they are friendly.（汤姆喜欢狗，因为它们很友好。）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 100
+    },
+    {
+      "answer": "窗户是开着的。",
+      "difficulty": 2,
+      "explanation": "The window 是“窗户”，is open 是“是开着的”。整句话描述窗户当前的状态。",
+      "knowledge_point": "句意理解",
+      "options": [],
+      "question": "请写出句子的意思：The window is open.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 101
+    },
+    {
+      "answer": "她的书包在桌子下面。",
+      "difficulty": 2,
+      "explanation": "Her bag 表示“她的书包”，under the desk 表示“在桌子下面”。",
+      "knowledge_point": "句意理解",
+      "options": [],
+      "question": "Where is her bag? Her bag is under the desk. 请用中文回答。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 102
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只认识单词，却没有结合整句话理解意思。",
+      "忽略句子中的线索词，如 too、because、but 等。",
+      "没有读懂前后句之间的因果或转折关系。"
+    ],
+    "core_concept": "句意理解是结合句子中的词汇、语法和上下文线索，判断句子表达的整体意思，并据此选择或回答。",
+    "key_formula": "先读懂关键词，再寻找上下文线索，最后判断整句意思。",
+    "point": "句意理解",
+    "tips": "遇到选择题时，先把句子完整读一遍，再逐个代入选项检查是否合乎情境。"
+  }
+}

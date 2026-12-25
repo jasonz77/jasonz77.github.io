@@ -1,0 +1,103 @@
+{
+  "id": "english-g3up-2026-u4-exam",
+  "title": "第 4 单元挑战",
+  "bookId": "english-g3up-2026",
+  "unitNumber": 4,
+  "unitTitle": "Plants around us",
+  "kpIndex": 4,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "Do",
+      "difficulty": 1,
+      "explanation": "询问对方是否喜欢葡萄，用“Do you like grapes?”，句首应填Do。",
+      "knowledge_point": "水果喜好与一般疑问句",
+      "options": [
+        "Is",
+        "Are",
+        "Do",
+        "Am"
+      ],
+      "question": "选择正确的词补全问句：____ you like grapes?",
+      "type": "choice",
+      "id": 49001,
+      "score": 10
+    },
+    {
+      "answer": "water",
+      "difficulty": 2,
+      "explanation": "题干列出植物需要空气、水和阳光，已有空气和阳光，缺少的是水。",
+      "knowledge_point": "植物的需要与照料",
+      "options": [
+        "a book",
+        "water",
+        "juice",
+        "a toy"
+      ],
+      "question": "Plants need air, water and sun. A plant has air and sun, but no water. What is missing?",
+      "type": "choice",
+      "id": 49002,
+      "score": 10
+    },
+    {
+      "answer": "M—m, N—n, O—o, P—p",
+      "difficulty": 2,
+      "explanation": "M、N、O、P对应的小写字母依次是m、n、o、p，其他选项都有配对错误。",
+      "knowledge_point": "字母Mm—Pp的音形与发音",
+      "options": [
+        "M—n, N—m, O—o, P—p",
+        "M—m, N—n, O—o, P—p",
+        "M—p, N—o, O—n, P—m",
+        "M—m, N—n, O—p, P—o"
+      ],
+      "question": "哪一组大小写字母全部配对正确？",
+      "type": "choice",
+      "id": 49003,
+      "score": 10
+    },
+    {
+      "answer": "People help plants.",
+      "difficulty": 2,
+      "explanation": "孩子们给花浇水，是人帮助植物；题干没有描述植物给人提供东西。",
+      "knowledge_point": "植物与人的相互帮助",
+      "options": [
+        "People help plants.",
+        "Plants give people fresh air.",
+        "Plants give people fruit.",
+        "Plants give people flowers."
+      ],
+      "question": "The children water the flowers in the school garden. 这句话直接描述了哪一种帮助？",
+      "type": "choice",
+      "id": 49004,
+      "score": 10
+    },
+    {
+      "answer": "No, I don't.",
+      "difficulty": 2,
+      "explanation": "题干明确说你不喜欢香蕉，所以要用“No, I don't.”作否定回答。",
+      "knowledge_point": "水果喜好与一般疑问句",
+      "options": [
+        "No, I am not.",
+        "No, I don't.",
+        "Yes, I do.",
+        "Yes, I am."
+      ],
+      "question": "你不喜欢香蕉，但喜欢苹果。补全对话：A: Do you like bananas? B: ____ I like apples.",
+      "type": "choice",
+      "id": 49005,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "故事既写家人给树浇水，也写树给家人苹果，因此双方都提供了帮助，不是只有树在帮助人。",
+      "knowledge_point": "植物与人的相互帮助",
+      "options": [],
+      "question": "阅读：A family waters an apple tree. Later, the tree gives the family apples. 判断：“这段话只说明树帮助家人，没有说明家人帮助树。”对还是错？",
+      "type": "true_false",
+      "id": 49006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

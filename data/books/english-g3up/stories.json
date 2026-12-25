@@ -1,0 +1,781 @@
+{
+  "bookId": "english-g3up",
+  "subject": "english",
+  "textbook": "英语三年级上册",
+  "stories": [
+    {
+      "id": "english-g3up-s1",
+      "bookId": "english-g3up",
+      "unitNumber": 1,
+      "unitTitle": "Hello!",
+      "storyIndex": 1,
+      "title": "A New Friend",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Hello!"
+        },
+        {
+          "text": "I'm Zoom."
+        },
+        {
+          "text": "Hi!"
+        },
+        {
+          "text": "I'm Zip."
+        },
+        {
+          "text": "I have a pencil."
+        },
+        {
+          "text": "Wait!"
+        },
+        {
+          "text": "I have a ruler, too."
+        },
+        {
+          "text": "We are friends."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "Zip has a pencil.",
+          "options": [],
+          "answer": "True",
+          "explanation": "In the story, Zip says 'I have a pencil.'"
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "What is the name of the first character?",
+          "options": [
+            "Zip",
+            "Zoom",
+            "Sarah",
+            "Mike"
+          ],
+          "answer": "Zoom",
+          "explanation": "The first character introduces himself saying 'I'm Zoom.'"
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "Zip has a pencil and a ___.",
+          "options": [],
+          "answer": "ruler",
+          "explanation": "Zip mentions having both a pencil and a ruler."
+        }
+      ]
+    },
+    {
+      "id": "english-g3up-s2",
+      "bookId": "english-g3up",
+      "unitNumber": 1,
+      "unitTitle": "Hello!",
+      "storyIndex": 2,
+      "title": "The Magic Bag",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Hello, I'm Wu Binbin."
+        },
+        {
+          "text": "Look!"
+        },
+        {
+          "text": "I have a bag."
+        },
+        {
+          "text": "I have an eraser."
+        },
+        {
+          "text": "I have a crayon."
+        },
+        {
+          "text": "My name's John."
+        },
+        {
+          "text": "I have a book."
+        },
+        {
+          "text": "Let's play!"
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "Wu Binbin has an eraser.",
+          "options": [],
+          "answer": "True",
+          "explanation": "The text says 'I have an eraser' after Wu Binbin introduces himself."
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "What does John have?",
+          "options": [
+            "a pencil",
+            "a ruler",
+            "a book",
+            "a pen"
+          ],
+          "answer": "a book",
+          "explanation": "The story states: 'My name's John. I have a book.'"
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "Wu Binbin has a bag and a ___.",
+          "options": [],
+          "answer": "crayon",
+          "explanation": "Wu Binbin mentions having a bag, an eraser, and a crayon."
+        }
+      ]
+    },
+    {
+      "id": "english-g3up-s3",
+      "bookId": "english-g3up",
+      "unitNumber": 2,
+      "unitTitle": "Colours",
+      "storyIndex": 1,
+      "title": "A Colorful Gift",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "This is Mr. Duck."
+        },
+        {
+          "text": "Mr. Duck has a big bag."
+        },
+        {
+          "text": "He has a red apple."
+        },
+        {
+          "text": "He has a yellow banana."
+        },
+        {
+          "text": "Look! A green bag is for Ant."
+        },
+        {
+          "text": "Nice to meet you, Mr. Duck."
+        },
+        {
+          "text": "Nice to meet you, too."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "The apple is green.",
+          "options": [],
+          "answer": "False",
+          "explanation": "The story says the apple is red."
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "What color is the bag for Ant?",
+          "options": [
+            "red",
+            "yellow",
+            "green",
+            "blue"
+          ],
+          "answer": "green",
+          "explanation": "The text states 'A green bag is for Ant'."
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "When meeting Mr. Duck, Ant says: \"______ to meet you.\"",
+          "options": [],
+          "answer": "Nice",
+          "explanation": "The polite greeting used in the story is 'Nice to meet you'."
+        }
+      ]
+    },
+    {
+      "id": "english-g3up-s4",
+      "bookId": "english-g3up",
+      "unitNumber": 2,
+      "unitTitle": "Colours",
+      "storyIndex": 2,
+      "title": "Sarah's New Friends",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Good morning, Mom."
+        },
+        {
+          "text": "This is Wu Binbin."
+        },
+        {
+          "text": "He has a blue book."
+        },
+        {
+          "text": "He has a black pen."
+        },
+        {
+          "text": "Look, I have a white cat."
+        },
+        {
+          "text": "The cat likes the orange ball."
+        },
+        {
+          "text": "Brown is the pup, Ben."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "Wu Binbin has a blue book.",
+          "options": [],
+          "answer": "True",
+          "explanation": "The story mentions 'He has a blue book' referring to Wu Binbin."
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "What color is the cat?",
+          "options": [
+            "blue",
+            "white",
+            "black",
+            "orange"
+          ],
+          "answer": "white",
+          "explanation": "The sentence 'I have a white cat' confirms the color."
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "The cat likes the ______ ball.",
+          "options": [],
+          "answer": "orange",
+          "explanation": "According to the story, the cat likes the orange ball."
+        }
+      ]
+    },
+    {
+      "id": "english-g3up-s5",
+      "bookId": "english-g3up",
+      "unitNumber": 3,
+      "unitTitle": "Look at me!",
+      "storyIndex": 1,
+      "title": "A Funny Robot",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "I have a robot friend."
+        },
+        {
+          "text": "His name is Zip."
+        },
+        {
+          "text": "Look at me, Zip!"
+        },
+        {
+          "text": "Touch your nose, Zip."
+        },
+        {
+          "text": "Zip touches his big ear."
+        },
+        {
+          "text": "No, that is not your nose!"
+        },
+        {
+          "text": "Zip looks at his face and smiles."
+        },
+        {
+          "text": "We are very happy today."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "The robot's name is Zip.",
+          "options": [],
+          "answer": "True",
+          "explanation": "The second sentence says 'His name is Zip.'"
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "What does Zip touch first in the story?",
+          "options": [
+            "his nose",
+            "his big ear",
+            "his hand",
+            "his leg"
+          ],
+          "answer": "his big ear",
+          "explanation": "The story says 'Zip touches his big ear' when asked to touch his nose."
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "Zip looks at his ___ and smiles.",
+          "options": [],
+          "answer": "face",
+          "explanation": "The seventh sentence states 'Zip looks at his face and smiles.'"
+        }
+      ]
+    },
+    {
+      "id": "english-g3up-s6",
+      "bookId": "english-g3up",
+      "unitNumber": 3,
+      "unitTitle": "Look at me!",
+      "storyIndex": 2,
+      "title": "Hello, Mr. Elephant",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Good morning, Mr. Elephant."
+        },
+        {
+          "text": "How are you today?"
+        },
+        {
+          "text": "I'm fine, thank you."
+        },
+        {
+          "text": "Look at your big body."
+        },
+        {
+          "text": "Shake your head, Mr. Elephant."
+        },
+        {
+          "text": "Wave your hand and say hello."
+        },
+        {
+          "text": "I have an egg for you."
+        },
+        {
+          "text": "It is a nice day."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "The elephant is not fine today.",
+          "options": [],
+          "answer": "False",
+          "explanation": "The elephant says 'I'm fine, thank you.'"
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "What should the elephant shake?",
+          "options": [
+            "his foot",
+            "his arm",
+            "his head",
+            "his nose"
+          ],
+          "answer": "his head",
+          "explanation": "The fifth sentence is 'Shake your head, Mr. Elephant.'"
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "I have an ___ for the elephant.",
+          "options": [],
+          "answer": "egg",
+          "explanation": "The seventh sentence states 'I have an egg for you.'"
+        }
+      ]
+    },
+    {
+      "id": "english-g3up-s7",
+      "bookId": "english-g3up",
+      "unitNumber": 4,
+      "unitTitle": "We love animals",
+      "storyIndex": 1,
+      "title": "A Day at the Zoo",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Open your eyes, Zoom!"
+        },
+        {
+          "text": "Look, what's this?"
+        },
+        {
+          "text": "It is a fat pig."
+        },
+        {
+          "text": "Look, what's that?"
+        },
+        {
+          "text": "It is a big elephant."
+        },
+        {
+          "text": "A small bird is in my hand."
+        },
+        {
+          "text": "I like the blue bird."
+        },
+        {
+          "text": "We love animals!"
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "The pig is fat.",
+          "options": [],
+          "answer": "True",
+          "explanation": "The story says 'It is a fat pig.'"
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "What is that far away?",
+          "options": [
+            "A fat pig",
+            "A big elephant",
+            "A small bear",
+            "A green duck"
+          ],
+          "answer": "A big elephant",
+          "explanation": "The character asks 'What's that?' and the answer is 'It is a big elephant.'"
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "What is in the hand?",
+          "options": [],
+          "answer": "A small bird",
+          "explanation": "The text states 'A small bird is in my hand.'"
+        }
+      ]
+    },
+    {
+      "id": "english-g3up-s8",
+      "bookId": "english-g3up",
+      "unitNumber": 4,
+      "unitTitle": "We love animals",
+      "storyIndex": 2,
+      "title": "Old Macdonald's Fun",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Hello, I am Old Macdonald."
+        },
+        {
+          "text": "Look at my duck."
+        },
+        {
+          "text": "It is yellow and funny."
+        },
+        {
+          "text": "What's this under the tree?"
+        },
+        {
+          "text": "It is a cute panda."
+        },
+        {
+          "text": "A monkey is on the bag."
+        },
+        {
+          "text": "I see a tiger too."
+        },
+        {
+          "text": "I love my animals."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "The panda is on the bag.",
+          "options": [],
+          "answer": "False",
+          "explanation": "The monkey is on the bag, not the panda."
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "What color is the duck?",
+          "options": [
+            "It is red.",
+            "It is blue.",
+            "It is yellow.",
+            "It is black."
+          ],
+          "answer": "It is yellow.",
+          "explanation": "The story describes the duck as 'yellow and funny'."
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "What is under the tree?",
+          "options": [],
+          "answer": "A cute panda",
+          "explanation": "The story says 'It is a cute panda' is under the tree."
+        }
+      ]
+    },
+    {
+      "id": "english-g3up-s9",
+      "bookId": "english-g3up",
+      "unitNumber": 5,
+      "unitTitle": "Let's eat!",
+      "storyIndex": 1,
+      "title": "A Hungry Morning",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "It is morning."
+        },
+        {
+          "text": "Mike is hungry."
+        },
+        {
+          "text": "He sees some food."
+        },
+        {
+          "text": "I'd like some bread and milk."
+        },
+        {
+          "text": "Here you are, Mike."
+        },
+        {
+          "text": "Thank you, Mum."
+        },
+        {
+          "text": "I like eggs, too."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "Mike is hungry in the morning.",
+          "options": [],
+          "answer": "True",
+          "explanation": "The story says 'It is morning' and 'Mike is hungry'."
+        },
+        {
+          "id": 2,
+          "type": "fill_blank_text",
+          "question": "Mike would like some milk and ______.",
+          "options": [],
+          "answer": "bread",
+          "explanation": "In the story, Mike says 'I'd like some bread and milk'."
+        },
+        {
+          "id": 3,
+          "type": "choice",
+          "question": "What else does Mike like?",
+          "options": [
+            "fish",
+            "rice",
+            "eggs",
+            "juice"
+          ],
+          "answer": "eggs",
+          "explanation": "The last sentence says 'I like eggs, too.'"
+        }
+      ]
+    },
+    {
+      "id": "english-g3up-s10",
+      "bookId": "english-g3up",
+      "unitNumber": 5,
+      "unitTitle": "Let's eat!",
+      "storyIndex": 2,
+      "title": "Sarah and the Juice",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Sarah is at a party."
+        },
+        {
+          "text": "She is very thirsty."
+        },
+        {
+          "text": "Can I have some juice, please?"
+        },
+        {
+          "text": "Yes."
+        },
+        {
+          "text": "Have some juice and cake."
+        },
+        {
+          "text": "I like juice very much."
+        },
+        {
+          "text": "Drink some water, too."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "choice",
+          "question": "Where is Sarah?",
+          "options": [
+            "at school",
+            "at a party",
+            "at home",
+            "in the park"
+          ],
+          "answer": "at a party",
+          "explanation": "The first sentence says 'Sarah is at a party'."
+        },
+        {
+          "id": 2,
+          "type": "true_false",
+          "question": "Sarah does not like juice.",
+          "options": [],
+          "answer": "False",
+          "explanation": "Sarah says 'I like juice very much'."
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "Sarah is told to drink some ______.",
+          "options": [],
+          "answer": "water",
+          "explanation": "The last sentence suggests to 'Drink some water, too'."
+        }
+      ]
+    },
+    {
+      "id": "english-g3up-s11",
+      "bookId": "english-g3up",
+      "unitNumber": 6,
+      "unitTitle": "Happy birthday!",
+      "storyIndex": 1,
+      "title": "Sam's Birthday Party",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Today is Sam's birthday."
+        },
+        {
+          "text": "He is very happy."
+        },
+        {
+          "text": "\"How old are you?\" asks Kate."
+        },
+        {
+          "text": "\"I am seven,\" Sam says."
+        },
+        {
+          "text": "Kate gives him eight gifts."
+        },
+        {
+          "text": "\"Happy birthday!\" says Kate."
+        },
+        {
+          "text": "They see a big umbrella."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "Sam is eight years old.",
+          "options": [],
+          "answer": "False",
+          "explanation": "Sam says, 'I am seven.'"
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "What does Kate say to Sam?",
+          "options": [
+            "How are you?",
+            "Happy birthday!",
+            "Thank you.",
+            "Good morning."
+          ],
+          "answer": "Happy birthday!",
+          "explanation": "In the story, Kate says 'Happy birthday!' to Sam."
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "Kate gives Sam how many gifts?",
+          "options": [],
+          "answer": "eight",
+          "explanation": "The text says 'Kate gives him eight gifts.'"
+        }
+      ]
+    },
+    {
+      "id": "english-g3up-s12",
+      "bookId": "english-g3up",
+      "unitNumber": 6,
+      "unitTitle": "Happy birthday!",
+      "storyIndex": 2,
+      "title": "Numbers in the Zoo",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Look at the zoo."
+        },
+        {
+          "text": "I see six tigers."
+        },
+        {
+          "text": "I see nine ducks."
+        },
+        {
+          "text": "I see ten pandas."
+        },
+        {
+          "text": "The pandas have a cake."
+        },
+        {
+          "text": "It is the panda's birthday."
+        },
+        {
+          "text": "The pandas like the yellow yo-yo."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "The pandas have a cake.",
+          "options": [],
+          "answer": "True",
+          "explanation": "The story mentions the pandas have a cake for the birthday."
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "How many ducks are in the zoo?",
+          "options": [
+            "six",
+            "seven",
+            "eight",
+            "nine"
+          ],
+          "answer": "nine",
+          "explanation": "The story explicitly states 'I see nine ducks.'"
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "What color is the yo-yo?",
+          "options": [],
+          "answer": "yellow",
+          "explanation": "The last sentence describes the yo-yo as yellow."
+        }
+      ]
+    }
+  ]
+}

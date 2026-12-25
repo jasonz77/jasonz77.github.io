@@ -1,0 +1,88 @@
+{
+  "id": "g3up-54-qingdao-u5-exam",
+  "title": "第 5 单元挑战",
+  "bookId": "g3up-54-qingdao",
+  "unitNumber": 5,
+  "unitTitle": "五 美化校园——图形的周长",
+  "kpIndex": 8,
+  "kpTotal": 8,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "描两圈会把边界的长度重复计算一次，所得长度是周长的2倍。",
+      "knowledge_point": "认识周长",
+      "options": [],
+      "question": "沿一个封闭图形的外边界连续描两圈，描过的总长度就是这个图形的周长。判断对错。",
+      "type": "true_false",
+      "id": 59001,
+      "score": 10
+    },
+    {
+      "answer": "乙路线",
+      "difficulty": 2,
+      "explanation": "甲路线长6+4+5=15千米，乙路线长3+7+6=16千米。16大于15，所以乙路线更长。",
+      "knowledge_point": "路线长度的比较",
+      "options": [
+        "两条路线一样长",
+        "给出的数据不足以比较",
+        "乙路线",
+        "甲路线"
+      ],
+      "question": "甲路线依次经过6千米、4千米、5千米的三段道路；乙路线依次经过3千米、7千米、6千米的三段道路。哪条路线更长？",
+      "type": "choice",
+      "id": 59002,
+      "score": 10
+    },
+    {
+      "answer": "42",
+      "difficulty": 2,
+      "explanation": "每个灯罩需要38厘米，6个需要38×6=228厘米。金线长270厘米，剩下270－228=42厘米。",
+      "knowledge_point": "测量与计算周长",
+      "options": [],
+      "question": "每个灯罩下沿一周长38厘米。给6个这样的灯罩各装饰一圈金线，接头不重叠，也无损耗。原有270厘米金线，用完后剩多少厘米？只写数值。",
+      "type": "calculation",
+      "id": 59003,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 2,
+      "explanation": "甲路线长8+5+4=17千米，乙路线长8+2+3=13千米，相差17－13=4千米。公共路段在两条路线中分别计入一次。",
+      "knowledge_point": "路线长度的比较",
+      "options": [],
+      "question": "甲、乙两条路线都先经过同一段8千米的道路，各经过一次。之后甲路线再走5千米和4千米，乙路线再走2千米和3千米。甲路线比乙路线长多少千米？只写数值。",
+      "type": "calculation",
+      "id": 59004,
+      "score": 10
+    },
+    {
+      "answer": "38",
+      "difficulty": 1,
+      "explanation": "长方形周长为（13+6）×2=38米。",
+      "knowledge_point": "长方形的周长",
+      "options": [],
+      "question": "一个长方形花坛长13米、宽6米，沿四边围一圈护栏，不留缺口。需要多少米护栏？只写数值。",
+      "type": "calculation",
+      "id": 59005,
+      "score": 10
+    },
+    {
+      "answer": "记录实际测得的各段长度，检查后求和",
+      "difficulty": 2,
+      "explanation": "测量结果应如实记录。估计值与测量值不同，应检查测量和记录过程，不能为了接近估计值而改动数据。",
+      "knowledge_point": "课外实践：测量校园周长",
+      "options": [
+        "只记录最长的一段作为周长",
+        "记录实际测得的各段长度，检查后求和",
+        "把每段长度都改成估计值",
+        "删掉较短的边界，使结果接近估计值"
+      ],
+      "question": "小组估计花坛周长是30米，实际逐段测量后发现结果可能不是30米。下面哪种做法正确？",
+      "type": "choice",
+      "id": 59006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

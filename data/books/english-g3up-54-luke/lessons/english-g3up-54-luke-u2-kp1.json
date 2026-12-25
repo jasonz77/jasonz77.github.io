@@ -1,0 +1,109 @@
+{
+  "id": "english-g3up-54-luke-u2-kp1",
+  "title": "Lesson 1 This is Wang Hong.",
+  "bookId": "english-g3up-54-luke",
+  "unitNumber": 2,
+  "unitTitle": "Unit 2 Introduction",
+  "kpIndex": 0,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "This is Amy.",
+      "difficulty": 1,
+      "explanation": "This is Amy.表示“这是Amy”。My name’s Amy.是说自己的名字；另两项分别询问姓名和邀请一起玩。",
+      "knowledge_point": "Lesson 1 This is Wang Hong.",
+      "options": [
+        "This is Amy.",
+        "My name’s Amy.",
+        "What’s your name?",
+        "Let’s play!"
+      ],
+      "question": "哪句话的意思是“这是Amy”？",
+      "type": "choice",
+      "id": 20001,
+      "score": 10
+    },
+    {
+      "answer": "Good morning.",
+      "difficulty": 1,
+      "explanation": "Good morning.明确表示“早上好”。Good afternoon.表示“下午好”；其余两项分别表示初次见面的问候和接受邀请。",
+      "knowledge_point": "Lesson 1 This is Wang Hong.",
+      "options": [
+        "Good afternoon.",
+        "Nice to meet you.",
+        "Good morning.",
+        "OK!"
+      ],
+      "question": "早晨见到同学，哪句话明确表示“早上好”？",
+      "type": "choice",
+      "id": 20002,
+      "score": 10
+    },
+    {
+      "answer": "Hello, Ben.",
+      "difficulty": 1,
+      "explanation": "Hello, Ben.是直接向Ben问好。Hello, Amy.叫错了问候对象；This is Ben.用于介绍Ben；My name’s Ben.用于说自己的名字。",
+      "knowledge_point": "Lesson 1 This is Wang Hong.",
+      "options": [
+        "This is Ben.",
+        "Hello, Ben.",
+        "My name’s Ben.",
+        "Hello, Amy."
+      ],
+      "question": "角色表演中，Amy要直接对名叫Ben的同学说“你好，Ben”。应选哪一句？",
+      "type": "choice",
+      "id": 20003,
+      "score": 10
+    },
+    {
+      "answer": "Nice to meet you, too.",
+      "difficulty": 1,
+      "explanation": "Nice to meet you, too.表示“我也很高兴认识你”。另外三项分别用于介绍他人、邀请一起玩和询问姓名。",
+      "knowledge_point": "Lesson 1 This is Wang Hong.",
+      "options": [
+        "This is Tom.",
+        "Nice to meet you, too.",
+        "Let’s play!",
+        "What’s your name?"
+      ],
+      "question": "新朋友说“Nice to meet you.”。你想表达“我也很高兴认识你”，应该选哪一句？",
+      "type": "choice",
+      "id": 20004,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "This is用于介绍别人。题中说话者是Tom，被介绍的人是Amy，不能据此说Tom的名字是Amy。",
+      "knowledge_point": "Lesson 1 This is Wang Hong.",
+      "options": [],
+      "question": "判断正误：Tom指着身边的同学说“This is Amy.”，这表示Tom在告诉别人自己的名字叫Amy。",
+      "type": "true_false",
+      "id": 20005,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "Good morning.既可主动问候，也可回应早晨的同样问候。",
+      "knowledge_point": "Lesson 1 This is Wang Hong.",
+      "options": [],
+      "question": "判断正误：早晨，Amy说“Good morning.”，Ben也回答“Good morning.”，这样的问候是合适的。",
+      "type": "true_false",
+      "id": 20006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把介绍别人和说自己的名字混淆：This is后接要介绍的人的名字；My name’s后接说话者自己的名字。",
+      "把Good morning.误当成只能由一方使用的句子；早晨问候时，双方都可以这样说。",
+      "把Nice to meet you, too.中的too理解成姓名的一部分；这里too表示“也”。",
+      "把Hello.也判为早晨不能使用的问候语；Hello.本身也可用于早晨，只有要求明确表达“早上好”时才应选Good morning."
+    ],
+    "core_concept": "本课结合单元导入学习介绍别人及见面问候。“This is + 人名.”表示“这是……”，用于向别人介绍一个人。早晨见面可以说“Good morning.”，也可用“Hello.”打招呼。初次见面可说“Nice to meet you.”，对方可回答“Nice to meet you, too.”。导入中的“She’s my friend.”先整体感知，朋友介绍的具体用法在Lesson 3学习。",
+    "key_formula": "This is + 人名.\nGood morning.\nHello, 人名.\nNice to meet you. — Nice to meet you, too.",
+    "point": "Lesson 1 This is Wang Hong.",
+    "tips": "介绍别人时可朝向被介绍的人，再说This is和人名。向某人问好时可在Hello后加对方名字，书写时用逗号隔开。听清对方是在问候还是表达初次见面的喜悦，再作回应。歌曲用于感知节奏，不要求把歌词当作本课主对话背诵。"
+  }
+}

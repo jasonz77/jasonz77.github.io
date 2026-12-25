@@ -1,0 +1,95 @@
+{
+  "id": "english-g4down-u5-kp2",
+  "title": "询问物品归属(所有格)",
+  "bookId": "english-g4down",
+  "unitNumber": 5,
+  "unitTitle": "My clothes",
+  "kpIndex": 1,
+  "kpTotal": 21,
+  "questions": [
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "“Whose”表示“谁的”；bag是单数，所以用“is this”。完整问句是“Whose bag is this?”",
+      "knowledge_point": "询问物品归属(所有格)",
+      "options": [
+        "Who bag is this?",
+        "Whose bag is this?",
+        "What bag is this?"
+      ],
+      "question": "选择正确的句子：____ bag is this?",
+      "score": 1,
+      "type": "choice",
+      "id": 30
+    },
+    {
+      "answer": "It’s mine.",
+      "difficulty": 1,
+      "explanation": "问“Whose pencil is this?”（这是谁的铅笔？）时，可以用“It’s mine.”回答，mine表示“我的”，后面不再接名词。",
+      "knowledge_point": "询问物品归属(所有格)",
+      "options": [],
+      "question": "补全对话：—Whose pencil is this? —It’s _____.（我的）",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 31
+    },
+    {
+      "answer": "T",
+      "difficulty": 1,
+      "explanation": "“Whose”可以询问物品属于谁；“Whose hat is this?”意思是“这是谁的帽子？”",
+      "knowledge_point": "询问物品归属(所有格)",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "“Whose hat is this?”是在询问帽子属于谁。",
+      "score": 1,
+      "type": "true_false",
+      "id": 32
+    },
+    {
+      "answer": "hers",
+      "difficulty": 2,
+      "explanation": "hers表示“她的”，可单独作答；her是形容词性物主代词，后面需要接名词，如“her book”。",
+      "knowledge_point": "询问物品归属(所有格)",
+      "options": [],
+      "question": "看图景提示：这本书属于Amy。补全回答：—Whose book is this? —It’s _____.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 33
+    },
+    {
+      "answer": "Whose books are these?",
+      "difficulty": 2,
+      "explanation": "books是复数，因此用are；these指“这些”，句型为“Whose + 复数名词 + are these?”",
+      "knowledge_point": "询问物品归属(所有格)",
+      "options": [],
+      "question": "用所给词组成正确的问句：these / whose / books / are",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 34
+    },
+    {
+      "answer": "They’re Tom’s.",
+      "difficulty": 2,
+      "explanation": "books是复数，答句用They’re；Tom’s表示“汤姆的”，这里省略重复的名词books。也可以说“They’re Tom’s books.”",
+      "knowledge_point": "询问物品归属(所有格)",
+      "options": [],
+      "question": "补全对话：—Whose books are these? —_____（这些是汤姆的。）",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 35
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把形容词性物主代词（my、your、his、her）和名词性物主代词（mine、yours、his、hers）混用。",
+      "回答“Whose…?”时，只说“This is”，没有说明物品属于谁。",
+      "给单数名词表示所属时忘记加 ’s，如应说“Tom’s book”。"
+    ],
+    "core_concept": "询问物品归谁，常用“Whose + 名词 + is this/are these?”。回答时可以用“It’s + 名词性物主代词”，也可以用“It’s + 人名或名词 + ’s”。询问复数物品时，用“Whose + 名词复数 + are these?”，回答可以用“They’re + 名词性物主代词”。",
+    "key_formula": "Whose + 单数名词 + is this? — It’s + mine/yours/his/hers. / It’s + 人名或名词 + ’s.；Whose + 复数名词 + are these? — They’re + 名词性物主代词.",
+    "point": "询问物品归属(所有格)",
+    "tips": "先看物品是一个还是多个，选择 is this 或 are these；再根据主人选择正确的所有格表达。形容词性物主代词后面要接名词（my book），名词性物主代词可以单独使用（It’s mine）。"
+  }
+}

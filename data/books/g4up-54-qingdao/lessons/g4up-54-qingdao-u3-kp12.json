@@ -1,0 +1,98 @@
+{
+  "id": "g4up-54-qingdao-u3-kp12",
+  "title": "乘法分配律",
+  "bookId": "g4up-54-qingdao",
+  "unitNumber": 3,
+  "unitTitle": "三 快乐农场——运算律",
+  "kpIndex": 11,
+  "kpTotal": 16,
+  "questions": [
+    {
+      "answer": "18×（7+3）",
+      "difficulty": 1,
+      "explanation": "两个乘积共有因数18，合并后是18×（7+3）。其余选项的结果分别为75、39、378，均不等于原式的180。",
+      "knowledge_point": "乘法分配律",
+      "options": [
+        "18×（7+3）",
+        "（18+7）×3",
+        "18+7×3",
+        "18×7×3"
+      ],
+      "question": "运用乘法分配律，把18×7+18×3合并成一个乘法算式，哪一项正确？",
+      "type": "choice",
+      "id": 30067,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "两个加数分别乘9后相加，正是乘法分配律的展开形式。",
+      "knowledge_point": "乘法分配律",
+      "options": [],
+      "question": "判断：对于任意非负整数a、b，（a+b）×9=a×9+b×9。",
+      "type": "true_false",
+      "id": 30068,
+      "score": 10
+    },
+    {
+      "answer": "420",
+      "difficulty": 1,
+      "explanation": "（30+40）×6=30×6+40×6=180+240=420。",
+      "knowledge_point": "乘法分配律",
+      "options": [],
+      "question": "计算（30+40）×6，填写准确的整数结果。",
+      "type": "calculation",
+      "id": 30069,
+      "score": 10
+    },
+    {
+      "answer": "5×16+5×4",
+      "difficulty": 1,
+      "explanation": "5要分别乘16和4，再把两个积相加。其余三项分别漏乘、改成连乘或改变了数量关系。",
+      "knowledge_point": "乘法分配律",
+      "options": [
+        "5×16+5×4",
+        "5×16+4",
+        "5×16×5×4",
+        "（5+16）×4"
+      ],
+      "question": "用乘法分配律展开5×（16+4），哪一项正确？",
+      "type": "choice",
+      "id": 30070,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "等号两边都是三个因数连乘，只改变结合方式，体现的是乘法结合律，不是乘法分配律。",
+      "knowledge_point": "乘法分配律",
+      "options": [],
+      "question": "判断：（7×5）×2=7×（5×2）这个等式体现了乘法分配律。",
+      "type": "true_false",
+      "id": 30071,
+      "score": 10
+    },
+    {
+      "answer": "280",
+      "difficulty": 1,
+      "explanation": "（40+30）×4=40×4+30×4=160+120=280。",
+      "knowledge_point": "乘法分配律",
+      "options": [],
+      "question": "计算（40+30）×4，填写准确的整数结果。",
+      "type": "calculation",
+      "id": 30072,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "展开时只乘括号内的一个加数，漏乘另一个加数。",
+      "把展开后的两个乘积用乘号连接，而不是相加。",
+      "把乘法分配律与只改变三个因数结合方式的乘法结合律混淆。"
+    ],
+    "core_concept": "两个数的和乘一个数，可以把这两个数分别乘这个数，再把所得的积相加。可以从同一总量的两种计算方法提出猜想，再举例验证并归纳规律。乘法分配律联系乘法与加法；乘法结合律处理的是三个数连乘时的结合方式。",
+    "key_formula": "（a+b）×c=a×c+b×c",
+    "point": "乘法分配律",
+    "tips": "展开时检查两个加数是否都乘了括号外的数；反向合并时找出两个乘积的共同因数。本课字母表示非负整数。"
+  }
+}

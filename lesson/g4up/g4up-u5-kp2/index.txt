@@ -1,0 +1,69 @@
+1:"$Sreact.fragment"
+3:I[1857,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"ThemeProvider"]
+4:I[1312,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"ToastProvider"]
+5:I[5881,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"DailyRewardWatcher"]
+6:I[2812,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"AchievementWatcher"]
+7:I[9392,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"LeagueWatcher"]
+8:I[2327,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"IntroAudioUnlock"]
+9:I[5341,[],""]
+a:I[2510,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","8039","static/chunks/app/error-2438034c232fa80b.js"],"default"]
+b:I[25,[],""]
+c:I[2907,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","4345","static/chunks/app/not-found-096e3fd66aca17db.js"],"Mascot"]
+d:I[9664,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","4345","static/chunks/app/not-found-096e3fd66aca17db.js"],""]
+e:I[7273,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"BottomNav"]
+11:I[4255,["4219","static/chunks/app/global-error-51a7474d83d75251.js"],"default"]
+:HL["/_next/static/media/ee40bb094c99a29a-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/798810a541dc9d84.css","style"]
+:HL["/_next/static/css/5bb9113110164293.css","style"]
+2:T695,
+(function () {
+  
+  var learnerId = "default";
+  try {
+    var selectedLearner = null;
+    try { selectedLearner = sessionStorage.getItem("csf-active-learner-v1"); } catch (e) {}
+    selectedLearner = selectedLearner || localStorage.getItem("csf-active-learner-v1");
+    var learners = JSON.parse(localStorage.getItem("csf-learners-v1") || "[]");
+    if (Array.isArray(learners) && learners.some(function (p) { return p && p.id === selectedLearner && /^[a-zA-Z0-9-]+$/.test(p.id); })) learnerId = selectedLearner;
+  } catch (e) {}
+  function learnerKey(base) { return learnerId === "default" ? base : base + ":learner:" + learnerId; }
+
+  try {
+    var DARK_THEMES = { theme_midnight: "#0F1419", theme_obsidian: "#08090C" };
+    var equipped = "";
+    try {
+      var raw = localStorage.getItem(learnerKey("csf-progress-v1"));
+      if (raw) equipped = (JSON.parse(raw).state || {}).equippedTheme || "";
+    } catch (e) {}
+    var mode = localStorage.getItem(learnerKey("csf-theme-mode"));
+    var sysDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    var cosmeticDark = Object.prototype.hasOwnProperty.call(DARK_THEMES, equipped);
+    var dark = cosmeticDark || mode === "dark" || (mode !== "light" && sysDark);
+    if (dark) {
+      var root = document.documentElement;
+      root.classList.add("theme-dark");
+      root.style.colorScheme = "dark";
+      root.style.backgroundColor = cosmeticDark ? DARK_THEMES[equipped] : "#131F24";
+    }
+  } catch (e) {}
+  if ("serviceWorker" in navigator && true) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register("/sw.js").catch(function () {});
+    });
+  }
+})();
+0:{"P":null,"b":"is_QvDhf3RC-IoWlfeijL","p":"","c":["","lesson","g4up","g4up-u5-kp2",""],"i":false,"f":[[["",{"children":["lesson",{"children":[["book","g4up","d"],{"children":[["lesson","g4up-u5-kp2","d"],{"children":["__PAGE__",{}]}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/798810a541dc9d84.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/5bb9113110164293.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","className":"__variable_389d7e","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]}],["$","body",null,{"className":"min-h-screen bg-bg","children":["$","$L3",null,{"children":["$","$L4",null,{"children":[["$","$L5",null,{}],["$","$L6",null,{}],["$","$L7",null,{}],["$","$L8",null,{}],["$","$L9",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"min-h-screen bg-bg-soft flex flex-col items-center justify-center px-6 py-12 text-center","children":[["$","$Lc",null,{"size":128,"mood":"think","animate":false}],["$","h1",null,{"className":"text-2xl font-extrabold text-ink mt-6","children":"这页走丢了"}],["$","p",null,{"className":"text-sm text-ink-light leading-relaxed mt-3 max-w-xs","children":"链接可能已更新。回到学习页面，继续刚才的学习吧。"}],["$","$Ld",null,{"href":"/","className":"btn-chunky-primary mt-7","children":"返回学习页面"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$Le",null,{}]]}]}]}]]}]]}],{"children":["lesson",["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["book","g4up","d"],["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["lesson","g4up-u5-kp2","d"],["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__","$Lf",{},null,false]},null,false]},null,false]},null,false]},null,false],"$L10",false]],"m":"$undefined","G":["$11",[]],"s":false,"S":true}
+13:I[5104,[],"OutletBoundary"]
+15:I[7158,[],"AsyncMetadataOutlet"]
+17:I[5104,[],"ViewportBoundary"]
+19:I[5104,[],"MetadataBoundary"]
+1a:"$Sreact.suspense"
+f:["$","$1","c",{"children":["$L12",null,["$","$L13",null,{"children":["$L14",["$","$L15",null,{"promise":"$@16"}]]}]]}]
+10:["$","$1","h",{"children":[null,[["$","$L17",null,{"children":"$L18"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L19",null,{"children":["$","div",null,{"hidden":true,"children":["$","$1a",null,{"fallback":null,"children":"$L1b"}]}]}]]}]
+18:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#58CC02"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#131F24"}]]
+14:null
+1c:I[6505,[],"IconMark"]
+16:{"metadata":[["$","title","0",{"children":"聪聪学堂"}],["$","meta","1",{"name":"description","content":"全科免费，人人可学的小学AI学习平台"}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","4",{"name":"apple-mobile-web-app-title","content":"聪聪学堂"}],["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","6",{"rel":"icon","href":"/icons/icon.svg","type":"image/svg+xml"}],["$","link","7",{"rel":"apple-touch-icon","href":"/icons/apple-touch-icon.png","sizes":"180x180"}],["$","$L1c","8",{}]],"error":null,"digest":"$undefined"}
+1b:"$16:metadata"
+1d:I[2532,["5172","static/chunks/app/lesson/%5Bbook%5D/%5Blesson%5D/page-adb9c06260e4f428.js"],"default"]
+12:["$","$L1d",null,{"lesson":{"id":"g4up-u5-kp2","title":"平行线与垂线的画法","bookId":"g4up","unitNumber":5,"unitTitle":"平行四边形和梯形","kpIndex":1,"kpTotal":3,"questions":[{"answer":"三角尺的一条直角边与已知直线重合，调整三角尺使另一条直角边经过指定点，再沿经过指定点的另一条直角边画线","difficulty":2,"explanation":"正确方法是使三角尺的一条直角边与已知直线重合，调整三角尺让另一条直角边经过指定点，再沿这条经过指定点的边画线。三角尺的两条直角边互相垂直，因此所画直线经过指定点并与已知直线成直角。","knowledge_point":"平行线与垂线的画法","options":["三角尺的一条直角边与已知直线重合，调整三角尺使另一条直角边经过指定点，再沿经过指定点的另一条直角边画线","三角尺的一条斜边与已知直线重合，沿任意边画线","把三角尺放在指定点旁边，不必与已知直线重合","让画出的线与已知直线不相交"],"question":"要过直线外一点画这条直线的垂线，下面哪种方法正确？","score":2,"type":"choice","id":24},{"answer":"三角尺","difficulty":2,"explanation":"应填“三角尺”。用三角尺的一条直角边与已知直线重合，再沿另一条直角边画线，所画的线与已知直线成直角。","knowledge_point":"平行线与垂线的画法","options":[],"question":"画垂线时，通常用哪种工具的一条直角边与已知直线重合？（只填“直尺”或“三角尺”）","score":2,"type":"fill_blank_text","id":25},{"answer":"直尺要保持不动","difficulty":2,"explanation":"应让直尺保持不动。题目说明三角尺的贴合、平移以及沿指定边画线都已正确，唯一出现的问题是直尺滑动。直尺作为导轨时若移动，三角尺的移动方向可能改变，画出的线就不能保证与已知直线平行。","knowledge_point":"平行线与垂线的画法","options":["直尺要保持不动","三角尺要离开直尺移动","三角尺要用斜边贴住直尺","画出的线不必经过指定点"],"question":"小华用直尺和三角尺过直线外一点画平行线。她已让三角尺贴着直尺平移，并沿经过该点的正确边画线；只有直尺在移动时滑动了。她应改正什么？","score":2,"type":"choice","id":26},{"answer":"对","difficulty":3,"explanation":"答案是对。小林让三角尺的一条直角边与已知直线重合，并调整位置使另一条直角边经过直线外的点，再沿这条边画线。两条直角边互相垂直，所以所画直线经过指定点并垂直于已知直线。","knowledge_point":"平行线与垂线的画法","options":[],"question":"小林要过直线外的点画这条直线的垂线。他让三角尺的一条直角边与已知直线重合，调整三角尺使另一条直角边经过这个点，再沿这条边画线。这样画法正确吗？","score":2,"type":"true_false","id":27},{"answer":"三角尺贴着直尺平移，直尺保持不动","difficulty":3,"explanation":"应让直尺保持不动，并让三角尺贴着直尺平移，使用于画线的边经过指定点，再沿这条边画线。直尺作为导轨，三角尺沿其平移能保持画线方向；指定点还须落在用于画线的边上，才能画出经过该点的平行线。","knowledge_point":"平行线与垂线的画法","options":["三角尺贴着直尺平移，直尺保持不动","直尺跟着三角尺一起移动","三角尺离开直尺后随意移动","用三角尺的斜边与已知直线重合后画垂线"],"question":"小方要过直线外一点画已知直线的平行线。她已用直尺贴住已知直线，并让三角尺的一条边贴着直尺。接下来该怎样做？","score":2,"type":"choice","id":28},{"answer":"平行","difficulty":3,"explanation":"应填“平行”。题目给出两条直线都与同一条直线垂直，且三条直线在同一平面内。根据垂直于同一直线的两条直线互相平行，这两条直线互相平行。","knowledge_point":"平行线与垂线的画法","options":[],"question":"同一平面内，直线甲和直线乙都与直线丙垂直。直线甲和直线乙互相（　）。（只填“平行”或“垂直”）","score":3,"type":"fill_blank_text","id":29}],"knowledge":{"common_mistakes":["画垂线时，三角尺的一条直角边没有与已知直线重合，或没有沿另一条直角边画线。","画平行线时，直尺没有固定，或三角尺移动时没有始终贴着直尺。"],"core_concept":"画垂线时，使三角尺的一条直角边与已知直线重合，再调整位置，让另一条直角边经过指定点，并沿这条边画线。画平行线时，用直尺贴住并固定已知直线，让三角尺贴着直尺平移，使用于画线的边经过指定点，再沿这条边画线。","key_formula":"画垂线：直角边贴合已知直线，另一条直角边经过指定点，沿边画线。画平行线：直尺贴住并固定，三角尺贴着直尺平移，再沿经过指定点的边画线。","point":"平行线与垂线的画法","tips":"先判断要画垂线还是平行线。画完检查：垂线是否经过指定点并与已知直线成直角；画平行线时直尺是否保持不动、三角尺是否贴着直尺移动。"}},"chestSlot":null,"nextLessonId":"g4up-u5-kp3"}]

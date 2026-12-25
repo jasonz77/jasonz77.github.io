@@ -1,0 +1,95 @@
+{
+  "id": "chinese-g4down-u5-kp4",
+  "title": "字形辨析",
+  "bookId": "chinese-g4down",
+  "unitNumber": 5,
+  "unitTitle": "妙笔写美景",
+  "kpIndex": 3,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "“浙江”的“浙”是左右结构，左边是三点水，右边是“折”。",
+      "knowledge_point": "字形辨析",
+      "options": [],
+      "question": "“浙”江的“浙”字，左边是一个三点水。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "末",
+      "difficulty": 1,
+      "explanation": "“末”表示尽头或最后，常见词语有“末尾”。“末”上面的横画比下面的横画长；“未”上面的横画较短。",
+      "knowledge_point": "字形辨析",
+      "options": [],
+      "question": "“期（　）”表示一段时间的最后部分，应填哪个字？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 42
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "“休息”的“休”是左右结构，左边是单人旁，右边是“木”。“体”左边是“亻”，右边是“本”。",
+      "knowledge_point": "字形辨析",
+      "options": [
+        "A. 体息",
+        "B. 休息",
+        "C. 休自"
+      ],
+      "question": "下列词语中，字形正确的一项是：",
+      "score": 2,
+      "type": "choice",
+      "id": 43
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "“辨”和“辩”都含有“辛”的部分，但中间部分不同；“辨别”表示分清、识别，写作“辨”。",
+      "knowledge_point": "字形辨析",
+      "options": [],
+      "question": "“辨别方向”的“辨”字，中间部分是“刀”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 44
+    },
+    {
+      "answer": "辨",
+      "difficulty": 2,
+      "explanation": "“辨认”是分辨、认清的意思，应该用“辨”；“辩论”是用语言说明观点，应该用“辩”。",
+      "knowledge_point": "字形辨析",
+      "options": [],
+      "question": "根据意思填字：仔细（　）认字迹。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 45
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "“拔河”的“拔”是提手旁，表示用手拉；“拨动”的“拨”也是提手旁，但词语中的用字不同。A项应为“拔草”，C项应为“拨电话”。",
+      "knowledge_point": "字形辨析",
+      "options": [
+        "A. 拨草",
+        "B. 拔河",
+        "C. 拔电话"
+      ],
+      "question": "下列词语中字形全部正确的一项是：",
+      "score": 2,
+      "type": "choice",
+      "id": 46
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把形近字的偏旁看错，或只凭读音判断字形。",
+      "混淆字形相近但意思不同的字，如“未”和“末”。"
+    ],
+    "core_concept": "字形辨析就是仔细观察汉字的结构、偏旁和关键笔画，分清形状相近的字，并结合词语的意思确认用字。",
+    "key_formula": "观察结构和偏旁 → 比较关键笔画 → 联系词义辨别",
+    "point": "字形辨析",
+    "tips": "遇到形近字，可以把它们并排比较，圈出不同的偏旁或笔画，并用熟悉的词语帮助记忆。"
+  }
+}

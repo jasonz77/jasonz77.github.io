@@ -1,0 +1,103 @@
+{
+  "id": "english-g3down-54-luke-u6-exam",
+  "title": "第 6 单元挑战",
+  "bookId": "english-g3down-54-luke",
+  "unitNumber": 6,
+  "unitTitle": "Unit 6 Time",
+  "kpIndex": 4,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "It's five twenty.",
+      "difficulty": 1,
+      "explanation": "five 表示五，twenty 表示二十；报时先说小时，再说分钟。其余选项分别表示五点十二分、十二点五分和五点整。",
+      "knowledge_point": "Lesson 1 It's seven o’clock.",
+      "options": [
+        "It's five twelve.",
+        "It's twelve five.",
+        "It's five twenty.",
+        "It's five o'clock."
+      ],
+      "question": "小林要用英语表达“现在是五点二十分”，应选哪一句？",
+      "type": "choice",
+      "id": 69001,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "这句话只提示该吃午饭了，没有说出具体是几点，不能据此确定现在一定是十二点。",
+      "knowledge_point": "Lesson 2 It's time for class.",
+      "options": [],
+      "question": "判断：只听到“It's time for lunch.”，就能确定说话人明确说出了“现在是十二点”。",
+      "type": "true_false",
+      "id": 69002,
+      "score": 10
+    },
+    {
+      "answer": "at",
+      "difficulty": 1,
+      "explanation": "介绍在某个具体时刻做某事，时间前用 at。for、is 和 now 均不能在此处连接活动与时刻。",
+      "knowledge_point": "Lesson 3 I get up at seven.",
+      "options": [
+        "for",
+        "now",
+        "at",
+        "is"
+      ],
+      "question": "小东想说“我八点上床睡觉”。选择正确的词补全句子：I go to bed ___ eight.",
+      "type": "choice",
+      "id": 69003,
+      "score": 10
+    },
+    {
+      "answer": "What's for lunch?",
+      "difficulty": 2,
+      "explanation": "询问午餐吃什么用“What's for lunch?”。其余选项分别询问时间、提示午餐时间和表达饥饿。",
+      "knowledge_point": "Lesson 4 Again, please!",
+      "options": [
+        "What time is it?",
+        "It's time for lunch.",
+        "I'm hungry.",
+        "What's for lunch?"
+      ],
+      "question": "小云知道现在该吃午饭了，还想问“午餐吃什么？”，应选择哪一句？",
+      "type": "choice",
+      "id": 69004,
+      "score": 10
+    },
+    {
+      "answer": "eight thirty",
+      "difficulty": 2,
+      "explanation": "八点三十分是 eight thirty。eight thirteen 是八点十三分，three eight 是三点八分，eight o'clock 是八点整。",
+      "knowledge_point": "Lesson 2 It's time for class.",
+      "options": [
+        "eight o'clock",
+        "eight thirty",
+        "eight thirteen",
+        "three eight"
+      ],
+      "question": "要回答“现在是八点三十分”，应怎样补全答句？What time is it? — It's ___.",
+      "type": "choice",
+      "id": 69005,
+      "score": 10
+    },
+    {
+      "answer": "Good night!",
+      "difficulty": 1,
+      "explanation": "向即将睡觉的人道晚安用“Good night!”。其余选项分别是白天的祝愿、回家建议和表示自己也一样。",
+      "knowledge_point": "Lesson 3 I get up at seven.",
+      "options": [
+        "Have a nice day!",
+        "Let's go home.",
+        "Good night!",
+        "Me, too!"
+      ],
+      "question": "晚上，朋友准备上床睡觉。你想对他说“晚安！”，应选哪一句？",
+      "type": "choice",
+      "id": 69006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

@@ -1,0 +1,112 @@
+{
+  "id": "science-g3up-2026-u3-kp3",
+  "title": "直线运动和曲线运动",
+  "bookId": "science-g3up-2026",
+  "unitNumber": 3,
+  "unitTitle": "物体的运动",
+  "kpIndex": 2,
+  "kpTotal": 8,
+  "questions": [
+    {
+      "answer": "曲线运动",
+      "difficulty": 1,
+      "explanation": "汽车行驶的路线弯曲，属于曲线运动。",
+      "knowledge_point": "直线运动和曲线运动",
+      "options": [
+        "无法判断",
+        "曲线运动",
+        "静止",
+        "直线运动"
+      ],
+      "question": "汽车沿一段弯曲的山路行驶。以地面为参照，根据汽车行驶路线判断，它属于哪种运动？",
+      "type": "choice",
+      "id": 30013,
+      "score": 10
+    },
+    {
+      "answer": "直线运动",
+      "difficulty": 1,
+      "explanation": "观察的是球心，球心沿笔直轨道前进，路线是直线。",
+      "knowledge_point": "直线运动和曲线运动",
+      "options": [
+        "无法判断",
+        "曲线运动",
+        "直线运动",
+        "静止"
+      ],
+      "question": "小球沿笔直轨道滚动，球心始终沿一条直线前进。相对于轨道，球心做哪种运动？",
+      "type": "choice",
+      "id": 30014,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "判断直线运动还是曲线运动要看运动路线，不能只看物体形状。",
+      "knowledge_point": "直线运动和曲线运动",
+      "options": [],
+      "question": "只要物体的外形是圆的，它移动时就一定做曲线运动。",
+      "type": "true_false",
+      "id": 30015,
+      "score": 10
+    },
+    {
+      "answer": "直线上升的电梯",
+      "difficulty": 1,
+      "explanation": "电梯沿竖直直线上升；其余选项所描述的运动路线都弯曲。",
+      "knowledge_point": "直线运动和曲线运动",
+      "options": [
+        "沿弧线飞行的纸飞机",
+        "绕固定轴转动的风车叶片尖端",
+        "直线上升的电梯",
+        "绕圆形跑道行驶的汽车"
+      ],
+      "question": "以地面为参照，下面哪个对象的运动路线是直线？",
+      "type": "choice",
+      "id": 30016,
+      "score": 10
+    },
+    {
+      "answer": "曲线运动",
+      "difficulty": 1,
+      "explanation": "题面已说明该点的路线弯曲，因此属于曲线运动。",
+      "knowledge_point": "直线运动和曲线运动",
+      "options": [
+        "曲线运动",
+        "静止",
+        "直线运动",
+        "无法判断"
+      ],
+      "question": "旗帜随风飘动。相对于固定旗杆，旗帜边缘的一个点沿弯曲路线运动。这个点做哪种运动？",
+      "type": "choice",
+      "id": 30017,
+      "score": 10
+    },
+    {
+      "answer": "先做直线运动，再做曲线运动",
+      "difficulty": 2,
+      "explanation": "球心先经过直线路段，再经过弯曲路段，运动方式随路线变化。",
+      "knowledge_point": "直线运动和曲线运动",
+      "options": [
+        "全程静止",
+        "全程都做直线运动",
+        "先做直线运动，再做曲线运动",
+        "先做曲线运动，再做直线运动"
+      ],
+      "question": "以轨道为参照，小球的球心先沿直线路段前进，随后沿弯曲路段前进。球心的运动方式怎样变化？",
+      "type": "choice",
+      "id": 30018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把物体外形当作运动路线。",
+      "认为一个物体在不同路段只能有一种运动方式。"
+    ],
+    "core_concept": "根据运动路线的形状，可以区分直线运动和曲线运动。路线为直线的是直线运动，路线弯曲的是曲线运动。",
+    "key_formula": "无",
+    "point": "直线运动和曲线运动",
+    "tips": "先明确观察整个物体的位置变化还是物体上的某一点，再判断路线。"
+  }
+}

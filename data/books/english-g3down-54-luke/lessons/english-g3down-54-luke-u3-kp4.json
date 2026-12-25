@@ -1,0 +1,109 @@
+{
+  "id": "english-g3down-54-luke-u3-kp4",
+  "title": "Again, please!",
+  "bookId": "english-g3down-54-luke",
+  "unitNumber": 3,
+  "unitTitle": "Unit 3 Animals",
+  "kpIndex": 3,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "They’re pandas.",
+      "difficulty": 1,
+      "explanation": "题目指定表达“它们是熊猫”，只有They’re pandas.符合；其余选项表示其他动物。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "They’re rabbits.",
+        "They’re pandas.",
+        "They’re bears.",
+        "They’re monkeys."
+      ],
+      "question": "同伴指着几只熊猫问“What are these?”。你要回答“它们是熊猫”，应选哪句？",
+      "type": "choice",
+      "id": 30019,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "双方已经明确谈论兔子时，可以使用How many rabbits?这一简短数量问句。",
+      "knowledge_point": "Again, please!",
+      "options": [],
+      "question": "判断：双方正在谈论兔子时，可以用“How many rabbits?”询问兔子的数量。",
+      "type": "true_false",
+      "id": 30020,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "What are these?询问这些是什么，不询问有多少；询问数量要用How many开头的问句。",
+      "knowledge_point": "Again, please!",
+      "options": [],
+      "question": "判断：“What are these?”是在询问动物的数量。",
+      "type": "true_false",
+      "id": 30021,
+      "score": 10
+    },
+    {
+      "answer": "Eleven.",
+      "difficulty": 1,
+      "explanation": "11的英语是eleven；其余选项分别表示10、12、13。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "Ten.",
+        "Eleven.",
+        "Twelve.",
+        "Thirteen."
+      ],
+      "question": "分类点数后，你确认有11只熊猫。同伴询问熊猫数量时，你应怎样用英语回答？",
+      "type": "choice",
+      "id": 30022,
+      "score": 10
+    },
+    {
+      "answer": "Twelve rabbits.",
+      "difficulty": 2,
+      "explanation": "题目指定12只兔子；Twelve rabbits.的数词和动物名称均符合。其余选项不是数量不符，就是动物种类不符。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "Two rabbits.",
+        "Twelve bears.",
+        "Twenty rabbits.",
+        "Twelve rabbits."
+      ],
+      "question": "你要用英语报告“十二只兔子”，应选哪一项？",
+      "type": "choice",
+      "id": 30023,
+      "score": 10
+    },
+    {
+      "answer": "Four.",
+      "difficulty": 1,
+      "explanation": "4对应four；three、thirteen、fourteen分别表示3、13、14。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "Three.",
+        "Thirteen.",
+        "Four.",
+        "Fourteen."
+      ],
+      "question": "桌上只有4只纸兔子。同伴问“How many rabbits?”，你应怎样回答？",
+      "type": "choice",
+      "id": 30024,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把询问名称的What are these?与询问数量的How many rabbits?混淆。",
+      "在How many后使用单数rabbit；这里应使用复数rabbits。",
+      "把语境明确时可用的简短问句How many rabbits?误判为错误。",
+      "点数时漏数或重复数，导致回答与实际数量不符。"
+    ],
+    "core_concept": "本课综合复习动物名称和数量问答。询问多个动物是什么，可说“What are these?”，回答“They’re rabbits.”。询问能看见多少只兔子，可说“How many rabbits can you see?”；谈论对象明确时，也可简短地问“How many rabbits?”。数量可用数词回答，也可用数词加动物名称的复数形式回答，如“Twelve rabbits!”。Fun time要求按动物类别分别点数，不把不同类别混在一起。",
+    "key_formula": "",
+    "point": "Again, please!",
+    "tips": "先辨认动物类别，再逐个点数，最后说出数量。复习时把名称问答与数量问答配成两组练习；使用已学动物词和20以内的数词，不增加新语法。"
+  }
+}

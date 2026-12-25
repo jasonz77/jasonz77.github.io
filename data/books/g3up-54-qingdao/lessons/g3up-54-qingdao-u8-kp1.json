@@ -1,0 +1,94 @@
+{
+  "id": "g3up-54-qingdao-u8-kp1",
+  "title": "用连乘解决问题",
+  "bookId": "g3up-54-qingdao",
+  "unitNumber": 8,
+  "unitTitle": "八 绿色生态园——解决问题",
+  "kpIndex": 0,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "120",
+      "difficulty": 1,
+      "explanation": "一幅画用5×3=15片，8幅用15×8=120片。",
+      "knowledge_point": "用连乘解决问题",
+      "options": [],
+      "question": "每朵纸花用5片花瓣，每幅画贴3朵这样的纸花。制作8幅相同的画共需多少片花瓣？答案以片为单位。",
+      "type": "calculation",
+      "id": 80001,
+      "score": 10
+    },
+    {
+      "answer": "210",
+      "difficulty": 1,
+      "explanation": "每箱有7×5=35个积木，6箱共有35×6=210个。",
+      "knowledge_point": "用连乘解决问题",
+      "options": [],
+      "question": "每盒装7个积木，每箱装5盒。6箱共有多少个积木？答案以个为单位。",
+      "type": "calculation",
+      "id": 80002,
+      "score": 10
+    },
+    {
+      "answer": "每箱有多少支铅笔",
+      "difficulty": 1,
+      "explanation": "9×4是每盒9支乘每箱4盒，求每箱支数；不是总箱数、每盒支数或全部支数，全部支数还要乘7。",
+      "knowledge_point": "用连乘解决问题",
+      "options": [
+        "一共有多少箱铅笔",
+        "每盒有多少支铅笔",
+        "7箱共有多少支铅笔",
+        "每箱有多少支铅笔"
+      ],
+      "question": "每盒有9支铅笔，每箱装4盒，共有7箱。算式9×4求的是什么？",
+      "type": "choice",
+      "id": 80003,
+      "score": 10
+    },
+    {
+      "answer": "288",
+      "difficulty": 2,
+      "explanation": "每天用12×4=48元，6天共用48×6=288元。",
+      "knowledge_point": "用连乘解决问题",
+      "options": [],
+      "question": "活动每天购买12瓶水，每瓶4元，连续购买6天。共需多少元？",
+      "type": "calculation",
+      "id": 80004,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "3×6只求出一箱的个数，求5箱总数还应乘5。",
+      "knowledge_point": "用连乘解决问题",
+      "options": [],
+      "question": "每袋3个苹果，每箱6袋，求5箱苹果的总个数，只算3×6就可以。",
+      "type": "true_false",
+      "id": 80005,
+      "score": 10
+    },
+    {
+      "answer": "224",
+      "difficulty": 2,
+      "explanation": "每周用8×7=56桶，4周用56×4=224桶。",
+      "knowledge_point": "用连乘解决问题",
+      "options": [],
+      "question": "食堂每天用8桶水，每周按7天计算。4周共用多少桶水？答案以桶为单位。",
+      "type": "calculation",
+      "id": 80006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只求出一组数量，漏乘组数。",
+      "混淆每份数量、每组份数和组数。",
+      "把需要求装箱数量的连除题误当作求物品总数的连乘题。",
+      "计算正确却把最终单位写成中间量的单位。"
+    ],
+    "core_concept": "每组包含同样多的份，每份数量也相同，求几组的总量，可以先用每份数量乘每组份数，求一组数量，再乘组数。也可以先求共有多少份，再乘每份数量。两步乘法可以写成连乘综合算式。",
+    "key_formula": "总量=每份数量×每组份数×组数",
+    "point": "用连乘解决问题",
+    "tips": "用学具、简图或文字分清三层数量。先说每一步求什么，再写算式和单位；连乘通常从左到右计算，也可把便于计算的两个因数先相乘，结果不变。"
+  }
+}

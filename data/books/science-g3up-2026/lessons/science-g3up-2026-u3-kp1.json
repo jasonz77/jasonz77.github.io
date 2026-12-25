@@ -1,0 +1,108 @@
+{
+  "id": "science-g3up-2026-u3-kp1",
+  "title": "运动和位置",
+  "bookId": "science-g3up-2026",
+  "unitNumber": 3,
+  "unitTitle": "物体的运动",
+  "kpIndex": 0,
+  "kpTotal": 8,
+  "questions": [
+    {
+      "answer": "静止",
+      "difficulty": 1,
+      "explanation": "小明相对于椅子的位置不变，所以相对于椅子静止。",
+      "knowledge_point": "运动和位置",
+      "options": [
+        "向后移动",
+        "向前移动",
+        "运动",
+        "静止"
+      ],
+      "question": "小明坐在椅子上，相对于椅子的位置始终没有变化。以椅子为参照物，小明处于什么状态？",
+      "type": "choice",
+      "id": 30001,
+      "score": 10
+    },
+    {
+      "answer": "运动",
+      "difficulty": 1,
+      "explanation": "汽车相对于树的位置不断改变，因此相对于树是运动的。",
+      "knowledge_point": "运动和位置",
+      "options": [
+        "无法判断",
+        "位置始终不变",
+        "运动",
+        "静止"
+      ],
+      "question": "汽车行驶时，与路边固定树木的位置关系不断改变。以树为参照物，汽车处于什么状态？",
+      "type": "choice",
+      "id": 30002,
+      "score": 10
+    },
+    {
+      "answer": "方向和距离",
+      "difficulty": 1,
+      "explanation": "选定参照物后，需要结合方向和距离描述位置。",
+      "knowledge_point": "运动和位置",
+      "options": [
+        "声音和温度",
+        "方向和距离",
+        "大小和重量",
+        "颜色和形状"
+      ],
+      "question": "参照物已确定，要描述一个物体的位置，通常还需要说明哪两项信息？",
+      "type": "choice",
+      "id": 30003,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "参照物不同，同一个物体的运动状态可能不同。",
+      "knowledge_point": "运动和位置",
+      "options": [],
+      "question": "判断同一个物体是运动还是静止，选择的参照物不同，结果可能不同。",
+      "type": "true_false",
+      "id": 30004,
+      "score": 10
+    },
+    {
+      "answer": "小旗在旗杆东面5米处",
+      "difficulty": 1,
+      "explanation": "这项说清了参照物旗杆、方向东面和距离5米。",
+      "knowledge_point": "运动和位置",
+      "options": [
+        "小旗在旗杆东面5米处",
+        "小旗在旗杆附近",
+        "小旗在东面",
+        "小旗离旗杆5米"
+      ],
+      "question": "已知小旗位于旗杆东面5米处。哪项对小旗位置的描述最完整？",
+      "type": "choice",
+      "id": 30005,
+      "score": 10
+    },
+    {
+      "answer": "5",
+      "difficulty": 1,
+      "explanation": "两人都在门的东侧同一条直线上，相距8－3＝5米。",
+      "knowledge_point": "运动和位置",
+      "options": [],
+      "question": "小乐和小安都站在从教室门向东延伸的一条直线上。小乐在门东面3米处，小安在门东面8米处。两人相距多少米？",
+      "type": "calculation",
+      "id": 30006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不说明参照物就判断运动或静止。",
+      "只说方向或只说距离。",
+      "忽略参照物不同可能导致判断不同。"
+    ],
+    "core_concept": "相对于选定参照物，位置改变就是运动，位置不变就是静止。描述位置要说明参照物、方向和距离。",
+    "key_formula": "无",
+    "point": "运动和位置",
+    "tips": "通常可把大地看作静止；用前后左右描述位置时，要先明确朝向。"
+  }
+}

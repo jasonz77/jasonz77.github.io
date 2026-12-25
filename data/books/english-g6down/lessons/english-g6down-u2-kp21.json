@@ -1,0 +1,88 @@
+{
+  "id": "english-g6down-u2-kp21",
+  "title": "特殊疑问词",
+  "bookId": "english-g6down",
+  "unitNumber": 2,
+  "unitTitle": "Unit 2 Last weekend",
+  "kpIndex": 20,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "what",
+      "difficulty": 2,
+      "explanation": "询问昨天做了什么事，用 what。句子意思是“你昨天下午做了什么？”",
+      "knowledge_point": "特殊疑问词",
+      "options": [],
+      "question": "________ did you do yesterday afternoon?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 18
+    },
+    {
+      "answer": "Who",
+      "difficulty": 1,
+      "explanation": "询问“谁”在教室里，用 who。",
+      "knowledge_point": "特殊疑问词",
+      "options": [],
+      "question": "________ is in the classroom?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 127
+    },
+    {
+      "answer": "Where",
+      "difficulty": 1,
+      "explanation": "询问地点“在哪儿”，用 where。",
+      "knowledge_point": "特殊疑问词",
+      "options": [],
+      "question": "________ do you live?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 128
+    },
+    {
+      "answer": "When",
+      "difficulty": 1,
+      "explanation": "询问时间“什么时候”，用 when。",
+      "knowledge_point": "特殊疑问词",
+      "options": [],
+      "question": "________ is your birthday?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 129
+    },
+    {
+      "answer": "Why",
+      "difficulty": 2,
+      "explanation": "询问原因“为什么”，用 why。回答原因时常用 because。",
+      "knowledge_point": "特殊疑问词",
+      "options": [],
+      "question": "________ are you late? Because I missed the bus.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 130
+    },
+    {
+      "answer": "How many",
+      "difficulty": 2,
+      "explanation": "询问可数名词的数量用 how many；apples 是可数名词复数。",
+      "knowledge_point": "特殊疑问词",
+      "options": [],
+      "question": "________ apples are there in the basket?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 131
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把特殊疑问词和一般疑问句混淆：特殊疑问句通常用疑问词开头，不能只用 Yes 或 No 回答。",
+      "询问人物用 who，询问地点用 where，询问时间用 when，询问原因用 why，询问方式或状态用 how。",
+      "询问物品或事情常用 what；询问哪一个常用 which；询问数量时要根据名词选择 how many 或 how much。"
+    ],
+    "core_concept": "特殊疑问词用于询问具体信息。常见的有 what（什么）、who（谁）、where（哪里）、when（什么时候）、why（为什么）、which（哪一个）和 how（怎样、如何）。询问数量或程度时，常用 how many、how much、how old、how often 等短语。",
+    "key_formula": "特殊疑问词（或疑问短语）+ 一般疑问句语序？例如：Where do you live?；询问主语时，常用“Who/What + 谓语……？”例如：Who is singing?",
+    "point": "特殊疑问词",
+    "tips": "先判断句子要询问哪类信息，再选择疑问词；若疑问词后还有 do、does、is、are 等，注意使用一般疑问句语序。记住：how many 后接可数名词复数，how much 常用于不可数名词或询问价格。"
+  }
+}

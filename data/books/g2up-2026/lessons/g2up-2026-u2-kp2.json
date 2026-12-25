@@ -1,0 +1,91 @@
+{
+  "id": "g2up-2026-u2-kp2",
+  "title": "5的乘法口诀",
+  "bookId": "g2up-2026",
+  "unitNumber": 2,
+  "unitTitle": "1～6的表内乘法",
+  "kpIndex": 1,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "id": 7,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "5的乘法口诀",
+      "question": "5×3等于多少？",
+      "options": [],
+      "answer": "15",
+      "explanation": "三五十五，所以5×3=15。"
+    },
+    {
+      "id": 8,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "5的乘法口诀",
+      "question": "4×5等于多少？",
+      "options": [],
+      "answer": "20",
+      "explanation": "四五二十。"
+    },
+    {
+      "id": 9,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "5的乘法口诀",
+      "question": "计算2×5可以用哪句口诀？",
+      "options": [
+        "二五一十",
+        "二三得六",
+        "四五二十",
+        "五五二十五"
+      ],
+      "answer": "二五一十",
+      "explanation": "2个5的和是10。"
+    },
+    {
+      "id": 10,
+      "type": "true_false",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "5的乘法口诀",
+      "question": "5×5=10。",
+      "options": [],
+      "answer": "错",
+      "explanation": "5个5相加是25，不是两个5相加。"
+    },
+    {
+      "id": 11,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "5的乘法口诀",
+      "question": "每盒5支彩笔，3盒共有几支？",
+      "options": [],
+      "answer": "15",
+      "explanation": "5×3=15。"
+    },
+    {
+      "id": 12,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "5的乘法口诀",
+      "question": "已知4个5是20，5个5比它多多少？",
+      "options": [],
+      "answer": "5",
+      "explanation": "增加一个5，就多5。"
+    }
+  ],
+  "knowledge": {
+    "point": "5的乘法口诀",
+    "core_concept": "5的乘法口诀表示几个5相加，积依次增加5。",
+    "key_formula": "一五得五，二五一十，三五十五，四五二十，五五二十五。",
+    "common_mistakes": [
+      "几个5相加不能误算成5加上几。"
+    ],
+    "tips": "忘记一句时，可以从前一句的结果再加5。"
+  }
+}

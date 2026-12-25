@@ -1,0 +1,94 @@
+{
+  "id": "english-g4up-u2-kp23",
+  "title": "疑问句语序",
+  "bookId": "english-g4up",
+  "unitNumber": 2,
+  "unitTitle": "My schoolbag",
+  "kpIndex": 22,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "What,is,in,your,schoolbag",
+      "difficulty": 3,
+      "explanation": "特殊疑问词 What 放在句首，句型为“What is in + 地点？”意思是“……里有什么？”",
+      "knowledge_point": "疑问句语序",
+      "options": [
+        "in",
+        "What",
+        "is",
+        "schoolbag",
+        "your"
+      ],
+      "question": "连词成句：in, What, is, schoolbag, your",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    },
+    {
+      "answer": "Is, she, your, sister",
+      "difficulty": 2,
+      "explanation": "含 be 动词的一般疑问句要把 Is 放在主语 she 前面，句末加问号。",
+      "knowledge_point": "疑问句语序",
+      "options": [],
+      "question": "连词成句：she, Is, your, sister",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 134
+    },
+    {
+      "answer": "Where, are, my, shoes",
+      "difficulty": 2,
+      "explanation": "特殊疑问词 Where 放在句首，be 动词 are 放在主语 my shoes 前。",
+      "knowledge_point": "疑问句语序",
+      "options": [],
+      "question": "连词成句：are, Where, my, shoes",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 135
+    },
+    {
+      "answer": "Do, you, like, milk",
+      "difficulty": 2,
+      "explanation": "含行为动词 like 的一般疑问句，在主语 you 前用助动词 Do。",
+      "knowledge_point": "疑问句语序",
+      "options": [],
+      "question": "连词成句：you, Do, like, milk",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 136
+    },
+    {
+      "answer": "Who, is, in, the, room",
+      "difficulty": 3,
+      "explanation": "Who 在句中询问“谁”并作主语，因此直接接谓语 is，不需要把主语另行放到 is 后面。",
+      "knowledge_point": "疑问句语序",
+      "options": [],
+      "question": "连词成句：is, Who, in, the, room",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 137
+    },
+    {
+      "answer": "Does, Tom, play, football",
+      "difficulty": 3,
+      "explanation": "主语 Tom 是第三人称单数，行为动词 play 的一般疑问句要用 Does 放在主语前；用了 Does，play 保持原形。",
+      "knowledge_point": "疑问句语序",
+      "options": [],
+      "question": "连词成句：play, Does, Tom, football",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 138
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把疑问词放到句尾；疑问词通常放在句首。",
+      "忘记把 be 动词或助动词放在主语前。",
+      "误把以 what 开头、询问主语的句子也改成倒装语序。"
+    ],
+    "core_concept": "英语疑问句的语序要根据疑问词在句子中所作的成分来判断。一般疑问句通常把 be 动词、情态动词或助动词放在主语前；特殊疑问句通常以疑问词开头，再接一般疑问句语序。但当疑问词本身作主语时，通常不倒装。",
+    "key_formula": "一般疑问句：Be/助动词/情态动词 + 主语 + 其他？；特殊疑问句：疑问词 + be/助动词/情态动词 + 主语 + 其他？；疑问词作主语：疑问词 + 谓语 + 其他？",
+    "point": "疑问句语序",
+    "tips": "先判断要问什么；再找句中的 be 动词或助动词；需要时将它移到主语前。注意 What is in your schoolbag? 意为“你的书包里有什么？”，What 在这里作主语，因此不需要再把主语 your schoolbag 提到 is 前面。"
+  }
+}

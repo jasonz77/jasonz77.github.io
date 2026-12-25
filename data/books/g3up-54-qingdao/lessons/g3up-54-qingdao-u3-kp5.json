@@ -1,0 +1,89 @@
+{
+  "id": "g3up-54-qingdao-u3-kp5",
+  "title": "无括号混合运算的顺序与应用",
+  "bookId": "g3up-54-qingdao",
+  "unitNumber": 3,
+  "unitTitle": "三 采摘节——混合运算",
+  "kpIndex": 4,
+  "kpTotal": 9,
+  "questions": [
+    {
+      "answer": "17",
+      "difficulty": 1,
+      "explanation": "只有减法，从左往右计算：52-20=32，32-15=17。",
+      "knowledge_point": "无括号混合运算的顺序与应用",
+      "options": [],
+      "question": "计算52-20-15。",
+      "type": "calculation",
+      "id": 30025,
+      "score": 10
+    },
+    {
+      "answer": "40",
+      "difficulty": 1,
+      "explanation": "乘除法同级，从左往右计算：80÷4=20，20×2=40。",
+      "knowledge_point": "无括号混合运算的顺序与应用",
+      "options": [],
+      "question": "计算80÷4×2。",
+      "type": "calculation",
+      "id": 30026,
+      "score": 10
+    },
+    {
+      "answer": "20",
+      "difficulty": 2,
+      "explanation": "4盒共有6×4=24支铅笔，比另一组多24-4=20支。",
+      "knowledge_point": "无括号混合运算的顺序与应用",
+      "options": [],
+      "question": "第一组有4盒铅笔，每盒6支；第二组有4支铅笔。第一组比第二组多多少支铅笔？",
+      "type": "calculation",
+      "id": 30027,
+      "score": 10
+    },
+    {
+      "answer": "105",
+      "difficulty": 2,
+      "explanation": "先求小林装的盒数：120÷5=24盒；再比较：129-24=105盒。",
+      "knowledge_point": "无括号混合运算的顺序与应用",
+      "options": [],
+      "question": "工厂包装零件。小林把120个零件按每盒5个全部装好，小王装好了129盒。小王比小林多装多少盒？",
+      "type": "calculation",
+      "id": 30028,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "加减法同级，从左往右计算：68-18=50，50+7=57。",
+      "knowledge_point": "无括号混合运算的顺序与应用",
+      "options": [],
+      "question": "判断：计算68-18+7时，先算68-18，整个算式的结果是57。",
+      "type": "true_false",
+      "id": 30029,
+      "score": 10
+    },
+    {
+      "answer": "12",
+      "difficulty": 2,
+      "explanation": "只有除法，从左往右计算：144÷4=36，36÷3=12。",
+      "knowledge_point": "无括号混合运算的顺序与应用",
+      "options": [],
+      "question": "计算144÷4÷3。",
+      "type": "calculation",
+      "id": 30030,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把“先乘除”误解为任何算式都先乘后除。",
+      "只有加减法时，误认为应先加后减。",
+      "只有乘除法时，没有按从左往右的顺序计算。",
+      "列实际问题的算式时，没有先明确每一步所求的数量。"
+    ],
+    "core_concept": "没有括号的算式中，只有加减法或只有乘除法时，从左往右依次计算；既有乘除法又有加减法时，先算乘除法，再算加减法。乘法和除法是同一级运算，加法和减法是同一级运算。应用时要使运算顺序与解决问题的步骤一致。",
+    "key_formula": "",
+    "point": "无括号混合运算的顺序与应用",
+    "tips": "先看有哪些运算，再定顺序。同级从左往右，不是先加后减，也不是先乘后除；有两级运算时，先完成乘除法。"
+  }
+}

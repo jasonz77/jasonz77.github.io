@@ -1,0 +1,116 @@
+{
+  "id": "english-g4down-54-luke-u1-kp1",
+  "title": "I'm from Britain.",
+  "bookId": "english-g4down-54-luke",
+  "unitNumber": 1,
+  "unitTitle": "Unit 1 Countries",
+  "kpIndex": 0,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "I'm from China.",
+      "difficulty": 1,
+      "explanation": "角色来自中国，应以第一人称回答I'm from China.；其他选项改变了国家或人物，或仍在提问。",
+      "knowledge_point": "I'm from Britain.",
+      "options": [
+        "I'm from Canada.",
+        "She's from China.",
+        "I'm from China.",
+        "Where are you from?"
+      ],
+      "question": "角色卡说明你扮演的人物来自中国。朋友问：“Where are you from?” 你应如何按角色信息回答？",
+      "type": "choice",
+      "id": 10001,
+      "score": 10
+    },
+    {
+      "answer": "from",
+      "difficulty": 1,
+      "explanation": "I'm from...表示我来自……；其他选项均不能补成符合题意的规范句子。",
+      "knowledge_point": "I'm from Britain.",
+      "options": [
+        "name",
+        "from",
+        "are",
+        "meet"
+      ],
+      "question": "补全句子，表达“我来自英国”：I'm ______ Britain.",
+      "type": "choice",
+      "id": 10002,
+      "score": 10
+    },
+    {
+      "answer": "My name's Lucy.",
+      "difficulty": 1,
+      "explanation": "What's your name?询问姓名。My name's Lucy.与指定姓名一致，其余选项不构成正确的姓名回答。",
+      "knowledge_point": "I'm from Britain.",
+      "options": [
+        "I'm from Lucy.",
+        "My name's Lucy.",
+        "Welcome to Lucy!",
+        "Where are you from?"
+      ],
+      "question": "你扮演的虚构角色名叫Lucy。对方问：“What's your name?” 应选择哪一句？",
+      "type": "choice",
+      "id": 10003,
+      "score": 10
+    },
+    {
+      "answer": "Welcome to China!",
+      "difficulty": 1,
+      "explanation": "Welcome to China!明确表示欢迎来到中国；其余分别是问姓名、介绍来源和初次见面问候。",
+      "knowledge_point": "I'm from Britain.",
+      "options": [
+        "What's your name?",
+        "I'm from China.",
+        "Nice to meet you.",
+        "Welcome to China!"
+      ],
+      "question": "新朋友刚来到中国，你想明确表达“欢迎来到中国！”，应选哪一句？",
+      "type": "choice",
+      "id": 10004,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "Nice to meet you.是初次见面的礼貌表达；询问来源应说Where are you from?",
+      "knowledge_point": "I'm from Britain.",
+      "options": [],
+      "question": "判断：“Nice to meet you.”是在询问对方来自哪个国家。",
+      "type": "true_false",
+      "id": 10005,
+      "score": 10
+    },
+    {
+      "answer": "the U.S.",
+      "difficulty": 2,
+      "explanation": "本课使用the U.S.表示美国，保留the、大写字母和缩写点；其他选项都是不同国家。",
+      "knowledge_point": "I'm from Britain.",
+      "options": [
+        "Britain",
+        "Canada",
+        "the U.S.",
+        "China"
+      ],
+      "question": "补全角色介绍，明确表达“我来自美国”：I'm from ______.",
+      "type": "choice",
+      "id": 10006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "询问对方来源用Where are you from?，不能漏掉are。",
+      "回答自己的来源用I'm from...，不能写成I from...。",
+      "问句中的you指对方，回答自己时应改用I。",
+      "China、Canada、Britain等国家名首字母大写；the U.S.按教材形式书写，不能漏掉the。",
+      "What's your name?询问姓名，不能用国家名称代替姓名回答。",
+      "Nice to meet you.是初次见面的礼貌用语，不是询问来源的问句。"
+    ],
+    "core_concept": "本课在欢迎新朋友的情境中学习China、Canada、the U.S.和Britain。用Where are you from?询问对方来自哪里，用I'm from...说明自己的来源；结合Hello!、What's your name?、My name's...和I'm...进行简单交流。理解Welcome to China!表示欢迎来到中国，Nice to meet you.表示初次见面的礼貌问候。导入中出现的第三人称来源问答先作情境理解，在下一课系统学习。",
+    "key_formula": "Where are you from? — I'm from + 国家名.；What's your name? — My name's + 姓名.",
+    "point": "I'm from Britain.",
+    "tips": "角色交流可先打招呼、介绍姓名，再询问来源。用虚构姓名和国家卡片练习即可，不需要提供真实个人信息。书写I'm和name's时保留撇号，并检查国家名的大写。"
+  }
+}

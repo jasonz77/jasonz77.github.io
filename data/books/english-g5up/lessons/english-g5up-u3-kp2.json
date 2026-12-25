@@ -1,0 +1,97 @@
+{
+  "id": "english-g5up-u3-kp2",
+  "title": "表达饮食意愿与偏好",
+  "bookId": "english-g5up",
+  "unitNumber": 3,
+  "unitTitle": "What would you like?",
+  "kpIndex": 1,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "I’d like some milk.",
+      "difficulty": 1,
+      "explanation": "表达“我想要……”可以用 I’d like + 名词。milk 是不可数名词，前面可用 some。",
+      "knowledge_point": "表达饮食意愿与偏好",
+      "options": [],
+      "question": "根据中文写句子：我想要一些牛奶。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 30
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "would like 后接名词表示想要某物；some bread 表示一些面包。",
+      "knowledge_point": "表达饮食意愿与偏好",
+      "options": [
+        "I’d like some bread.",
+        "I’d like to some bread.",
+        "I like to some bread."
+      ],
+      "question": "“我想要一些面包。”应选哪一句？",
+      "score": 2,
+      "type": "choice",
+      "id": 31
+    },
+    {
+      "answer": "to eat",
+      "difficulty": 2,
+      "explanation": "would like 后接动作时，要用 would like to + 动词原形，因此填 to eat。",
+      "knowledge_point": "表达饮食意愿与偏好",
+      "options": [],
+      "question": "填入合适的词：I’d like ___ (eat) an apple.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 32
+    },
+    {
+      "answer": "Yes, I do.",
+      "difficulty": 1,
+      "explanation": "Do you like...? 的肯定回答是 Yes, I do.；回答时用 do 呼应问句中的 Do。",
+      "knowledge_point": "表达饮食意愿与偏好",
+      "options": [
+        "Yes, I like.",
+        "Yes, I do.",
+        "Yes, I am."
+      ],
+      "question": "—Do you like bananas? —___",
+      "score": 2,
+      "type": "choice",
+      "id": 33
+    },
+    {
+      "answer": "False",
+      "difficulty": 2,
+      "explanation": "Do you like...? 的否定回答是 No, I don’t.，不是 No, I’m not.。",
+      "knowledge_point": "表达饮食意愿与偏好",
+      "options": [],
+      "question": "判断正误：问句“Do you like fish?”的否定回答可以是“No, I’m not.”",
+      "score": 2,
+      "type": "true_false",
+      "id": 34
+    },
+    {
+      "answer": "I like apples.",
+      "difficulty": 2,
+      "explanation": "表达喜欢某种食物可用 I like + 食物名称。表示一般喜好时，食物名称常用复数形式 apples。",
+      "knowledge_point": "表达饮食意愿与偏好",
+      "options": [],
+      "question": "根据中文写句子：我喜欢苹果。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 35
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "想表达“我想要……”时，不要把 would like 写成 want to。would like 后直接接名词；接动词时用 would like to + 动词原形。",
+      "表达喜欢某种食物时，可以说 I like...；询问他人是否喜欢时，常用 Do you like...?",
+      "回答 Do you like...? 时，肯定回答用 Yes, I do.，否定回答用 No, I don’t.；不要回答 Yes, I like。",
+      "谈论一类食物的喜好时，常用复数形式，如 I like apples.；表达想要一份食物时，通常用单数或数量词，如 I’d like an apple."
+    ],
+    "core_concept": "本课学习表达自己想吃或想喝什么，以及表达和询问对食物的喜好。常用句型有 I’d like...（我想要……）、I’d like to eat/drink...（我想吃/喝……）、I like...（我喜欢……）和 Do you like...?（你喜欢……吗？）。",
+    "key_formula": "I’d like + 名词. / I’d like to + 动词原形.；I like + 食物名称.；Do you like + 食物名称? — Yes, I do. / No, I don’t.",
+    "point": "表达饮食意愿与偏好",
+    "tips": "would like 是 want 的较礼貌说法，常缩写为 I’d like。表示想要某种食物，可说 I’d like some rice.；表示想做某事，可说 I’d like to eat an apple.。表示喜欢或不喜欢，用 like 或 don’t like；询问对方喜好时，可以用 Do you like...?，并用 Yes, I do. 或 No, I don’t. 回答。"
+  }
+}

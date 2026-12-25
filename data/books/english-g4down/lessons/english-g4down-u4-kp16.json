@@ -1,0 +1,117 @@
+{
+  "id": "english-g4down-u4-kp16",
+  "title": "词汇匹配",
+  "bookId": "english-g4down",
+  "unitNumber": 4,
+  "unitTitle": "At the farm",
+  "kpIndex": 15,
+  "kpTotal": 19,
+  "questions": [
+    {
+      "answer": "土豆",
+      "difficulty": 1,
+      "explanation": "Potato 的意思是“土豆”。其他选项分别是山羊、母鸡和洋葱。",
+      "knowledge_point": "词汇匹配",
+      "options": [
+        "土豆",
+        "山羊",
+        "母鸡",
+        "洋葱"
+      ],
+      "question": "单词 potato 的意思是什么？",
+      "score": 5,
+      "type": "choice",
+      "id": 20
+    },
+    {
+      "answer": "胡萝卜",
+      "difficulty": 1,
+      "explanation": "carrot 的意思是“胡萝卜”，所以选项 C 正确。",
+      "knowledge_point": "词汇匹配",
+      "options": [
+        "苹果",
+        "鸭子",
+        "胡萝卜",
+        "土豆"
+      ],
+      "question": "“carrot”是什么意思？",
+      "score": 5,
+      "type": "choice",
+      "id": 95
+    },
+    {
+      "answer": "奶牛",
+      "difficulty": 1,
+      "explanation": "cow 的意思是“奶牛”。",
+      "knowledge_point": "词汇匹配",
+      "options": [
+        "西红柿",
+        "奶牛",
+        "绵羊",
+        "马"
+      ],
+      "question": "单词 cow 的正确意思是什么？",
+      "score": 5,
+      "type": "choice",
+      "id": 96
+    },
+    {
+      "answer": "面包",
+      "difficulty": 2,
+      "explanation": "bread 的意思是“面包”。",
+      "knowledge_point": "词汇匹配",
+      "options": [
+        "面包",
+        "鱼",
+        "卷心菜",
+        "米饭"
+      ],
+      "question": "bread 的意思是什么？",
+      "score": 5,
+      "type": "choice",
+      "id": 97
+    },
+    {
+      "answer": "potato — 土豆",
+      "difficulty": 2,
+      "explanation": "“potato”是“土豆”，因此选项 B 正确。其他选项中的中文意思与 potato 不匹配。",
+      "knowledge_point": "词汇匹配",
+      "options": [
+        "potato — 兔子",
+        "potato — 土豆",
+        "potato — 小鸡",
+        "potato — 鸡肉"
+      ],
+      "question": "“potato”是什么意思？",
+      "score": 5,
+      "type": "choice",
+      "id": 98
+    },
+    {
+      "answer": "葡萄",
+      "difficulty": 2,
+      "explanation": "“grape”是“葡萄”。",
+      "knowledge_point": "词汇匹配",
+      "options": [
+        "山羊",
+        "葡萄",
+        "洋葱",
+        "苹果"
+      ],
+      "question": "英文单词“grape”是什么意思？",
+      "score": 5,
+      "type": "choice",
+      "id": 99
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "容易把意思相近或外形相似的单词混淆。",
+      "匹配时要看清每个英文单词和中文意思，避免连线重复或遗漏。"
+    ],
+    "core_concept": "词汇匹配是根据英文单词的拼写和含义，找出对应的中文意思。做题时可以先认读单词，再逐一核对意思。",
+    "key_formula": "英文单词 ↔ 对应的中文意思",
+    "point": "词汇匹配",
+    "tips": "先读英文单词，回忆它的意思；不确定时可以根据熟悉的字母或读音提示回想，最后检查每个单词是否都匹配且没有重复。"
+  }
+}

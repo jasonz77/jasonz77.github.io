@@ -1,0 +1,91 @@
+{
+  "id": "g2up-2026-u6-kp2",
+  "title": "数量关系",
+  "bookId": "g2up-2026",
+  "unitNumber": 6,
+  "unitTitle": "复习与关联",
+  "kpIndex": 1,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "id": 7,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "数量关系",
+      "question": "每盒6支笔，买4盒，另有3支散笔，共有几支？",
+      "options": [],
+      "answer": "27",
+      "explanation": "6×4+3=27。"
+    },
+    {
+      "id": 8,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "数量关系",
+      "question": "35个苹果每5个装一袋，共几袋？",
+      "options": [],
+      "answer": "7",
+      "explanation": "35÷5=7。"
+    },
+    {
+      "id": 9,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "数量关系",
+      "question": "6个袋子共装了42颗糖，每袋一样多，求每袋数应选哪个算式？",
+      "options": [
+        "42÷6",
+        "42+6",
+        "42-6",
+        "42×6"
+      ],
+      "answer": "42÷6",
+      "explanation": "总数除以份数。"
+    },
+    {
+      "id": 10,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "数量关系",
+      "question": "一套卡片8张，3套一共几张？",
+      "options": [],
+      "answer": "24",
+      "explanation": "8×3=24。"
+    },
+    {
+      "id": 11,
+      "type": "true_false",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "数量关系",
+      "question": "每支笔4元，买5支，求总价用4+5。",
+      "options": [],
+      "answer": "错",
+      "explanation": "5个4相加，用4×5=20。"
+    },
+    {
+      "id": 12,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "数量关系",
+      "question": "一本书9元，付了27元买同样的书，买了几本？",
+      "options": [],
+      "answer": "3",
+      "explanation": "27÷9=3。"
+    }
+  ],
+  "knowledge": {
+    "point": "数量关系",
+    "core_concept": "分析问题中的总数、每份数和份数，选择合适的运算。",
+    "key_formula": "总数=每份数×份数。",
+    "common_mistakes": [
+      "不能仅根据题目里有没有一共两个字决定用什么运算。"
+    ],
+    "tips": "找出已知量和问题，把关系说清再计算。"
+  }
+}

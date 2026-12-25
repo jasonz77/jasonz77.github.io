@@ -1,0 +1,100 @@
+{
+  "id": "g4up-54-qingdao-u2-kp6",
+  "title": "用字母表示周长和面积公式",
+  "bookId": "g4up-54-qingdao",
+  "unitNumber": 2,
+  "unitTitle": "二 节能减排——用字母表示数",
+  "kpIndex": 5,
+  "kpTotal": 8,
+  "questions": [
+    {
+      "answer": "4a",
+      "difficulty": 1,
+      "explanation": "正方形的4条边都长a厘米，周长为4×a=4a厘米。a²表示面积，2a只算两条边，a+4不是四条边的长度和。",
+      "knowledge_point": "用字母表示周长和面积公式",
+      "options": [
+        "4a",
+        "a²",
+        "2a",
+        "a+4"
+      ],
+      "question": "正方形边长为a厘米，a大于0。用哪个字母式表示它的周长（厘米）？",
+      "type": "choice",
+      "id": 20031,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "正方形面积是边长乘边长，为a×a=a²平方厘米；4a是周长的表达式。",
+      "knowledge_point": "用字母表示周长和面积公式",
+      "options": [],
+      "question": "判断：边长为a厘米的正方形，面积公式是S=4a，其中S的单位为平方厘米。",
+      "type": "true_false",
+      "id": 20032,
+      "score": 10
+    },
+    {
+      "answer": "ab",
+      "difficulty": 1,
+      "explanation": "长方形面积等于长乘宽，为a×b=ab。2×(a+b)表示周长；a+b是长与宽的和；a²表示边长为a的正方形面积。",
+      "knowledge_point": "用字母表示周长和面积公式",
+      "options": [
+        "ab",
+        "2×(a+b)",
+        "a+b",
+        "a²"
+      ],
+      "question": "长方形的长为a米，宽为b米，a大于b且b大于0。用哪个式子表示它的面积（平方米）？",
+      "type": "choice",
+      "id": 20033,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "长方形有两条长边和两条宽边，周长为a+b+a+b，也就是(a+b)×2。",
+      "knowledge_point": "用字母表示周长和面积公式",
+      "options": [],
+      "question": "判断：长方形的长为a厘米，宽为b厘米，用C表示周长的厘米数，则C=(a+b)×2。",
+      "type": "true_false",
+      "id": 20034,
+      "score": 10
+    },
+    {
+      "answer": "36",
+      "difficulty": 2,
+      "explanation": "正方形面积S=a²。代入a=6，得到6×6=36平方厘米。",
+      "knowledge_point": "用字母表示周长和面积公式",
+      "options": [],
+      "question": "正方形边长a为6厘米。它的面积是多少平方厘米？以平方厘米为单位填写准确数值。",
+      "type": "calculation",
+      "id": 20035,
+      "score": 10
+    },
+    {
+      "answer": "6",
+      "difficulty": 2,
+      "explanation": "长方形面积等于长乘宽，所以宽=面积÷长=96÷16=6米。",
+      "knowledge_point": "用字母表示周长和面积公式",
+      "options": [],
+      "question": "一个长方形花坛的面积为96平方米，长为16米，宽是多少米？以米为单位填写准确数值。",
+      "type": "calculation",
+      "id": 20036,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "混淆正方形周长4a与面积a²。",
+      "把a²误认为2a；a²表示a×a。",
+      "求长方形周长时只算一条长与一条宽的和，漏乘2。",
+      "已知面积和一条边长时，用乘法求另一条边长。",
+      "周长与面积使用相同的单位；周长用长度单位，面积用平方单位。"
+    ],
+    "core_concept": "用C表示周长，用S表示面积。正方形四条边相等，边长为a时，C=4a，S=a²，其中a²表示a×a。长方形长为a、宽为b时，C=(a+b)×2，S=ab；周长也可以写成2a+2b。使用公式前要明确字母对应的量，并统一边长单位。已知长方形面积和一条边长，可用面积除以已知边长求另一条边长。",
+    "key_formula": "正方形：C=4a，S=a²；长方形：C=(a+b)×2，S=ab；长方形另一条边长=面积÷已知边长。",
+    "point": "用字母表示周长和面积公式",
+    "tips": "先辨清求的是一周的长度还是所占平面的大小，再选公式。代入时保留公式的运算关系。若边长单位为厘米，则周长单位为厘米、面积单位为平方厘米；求另一条边时用面积除以已知边长。"
+  }
+}

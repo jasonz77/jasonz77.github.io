@@ -1,0 +1,88 @@
+{
+  "id": "english-g4down-u5-kp4",
+  "title": "衣物类词汇",
+  "bookId": "english-g4down",
+  "unitNumber": 5,
+  "unitTitle": "My clothes",
+  "kpIndex": 3,
+  "kpTotal": 21,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "skirt 的意思是“短裙”；pants 才是“裤子”。",
+      "knowledge_point": "衣物类词汇",
+      "options": [],
+      "question": "'skirt' 的意思是'裤子'。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "dress 常用来表示“连衣裙”。",
+      "knowledge_point": "衣物类词汇",
+      "options": [],
+      "question": "'dress' 常用来指女孩穿的'连衣裙'。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "clothes 的意思是“衣服、衣物”，是衣物的总称。",
+      "knowledge_point": "衣物类词汇",
+      "options": [],
+      "question": "'clothes' 意思是'衣服'，是这类物品的总称。",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "skirt",
+      "difficulty": 1,
+      "explanation": "短裙是 skirt。句意为：我的红色短裙非常漂亮。",
+      "knowledge_point": "衣物类词汇",
+      "options": [],
+      "question": "My red ______ (短裙) is very nice.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 16
+    },
+    {
+      "answer": "coat",
+      "difficulty": 1,
+      "explanation": "coat 的意思是“外套、大衣”。句意为：天气冷的时候，我穿上我的外套。",
+      "knowledge_point": "衣物类词汇",
+      "options": [],
+      "question": "It is cold. I put on my ______ (外套).",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 42
+    },
+    {
+      "answer": "shoes",
+      "difficulty": 1,
+      "explanation": "shoes 是 shoe（鞋子）的复数形式。题目中 are 表示主语是复数，因此填 shoes。",
+      "knowledge_point": "衣物类词汇",
+      "options": [],
+      "question": "These are my new ______ (鞋子).",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 43
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把 skirt（短裙）和 pants（裤子）混淆。",
+      "clothes 表示“衣服、衣物”，是复数形式，通常不说 a clothes。",
+      "dress 通常指连衣裙；shirt 指衬衫，T-shirt 指T恤。"
+    ],
+    "core_concept": "学习常见衣物类英语词汇，掌握单词的中文意思，并能在简单句子中认读和使用。",
+    "key_formula": "This is a/an + 衣物单数名词. / These are + 衣物复数名词.",
+    "point": "衣物类词汇",
+    "tips": "可以把衣物单词和日常穿着联系起来记忆，例如 skirt（短裙）、dress（连衣裙）、shirt（衬衫）、coat（外套）和 shoes（鞋子）。注意 clothes 是衣物的总称，通常用复数形式。"
+  }
+}

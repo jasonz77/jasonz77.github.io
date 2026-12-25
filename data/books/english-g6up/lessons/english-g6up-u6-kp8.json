@@ -1,0 +1,109 @@
+{
+  "id": "english-g6up-u6-kp8",
+  "title": "情境交际",
+  "bookId": "english-g6up",
+  "unitNumber": 6,
+  "unitTitle": "How do you feel?",
+  "kpIndex": 7,
+  "kpTotal": 21,
+  "questions": [
+    {
+      "answer": "does",
+      "difficulty": 1,
+      "explanation": "Sarah 是第三人称单数，询问她的感受时用 does；does 后面的 feel 保持原形。",
+      "knowledge_point": "情境交际",
+      "options": [
+        "do",
+        "does",
+        "is",
+        "are"
+      ],
+      "question": "—How ______ Sarah feel? —She is sad.",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "should",
+      "difficulty": 1,
+      "explanation": "生病时应该去看医生，表达建议常用 should，后接动词原形 see。",
+      "knowledge_point": "情境交际",
+      "options": [
+        "will",
+        "can",
+        "should",
+        "shall"
+      ],
+      "question": "If you are ill, you ______ see a doctor.",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "How",
+      "difficulty": 1,
+      "explanation": "询问某人的感受可以用“How do/does ... feel?”；主语 you 前用 do。",
+      "knowledge_point": "情境交际",
+      "options": [
+        "What",
+        "How",
+        "Where",
+        "When"
+      ],
+      "question": "—______ do you feel today? —I feel happy.",
+      "score": 5,
+      "type": "choice",
+      "id": 59
+    },
+    {
+      "answer": "should",
+      "difficulty": 1,
+      "explanation": "朋友感冒了，建议他休息，可以用 should；should 后接动词原形 rest。",
+      "knowledge_point": "情境交际",
+      "options": [
+        "should",
+        "are",
+        "does",
+        "did"
+      ],
+      "question": "Your friend has a cold. You say: “You ______ have a rest.”",
+      "score": 5,
+      "type": "choice",
+      "id": 60
+    },
+    {
+      "answer": "How does Tom feel?",
+      "difficulty": 2,
+      "explanation": "询问第三人称单数 Tom 的感受，用 How does ... feel?；does 后的 feel 用原形。",
+      "knowledge_point": "情境交际",
+      "options": [],
+      "question": "根据提示写出问句：Tom / feel（询问他的感受）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 61
+    },
+    {
+      "answer": "should drink",
+      "difficulty": 2,
+      "explanation": "口渴时可以建议对方喝些水。情态动词 should 后接动词原形 drink。",
+      "knowledge_point": "情境交际",
+      "options": [],
+      "question": "补全句子：You ______ ______ some water if you are thirsty.（应该喝）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 62
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "询问感受时，How 后面应使用助动词或 be 动词，不能混用：How does Sarah feel? / How is Sarah?",
+      "第三人称单数的一般现在时疑问句中，助动词用 does，后面的实义动词用原形。",
+      "should 表示“应该”，常用于提出建议；can 表示“能够、可以”，will 常表示将来。",
+      "情境交际要根据对话对象、场合和上下文选择合适的表达。"
+    ],
+    "core_concept": "情境交际是根据人物、场合和交流目的，选用恰当的英语问句、答语和建议表达。理解句意和情境线索，注意常见句型及动词形式。",
+    "key_formula": "询问感受：How + do/does + 主语 + feel?；提出建议：主语 + should + 动词原形。",
+    "point": "情境交际",
+    "tips": "先看上下文判断是在询问、描述还是提建议；再检查主语与动词形式。遇到建议类情境，可留意 should；遇到感受类问句，可留意 How does ... feel? 或 How is ...?"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "science-g1up-54-qingdao-u1-exam",
+  "title": "第 1 单元挑战",
+  "bookId": "science-g1up-54-qingdao",
+  "unitNumber": 1,
+  "unitTitle": "第一单元 我们一起学科学",
+  "kpIndex": 3,
+  "kpTotal": 3,
+  "questions": [
+    {
+      "answer": "把自己看到的情况记下来",
+      "difficulty": 1,
+      "explanation": "记录应以实际观察为依据，不能为了好看而编造发现。",
+      "knowledge_point": "走进科学课",
+      "options": [
+        "把自己看到的情况记下来",
+        "照抄同伴的记录，不管自己看到了什么",
+        "把猜想都记成亲眼看到的事实",
+        "只记录自己希望出现的情况"
+      ],
+      "question": "科学活动后，小安要记录自己的发现。哪种做法正确？",
+      "type": "choice",
+      "id": 19001,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "观察时可以比较活动前后的情况，不能只看一眼就认定没有变化。",
+      "knowledge_point": "走进科学课",
+      "options": [],
+      "question": "观察盛水玻璃杯前的小鱼图像时，只看一眼、不作比较，就能确定图像有没有变化。",
+      "type": "true_false",
+      "id": 19002,
+      "score": 10
+    },
+    {
+      "answer": "这块石头为什么长成这个样子",
+      "difficulty": 2,
+      "explanation": "这个问题与观察到的石头形状直接相关，清楚表达了想了解的内容。",
+      "knowledge_point": "我的“小问号”",
+      "options": [
+        "小鸟为什么张着嘴",
+        "遥控车为什么会转弯",
+        "这块石头为什么长成这个样子",
+        "彩虹为什么有不同颜色"
+      ],
+      "question": "小雨看到一块上面宽、下面窄的石头，想针对这块石头的形状提问。下面哪个问题符合她的想法？",
+      "type": "choice",
+      "id": 19003,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "自己的真实疑问也值得表达，不需要为了与别人一样而照抄问题。",
+      "knowledge_point": "我的“小问号”",
+      "options": [],
+      "question": "交流生活中的“小问号”时，只有与同伴完全相同的问题才可以说出来。",
+      "type": "true_false",
+      "id": 19004,
+      "score": 10
+    },
+    {
+      "answer": "我刚才只顾着玩，下次要留意影子的变化",
+      "difficulty": 2,
+      "explanation": "这句话回顾了自己的表现，并提出了具体的改进办法。",
+      "knowledge_point": "单元评价与反思",
+      "options": [
+        "我跑得最快，所以不用观察",
+        "我刚才只顾着玩，下次要留意影子的变化",
+        "别人已经观察了，我以后不用观察",
+        "我没有观察，也可以编一个发现"
+      ],
+      "question": "踩影子游戏结束后，小冬发现自己只顾着跑。哪句话是在反思自己的学习并准备改进？",
+      "type": "choice",
+      "id": 19005,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "反思既可以回顾喜欢的活动，也可以表达还想了解的问题。",
+      "knowledge_point": "单元评价与反思",
+      "options": [],
+      "question": "单元交流时，小青说“我喜欢观察蚂蚁，还想知道蚂蚁会去哪里”，这是在表达自己的学习感受和疑问。",
+      "type": "true_false",
+      "id": 19006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

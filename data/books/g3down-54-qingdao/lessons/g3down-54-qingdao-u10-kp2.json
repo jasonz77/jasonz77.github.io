@@ -1,0 +1,93 @@
+{
+  "id": "g3down-54-qingdao-u10-kp2",
+  "title": "不含括号的混合运算",
+  "bookId": "g3down-54-qingdao",
+  "unitNumber": 10,
+  "unitTitle": "十 小小志愿者——混合运算",
+  "kpIndex": 1,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "160",
+      "difficulty": 1,
+      "explanation": "先算18×6=108，再算52+108=160。",
+      "knowledge_point": "不含括号的混合运算",
+      "options": [],
+      "question": "计算52+18×6。",
+      "type": "calculation",
+      "id": 100007,
+      "score": 10
+    },
+    {
+      "answer": "7",
+      "difficulty": 1,
+      "explanation": "先算48÷6=8，再算15-8=7。",
+      "knowledge_point": "不含括号的混合运算",
+      "options": [],
+      "question": "计算15-48÷6。",
+      "type": "calculation",
+      "id": 100008,
+      "score": 10
+    },
+    {
+      "answer": "21+9×7",
+      "difficulty": 1,
+      "explanation": "四个选项的值依次为84、196、37、147，只有21+9×7的值是84。",
+      "knowledge_point": "不含括号的混合运算",
+      "options": [
+        "21+9×7",
+        "21×9+7",
+        "21+9+7",
+        "21×9-7×6"
+      ],
+      "question": "下面哪个算式的值是84？",
+      "type": "choice",
+      "id": 100009,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "乘除同级，从左往右计算：72÷8×3=9×3=27，不是3。",
+      "knowledge_point": "不含括号的混合运算",
+      "options": [],
+      "question": "判断：72÷8×3=3。",
+      "type": "true_false",
+      "id": 100010,
+      "score": 10
+    },
+    {
+      "answer": "244",
+      "difficulty": 2,
+      "explanation": "56×4=224，40÷5=8，原式=224+8+12=244。",
+      "knowledge_point": "不含括号的混合运算",
+      "options": [],
+      "question": "计算56×4+40÷5+12。",
+      "type": "calculation",
+      "id": 100011,
+      "score": 10
+    },
+    {
+      "answer": "108",
+      "difficulty": 2,
+      "explanation": "先按从左往右的顺序算96÷8×3=12×3=36，再算72+36=108。",
+      "knowledge_point": "不含括号的混合运算",
+      "options": [],
+      "question": "计算72+96÷8×3。",
+      "type": "calculation",
+      "id": 100012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把所有运算一律从左往右计算，没有先算乘除。",
+      "认为乘法总要在除法前面计算，改变了同级运算的顺序。",
+      "脱式时漏抄尚未计算的数或运算符号。"
+    ],
+    "core_concept": "不含括号的算式，如果只有加减或只有乘除，就按从左往右的顺序计算；如果既有乘除又有加减，要先算乘除，再算加减。乘法和除法同级，加法和减法同级。脱式计算时，每行都要与原算式的值相等，未计算的部分应照写。",
+    "key_formula": "",
+    "point": "不含括号的混合运算",
+    "tips": "先观察有哪些运算，再确定先算的部分。连续乘除要从左往右，不能为了凑整任意改变顺序。"
+  }
+}

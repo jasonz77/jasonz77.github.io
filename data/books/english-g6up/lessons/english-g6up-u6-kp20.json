@@ -1,0 +1,103 @@
+{
+  "id": "english-g6up-u6-kp20",
+  "title": "情境建议匹配",
+  "bookId": "english-g6up",
+  "unitNumber": 6,
+  "unitTitle": "How do you feel?",
+  "kpIndex": 19,
+  "kpTotal": 21,
+  "questions": [
+    {
+      "answer": "You should take a deep breath.",
+      "difficulty": 2,
+      "explanation": "“Feel angry”表示生气，深呼吸可以帮助人平静下来，因此应选“You should take a deep breath.”",
+      "knowledge_point": "情境建议匹配",
+      "options": [
+        "You should take a deep breath.",
+        "You should wear a coat.",
+        "You should watch a movie.",
+        "You should eat some ice cream."
+      ],
+      "question": "Amy feels angry. What should she do?",
+      "score": 5,
+      "type": "choice",
+      "id": 21
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "牙疼时应告诉家长并寻求帮助；吃很多糖果可能让牙齿更不舒服。",
+      "knowledge_point": "情境建议匹配",
+      "options": [
+        "A. Eat lots of candy.",
+        "B. Tell your parent and ask for help.",
+        "C. Stay up late."
+      ],
+      "question": "You have a toothache. What should you do?",
+      "score": 2,
+      "type": "choice",
+      "id": 117
+    },
+    {
+      "answer": "A",
+      "difficulty": 1,
+      "explanation": "下雨时带伞是合适的准备；戴太阳镜不能防止被雨淋湿。",
+      "knowledge_point": "情境建议匹配",
+      "options": [
+        "A. Take an umbrella.",
+        "B. Wear sunglasses.",
+        "C. Eat some ice cream."
+      ],
+      "question": "It is raining outside. What can you do?",
+      "score": 2,
+      "type": "choice",
+      "id": 118
+    },
+    {
+      "answer": "True",
+      "difficulty": 1,
+      "explanation": "感到口渴时喝水是合适的建议。",
+      "knowledge_point": "情境建议匹配",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "If you feel thirsty, you can drink some water.",
+      "score": 2,
+      "type": "true_false",
+      "id": 119
+    },
+    {
+      "answer": "should",
+      "difficulty": 2,
+      "explanation": "“You should...”表示“你应该……”，可用于给出建议。",
+      "knowledge_point": "情境建议匹配",
+      "options": [],
+      "question": "You ______ go to bed early if you feel tired.（用 should 或 shouldn’t 填空）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 120
+    },
+    {
+      "answer": "wear a warm coat",
+      "difficulty": 2,
+      "explanation": "天气寒冷时，穿一件暖和的大衣能帮助保暖；答案意思相符即可。",
+      "knowledge_point": "情境建议匹配",
+      "options": [],
+      "question": "It is very cold outside. What should you do? You should ______.（用英语写出一条合适的建议）",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 121
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把情绪或身体感受与不合适的建议搭配，例如 feel cold—do more exercise。",
+      "忽略建议的实际作用，例如 feel angry 时，take a deep breath 有助于平静下来。"
+    ],
+    "core_concept": "根据情境的需要，选择能解决问题或带来帮助的建议。常见表达有：You should...（你应该……）、You can...（你可以……）。",
+    "key_formula": "情境 → 判断需要 → 选择合适的建议。例如：feel cold → wear a coat。",
+    "point": "情境建议匹配",
+    "tips": "先找出情境中的关键词，再想一想这个人需要什么帮助。例如，feel sad（感到难过）可以 watch a movie（看电影）；stay healthy（保持健康）可以 do more exercise（多做运动）。"
+  }
+}

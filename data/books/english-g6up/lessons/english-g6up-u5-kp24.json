@@ -1,0 +1,101 @@
+{
+  "id": "english-g6up-u5-kp24",
+  "title": "职业与工作内容匹配",
+  "bookId": "english-g6up",
+  "unitNumber": 5,
+  "unitTitle": "What does he do?",
+  "kpIndex": 23,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "A police officer helps people and keeps them safe.",
+      "difficulty": 1,
+      "explanation": "“Police officer”是“警察”的意思，警察帮助人们并保护他们的安全。其他选项分别是“邮递员”“校长”和“邮局”。",
+      "knowledge_point": "职业与工作内容匹配",
+      "options": [
+        "A postman delivers letters.",
+        "A police officer helps people and keeps them safe.",
+        "A head teacher delivers letters.",
+        "A post office helps people and keeps them safe."
+      ],
+      "question": "Which sentence correctly matches a job with its work?",
+      "score": 5,
+      "type": "choice",
+      "id": 21
+    },
+    {
+      "answer": "A teacher teaches students.",
+      "difficulty": 1,
+      "explanation": "Teacher（教师）教学生，因此正确句子是“A teacher teaches students.”",
+      "knowledge_point": "职业与工作内容匹配",
+      "options": [
+        "A doctor grows crops.",
+        "A teacher teaches students.",
+        "A farmer takes care of sick people.",
+        "A police officer delivers letters."
+      ],
+      "question": "Which sentence correctly matches a job with its work?",
+      "score": 5,
+      "type": "choice",
+      "id": 141
+    },
+    {
+      "answer": "police officer",
+      "difficulty": 1,
+      "explanation": "police officer 意为“警察”。警察帮助人们并维护安全。",
+      "knowledge_point": "职业与工作内容匹配",
+      "options": [],
+      "question": "A ______ helps people and keeps them safe.（一位______帮助人们并保护他们的安全。）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 142
+    },
+    {
+      "answer": "True",
+      "difficulty": 1,
+      "explanation": "A postman（邮递员）delivers letters（投递信件），所以句子正确。",
+      "knowledge_point": "职业与工作内容匹配",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "A postman delivers letters.（邮递员投递信件。）",
+      "score": 5,
+      "type": "true_false",
+      "id": 143
+    },
+    {
+      "answer": "works",
+      "difficulty": 2,
+      "explanation": "描述某人的日常工作时，可以说 A nurse works in a hospital. 表示“一位护士在医院工作”。",
+      "knowledge_point": "职业与工作内容匹配",
+      "options": [],
+      "question": "A nurse ______ in a hospital.（一位护士在医院工作。）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 144
+    },
+    {
+      "answer": "She is good at teaching students.",
+      "difficulty": 2,
+      "explanation": "teacher 意为“教师”，常见工作内容是教学生。be good at 表示“擅长”，at 后面的动词要用-ing形式，因此用 teaching。",
+      "knowledge_point": "职业与工作内容匹配",
+      "options": [],
+      "question": "根据提示完成句子：She is a teacher. She is good at ______ students.（teach）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 145
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把职业名称和工作地点混淆，例如 police officer 是警察，post office 是邮局。",
+      "be good at 后面通常接名词或动词-ing形式，表示“擅长……”。",
+      "head teacher 表示校长，不是普通教师。"
+    ],
+    "core_concept": "学习常见职业、工作地点及工作内容的英文表达，并根据词义进行匹配。",
+    "key_formula": "职业名称表示“做什么工作”；工作地点表示“在哪里工作”；工作内容可用“A/An + 职业 + works at/in + 地点”或“A/An + 职业 + helps/does + 工作内容”表达。",
+    "point": "职业与工作内容匹配",
+    "tips": "先找出句子中的职业关键词，再判断其常见工作内容或工作地点。例：A police officer helps people and keeps them safe.（警察帮助人们并保护他们的安全。）A postman delivers letters.（邮递员投递信件。）"
+  }
+}

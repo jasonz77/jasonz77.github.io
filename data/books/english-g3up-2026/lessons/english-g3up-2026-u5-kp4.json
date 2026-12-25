@@ -1,0 +1,118 @@
+{
+  "id": "english-g3up-2026-u5-kp4",
+  "title": "颜色变化与阅读理解",
+  "bookId": "english-g3up-2026",
+  "unitNumber": 5,
+  "unitTitle": "The colourful world",
+  "kpIndex": 3,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "green",
+      "difficulty": 1,
+      "explanation": "短文中的“I am tall and green.”说明向日葵此时是绿色的。",
+      "knowledge_point": "颜色变化与阅读理解",
+      "options": [
+        "pink",
+        "brown",
+        "green",
+        "yellow"
+      ],
+      "question": "Read: “I am a sunflower. I am tall and green.” 这株向日葵此时是什么颜色？",
+      "type": "choice",
+      "id": 50019,
+      "score": 10
+    },
+    {
+      "answer": "yellow and black",
+      "difficulty": 1,
+      "explanation": "They指前句中的Bees，短文明确说蜜蜂是黄色和黑色的。",
+      "knowledge_point": "颜色变化与阅读理解",
+      "options": [
+        "red and white",
+        "blue and purple",
+        "yellow and black",
+        "green and brown"
+      ],
+      "question": "Read: “Bees come. They are yellow and black.” 蜜蜂是什么颜色的？",
+      "type": "choice",
+      "id": 50020,
+      "score": 10
+    },
+    {
+      "answer": "green and brown",
+      "difficulty": 1,
+      "explanation": "短文说明天气冷时，这株向日葵是绿色和棕色的。",
+      "knowledge_point": "颜色变化与阅读理解",
+      "options": [
+        "green and brown",
+        "pink and white",
+        "green and yellow",
+        "yellow and black"
+      ],
+      "question": "Read: “I am a sunflower. Now it is cold. I am green and brown.” 天气冷时，这株向日葵是什么颜色的？",
+      "type": "choice",
+      "id": 50021,
+      "score": 10
+    },
+    {
+      "answer": "yellow",
+      "difficulty": 1,
+      "explanation": "“a big yellow flower”表示“一朵大黄花”，其中yellow说明花的颜色。",
+      "knowledge_point": "颜色变化与阅读理解",
+      "options": [
+        "purple",
+        "yellow",
+        "black",
+        "white"
+      ],
+      "question": "Read: “I am a sunflower. Now I am a big yellow flower.” 花是什么颜色的？",
+      "type": "choice",
+      "id": 50022,
+      "score": 10
+    },
+    {
+      "answer": "blue",
+      "difficulty": 2,
+      "explanation": "给定文本中，blue对应“Use again!”，意思是“再次使用！”。",
+      "knowledge_point": "颜色变化与阅读理解",
+      "options": [
+        "blue",
+        "yellow",
+        "red",
+        "green"
+      ],
+      "question": "Read: Red says “No!” Green says “Go!” Blue says “Use again!” Yellow says “Be careful!” 根据这段文字，哪种颜色表示“再次使用”？",
+      "type": "choice",
+      "id": 50023,
+      "score": 10
+    },
+    {
+      "answer": "向日葵的孩子们",
+      "difficulty": 2,
+      "explanation": "说话者是向日葵，my children指向日葵的孩子们；结尾说明它们继续生长。",
+      "knowledge_point": "颜色变化与阅读理解",
+      "options": [
+        "鸟",
+        "熊",
+        "蜜蜂",
+        "向日葵的孩子们"
+      ],
+      "question": "一株向日葵说：“I am gone. But my children grow.” 这里grow表示“生长”。向日葵不在后，谁继续生长？",
+      "type": "choice",
+      "id": 50024,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不结合时间顺序理解向日葵的颜色变化。",
+      "把向日葵和蜜蜂的颜色混淆。",
+      "把某段文字中颜色的提示含义当成所有场合都适用的规则。"
+    ],
+    "core_concept": "根据提供的简短文本，理解向日葵的颜色变化、故事发展及颜色提示的含义。",
+    "key_formula": "阅读步骤：找主体 → 看顺序 → 找颜色或动作 → 对照选项。文本中的对应关系：red—No；green—Go；blue—Use again；yellow—Be careful。",
+    "point": "颜色变化与阅读理解",
+    "tips": "先确认是谁的颜色，再看Then、Now等词；颜色提示的含义以当前文本为准。"
+  }
+}

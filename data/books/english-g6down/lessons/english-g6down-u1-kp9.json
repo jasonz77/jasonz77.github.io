@@ -1,0 +1,106 @@
+{
+  "id": "english-g6down-u1-kp9",
+  "title": "询问身高",
+  "bookId": "english-g6down",
+  "unitNumber": 1,
+  "unitTitle": "Unit 1 How tall are you?",
+  "kpIndex": 8,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "How",
+      "difficulty": 1,
+      "explanation": "“How tall”是固定搭配，用来询问身高。",
+      "knowledge_point": "询问身高",
+      "options": [
+        "What",
+        "Who",
+        "How",
+        "How much"
+      ],
+      "question": "____ tall are you? — I am 1.65 metres.",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "How",
+      "difficulty": 1,
+      "explanation": "询问身高用“How tall”，句首的“How”要大写。",
+      "knowledge_point": "询问身高",
+      "options": [
+        "How",
+        "What",
+        "Where",
+        "When"
+      ],
+      "question": "____ tall is your sister?",
+      "score": 5,
+      "type": "choice",
+      "id": 64
+    },
+    {
+      "answer": "is",
+      "difficulty": 1,
+      "explanation": "主语“Tom”是第三人称单数，be动词用“is”。",
+      "knowledge_point": "询问身高",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "question": "How tall ____ Tom?",
+      "score": 5,
+      "type": "choice",
+      "id": 65
+    },
+    {
+      "answer": "True",
+      "difficulty": 1,
+      "explanation": "询问身高可以说“How tall are you?”，回答可以说“I am 1.5 metres tall.”",
+      "knowledge_point": "询问身高",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "“How tall are you?”可以用来询问对方的身高。",
+      "score": 5,
+      "type": "true_false",
+      "id": 66
+    },
+    {
+      "answer": "How tall",
+      "difficulty": 1,
+      "explanation": "“How tall”表示“多高”，用于询问身高。",
+      "knowledge_point": "询问身高",
+      "options": [],
+      "question": "____ ____ are you? — I am 150 centimetres tall.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 67
+    },
+    {
+      "answer": "She is 1.6 metres tall.",
+      "difficulty": 2,
+      "explanation": "回答身高时，主语“She”对应be动词“is”，身高后可以加“tall”。",
+      "knowledge_point": "询问身高",
+      "options": [],
+      "question": "用“She”回答：How tall is Lily? — ____",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 68
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "询问身高用“How tall...?”，不能说“What tall...?”",
+      "回答身高时用“be动词 + 数字 + 长度单位”，例如“I am 1.65 metres tall.”",
+      "不要把“How tall”与“How much”混淆；“How much”常用于询问价格或不可数名词的数量。"
+    ],
+    "core_concept": "询问某人的身高通常使用“How tall + be动词 + 主语?”。回答时使用“主语 + be动词 + 身高”，身高后可加tall。常见长度单位有centimetres（厘米）和metres（米）。",
+    "key_formula": "How tall + be动词 + 主语? — 主语 + be动词 + 数字 + 长度单位 (tall).",
+    "point": "询问身高",
+    "tips": "例如：How tall are you? — I am 1.65 metres tall. 询问第三人称时注意be动词变化：How tall is your brother? — He is 1.7 metres tall."
+  }
+}

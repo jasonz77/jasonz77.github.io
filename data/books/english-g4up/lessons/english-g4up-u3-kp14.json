@@ -1,0 +1,106 @@
+{
+  "id": "english-g4up-u3-kp14",
+  "title": "描述物品所有权",
+  "bookId": "english-g4up",
+  "unitNumber": 3,
+  "unitTitle": "My friends",
+  "kpIndex": 13,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "gift",
+      "difficulty": 1,
+      "explanation": "生日祝贺语境中，送的是礼物 gift。",
+      "knowledge_point": "描述物品所有权",
+      "options": [
+        "gift",
+        "friend",
+        "tall",
+        "quiet"
+      ],
+      "question": "A ______ for you. Happy birthday!",
+      "score": 5,
+      "type": "choice",
+      "id": 11
+    },
+    {
+      "answer": "my",
+      "difficulty": 1,
+      "explanation": "句意是“这是我的书”。表示“我的”用 my，放在物品名称 book 前。",
+      "knowledge_point": "描述物品所有权",
+      "options": [
+        "My",
+        "His",
+        "Her",
+        "Their"
+      ],
+      "question": "______ book is on the desk. It belongs to me.",
+      "score": 5,
+      "type": "choice",
+      "id": 92
+    },
+    {
+      "answer": "It’s hers.",
+      "difficulty": 2,
+      "explanation": "“Whose pencil is this?”询问这支铅笔是谁的。回答时可以用名词性物主代词 hers，表示“她的”，后面不再接名词。",
+      "knowledge_point": "描述物品所有权",
+      "options": [
+        "It’s her.",
+        "It’s hers.",
+        "It’s she.",
+        "It’s he."
+      ],
+      "question": "Whose pencil is this?（这是谁的铅笔？）",
+      "score": 5,
+      "type": "choice",
+      "id": 93
+    },
+    {
+      "answer": "True",
+      "difficulty": 1,
+      "explanation": "his 表示“他的”，his ball 就是“他的球”。",
+      "knowledge_point": "描述物品所有权",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "“This is his ball.”表示“这是他的球”。",
+      "score": 5,
+      "type": "true_false",
+      "id": 94
+    },
+    {
+      "answer": "Lily’s",
+      "difficulty": 2,
+      "explanation": "表示“莉莉的书”时，在人名 Lily 后加 ’s，写作 Lily’s book。",
+      "knowledge_point": "描述物品所有权",
+      "options": [],
+      "question": "This is ______ book.（这是莉莉的书。）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 95
+    },
+    {
+      "answer": "your",
+      "difficulty": 2,
+      "explanation": "问句中的 you 表示“你”，回答“这是你的尺子”要用 your；物主代词放在物品名称 ruler 前。",
+      "knowledge_point": "描述物品所有权",
+      "options": [],
+      "question": "—Is this ______ ruler?（这是你的尺子吗？）\n—Yes, it is.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 96
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把 my、your 等形容词性物主代词单独当作名词使用；它们后面通常需要接物品名称。",
+      "不要混淆 he 的物主形式 his 与 she 的物主形式 her。",
+      "回答物品归属时，注意区分“谁的”与“什么东西”。"
+    ],
+    "core_concept": "描述物品所有权，就是说明物品属于谁。常用“形容词性物主代词 + 物品名称”，如 my book（我的书）、your bag（你的包）；也可以用“名词所有格 + 物品名称”，如 Amy’s pencil（艾米的铅笔）。",
+    "key_formula": "形容词性物主代词 + 物品名称；人名 + ’s + 物品名称。询问归属可用：Whose + 物品名称 + is this/that?",
+    "point": "描述物品所有权",
+    "tips": "记忆时先找到“物品”，再想“属于谁”。my、your、his、her 等后面要接物品名称；使用人名所有格时，在名字后加 ’s。"
+  }
+}

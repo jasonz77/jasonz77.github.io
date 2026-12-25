@@ -1,0 +1,99 @@
+{
+  "id": "g2down-54-qingdao-u1-kp2",
+  "title": "认识一千",
+  "bookId": "g2down-54-qingdao",
+  "unitNumber": 1,
+  "unitTitle": "一 游览北京——万以内数的认识",
+  "kpIndex": 1,
+  "kpTotal": 14,
+  "questions": [
+    {
+      "answer": "8",
+      "difficulty": 1,
+      "explanation": "800是8个百。",
+      "knowledge_point": "认识一千",
+      "options": [],
+      "question": "800里面有几个百？",
+      "type": "calculation",
+      "id": 10007,
+      "score": 10
+    },
+    {
+      "answer": "千位",
+      "difficulty": 1,
+      "explanation": "从右边数依次是个位、十位、百位、千位，1000中的1在千位。",
+      "knowledge_point": "认识一千",
+      "options": [
+        "个位",
+        "十位",
+        "百位",
+        "千位"
+      ],
+      "question": "1000中的数字1在哪个数位上？",
+      "type": "choice",
+      "id": 10008,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "998添1是999，再添1才是一千。",
+      "knowledge_point": "认识一千",
+      "options": [],
+      "question": "998再添1就是一千。",
+      "type": "true_false",
+      "id": 10009,
+      "score": 10
+    },
+    {
+      "answer": "1000",
+      "difficulty": 2,
+      "explanation": "依次是600、700、800、900、1000，第5个数是一千。",
+      "knowledge_point": "认识一千",
+      "options": [],
+      "question": "从600开始一百一百地数，600算第1个数，第5个数是多少？",
+      "type": "calculation",
+      "id": 10010,
+      "score": 10
+    },
+    {
+      "answer": "10袋，每袋100颗",
+      "difficulty": 2,
+      "explanation": "10个一百是一千。其余三项分别是100颗、100颗、900颗。",
+      "knowledge_point": "认识一千",
+      "options": [
+        "10袋，每袋100颗",
+        "10袋，每袋10颗",
+        "1袋，每袋100颗",
+        "9袋，每袋100颗"
+      ],
+      "question": "哪一种分装方案装有恰好一千颗同样的珠子？",
+      "type": "choice",
+      "id": 10011,
+      "score": 10
+    },
+    {
+      "answer": "100",
+      "difficulty": 2,
+      "explanation": "一千本同样的书可以分成10组，每组100本。每组厚10厘米，10组叠起来厚100厘米。",
+      "knowledge_point": "认识一千",
+      "options": [],
+      "question": "100本同样的薄书叠起来厚10厘米。保持同样的叠放方式，1000本这样的书叠起来厚多少厘米？答案以厘米为单位。",
+      "type": "calculation",
+      "id": 10012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把一千误认为只有三个数位。",
+      "把10个一百误说成一百。",
+      "从999再添1时遗漏连续进位。",
+      "用书本厚度等感受一千时，不考虑每本书是否同样厚。"
+    ],
+    "core_concept": "10个一百是一千，写作1000，读作一千。从右边数，第四位是千位；1000中的1表示1个千，其余三位用0占位。999再添1，个位、十位、百位连续满十进一，得到1000。可以通过整百计数、分组摆物品和比较同样物品的数量感受一千的大小。",
+    "key_formula": "10个一百是一千；999＋1＝1000。",
+    "point": "认识一千",
+    "tips": "按百数到一千时，可以把十个百组依次标记出来。实际估测书本厚度或手拉手长度时要说明条件，不能认为所有书本或所有人的长度都相同。"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "english-g4up-u6-kp13",
+  "title": "询问职业",
+  "bookId": "english-g4up",
+  "unitNumber": 6,
+  "unitTitle": "Meet my family!",
+  "kpIndex": 12,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "your",
+      "difficulty": 1,
+      "explanation": "mother前需要用形容词性物主代词修饰。your mother's job意为“你妈妈的工作”。",
+      "knowledge_point": "询问职业",
+      "options": [
+        "you",
+        "your",
+        "he",
+        "she"
+      ],
+      "question": "What's ______ mother's job?",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "cook",
+      "difficulty": 3,
+      "explanation": "题目询问爸爸的职业，cook意为“厨师”；tall和strong描述外貌或体格，man表示“男人”，都不是具体职业。",
+      "knowledge_point": "询问职业",
+      "options": [
+        "tall",
+        "strong",
+        "cook",
+        "man"
+      ],
+      "question": "What's your father? He's a ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "does",
+      "difficulty": 1,
+      "explanation": "询问第三人称单数的职业，常用“What does ... do?”，助动词does后面的动词用原形。",
+      "knowledge_point": "询问职业",
+      "options": [
+        "do",
+        "does",
+        "is",
+        "are"
+      ],
+      "question": "What ______ your sister do?",
+      "score": 5,
+      "type": "choice",
+      "id": 85
+    },
+    {
+      "answer": "She is a teacher.",
+      "difficulty": 2,
+      "explanation": "回答女性的职业时，可以用“She is a/an + 职业名称。”teacher以辅音音素开头，所以前面用a。",
+      "knowledge_point": "询问职业",
+      "options": [],
+      "question": "How can you answer “What does your mother do?” if she is a teacher?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 86
+    },
+    {
+      "answer": "an",
+      "difficulty": 2,
+      "explanation": "engineer以元音音素开头，职业名称前用an。",
+      "knowledge_point": "询问职业",
+      "options": [],
+      "question": "My uncle is ______ engineer.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 87
+    },
+    {
+      "answer": "What does your father do?",
+      "difficulty": 2,
+      "explanation": "询问某人的职业可以说“What does + 人 + do?”，这里your father是第三人称单数，因此用does。",
+      "knowledge_point": "询问职业",
+      "options": [],
+      "question": "连词成句：your / father / does / what / do",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 88
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "询问职业时，常用“What does ... do?”或“What is ...’s job?”",
+      "回答职业时，通常用“He/She is a/an + 职业名称.”",
+      "注意职业名称前的冠词：以元音音素开头的职业通常用an，如an engineer；其他常用a，如a teacher。"
+    ],
+    "core_concept": "询问某人职业的常见表达有“What does he/she do?”和“What is his/her job?”；也可以用“What’s your father/mother?”询问对方父母的职业。回答时说“He/She is a/an ...”或“My ... is a/an ...”。",
+    "key_formula": "What does + 人 + do? / What is + 形容词性物主代词 + job? — 主语 + be + a/an + 职业.",
+    "point": "询问职业",
+    "tips": "先认出问句中的人物，再用对应的he、she或my等词回答。询问职业时，What’s your father? 中的What’s是What is的缩写，回答要说职业，不是描述外貌或性格。"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "science-g5up-u1-kp8",
+  "title": "光的折射",
+  "bookId": "science-g5up",
+  "unitNumber": 1,
+  "unitTitle": "光",
+  "kpIndex": 7,
+  "kpTotal": 14,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "光线垂直射入水面时，传播方向不发生改变；斜射入水中时，方向通常会改变。",
+      "knowledge_point": "光的折射",
+      "options": [],
+      "question": "光从空气进入水中时，传播方向一定会发生改变。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "向上折断",
+      "difficulty": 2,
+      "explanation": "从水中铅笔发出的光进入空气时发生折射，使水下部分看起来位置偏高，因此铅笔好像在水面处向上折断。",
+      "knowledge_point": "光的折射",
+      "options": [
+        "变短了",
+        "变粗了",
+        "向下折断",
+        "向上折断"
+      ],
+      "question": "将一支铅笔倾斜放入盛水的烧杯中，从正面看铅笔好像在水面处（___）。",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "鱼的下方",
+      "difficulty": 2,
+      "explanation": "水中的鱼看起来比实际位置浅。要叉中鱼，应瞄准看到的鱼的下方，也就是更深的位置。",
+      "knowledge_point": "光的折射",
+      "options": [
+        "鱼的下方",
+        "鱼的上方",
+        "看到的鱼的正中心",
+        "光线反射的位置"
+      ],
+      "question": "叉鱼时，有经验的渔夫应该瞄准（___）位置叉才能成功。",
+      "score": 5,
+      "type": "choice",
+      "id": 16
+    },
+    {
+      "answer": "折射",
+      "difficulty": 2,
+      "explanation": "光从一种介质进入另一种介质时，传播方向发生改变的现象叫光的折射。垂直射入时方向不变，但仍属于光进入另一种介质的情形。",
+      "knowledge_point": "光的折射",
+      "options": [],
+      "question": "光从空气斜射入水中，改变传播方向的现象叫做光的（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 21
+    },
+    {
+      "answer": "折射",
+      "difficulty": 1,
+      "explanation": "光从一种介质进入另一种介质时，传播方向可能发生改变，这种现象叫光的折射。",
+      "knowledge_point": "光的折射",
+      "options": [],
+      "question": "光从一种介质进入另一种介质时，传播方向可能发生改变，这种现象叫光的（___）。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 55
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "光线垂直射入另一种介质时，传播方向不变；斜射时才通常会发生方向偏折。",
+      "knowledge_point": "光的折射",
+      "options": [],
+      "question": "光线垂直射入水中时，传播方向会发生改变。",
+      "score": 3,
+      "type": "true_false",
+      "id": 56
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "误以为光线每次进入另一种介质都会改变方向；光线垂直射入时，传播方向不变。",
+      "误以为水中的物体看起来的位置就是真实位置；由于折射，水中物体通常看起来比实际位置浅。"
+    ],
+    "core_concept": "光从一种介质进入另一种介质时，传播方向可能发生改变，这种现象叫光的折射。光垂直进入另一种介质时，方向不变；斜着进入时，通常会发生偏折。",
+    "key_formula": "无",
+    "point": "光的折射",
+    "tips": "观察水中的物体时，可以比较它看起来的位置和实际位置。记住：从空气斜射入水或从水斜射入空气时，光的传播方向通常会改变；叉鱼时要瞄准看到的鱼的下方。"
+  }
+}

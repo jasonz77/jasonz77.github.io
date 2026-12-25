@@ -1,0 +1,114 @@
+{
+  "id": "english-g5down-54-luke-u5-kp3",
+  "title": "He goes to school by school bus.",
+  "bookId": "english-g5down-54-luke",
+  "unitNumber": 5,
+  "unitTitle": "Unit 5 Country Life",
+  "kpIndex": 2,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "lives",
+      "difficulty": 1,
+      "explanation": "Ben是第三人称单数，描述日常居住情况用lives；live缺少词形变化，living和to live不能直接作这里的谓语。",
+      "knowledge_point": "He goes to school by school bus.",
+      "options": [
+        "lives",
+        "live",
+        "living",
+        "to live"
+      ],
+      "question": "选择正确的词补全句子：Ben ____ in the country.",
+      "type": "choice",
+      "id": 50013,
+      "score": 10
+    },
+    {
+      "answer": "She goes to school by school bus.",
+      "difficulty": 1,
+      "explanation": "She后用goes，乘校车用by school bus；其余选项分别有动词形式、谓语或介词错误。",
+      "knowledge_point": "He goes to school by school bus.",
+      "options": [
+        "She goes to school by school bus.",
+        "She go to school by school bus.",
+        "She going to school by school bus.",
+        "She goes to school in school bus."
+      ],
+      "question": "选择正确的句子，表达“她乘校车上学”。",
+      "type": "choice",
+      "id": 50014,
+      "score": 10
+    },
+    {
+      "answer": "I help my father pick fruit.",
+      "difficulty": 2,
+      "explanation": "将He改为I后，helps应改为help，his应改为my；pick保留原形。其余选项至少有一处没有正确转换。",
+      "knowledge_point": "He goes to school by school bus.",
+      "options": [
+        "I help my father pick fruit.",
+        "I helps my father pick fruit.",
+        "I help his father pick fruit.",
+        "I help my father picks fruit."
+      ],
+      "question": "男孩介绍自己时，要把“He helps his father pick fruit.”改成第一人称，并保持“帮助自己的父亲摘水果”的意思，应选哪一句？",
+      "type": "choice",
+      "id": 50015,
+      "score": 10
+    },
+    {
+      "answer": "She is picking cherries.",
+      "difficulty": 2,
+      "explanation": "表示她此刻正在摘樱桃，用She is picking cherries；其余选项的be动词或动词形式错误。",
+      "knowledge_point": "He goes to school by school bus.",
+      "options": [
+        "She is picking cherries.",
+        "She are picking cherries.",
+        "She is pick cherries.",
+        "She picking cherries."
+      ],
+      "question": "一名女孩此刻正在摘樱桃。选择正确描述这一动作的句子。",
+      "type": "choice",
+      "id": 50016,
+      "score": 10
+    },
+    {
+      "answer": "In the field.",
+      "difficulty": 2,
+      "explanation": "给出的句子中in the field说明上科学课的地点；其他三个地点均不符合给定信息。",
+      "knowledge_point": "He goes to school by school bus.",
+      "options": [
+        "In the field.",
+        "In the orchard.",
+        "On the school bus.",
+        "In the yard."
+      ],
+      "question": "阅读句子“Sometimes Ben has science classes in the field.”。本有时在哪里上科学课？",
+      "type": "choice",
+      "id": 50017,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "He后应使用has，正确句子是He usually has science classes in the field.",
+      "knowledge_point": "He goes to school by school bus.",
+      "options": [],
+      "question": "判断正误：句子“He usually have science classes in the field.”的动词形式正确。",
+      "type": "true_false",
+      "id": 50018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "主语为he或单数人名时，仍写go、live、like，应结合句子使用goes、lives、likes。",
+      "在by school bus中多加冠词，误写为by a school bus。",
+      "把often、usually表示的日常习惯与is picking表示的当前动作混淆。",
+      "将help someone pick fruit中的pick误写成picks。"
+    ],
+    "core_concept": "阅读Guo Liang的乡村生活介绍，提取他在四年级、住在乡村、乘校车上学、喜欢科学等信息，并区分课后与周末活动。他有时在田野里上科学课，放学后经常帮助父母喂牛，周末通常去父亲的果园并帮助摘水果。介绍日常习惯时使用一般现在时，he后的动词要注意第三人称单数形式；He is picking cherries.描述他正在摘樱桃。第一人称介绍时，应相应改成I live、I go、I help等形式。",
+    "key_formula": "",
+    "point": "He goes to school by school bus.",
+    "tips": "按“年级—居住地—上学方式—课程—课后—周末”整理信息。先看主语，再检查动词；将He goes改为I go时不能保留goes。复述时分清often、usually与正在发生的动作，不把填空练习补写成教材原文。"
+  }
+}

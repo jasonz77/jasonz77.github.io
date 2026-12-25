@@ -1,0 +1,93 @@
+{
+  "id": "english-g4up-54-luke-u6-exam",
+  "title": "第 6 单元挑战",
+  "bookId": "english-g4up-54-luke",
+  "unitNumber": 6,
+  "unitTitle": "Unit 6 Family",
+  "kpIndex": 5,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "has",
+      "difficulty": 1,
+      "explanation": "主语 My mother 是第三人称单数，描述她有大眼睛用 has；is、are 不能直接连接 big eyes，have 不符合这里的主语。",
+      "knowledge_point": "My father has short hair.",
+      "options": [
+        "has",
+        "have",
+        "is",
+        "are"
+      ],
+      "question": "选择正确的词补全句子，表示“我妈妈有一双大眼睛”：My mother ___ big eyes.",
+      "type": "choice",
+      "id": 69001,
+      "score": 10
+    },
+    {
+      "answer": "What does your mother do?",
+      "difficulty": 1,
+      "explanation": "询问母亲职业用 What does your mother do?；其余三项分别询问父亲职业、辨认母亲、描述母亲头发，不符合题意。",
+      "knowledge_point": "What does your mother do?",
+      "options": [
+        "What does your mother do?",
+        "What does your father do?",
+        "Is that your mother?",
+        "Does your mother have long hair?"
+      ],
+      "question": "你想询问同伴“你妈妈是做什么工作的？”，应选择哪一句？",
+      "type": "choice",
+      "id": 69002,
+      "score": 10
+    },
+    {
+      "answer": "She works in a hospital.",
+      "difficulty": 2,
+      "explanation": "She 后用 works，in a hospital 表示“在医院”。第二项缺少第三人称单数词尾，第三项的地点是公园，第四项多用了 is。",
+      "knowledge_point": "She works in a hospital.",
+      "options": [
+        "She works in a hospital.",
+        "She work in a hospital.",
+        "She works in a park.",
+        "She is works in a hospital."
+      ],
+      "question": "选择语法正确且表示“她在医院工作”的句子。",
+      "type": "choice",
+      "id": 69003,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "题中已说明母亲是护士，正确职业表达应为 She’s a nurse.；teacher 表示教师，与给定信息不符。",
+      "knowledge_point": "Again, please!",
+      "options": [],
+      "question": "小文的妈妈留着长头发，是一名护士。判断：介绍她时说“She has long hair. She’s a teacher.”，两句话都符合给定信息。",
+      "type": "true_false",
+      "id": 69004,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "long hair 表示长头发；She has long hair. 可以表达“她留着长头发”。",
+      "knowledge_point": "My father has short hair.",
+      "options": [],
+      "question": "判断：句子“She has long hair.”可以表示“她留着长头发”。",
+      "type": "true_false",
+      "id": 69005,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "told me the truth 表示“对我说了实话”；父亲明确说自己为此感到高兴。",
+      "knowledge_point": "Try yourself.",
+      "options": [],
+      "question": "故事中，乔治承认砍倒了树，父亲说：“I’m happy you told me the truth.” 判断：父亲为乔治讲了实话而感到高兴。",
+      "type": "true_false",
+      "id": 69006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

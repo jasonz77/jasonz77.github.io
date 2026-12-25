@@ -1,0 +1,107 @@
+{
+  "id": "english-g3down-u4-kp14",
+  "title": "介词辨析",
+  "bookId": "english-g3down",
+  "unitNumber": 4,
+  "unitTitle": "Where is my car?",
+  "kpIndex": 13,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "under",
+      "difficulty": 2,
+      "explanation": "句意是“把你的脚放在椅子下面”。under 表示“在……下面”。",
+      "knowledge_point": "介词辨析",
+      "options": [
+        "under",
+        "to",
+        "at",
+        "by"
+      ],
+      "question": "Put your foot ___ your chair.",
+      "score": 5,
+      "type": "choice",
+      "id": 11
+    },
+    {
+      "answer": "in",
+      "difficulty": 1,
+      "explanation": "球在盒子里面，用 in 表示“在……里面”。",
+      "knowledge_point": "介词辨析",
+      "options": [
+        "in",
+        "on",
+        "under",
+        "near"
+      ],
+      "question": "The ball is ___ the box.（球在盒子里面。）",
+      "score": 5,
+      "type": "choice",
+      "id": 91
+    },
+    {
+      "answer": "on",
+      "difficulty": 1,
+      "explanation": "书放在桌子的表面上，用 on 表示“在……上面”。",
+      "knowledge_point": "介词辨析",
+      "options": [
+        "under",
+        "on",
+        "in",
+        "to"
+      ],
+      "question": "The book is ___ the desk.（书在桌子上。）",
+      "score": 5,
+      "type": "choice",
+      "id": 92
+    },
+    {
+      "answer": "near",
+      "difficulty": 2,
+      "explanation": "near 表示“在……附近”，所以句子表示“猫在门附近”。",
+      "knowledge_point": "介词辨析",
+      "options": [
+        "near",
+        "in",
+        "under",
+        "on"
+      ],
+      "question": "The cat is ___ the door.（猫在门附近。）",
+      "score": 5,
+      "type": "choice",
+      "id": 93
+    },
+    {
+      "answer": "in",
+      "difficulty": 1,
+      "explanation": "in 表示“在……里面”，句意为“铅笔在铅笔盒里”。",
+      "knowledge_point": "介词辨析",
+      "options": [],
+      "question": "The pencil is ___ the pencil case.（填入合适的介词）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 94
+    },
+    {
+      "answer": "on",
+      "difficulty": 2,
+      "explanation": "on 表示“在……上面”，且这里指杯子放在桌面上。",
+      "knowledge_point": "介词辨析",
+      "options": [],
+      "question": "The cup is ___ the table.（杯子在桌子上。填入合适的介词）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 95
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 in（在……里面）、on（在……上面）和 under（在……下面）混淆。",
+      "在短语 Put your foot under your chair. 中，under 表示位置，不表示方向或目的地。"
+    ],
+    "core_concept": "介词常用来说明人或物的位置、方向等。三年级常见位置介词有 in（在……里面）、on（在……上面）、under（在……下面）和 near（在……附近）。",
+    "key_formula": "人或物 + be动词 + 介词 + 地点；表示位置的指令：Put + 物品 + 介词 + 地点。",
+    "point": "介词辨析",
+    "tips": "先观察物品的位置关系：在里面用 in，在表面上用 on，在下方用 under，在附近用 near。再把介词放到句子中读一读，检查意思是否合理。"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "g3up-54-qingdao-u9-exam",
+  "title": "第 9 单元挑战",
+  "bookId": "g3up-54-qingdao",
+  "unitNumber": 9,
+  "unitTitle": "九 我家买新房子了——长方形和正方形的面积",
+  "kpIndex": 14,
+  "kpTotal": 14,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "面积表示面的大小。只知道一条边较长，不能确定整个面的面积较大。",
+      "knowledge_point": "面积的认识与比较",
+      "options": [],
+      "question": "两张长方形纸片，只要甲有一条边比乙的一条边长，甲的面积就一定比乙大。",
+      "type": "true_false",
+      "id": 99001,
+      "score": 10
+    },
+    {
+      "answer": "81",
+      "difficulty": 1,
+      "explanation": "正方形面积等于边长乘边长，9×9=81平方厘米。",
+      "knowledge_point": "正方形的面积",
+      "options": [],
+      "question": "一张正方形卡纸边长9厘米，一个面的面积是多少平方厘米？答案只写整数。",
+      "type": "calculation",
+      "id": 99002,
+      "score": 10
+    },
+    {
+      "answer": "面积",
+      "difficulty": 1,
+      "explanation": "防水材料覆盖整个表面，应先求面积；周长只能表示边界一周的长度。",
+      "knowledge_point": "周长与面积的区别和应用",
+      "options": [
+        "面积",
+        "长",
+        "宽",
+        "周长"
+      ],
+      "question": "给一个长方形水池的池底铺满防水材料，不考虑池壁。计算材料覆盖的大小，应求池底的什么？",
+      "type": "choice",
+      "id": 99003,
+      "score": 10
+    },
+    {
+      "answer": "平方米",
+      "difficulty": 1,
+      "explanation": "活动室地面较大，18平方米符合生活实际；18平方厘米或18平方分米都过小，米不是面积单位。",
+      "knowledge_point": "认识常用面积单位",
+      "options": [
+        "平方米",
+        "米",
+        "平方分米",
+        "平方厘米"
+      ],
+      "question": "一间能供多人活动的活动室，地面面积约为18（ ）。括号里填哪个单位最合适？",
+      "type": "choice",
+      "id": 99004,
+      "score": 10
+    },
+    {
+      "answer": "600",
+      "difficulty": 1,
+      "explanation": "1平方米=100平方分米，6×100=600平方分米。",
+      "knowledge_point": "面积单位的换算",
+      "options": [],
+      "question": "6平方米等于多少平方分米？答案只写整数。",
+      "type": "calculation",
+      "id": 99005,
+      "score": 10
+    },
+    {
+      "answer": "144",
+      "difficulty": 2,
+      "explanation": "宽为50÷2－16=9厘米，面积为16×9=144平方厘米。",
+      "knowledge_point": "周长与面积的综合探究",
+      "options": [],
+      "question": "一个长方形的周长是50厘米，长是16厘米。它的面积是多少平方厘米？答案只写整数。",
+      "type": "calculation",
+      "id": 99006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

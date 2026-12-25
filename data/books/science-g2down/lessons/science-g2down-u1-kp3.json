@@ -1,0 +1,103 @@
+{
+  "id": "science-g2down-u1-kp3",
+  "title": "磁铁的两极及其磁力分布",
+  "bookId": "science-g2down",
+  "unitNumber": 1,
+  "unitTitle": "磁铁",
+  "kpIndex": 2,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "条形磁铁的两端磁力较强，称为磁极；中间部分的磁力较弱。",
+      "knowledge_point": "磁铁的两极及其磁力分布",
+      "options": [],
+      "question": "条形磁铁的中间部分磁力最强。",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "中间",
+      "difficulty": 1,
+      "explanation": "条形磁铁的两端磁力较强，中间部分磁力较弱。",
+      "knowledge_point": "磁铁的两极及其磁力分布",
+      "options": [
+        "南极",
+        "北极",
+        "中间",
+        "两端"
+      ],
+      "question": "条形磁铁的（    ）磁力最弱。",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "都有两个磁极",
+      "difficulty": 3,
+      "explanation": "磁铁断开后，每一段仍然会形成南极和北极，因此每一块都有两个磁极。",
+      "knowledge_point": "磁铁的两极及其磁力分布",
+      "options": [
+        "都没有磁极了",
+        "只有一个磁极",
+        "都有两个磁极",
+        "中间那块没磁极"
+      ],
+      "question": "一块没有标注南北极的条形磁铁，碎成了三块，这其中的每一块（    ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 18
+    },
+    {
+      "answer": "2",
+      "difficulty": 1,
+      "explanation": "普通条形磁铁有南极和北极两个磁极。",
+      "knowledge_point": "磁铁的两极及其磁力分布",
+      "options": [],
+      "question": "普通的条形磁铁一共有（    ）个磁极。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 19
+    },
+    {
+      "answer": "两端",
+      "difficulty": 1,
+      "explanation": "条形磁铁的磁力在两端较强。把磁铁两端分别靠近回形针，通常会发现两端吸引回形针较多。",
+      "knowledge_point": "磁铁的两极及其磁力分布",
+      "options": [],
+      "question": "用回形针比较条形磁铁各处的磁力，磁力较强的地方通常在磁铁的（    ）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 28
+    },
+    {
+      "answer": "C",
+      "difficulty": 2,
+      "explanation": "条形磁铁的两端是磁极，磁力较强；中间部分磁力较弱。",
+      "knowledge_point": "磁铁的两极及其磁力分布",
+      "options": [
+        "A. 磁力处处一样强",
+        "B. 只有北极有磁力",
+        "C. 两端磁力较强，中间较弱",
+        "D. 中间磁力最强"
+      ],
+      "question": "关于条形磁铁各处的磁力，哪种说法正确？",
+      "score": 5,
+      "type": "choice",
+      "id": 29
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把磁铁两端误认为只有一端有磁力；条形磁铁的两端磁力都较强。",
+      "认为磁铁中间完全没有磁力；更准确地说，中间部分磁力较弱。",
+      "认为磁铁断开后就没有磁极；每一块仍有南极和北极。"
+    ],
+    "core_concept": "条形磁铁有南极和北极两个磁极，磁力在两端较强，在中间较弱。磁铁断开后，每一段仍然都有南极和北极。",
+    "key_formula": "条形磁铁：两端磁力强，中间磁力弱；每块磁铁都有南极和北极。",
+    "point": "磁铁的两极及其磁力分布",
+    "tips": "可以用回形针等小铁物体做实验：把条形磁铁不同部位靠近回形针，观察哪处吸引得更多。注意比较时保持距离和实验材料相同。"
+  }
+}

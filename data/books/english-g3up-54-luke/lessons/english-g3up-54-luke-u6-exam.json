@@ -1,0 +1,103 @@
+{
+  "id": "english-g3up-54-luke-u6-exam",
+  "title": "第 6 单元挑战",
+  "bookId": "english-g3up-54-luke",
+  "unitNumber": 6,
+  "unitTitle": "Unit 6 Colours",
+  "kpIndex": 4,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "yellow",
+      "difficulty": 1,
+      "explanation": "yellow是黄色，符合卡片的颜色；blue是蓝色，green是绿色，red是红色，均不符合。",
+      "knowledge_point": "It's red.",
+      "options": [
+        "yellow",
+        "red",
+        "blue",
+        "green"
+      ],
+      "question": "一张卡片只有黄色。请补全对它的描述：It's ____.",
+      "type": "choice",
+      "id": 69001,
+      "score": 10
+    },
+    {
+      "answer": "p",
+      "difficulty": 1,
+      "explanation": "P的小写是p；q、o、t分别对应大写Q、O、T。",
+      "knowledge_point": "It's red.",
+      "options": [
+        "q",
+        "o",
+        "p",
+        "t"
+      ],
+      "question": "大写字母P对应的小写字母是哪一个？",
+      "type": "choice",
+      "id": 69002,
+      "score": 10
+    },
+    {
+      "answer": "It's blue and white.",
+      "difficulty": 2,
+      "explanation": "blue and white完整对应蓝色和白色；blue and yellow把白色换成黄色，red and white把蓝色换成红色，white只说出一种颜色。",
+      "knowledge_point": "It's red and yellow.",
+      "options": [
+        "It's blue and yellow.",
+        "It's blue and white.",
+        "It's red and white.",
+        "It's white."
+      ],
+      "question": "一个盒子只有蓝色和白色两种颜色。要完整说出它的这两种颜色，应选择哪一句？",
+      "type": "choice",
+      "id": 69003,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "black是黑色，orange才是橙色。I like black.表示“我喜欢黑色”。",
+      "knowledge_point": "I like green.",
+      "options": [],
+      "question": "“I like black.”的意思是“我喜欢橙色”。判断正误。",
+      "type": "true_false",
+      "id": 69004,
+      "score": 10
+    },
+    {
+      "answer": "Tt",
+      "difficulty": 1,
+      "explanation": "只有T和t是同一个字母的大小写形式。Tr、St、Rs都把不同字母配在了一起。",
+      "knowledge_point": "I like green.",
+      "options": [
+        "Tt",
+        "Tr",
+        "Rs",
+        "St"
+      ],
+      "question": "下面哪一组是同一个字母正确的大写、小写配对？",
+      "type": "choice",
+      "id": 69005,
+      "score": 10
+    },
+    {
+      "answer": "喜欢这个书包。",
+      "difficulty": 2,
+      "explanation": "I like it.表示“我喜欢它”。题目明确it指这个书包，因此只有“喜欢这个书包”正确；句子没有询问颜色、表达不喜欢或限定只喜欢白色。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "不喜欢这个书包。",
+        "喜欢这个书包。",
+        "只喜欢白色。",
+        "询问书包的颜色。"
+      ],
+      "question": "小华指着一个书包说“I like it.”，其中it指这个书包。这句话表达了什么？",
+      "type": "choice",
+      "id": 69006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

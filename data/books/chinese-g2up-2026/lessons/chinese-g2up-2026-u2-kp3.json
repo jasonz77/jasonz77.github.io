@@ -1,0 +1,113 @@
+{
+  "id": "chinese-g2up-2026-u2-kp3",
+  "title": "拍手歌：动物与汉字偏旁",
+  "bookId": "chinese-g2up-2026",
+  "unitNumber": 2,
+  "unitTitle": "第二单元·识字",
+  "kpIndex": 2,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "鹰",
+      "difficulty": 1,
+      "explanation": "鹰是一种鸟，属于动物；柳、桥、香都不是动物名称。",
+      "knowledge_point": "拍手歌：动物与汉字偏旁",
+      "options": [
+        "柳",
+        "桥",
+        "鹰",
+        "香"
+      ],
+      "question": "下面哪个字表示一种动物？",
+      "type": "choice",
+      "id": 20013,
+      "score": 10
+    },
+    {
+      "answer": "隹",
+      "difficulty": 1,
+      "explanation": "“雁”字含有“隹”这一部分，不含“鸟”这一部分。“隹”在这个字中可以帮助联系鸟类的意思。",
+      "knowledge_point": "拍手歌：动物与汉字偏旁",
+      "options": [
+        "隹",
+        "木",
+        "鸟",
+        "氵"
+      ],
+      "question": "观察“雁”字，哪个部分能帮助我们把它与鸟类联系起来？",
+      "type": "choice",
+      "id": 20014,
+      "score": 10
+    },
+    {
+      "answer": "鸟",
+      "difficulty": 1,
+      "explanation": "“鹂”字右边是“鸟”，可以帮助我们联系黄鹂是鸟类这一意思。",
+      "knowledge_point": "拍手歌：动物与汉字偏旁",
+      "options": [
+        "草",
+        "鸟",
+        "石",
+        "言"
+      ],
+      "question": "“黄鹂”的“鹂”字含有哪个提示鸟类的偏旁？",
+      "type": "choice",
+      "id": 20015,
+      "score": 10
+    },
+    {
+      "answer": "孔雀和锦鸡",
+      "difficulty": 1,
+      "explanation": "句子直接说“孔雀锦鸡是伙伴儿”，所以这里的伙伴是孔雀和锦鸡。",
+      "knowledge_point": "拍手歌：动物与汉字偏旁",
+      "options": [
+        "雄鹰和黄鹂",
+        "熊猫和百灵",
+        "孔雀和熊猫",
+        "孔雀和锦鸡"
+      ],
+      "question": "读《拍手歌》中的句子：“你拍二，我拍二，孔雀锦鸡是伙伴儿。”句中说哪两种动物是伙伴儿？",
+      "type": "choice",
+      "id": 20016,
+      "score": 10
+    },
+    {
+      "answer": "隹",
+      "difficulty": 2,
+      "explanation": "“雀”和“雁”都含有“隹”这一部分；它们并不都含有“鸟”。",
+      "knowledge_point": "拍手歌：动物与汉字偏旁",
+      "options": [
+        "鸟",
+        "木",
+        "隹",
+        "氵"
+      ],
+      "question": "观察“麻雀”的“雀”和“大雁”的“雁”，这两个字都有下面哪个部分？",
+      "type": "choice",
+      "id": 20017,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "“雁”含“隹”，“鹂”含“鸟”。虽然大雁和黄鹂都是鸟类，但这两个字并不都带“鸟”字旁。",
+      "knowledge_point": "拍手歌：动物与汉字偏旁",
+      "options": [],
+      "question": "判断：“雁”和“鹂”两个字都带完全相同的“鸟”字旁。",
+      "type": "true_false",
+      "id": 20018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把“隹”和“鸟”当成字形完全相同的部分。",
+      "误以为“雁”“雀”含有“鸟”字旁。",
+      "认为所有动物名称中的字都有同一个偏旁。"
+    ],
+    "core_concept": "观察汉字中的相同部分，可以帮助识记汉字；“隹”和“鸟”在一些鸟类名称中能提示字义类别，但两者字形不同。",
+    "key_formula": "观察字形 → 找相同部分 → 联系字义",
+    "point": "拍手歌：动物与汉字偏旁",
+    "tips": "先看清字形，再判断是否有相同部分；不要仅因都是鸟类，就认为名称中的字都有“鸟”字旁。"
+  }
+}

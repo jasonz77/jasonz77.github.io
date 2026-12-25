@@ -1,0 +1,92 @@
+{
+  "id": "science-g5up-u1-kp2",
+  "title": "光的直线传播与遮挡",
+  "bookId": "science-g5up",
+  "unitNumber": 1,
+  "unitTitle": "光",
+  "kpIndex": 1,
+  "kpTotal": 14,
+  "questions": [
+    {
+      "answer": "直线",
+      "difficulty": 1,
+      "explanation": "在均匀介质中，光通常沿直线传播。",
+      "knowledge_point": "光的直线传播与遮挡",
+      "options": [],
+      "question": "在均匀介质中，光通常沿什么路线传播？",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 28
+    },
+    {
+      "answer": "不透明",
+      "difficulty": 1,
+      "explanation": "不透明物体会挡住光，在它背光的一侧形成影子。",
+      "knowledge_point": "光的直线传播与遮挡",
+      "options": [],
+      "question": "能够挡住光并形成影子的物体，通常是____物体。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 29
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "光被不透明物体挡住后，物体背光的一侧接收到的光较少或没有光，因此形成影子。",
+      "knowledge_point": "光的直线传播与遮挡",
+      "options": [],
+      "question": "判断：影子通常出现在不透明物体背着光的一侧。",
+      "score": 1,
+      "type": "true_false",
+      "id": 30
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "光从光源传播到墙面时被不透明纸板挡住，纸板背光的一侧就会出现影子。",
+      "knowledge_point": "光的直线传播与遮挡",
+      "options": [
+        "A. 透明玻璃",
+        "B. 不透明纸板",
+        "C. 清澈的水"
+      ],
+      "question": "用手电筒照向白墙，哪种物体最容易在墙上形成清晰的影子？",
+      "score": 1,
+      "type": "choice",
+      "id": 31
+    },
+    {
+      "answer": "手电筒（光源）离物体越近，影子通常越大。",
+      "difficulty": 2,
+      "explanation": "当物体与墙的位置大致不变时，光源靠近物体，光线到达物体后向外扩散的范围更大，墙上的影子通常会变大。",
+      "knowledge_point": "光的直线传播与遮挡",
+      "options": [],
+      "question": "用手电筒照一个物体并让它在墙上形成影子。物体和墙的位置不变时，手电筒靠近物体，影子通常会怎样变化？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 32
+    },
+    {
+      "answer": "先由点光源沿直线照向小孔，再沿直线到达光屏；只有能通过小孔的光才能到达光屏。",
+      "difficulty": 3,
+      "explanation": "这个实验体现了光在均匀介质中沿直线传播。小孔会挡住未对准小孔的光线，光屏上只留下通过小孔的光。",
+      "knowledge_point": "光的直线传播与遮挡",
+      "options": [],
+      "question": "点光源、小孔和光屏大致排成一条直线时，光屏上能看到光斑。请用“直线传播”和“遮挡”解释原因。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 33
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为光在任何情况下都能绕过不透明物体。",
+      "认为影子的大小、形状和方向只由物体决定，忽略光源和物体的位置。",
+      "把影子看成物体本身，忘记影子是光被不透明物体挡住后形成的。"
+    ],
+    "core_concept": "在均匀介质中，光通常沿直线传播。光遇到不透明物体时，物体会挡住一部分光，在物体背光的一侧形成影子。影子的方向和大小会随光源、物体与接收影子的表面之间的位置关系而变化。",
+    "key_formula": "本课没有需要记忆的计算公式；可用“光源—不透明物体—影子”理解影子的形成。",
+    "point": "光的直线传播与遮挡",
+    "tips": "可以用手电筒、纸板和白墙做实验：让手电筒照向白墙，在中间放置纸板观察影子。移动手电筒或纸板，比较影子的大小和位置。实验时不要用强光照射眼睛。"
+  }
+}

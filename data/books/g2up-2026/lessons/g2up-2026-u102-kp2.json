@@ -1,0 +1,97 @@
+{
+  "id": "g2up-2026-u102-kp2",
+  "title": "身体尺的应用与小讲堂",
+  "bookId": "g2up-2026",
+  "unitNumber": 102,
+  "unitTitle": "身体上的尺子",
+  "unitLabel": "综合与实践",
+  "kpIndex": 1,
+  "kpTotal": 2,
+  "questions": [
+    {
+      "id": 7,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "身体尺的应用与小讲堂",
+      "question": "每拃约10厘米，书桌约6拃长，估计长几厘米？",
+      "options": [],
+      "answer": "60",
+      "explanation": "10×6=60。"
+    },
+    {
+      "id": 8,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "身体尺的应用与小讲堂",
+      "question": "每拃约15厘米，窗台约4拃长，估计长几厘米？",
+      "options": [],
+      "answer": "60",
+      "explanation": "15×4=60。"
+    },
+    {
+      "id": 9,
+      "type": "true_false",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "身体尺的应用与小讲堂",
+      "question": "估测时不需要说明所用一拃的长度。",
+      "options": [],
+      "answer": "错",
+      "explanation": "参照长度不同，估测结果会不同，交流时要说明。"
+    },
+    {
+      "id": 10,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "身体尺的应用与小讲堂",
+      "question": "估测结果和尺量结果有些差别，应怎样做？",
+      "options": [
+        "检查步长和测量过程",
+        "把尺量结果随意改掉",
+        "认定自己永远正确",
+        "以后都不用参照物"
+      ],
+      "answer": "检查步长和测量过程",
+      "explanation": "估测存在误差，可以通过检查改进。"
+    },
+    {
+      "id": 11,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "身体尺的应用与小讲堂",
+      "question": "估测桌长60厘米，实测58厘米，两者相差几厘米？",
+      "options": [],
+      "answer": "2",
+      "explanation": "60-58=2。"
+    },
+    {
+      "id": 12,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "身体尺的应用与小讲堂",
+      "question": "哪种分享最清楚？",
+      "options": [
+        "我一拃约10厘米，量了5拃，约50厘米",
+        "我觉得很长",
+        "和别人差不多",
+        "量过了但没记录"
+      ],
+      "answer": "我一拃约10厘米，量了5拃，约50厘米",
+      "explanation": "说明参照、次数和结果便于别人理解。"
+    }
+  ],
+  "knowledge": {
+    "point": "身体尺的应用与小讲堂",
+    "core_concept": "用已测得的身体长度估测物体，记录方法与结果，并交流估测误差。",
+    "key_formula": "估测长度约等于每个参照长度×参照的个数。",
+    "common_mistakes": [
+      "估测值不是精确测量值，表达时要说约。"
+    ],
+    "tips": "小讲堂分享时，说清用什么量、量了几次、估计多长。"
+  }
+}

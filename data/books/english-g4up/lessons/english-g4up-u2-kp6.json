@@ -1,0 +1,99 @@
+{
+  "id": "english-g4up-u2-kp6",
+  "title": "名词复数",
+  "bookId": "english-g4up",
+  "unitNumber": 2,
+  "unitTitle": "My schoolbag",
+  "kpIndex": 5,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "数量大于1时，可数名词通常要用复数。storybook 的复数是 storybooks，所以应说 three storybooks。",
+      "knowledge_point": "名词复数",
+      "options": [],
+      "question": "在英语中，'three storybook' 这种表达是正确的。",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "books",
+      "difficulty": 1,
+      "explanation": "book 是一般情况，变复数时在词尾加 -s。",
+      "knowledge_point": "名词复数",
+      "options": [],
+      "question": "把 book 变成复数：two ______.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 50
+    },
+    {
+      "answer": "boxes",
+      "difficulty": 2,
+      "explanation": "以 x 结尾的名词变复数，通常在词尾加 -es，因此 box 变成 boxes。",
+      "knowledge_point": "名词复数",
+      "options": [
+        "boxs",
+        "boxes",
+        "boxies",
+        "box"
+      ],
+      "question": "box 的复数形式是哪一个？",
+      "score": 2,
+      "type": "choice",
+      "id": 51
+    },
+    {
+      "answer": "babies",
+      "difficulty": 2,
+      "explanation": "baby 以辅音字母 b 加 y 结尾，变复数时把 y 改成 i，再加 -es。",
+      "knowledge_point": "名词复数",
+      "options": [],
+      "question": "把 baby 变成复数：two ______.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 52
+    },
+    {
+      "answer": "children",
+      "difficulty": 2,
+      "explanation": "child 的复数形式是不规则变化，不能按一般规则写成 childs，需要记住 child—children。",
+      "knowledge_point": "名词复数",
+      "options": [
+        "childs",
+        "childes",
+        "children",
+        "child"
+      ],
+      "question": "child 的复数形式是哪一个？",
+      "score": 2,
+      "type": "choice",
+      "id": 53
+    },
+    {
+      "answer": "feet",
+      "difficulty": 3,
+      "explanation": "foot 的复数形式是不规则变化，为 feet。句中有 two，所以要用复数：two feet。",
+      "knowledge_point": "名词复数",
+      "options": [],
+      "question": "补全句子：I have two ______.（foot）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 54
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "数量大于1时，通常要把可数名词变成复数。",
+      "以 s、x、ch、sh 结尾的名词，复数通常加 -es。",
+      "以辅音字母加 y 结尾的名词，通常先把 y 改成 i，再加 -es；以元音字母加 y 结尾的名词，直接加 -s。",
+      "有些名词的复数形式不规则，需要单独记忆，如 child—children、man—men。"
+    ],
+    "core_concept": "名词复数表示两个或两个以上的人或事物。大多数可数名词在词尾加 -s；部分名词要根据词尾变化规则或不规则形式来构成复数。",
+    "key_formula": "一般情况：名词 + s；以 s、x、ch、sh 结尾：名词 + es；辅音字母 + y 结尾：改 y 为 i，再加 es；元音字母 + y 结尾：直接加 s。",
+    "point": "名词复数",
+    "tips": "先看名词是可数名词还是不可数名词，再观察单词结尾，选择合适的复数变化规则。可结合数量词检查：one 后通常用单数，two、three、many 等后通常用复数。"
+  }
+}

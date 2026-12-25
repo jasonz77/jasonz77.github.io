@@ -1,0 +1,95 @@
+{
+  "id": "english-g4up-u6-kp5",
+  "title": "职业词汇",
+  "bookId": "english-g4up",
+  "unitNumber": 6,
+  "unitTitle": "Meet my family!",
+  "kpIndex": 4,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "doctor 指医生，老师对应的单词是 teacher。",
+      "knowledge_point": "职业词汇",
+      "options": [],
+      "question": "'doctor' 翻译成中文是“老师”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "A",
+      "difficulty": 1,
+      "explanation": "teacher 的意思是“老师”，所以选 A。",
+      "knowledge_point": "职业词汇",
+      "options": [
+        "A. 老师",
+        "B. 医生",
+        "C. 厨师"
+      ],
+      "question": "“teacher” 的中文意思是什么？",
+      "score": 2,
+      "type": "choice",
+      "id": 47
+    },
+    {
+      "answer": "doctor",
+      "difficulty": 1,
+      "explanation": "“医生”的英文是 doctor。",
+      "knowledge_point": "职业词汇",
+      "options": [],
+      "question": "请写出“医生”的英文单词：____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 48
+    },
+    {
+      "answer": "护士",
+      "difficulty": 1,
+      "explanation": "nurse 的意思是“护士”。",
+      "knowledge_point": "职业词汇",
+      "options": [],
+      "question": "nurse 的中文意思是____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 49
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "farmer 指农民；司机的英文是 driver。",
+      "knowledge_point": "职业词汇",
+      "options": [],
+      "question": "'farmer' 的意思是“司机”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 50
+    },
+    {
+      "answer": "A",
+      "difficulty": 2,
+      "explanation": "driver 表示“司机”，因此应选 A。",
+      "knowledge_point": "职业词汇",
+      "options": [
+        "A. 司机",
+        "B. 农民",
+        "C. 医生"
+      ],
+      "question": "“driver” 的中文意思是什么？",
+      "score": 2,
+      "type": "choice",
+      "id": 51
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把职业单词与相似或常见职业混淆，如 doctor（医生）和 teacher（老师）。",
+      "注意职业单词的拼写；有些单词容易漏写或调换字母。"
+    ],
+    "core_concept": "职业词汇用于描述人们的工作。学习时要掌握常见职业的英文名称、中文含义和基本拼写。",
+    "key_formula": "职业名称：英文单词 ↔ 中文职业含义",
+    "point": "职业词汇",
+    "tips": "可以把职业单词和人物或工作场景联系起来记忆，例如 doctor 与医院、farmer 与农田。复习时尝试先看中文说英文，再看英文说中文。"
+  }
+}

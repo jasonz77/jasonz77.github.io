@@ -1,0 +1,98 @@
+{
+  "id": "english-g6up-u4-kp6",
+  "title": "Grammar: Interrogative sentence",
+  "bookId": "english-g6up",
+  "unitNumber": 4,
+  "unitTitle": "I have a pen pal",
+  "kpIndex": 5,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "What is your hobby? 是以 what 开头的特殊疑问句，用来询问对方的爱好。",
+      "knowledge_point": "Grammar: Interrogative sentence",
+      "options": [],
+      "question": "询问对方的爱好，可以说 “What is your hobby?”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "一般疑问句可以用 Yes 或 No 回答。Are you a student? 的肯定回答是 Yes, I am.",
+      "knowledge_point": "Grammar: Interrogative sentence",
+      "options": [
+        "A. Yes, I do.",
+        "B. Yes, I am.",
+        "C. Yes, I can."
+      ],
+      "question": "选择对 “Are you a student?” 的正确回答。",
+      "score": 2,
+      "type": "choice",
+      "id": 50
+    },
+    {
+      "answer": "Where",
+      "difficulty": 1,
+      "explanation": "询问地点用 where。特殊疑问词放在句首，因此完整句子是 Where do you live?",
+      "knowledge_point": "Grammar: Interrogative sentence",
+      "options": [],
+      "question": "填入合适的疑问词：________ do you live?",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 51
+    },
+    {
+      "answer": "Does",
+      "difficulty": 2,
+      "explanation": "主语 Amy 是第三人称单数，一般现在时的一般疑问句要用 Does 开头，后面的实义动词用原形 read。",
+      "knowledge_point": "Grammar: Interrogative sentence",
+      "options": [],
+      "question": "填入合适的助动词：________ Amy read books every day?",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 52
+    },
+    {
+      "answer": "What is your name?",
+      "difficulty": 2,
+      "explanation": "询问姓名用 What。特殊疑问词放在句首，接 be 动词和主语，句末用问号。",
+      "knowledge_point": "Grammar: Interrogative sentence",
+      "options": [],
+      "question": "将词语排列成正确的疑问句：your / name / is / what",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 53
+    },
+    {
+      "answer": "C",
+      "difficulty": 2,
+      "explanation": "句中有 be 动词 is，构成一般疑问句时把 is 放在主语 Tom 前面，因此应为 Is Tom happy?",
+      "knowledge_point": "Grammar: Interrogative sentence",
+      "options": [
+        "A. Does Tom happy?",
+        "B. Tom is happy?",
+        "C. Is Tom happy?"
+      ],
+      "question": "选择正确的一般疑问句。",
+      "score": 2,
+      "type": "choice",
+      "id": 54
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "一般疑问句通常用 Yes 或 No 回答；特殊疑问句则需要根据疑问词回答具体信息。",
+      "使用 be 动词或情态动词构成疑问句时，通常把它们放到主语前面。",
+      "使用实义动词构成一般现在时疑问句时，常用 do 或 does；主语是第三人称单数时用 does，后面的动词用原形。",
+      "特殊疑问句中，疑问词通常放在句首，后面接一般疑问句语序；询问主语时，语序可能不同。",
+      "疑问句句末要使用问号。"
+    ],
+    "core_concept": "疑问句用于提问。小学阶段常见的疑问句有一般疑问句和特殊疑问句。一般疑问句通常用 Yes 或 No 回答；特殊疑问句以疑问词开头，用来询问人物、事物、地点、时间、原因、方式或数量等信息。",
+    "key_formula": "一般疑问句：Be 动词/情态动词 + 主语 + 其他？；实义动词的一般现在时：Do/Does + 主语 + 动词原形 + 其他？特殊疑问句：疑问词 + 一般疑问句语序？",
+    "point": "Grammar: Interrogative sentence",
+    "tips": "常见疑问词：what（什么）、who（谁）、where（哪里）、when（什么时候）、why（为什么）、how（怎样）、how many（多少，问可数名词数量）。例如：Is she happy? — Yes, she is.；Where do you live? — I live in Beijing.；What is your hobby? — My hobby is reading."
+  }
+}

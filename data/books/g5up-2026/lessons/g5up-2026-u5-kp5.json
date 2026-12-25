@@ -1,0 +1,104 @@
+{
+  "id": "g5up-2026-u5-kp5",
+  "title": "等式的基本性质及求未知数",
+  "bookId": "g5up-2026",
+  "unitNumber": 5,
+  "unitTitle": "用字母表示数和数量关系",
+  "kpIndex": 4,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "10",
+      "difficulty": 1,
+      "explanation": "2x=20，两边同时除以2，得x=10。检验：2×10=20。",
+      "knowledge_point": "等式的基本性质及求未知数",
+      "options": [],
+      "question": "2盒铅笔共有20支，每盒支数相同。用x表示每盒支数，得到2x=20。利用等式的基本性质求x。",
+      "type": "calculation",
+      "id": 50025,
+      "score": 10
+    },
+    {
+      "answer": "x+7=19",
+      "difficulty": 1,
+      "explanation": "原有数量加上放入数量等于现在的数量，所以x+7=19。",
+      "knowledge_point": "等式的基本性质及求未知数",
+      "options": [
+        "x+7=19",
+        "7x=19",
+        "x+19=7",
+        "x-7=19"
+      ],
+      "question": "盒里原有x颗糖，又放入7颗后共有19颗。表示这一数量关系的等式是哪一个？",
+      "type": "choice",
+      "id": 50026,
+      "score": 10
+    },
+    {
+      "answer": "9",
+      "difficulty": 1,
+      "explanation": "等式两边同时减去8，得x=17-8=9。检验：9+8=17。",
+      "knowledge_point": "等式的基本性质及求未知数",
+      "options": [
+        "17",
+        "25",
+        "9",
+        "8"
+      ],
+      "question": "利用等式的基本性质求未知数：x+8=17，x等于多少？",
+      "type": "choice",
+      "id": 50027,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "等式两边同时加5，等式仍成立，所以a+5=b+5。",
+      "knowledge_point": "等式的基本性质及求未知数",
+      "options": [],
+      "question": "如果a=b，那么a+5=b+5。对还是错？",
+      "type": "true_false",
+      "id": 50028,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 1,
+      "explanation": "5x=20，两边同时除以5，得x=4。检验：5×4=20，所以每张4元。",
+      "knowledge_point": "等式的基本性质及求未知数",
+      "options": [],
+      "question": "5张同价邮票共20元。用x表示每张邮票的价格，得到5x=20。每张邮票多少元？",
+      "type": "calculation",
+      "id": 50029,
+      "score": 10
+    },
+    {
+      "answer": "除以同一个不为0的数",
+      "difficulty": 2,
+      "explanation": "等式两边同时除以同一个不为0的数，等式仍成立。除数不能为0。",
+      "knowledge_point": "等式的基本性质及求未知数",
+      "options": [
+        "左边加2，右边加3",
+        "只把左边乘2",
+        "除以0",
+        "除以同一个不为0的数"
+      ],
+      "question": "已知a=b。下面哪种操作一定能保持等式成立？",
+      "type": "choice",
+      "id": 50030,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只对等式一边进行运算。",
+      "等式两边进行的运算不同。",
+      "等式两边同时除以0。",
+      "求出未知数后不检验。"
+    ],
+    "core_concept": "等式两边同时加或减同一个数，或者同时乘同一个数，等式仍成立；同时除以同一个不为0的数，等式也仍成立。可以利用这些性质求等式中的未知数。",
+    "key_formula": "若a=b，则a+c=b+c，a-c=b-c，ac=bc；当c≠0时，a÷c=b÷c。",
+    "point": "等式的基本性质及求未知数",
+    "tips": "一般把含有未知数的部分写在等式左边。每一步都要保持两边相等，最后把求得的数代回原等式检验。"
+  }
+}

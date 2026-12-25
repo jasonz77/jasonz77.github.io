@@ -1,0 +1,113 @@
+{
+  "id": "english-g3down-u4-kp1",
+  "title": "方位介词的辨析与应用",
+  "bookId": "english-g3down",
+  "unitNumber": 4,
+  "unitTitle": "Where is my car?",
+  "kpIndex": 0,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "in",
+      "difficulty": 1,
+      "explanation": "书包里的东西在书包内部，所以用 in。",
+      "knowledge_point": "方位介词的辨析与应用",
+      "options": [
+        "in",
+        "on",
+        "under",
+        "behind"
+      ],
+      "question": "The pencil is ___ the bag.（铅笔在书包里。）",
+      "score": 1,
+      "type": "choice",
+      "id": 24
+    },
+    {
+      "answer": "on",
+      "difficulty": 1,
+      "explanation": "书在桌子的表面上，所以用 on。",
+      "knowledge_point": "方位介词的辨析与应用",
+      "options": [
+        "behind",
+        "on",
+        "in",
+        "under"
+      ],
+      "question": "The book is ___ the desk.（书在桌子上。）",
+      "score": 1,
+      "type": "choice",
+      "id": 25
+    },
+    {
+      "answer": "under",
+      "difficulty": 1,
+      "explanation": "猫在椅子的下方，所以用 under。",
+      "knowledge_point": "方位介词的辨析与应用",
+      "options": [
+        "next to",
+        "behind",
+        "under",
+        "in"
+      ],
+      "question": "The cat is ___ the chair.（猫在椅子下面。）",
+      "score": 1,
+      "type": "choice",
+      "id": 26
+    },
+    {
+      "answer": "behind",
+      "difficulty": 2,
+      "explanation": "球在门的后面，所以用 behind。",
+      "knowledge_point": "方位介词的辨析与应用",
+      "options": [
+        "on",
+        "behind",
+        "under",
+        "in"
+      ],
+      "question": "The ball is ___ the door.（球在门后面。）",
+      "score": 1,
+      "type": "choice",
+      "id": 27
+    },
+    {
+      "answer": "next to",
+      "difficulty": 2,
+      "explanation": "next to 表示“在……旁边”，句子描述的是狗在盒子旁边。",
+      "knowledge_point": "方位介词的辨析与应用",
+      "options": [
+        "in",
+        "under",
+        "next to",
+        "behind"
+      ],
+      "question": "The dog is ___ the box.（狗在盒子旁边。）",
+      "score": 1,
+      "type": "choice",
+      "id": 28
+    },
+    {
+      "answer": "under",
+      "difficulty": 2,
+      "explanation": "under 表示“在……下面”。完整句子是 The ball is under the table.（球在桌子下面。）",
+      "knowledge_point": "方位介词的辨析与应用",
+      "options": [],
+      "question": "填空：The ball is ___ the table.（球在桌子下面。）",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 29
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "混淆 in 和 on：in 表示在某个空间或范围里面；on 表示在表面上。",
+      "混淆 under 和 behind：under 表示在下方；behind 表示在后面。",
+      "使用方位介词时忘记根据物品之间的实际位置选择介词。"
+    ],
+    "core_concept": "方位介词用来说明人或物的位置关系。常见的方位介词有 in（在……里面）、on（在……上面）、under（在……下面）、behind（在……后面）和 next to（在……旁边）。",
+    "key_formula": "主语 + be动词（am/is/are）+ 方位介词 + 地点或物品。例：The cat is under the chair.（猫在椅子下面。）",
+    "point": "方位介词的辨析与应用",
+    "tips": "可以想象一个小球和盒子的位置来记忆：球在盒子里面是 in the box；在盒子上面是 on the box；在盒子下面是 under the box。练习时先判断“里面、表面、下方、后方还是旁边”，再选介词。"
+  }
+}

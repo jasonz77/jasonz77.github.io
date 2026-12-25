@@ -1,0 +1,89 @@
+{
+  "id": "g1up-2026-u6-exam",
+  "title": "复习与关联挑战",
+  "bookId": "g1up-2026",
+  "unitNumber": 6,
+  "unitTitle": "复习与关联",
+  "unitLabel": "复习与关联",
+  "kpIndex": 6,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "12",
+      "difficulty": 1,
+      "explanation": "1捆是10根，再加2根，10＋2＝12。",
+      "knowledge_point": "综合运用数的认识和数的组成解决问题",
+      "options": [],
+      "question": "有1捆10根吸管和2根散吸管，一共有多少根吸管？",
+      "type": "calculation",
+      "id": 69001,
+      "score": 10
+    },
+    {
+      "answer": "10",
+      "difficulty": 2,
+      "explanation": "从14支中拿走4支，14－4＝10。",
+      "knowledge_point": "整理20以内加减法的计算方法并解决实际问题",
+      "options": [],
+      "question": "盒里原来有14支彩笔，拿走4支，还剩多少支？",
+      "type": "calculation",
+      "id": 69002,
+      "score": 10
+    },
+    {
+      "answer": "<",
+      "difficulty": 1,
+      "explanation": "12比15小，所以填“<”。",
+      "knowledge_point": "比较数量并用符号表示大小关系",
+      "options": [
+        "=",
+        "＋",
+        ">",
+        "<"
+      ],
+      "question": "在12〇15中，〇里应填什么符号，使左右两边的大小关系表示正确？",
+      "type": "choice",
+      "id": 69003,
+      "score": 10
+    },
+    {
+      "answer": "7",
+      "difficulty": 2,
+      "explanation": "8加2是10，再加5是15。一共加了2＋5＝7，所以填7。检查：7＋8＝15。",
+      "knowledge_point": "根据数量关系补充算式中的未知数",
+      "options": [],
+      "question": "□＋8＝15，□里填几？",
+      "type": "calculation",
+      "id": 69004,
+      "score": 10
+    },
+    {
+      "answer": "圆柱",
+      "difficulty": 2,
+      "explanation": "圆柱可以用平平的圆形面朝下放稳，侧放时又可以滚动。球没有平平的面，长方体和正方体没有这样的弯曲面。",
+      "knowledge_point": "辨认、分类和拼搭常见立体图形",
+      "options": [
+        "球",
+        "长方体",
+        "正方体",
+        "圆柱"
+      ],
+      "question": "小青选一个积木做滚动实验。它能用平平的圆形面朝下放稳，侧放时又能滚动。应选哪种积木？",
+      "type": "choice",
+      "id": 69005,
+      "score": 10
+    },
+    {
+      "answer": "9",
+      "difficulty": 1,
+      "explanation": "从左到右每次增加1，8后面应填9。",
+      "knowledge_point": "观察数表与算式表并发现排列规律",
+      "options": [],
+      "question": "数表的一行从左到右每次增加1：6、7、8、□、10。□里填几？",
+      "type": "calculation",
+      "id": 69006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

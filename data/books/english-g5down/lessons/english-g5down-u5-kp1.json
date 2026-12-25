@@ -1,0 +1,139 @@
+{
+  "id": "english-g5down-u5-kp1",
+  "title": "名词性物主代词的用法",
+  "bookId": "english-g5down",
+  "unitNumber": 5,
+  "unitTitle": "Whose dog is it?",
+  "kpIndex": 0,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "mine是名词性物主代词，表示“我的（东西）”，通常不需要再接名词。",
+      "knowledge_point": "名词性物主代词的用法",
+      "options": [],
+      "question": "'mine' 的意思是“我的（东西）”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "hers相当于“her+名词”，可单独代替前面提到的名词，后面通常不再接名词。",
+      "knowledge_point": "名词性物主代词的用法",
+      "options": [],
+      "question": "'hers' 后面通常不需要再加名词。",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "mine",
+      "difficulty": 1,
+      "explanation": "句末没有名词，空格处要用名词性物主代词mine，表示“我的（钢笔）”。",
+      "knowledge_point": "名词性物主代词的用法",
+      "options": [
+        "my",
+        "mine",
+        "me",
+        "I"
+      ],
+      "question": "The blue pen is ________.",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "yours",
+      "difficulty": 1,
+      "explanation": "空格处代替“your book”，且后面没有名词，所以用名词性物主代词yours。",
+      "knowledge_point": "名词性物主代词的用法",
+      "options": [
+        "yours",
+        "you",
+        "your",
+        "she"
+      ],
+      "question": "That's not my book. It is ________.",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "ours; theirs",
+      "difficulty": 2,
+      "explanation": "两处空格后都没有名词，分别用ours代替“our books”，用theirs代替“their books”。",
+      "knowledge_point": "名词性物主代词的用法",
+      "options": [
+        "our; their",
+        "ours; theirs",
+        "ours; their",
+        "our; theirs"
+      ],
+      "question": "These books are ________. Those are ________.",
+      "score": 5,
+      "type": "choice",
+      "id": 11
+    },
+    {
+      "answer": "his",
+      "difficulty": 1,
+      "explanation": "空格后没有名词，his在这里作名词性物主代词，表示“他的（画）”。",
+      "knowledge_point": "名词性物主代词的用法",
+      "options": [
+        "his",
+        "him",
+        "he",
+        "me"
+      ],
+      "question": "The yellow picture is ________.",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "mine",
+      "difficulty": 1,
+      "explanation": "说话人是Sarah，书包属于“我”，且空格后没有名词，因此用mine。",
+      "knowledge_point": "名词性物主代词的用法",
+      "options": [],
+      "question": "I am Sarah. This bag is ___.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 17
+    },
+    {
+      "answer": "A-4,B-1,C-3,D-2",
+      "difficulty": 1,
+      "explanation": "mine表示“我的”，yours表示“你的／你们的”，ours表示“我们的”，theirs表示“他们的／她们的／它们的”。",
+      "knowledge_point": "名词性物主代词的用法",
+      "options": [
+        "mine",
+        "yours",
+        "ours",
+        "theirs",
+        "你们的",
+        "他们的",
+        "我们的",
+        "我的"
+      ],
+      "question": "将下列词汇与其对应的中文意思相连：A. mine；B. yours；C. ours；D. theirs。1. 你们的；2. 他们的；3. 我们的；4. 我的。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 20
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把形容词性物主代词和名词性物主代词混用：my、your、our、their后面通常要接名词；mine、yours、ours、theirs后面通常不接名词。",
+      "his既可以作形容词性物主代词，也可以作名词性物主代词，要根据后面是否有名词判断。",
+      "its通常作形容词性物主代词，后面接名词；小学阶段一般不单独用its表示“它的东西”。"
+    ],
+    "core_concept": "名词性物主代词表示“某人的……”，相当于“形容词性物主代词+名词”，用来代替前面提到的名词，避免重复。常见形式有：mine（我的）、yours（你的／你们的）、his（他的）、hers（她的）、ours（我们的）、theirs（他们的／她们的／它们的）。",
+    "key_formula": "名词性物主代词 = 形容词性物主代词 + 名词；名词性物主代词后面通常不再接名词。",
+    "point": "名词性物主代词的用法",
+    "tips": "做题时先看空格后面有没有名词：有名词时通常填my、your、his、her、our、their等；没有名词、需要代替“某人的东西”时通常填mine、yours、his、hers、ours、theirs。"
+  }
+}

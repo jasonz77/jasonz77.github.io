@@ -1,0 +1,103 @@
+{
+  "id": "science-g2up-u1-kp6",
+  "title": "四季的特征与生物适应",
+  "bookId": "science-g2up",
+  "unitNumber": 1,
+  "unitTitle": "我们的地球家园",
+  "kpIndex": 5,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "秋季",
+      "difficulty": 2,
+      "explanation": "秋季天气转凉，大雁等候鸟常向温暖的地方迁徙，许多树的叶子也会变黄。",
+      "knowledge_point": "四季的特征与生物适应",
+      "options": [
+        "春季",
+        "夏季",
+        "秋季",
+        "冬季"
+      ],
+      "question": "大雁南飞、树叶变黄常发生在什么季节？",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "桃花",
+      "difficulty": 2,
+      "explanation": "桃树通常在春季开花。腊梅多在冬季开花，荷花多在夏季开放，菊花常在秋季开放。",
+      "knowledge_point": "四季的特征与生物适应",
+      "options": [
+        "腊梅",
+        "桃花",
+        "菊花",
+        "荷花"
+      ],
+      "question": "下列哪种植物通常在春天开花？",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "冬眠",
+      "difficulty": 2,
+      "explanation": "冬季寒冷时，青蛙会进入冬眠，活动减少，以适应寒冷的环境。",
+      "knowledge_point": "四季的特征与生物适应",
+      "options": [
+        "换毛",
+        "迁徙",
+        "冬眠",
+        "储备粮食"
+      ],
+      "question": "青蛙在冬天常通过什么方式度过寒冷？",
+      "score": 5,
+      "type": "choice",
+      "id": 18
+    },
+    {
+      "answer": "4",
+      "difficulty": 2,
+      "explanation": "一年通常分为春、夏、秋、冬四个季节。",
+      "knowledge_point": "四季的特征与生物适应",
+      "options": [],
+      "question": "一年通常分为（___）个季节。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 19
+    },
+    {
+      "answer": "夏",
+      "difficulty": 3,
+      "explanation": "许多地方夏季气温较高、雨水较多，适宜庄稼生长；实际生长情况也会受到地区和作物种类等因素影响。",
+      "knowledge_point": "四季的特征与生物适应",
+      "options": [],
+      "question": "在天气炎热、雨水较多的（___）季，许多庄稼生长旺盛。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    },
+    {
+      "answer": "落叶",
+      "difficulty": 2,
+      "explanation": "有些树木会在秋冬季节落叶，减少水分散失，帮助自己适应寒冷或干燥的环境；并不是所有植物都会落叶。",
+      "knowledge_point": "四季的特征与生物适应",
+      "options": [],
+      "question": "有些树木到了秋冬季节会（___），以适应天气变化。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 38
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把某种生物的季节活动当成所有生物都会有的现象；不同生物适应季节变化的方式不同。",
+      "认为植物到了冬天都会落叶；有些植物会落叶，有些则能保持绿色。",
+      "将季节特征说成绝对规律；同一季节的天气和生物活动会因地区不同而有所差异。"
+    ],
+    "core_concept": "一年通常分为春、夏、秋、冬四季。四季的气温、降水和日照等会发生变化，植物和动物也会用不同方式适应这些变化。",
+    "key_formula": "四季顺序：春 → 夏 → 秋 → 冬 → 春",
+    "point": "四季的特征与生物适应",
+    "tips": "观察季节时，可以同时留意天气、植物和动物的变化。记住这些是常见现象，不是每个地区、每种生物都会完全一样。"
+  }
+}

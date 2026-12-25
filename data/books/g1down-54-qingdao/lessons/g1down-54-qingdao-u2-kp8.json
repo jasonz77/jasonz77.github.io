@@ -1,0 +1,94 @@
+{
+  "id": "g1down-54-qingdao-u2-kp8",
+  "title": "整十数加一位数及相应减法",
+  "bookId": "g1down-54-qingdao",
+  "unitNumber": 2,
+  "unitTitle": "二 丰收了——100以内数的认识",
+  "kpIndex": 7,
+  "kpTotal": 9,
+  "questions": [
+    {
+      "answer": "42",
+      "difficulty": 1,
+      "explanation": "4个十和2个一合起来是42。",
+      "knowledge_point": "整十数加一位数及相应减法",
+      "options": [],
+      "question": "计算：40＋2的结果是多少？填整数。",
+      "type": "calculation",
+      "id": 20043,
+      "score": 10
+    },
+    {
+      "answer": "83",
+      "difficulty": 1,
+      "explanation": "3个一与8个十合起来是83。",
+      "knowledge_point": "整十数加一位数及相应减法",
+      "options": [],
+      "question": "计算：3＋80的结果是多少？填整数。",
+      "type": "calculation",
+      "id": 20044,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 1,
+      "explanation": "74由70和4组成，减去70后剩4。",
+      "knowledge_point": "整十数加一位数及相应减法",
+      "options": [],
+      "question": "计算：74－70的结果是多少？填整数。",
+      "type": "calculation",
+      "id": 20045,
+      "score": 10
+    },
+    {
+      "answer": "50",
+      "difficulty": 1,
+      "explanation": "58去掉8个一，剩5个十，即50。5、8和58都不是减去8后的结果。",
+      "knowledge_point": "整十数加一位数及相应减法",
+      "options": [
+        "8",
+        "58",
+        "5",
+        "50"
+      ],
+      "question": "计算58－8，结果是多少？",
+      "type": "choice",
+      "id": 20046,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "92减去90，是去掉9个十，剩2个一，所以结果是2，不是20。",
+      "knowledge_point": "整十数加一位数及相应减法",
+      "options": [],
+      "question": "判断：92－90＝20。",
+      "type": "true_false",
+      "id": 20047,
+      "score": 10
+    },
+    {
+      "answer": "6",
+      "difficulty": 2,
+      "explanation": "求剩余用减法，36－30＝6。",
+      "knowledge_point": "整十数加一位数及相应减法",
+      "options": [],
+      "question": "商店原有36个面包，卖出30个，还剩多少个面包？以个为单位，填整数。",
+      "type": "calculation",
+      "id": 20048,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把加几个一误当成加几个十。",
+      "减去整十部分时，误把个位部分去掉。",
+      "减去个位部分时，误把整十部分去掉。",
+      "只看数字相同就计算，没有分清数字所在数位。"
+    ],
+    "core_concept": "整十数加一位数，就是把几个十和几个一合成一个数，一位数放在前面相加也可以按数的组成理解。一个两位数减去它的整十部分，剩下个位部分；减去它的个位部分，剩下整十部分。",
+    "key_formula": "例如：20＋5＝25；5＋20＝25；25－20＝5；25－5＝20。",
+    "point": "整十数加一位数及相应减法",
+    "tips": "先说出两位数由几个十和几个一组成，再看加上或去掉的是哪一部分。解决购物问题时，分清原有、卖出和剩下的数量，单位保持一致。"
+  }
+}

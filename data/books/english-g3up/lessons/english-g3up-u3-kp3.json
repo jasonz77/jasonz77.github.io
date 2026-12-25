@@ -1,0 +1,103 @@
+{
+  "id": "english-g3up-u3-kp3",
+  "title": "身体动作指令表达",
+  "bookId": "english-g3up",
+  "unitNumber": 3,
+  "unitTitle": "Look at me!",
+  "kpIndex": 2,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "Touch your nose. 的意思是“摸摸你的鼻子”，不是“拍拍你的手”。",
+      "knowledge_point": "身体动作指令表达",
+      "options": [],
+      "question": "'Touch your nose.' 的意思是“拍拍你的手”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "闭上眼睛",
+      "difficulty": 1,
+      "explanation": "Close 是“关闭、合上”的意思，Close your eyes. 就是“闭上眼睛”。",
+      "knowledge_point": "身体动作指令表达",
+      "options": [
+        "睁开眼睛",
+        "揉揉眼睛",
+        "闭上眼睛",
+        "指指眼睛"
+      ],
+      "question": "当你听到指令“Close your eyes.”时，你应该：",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "Shake your eye.",
+      "difficulty": 3,
+      "explanation": "Shake your eye. 不是常见且恰当的身体动作指令；shake your body（摇晃身体）更自然。其余指令分别是拍手、挥动手臂和张开嘴巴。",
+      "knowledge_point": "身体动作指令表达",
+      "options": [
+        "Clap your hands.",
+        "Wave your arms.",
+        "Open your mouth.",
+        "Shake your eye."
+      ],
+      "question": "选出指令与动作不相符的一项：",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "shake",
+      "difficulty": 2,
+      "explanation": "Shake your body. 意为“摇晃你的身体”。",
+      "knowledge_point": "身体动作指令表达",
+      "options": [],
+      "question": "________ your body.（摇晃）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 19
+    },
+    {
+      "answer": "Touch your ears.",
+      "difficulty": 2,
+      "explanation": "Touch your ears. 意为“摸摸你的耳朵”。指令的结构是动词 + your + 身体部位。",
+      "knowledge_point": "身体动作指令表达",
+      "options": [],
+      "question": "根据中文写出英语指令：摸摸你的耳朵。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 24
+    },
+    {
+      "answer": "拍拍手",
+      "difficulty": 1,
+      "explanation": "Clap your hands. 意为“拍拍手”。Clap 表示“拍”，your hands 表示“你的手”。",
+      "knowledge_point": "身体动作指令表达",
+      "options": [
+        "闭上眼睛",
+        "拍拍手",
+        "摸摸鼻子",
+        "摇晃身体"
+      ],
+      "question": "“Clap your hands.”是什么意思？",
+      "score": 5,
+      "type": "choice",
+      "id": 25
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 touch（摸）和 clap（拍手）混淆。",
+      "把 close your eyes（闭上眼睛）和 open your eyes（睁开眼睛）混淆。",
+      "忘记指令中身体部位前常用 your。"
+    ],
+    "core_concept": "身体动作指令通常由“动词 + your + 身体部位”组成，用来告诉别人做什么动作。听懂动词和身体部位，就能做出相应动作。",
+    "key_formula": "动词 + your + 身体部位，例如：Touch your nose.（摸摸你的鼻子。）",
+    "point": "身体动作指令表达",
+    "tips": "先找出指令中的动作词，再确认身体部位。常见动作词有 touch（摸）、close（闭上）、open（张开）、clap（拍）、wave（挥动）和 shake（摇晃）。"
+  }
+}

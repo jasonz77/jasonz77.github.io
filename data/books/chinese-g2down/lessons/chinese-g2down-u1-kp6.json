@@ -1,0 +1,102 @@
+{
+  "id": "chinese-g2down-u1-kp6",
+  "title": "多音字",
+  "bookId": "chinese-g2down",
+  "unitNumber": 1,
+  "unitTitle": "春天",
+  "kpIndex": 5,
+  "kpTotal": 8,
+  "questions": [
+    {
+      "answer": "zhǎng, cháng",
+      "difficulty": 1,
+      "explanation": "“长满”表示草木生长，“长”读 zhǎng；“有长有短”说的是长度，“长”读 cháng。所以两处依次读 zhǎng、cháng。",
+      "knowledge_point": "多音字",
+      "options": [
+        "cháng, cháng",
+        "zhǎng, zhǎng",
+        "zhǎng, cháng",
+        "cháng, zhǎng"
+      ],
+      "question": "“春天长（ ）满了绿草，绿草有长（ ）有短。”括号里应填的读音是：",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "“长大”表示生长或增加，“长”读 zhǎng。题目给出的读音与词语意思相符，所以判断为对。",
+      "knowledge_point": "多音字",
+      "options": [],
+      "question": "“我长（zhǎng）大了”中的“长”表示生长，读 zhǎng。判断：",
+      "score": 5,
+      "type": "true_false",
+      "id": 34
+    },
+    {
+      "answer": "cháng",
+      "difficulty": 1,
+      "explanation": "“长短”说的是长度，“长”读 cháng。因此这个字的读音是 cháng。",
+      "knowledge_point": "多音字",
+      "options": [],
+      "question": "填写这个字的拼音和声调：表示长度的“长短”一词中，“长”读____。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 35
+    },
+    {
+      "answer": "cháng",
+      "difficulty": 2,
+      "explanation": "“长长的头发”说的是头发的长度，第一个“长”读 cháng；“长大”表示生长，第二个“长”读 zhǎng。因此句中第一个“长”的读音是 cháng。",
+      "knowledge_point": "多音字",
+      "options": [
+        "zhǎng",
+        "cháng",
+        "chǎng",
+        "zǎng"
+      ],
+      "question": "小雨留着长长的头发，盼着快快长大。句中第一个“长”的读音是：",
+      "score": 5,
+      "type": "choice",
+      "id": 36
+    },
+    {
+      "answer": "cháng",
+      "difficulty": 2,
+      "explanation": "“长时间”表示时间持续得久，不表示生长或增加，所以“长”读 cháng。",
+      "knowledge_point": "多音字",
+      "options": [],
+      "question": "“长时间等待”中的“长”读什么音？请填写拼音和声调：____。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 37
+    },
+    {
+      "answer": "zhǎng",
+      "difficulty": 3,
+      "explanation": "题目说树苗一天一天“长高”，表示树苗在生长、高度增加，不是说长度或时间久，所以“长”读 zhǎng。",
+      "knowledge_point": "多音字",
+      "options": [
+        "cháng",
+        "zhǎng",
+        "chǎng",
+        "zǎng"
+      ],
+      "question": "树苗一天一天长高了。根据“树苗的高度在增加”这一意思，这里的“长”应读：",
+      "score": 5,
+      "type": "choice",
+      "id": 38
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只看“长”字，不联系词语意思判断读音：表示生长、增加时读 zhǎng；表示长度或时间久时读 cháng。",
+      "把“长长的头发”中的“长”和“长大”中的“长”读成同一个音：前者说长度，读 cháng；后者表示生长，读 zhǎng。"
+    ],
+    "core_concept": "多音字是有不止一种读音的字。“长”在不同词语中读音不同：“长大、长高”表示生长或增加，读 zhǎng；“长短、长时间”表示长度或时间久，读 cháng。",
+    "key_formula": "先组词，再辨义，最后定读音：表示生长、增加读 zhǎng；表示长度、时间久读 cháng。",
+    "point": "多音字",
+    "tips": "先把“长”和旁边的字连起来组成词，想一想词语的意思，再判断读音。最后把读音放回词语中读一遍，检查是否合适。"
+  }
+}

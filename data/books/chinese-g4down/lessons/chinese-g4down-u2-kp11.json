@@ -1,0 +1,88 @@
+{
+  "id": "chinese-g4down-u2-kp11",
+  "title": "文学常识",
+  "bookId": "chinese-g4down",
+  "unitNumber": 2,
+  "unitTitle": "自然奥秘与科技奇观",
+  "kpIndex": 10,
+  "kpTotal": 15,
+  "questions": [
+    {
+      "answer": "鸟类",
+      "difficulty": 1,
+      "explanation": "课文介绍了某些恐龙向鸟类演化的过程。",
+      "knowledge_point": "文学常识",
+      "options": [],
+      "question": "《飞向蓝天的恐龙》主要介绍了恐龙向（___）演化的过程。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 17
+    },
+    {
+      "answer": "科普说明文",
+      "difficulty": 1,
+      "explanation": "课文通过介绍科学发现和相关研究，向读者说明恐龙与鸟类之间的关系，属于科普说明文。",
+      "knowledge_point": "文学常识",
+      "options": [],
+      "question": "《飞向蓝天的恐龙》是一篇介绍科学知识的（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 66
+    },
+    {
+      "answer": "某些恐龙与鸟类之间可能存在演化关系。",
+      "difficulty": 2,
+      "explanation": "课文围绕恐龙与鸟类的关系展开，介绍科学家发现的证据及研究过程。",
+      "knowledge_point": "文学常识",
+      "options": [],
+      "question": "《飞向蓝天的恐龙》主要向读者介绍了什么？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 67
+    },
+    {
+      "answer": "错误",
+      "difficulty": 1,
+      "explanation": "课文介绍的是某些恐龙向鸟类演化的过程，并没有说所有恐龙都变成了鸟。",
+      "knowledge_point": "文学常识",
+      "options": [],
+      "question": "判断：课文认为所有恐龙都演化成了鸟类。（___）",
+      "score": 5,
+      "type": "true_false",
+      "id": 68
+    },
+    {
+      "answer": "科学家通过研究恐龙化石等证据，发现了恐龙与鸟类之间可能存在演化关系。",
+      "difficulty": 2,
+      "explanation": "课文介绍了科学家从化石等证据出发进行研究，并由此获得关于鸟类起源的重要线索。",
+      "knowledge_point": "文学常识",
+      "options": [],
+      "question": "科学家是怎样发现恐龙与鸟类可能有关联的？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 69
+    },
+    {
+      "answer": "通过有条理地介绍证据和研究过程，说明科学家对鸟类起源的探索。",
+      "difficulty": 2,
+      "explanation": "科普说明文常借助事实、证据和说明方法介绍科学知识；本课展现了科学家探索恐龙与鸟类关系的过程。",
+      "knowledge_point": "文学常识",
+      "options": [],
+      "question": "从《飞向蓝天的恐龙》中，我们可以了解到科普说明文怎样介绍科学知识？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 70
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把“鸟类起源于恐龙”误解为所有恐龙都演化成了鸟类。",
+      "课文介绍的是科学家关于鸟类起源的一种重要发现和研究过程，不宜把推测说成已经完全确定的全部历史。",
+      "文学常识题要结合课文内容作答，不要把作者、题目和主要内容混淆。"
+    ],
+    "core_concept": "《飞向蓝天的恐龙》是一篇科普说明文，介绍科学家发现的证据以及鸟类可能起源于某些恐龙的研究过程，展现了科学探索的意义。",
+    "key_formula": "抓住“研究对象＋关键证据＋发现结论”：恐龙化石特征 → 科学家研究 → 揭示鸟类起源的线索。",
+    "point": "文学常识",
+    "tips": "先看课题，明确课文讨论的是恐龙与鸟类的关系；再从文中找科学家发现的化石证据和研究结论。概括内容时可用“介绍了……发现和研究，揭示了……”这样的句式。"
+  }
+}

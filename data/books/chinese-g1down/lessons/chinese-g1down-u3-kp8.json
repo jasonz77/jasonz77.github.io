@@ -1,0 +1,108 @@
+{
+  "id": "chinese-g1down-u3-kp8",
+  "title": "多音字",
+  "bookId": "chinese-g1down",
+  "unitNumber": 3,
+  "unitTitle": "伙伴",
+  "kpIndex": 7,
+  "kpTotal": 15,
+  "questions": [
+    {
+      "answer": "yuè",
+      "difficulty": 1,
+      "explanation": "答案是yuè。“音乐”指歌曲或乐曲，“乐”在“音乐”中读yuè；“快乐”中的“乐”读lè。",
+      "knowledge_point": "多音字",
+      "options": [
+        "lè",
+        "yuè",
+        "lǜ",
+        "rè"
+      ],
+      "question": "“音乐”中的“乐”读作：",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "lè",
+      "difficulty": 1,
+      "explanation": "答案是lè。“快乐”表示心情愉快，“乐”在“快乐”中读lè；“音乐”中的“乐”读yuè。",
+      "knowledge_point": "多音字",
+      "options": [
+        "yuè",
+        "lè",
+        "rè",
+        "lǜ"
+      ],
+      "question": "“快乐”中的“乐”读作：",
+      "score": 5,
+      "type": "choice",
+      "id": 51
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "答案是错。“音乐”中的“乐”读yuè，“快乐”中的“乐”读lè，两处读音不同，不是都读lè。",
+      "knowledge_point": "多音字",
+      "options": [],
+      "question": "“音乐”和“快乐”中的“乐”都读lè。（对或错）",
+      "score": 5,
+      "type": "true_false",
+      "id": 52
+    },
+    {
+      "answer": "lè",
+      "difficulty": 2,
+      "explanation": "答案是lè。句子说小明心情很好，“快乐”表示心情愉快，其中的“乐”读lè；“音乐”中的“乐”读yuè。",
+      "knowledge_point": "多音字",
+      "options": [
+        "lè",
+        "yuè",
+        "lǜ",
+        "rè"
+      ],
+      "question": "小明心情很好，说：“我很快乐。”这句话中的“乐”读作：",
+      "score": 5,
+      "type": "choice",
+      "id": 53
+    },
+    {
+      "answer": "yuè",
+      "difficulty": 2,
+      "explanation": "答案是yuè。句子中的词是“音乐”，指歌曲或乐曲，所以“乐”读yuè；“快乐”中的“乐”读lè。",
+      "knowledge_point": "多音字",
+      "options": [],
+      "question": "读句子：“我喜欢听音乐。”句子中的“乐”读音是____。（填拼音）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 54
+    },
+    {
+      "answer": "第一处读yuè，第二处读lè",
+      "difficulty": 3,
+      "explanation": "答案是“第一处读yuè，第二处读lè”。第一处“乐”在“音乐”中，读yuè；第二处“乐”在“快乐”中，读lè。要根据每个“乐”所在的词语分别判断。",
+      "knowledge_point": "多音字",
+      "options": [
+        "两处都读yuè",
+        "第一处读yuè，第二处读lè",
+        "两处都读lè",
+        "第一处读lè，第二处读yuè"
+      ],
+      "question": "读一读：“音乐让我快乐。”两个“乐”的读音分别是什么？",
+      "score": 5,
+      "type": "choice",
+      "id": 55
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只看单个“乐”字，不结合它所在的词语判断读音。",
+      "把“音乐”中的yuè和“快乐”中的lè弄反。",
+      "看到“乐”就只想到一种读音，忽略不同词语中的读音可能不同。"
+    ],
+    "core_concept": "有些汉字在不同词语中读音不同，叫多音字。“乐”在“音乐”中读yuè，在“快乐”中读lè。要结合它所在的词语来判断读音。",
+    "key_formula": "先看“乐”所在的词语，再读完整个词：音乐读yuè，快乐读lè。",
+    "point": "多音字",
+    "tips": "可以把“音乐”和“快乐”放在一起对照记忆。判断时先读词语，再说出“乐”的读音；也要注意同一句话里两个“乐”可能读得不同。"
+  }
+}

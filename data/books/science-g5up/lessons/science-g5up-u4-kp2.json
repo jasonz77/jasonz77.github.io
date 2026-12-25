@@ -1,0 +1,104 @@
+{
+  "id": "science-g5up-u4-kp2",
+  "title": "运动系统的协作机制",
+  "bookId": "science-g5up",
+  "unitNumber": 4,
+  "unitTitle": "健康生活",
+  "kpIndex": 1,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "人体运动需要骨骼、关节和肌肉协同配合。肌肉收缩牵拉骨骼，关节使骨骼之间能够活动。",
+      "knowledge_point": "运动系统的协作机制",
+      "options": [],
+      "question": "骨骼可以独立完成运动，不需要肌肉参与。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "肌肉舒张",
+      "difficulty": 1,
+      "explanation": "伸肘时，肱二头肌舒张、肱三头肌收缩，两者配合使前臂伸直。",
+      "knowledge_point": "运动系统的协作机制",
+      "options": [
+        "肌肉收缩",
+        "肌肉舒张",
+        "肌肉消失",
+        "没有变化"
+      ],
+      "question": "在手臂伸直的过程中，肱二头肌的状态是？",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "骨骼",
+      "difficulty": 1,
+      "explanation": "骨骼支撑身体，并能保护脑、心脏等重要器官。",
+      "knowledge_point": "运动系统的协作机制",
+      "options": [
+        "皮肤",
+        "骨骼",
+        "血管",
+        "神经"
+      ],
+      "question": "支撑我们身体、保护内脏器官的构造是？",
+      "score": 5,
+      "type": "choice",
+      "id": 11
+    },
+    {
+      "answer": "关节",
+      "difficulty": 2,
+      "explanation": "关节是骨与骨之间能够活动的连接，帮助身体完成屈伸等动作。",
+      "knowledge_point": "运动系统的协作机制",
+      "options": [
+        "肌肉",
+        "关节",
+        "韧带",
+        "皮肤"
+      ],
+      "question": "骨与骨之间能够活动的连接称为？",
+      "score": 5,
+      "type": "choice",
+      "id": 17
+    },
+    {
+      "answer": "肌肉",
+      "difficulty": 1,
+      "explanation": "人体运动系统主要由骨、关节和肌肉组成，三者协同配合完成运动。",
+      "knowledge_point": "运动系统的协作机制",
+      "options": [],
+      "question": "骨骼、关节和（___）组成了人体的运动系统。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 21
+    },
+    {
+      "answer": "骨骼、关节和肌肉",
+      "difficulty": 2,
+      "explanation": "肌肉收缩时会牵拉骨骼，骨骼在关节处活动，因此三个部分需要配合才能完成运动。",
+      "knowledge_point": "运动系统的协作机制",
+      "options": [],
+      "question": "小明弯曲手臂拿起书本时，骨骼、关节和肌肉分别起什么作用？请填空：骨骼提供（___），关节使骨骼能够（___），肌肉收缩时牵拉骨骼。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 27
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为骨骼可以单独使身体运动。",
+      "把关节和肌肉的作用混淆。",
+      "认为肌肉能主动推拉骨骼；实际上肌肉收缩时牵拉骨骼。",
+      "手臂屈伸时，只注意一块肌肉，忽略相关肌肉的协同配合。"
+    ],
+    "core_concept": "人体运动系统主要由骨、关节和肌肉组成。骨骼支撑身体并保护内脏；关节连接骨与骨，使身体能够活动；肌肉收缩并牵拉骨骼，使身体产生运动。骨骼、关节和肌肉需要协同工作，才能完成动作。",
+    "key_formula": "人体运动 = 骨骼提供支撑 + 关节作为活动连接 + 肌肉收缩牵拉骨骼",
+    "point": "运动系统的协作机制",
+    "tips": "观察手臂屈伸时，可以把骨看作被牵动的部分，把关节看作活动连接处，把肌肉看作提供牵拉的部分。手臂屈伸通常需要相关肌肉配合：屈肘时肱二头肌收缩、肱三头肌舒张；伸肘时肱三头肌收缩、肱二头肌舒张。"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "english-g6up-u4-kp3",
+  "title": "询问他人信息的特殊疑问句",
+  "bookId": "english-g6up",
+  "unitNumber": 4,
+  "unitTitle": "I have a pen pal",
+  "kpIndex": 2,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "询问年龄用“How old”，句中有be动词is，放在主语you之前。",
+      "knowledge_point": "询问他人信息的特殊疑问句",
+      "options": [
+        "What old are you?",
+        "How old are you?",
+        "How are you old?",
+        "How age are you?"
+      ],
+      "question": "想询问对方的年龄，应该说：",
+      "score": 1,
+      "type": "choice",
+      "id": 36
+    },
+    {
+      "answer": "Where does your uncle work?",
+      "difficulty": 2,
+      "explanation": "询问地点用Where。主语your uncle是第三人称单数，一般现在时借助does，实义动词work用原形。",
+      "knowledge_point": "询问他人信息的特殊疑问句",
+      "options": [],
+      "question": "连词成句：your uncle / where / work / does",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 37
+    },
+    {
+      "answer": "T",
+      "difficulty": 1,
+      "explanation": "询问某人什么时候起床，用When开头；主语是he，一般现在时借助does，后接动词原形get up。",
+      "knowledge_point": "询问他人信息的特殊疑问句",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "“When does he get up?”可以用来询问“他什么时候起床吗？”",
+      "score": 1,
+      "type": "true_false",
+      "id": 38
+    },
+    {
+      "answer": "Whose",
+      "difficulty": 2,
+      "explanation": "询问物品属于谁，用Whose；后接名词coat，再用is和主语this coat构成问句。",
+      "knowledge_point": "询问他人信息的特殊疑问句",
+      "options": [],
+      "question": "_____ coat is this? It’s Lily’s.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 39
+    },
+    {
+      "answer": "Who plays the piano after school?",
+      "difficulty": 3,
+      "explanation": "Who在句中作主语，直接接谓语动词。一般现在时中，Who按第三人称单数处理，所以play要变为plays，不加does。",
+      "knowledge_point": "询问他人信息的特殊疑问句",
+      "options": [],
+      "question": "用Who改写句子，询问“谁放学后弹钢琴”：Amy plays the piano after school.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 40
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "询问数量用How many，后接可数名词复数books。主语your sister是第三人称单数，使用does，实义动词have用原形。",
+      "knowledge_point": "询问他人信息的特殊疑问句",
+      "options": [
+        "How much books does your sister have?",
+        "How many books does your sister have?",
+        "How many books do your sister have?",
+        "How many books your sister has?"
+      ],
+      "question": "想询问“你姐姐有多少本书？”，选择正确的句子。",
+      "score": 1,
+      "type": "choice",
+      "id": 41
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把特殊疑问词和一般疑问句语序混淆，如说成“What your name is?”",
+      "忘记在助动词后使用动词原形，如说成“Where does he lives?”",
+      "询问主语时仍加不必要的助动词，如说成“Who does play football?”"
+    ],
+    "core_concept": "特殊疑问句用来询问具体信息，常以疑问词开头。询问他人信息时，先根据要了解的内容选择疑问词，再使用正确的语序。",
+    "key_formula": "疑问词 + be动词/情态动词 + 主语 + 其他？；疑问词 + do/does/did + 主语 + 动词原形 + 其他？；疑问词作主语时：疑问词 + 谓语动词 + 其他？",
+    "point": "询问他人信息的特殊疑问句",
+    "tips": "常见疑问词：what询问事物或信息，who询问人物，whose询问所属，where询问地点，when询问时间，how询问方式或状态，how old询问年龄，how many询问可数名词数量。含be动词或情态动词时，将它们放在主语前；一般现在时和一般过去时的实义动词句，通常借助do、does或did。若疑问词本身就是句子的主语，则直接接谓语动词，不加do/does/did。"
+  }
+}

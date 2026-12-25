@@ -1,0 +1,106 @@
+{
+  "id": "science-g1down-u2-kp13",
+  "title": "鱼的结构",
+  "bookId": "science-g1down",
+  "unitNumber": 2,
+  "unitTitle": "动物",
+  "kpIndex": 12,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "鱼鳍",
+      "difficulty": 2,
+      "explanation": "鱼鳍能帮助鱼游动、保持平衡和改变方向。",
+      "knowledge_point": "鱼的结构",
+      "options": [
+        "鳃盖",
+        "鱼鳞",
+        "鱼鳍",
+        "鱼嘴"
+      ],
+      "question": "鱼在水里游动主要依靠身体的哪个部位？",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "从嘴里进去",
+      "difficulty": 2,
+      "explanation": "鱼呼吸时，水从嘴进入，经过鳃部后从鳃盖附近流出。鳃盖不是水进入的入口。",
+      "knowledge_point": "鱼的结构",
+      "options": [
+        "从鳃盖进去",
+        "从嘴里进去",
+        "从眼睛进去",
+        "从尾巴进去"
+      ],
+      "question": "鱼呼吸时，水从哪里流进去？",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "鳃",
+      "difficulty": 2,
+      "explanation": "鳃是鱼用来呼吸的器官，能帮助鱼利用水中的氧气。",
+      "knowledge_point": "鱼的结构",
+      "options": [],
+      "question": "金鱼用来呼吸的器官是（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "鱼鳞",
+      "difficulty": 1,
+      "explanation": "鱼鳞覆盖在鱼的身体表面，能保护鱼的身体。",
+      "knowledge_point": "鱼的结构",
+      "options": [],
+      "question": "鱼身体表面常有一片片覆盖着的（___），它们能起保护作用。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 85
+    },
+    {
+      "answer": "鱼鳍",
+      "difficulty": 2,
+      "explanation": "鱼鳍能帮助鱼运动，也能帮助鱼保持平衡和控制方向。",
+      "knowledge_point": "鱼的结构",
+      "options": [
+        "鱼鳃",
+        "鱼鳍",
+        "鱼鳞",
+        "鱼嘴"
+      ],
+      "question": "哪一种结构能帮助鱼保持平衡并改变游动方向？",
+      "score": 5,
+      "type": "choice",
+      "id": 86
+    },
+    {
+      "answer": "错误",
+      "difficulty": 1,
+      "explanation": "鱼呼吸时，水从嘴进入，经过鳃部后从鳃盖附近流出。",
+      "knowledge_point": "鱼的结构",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "鱼呼吸时，水从鱼的尾巴进入。",
+      "score": 5,
+      "type": "true_false",
+      "id": 87
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把鱼鳍和鱼鳃混淆：鱼鳍帮助鱼运动，鱼鳃帮助鱼呼吸。",
+      "认为鱼鳞能帮助鱼呼吸或游动；鱼鳞主要覆盖并保护鱼的身体。",
+      "认为水从鳃盖进入；鱼呼吸时，水从嘴进入，经过鳃，再从鳃盖附近流出。"
+    ],
+    "core_concept": "鱼的身体有头、躯干和尾等部分。鱼鳍帮助鱼保持平衡、控制方向和游动；鳃是呼吸器官；鱼鳞覆盖身体，起保护作用。鱼呼吸时，水从嘴进入，经过鳃后从鳃盖附近流出。",
+    "key_formula": "鱼鳍帮助运动和保持平衡；鳃帮助呼吸；鱼鳞保护身体。",
+    "point": "鱼的结构",
+    "tips": "观察鱼时，可以注意鱼鳍、鱼鳃和鱼鳞分别在哪里、有什么作用。记住：鳍负责运动，鳃负责呼吸，鳞片保护身体。"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "english-g6up-u2-kp6",
+  "title": "语法规则",
+  "bookId": "english-g6up",
+  "unitNumber": 2,
+  "unitTitle": "Ways to go to school",
+  "kpIndex": 5,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "英国车辆靠左侧行驶；但这属于交通规则，不是英语语法规则。",
+      "knowledge_point": "语法规则",
+      "options": [],
+      "question": "在英国，人们过马路时靠右侧走。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "She likes apples.",
+      "difficulty": 1,
+      "explanation": "主语 She 是第三人称单数，一般现在时中谓语动词 like 要加 -s，变为 likes。",
+      "knowledge_point": "语法规则",
+      "options": [
+        "She like apples.",
+        "She likes apples.",
+        "She liking apples.",
+        "She is like apples."
+      ],
+      "question": "选出语法正确的句子。",
+      "score": 2,
+      "type": "choice",
+      "id": 51
+    },
+    {
+      "answer": "goes",
+      "difficulty": 2,
+      "explanation": "主语 Tom 是第三人称单数，且句子表示每天发生的习惯动作，因此用一般现在时，go 变为 goes。",
+      "knowledge_point": "语法规则",
+      "options": [],
+      "question": "Tom ______ to school every day.（go）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 52
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "yesterday 表示过去，句子应使用一般过去时：We visited the zoo yesterday.",
+      "knowledge_point": "语法规则",
+      "options": [],
+      "question": "“We visit the zoo yesterday.” 是语法正确的句子。",
+      "score": 2,
+      "type": "true_false",
+      "id": 53
+    },
+    {
+      "answer": "an",
+      "difficulty": 2,
+      "explanation": "hour 的首音是元音音素，因此前面用 an，而不是 a。",
+      "knowledge_point": "语法规则",
+      "options": [],
+      "question": "It is ______ hour long.（填 a 或 an）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 54
+    },
+    {
+      "answer": "They are playing football now.",
+      "difficulty": 3,
+      "explanation": "now 表示正在发生的动作，使用现在进行时；结构为主语 + be 动词 + 动词-ing。主语 They 对应 are，play 变为 playing。",
+      "knowledge_point": "语法规则",
+      "options": [
+        "They play football now.",
+        "They are playing football now.",
+        "They is playing football now.",
+        "They playing football now."
+      ],
+      "question": "选出语法正确的句子。",
+      "score": 2,
+      "type": "choice",
+      "id": 55
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "将靠左通行和靠右通行混淆。",
+      "把特定国家的交通规则当作英语语法规则。"
+    ],
+    "core_concept": "英语语法规则帮助我们正确组织词语和句子，包括时态、主谓一致、冠词和介词等。学习时要结合句意观察词形和词序。",
+    "key_formula": "一般现在时：主语 + 动词原形；主语为 he、she、it 或单数名词时，谓语动词通常加 -s 或 -es。",
+    "point": "语法规则",
+    "tips": "读句子时先找主语和动词，再根据主语判断动词形式；检查时态时留意 yesterday、now、every day 等时间提示词。"
+  }
+}

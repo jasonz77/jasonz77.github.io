@@ -1,0 +1,100 @@
+{
+  "id": "chinese-g4down-u4-kp13",
+  "title": "作者常识",
+  "bookId": "chinese-g4down",
+  "unitNumber": 4,
+  "unitTitle": "动物朋友",
+  "kpIndex": 12,
+  "kpTotal": 18,
+  "questions": [
+    {
+      "answer": "老舍",
+      "difficulty": 2,
+      "explanation": "《猫》和《母鸡》都是老舍写的，老舍是中国现代著名作家。",
+      "knowledge_point": "作者常识",
+      "options": [],
+      "question": "《猫》和《母鸡》的作者都是享誉世界的著名作家（    ）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 18
+    },
+    {
+      "answer": "舒庆春",
+      "difficulty": 2,
+      "explanation": "老舍是笔名，他的原名是舒庆春。",
+      "knowledge_point": "作者常识",
+      "options": [],
+      "question": "作家老舍的原名是（    ）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 79
+    },
+    {
+      "answer": "《骆驼祥子》",
+      "difficulty": 2,
+      "explanation": "《骆驼祥子》是老舍的代表作品；老舍原名舒庆春。",
+      "knowledge_point": "作者常识",
+      "options": [
+        "《骆驼祥子》",
+        "《朝花夕拾》",
+        "《草房子》",
+        "《西游记》"
+      ],
+      "question": "下列哪部作品是老舍的代表作品？",
+      "score": 5,
+      "type": "choice",
+      "id": 80
+    },
+    {
+      "answer": "A",
+      "difficulty": 1,
+      "explanation": "《母鸡》的作者是老舍，不是鲁迅。",
+      "knowledge_point": "作者常识",
+      "options": [
+        "A. 老舍",
+        "B. 鲁迅",
+        "C. 巴金",
+        "D. 冰心"
+      ],
+      "question": "《母鸡》的作者是谁？",
+      "score": 5,
+      "type": "choice",
+      "id": 81
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "《猫》和《母鸡》都是老舍的作品。",
+      "knowledge_point": "作者常识",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "判断：课文《猫》和《母鸡》都是老舍写的。",
+      "score": 5,
+      "type": "true_false",
+      "id": 82
+    },
+    {
+      "answer": "老舍",
+      "difficulty": 1,
+      "explanation": "老舍善于观察生活，常用亲切、朴实的语言描写动物和日常生活。",
+      "knowledge_point": "作者常识",
+      "options": [],
+      "question": "《猫》的作者是（    ）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 83
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把作品中的人物或故事主人公误认为作者。",
+      "只记住作者姓名，却忽略作者的代表作品和创作特点。"
+    ],
+    "core_concept": "作者常识包括作家的姓名、代表作品及其创作特点。学习课文时，了解作者有助于更好地理解文章内容和表达的情感。",
+    "key_formula": "作者常识＝作者姓名＋代表作品＋创作特点",
+    "point": "作者常识",
+    "tips": "阅读课文时，可以把作者姓名、代表作品和文章内容联系起来记忆；注意区分作者与文中的人物。"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "science-g6up-u1-kp8",
+  "title": "微生物的分布",
+  "bookId": "science-g6up",
+  "unitNumber": 1,
+  "unitTitle": "微小世界",
+  "kpIndex": 7,
+  "kpTotal": 27,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "微生物分布广泛，空气、土壤以及动植物体内都可能有微生物。",
+      "knowledge_point": "微生物的分布",
+      "options": [],
+      "question": "在空气中、土壤中及动植物体内都生活着微生物。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "微生物也广泛存在于水中，并非只生活在脏乱的地方。",
+      "knowledge_point": "微生物的分布",
+      "options": [
+        "A. 只有垃圾堆里",
+        "B. 空气、水、土壤和生物体内外",
+        "C. 只有森林里",
+        "D. 只有食物表面"
+      ],
+      "question": "下列哪种说法最能说明微生物分布广泛？",
+      "score": 2,
+      "type": "choice",
+      "id": 65
+    },
+    {
+      "answer": "水",
+      "difficulty": 1,
+      "explanation": "除了空气和土壤，水中也可能生活着许多微生物。",
+      "knowledge_point": "微生物的分布",
+      "options": [],
+      "question": "微生物除了能生活在空气和土壤中，也能生活在____中。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 66
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "微生物既可能生活在生物体内，也可能生活在生物体表；不同微生物的生活环境不同。",
+      "knowledge_point": "微生物的分布",
+      "options": [],
+      "question": "微生物只能生活在动植物体内，不能生活在体表。",
+      "score": 2,
+      "type": "true_false",
+      "id": 67
+    },
+    {
+      "answer": "沙土",
+      "difficulty": 2,
+      "explanation": "土壤中含有多种微生物，沙土也是土壤环境的一种。",
+      "knowledge_point": "微生物的分布",
+      "options": [],
+      "question": "小明在花园里取了一些土壤，放进培养容器中观察。土壤属于微生物可能生活的____环境。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 68
+    },
+    {
+      "answer": "不一定。微生物分布在多种环境中，有些会使人患病，有些则能帮助发酵或分解物质，不能只根据它生活的地方判断是否有害。",
+      "difficulty": 2,
+      "explanation": "微生物种类很多，对人类的作用不同；判断其有无害处，要看具体种类和作用。",
+      "knowledge_point": "微生物的分布",
+      "options": [],
+      "question": "微生物生活在食物上，就一定对人有害吗？请说明理由。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 69
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为微生物只生活在脏乱或腐败的地方。",
+      "认为所有微生物都对人类有害。",
+      "忽略水、空气、土壤以及动植物体内外都可能有微生物。"
+    ],
+    "core_concept": "微生物个体通常很小，分布却十分广泛。空气、水、土壤中，以及动植物的体内和体表，都可能生活着微生物。",
+    "key_formula": "微生物分布广泛：空气、水、土壤、动植物体内和体表等环境中都可能存在。",
+    "point": "微生物的分布",
+    "tips": "理解微生物分布时，可以从身边不同环境举例：空气中的霉菌孢子、水中的微生物、土壤中的细菌，以及人体或其他生物体内外的微生物。微生物是否有害，不能只凭它生活在哪里来判断。"
+  }
+}

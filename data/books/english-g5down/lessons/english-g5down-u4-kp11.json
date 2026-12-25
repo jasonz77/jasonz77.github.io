@@ -1,0 +1,119 @@
+{
+  "id": "english-g5down-u4-kp11",
+  "title": "疑问词辨析",
+  "bookId": "english-g5down",
+  "unitNumber": 4,
+  "unitTitle": "When is the art show?",
+  "kpIndex": 10,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "When",
+      "difficulty": 1,
+      "explanation": "答句中的“in July”表示时间，因此用When提问。",
+      "knowledge_point": "疑问词辨析",
+      "options": [
+        "Where",
+        "What",
+        "Who",
+        "When"
+      ],
+      "question": "______ is your birthday? It's in July.",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "Where",
+      "difficulty": 1,
+      "explanation": "答句中的“in the library”表示地点，因此用Where提问。",
+      "knowledge_point": "疑问词辨析",
+      "options": [
+        "Where",
+        "When",
+        "Who",
+        "Why"
+      ],
+      "question": "______ do you read books? I read books in the library.",
+      "score": 5,
+      "type": "choice",
+      "id": 77
+    },
+    {
+      "answer": "Who",
+      "difficulty": 1,
+      "explanation": "答句中的“My sister”指人，询问人物用Who。",
+      "knowledge_point": "疑问词辨析",
+      "options": [
+        "What",
+        "Who",
+        "Where",
+        "When"
+      ],
+      "question": "______ is that girl? She is my sister.",
+      "score": 5,
+      "type": "choice",
+      "id": 78
+    },
+    {
+      "answer": "Why",
+      "difficulty": 2,
+      "explanation": "答句用“Because”说明原因，询问原因用Why。",
+      "knowledge_point": "疑问词辨析",
+      "options": [
+        "How",
+        "Why",
+        "When",
+        "Who"
+      ],
+      "question": "______ are you happy? Because today is my birthday.",
+      "score": 5,
+      "type": "choice",
+      "id": 79
+    },
+    {
+      "answer": "How",
+      "difficulty": 2,
+      "explanation": "答句中的“By bus”表示出行方式，询问方式用How。",
+      "knowledge_point": "疑问词辨析",
+      "options": [
+        "Where",
+        "What",
+        "How",
+        "Why"
+      ],
+      "question": "______ do you go to school? By bus.",
+      "score": 5,
+      "type": "choice",
+      "id": 80
+    },
+    {
+      "answer": "What",
+      "difficulty": 2,
+      "explanation": "答句中的“an apple”是具体的事物，询问“是什么”用What。",
+      "knowledge_point": "疑问词辨析",
+      "options": [
+        "Who",
+        "When",
+        "What",
+        "Where"
+      ],
+      "question": "______ do you want to eat? I want an apple.",
+      "score": 5,
+      "type": "choice",
+      "id": 81
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把When（何时）和Where（哪里）混淆。",
+      "询问人物用Who，询问事物或内容常用What。",
+      "询问原因用Why，回答时常用Because说明原因。",
+      "询问方式或状态常用How。"
+    ],
+    "core_concept": "疑问词放在句首，用来询问不同的信息。根据答句所表达的内容选择合适的疑问词：Who问人，What问事物或内容，When问时间，Where问地点，Why问原因，How问方式或状态。",
+    "key_formula": "疑问词 + 一般疑问句语序 + 其他成分？",
+    "point": "疑问词辨析",
+    "tips": "先看答句中的关键信息：月份、日期或钟点通常对应When；地点对应Where；人物对应Who；原因对应Why；动作、事物或内容常对应What；方式或状态常对应How。"
+  }
+}

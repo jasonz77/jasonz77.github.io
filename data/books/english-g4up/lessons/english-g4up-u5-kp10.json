@@ -1,0 +1,119 @@
+{
+  "id": "english-g4up-u5-kp10",
+  "title": "名词复数",
+  "bookId": "english-g4up",
+  "unitNumber": 5,
+  "unitTitle": "Dinner's ready",
+  "kpIndex": 9,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "vegetables",
+      "difficulty": 1,
+      "explanation": "some 后面可以接可数名词复数。vegetable 的复数形式是在词尾加 -s，即 vegetables。",
+      "knowledge_point": "名词复数",
+      "options": [
+        "vegetable",
+        "vegetables",
+        "vegetabls",
+        "vagetables"
+      ],
+      "question": "I'd like some ___.",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "boxes",
+      "difficulty": 1,
+      "explanation": "box 以 x 结尾，复数通常加 -es，写作 boxes。",
+      "knowledge_point": "名词复数",
+      "options": [
+        "boxs",
+        "boxes",
+        "boxies",
+        "box"
+      ],
+      "question": "There are three ___ on the desk.",
+      "score": 5,
+      "type": "choice",
+      "id": 71
+    },
+    {
+      "answer": "babies",
+      "difficulty": 1,
+      "explanation": "baby 以辅音字母 b 加 y 结尾，变 y 为 i 再加 -es，写作 babies。",
+      "knowledge_point": "名词复数",
+      "options": [
+        "babys",
+        "babyes",
+        "babies",
+        "baby"
+      ],
+      "question": "The two ___ are sleeping.",
+      "score": 5,
+      "type": "choice",
+      "id": 72
+    },
+    {
+      "answer": "boys",
+      "difficulty": 1,
+      "explanation": "boy 中 y 前是元音字母 o，所以直接在词尾加 -s，写作 boys。",
+      "knowledge_point": "名词复数",
+      "options": [
+        "boies",
+        "boys",
+        "boyes",
+        "boy"
+      ],
+      "question": "The ___ are playing football.",
+      "score": 5,
+      "type": "choice",
+      "id": 73
+    },
+    {
+      "answer": "children",
+      "difficulty": 2,
+      "explanation": "child 的复数形式是不规则变化 children，不能直接写成 childs。",
+      "knowledge_point": "名词复数",
+      "options": [
+        "childs",
+        "childes",
+        "children",
+        "child"
+      ],
+      "question": "Many ___ are reading in the library.",
+      "score": 5,
+      "type": "choice",
+      "id": 74
+    },
+    {
+      "answer": "dishes",
+      "difficulty": 1,
+      "explanation": "dish 以 sh 结尾，复数加 -es，写作 dishes。",
+      "knowledge_point": "名词复数",
+      "options": [
+        "dishs",
+        "dishes",
+        "dishies",
+        "dish"
+      ],
+      "question": "We need clean ___ for dinner.",
+      "score": 5,
+      "type": "choice",
+      "id": 75
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只给可数名词加复数词尾；不可数名词通常没有复数形式。",
+      "以 s、x、ch、sh 结尾的名词，复数通常加 -es。",
+      "以辅音字母加 y 结尾的名词，通常把 y 改成 i 再加 -es；以元音字母加 y 结尾的名词，通常直接加 -s。",
+      "有些名词的复数形式不规则，需要特别记忆，如 child—children、man—men。"
+    ],
+    "core_concept": "名词复数表示两个或两个以上的人或事物。大多数可数名词在词尾加 -s；以 s、x、ch、sh 结尾的名词通常加 -es。名词以辅音字母加 y 结尾时，通常变 y 为 i 再加 -es；以元音字母加 y 结尾时，直接加 -s。少数名词有不规则复数形式。",
+    "key_formula": "可数名词复数：一般情况 +s；以 s、x、ch、sh 结尾 +es；辅音字母+y，变 y 为 i 加 es；元音字母+y，直接加 s；不规则变化需单独记忆。",
+    "point": "名词复数",
+    "tips": "先判断名词是否可数、是否表示一个以上，再观察词尾并选择变化规则。做题时可以留意 some、many、two 等词，它们常提示后面的可数名词需要用复数形式。"
+  }
+}

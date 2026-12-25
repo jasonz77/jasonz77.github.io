@@ -1,0 +1,117 @@
+{
+  "id": "g3up-beishida-2026-u7-kp6",
+  "title": "生活中的小数",
+  "bookId": "g3up-beishida-2026",
+  "unitNumber": 7,
+  "unitTitle": "认识小数",
+  "kpIndex": 5,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "type": "choice",
+      "question": "4.4元是几元几角？",
+      "options": [
+        "4元4角（1）",
+        "5元4角",
+        "4元4角",
+        "4元5角"
+      ],
+      "answer": "4元4角",
+      "explanation": "小数点左边是元，右边第一位是角。",
+      "knowledge_point": "生活中的小数",
+      "difficulty": 1,
+      "score": 10,
+      "id": 70501
+    },
+    {
+      "type": "choice",
+      "question": "4.8元是几元几角？",
+      "options": [
+        "4元8角",
+        "4元9角",
+        "8元4角",
+        "5元8角"
+      ],
+      "answer": "4元8角",
+      "explanation": "小数点左边是元，右边第一位是角。",
+      "knowledge_point": "生活中的小数",
+      "difficulty": 1,
+      "score": 10,
+      "id": 70502
+    },
+    {
+      "type": "choice",
+      "question": "9.6元是几元几角？",
+      "options": [
+        "10元6角",
+        "9元7角",
+        "9元6角",
+        "6元9角"
+      ],
+      "answer": "9元6角",
+      "explanation": "小数点左边是元，右边第一位是角。",
+      "knowledge_point": "生活中的小数",
+      "difficulty": 1,
+      "score": 10,
+      "id": 70503
+    },
+    {
+      "type": "choice",
+      "question": "7.2元是几元几角？",
+      "options": [
+        "7元2角",
+        "8元2角",
+        "2元7角",
+        "7元3角"
+      ],
+      "answer": "7元2角",
+      "explanation": "小数点左边是元，右边第一位是角。",
+      "knowledge_point": "生活中的小数",
+      "difficulty": 1,
+      "score": 10,
+      "id": 70504
+    },
+    {
+      "type": "choice",
+      "question": "3.9元是几元几角？",
+      "options": [
+        "9元3角",
+        "4元9角",
+        "3元10角",
+        "3元9角"
+      ],
+      "answer": "3元9角",
+      "explanation": "小数点左边是元，右边第一位是角。",
+      "knowledge_point": "生活中的小数",
+      "difficulty": 1,
+      "score": 10,
+      "id": 70505
+    },
+    {
+      "type": "choice",
+      "question": "1.2元是几元几角？",
+      "options": [
+        "2元2角",
+        "1元3角",
+        "1元2角",
+        "2元1角"
+      ],
+      "answer": "1元2角",
+      "explanation": "小数点左边是元，右边第一位是角。",
+      "knowledge_point": "生活中的小数",
+      "difficulty": 1,
+      "score": 10,
+      "id": 70506
+    }
+  ],
+  "knowledge": {
+    "point": "生活中的小数",
+    "core_concept": "本课学习生活中的小数，结合教材情境理解方法并能解决简单问题。",
+    "key_formula": "见教材例题",
+    "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+    "common_mistakes": [
+      "没有读清题目条件就列式。",
+      "计算后忘记检查或写单位。"
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "english-g4down-u4-kp12",
+  "title": "形容词词义",
+  "bookId": "english-g4down",
+  "unitNumber": 4,
+  "unitTitle": "At the farm",
+  "kpIndex": 11,
+  "kpTotal": 19,
+  "questions": [
+    {
+      "answer": "big",
+      "difficulty": 1,
+      "explanation": "形容农场的大小通常用big（大的），所以选big。",
+      "knowledge_point": "形容词词义",
+      "options": [
+        "cold",
+        "big",
+        "short",
+        "fat"
+      ],
+      "question": "The farm is so _______. I like it.",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "tall",
+      "difficulty": 1,
+      "explanation": "tall表示“高的”，可以用来描述树的高度。",
+      "knowledge_point": "形容词词义",
+      "options": [
+        "tall",
+        "cold",
+        "short",
+        "fat"
+      ],
+      "question": "Look at that tree. It is very _______.",
+      "score": 5,
+      "type": "choice",
+      "id": 76
+    },
+    {
+      "answer": "cold",
+      "difficulty": 1,
+      "explanation": "cold表示“寒冷的”。冬天的天气可以用cold来描述。",
+      "knowledge_point": "形容词词义",
+      "options": [
+        "big",
+        "fat",
+        "cold",
+        "short"
+      ],
+      "question": "It is _______ in winter. Please wear a warm coat.",
+      "score": 5,
+      "type": "choice",
+      "id": 77
+    },
+    {
+      "answer": "short",
+      "difficulty": 1,
+      "explanation": "short表示“短的”，这里描述的是铅笔的长度。",
+      "knowledge_point": "形容词词义",
+      "options": [
+        "tall",
+        "cold",
+        "fat",
+        "short"
+      ],
+      "question": "This pencil is not long. It is _______.",
+      "score": 5,
+      "type": "choice",
+      "id": 78
+    },
+    {
+      "answer": "胖的",
+      "difficulty": 1,
+      "explanation": "fat的意思是“胖的”，可以用来描述猫的体形。",
+      "knowledge_point": "形容词词义",
+      "options": [],
+      "question": "The cat is fat. fat的意思是“______”。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 79
+    },
+    {
+      "answer": "small",
+      "difficulty": 2,
+      "explanation": "big表示“大”，small表示“小”。句子说盒子不大，因此用small描述它的大小。",
+      "knowledge_point": "形容词词义",
+      "options": [],
+      "question": "The box is not big. It is _______.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 80
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只看句子中的单个词，不结合上下文判断形容词的意思。",
+      "混淆意思相近或适用对象不同的形容词，例如用fat形容农场。",
+      "忘记形容词常用来描述人、动物或事物的特点。"
+    ],
+    "core_concept": "形容词用来描述人、动物或事物的特点，可以表示大小、颜色、形状、冷热、长短、胖瘦等。理解形容词的词义时，要结合它所描述的对象和句子语境。",
+    "key_formula": "形容词 + 名词；be动词 + 形容词",
+    "point": "形容词词义",
+    "tips": "读句子时先找出形容词描述的对象，再判断哪种特点符合语境。例如，farm（农场）通常可以用big（大的）来描述；天气可以用cold（寒冷的），人或动物可以用fat（胖的），物体可以用short（短的）。"
+  }
+}

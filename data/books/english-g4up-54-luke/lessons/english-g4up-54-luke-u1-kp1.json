@@ -1,0 +1,114 @@
+{
+  "id": "english-g4up-54-luke-u1-kp1",
+  "title": "We have Chinese.",
+  "bookId": "english-g4up-54-luke",
+  "unitNumber": 1,
+  "unitTitle": "Unit 1 School Life",
+  "kpIndex": 0,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "This is Lucy, your new classmate.",
+      "difficulty": 1,
+      "explanation": "This is...用于介绍别人，只有该项介绍了新同学Lucy；其余项分别介绍自己、表达喜好或课程。",
+      "knowledge_point": "We have Chinese.",
+      "options": [
+        "This is Lucy, your new classmate.",
+        "I am Lucy.",
+        "I like art.",
+        "We have PE."
+      ],
+      "question": "老师要向全班介绍新同学Lucy，应选择哪句话？",
+      "type": "choice",
+      "id": 10001,
+      "score": 10
+    },
+    {
+      "answer": "Hello!",
+      "difficulty": 1,
+      "explanation": "Hello!是问候语；其他选项是学科名、时间词或活动短语，不是招呼语。",
+      "knowledge_point": "We have Chinese.",
+      "options": [
+        "Hello!",
+        "Chinese.",
+        "Today.",
+        "Make things."
+      ],
+      "question": "新同学向你说“Hi!”。以下哪项适合用作招呼语回应？",
+      "type": "choice",
+      "id": 10002,
+      "score": 10
+    },
+    {
+      "answer": "We have English and art.",
+      "difficulty": 1,
+      "explanation": "题设上午是英语和美术，只有该项准确列出这两门课；其余三项各换掉了一门课程。",
+      "knowledge_point": "We have Chinese.",
+      "options": [
+        "We have English and art.",
+        "We have Chinese and art.",
+        "We have English and PE.",
+        "We have Chinese and PE."
+      ],
+      "question": "今天上午安排英语和美术。朋友问：“What subjects do we have this morning?”哪项回答符合安排？",
+      "type": "choice",
+      "id": 10003,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "this afternoon表示今天下午；今天上午是this morning。",
+      "knowledge_point": "We have Chinese.",
+      "options": [],
+      "question": "“this afternoon”表示“今天上午”。判断正误。",
+      "type": "true_false",
+      "id": 10004,
+      "score": 10
+    },
+    {
+      "answer": "PE",
+      "difficulty": 1,
+      "explanation": "PE表示体育；art是美术，Chinese是语文，computer studies是计算机课。",
+      "knowledge_point": "We have Chinese.",
+      "options": [
+        "PE",
+        "art",
+        "Chinese",
+        "computer studies"
+      ],
+      "question": "补全句子，使它表示“我们今天有体育课”：We have ___ today.",
+      "type": "choice",
+      "id": 10005,
+      "score": 10
+    },
+    {
+      "answer": "Yes, I do.",
+      "difficulty": 1,
+      "explanation": "Do you like...?的肯定简答用Yes, I do.；否定项与题设不符，其他两项没有按要求作肯定简答。",
+      "knowledge_point": "We have Chinese.",
+      "options": [
+        "Yes, I do.",
+        "No, I don’t.",
+        "It’s Chinese.",
+        "We have art."
+      ],
+      "question": "Mia喜欢语文。别人问她：“Do you like Chinese?”她应选哪项作肯定简答？",
+      "type": "choice",
+      "id": 10006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把What subjects do we have...?误解为询问最喜欢的学科；它询问有哪些课程。",
+      "混淆this morning和this afternoon：前者是今天上午，后者是今天下午。",
+      "介绍新同学时误用I am...；介绍别人可用This is...。",
+      "把简短回答Chinese.一概判错；语境清楚时可简答，练习完整介绍课程时使用We have...。"
+    ],
+    "core_concept": "本课学习介绍新同学、打招呼和交流课程安排。This is...可介绍别人，new classmate表示新同学；Hello!和Hi!用于问候。What subjects do we have today/this morning/this afternoon?分别询问今天、今天上午、今天下午有哪些课程，回答可用We have...。对别人提问时也可用What subjects do you have...?。课程名称包括Chinese、English、computer studies、PE和art。Do you like Chinese?询问是否喜欢语文，肯定回答为Yes, I do.。",
+    "key_formula": "",
+    "point": "We have Chinese.",
+    "tips": "先听清we或you以及时间词，再按实际安排回答。列举两门课程时可用and连接。Chinese、English和PE注意大写；computer studies作为一个完整课程名称记忆。"
+  }
+}

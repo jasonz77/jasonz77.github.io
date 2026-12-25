@@ -1,0 +1,104 @@
+{
+  "id": "english-g6down-u3-kp22",
+  "title": "过去时陈述句",
+  "bookId": "english-g6down",
+  "unitNumber": 3,
+  "unitTitle": "Unit 3 Where did you go?",
+  "kpIndex": 21,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "I,went,to,Sanya,.",
+      "difficulty": 2,
+      "explanation": "一般过去时肯定句的语序是“主语 + 动词过去式 + 其他”。I 是主语，went 是 go 的过去式。",
+      "knowledge_point": "过去时陈述句",
+      "options": [
+        "went",
+        "Sanya",
+        "I",
+        "to",
+        "."
+      ],
+      "question": "Put the words in order: [went, Sanya, I, to, .]",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "She cleaned her room yesterday.",
+      "difficulty": 1,
+      "explanation": "句子描述昨天发生的动作，clean 是规则动词，过去式加 -ed，变为 cleaned。",
+      "knowledge_point": "过去时陈述句",
+      "options": [],
+      "question": "Complete the sentence with the past form of the verb: She _____ (clean) her room yesterday.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 129
+    },
+    {
+      "answer": "They played football last Sunday.",
+      "difficulty": 1,
+      "explanation": "last Sunday 表示过去时间；play 的过去式是 played。",
+      "knowledge_point": "过去时陈述句",
+      "options": [],
+      "question": "Choose the correct word to complete the sentence: They _____ football last Sunday. (play / played)",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 130
+    },
+    {
+      "answer": "went",
+      "difficulty": 2,
+      "explanation": "go 是不规则动词，过去式是 went。句子描述昨天发生的事情，因此用 went。",
+      "knowledge_point": "过去时陈述句",
+      "options": [
+        "go",
+        "goes",
+        "went",
+        "going"
+      ],
+      "question": "We _____ to the park yesterday. Which word completes the sentence?",
+      "score": 5,
+      "type": "choice",
+      "id": 131
+    },
+    {
+      "answer": "He didn't watch TV last night.",
+      "difficulty": 2,
+      "explanation": "一般过去时的否定句用 didn't + 动词原形。watch 保持原形，不能写成 watched。",
+      "knowledge_point": "过去时陈述句",
+      "options": [],
+      "question": "Make this sentence negative: He watched TV last night.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 132
+    },
+    {
+      "answer": "were",
+      "difficulty": 2,
+      "explanation": "be动词用于过去时要用 was 或 were。主语 We 是复数，因此用 were。",
+      "knowledge_point": "过去时陈述句",
+      "options": [
+        "was",
+        "were",
+        "is",
+        "are"
+      ],
+      "question": "We _____ at home yesterday. Choose the correct word.",
+      "score": 5,
+      "type": "choice",
+      "id": 133
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "一般过去时的陈述句中，动词要用过去式。",
+      "否定句和疑问句中有 did 时，主要动词用原形。",
+      "be动词的过去式是 was 或 were，不能与 did 连用来构成一般疑问句。"
+    ],
+    "core_concept": "一般过去时用于描述过去发生的动作或过去存在的状态。常见时间标志有 yesterday、last week、two days ago 等。",
+    "key_formula": "肯定句：主语 + 动词过去式 + 其他。含实义动词的否定句：主语 + didn't + 动词原形 + 其他。be动词句：主语 + was/were + 其他。",
+    "point": "过去时陈述句",
+    "tips": "先找出句子的主语，再判断动作是否发生在过去；如果是，就把实义动词变成过去式。规则动词通常加 -ed，如 play → played；不规则动词需要记忆，如 go → went。"
+  }
+}

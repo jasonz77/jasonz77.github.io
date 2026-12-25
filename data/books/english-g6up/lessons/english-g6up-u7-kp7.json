@@ -1,0 +1,93 @@
+{
+  "id": "english-g6up-u7-kp7",
+  "title": "连读技巧",
+  "bookId": "english-g6up",
+  "unitNumber": 7,
+  "unitTitle": "Recycle & Summary",
+  "kpIndex": 6,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "Check 以辅音音素 /k/ 结尾，it 以元音音素 /ɪ/ 开头，通常可以自然连读。",
+      "knowledge_point": "连读技巧",
+      "options": [],
+      "question": "在句子 'Check it out' 中，Check 和 it 之间通常会发生连读。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "pick 末尾是辅音音素 /k/，it 开头是元音音素 /ɪ/，两词通常可以连起来读。",
+      "knowledge_point": "连读技巧",
+      "options": [],
+      "question": "朗读 'Pick it up' 时，pick 和 it 之间通常可以连读。",
+      "score": 2,
+      "type": "true_false",
+      "id": 57
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "take 末尾的辅音音素 /k/ 与 it 开头的元音音素 /ɪ/ 相邻，通常自然衔接。",
+      "knowledge_point": "连读技巧",
+      "options": [],
+      "question": "在 'Take it easy' 中，take 和 it 之间通常可以连读。",
+      "score": 2,
+      "type": "true_false",
+      "id": 58
+    },
+    {
+      "answer": "元音",
+      "difficulty": 1,
+      "explanation": "常见连读情况是前一个词以辅音音素结尾，后一个词以元音音素开头。",
+      "knowledge_point": "连读技巧",
+      "options": [],
+      "question": "连读时，如果前一个词以辅音音素结尾，后一个词通常以____音素开头。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 59
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "go 和 home 之间是元音音素 /əʊ/ 与辅音音素 /h/ 相邻，不属于常见的“前词末尾辅音、后词开头元音”连读情况。",
+      "knowledge_point": "连读技巧",
+      "options": [],
+      "question": "在 'Go home' 中，go 和 home 通常属于辅音加元音的连读。",
+      "score": 2,
+      "type": "true_false",
+      "id": 60
+    },
+    {
+      "answer": "C",
+      "difficulty": 3,
+      "explanation": "look 以辅音音素 /k/ 结尾，at 以元音音素 /æ/ 开头，因此两词通常可以自然连读。",
+      "knowledge_point": "连读技巧",
+      "options": [
+        "A. sit down",
+        "B. go home",
+        "C. look at",
+        "D. good boy"
+      ],
+      "question": "下面哪一组词最符合常见的辅音加元音连读条件？",
+      "score": 2,
+      "type": "choice",
+      "id": 61
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把连读理解成在单词之间随意停顿或改变单词发音。",
+      "认为所有相邻单词都必须连读；实际是否连读还受语速、语义和语气影响。",
+      "辅音与元音相连时漏掉前一个单词末尾的辅音。"
+    ],
+    "core_concept": "英语连读是说话时把相邻单词自然衔接起来的现象。常见情况是前一个单词以辅音音素结尾、后一个单词以元音音素开头时，前一个辅音与后一个元音连在一起读，听起来像一个连续的音节。连读不改变单词本身，也不需要在两词之间额外添加声音。",
+    "key_formula": "前词末尾辅音音素 + 后词开头元音音素 → 自然衔接连读；例如 look at 可听起来像 loo-kat。",
+    "point": "连读技巧",
+    "tips": "练习步骤：先划出相邻词，如 pick it；确认前词末尾是辅音音素、后词开头是元音音素；先逐词读准确，再把两词平滑地连起来。注意听音素而不只看字母，因为字母和发音不一定一一对应。"
+  }
+}

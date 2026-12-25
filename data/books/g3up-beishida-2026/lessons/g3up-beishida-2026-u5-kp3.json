@@ -1,0 +1,117 @@
+{
+  "id": "g3up-beishida-2026-u5-kp3",
+  "title": "认识直角",
+  "bookId": "g3up-beishida-2026",
+  "unitNumber": 5,
+  "unitTitle": "认识图形",
+  "kpIndex": 2,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "type": "choice",
+      "question": "直角是多少度？",
+      "options": [
+        "90度",
+        "45度",
+        "60度",
+        "180度"
+      ],
+      "answer": "90度",
+      "explanation": "直角90°。",
+      "knowledge_point": "认识直角",
+      "difficulty": 1,
+      "score": 10,
+      "id": 50201
+    },
+    {
+      "type": "choice",
+      "question": "判断一个角是不是直角，可以用？",
+      "options": [
+        "三角板上的直角比一比",
+        "天平称",
+        "尺子量边长",
+        "看颜色"
+      ],
+      "answer": "三角板上的直角比一比",
+      "explanation": "用三角板直角验证。",
+      "knowledge_point": "认识直角",
+      "difficulty": 1,
+      "score": 10,
+      "id": 50202
+    },
+    {
+      "type": "choice",
+      "question": "长方形有几个直角？",
+      "options": [
+        "4",
+        "3",
+        "5",
+        "2"
+      ],
+      "answer": "4",
+      "explanation": "长方形4个角都是直角。",
+      "knowledge_point": "认识直角",
+      "difficulty": 1,
+      "score": 10,
+      "id": 50203
+    },
+    {
+      "type": "choice",
+      "question": "正方形有几个直角？",
+      "options": [
+        "2",
+        "8",
+        "4",
+        "1"
+      ],
+      "answer": "4",
+      "explanation": "正方形4个直角。",
+      "knowledge_point": "认识直角",
+      "difficulty": 1,
+      "score": 10,
+      "id": 50204
+    },
+    {
+      "type": "choice",
+      "question": "比直角小的角叫？",
+      "options": [
+        "钝角",
+        "周角",
+        "锐角",
+        "平角"
+      ],
+      "answer": "锐角",
+      "explanation": "小于90°是锐角。",
+      "knowledge_point": "认识直角",
+      "difficulty": 1,
+      "score": 10,
+      "id": 50205
+    },
+    {
+      "type": "choice",
+      "question": "比直角大、比平角小的角叫？",
+      "options": [
+        "钝角",
+        "周角",
+        "直角",
+        "锐角"
+      ],
+      "answer": "钝角",
+      "explanation": "90°到180°之间是钝角。",
+      "knowledge_point": "认识直角",
+      "difficulty": 1,
+      "score": 10,
+      "id": 50206
+    }
+  ],
+  "knowledge": {
+    "point": "认识直角",
+    "core_concept": "本课学习认识直角，结合教材情境理解方法并能解决简单问题。",
+    "key_formula": "见教材例题",
+    "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+    "common_mistakes": [
+      "没有读清题目条件就列式。",
+      "计算后忘记检查或写单位。"
+    ]
+  }
+}

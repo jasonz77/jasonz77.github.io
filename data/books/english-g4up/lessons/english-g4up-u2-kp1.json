@@ -1,0 +1,99 @@
+{
+  "id": "english-g4up-u2-kp1",
+  "title": "学习用品及书籍词汇",
+  "bookId": "english-g4up",
+  "unitNumber": 2,
+  "unitTitle": "My schoolbag",
+  "kpIndex": 0,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "pencil 的意思是“铅笔”，所以应选 B。",
+      "knowledge_point": "学习用品及书籍词汇",
+      "options": [
+        "A. ruler",
+        "B. pencil",
+        "C. book"
+      ],
+      "question": "“铅笔”用英语怎么说？",
+      "score": 1,
+      "type": "choice",
+      "id": 24
+    },
+    {
+      "answer": "eraser",
+      "difficulty": 1,
+      "explanation": "eraser 意为“橡皮”，常用来擦掉铅笔写的字。",
+      "knowledge_point": "学习用品及书籍词汇",
+      "options": [],
+      "question": "填入表示“橡皮”的英语单词：I have an ____.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 25
+    },
+    {
+      "answer": "True",
+      "difficulty": 1,
+      "explanation": "book 的意思是“书”，这个句子正确。",
+      "knowledge_point": "学习用品及书籍词汇",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "判断正误：A book is something we can read.（书是可以阅读的东西。）",
+      "score": 1,
+      "type": "true_false",
+      "id": 26
+    },
+    {
+      "answer": "A. notebook",
+      "difficulty": 2,
+      "explanation": "notebook 是“笔记本”；storybook 是“故事书”，ruler 是“尺子”。",
+      "knowledge_point": "学习用品及书籍词汇",
+      "options": [
+        "A. notebook",
+        "B. storybook",
+        "C. ruler"
+      ],
+      "question": "Which word means “笔记本”?",
+      "score": 1,
+      "type": "choice",
+      "id": 27
+    },
+    {
+      "answer": "books",
+      "difficulty": 2,
+      "explanation": "two 表示两个，book 要用复数形式 books。",
+      "knowledge_point": "学习用品及书籍词汇",
+      "options": [],
+      "question": "补全句子：I have two ______.（我有两本书。）",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 28
+    },
+    {
+      "answer": "an eraser",
+      "difficulty": 2,
+      "explanation": "eraser 以元音音素开头，前面用 an；ruler 以辅音音素开头，前面用 a。",
+      "knowledge_point": "学习用品及书籍词汇",
+      "options": [],
+      "question": "写出合适的词组：一块橡皮（____）",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 29
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把单词拼写相近的物品混淆，如 book（书）和 notebook（笔记本）。",
+      "忘记名词单复数：one pencil, two pencils。",
+      "把 a 和 an 用错：a book, an eraser。"
+    ],
+    "core_concept": "学习用品及书籍词汇用于谈论课堂和阅读时常见的物品。学习时要掌握单词的意思、拼写和常见搭配，并注意单数与复数形式。",
+    "key_formula": "What’s this? — It’s a/an + 单数物品。What are these? — They’re + 复数物品。",
+    "point": "学习用品及书籍词汇",
+    "tips": "可按用途记忆词汇：书写用品（pen, pencil, crayon）、课堂用品（ruler, eraser, schoolbag）、书籍与纸张（book, notebook, storybook, paper）。看到单个物品可用 a/an；看到多个物品时，通常在名词后加 -s。"
+  }
+}

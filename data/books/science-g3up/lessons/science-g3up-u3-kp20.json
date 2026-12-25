@@ -1,0 +1,93 @@
+{
+  "id": "science-g3up-u3-kp20",
+  "title": "天气与气候的区别",
+  "bookId": "science-g3up",
+  "unitNumber": 3,
+  "unitTitle": "天气",
+  "kpIndex": 19,
+  "kpTotal": 27,
+  "questions": [
+    {
+      "answer": "昆明四季如春",
+      "difficulty": 3,
+      "explanation": "“四季如春”描述的是昆明较长时间里常见的天气特点，属于气候。其他选项描述的是某一天、某一晚或此刻的状况，属于天气。",
+      "knowledge_point": "天气与气候的区别",
+      "options": [
+        "昆明四季如春",
+        "今天乌云密布",
+        "昨晚下了一场雨",
+        "此刻窗外微风习习"
+      ],
+      "question": "下列描述属于气候的是（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "天气",
+      "difficulty": 1,
+      "explanation": "“今天”表示较短的时间，“晴朗”描述今天的大气状况，因此这是天气。",
+      "knowledge_point": "天气与气候的区别",
+      "options": [],
+      "question": "“今天是晴朗的一天”描述的是天气还是气候？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 124
+    },
+    {
+      "answer": "气候",
+      "difficulty": 1,
+      "explanation": "“夏季炎热多雨”概括了一个地方夏季经常出现的天气特点，属于气候。",
+      "knowledge_point": "天气与气候的区别",
+      "options": [],
+      "question": "一个地方长期呈现“夏季炎热多雨”的特点，这描述的是（ ）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 125
+    },
+    {
+      "answer": "错误",
+      "difficulty": 2,
+      "explanation": "天气会在短时间内发生变化，早晨晴朗不代表下午也一定晴朗。",
+      "knowledge_point": "天气与气候的区别",
+      "options": [],
+      "question": "判断：早晨天气晴朗，所以这个地方的气候一定是晴朗的。",
+      "score": 5,
+      "type": "true_false",
+      "id": 126
+    },
+    {
+      "answer": "气候",
+      "difficulty": 2,
+      "explanation": "“冬季寒冷、降雪较多”概括了一个地方冬季长期常见的特点，因此属于气候。",
+      "knowledge_point": "天气与气候的区别",
+      "options": [],
+      "question": "“这个地方冬季寒冷，降雪较多”描述的是（ ）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 127
+    },
+    {
+      "answer": "天气指一个地方短时间内的大气状况，气候指一个地方较长时间里常见的天气特点。",
+      "difficulty": 3,
+      "explanation": "天气看短时间，变化较快；气候看较长时间，概括一个地方经常出现的天气特点。",
+      "knowledge_point": "天气与气候的区别",
+      "options": [],
+      "question": "用一句话说说天气和气候有什么区别。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 128
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把一天或几天内的天气情况误认为气候。",
+      "认为某个地方长期的气候特点能准确说明它每天的天气。",
+      "忽略气候描述通常包含较长时间里的常见天气特征。"
+    ],
+    "core_concept": "天气指某个地方在较短时间内的大气状况，例如晴、雨、冷热和风力；气候指一个地方较长时间里经常出现的天气特点。",
+    "key_formula": "短时间、变化快＝天气；长时间、较稳定＝气候。",
+    "point": "天气与气候的区别",
+    "tips": "判断时先看描述的时间长短：说“今天”“刚才”“明天”的，多半是天气；说一个地方多年或长期的常见特点，多半是气候。"
+  }
+}

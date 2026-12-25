@@ -1,0 +1,114 @@
+{
+  "id": "english-g5up-54-luke-u2-kp3",
+  "title": "Wang Hong is worried.",
+  "bookId": "english-g5up-54-luke",
+  "unitNumber": 2,
+  "unitTitle": "Unit 2 Feelings",
+  "kpIndex": 2,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "Why",
+      "difficulty": 1,
+      "explanation": "B的回答说明担心的原因，因此A应使用Why询问原因；Where、Who、When分别问地点、人物、时间。",
+      "knowledge_point": "Wang Hong is worried.",
+      "options": [
+        "Why",
+        "Where",
+        "Who",
+        "When"
+      ],
+      "question": "选择合适的疑问词：A: You look worried. _____? B: I can't find my pencil.",
+      "type": "choice",
+      "id": 20013,
+      "score": 10
+    },
+    {
+      "answer": "Don't worry. We can help.",
+      "difficulty": 1,
+      "explanation": "第一项表达别担心、我们能帮助；其他三项都没有表达所需的安慰和帮助。",
+      "knowledge_point": "Wang Hong is worried.",
+      "options": [
+        "Don't worry. We can help.",
+        "I'm angry. Go away.",
+        "It's yellow. I like it.",
+        "He's dancing. Look!"
+      ],
+      "question": "同伴找不到练习本，很担心。你想安慰他并表示大家可以帮忙，哪项最符合这个意思？",
+      "type": "choice",
+      "id": 20014,
+      "score": 10
+    },
+    {
+      "answer": "find",
+      "difficulty": 1,
+      "explanation": "can't后用动词原形find；其他三项都不是这里需要的原形。",
+      "knowledge_point": "Wang Hong is worried.",
+      "options": [
+        "find",
+        "finds",
+        "finding",
+        "found"
+      ],
+      "question": "选择合适的词：Jack can't _____ his schoolbag.",
+      "type": "choice",
+      "id": 20015,
+      "score": 10
+    },
+    {
+      "answer": "worried",
+      "difficulty": 2,
+      "explanation": "is后用形容词worried描述担心的状态；worry、worries、worrying都不符合本句要表达的意思。",
+      "knowledge_point": "Wang Hong is worried.",
+      "options": [
+        "worrying",
+        "worried",
+        "worry",
+        "worries"
+      ],
+      "question": "选择合适的词表达“找不到书包，所以Jack很担心”：Jack can't find his schoolbag. He is _____.",
+      "type": "choice",
+      "id": 20016,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "on the desk表示在书桌上，不是在椅子上；yesterday表示昨天。",
+      "knowledge_point": "Wang Hong is worried.",
+      "options": [],
+      "question": "妈妈谈到王红的书时说：“I saw it on the desk yesterday.” 判断：妈妈说昨天在椅子上看见了书。",
+      "type": "true_false",
+      "id": 20017,
+      "score": 10
+    },
+    {
+      "answer": "Thank you. You're helpful!",
+      "difficulty": 1,
+      "explanation": "第一项同时表达感谢和称赞有帮助；其余选项分别表达担心、描述天气动作或表达生气离开。",
+      "knowledge_point": "Wang Hong is worried.",
+      "options": [
+        "Thank you. You're helpful!",
+        "I'm worried. Where is it?",
+        "It's raining. He's dancing.",
+        "You're angry. Come back!"
+      ],
+      "question": "同伴帮你找到了铅笔。你想说“谢谢你，你真有帮助”，哪项符合这个意思？",
+      "type": "choice",
+      "id": 20018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "混淆worry和worried：安慰用“Don't worry.”，描述状态用“She is worried.”。",
+      "用Why询问原因时，把问句误放到说明原因的回答者口中。",
+      "在can't后误用finds或finding；这里应接动词原形find。",
+      "把昨天书在书桌上的线索说成现在书仍在书桌上；故事随后写欢欢嘴里叼着书。"
+    ],
+    "core_concept": "王红上学前找不到英语书，因而担心。妈妈安慰她，并说昨天在书桌上见过书；欢欢叼着书进来，王红感谢并称赞欢欢，随后高兴起来。学习用Why询问原因，用“主语 + can't find + 物品.”说明找不到东西，用“Don't worry.”安慰，用“Thank you.”和“You're helpful!”表达感谢与称赞。saw结合昨天的位置线索理解。",
+    "key_formula": "主语 + be动词 + worried.；Why? — 主语 + can't find + 物品.；Don't worry.",
+    "point": "Wang Hong is worried.",
+    "tips": "对照使用“I'm worried.”和“Don't worry.”。说明原因时说清楚谁找不到什么，如“He can't find his book.”。梳理位置线索时区分昨天和现在，不添加书是怎样到欢欢嘴里的情节。"
+  }
+}

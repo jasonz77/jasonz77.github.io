@@ -1,0 +1,102 @@
+{
+  "id": "g2down-2026-u1-kp4",
+  "title": "理解余数必须小于除数",
+  "bookId": "g2down-2026",
+  "unitNumber": 1,
+  "unitTitle": "有余数的除法",
+  "kpIndex": 3,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "3小于4，所以除数是4时，余数可能是3。",
+      "knowledge_point": "理解余数必须小于除数",
+      "options": [],
+      "question": "除数是4时，余数可能是3。判断对错。",
+      "type": "true_false",
+      "id": 10019,
+      "score": 10
+    },
+    {
+      "answer": "5",
+      "difficulty": 1,
+      "explanation": "余数必须小于6，最大是5。",
+      "knowledge_point": "理解余数必须小于除数",
+      "options": [],
+      "question": "除数是6，余数最大是多少？只填数字。",
+      "type": "calculation",
+      "id": 10020,
+      "score": 10
+    },
+    {
+      "answer": "商是5，余数是3",
+      "difficulty": 2,
+      "explanation": "5×5＝25，28－25＝3，且3小于5，所以商5余3。",
+      "knowledge_point": "理解余数必须小于除数",
+      "options": [
+        "商是5，余数是5",
+        "商是5，余数是3",
+        "商是6，余数是2",
+        "商是4，余数是8"
+      ],
+      "question": "下面哪项是28÷5的正确结果？",
+      "type": "choice",
+      "id": 10021,
+      "score": 10
+    },
+    {
+      "answer": "还能再装满1袋，最后剩2颗",
+      "difficulty": 2,
+      "explanation": "剩下的7颗还能装满1袋，7－5＝2。最后装满4袋，剩2颗。",
+      "knowledge_point": "理解余数必须小于除数",
+      "options": [
+        "不能再装满1袋，余数是7",
+        "还能再装满2袋，最后剩2颗",
+        "还能再装满1袋，最后剩5颗",
+        "还能再装满1袋，最后剩2颗"
+      ],
+      "question": "22颗糖，每5颗装一袋。小明装满3袋后还剩7颗。接下来怎样做，才能得到正确的商和余数？",
+      "type": "choice",
+      "id": 10022,
+      "score": 10
+    },
+    {
+      "answer": "41",
+      "difficulty": 3,
+      "explanation": "除数是7，余数最大为6。被除数是7×5＋6＝41。",
+      "knowledge_point": "理解余数必须小于除数",
+      "options": [],
+      "question": "除数是7，商是5，余数取最大值时，被除数是多少？只填数字。",
+      "type": "calculation",
+      "id": 10023,
+      "score": 10
+    },
+    {
+      "answer": "5颗",
+      "difficulty": 2,
+      "explanation": "平均分给6人，剩下的糖如果有6颗，还能每人再分1颗。因此最多剩5颗。",
+      "knowledge_point": "理解余数必须小于除数",
+      "options": [
+        "6颗",
+        "9颗",
+        "7颗",
+        "5颗"
+      ],
+      "question": "一些糖平均分给6人，每人分得同样多，并尽可能分完。如果有剩余，最多剩几颗？",
+      "type": "choice",
+      "id": 10024,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为余数可以等于或大于除数。",
+      "只检查总数是否对上，不检查余数是否小于除数。"
+    ],
+    "core_concept": "余数必须小于除数。如果剩下的数量还能分出一份，就没有分完，还要继续分。除数确定后，最大的余数比除数少1。可以用除数乘商再加余数，检查是否等于被除数。",
+    "key_formula": "余数＜除数；被除数＝除数×商＋余数。",
+    "point": "理解余数必须小于除数",
+    "tips": "检查两件事：数量能否对上，余数是否小于除数。"
+  }
+}

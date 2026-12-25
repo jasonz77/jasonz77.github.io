@@ -1,0 +1,119 @@
+{
+  "id": "english-g6up-u1-kp1",
+  "title": "公共场所词汇识别",
+  "bookId": "english-g6up",
+  "unitNumber": 1,
+  "unitTitle": "How can I get there?",
+  "kpIndex": 0,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "hospital的中文意思是“医院”。",
+      "knowledge_point": "公共场所词汇识别",
+      "options": [],
+      "question": "'hospital' 的中文意思是“医院”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "bookstore",
+      "difficulty": 1,
+      "explanation": "bookstore表示“书店”，想买书可以去书店。",
+      "knowledge_point": "公共场所词汇识别",
+      "options": [
+        "hospital",
+        "cinema",
+        "bookstore",
+        "museum"
+      ],
+      "question": "I want to buy some books. I can go to the ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "restaurant",
+      "difficulty": 1,
+      "explanation": "restaurant表示“餐馆”，饿了可以去餐馆吃饭。",
+      "knowledge_point": "公共场所词汇识别",
+      "options": [
+        "restaurant",
+        "school",
+        "park",
+        "zoo"
+      ],
+      "question": "I'm hungry. Is there a ______ near here?",
+      "score": 5,
+      "type": "choice",
+      "id": 11
+    },
+    {
+      "answer": "museum",
+      "difficulty": 1,
+      "explanation": "science museum表示“科学博物馆”，可以在里面看到科学展品或机器人。",
+      "knowledge_point": "公共场所词汇识别",
+      "options": [
+        "office",
+        "museum",
+        "cinema",
+        "hospital"
+      ],
+      "question": "You can see many robots in the science ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "post",
+      "difficulty": 1,
+      "explanation": "post office表示“邮局”，send letters意为“寄信”。",
+      "knowledge_point": "公共场所词汇识别",
+      "options": [],
+      "question": "You can send letters in the ______ office.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 16
+    },
+    {
+      "answer": "cinema",
+      "difficulty": 1,
+      "explanation": "cinema表示“电影院”，see a film意为“看电影”。",
+      "knowledge_point": "公共场所词汇识别",
+      "options": [],
+      "question": "We can see a film in the ______.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 19
+    },
+    {
+      "answer": "博物馆",
+      "difficulty": 1,
+      "explanation": "museum 的意思是“博物馆”，通常可以参观展品。注意不要与表示“电影院”的 cinema 混淆。",
+      "knowledge_point": "公共场所词汇识别",
+      "options": [
+        "博物馆",
+        "书店",
+        "医院",
+        "电影院"
+      ],
+      "question": "museum 是什么意思？",
+      "score": 5,
+      "type": "choice",
+      "id": 20
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要混淆相似场所词汇，如museum（博物馆）和cinema（电影院）。",
+      "post office是固定搭配，表示“邮局”；science museum表示“科学博物馆”。",
+      "根据场所的用途判断词义：买书去bookstore，看电影去cinema，吃饭去restaurant。"
+    ],
+    "core_concept": "识别常见公共场所的英文名称，并根据场所用途理解和运用词汇。",
+    "key_formula": "场所名称 = 英文词汇；可结合“去某处做什么”来判断场所：buy books → bookstore，see a film → cinema，send letters → post office。",
+    "point": "公共场所词汇识别",
+    "tips": "把地点词汇和常见活动一起记忆：hospital—看病，bookstore—买书，restaurant—吃饭，museum—参观展品，post office—寄信，cinema—看电影。"
+  }
+}

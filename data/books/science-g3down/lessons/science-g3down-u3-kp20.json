@@ -1,0 +1,91 @@
+{
+  "id": "science-g3down-u3-kp20",
+  "title": "月球地貌",
+  "bookId": "science-g3down",
+  "unitNumber": 3,
+  "unitTitle": "太阳、地球和月球",
+  "kpIndex": 19,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "8000",
+      "difficulty": 3,
+      "explanation": "月球上最高的山脉近似8000米。",
+      "knowledge_point": "月球地貌",
+      "options": [],
+      "question": "月球上最高的山脉高约（）米，比珠穆朗玛峰还低一些。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 20
+    },
+    {
+      "answer": "月海",
+      "difficulty": 1,
+      "explanation": "虽然叫“海”，但里面没有水，而是月面上的开阔平原。",
+      "knowledge_point": "月球地貌",
+      "options": [],
+      "question": "月球表面阴暗的部分，实际上是平原，被称为（）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "环形山",
+      "difficulty": 1,
+      "explanation": "环形山是月球表面常见的圆形凹坑，形状像一座环状的山。",
+      "knowledge_point": "月球地貌",
+      "options": [],
+      "question": "月球表面有许多圆形凹坑，通常称为（）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 119
+    },
+    {
+      "answer": "错误",
+      "difficulty": 1,
+      "explanation": "月海只是名称，实际是月球表面的平原，并没有海水。",
+      "knowledge_point": "月球地貌",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "月海里有很多水，所以看起来比较暗。",
+      "score": 5,
+      "type": "true_false",
+      "id": 120
+    },
+    {
+      "answer": "较亮",
+      "difficulty": 2,
+      "explanation": "月球上的高地通常比月海明亮，在月面照片上常显得颜色更浅。",
+      "knowledge_point": "月球地貌",
+      "options": [],
+      "question": "和月海相比，月球高地在月面照片上通常显得（）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 121
+    },
+    {
+      "answer": "陨石等撞击",
+      "difficulty": 2,
+      "explanation": "月球上的许多环形山是陨石等天体撞击月面形成的。",
+      "knowledge_point": "月球地貌",
+      "options": [],
+      "question": "月球表面许多环形山主要是由什么形成的？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 122
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把“月海”误认为月球上有水的海洋。",
+      "认为月球表面像地球一样有空气和流动的水。",
+      "把环形山误认为火山口；月球上的许多环形山是陨石等撞击形成的。"
+    ],
+    "core_concept": "月球表面有明暗不同的地貌，常见的有月海、高地和环形山。月海看起来较暗，实际是广阔的平原；高地通常较亮；环形山是月面上常见的圆形凹坑。",
+    "key_formula": "无",
+    "point": "月球地貌",
+    "tips": "观察月球照片时，可以先找明暗区域，再辨认月海和高地；看到圆形凹坑时，可联系陨石撞击来理解环形山的形成。"
+  }
+}

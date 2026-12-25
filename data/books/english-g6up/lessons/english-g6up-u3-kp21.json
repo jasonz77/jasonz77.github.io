@@ -1,0 +1,108 @@
+{
+  "id": "english-g6up-u3-kp21",
+  "title": "计划活动匹配",
+  "bookId": "english-g6up",
+  "unitNumber": 3,
+  "unitTitle": "My weekend plan",
+  "kpIndex": 20,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "A-3,B-2,C-4,D-1",
+      "difficulty": 1,
+      "explanation": "A对应3，B对应2，C对应4，D对应1。",
+      "knowledge_point": "计划活动匹配",
+      "options": [
+        "visit grandparents",
+        "see a film",
+        "take a trip",
+        "go to the supermarket",
+        "去超市",
+        "去看电影",
+        "看望祖父母",
+        "去旅行"
+      ],
+      "question": "将下列短语与中文意思连线。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 20
+    },
+    {
+      "answer": "看望祖父母",
+      "difficulty": 1,
+      "explanation": "visit 表示看望、拜访，grandparents 表示祖父母或外祖父母。",
+      "knowledge_point": "计划活动匹配",
+      "options": [],
+      "question": "visit grandparents 的意思是______。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 125
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "see a film 表示去看电影，film 是“电影”。",
+      "knowledge_point": "计划活动匹配",
+      "options": [
+        "去超市",
+        "去看电影",
+        "去旅行",
+        "看望祖父母"
+      ],
+      "question": "see a film 的意思是什么？",
+      "score": 1,
+      "type": "choice",
+      "id": 126
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "take a trip 是常见表达，意思是“去旅行”。",
+      "knowledge_point": "计划活动匹配",
+      "options": [],
+      "question": "判断正误：take a trip 的意思是“去旅行”。",
+      "score": 1,
+      "type": "true_false",
+      "id": 127
+    },
+    {
+      "answer": "go to the supermarket",
+      "difficulty": 2,
+      "explanation": "“去某地”可以用 go to；supermarket 表示“超市”。",
+      "knowledge_point": "计划活动匹配",
+      "options": [],
+      "question": "“去超市”用英语怎么说？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 128
+    },
+    {
+      "answer": "A",
+      "difficulty": 2,
+      "explanation": "去旅行对应 take a trip；take a film 不表示“去旅行”。",
+      "knowledge_point": "计划活动匹配",
+      "options": [
+        "take a trip",
+        "visit a film",
+        "go grandparents",
+        "see the supermarket"
+      ],
+      "question": "哪一个短语表示“去旅行”？",
+      "score": 2,
+      "type": "choice",
+      "id": 129
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 visit grandparents 误解为“拜访父母”；grandparents 指祖父母、外祖父母。",
+      "把 see a film 和 watch TV 混淆；see a film 表示去看电影。",
+      "把 take a trip 误解为“拿一趟旅行”；它表示去旅行。",
+      "go to the supermarket 中，supermarket 表示超市。"
+    ],
+    "core_concept": "学习常见计划活动短语，并根据短语含义与情境，匹配相应的活动或中文意思。",
+    "key_formula": "计划活动表达：动词或动词短语 + 活动内容或地点。例如：visit grandparents（看望祖父母），see a film（去看电影），take a trip（去旅行），go to the supermarket（去超市）。",
+    "point": "计划活动匹配",
+    "tips": "先圈出短语中的关键词，再判断活动内容或地点。看到 grandparents 想到“祖父母”，film 想到“电影”，trip 想到“旅行”，supermarket 想到“超市”。"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "science-g1down-u2-kp7",
+  "title": "动物的基本特征",
+  "bookId": "science-g1down",
+  "unitNumber": 2,
+  "unitTitle": "动物",
+  "kpIndex": 6,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "玩具狗是非生物，不具备生物的生长和繁殖特征。",
+      "knowledge_point": "动物的基本特征",
+      "options": [],
+      "question": "玩具狗也能像真狗一样长大、生小宝宝。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "人属于动物，也需要空气、水和食物才能生存。",
+      "knowledge_point": "动物的基本特征",
+      "options": [],
+      "question": "人也是动物，因为我们也需要空气、水和食物。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "真狗有生命，会呼吸",
+      "difficulty": 1,
+      "explanation": "真狗是有生命的动物，会呼吸、长大；玩具狗没有生命。",
+      "knowledge_point": "动物的基本特征",
+      "options": [
+        "真狗有生命，会呼吸",
+        "玩具狗会叫",
+        "真狗有白色的毛",
+        "玩具狗有四个轮子"
+      ],
+      "question": "下列哪一项是真狗和玩具狗最大的不同？",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "长大",
+      "difficulty": 1,
+      "explanation": "小猫会逐渐长大，这是动物具有生命的表现。",
+      "knowledge_point": "动物的基本特征",
+      "options": [],
+      "question": "小猫出生后会慢慢____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 60
+    },
+    {
+      "answer": "水",
+      "difficulty": 1,
+      "explanation": "动物需要水和食物等才能生存。",
+      "knowledge_point": "动物的基本特征",
+      "options": [],
+      "question": "动物和人一样，生存需要空气、食物和____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 61
+    },
+    {
+      "answer": "会动",
+      "difficulty": 1,
+      "explanation": "动物能活动，也会对周围环境作出反应。不同动物活动的方式不一样。",
+      "knowledge_point": "动物的基本特征",
+      "options": [],
+      "question": "小鸟会飞，小鱼会游，它们都能____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 62
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只看外形判断是不是动物，忽略它是否有生命。",
+      "认为动物一定会走、会叫；不同动物的活动方式各不相同。",
+      "把人排除在动物之外。"
+    ],
+    "core_concept": "动物是有生命的生物。它们会生长，通常会繁殖后代，需要空气、水和食物，并能对周围环境作出反应。人也属于动物。玩具动物虽然外形像动物，但没有生命，不会自己生长和繁殖。",
+    "key_formula": "动物有生命，能生长，需要空气、水和食物，并能对环境作出反应；人也属于动物。",
+    "point": "动物的基本特征",
+    "tips": "判断一个东西是不是动物，不要只看它像不像动物，可以观察它是否有生命、会不会生长，是否需要空气、水和食物。"
+  }
+}

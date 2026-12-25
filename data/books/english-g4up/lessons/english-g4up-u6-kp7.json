@@ -1,0 +1,103 @@
+{
+  "id": "english-g4up-u6-kp7",
+  "title": "语法搭配",
+  "bookId": "english-g4up",
+  "unitNumber": 6,
+  "unitTitle": "Meet my family!",
+  "kpIndex": 6,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "How many 后面接可数名词复数，例如 How many people。",
+      "knowledge_point": "语法搭配",
+      "options": [],
+      "question": "当询问人数时，'How many' 后面接的是单数名词。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "do",
+      "difficulty": 2,
+      "explanation": "主语是 you，一般现在时疑问句中使用助动词 do。",
+      "knowledge_point": "语法搭配",
+      "options": [
+        "do",
+        "does",
+        "are",
+        "is"
+      ],
+      "question": "How many sisters ______ you have?",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "does",
+      "difficulty": 2,
+      "explanation": "主语 Tom 是第三人称单数，所以用 does；does 后面的动词用原形 have。",
+      "knowledge_point": "语法搭配",
+      "options": [
+        "do",
+        "does",
+        "is",
+        "are"
+      ],
+      "question": "How many books ______ Tom have?",
+      "score": 2,
+      "type": "choice",
+      "id": 57
+    },
+    {
+      "answer": "How much",
+      "difficulty": 2,
+      "explanation": "Milk 是不可数名词，询问它的数量用 How much。",
+      "knowledge_point": "语法搭配",
+      "options": [],
+      "question": "填入合适的词组：________ milk do you want?",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 58
+    },
+    {
+      "answer": "are",
+      "difficulty": 2,
+      "explanation": "Apples 是复数名词，be 动词用 are。",
+      "knowledge_point": "语法搭配",
+      "options": [
+        "is",
+        "are",
+        "do",
+        "does"
+      ],
+      "question": "How many apples ______ there on the table?",
+      "score": 2,
+      "type": "choice",
+      "id": 59
+    },
+    {
+      "answer": "does",
+      "difficulty": 3,
+      "explanation": "主语 your sister 是第三人称单数，因此用 does。does 后面的实义动词要用原形，所以应说 does like，而不是 does likes。",
+      "knowledge_point": "语法搭配",
+      "options": [],
+      "question": "填入合适的词：What ______ your sister like?",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 60
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "How many 后接可数名词复数；How much 后接不可数名词。",
+      "主语是 he、she、it 或单数名词时，通常用 does；主语是 I、you、we、they 或复数名词时，用 do。",
+      "be 动词和助动词 do/does 不要在同一个一般现在时疑问句中重复使用。"
+    ],
+    "core_concept": "英语中，词语之间常有固定的语法搭配。询问可数名词的数量时用 How many，后接名词复数；询问不可数事物的数量时用 How much。一般现在时中，含实义动词的疑问句要根据主语选择 do 或 does。",
+    "key_formula": "How many + 可数名词复数 + do/does + 主语 + 动词原形？\nHow much + 不可数名词 + do/does + 主语 + 动词原形？",
+    "point": "语法搭配",
+    "tips": "先判断名词是可数还是不可数，再选择 How many 或 How much；接着看主语，选择 do 或 does。用了 does 后，后面的实义动词要用原形。"
+  }
+}

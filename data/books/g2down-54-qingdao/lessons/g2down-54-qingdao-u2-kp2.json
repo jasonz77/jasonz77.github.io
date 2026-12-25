@@ -1,0 +1,98 @@
+{
+  "id": "g2down-54-qingdao-u2-kp2",
+  "title": "认识分米",
+  "bookId": "g2down-54-qingdao",
+  "unitNumber": 2,
+  "unitTitle": "二 甜甜的梦——毫米、分米、千米的认识",
+  "kpIndex": 1,
+  "kpTotal": 8,
+  "questions": [
+    {
+      "answer": "dm",
+      "difficulty": 1,
+      "explanation": "分米用dm表示；mm表示毫米，cm表示厘米，m表示米。",
+      "knowledge_point": "认识分米",
+      "options": [
+        "dm",
+        "cm",
+        "mm",
+        "m"
+      ],
+      "question": "下面哪个符号表示分米？",
+      "type": "choice",
+      "id": 20007,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "从0厘米到10厘米长10厘米，正好是1分米。",
+      "knowledge_point": "认识分米",
+      "options": [],
+      "question": "判断：直尺上从0厘米刻度到10厘米刻度的长度是1分米。",
+      "type": "true_false",
+      "id": 20008,
+      "score": 10
+    },
+    {
+      "answer": "30",
+      "difficulty": 1,
+      "explanation": "1分米=10厘米，3分米是3个10厘米，共30厘米。",
+      "knowledge_point": "认识分米",
+      "options": [],
+      "question": "一根绳长3分米，合多少厘米？以厘米为单位，只写准确的整数。",
+      "type": "calculation",
+      "id": 20009,
+      "score": 10
+    },
+    {
+      "answer": "8",
+      "difficulty": 1,
+      "explanation": "80厘米里面有8个10厘米，所以是8分米。",
+      "knowledge_point": "认识分米",
+      "options": [],
+      "question": "一根木条长80厘米，合多少分米？以分米为单位，只写准确的整数。",
+      "type": "calculation",
+      "id": 20010,
+      "score": 10
+    },
+    {
+      "answer": "1分米",
+      "difficulty": 2,
+      "explanation": "1米平均分成10段，每段长1分米。1毫米、1厘米都太短，1米则是整条纸带的长度。",
+      "knowledge_point": "认识分米",
+      "options": [
+        "1分米",
+        "1厘米",
+        "1毫米",
+        "1米"
+      ],
+      "question": "把一条长1米的纸带平均分成10段，每段长多少？",
+      "type": "choice",
+      "id": 20011,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "不同人的手长可能不同，不能把手长都当作准确的1分米。",
+      "knowledge_point": "认识分米",
+      "options": [],
+      "question": "判断：不需要测量，就能确定每个小朋友的手长都正好是1分米。",
+      "type": "true_false",
+      "id": 20012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把分米的符号dm与毫米的符号mm混淆。",
+      "把1分米误认为1厘米，忘记1分米=10厘米。",
+      "认为每个人的手长都正好是1分米；手长只能作大约的参照。"
+    ],
+    "core_concept": "分米是长度单位，用dm表示。直尺上从0厘米到10厘米的长度是1分米。1分米=10厘米，1米=10分米。按单位本身表示的长度比较，1毫米＜1厘米＜1分米＜1米。可以用直尺量出1分米，再用双手比画它的长度；手长和粉笔盒高度可以帮助估计，但具体长度应以实测为准。",
+    "key_formula": "1分米=10厘米；1米=10分米",
+    "point": "认识分米",
+    "tips": "先在尺上找到10厘米，记住这就是1分米。几分米就是几个10厘米；把整十厘米换成分米，就想其中有几个10厘米。"
+  }
+}

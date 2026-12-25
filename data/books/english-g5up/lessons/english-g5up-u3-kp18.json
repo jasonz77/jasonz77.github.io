@@ -1,0 +1,88 @@
+{
+  "id": "english-g5up-u3-kp18",
+  "title": "饮食意愿",
+  "bookId": "english-g5up",
+  "unitNumber": 3,
+  "unitTitle": "What would you like?",
+  "kpIndex": 17,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "would",
+      "difficulty": 3,
+      "explanation": "询问对方想吃什么的常用句型是“What would you like to eat?”",
+      "knowledge_point": "饮食意愿",
+      "options": [],
+      "question": "What _____ you like to eat?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 19
+    },
+    {
+      "answer": "I’d like",
+      "difficulty": 2,
+      "explanation": "表示“我想要……”可用“I’d like…”，I’d是I would的缩写。",
+      "knowledge_point": "饮食意愿",
+      "options": [],
+      "question": "—What would you like to eat? —_____ some noodles, please.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 108
+    },
+    {
+      "answer": "Would",
+      "difficulty": 2,
+      "explanation": "询问对方是否想要某种食物，用“Would you like…?”；句首首字母大写。",
+      "knowledge_point": "饮食意愿",
+      "options": [],
+      "question": "_____ you like some bread?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 109
+    },
+    {
+      "answer": "Yes, please.",
+      "difficulty": 2,
+      "explanation": "接受对方提供的食物时，可以礼貌地回答“Yes, please.”",
+      "knowledge_point": "饮食意愿",
+      "options": [],
+      "question": "“Would you like some milk?”“_____” （接受牛奶）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 110
+    },
+    {
+      "answer": "No, thank you.",
+      "difficulty": 2,
+      "explanation": "礼貌地拒绝食物时，可以说“No, thank you.”",
+      "knowledge_point": "饮食意愿",
+      "options": [],
+      "question": "“Would you like some cake?”“_____” （礼貌拒绝）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 111
+    },
+    {
+      "answer": "What would you like to eat?",
+      "difficulty": 3,
+      "explanation": "询问对方想吃什么，可用“What would you like to eat?”",
+      "knowledge_point": "饮食意愿",
+      "options": [],
+      "question": "根据答句补全问句：—_____? —I’d like some rice.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 112
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把“What would you like…?”中的would漏掉或换成do。",
+      "询问对方想吃什么时，食物前通常加to eat；询问饮料时可说“What would you like to drink?”",
+      "回答时可用“I’d like…”表示“我想要……”，I’d是I would的缩写。"
+    ],
+    "core_concept": "用“What would you like to eat?”询问别人想吃什么；用“I’d like…”表达自己想吃的食物。",
+    "key_formula": "What would you like to eat? — I’d like + 食物. / Would you like some + 食物? — Yes, please. / No, thank you.",
+    "point": "饮食意愿",
+    "tips": "would like表示“想要”，语气礼貌。询问想吃什么可说“What would you like to eat?”；回答可说“I’d like some rice.”询问对方是否想要某种食物，可说“Would you like some bread?”，肯定回答是“Yes, please.”，否定回答是“No, thank you.”"
+  }
+}

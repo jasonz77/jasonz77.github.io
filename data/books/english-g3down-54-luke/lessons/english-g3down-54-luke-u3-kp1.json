@@ -1,0 +1,109 @@
+{
+  "id": "english-g3down-54-luke-u3-kp1",
+  "title": "These are pandas.",
+  "bookId": "english-g3down-54-luke",
+  "unitNumber": 3,
+  "unitTitle": "Unit 3 Animals",
+  "kpIndex": 0,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "These are elephants.",
+      "difficulty": 1,
+      "explanation": "These表示近处的多个对象，elephants表示多头大象。Those表示远处；It’s an elephant.是单数；pandas是熊猫。",
+      "knowledge_point": "These are pandas.",
+      "options": [
+        "It’s an elephant.",
+        "These are pandas.",
+        "Those are elephants.",
+        "These are elephants."
+      ],
+      "question": "你要介绍身边的多头大象，说“这些是大象”，应选哪句？",
+      "type": "choice",
+      "id": 30001,
+      "score": 10
+    },
+    {
+      "answer": "It’s a tiger.",
+      "difficulty": 1,
+      "explanation": "题目指一只老虎，用It’s a tiger.回答；其余选项不是单复数不符，就是动物种类不符。",
+      "knowledge_point": "These are pandas.",
+      "options": [
+        "They’re tigers.",
+        "It’s a panda.",
+        "It’s a tiger.",
+        "Those are elephants."
+      ],
+      "question": "同伴指着一只老虎问“What’s this?”，哪句回答正确？",
+      "type": "choice",
+      "id": 30002,
+      "score": 10
+    },
+    {
+      "answer": "panda",
+      "difficulty": 1,
+      "explanation": "panda的首字母是p；orange、queen、tiger的首字母分别是o、q、t。",
+      "knowledge_point": "These are pandas.",
+      "options": [
+        "orange",
+        "panda",
+        "queen",
+        "tiger"
+      ],
+      "question": "哪个单词的首字母是小写p？",
+      "type": "choice",
+      "id": 30003,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "Those用于远处的多个对象，pandas表示多只熊猫，所以该表达正确。",
+      "knowledge_point": "These are pandas.",
+      "options": [],
+      "question": "判断：介绍远处的多只熊猫时，可以说“Those are pandas.”。",
+      "type": "true_false",
+      "id": 30004,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "These后应使用are，不能使用is；正确表达是“These are tigers.”。",
+      "knowledge_point": "These are pandas.",
+      "options": [],
+      "question": "判断：“These is tigers.”是介绍近处多只老虎的正确表达。",
+      "type": "true_false",
+      "id": 30005,
+      "score": 10
+    },
+    {
+      "answer": "So big!",
+      "difficulty": 1,
+      "explanation": "So big!表示“好大！”；其余选项分别表示“它们很可爱”“我们去动物园吧”和“那些是老虎”。",
+      "knowledge_point": "These are pandas.",
+      "options": [
+        "They’re lovely.",
+        "Let’s go to the zoo.",
+        "Those are tigers.",
+        "So big!"
+      ],
+      "question": "看到大象，你想用英语赞叹“好大！”，应选哪句？",
+      "type": "choice",
+      "id": 30006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "介绍近处的多个对象时误用those，介绍远处的多个对象时误用these。",
+      "把These与is搭配；应使用These are。",
+      "介绍多个动物时仍使用panda、elephant、tiger等单数形式。",
+      "把字母Oo、Pp、Qq的大小写对应关系或例词首字母记错。"
+    ],
+    "core_concept": "在动物园情境中认识panda、elephant、tiger，介绍多个动物时使用pandas、elephants、tigers。介绍近处的多个对象用“These are ...”，介绍远处的多个对象用“Those are ...”。单个动物可用“What’s this?”询问，用“It’s a tiger.”等回答。“Let’s go to the zoo.”用于提议去动物园；“They’re lovely.”表示它们很可爱，“So big!”表示好大。学习Oo、Pp、Qq的认读与书写，orange、panda、queen的首字母分别是o、p、q。",
+    "key_formula": "",
+    "point": "These are pandas.",
+    "tips": "先判断一个还是多个，再判断离说话者近还是远。字母书写参照教材四线格，注意大小写字形、位置和笔顺。导入页的数量问句先作情境感知，数量问答在第三课集中学习。"
+  }
+}

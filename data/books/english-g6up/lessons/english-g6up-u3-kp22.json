@@ -1,0 +1,107 @@
+{
+  "id": "english-g6up-u3-kp22",
+  "title": "时间状语匹配",
+  "bookId": "english-g6up",
+  "unitNumber": 3,
+  "unitTitle": "My weekend plan",
+  "kpIndex": 21,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "A-3，B-4，C-2，D-1",
+      "difficulty": 1,
+      "explanation": "tonight 是今晚；this morning 是今天上午；next week 是下周；this afternoon 是今天下午。",
+      "knowledge_point": "时间状语匹配",
+      "options": [
+        "tonight",
+        "this morning",
+        "next week",
+        "this afternoon",
+        "今天下午",
+        "下周",
+        "今晚",
+        "今天上午"
+      ],
+      "question": "将时间状语与对应意思连线：A. tonight；B. this morning；C. next week；D. this afternoon。1. 今天下午；2. 下周；3. 今晚；4. 今天上午。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 21
+    },
+    {
+      "answer": "今晚",
+      "difficulty": 1,
+      "explanation": "tonight 表示“今晚”。",
+      "knowledge_point": "时间状语匹配",
+      "options": [],
+      "question": "tonight 的意思是______。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 130
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "this morning 表示“今天上午”，morning 意为“早晨、上午”。",
+      "knowledge_point": "时间状语匹配",
+      "options": [
+        "A. 今天下午",
+        "B. 今天上午",
+        "C. 下周",
+        "D. 今晚"
+      ],
+      "question": "“今天上午”用英语怎么说？",
+      "score": 2,
+      "type": "choice",
+      "id": 131
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "next week 中 next 表示“下一个”，所以 next week 是“下周”。",
+      "knowledge_point": "时间状语匹配",
+      "options": [],
+      "question": "next week 的意思是“下周”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 132
+    },
+    {
+      "answer": "C",
+      "difficulty": 2,
+      "explanation": "this afternoon 表示“今天下午”，afternoon 是“下午”。",
+      "knowledge_point": "时间状语匹配",
+      "options": [
+        "A. 今晚",
+        "B. 今天上午",
+        "C. 今天下午",
+        "D. 下周"
+      ],
+      "question": "选出 this afternoon 的正确意思。",
+      "score": 2,
+      "type": "choice",
+      "id": 133
+    },
+    {
+      "answer": "next week",
+      "difficulty": 2,
+      "explanation": "“下周”可以表达为 next week。",
+      "knowledge_point": "时间状语匹配",
+      "options": [],
+      "question": "“下周”用英语怎么说？请填入完整的时间表达：______。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 134
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 this morning 和 this afternoon 混淆：前者是今天上午，后者是今天下午。",
+      "把 tonight 误认为 today；tonight 特指今晚。",
+      "next week 表示下周，不是本周。"
+    ],
+    "core_concept": "时间状语用于说明动作发生的时间。常见表达有：tonight（今晚）、this morning（今天上午）、this afternoon（今天下午）、next week（下周）。注意根据上下文和时间词判断动作发生的具体时间。",
+    "key_formula": "时间状语常放在句末：主语 + 动词（短语）+ 时间状语。例：I will visit my grandma next week.",
+    "point": "时间状语匹配",
+    "tips": "先抓住时间词中的关键词：morning 是上午，afternoon 是下午，tonight 是今晚，next 表示“下一个”。"
+  }
+}

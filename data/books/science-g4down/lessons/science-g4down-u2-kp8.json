@@ -1,0 +1,98 @@
+{
+  "id": "science-g4down-u2-kp8",
+  "title": "导体与绝缘体",
+  "bookId": "science-g4down",
+  "unitNumber": 2,
+  "unitTitle": "电路",
+  "kpIndex": 7,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "人体和水分都可能导电，湿手操作开关会增加触电风险，应先擦干双手。",
+      "knowledge_point": "导体与绝缘体",
+      "options": [],
+      "question": "人体能导电，因此湿手不能去按开关。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "导体",
+      "difficulty": 1,
+      "explanation": "容易导电的物体叫导体，许多金属都容易导电。",
+      "knowledge_point": "导体与绝缘体",
+      "options": [],
+      "question": "容易导电的物体叫作什么？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 62
+    },
+    {
+      "answer": "橡胶",
+      "difficulty": 1,
+      "explanation": "干燥的橡胶不容易导电，常用来包裹电线，帮助保护人们免受触电伤害。",
+      "knowledge_point": "导体与绝缘体",
+      "options": [
+        "铜片",
+        "铁钉",
+        "橡胶",
+        "铝箔"
+      ],
+      "question": "下面哪种物体通常是绝缘体？",
+      "score": 2,
+      "type": "choice",
+      "id": 63
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "铅笔芯的主要成分是石墨，石墨能导电，因此铅笔芯属于导体。",
+      "knowledge_point": "导体与绝缘体",
+      "options": [],
+      "question": "铅笔芯通常能导电，属于导体。",
+      "score": 2,
+      "type": "true_false",
+      "id": 64
+    },
+    {
+      "answer": "塑料",
+      "difficulty": 2,
+      "explanation": "电线外面的塑料外皮不容易导电，能减少人接触内部金属导线的机会。",
+      "knowledge_point": "导体与绝缘体",
+      "options": [],
+      "question": "电线外面常包着一层塑料，主要是利用塑料的什么性质？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 65
+    },
+    {
+      "answer": "干燥的木片",
+      "difficulty": 2,
+      "explanation": "铜片、铁钉和铝箔都是金属，通常容易导电；干燥的木片通常不容易导电，属于绝缘体。",
+      "knowledge_point": "导体与绝缘体",
+      "options": [
+        "铜片",
+        "铁钉",
+        "干燥的木片",
+        "铝箔"
+      ],
+      "question": "用安全的低电压电路做实验时，下面哪种材料通常不容易导电？",
+      "score": 2,
+      "type": "choice",
+      "id": 66
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为铅笔芯（石墨）是绝缘体；实际上石墨能导电。",
+      "认为干木头受潮后仍一定是绝缘体；潮湿会使木头的导电能力增强。",
+      "把“绝缘体”理解为在任何情况下都完全不能导电；绝缘体只是比较不容易导电。"
+    ],
+    "core_concept": "物体的导电能力不同。容易导电的物体叫导体，不容易导电的物体叫绝缘体。常见金属、石墨和人体通常是导体；干燥的木头、橡胶和塑料通常是绝缘体。",
+    "key_formula": "容易导电 → 导体；不容易导电 → 绝缘体。金属和石墨通常是导体；干燥的木头、橡胶和塑料通常是绝缘体。",
+    "point": "导体与绝缘体",
+    "tips": "物体是否干燥会影响导电情况，潮湿的木头等物体导电能力可能增强。不要用湿手触碰电器或开关，也不要自行用电路测试市电；学习导电实验时应使用安全的低电压电源，并在老师指导下进行。"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": "g6up-2026-u3-exam",
+  "title": "第 3 单元挑战",
+  "bookId": "g6up-2026",
+  "unitNumber": 3,
+  "unitTitle": "分数除法",
+  "kpIndex": 6,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "八分之三",
+      "difficulty": 1,
+      "explanation": "2又三分之二＝三分之八，交换分子、分母的位置，得到八分之三。两数相乘的积是1。",
+      "knowledge_point": "倒数的认识与求法",
+      "options": [
+        "八分之五",
+        "八分之三",
+        "三分之二",
+        "三分之八"
+      ],
+      "question": "2又三分之二的倒数是多少？",
+      "type": "choice",
+      "id": 39001,
+      "score": 10
+    },
+    {
+      "answer": "0.5",
+      "difficulty": 2,
+      "explanation": "先算括号：二分之一÷四分之三＝二分之一×三分之四＝三分之二。再算三分之二×四分之三＝二分之一＝0.5。",
+      "knowledge_point": "分数混合运算的顺序与计算",
+      "options": [
+        "0.5",
+        "2",
+        "0.25",
+        "1.5"
+      ],
+      "question": "计算：（二分之一÷四分之三）×四分之三。",
+      "type": "choice",
+      "id": 39002,
+      "score": 10
+    },
+    {
+      "answer": "28",
+      "difficulty": 1,
+      "explanation": "21支对应总数的四分之三，总数为21÷四分之三＝28（支）。",
+      "knowledge_point": "已知一个数的几分之几求这个数",
+      "options": [
+        "16",
+        "28",
+        "21",
+        "36"
+      ],
+      "question": "一盒彩笔的四分之三是21支，这盒彩笔共有多少支？",
+      "type": "choice",
+      "id": 39003,
+      "score": 10
+    },
+    {
+      "answer": "12",
+      "difficulty": 2,
+      "explanation": "瓶数＝橙汁总量÷每瓶容量。二分之九÷八分之三＝二分之九×三分之八＝12，可以装满12瓶。",
+      "knowledge_point": "一个数除以分数的计算方法",
+      "options": [
+        "八分之三",
+        "12",
+        "十六分之二十七",
+        "6"
+      ],
+      "question": "有二分之九升橙汁，每瓶装八分之三升，可以装满多少瓶？",
+      "type": "choice",
+      "id": 39004,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "四分之三÷4＝四分之三×四分之一＝十六分之三。每份是十六分之三，不是四分之三。",
+      "knowledge_point": "分数除法的意义与计算",
+      "options": [],
+      "question": "判断对错：把四分之三平均分成4份，每份仍是四分之三。",
+      "type": "true_false",
+      "id": 39005,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 2,
+      "explanation": "把这批书的总量看作1。两组每小时共整理八分之一＋二十四分之一＝六分之一，整理三分之二需要三分之二÷六分之一＝4（小时）。",
+      "knowledge_point": "用分数除法解决实际问题",
+      "options": [],
+      "question": "整理一批图书，甲组单独完成要8小时，乙组单独完成要24小时。两组效率不变，合作时互不影响。一起整理这批书的三分之二，需要几小时？",
+      "type": "calculation",
+      "id": 39006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

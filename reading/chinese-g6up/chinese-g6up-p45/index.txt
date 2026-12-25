@@ -1,0 +1,70 @@
+1:"$Sreact.fragment"
+3:I[1857,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"ThemeProvider"]
+4:I[1312,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"ToastProvider"]
+5:I[5881,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"DailyRewardWatcher"]
+6:I[2812,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"AchievementWatcher"]
+7:I[9392,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"LeagueWatcher"]
+8:I[2327,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"IntroAudioUnlock"]
+9:I[5341,[],""]
+a:I[2510,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","8039","static/chunks/app/error-2438034c232fa80b.js"],"default"]
+b:I[25,[],""]
+c:I[2907,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","4345","static/chunks/app/not-found-096e3fd66aca17db.js"],"Mascot"]
+d:I[9664,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","4345","static/chunks/app/not-found-096e3fd66aca17db.js"],""]
+e:I[7273,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"BottomNav"]
+12:I[4255,["4219","static/chunks/app/global-error-51a7474d83d75251.js"],"default"]
+:HL["/_next/static/media/ee40bb094c99a29a-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/798810a541dc9d84.css","style"]
+:HL["/_next/static/css/5bb9113110164293.css","style"]
+2:T695,
+(function () {
+  
+  var learnerId = "default";
+  try {
+    var selectedLearner = null;
+    try { selectedLearner = sessionStorage.getItem("csf-active-learner-v1"); } catch (e) {}
+    selectedLearner = selectedLearner || localStorage.getItem("csf-active-learner-v1");
+    var learners = JSON.parse(localStorage.getItem("csf-learners-v1") || "[]");
+    if (Array.isArray(learners) && learners.some(function (p) { return p && p.id === selectedLearner && /^[a-zA-Z0-9-]+$/.test(p.id); })) learnerId = selectedLearner;
+  } catch (e) {}
+  function learnerKey(base) { return learnerId === "default" ? base : base + ":learner:" + learnerId; }
+
+  try {
+    var DARK_THEMES = { theme_midnight: "#0F1419", theme_obsidian: "#08090C" };
+    var equipped = "";
+    try {
+      var raw = localStorage.getItem(learnerKey("csf-progress-v1"));
+      if (raw) equipped = (JSON.parse(raw).state || {}).equippedTheme || "";
+    } catch (e) {}
+    var mode = localStorage.getItem(learnerKey("csf-theme-mode"));
+    var sysDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    var cosmeticDark = Object.prototype.hasOwnProperty.call(DARK_THEMES, equipped);
+    var dark = cosmeticDark || mode === "dark" || (mode !== "light" && sysDark);
+    if (dark) {
+      var root = document.documentElement;
+      root.classList.add("theme-dark");
+      root.style.colorScheme = "dark";
+      root.style.backgroundColor = cosmeticDark ? DARK_THEMES[equipped] : "#131F24";
+    }
+  } catch (e) {}
+  if ("serviceWorker" in navigator && true) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register("/sw.js").catch(function () {});
+    });
+  }
+})();
+0:{"P":null,"b":"is_QvDhf3RC-IoWlfeijL","p":"","c":["","reading","chinese-g6up","chinese-g6up-p45",""],"i":false,"f":[[["",{"children":["reading",{"children":[["book","chinese-g6up","d"],{"children":[["passage","chinese-g6up-p45","d"],{"children":["__PAGE__",{}]}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/798810a541dc9d84.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/5bb9113110164293.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","className":"__variable_389d7e","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]}],["$","body",null,{"className":"min-h-screen bg-bg","children":["$","$L3",null,{"children":["$","$L4",null,{"children":[["$","$L5",null,{}],["$","$L6",null,{}],["$","$L7",null,{}],["$","$L8",null,{}],["$","$L9",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"min-h-screen bg-bg-soft flex flex-col items-center justify-center px-6 py-12 text-center","children":[["$","$Lc",null,{"size":128,"mood":"think","animate":false}],["$","h1",null,{"className":"text-2xl font-extrabold text-ink mt-6","children":"这页走丢了"}],["$","p",null,{"className":"text-sm text-ink-light leading-relaxed mt-3 max-w-xs","children":"链接可能已更新。回到学习页面，继续刚才的学习吧。"}],["$","$Ld",null,{"href":"/","className":"btn-chunky-primary mt-7","children":"返回学习页面"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$Le",null,{}]]}]}]}]]}]]}],{"children":["reading",["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["book","chinese-g6up","d"],["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["passage","chinese-g6up-p45","d"],["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":"$Lf","templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__","$L10",{},null,false]},null,false]},null,false]},null,false]},null,false],"$L11",false]],"m":"$undefined","G":["$12",[]],"s":false,"S":true}
+14:I[5104,[],"OutletBoundary"]
+16:I[7158,[],"AsyncMetadataOutlet"]
+18:I[5104,[],"ViewportBoundary"]
+1a:I[5104,[],"MetadataBoundary"]
+1b:"$Sreact.suspense"
+f:["$","$Lb",null,{}]
+10:["$","$1","c",{"children":["$L13",null,["$","$L14",null,{"children":["$L15",["$","$L16",null,{"promise":"$@17"}]]}]]}]
+11:["$","$1","h",{"children":[null,[["$","$L18",null,{"children":"$L19"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L1a",null,{"children":["$","div",null,{"hidden":true,"children":["$","$1b",null,{"fallback":null,"children":"$L1c"}]}]}]]}]
+19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#58CC02"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#131F24"}]]
+15:null
+1d:I[6505,[],"IconMark"]
+17:{"metadata":[["$","title","0",{"children":"聪聪学堂"}],["$","meta","1",{"name":"description","content":"全科免费，人人可学的小学AI学习平台"}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","4",{"name":"apple-mobile-web-app-title","content":"聪聪学堂"}],["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","6",{"rel":"icon","href":"/icons/icon.svg","type":"image/svg+xml"}],["$","link","7",{"rel":"apple-touch-icon","href":"/icons/apple-touch-icon.png","sizes":"180x180"}],["$","$L1d","8",{}]],"error":null,"digest":"$undefined"}
+1c:"$17:metadata"
+1e:I[5170,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","5911","static/chunks/5911-4f6ccd4495ab6dd1.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","9892","static/chunks/app/reading/%5Bbook%5D/%5Bpassage%5D/page-bd0502a41b2b82e1.js"],"PassageReader"]
+13:["$","$L1e",null,{"passage":{"id":"chinese-g6up-p45","bookId":"chinese-g6up","unitNumber":null,"lessonNumber":45,"title":"我的伯父鲁迅先生","kind":"story","author":"周晔","language":"Chinese","pageHint":126,"pdfPage":null,"pageImages":[],"sentences":[{"text":"伯父鲁迅先生在世的时候，我年纪还小，根本不知道鲁迅是谁，以为伯父就是伯父，跟任何人的伯父一样。"},{"text":"伯父去世了，他的遗体躺在万国殡仪馆的礼堂里，许多人都来追悼他，向他致敬，有的甚至失声痛哭。"},{"text":"数不清的挽联挂满了墙壁，大大小小的花圈堆满了整间屋子。"},{"text":"送挽联送花圈的有工人，有学生，各色各样的人都有。"},{"text":"那时候我有点儿惊异了，为什么伯父得到这么多人的爱戴？"},{"text":"我呆呆地望着来来往往吊唁的人，想到我永远见不到伯父的面了，听不到他的声音了，也得不到他的爱抚了，泪珠就一滴一滴地掉下来。"},{"text":"就在伯父去世那一年的正月里，一个星期六的下午，爸爸妈妈带我到伯父家里去。"},{"text":"那时候每到周末，我们姐妹三个轮流跟着爸爸妈妈到伯父家去团聚。"},{"text":"这一天在晚餐桌上，伯父跟我谈起《水浒传》里的故事和人物。"},{"text":"不知道伯父怎么会知道我读了《水浒传》，大概是爸爸告诉他的吧。"},{"text":"老实说，我读《水浒传》不过囫囵吞枣地看一遍，只注意紧张动人的情节；那些好汉的个性，那些复杂的内容，全搞不清楚，有时候还把这个人做的事情安在那个身上。"},{"text":"伯父问我的时候，我就张冠李戴地乱说一气。"},{"text":"伯父摸着胡子，笑了笑，说：“哈哈！还是我的记性好。”"},{"text":"听了伯父这句话，我又羞愧，又悔恨，比挨打挨骂还难受。"},{"text":"从此，我读什么书都不再马马虎虎了。"},{"text":"那天临走的时候，伯父送我两本书，一本是《表》，一本是《小约翰》。"},{"text":"伯父已经去世多年了，这两本书我还保存着。"},{"text":"有一次，在伯父家里，大伙儿围着一张桌子吃晚饭。"},{"text":"我望望爸爸的鼻子，又望望伯父的鼻子，对他说：“大伯，您跟爸爸哪儿都像，就是有一点不像。”"},{"text":"“哪一点不像呢？”"},{"text":"伯父转过头来，微笑着问我。"},{"text":"他嚼着东西，嘴唇上的胡子跟着一动一动的。"},{"text":"“爸爸的鼻子又高又直，您的呢，又扁又平。”"},{"text":"我望了他们半天才说。"},{"text":"“你不知道，”"},{"text":"伯父摸了摸自己的鼻子，笑着说，“我小的时候，鼻子跟你爸爸的一样，也是又高又直的。”"},{"text":"“那怎么——”"},{"text":"“可是到了后来，碰了几次壁，把鼻子碰扁了。”"},{"text":"“碰壁？”"},{"text":"我说，“您怎么会碰壁呢？是不是您走路不小心？”"},{"text":"“你想，四周黑洞洞的，还不容易碰壁吗？”"},{"text":"“哦！”"},{"text":"我恍然大悟，“墙壁当然比鼻子硬得多了，怪不得您把鼻子碰扁了。”"},{"text":"在座的人都哈哈大笑起来。"},{"text":"有一年的除夕，我们全家都到伯父家里去了。"},{"text":"伯父买了许多爆竹和花筒给我们。"},{"text":"我们都胆小得很，没有一个人敢放，伯父和爸爸就替我们放。"},{"text":"他们每人捧了一大堆，走到天井里去。"},{"text":"我们掩着耳朵，躲在玻璃门后面，睁大了眼睛望着他们。"},{"text":"四扇玻璃门，我们三个和海婴一人占一扇。"},{"text":"伯母和妈妈站在我们旁边。"},{"text":"爸爸放的是爆竹，声音真大，可怕极了，虽然关紧了门，掩住了耳朵，也照样听得见。"},{"text":"我们紧张极了，气都不敢透一口。"},{"text":"爸爸放完爆竹，轮到伯父放花筒了。"},{"text":"火花在我们眼前飞舞，艳丽的色彩映照在伯父的脸上。"},{"text":"我突然注意到他脸上的表情，那么慈祥，那么愉快，眉毛，眼睛，还有额上一条条的皱纹，都现出他心底的欢笑来。"},{"text":"那时候，他的脸上充满了自然而和谐的美，是我从来没看见过的。"},{"text":"有一天黄昏，呼呼的北风怒号着，天色十分阴暗。"},{"text":"街上的人都匆匆忙忙赶着回家。"},{"text":"爸爸妈妈拉着我的手，到伯父家去。"},{"text":"走到离伯父家门口不远的地方，看见一个拉黄包车的坐在地上呻吟，车子扔在一边。"},{"text":"我们走过去，看见他两只手捧着脚，脚上没穿鞋，地上淌了一摊血。"},{"text":"他听见脚步声，抬起头来，饱经风霜的脸上现出难以忍受的痛苦。"},{"text":"“怎么了？”"},{"text":"爸爸问他。"},{"text":"“先生，”"},{"text":"他那灰白的抽动着的嘴唇里发出低微的声音，“没留心，踩在碎玻璃上，玻璃片插进脚底了。"},{"text":"疼得厉害，回不了家啦！”"},{"text":"爸爸跑到伯父家里，不一会儿，就跟伯父拿了药和纱布出来。"},{"text":"他们把那个拉车的扶上车子，一个蹲着，一个半跪着，爸爸拿镊子夹出碎玻璃片，伯父拿硼酸水给他洗干净。"},{"text":"他们又给他敷上药，扎好绷带。"},{"text":"拉车的感激地说：“我家离这儿不远，这就可以支持着回去了。"},{"text":"两位好心的先生，我真不知道怎么谢你们！”"},{"text":"伯父又掏出一些钱来给他，叫他在家里休养几天，把剩下的药和绷带也给了他。"},{"text":"天黑了，路灯发出微弱的光。"},{"text":"我站在伯父家门口看着他们，突然感到深深的寒意，摸摸自己的鼻尖，冷得像冰，脚和手也有些麻木了。"},{"text":"我想，这么冷的天，那个拉车的怎么能光着脚拉着车在路上跑呢？"},{"text":"伯父和爸爸回来的时候，我就问他们。"},{"text":"伯父的回答我现在记不清了，只记得他的话很深奥，不容易懂。"},{"text":"我抬起头来，要求他给我详细地解说。"},{"text":"这时候，我清清楚楚地看见，而且现在也清清楚楚地记得，他的脸上不再有那种慈祥的愉快的表情了，他变得那么严肃。"},{"text":"他没有回答我，只把枯瘦的手按在我的头上，半天没动，最后深深地叹了一口气。"},{"text":"伯父逝世以后，我见到他家的女佣阿三。"},{"text":"阿三是个工人的妻子，她丈夫失了业，她愁得两只眼睛起了蒙，看东西不清楚，模模糊糊的像隔着雾。"},{"text":"她跟我谈起伯父生前的事情。"},{"text":"她说：“周先生自己病得那么厉害，还三更半夜地写文章。"},{"text":"有时候我听着他一阵阵接连不断地咳嗽，真替他难受。"},{"text":"他对自己的病一点儿也不在乎，倒常常劝我多休息，不叫我干重活儿。”"},{"text":"的确，伯父就是这样的一个人，他为自己想得少，为别人想得多。"}]},"backHref":"/reading/chinese-g6up/"}]

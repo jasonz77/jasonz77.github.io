@@ -1,0 +1,98 @@
+{
+  "id": "english-g4up-u3-kp2",
+  "title": "询问他人身份与特征",
+  "bookId": "english-g4up",
+  "unitNumber": 3,
+  "unitTitle": "My friends",
+  "kpIndex": 1,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "A",
+      "difficulty": 1,
+      "explanation": "询问照片里的人是谁，用 Who is...?；回答可以是 He is my uncle.（他是我的叔叔。）",
+      "knowledge_point": "询问他人身份与特征",
+      "options": [
+        "Who is the man in the photo?",
+        "What is the man in the photo?",
+        "Who are the man in the photo?",
+        "How is the man in the photo?"
+      ],
+      "question": "你想问“照片里的那个男人是谁？”，应该说：",
+      "score": 1,
+      "type": "choice",
+      "id": 30
+    },
+    {
+      "answer": "A",
+      "difficulty": 1,
+      "explanation": "What is she like? 用来询问她的性格或外貌特征。回答可用 She is kind.（她很善良。）",
+      "knowledge_point": "询问他人身份与特征",
+      "options": [
+        "What is she like?",
+        "Who is she?",
+        "What are she like?",
+        "Where is she like?"
+      ],
+      "question": "你想问“她是什么样的人？”，应该说：",
+      "score": 1,
+      "type": "choice",
+      "id": 31
+    },
+    {
+      "answer": "is",
+      "difficulty": 1,
+      "explanation": "主语 He 是第三人称单数，be 动词用 is。",
+      "knowledge_point": "询问他人身份与特征",
+      "options": [],
+      "question": "填空：Who ___ he? He is my brother.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 32
+    },
+    {
+      "answer": "She is friendly.",
+      "difficulty": 2,
+      "explanation": "询问女孩的特征可以用 What is she like?；回答用 She is 加形容词。friendly 表示“友好的”。",
+      "knowledge_point": "询问他人身份与特征",
+      "options": [],
+      "question": "根据提示写出完整回答：What is Lily like?（友好的）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 33
+    },
+    {
+      "answer": "Are they your classmates?",
+      "difficulty": 2,
+      "explanation": "询问“他们是不是你的同学”用 Are they...?，因为主语 they 搭配 are。",
+      "knowledge_point": "询问他人身份与特征",
+      "options": [],
+      "question": "把词语排成句子：they / your classmates / are",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 34
+    },
+    {
+      "answer": "No, she isn’t. She is my aunt.",
+      "difficulty": 2,
+      "explanation": "问句中的主语是 she，否定简答用 No, she isn’t. 随后可说明她的身份：She is my aunt.（她是我的阿姨。）",
+      "knowledge_point": "询问他人身份与特征",
+      "options": [],
+      "question": "补全对话：Is she your mother?（不是，她是我的阿姨。）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 35
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "询问身份时把 who 和 what 混淆：问“是谁”用 Who is...？",
+      "询问特征时忘记 be 动词，或主语与 be 动词不搭配。",
+      "回答一般疑问句时，be 动词要与主语一致：he/she 对应 is，you/we/they 对应 are。"
+    ],
+    "core_concept": "用 Who is...? 询问某人是谁或与他人的关系；用 What is ... like? 询问某人的外貌或性格特征。回答时可以用 He/She is... 描述，也可以用 He/She is my... 介绍身份。",
+    "key_formula": "Who is + 人？— He/She is + 身份。；What is + 人 + like? — He/She is + 特征。；Is he/she + 特征？— Yes, he/she is. / No, he/she isn’t.",
+    "point": "询问他人身份与特征",
+    "tips": "先判断要问的是“这个人是谁”还是“这个人有什么特点”：身份用 Who is...?，特征用 What is ... like?。注意 he 和 she 分别指男性和女性，描述时 be 动词用 is。"
+  }
+}

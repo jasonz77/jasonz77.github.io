@@ -1,0 +1,106 @@
+{
+  "id": "english-g3down-u4-kp24",
+  "title": "特殊疑问句",
+  "bookId": "english-g3down",
+  "unitNumber": 4,
+  "unitTitle": "Where is my car?",
+  "kpIndex": 23,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "Where,is,my,car,?",
+      "difficulty": 2,
+      "explanation": "询问地点用Where。句子语序是Where + is + 主语my car，句末用问号。",
+      "knowledge_point": "特殊疑问句",
+      "options": [
+        "Where",
+        "my",
+        "is",
+        "car",
+        "?"
+      ],
+      "question": "连词成句：",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "询问“什么”用What，所以问句是“What is this?”",
+      "knowledge_point": "特殊疑问句",
+      "options": [
+        "A. Where",
+        "B. What",
+        "C. Who"
+      ],
+      "question": "想问“这是什么？”，应该用哪个特殊疑问词？",
+      "score": 5,
+      "type": "choice",
+      "id": 141
+    },
+    {
+      "answer": "Who",
+      "difficulty": 1,
+      "explanation": "询问“谁”用Who。句子是“Who is she?”",
+      "knowledge_point": "特殊疑问句",
+      "options": [],
+      "question": "填入合适的特殊疑问词：____ is she?（她是谁？）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 142
+    },
+    {
+      "answer": "False",
+      "difficulty": 2,
+      "explanation": "询问地点时，特殊疑问词Where放在句首，正确说法是“Where is the book?”",
+      "knowledge_point": "特殊疑问句",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "判断正误：询问“书在哪里？”可以说“Where the book is?”",
+      "score": 5,
+      "type": "true_false",
+      "id": 143
+    },
+    {
+      "answer": "When",
+      "difficulty": 2,
+      "explanation": "询问时间用When，句子是“When is your birthday?”",
+      "knowledge_point": "特殊疑问句",
+      "options": [],
+      "question": "填入合适的特殊疑问词：____ is your birthday?（你的生日是什么时候？）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 144
+    },
+    {
+      "answer": "How are you?",
+      "difficulty": 2,
+      "explanation": "询问“你好吗？”用How开头，语序是How + are + you，句末用问号。",
+      "knowledge_point": "特殊疑问句",
+      "options": [
+        "you",
+        "?",
+        "How",
+        "are"
+      ],
+      "question": "连词成句：",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 145
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "特殊疑问词后面通常要用一般疑问句的语序，如“Where is my car?”，不能说“Where my car is?”",
+      "句末要用问号。",
+      "回答特殊疑问句时，通常不能只回答“Yes”或“No”，而要提供所问的信息。"
+    ],
+    "core_concept": "特殊疑问句用来询问具体信息，常用特殊疑问词包括what（什么）、who（谁）、where（哪里）、when（什么时候）和how（怎样）。",
+    "key_formula": "特殊疑问词 + be动词/助动词/情态动词 + 主语 + 其他？",
+    "point": "特殊疑问句",
+    "tips": "先根据要问的内容选择特殊疑问词，再把它放在句首；接着使用一般疑问句的语序，最后别忘了加问号。"
+  }
+}

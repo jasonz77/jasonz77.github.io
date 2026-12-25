@@ -1,0 +1,106 @@
+{
+  "id": "science-g5down-u2-kp17",
+  "title": "材料选择",
+  "bookId": "science-g5down",
+  "unitNumber": 2,
+  "unitTitle": "船的研究",
+  "kpIndex": 16,
+  "kpTotal": 27,
+  "questions": [
+    {
+      "answer": "稳定性好",
+      "difficulty": 1,
+      "explanation": "双体船有两个分开的船体，能增加船横向的稳定性，因此不容易倾斜或侧翻。",
+      "knowledge_point": "材料选择",
+      "options": [
+        "美观",
+        "稳定性好",
+        "阻力更大",
+        "排水量更小"
+      ],
+      "question": "双体船的主要优点是什么？",
+      "score": 5,
+      "type": "choice",
+      "id": 12
+    },
+    {
+      "answer": "塑料",
+      "difficulty": 1,
+      "explanation": "雨衣需要挡住雨水，塑料通常不容易吸水，适合制作防水雨衣。",
+      "knowledge_point": "材料选择",
+      "options": [
+        "棉布",
+        "纸",
+        "塑料",
+        "海绵"
+      ],
+      "question": "制作雨衣，下面哪种材料通常更合适？",
+      "score": 5,
+      "type": "choice",
+      "id": 108
+    },
+    {
+      "answer": "透明玻璃",
+      "difficulty": 1,
+      "explanation": "窗户需要让光线透过，也方便人们看清窗外。透明玻璃具有良好的透光性。",
+      "knowledge_point": "材料选择",
+      "options": [
+        "透明玻璃",
+        "木板",
+        "厚纸板",
+        "不透明塑料板"
+      ],
+      "question": "制作普通窗户时，哪种材料最适合用来透光？",
+      "score": 5,
+      "type": "choice",
+      "id": 109
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "棉布容易吸水，适合制作吸水毛巾；若要制作防水用品，则通常需要选择不易吸水的材料。",
+      "knowledge_point": "材料选择",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "棉布容易吸水，因此可以用来制作毛巾。",
+      "score": 5,
+      "type": "true_false",
+      "id": 110
+    },
+    {
+      "answer": "轻",
+      "difficulty": 1,
+      "explanation": "制作书包时，选择较轻的材料能减轻背负重量，同时材料还应有一定的强度和耐用性。",
+      "knowledge_point": "材料选择",
+      "options": [],
+      "question": "制作书包时，通常希望材料既结实又比较____。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 111
+    },
+    {
+      "answer": "防水",
+      "difficulty": 2,
+      "explanation": "船体要长期接触水，因此制作船体的材料需要不易让水渗入，也要有足够的强度。",
+      "knowledge_point": "材料选择",
+      "options": [],
+      "question": "制作船体时，材料除了要有足够的强度，还应具有较好的____性能。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 112
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只凭材料的外观或名称作判断，不考虑用途和环境。",
+      "认为越硬、越厚的材料就一定越合适。",
+      "忽略材料的安全性、耐用性和对环境的影响。"
+    ],
+    "core_concept": "选择材料时，要根据物品的用途和使用环境，比较材料的特点，如轻重、软硬、韧性、吸水性、透明度、耐热性和防水性等，再选出合适的材料。有时还要综合考虑安全、成本和环保。",
+    "key_formula": "合适的材料 = 符合用途与环境要求的材料",
+    "point": "材料选择",
+    "tips": "先想清楚物品要做什么、在哪里使用，再找出需要的材料特点，最后比较不同材料。比如雨伞需要防水，窗户需要透明，船体需要坚固且能浮在水面上。"
+  }
+}

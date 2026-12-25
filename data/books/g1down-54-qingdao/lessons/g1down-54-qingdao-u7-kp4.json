@@ -1,0 +1,99 @@
+{
+  "id": "g1down-54-qingdao-u7-kp4",
+  "title": "有关1和0的乘法",
+  "bookId": "g1down-54-qingdao",
+  "unitNumber": 7,
+  "unitTitle": "七 看魔术——乘法的初步认识",
+  "kpIndex": 3,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "5",
+      "difficulty": 1,
+      "explanation": "5个1相加是1+1+1+1+1=5。不是只取一个加数，也没有多加或少加。",
+      "knowledge_point": "有关1和0的乘法",
+      "options": [
+        "0",
+        "5",
+        "1",
+        "6"
+      ],
+      "question": "5个1相加，结果是多少？",
+      "type": "choice",
+      "id": 70019,
+      "score": 10
+    },
+    {
+      "answer": "0",
+      "difficulty": 1,
+      "explanation": "4个0相加是0+0+0+0=0。4是加数的个数，不是和；1、5也不是计算结果。",
+      "knowledge_point": "有关1和0的乘法",
+      "options": [
+        "4",
+        "0",
+        "5",
+        "1"
+      ],
+      "question": "4个0相加，结果是多少？",
+      "type": "choice",
+      "id": 70020,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "7×1可以表示7个1相加，结果为7，不是1。",
+      "knowledge_point": "有关1和0的乘法",
+      "options": [],
+      "question": "判断：7×1=1。",
+      "type": "true_false",
+      "id": 70021,
+      "score": 10
+    },
+    {
+      "answer": "0",
+      "difficulty": 1,
+      "explanation": "9×0可以表示9个0相加，和是0。",
+      "knowledge_point": "有关1和0的乘法",
+      "options": [],
+      "question": "计算9×0，填写准确的整数。",
+      "type": "calculation",
+      "id": 70022,
+      "score": 10
+    },
+    {
+      "answer": "1",
+      "difficulty": 1,
+      "explanation": "1×1表示1个1，结果为1。",
+      "knowledge_point": "有关1和0的乘法",
+      "options": [],
+      "question": "计算1×1，填写准确的整数。",
+      "type": "calculation",
+      "id": 70023,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 1,
+      "explanation": "4个花瓶，每瓶1朵，1+1+1+1=4，共4朵。",
+      "knowledge_point": "有关1和0的乘法",
+      "options": [],
+      "question": "4个花瓶里每个插1朵花，一共插了多少朵花？以朵为单位，填写准确的整数。",
+      "type": "calculation",
+      "id": 70024,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把每组有1个和每组有0个混为一谈。",
+      "误认为一个数与1相乘都得1。",
+      "把0与一个数相乘误算成这个数，把乘法与加法混淆。",
+      "只数容器或设施的个数，没有看清里面是否有物体或人。"
+    ],
+    "core_concept": "几个1相加，结果等于1的个数；几个0相加，结果是0。联系这些连加可以理解：一个数与1相乘，积是这个数；一个数与0相乘，积是0。例如，4组物品每组1个，共有4个；4个空盒子里每个都是0个，盒子里的物品总数就是0。也要能在一般的等量分组情境中正确列式。",
+    "key_formula": "一个数×1＝这个数；1×一个数＝这个数；一个数×0＝0；0×一个数＝0",
+    "point": "有关1和0的乘法",
+    "tips": "看清问的是物体数量还是容器数量。每组1个时，总数等于组数；每组0个时，无论有几组，总数都是0。用连加或实物分组解释，不只背结论。"
+  }
+}

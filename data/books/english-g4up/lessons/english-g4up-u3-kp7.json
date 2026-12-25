@@ -1,0 +1,98 @@
+{
+  "id": "english-g4up-u3-kp7",
+  "title": "o-e发音规律",
+  "bookId": "english-g4up",
+  "unitNumber": 3,
+  "unitTitle": "My friends",
+  "kpIndex": 6,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "nose 中 o 与词尾不发音的 e 构成常见的 o-e 结构，o 发 /əʊ/。",
+      "knowledge_point": "o-e发音规律",
+      "options": [],
+      "question": "在单词 nose 中，字母 o 发音为 /əʊ/。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "C",
+      "difficulty": 1,
+      "explanation": "home 符合常见的 o-e 结构，o 通常发 /əʊ/；hot 中 o 发短音，book 中 oo 发音，dog 中 o 也不是 /əʊ/。",
+      "knowledge_point": "o-e发音规律",
+      "options": [
+        "A. hot",
+        "B. book",
+        "C. home",
+        "D. dog"
+      ],
+      "question": "下面哪个单词中的 o 通常发 /əʊ/？",
+      "score": 2,
+      "type": "choice",
+      "id": 57
+    },
+    {
+      "answer": "note",
+      "difficulty": 1,
+      "explanation": "note 中 o 后面隔着辅音字母 t，再跟词尾不发音的 e，o 通常发 /əʊ/。",
+      "knowledge_point": "o-e发音规律",
+      "options": [],
+      "question": "看图填词：请写出表示“便条；笔记”的单词：n___。提示：o 发 /əʊ/，末尾有不发音的 e。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 58
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "在 hope 中，o 通常发 /əʊ/，词尾 e 通常不发音，不是 o 发短音 /ɒ/。",
+      "knowledge_point": "o-e发音规律",
+      "options": [],
+      "question": "在单词 hope 中，字母 o 发短音 /ɒ/。",
+      "score": 2,
+      "type": "true_false",
+      "id": 59
+    },
+    {
+      "answer": "/nəʊz/",
+      "difficulty": 2,
+      "explanation": "nose 中 o-e 结构里的 o 通常发 /əʊ/，所以 nose 读作 /nəʊz/。",
+      "knowledge_point": "o-e发音规律",
+      "options": [],
+      "question": "请写出单词 nose 中字母 o 的发音，并用音标表示整个单词。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 60
+    },
+    {
+      "answer": "C",
+      "difficulty": 2,
+      "explanation": "rose 和 home 都有常见的 o-e 结构，o 通常发 /əʊ/。",
+      "knowledge_point": "o-e发音规律",
+      "options": [
+        "A. hot",
+        "B. dog",
+        "C. rose",
+        "D. box"
+      ],
+      "question": "下面哪个单词中的 o 通常发 /əʊ/？",
+      "score": 2,
+      "type": "choice",
+      "id": 61
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把字母 o 的名称音 /əʊ/ 和短音 /ɒ/ 混淆。",
+      "以为只要单词中有 o 和 e，o 就一定发 /əʊ/；还要看它们是否构成 o-e 结构。",
+      "读 o-e 结构时漏掉 e 的作用：末尾的 e 通常不发音，但帮助前面的 o 发长音。"
+    ],
+    "core_concept": "在许多小学常见单词中，字母 o 和末尾不发音的 e 构成 o-e 结构，o 通常发字母名称音 /əʊ/，例如 nose、home、note、hope。",
+    "key_formula": "o-e → o 通常发 /əʊ/；末尾 e 通常不发音。",
+    "point": "o-e发音规律",
+    "tips": "先找单词末尾的 e，再看它前面是否是“一个辅音字母 + o”，如 n-o-s-e。符合这种常见结构时，试着把 o 读成 /əʊ/，末尾 e 不单独发音。可以把 nose、home、note、hope 放在一起朗读和比较。"
+  }
+}

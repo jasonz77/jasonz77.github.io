@@ -1,0 +1,94 @@
+{
+  "id": "g3up-54-qingdao-u1-kp1",
+  "title": "整十数、几百几十数除以一位数",
+  "bookId": "g3up-54-qingdao",
+  "unitNumber": 1,
+  "unitTitle": "一 风筝厂见闻——两、三位数除以一位数（一）",
+  "kpIndex": 0,
+  "kpTotal": 12,
+  "questions": [
+    {
+      "answer": "60",
+      "difficulty": 1,
+      "explanation": "180是18个十，18÷3=6，得到6个十，即60。",
+      "knowledge_point": "整十数、几百几十数除以一位数",
+      "options": [],
+      "question": "口算180÷3，结果写整数。",
+      "type": "calculation",
+      "id": 10001,
+      "score": 10
+    },
+    {
+      "answer": "90",
+      "difficulty": 1,
+      "explanation": "450是45个十，45÷5=9，得到9个十，即90。",
+      "knowledge_point": "整十数、几百几十数除以一位数",
+      "options": [],
+      "question": "口算450÷5，结果写整数。",
+      "type": "calculation",
+      "id": 10002,
+      "score": 10
+    },
+    {
+      "answer": "80",
+      "difficulty": 2,
+      "explanation": "560是56个十，56÷7=8，得到8个十，即80。",
+      "knowledge_point": "整十数、几百几十数除以一位数",
+      "options": [],
+      "question": "口算560÷7，结果写整数。",
+      "type": "calculation",
+      "id": 10003,
+      "score": 10
+    },
+    {
+      "answer": "8",
+      "difficulty": 1,
+      "explanation": "因为5×8=40，所以40÷5=8。商是8，不能机械地在末尾添0。",
+      "knowledge_point": "整十数、几百几十数除以一位数",
+      "options": [],
+      "question": "口算40÷5，结果写整数。",
+      "type": "calculation",
+      "id": 10004,
+      "score": 10
+    },
+    {
+      "answer": "8个十",
+      "difficulty": 2,
+      "explanation": "48个十平均分成6份，每份是8个十。8个一丢掉了计数单位，48个十没有进行平均分，80个十则把结果扩大了。",
+      "knowledge_point": "整十数、几百几十数除以一位数",
+      "options": [
+        "8个一",
+        "8个十",
+        "80个十",
+        "48个十"
+      ],
+      "question": "把480看作48个十，平均分成6份，每份是多少？",
+      "type": "choice",
+      "id": 10005,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "720是72个十，72÷8=9，得到9个十，即90。9×8=72，不是720。",
+      "knowledge_point": "整十数、几百几十数除以一位数",
+      "options": [],
+      "question": "判断：720÷8=9。",
+      "type": "true_false",
+      "id": 10006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把几个十的计算结果直接写成几个一，漏掉计数单位。",
+      "只处理被除数的第一个数字，没有把整个被除数看作若干个十。",
+      "机械地认为被除数末尾有0，商的末尾就一定要写0。",
+      "口算后没有用乘法关系检查结果。"
+    ],
+    "core_concept": "口算整十数、几百几十数除以一位数，可以把被除数看作若干个十。例如390÷3，把390看作39个十，39÷3=13，得到13个十，即130；计数单位不能丢。本范围也有30÷6、50÷5这样商是一位数的计算，可以把被除数看作若干个一，想相应的乘法求商。因此不能见到被除数末尾有0，就机械地在商的末尾添0。",
+    "key_formula": "被除数÷除数=商；商×除数=被除数（没有余数时）",
+    "point": "整十数、几百几十数除以一位数",
+    "tips": "口算时可以说出“几个十÷几=几个十”，也可以想“除数乘几等于被除数”。先判断结果表示几个十还是几个一，再写出商；不用不加判断的“去0添0”方法。"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "g2up-54-qingdao-u10-kp4",
+  "title": "乘除法解决实际问题",
+  "bookId": "g2up-54-qingdao",
+  "unitNumber": 10,
+  "unitTitle": "十 过年——总复习",
+  "kpIndex": 3,
+  "kpTotal": 12,
+  "questions": [
+    {
+      "answer": "42",
+      "difficulty": 1,
+      "explanation": "每排7盆，共6排，总数是7×6=42盆。",
+      "knowledge_point": "乘除法解决实际问题",
+      "options": [],
+      "question": "花架上摆6排花，每排7盆，共有多少盆？以盆为单位，只填数值。",
+      "type": "calculation",
+      "id": 100019,
+      "score": 10
+    },
+    {
+      "answer": "8",
+      "difficulty": 1,
+      "explanation": "32本平均分给4组，每组分得32÷4=8本。",
+      "knowledge_point": "乘除法解决实际问题",
+      "options": [],
+      "question": "32本故事书平均分给4个小组，每组分得多少本？以本为单位，只填数值。",
+      "type": "calculation",
+      "id": 100020,
+      "score": 10
+    },
+    {
+      "answer": "6",
+      "difficulty": 1,
+      "explanation": "每次搬6把，36把需要36÷6=6次。",
+      "knowledge_point": "乘除法解决实际问题",
+      "options": [],
+      "question": "搬36把椅子，每次搬6把，几次正好搬完？以次为单位，只填数值。",
+      "type": "calculation",
+      "id": 100021,
+      "score": 10
+    },
+    {
+      "answer": "24",
+      "difficulty": 2,
+      "explanation": "每本3元，8本共需3×8=24元。",
+      "knowledge_point": "乘除法解决实际问题",
+      "options": [],
+      "question": "一本练习本3元，买8本相同的练习本需要多少元？以元为单位，只填数值。",
+      "type": "calculation",
+      "id": 100022,
+      "score": 10
+    },
+    {
+      "answer": "12",
+      "difficulty": 2,
+      "explanation": "每张红卡换4张蓝卡，3张红卡能换4×3=12张蓝卡。",
+      "knowledge_point": "乘除法解决实际问题",
+      "options": [],
+      "question": "游戏规定1张红卡可以换4张蓝卡。3张红卡一共可以换多少张蓝卡？以张为单位，只填数值。",
+      "type": "calculation",
+      "id": 100023,
+      "score": 10
+    },
+    {
+      "answer": "6条",
+      "difficulty": 2,
+      "explanation": "求能穿几条，用总粒数除以每条粒数：42÷7=6条。5条、7条和8条都不是把42粒正好全部用完的结果。",
+      "knowledge_point": "乘除法解决实际问题",
+      "options": [
+        "7条",
+        "6条",
+        "5条",
+        "8条"
+      ],
+      "question": "有42粒珠子，每条手链用7粒，把珠子全部用完，能穿成几条手链？",
+      "type": "choice",
+      "id": 100024,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "求几个相同数量的总和时误用加上组数。",
+      "混淆平均分求每份数与按每份数求份数。",
+      "只看到“平均”或“每”就选运算，不分析数量关系。",
+      "把每份数量的单位与份数的单位混淆。"
+    ],
+    "core_concept": "相同的每份数与份数相乘得到总数。已知总数和份数，可以用除法求每份数；已知总数和每份数，可以用除法求份数。等量替换也要先明确一份能换多少，再根据所求数量选择乘法或除法。",
+    "key_formula": "总数=每份数×份数；每份数=总数÷份数；份数=总数÷每份数。",
+    "point": "乘除法解决实际问题",
+    "tips": "先说清已知什么、求什么，再列式。特别检查答案表示的是几个物品、几份还是几次，并用乘法核对除法结果。"
+  }
+}

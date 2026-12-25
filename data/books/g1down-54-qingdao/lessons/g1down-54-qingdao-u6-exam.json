@@ -1,0 +1,83 @@
+{
+  "id": "g1down-54-qingdao-u6-exam",
+  "title": "第 6 单元挑战",
+  "bookId": "g1down-54-qingdao",
+  "unitNumber": 6,
+  "unitTitle": "六 大海边——100以内的加减法（二）",
+  "kpIndex": 18,
+  "kpTotal": 18,
+  "questions": [
+    {
+      "answer": "79",
+      "difficulty": 1,
+      "explanation": "个位5＋4＝9，十位4＋3＝7，所以45＋34＝79，不需要进位。",
+      "knowledge_point": "两位数加两位数（不进位）",
+      "options": [],
+      "question": "计算45＋34，结果写整数。",
+      "type": "calculation",
+      "id": 69001,
+      "score": 10
+    },
+    {
+      "answer": "65",
+      "difficulty": 1,
+      "explanation": "个位8＋7＝15，写5进1；十位3＋2＋1＝6，结果是65。",
+      "knowledge_point": "两位数加两位数（进位）",
+      "options": [],
+      "question": "计算38＋27，结果写整数。",
+      "type": "calculation",
+      "id": 69002,
+      "score": 10
+    },
+    {
+      "answer": "71",
+      "difficulty": 1,
+      "explanation": "先算28＋19＝47，再算47＋24＝71，共有71支。",
+      "knowledge_point": "三个数连加",
+      "options": [],
+      "question": "盒中原有28支彩笔，又放入19支，随后再放入24支，没有其他变化。现在共有多少支？以支为单位，结果写整数。",
+      "type": "calculation",
+      "id": 69003,
+      "score": 10
+    },
+    {
+      "answer": "9",
+      "difficulty": 2,
+      "explanation": "需要的帽子数是29＋34＝63顶，缺少63－54＝9顶。",
+      "knowledge_point": "综合练习：解决实际问题",
+      "options": [],
+      "question": "两个小组分别有29人和34人，每人需要一顶帽子。现有54顶帽子，还差多少顶？以顶为单位，写整数。",
+      "type": "calculation",
+      "id": 69004,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "相同数位必须对齐，应把个位上的6和2对齐，而不是把6和十位上的3对齐。",
+      "knowledge_point": "两位数减两位数（不退位）",
+      "options": [],
+      "question": "判断：用竖式计算86－32时，应把86中的6与32中的3对齐。",
+      "type": "true_false",
+      "id": 69005,
+      "score": 10
+    },
+    {
+      "answer": "64",
+      "difficulty": 2,
+      "explanation": "用减价后的两个价格相加：28＋36＝64元。原价不是本题要使用的数据。",
+      "knowledge_point": "进位加法的应用",
+      "options": [
+        "74",
+        "64",
+        "54",
+        "8"
+      ],
+      "question": "一本图画书原价35元，现价28元；一本故事书原价39元，现价36元。现在各买一本，共需多少元？",
+      "type": "choice",
+      "id": 69006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

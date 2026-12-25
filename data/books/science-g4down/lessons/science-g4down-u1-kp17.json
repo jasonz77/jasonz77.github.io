@@ -1,0 +1,96 @@
+{
+  "id": "science-g4down-u1-kp17",
+  "title": "传粉过程",
+  "bookId": "science-g4down",
+  "unitNumber": 1,
+  "unitTitle": "植物的生长变化",
+  "kpIndex": 16,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "雌蕊柱头",
+      "difficulty": 2,
+      "explanation": "花粉落到雌蕊柱头上的过程叫传粉，这是植物形成果实和种子的必要环节之一。",
+      "knowledge_point": "传粉过程",
+      "options": [
+        "花瓣",
+        "花丝",
+        "雌蕊柱头",
+        "花萼"
+      ],
+      "question": "为了让花结出果实，花粉必须落在（）上。",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "花药",
+      "difficulty": 1,
+      "explanation": "花粉由雄蕊的花药产生，之后可能被传播到雌蕊柱头上。",
+      "knowledge_point": "传粉过程",
+      "options": [],
+      "question": "花粉主要由花的雄蕊中的____产生。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 106
+    },
+    {
+      "answer": "正确",
+      "difficulty": 2,
+      "explanation": "昆虫能把花粉从一朵花带到另一朵花的柱头上，是常见的传粉方式之一；风和水等也能帮助传粉。",
+      "knowledge_point": "传粉过程",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "昆虫可以帮助植物传粉。",
+      "score": 5,
+      "type": "true_false",
+      "id": 107
+    },
+    {
+      "answer": "风",
+      "difficulty": 2,
+      "explanation": "有些植物的花粉很轻，能够随风飘散并落到雌蕊柱头上。",
+      "knowledge_point": "传粉过程",
+      "options": [],
+      "question": "有些植物不依靠昆虫，花粉可以借助____传播。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 108
+    },
+    {
+      "answer": "传粉是花粉从花药传到雌蕊柱头上的过程；受精是之后发生的过程，二者不是一回事。",
+      "difficulty": 3,
+      "explanation": "花粉到达柱头叫传粉。传粉之后还可能发生受精，不能把两个过程混为一谈。",
+      "knowledge_point": "传粉过程",
+      "options": [],
+      "question": "用一句话说明传粉是什么，并说说它和受精是否相同。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 109
+    },
+    {
+      "answer": "子房",
+      "difficulty": 2,
+      "explanation": "传粉和受精后，花的子房通常逐渐发育成果实，胚珠逐渐发育成种子。",
+      "knowledge_point": "传粉过程",
+      "options": [],
+      "question": "传粉、受精后，花的____通常逐渐发育成果实。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 110
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把传粉和受精混为一谈：花粉落到柱头上是传粉，之后还要发生受精。",
+      "认为只有昆虫才能传粉；风、水等也能帮助传粉。",
+      "认为花粉落在花瓣或花丝上也能完成传粉；花粉需要落到雌蕊柱头上。"
+    ],
+    "core_concept": "传粉是花粉从雄蕊的花药传到雌蕊柱头上的过程。传粉后，在适宜条件下可能发生受精，花的子房逐渐发育成果实，胚珠逐渐发育成种子。",
+    "key_formula": "花药中的花粉 → 雌蕊柱头（传粉）→ 受精 → 子房发育成果实，胚珠发育成种子",
+    "point": "传粉过程",
+    "tips": "观察花时，可以先找雄蕊的花药和雌蕊的柱头，再沿着“花粉从哪里来、落到哪里去”理解传粉。记住：传粉不等于受精，也不代表每朵花都一定能结果。"
+  }
+}

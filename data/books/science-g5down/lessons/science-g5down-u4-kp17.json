@@ -1,0 +1,93 @@
+{
+  "id": "science-g5down-u4-kp17",
+  "title": "保温原理",
+  "bookId": "science-g5down",
+  "unitNumber": 4,
+  "unitTitle": "热",
+  "kpIndex": 16,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "能减少热量的散失",
+      "difficulty": 1,
+      "explanation": "羽绒中含有大量不易流动的空气，空气是热的不良导体，能减慢身体热量向外传递。羽绒服并不产生热量。",
+      "knowledge_point": "保温原理",
+      "options": [
+        "能产生热量",
+        "是热的良导体",
+        "能减少热量的散失",
+        "吸收了外界的热量"
+      ],
+      "question": "穿羽绒服感到暖和，是因为羽绒（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "热量",
+      "difficulty": 1,
+      "explanation": "热量通常从温度较高的物体传向温度较低的物体；保温能减慢这种传递。",
+      "knowledge_point": "保温原理",
+      "options": [],
+      "question": "热量通常会从温度较（高/低）的物体传向温度较（高/低）的物体。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 101
+    },
+    {
+      "answer": "错误",
+      "difficulty": 1,
+      "explanation": "保温材料通常不能产生热量，主要是减慢热量的传递，使物体较长时间保持原来的温度。",
+      "knowledge_point": "保温原理",
+      "options": [],
+      "question": "判断：保温杯能让冷水自己变热。",
+      "score": 5,
+      "type": "true_false",
+      "id": 102
+    },
+    {
+      "answer": "空气",
+      "difficulty": 2,
+      "explanation": "棉絮中有许多不易流动的空气。空气是热的不良导体，因此棉絮能减慢热量传递。",
+      "knowledge_point": "保温原理",
+      "options": [],
+      "question": "棉衣里的棉絮蓬松，含有许多不易流动的（），因此能帮助保温。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 103
+    },
+    {
+      "answer": "减慢热量散失，使水保持较长时间的温度",
+      "difficulty": 2,
+      "explanation": "保温杯通过杯壁、杯盖等结构减少热量传递。热水的热量仍会逐渐散失，只是散失得较慢。",
+      "knowledge_point": "保温原理",
+      "options": [],
+      "question": "保温杯的作用是什么？它能让热水永远保持原来的温度吗？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 104
+    },
+    {
+      "answer": "用相同的热水分别装入两个相同的杯子，一个包上棉布，另一个不包；放在相同环境中，定时测量并记录水温，比较一段时间后哪杯水降温较慢。",
+      "difficulty": 3,
+      "explanation": "实验中应控制水量、初始水温、杯子和放置环境等条件相同，只改变是否包棉布。若包棉布的杯子降温较慢，说明棉布能减慢热量散失、起到保温作用。",
+      "knowledge_point": "保温原理",
+      "options": [],
+      "question": "设计一个简单实验，比较包棉布和不包棉布的杯子哪一个保温效果更好。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 105
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把保温理解成物体自己产生热量；保温材料主要是减慢热量传递。",
+      "认为厚材料一定保温好；材料中是否含有较多不流动的空气、是否能减少热传递也很重要。",
+      "认为保温只能阻止热量散出；保温也能减慢外界热量传入。"
+    ],
+    "core_concept": "热量会从温度较高的物体传向温度较低的物体。保温是通过减慢热量传递，让物体较长时间保持原来的温度；保温材料本身通常不会产生热量。",
+    "key_formula": "热量传递方向：高温物体 → 低温物体。",
+    "point": "保温原理",
+    "tips": "羽绒、棉絮和泡沫等材料中常有较多不易流动的空气，而空气是热的不良导体，因此能减慢热量传递。给热水杯加盖、使用保温杯，也能减少热量通过对流、传导等方式散失。保温同样可以减慢外界热量传入较冷的物体。"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": "g3up-beishida-2026-u6-kp2",
+  "title": "需要多少钱",
+  "bookId": "g3up-beishida-2026",
+  "unitNumber": 6,
+  "unitTitle": "乘除法的应用（二）",
+  "kpIndex": 1,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "type": "choice",
+      "question": "计算：24×6=？",
+      "options": [
+        "150",
+        "144",
+        "154",
+        "138"
+      ],
+      "answer": "144",
+      "explanation": "24×6=144。",
+      "knowledge_point": "需要多少钱",
+      "difficulty": 1,
+      "score": 10,
+      "id": 60101
+    },
+    {
+      "type": "choice",
+      "question": "计算：46×2=？",
+      "options": [
+        "102",
+        "94",
+        "92",
+        "90"
+      ],
+      "answer": "92",
+      "explanation": "46×2=92。",
+      "knowledge_point": "需要多少钱",
+      "difficulty": 1,
+      "score": 10,
+      "id": 60102
+    },
+    {
+      "type": "choice",
+      "question": "计算：18×5=？（第2题）",
+      "options": [
+        "90",
+        "95",
+        "85",
+        "100"
+      ],
+      "answer": "90",
+      "explanation": "18×5=90。",
+      "knowledge_point": "需要多少钱",
+      "difficulty": 1,
+      "score": 10,
+      "id": 60103
+    },
+    {
+      "type": "choice",
+      "question": "计算：36×5=？",
+      "options": [
+        "185",
+        "190",
+        "180",
+        "175"
+      ],
+      "answer": "180",
+      "explanation": "36×5=180。",
+      "knowledge_point": "需要多少钱",
+      "difficulty": 1,
+      "score": 10,
+      "id": 60104
+    },
+    {
+      "type": "choice",
+      "question": "计算：12×2=？",
+      "options": [
+        "34",
+        "24",
+        "22",
+        "26"
+      ],
+      "answer": "24",
+      "explanation": "12×2=24。",
+      "knowledge_point": "需要多少钱",
+      "difficulty": 1,
+      "score": 10,
+      "id": 60105
+    },
+    {
+      "type": "choice",
+      "question": "计算：34×5=？",
+      "options": [
+        "180",
+        "175",
+        "170",
+        "165"
+      ],
+      "answer": "170",
+      "explanation": "34×5=170。",
+      "knowledge_point": "需要多少钱",
+      "difficulty": 1,
+      "score": 10,
+      "id": 60106
+    }
+  ],
+  "knowledge": {
+    "point": "需要多少钱",
+    "core_concept": "本课学习需要多少钱，结合教材情境理解方法并能解决简单问题。",
+    "key_formula": "见教材例题",
+    "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+    "common_mistakes": [
+      "没有读清题目条件就列式。",
+      "计算后忘记检查或写单位。"
+    ]
+  }
+}

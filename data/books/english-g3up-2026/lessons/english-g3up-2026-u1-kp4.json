@@ -1,0 +1,108 @@
+{
+  "id": "english-g3up-2026-u1-kp4",
+  "title": "倾听、帮助、分享与友好交往",
+  "bookId": "english-g3up-2026",
+  "unitNumber": 1,
+  "unitTitle": "Making friends",
+  "kpIndex": 3,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "I listen.",
+      "difficulty": 1,
+      "explanation": "listen表示倾听，“I listen.”表示“我倾听”。",
+      "knowledge_point": "倾听、帮助、分享与友好交往",
+      "options": [
+        "I help.",
+        "I smile.",
+        "I share.",
+        "I listen."
+      ],
+      "question": "哪句话表示“我倾听”？",
+      "type": "choice",
+      "id": 10019,
+      "score": 10
+    },
+    {
+      "answer": "share",
+      "difficulty": 1,
+      "explanation": "share表示分享。",
+      "knowledge_point": "倾听、帮助、分享与友好交往",
+      "options": [
+        "listen",
+        "help",
+        "share",
+        "smile"
+      ],
+      "question": "哪个英语单词表示“分享”？",
+      "type": "choice",
+      "id": 10020,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "help表示帮助，“I help.”可以表示“我帮助别人”。",
+      "knowledge_point": "倾听、帮助、分享与友好交往",
+      "options": [],
+      "question": "判断：“I help.”可以表示“我帮助别人”。",
+      "type": "true_false",
+      "id": 10021,
+      "score": 10
+    },
+    {
+      "answer": "We can share.",
+      "difficulty": 2,
+      "explanation": "“We can share.”表示“我们可以分享”，适合表达共同使用彩笔的想法。",
+      "knowledge_point": "倾听、帮助、分享与友好交往",
+      "options": [
+        "We can share.",
+        "I say goodbye.",
+        "I point to my ear.",
+        "What's your name?"
+      ],
+      "question": "你和朋友都想用同一盒彩笔。你想提议一起使用，可以说什么？",
+      "type": "choice",
+      "id": 10022,
+      "score": 10
+    },
+    {
+      "answer": "I help.",
+      "difficulty": 2,
+      "explanation": "伸手帮朋友拿住快掉的书，是帮助朋友的行为，对应“I help.”。",
+      "knowledge_point": "倾听、帮助、分享与友好交往",
+      "options": [
+        "I help.",
+        "I share.",
+        "I smile.",
+        "I listen."
+      ],
+      "question": "朋友手里的书快要掉了，你伸手帮他拿住。哪句话最直接描述你的帮助行为？",
+      "type": "choice",
+      "id": 10023,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "认真听朋友说完再回应，体现倾听和尊重，是友好交往的表现。",
+      "knowledge_point": "倾听、帮助、分享与友好交往",
+      "options": [],
+      "question": "判断：朋友正在说话时，认真听完再回应，是友好交往的表现。",
+      "type": "true_false",
+      "id": 10024,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把“I listen.”误解成“我说话”。",
+      "混淆help和share：help表示帮助，share表示分享。",
+      "把分享理解为必须把东西送给别人；一起使用或轮流使用也可以是分享。"
+    ],
+    "core_concept": "好朋友会倾听、帮助、分享、微笑，并公平地一起玩。",
+    "key_formula": "I listen. / I help. / I share. / I smile. / We can share.",
+    "point": "倾听、帮助、分享与友好交往",
+    "tips": "先判断情境中的主要行为，再选择对应的英语表达。"
+  }
+}

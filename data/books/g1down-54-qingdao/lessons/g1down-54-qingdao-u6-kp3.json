@@ -1,0 +1,94 @@
+{
+  "id": "g1down-54-qingdao-u6-kp3",
+  "title": "两位数减两位数（不退位）",
+  "bookId": "g1down-54-qingdao",
+  "unitNumber": 6,
+  "unitTitle": "六 大海边——100以内的加减法（二）",
+  "kpIndex": 2,
+  "kpTotal": 18,
+  "questions": [
+    {
+      "answer": "35",
+      "difficulty": 1,
+      "explanation": "个位6－1＝5，十位8－5＝3，所以86－51＝35。",
+      "knowledge_point": "两位数减两位数（不退位）",
+      "options": [],
+      "question": "计算86－51，结果写整数。",
+      "type": "calculation",
+      "id": 60013,
+      "score": 10
+    },
+    {
+      "answer": "23",
+      "difficulty": 1,
+      "explanation": "个位9－6＝3，十位7－5＝2，所以79－56＝23。",
+      "knowledge_point": "两位数减两位数（不退位）",
+      "options": [],
+      "question": "计算79－56，结果写整数。",
+      "type": "calculation",
+      "id": 60014,
+      "score": 10
+    },
+    {
+      "answer": "31",
+      "difficulty": 1,
+      "explanation": "个位8－7＝1，十位6－3＝3，所以68－37＝31。",
+      "knowledge_point": "两位数减两位数（不退位）",
+      "options": [],
+      "question": "计算68－37，结果写整数。",
+      "type": "calculation",
+      "id": 60015,
+      "score": 10
+    },
+    {
+      "answer": "个位上的9与个位上的4对齐",
+      "difficulty": 1,
+      "explanation": "列竖式时相同数位对齐，9与4都是个位。第二项把个位对着十位；第三项把十位对着个位；第四项忽略了对齐要求。",
+      "knowledge_point": "两位数减两位数（不退位）",
+      "options": [
+        "个位上的9与个位上的4对齐",
+        "个位上的9与十位上的3对齐",
+        "十位上的7与个位上的4对齐",
+        "两个数不需要按数位对齐"
+      ],
+      "question": "用竖式计算79－34，下面哪种书写要求正确？",
+      "type": "choice",
+      "id": 60016,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "个位7－7＝0，十位8－2＝6，结果是60。个位的0表示没有剩余的单个，不能漏写。",
+      "knowledge_point": "两位数减两位数（不退位）",
+      "options": [],
+      "question": "判断：87－27＝60，结果个位上的0不能省略。",
+      "type": "true_false",
+      "id": 60017,
+      "score": 10
+    },
+    {
+      "answer": "9",
+      "difficulty": 2,
+      "explanation": "个位要满足□－7＝2，所以□＝9；十位4－2＝2，核对得49－27＝22。",
+      "knowledge_point": "两位数减两位数（不退位）",
+      "options": [],
+      "question": "算式4□－27＝22中，4□表示十位是4、个位是□的两位数。□里应填哪个数字？只写整数。",
+      "type": "calculation",
+      "id": 60018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "列竖式时相同数位没有对齐。",
+      "把个位与十位混着相减。",
+      "把差的个位数字写在十位上。",
+      "忘记个位相减得0时，0也要写出来。"
+    ],
+    "core_concept": "计算两位数减两位数的不退位减法，相同数位对齐，个位减个位、十位减十位。本课被减数不小于减数，且个位够减，不需要从十位退1。可以用小棒理解：整捆的十与整捆的十相减，单根与单根相减；也可以用计数器和竖式表示。",
+    "key_formula": "",
+    "point": "两位数减两位数（不退位）",
+    "tips": "先对齐个位和十位，按数位分别相减。练习竖式时可从个位算起，再算十位；个位相减得0不能漏写。也可用差加减数检查是否得到被减数。"
+  }
+}

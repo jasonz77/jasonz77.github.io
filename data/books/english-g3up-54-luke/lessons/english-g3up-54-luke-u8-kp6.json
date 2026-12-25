@@ -1,0 +1,108 @@
+{
+  "id": "english-g3up-54-luke-u8-kp6",
+  "title": "Task 6 Let’s sing.",
+  "bookId": "english-g3up-54-luke",
+  "unitNumber": 8,
+  "unitTitle": "Review",
+  "kpIndex": 5,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "F",
+      "difficulty": 1,
+      "explanation": "字母表中E后紧接F；D在E之前，G和H都不紧接E。",
+      "knowledge_point": "Task 6 Let’s sing.",
+      "options": [
+        "H",
+        "G",
+        "F",
+        "D"
+      ],
+      "question": "按英语字母表顺序，E后面紧接着哪个字母？",
+      "type": "choice",
+      "id": 80031,
+      "score": 10
+    },
+    {
+      "answer": "H",
+      "difficulty": 1,
+      "explanation": "这一段的顺序是H、I、J，所以I前面紧接H。",
+      "knowledge_point": "Task 6 Let’s sing.",
+      "options": [
+        "J",
+        "K",
+        "G",
+        "H"
+      ],
+      "question": "按英语字母表顺序，I前面紧接着哪个字母？",
+      "type": "choice",
+      "id": 80032,
+      "score": 10
+    },
+    {
+      "answer": "S",
+      "difficulty": 2,
+      "explanation": "R、S、T是连续的三个字母，所以中间应填S。",
+      "knowledge_point": "Task 6 Let’s sing.",
+      "options": [
+        "S",
+        "V",
+        "Q",
+        "U"
+      ],
+      "question": "补全按字母表顺序连续排列的三个字母：R、____、T。",
+      "type": "choice",
+      "id": 80033,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "英语字母表共有26个字母，从A开始，到Z结束。",
+      "knowledge_point": "Task 6 Let’s sing.",
+      "options": [],
+      "question": "英语字母表共有26个字母，第一个是A。",
+      "type": "true_false",
+      "id": 80034,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "这一段的正确顺序是U、V、W，题目把V和W的位置调换了。",
+      "knowledge_point": "Task 6 Let’s sing.",
+      "options": [],
+      "question": "U、W、V是按英语字母表顺序连续排列的三个字母。",
+      "type": "true_false",
+      "id": 80035,
+      "score": 10
+    },
+    {
+      "answer": "C, D, E",
+      "difficulty": 2,
+      "explanation": "字母表中C后面依次是D、E；其他三项都调换了顺序。",
+      "knowledge_point": "Task 6 Let’s sing.",
+      "options": [
+        "E, D, C",
+        "C, D, E",
+        "D, C, E",
+        "C, E, D"
+      ],
+      "question": "将字母卡E、C、D按英语字母表的先后顺序排列，正确的是哪一项？",
+      "type": "choice",
+      "id": 80036,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "按字母表排序时漏掉字母或调换相邻字母的位置。",
+      "把页面上装饰性散列字母的位置当成字母表顺序。",
+      "混淆字母名称与字母在具体单词中的发音。"
+    ],
+    "core_concept": "通过字母歌复习26个英文字母的名称及字母表顺序，并借助页面散列字母开展辨认、指读和排序。字母表顺序为A、B、C、D、E、F、G、H、I、J、K、L、M、N、O、P、Q、R、S、T、U、V、W、X、Y、Z。歌曲是复习活动，歌词不作为本单元主阅读收录。",
+    "key_formula": "",
+    "point": "Task 6 Let’s sing.",
+    "tips": "可以分段指读，再连成完整字母表。判断某个字母的前后位置时，按字母表核对，不按散列字母在页面上的位置推断。"
+  }
+}

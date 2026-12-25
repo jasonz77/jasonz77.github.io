@@ -1,0 +1,88 @@
+{
+  "id": "english-g5down-u4-kp7",
+  "title": "介词的使用",
+  "bookId": "english-g5down",
+  "unitNumber": 4,
+  "unitTitle": "When is the art show?",
+  "kpIndex": 6,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "表示具体的某一天或日期时，通常用 on，例如 on May 4th。",
+      "knowledge_point": "介词的使用",
+      "options": [],
+      "question": "在描述具体的日期时，如 'on May 4th'，应该使用介词 on。",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "at",
+      "difficulty": 1,
+      "explanation": "表示具体时刻通常用 at，例如 at seven o'clock（在七点）。",
+      "knowledge_point": "介词的使用",
+      "options": [],
+      "question": "We have breakfast ___ 7:00.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 57
+    },
+    {
+      "answer": "in",
+      "difficulty": 1,
+      "explanation": "表示月份时通常用 in，例如 in June（在六月）。",
+      "knowledge_point": "介词的使用",
+      "options": [],
+      "question": "My birthday is ___ July.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 58
+    },
+    {
+      "answer": "on",
+      "difficulty": 2,
+      "explanation": "表示在某一天或星期几，通常用 on，例如 on Monday（在星期一）。",
+      "knowledge_point": "介词的使用",
+      "options": [],
+      "question": "Our English class is ___ Monday.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 59
+    },
+    {
+      "answer": "under",
+      "difficulty": 1,
+      "explanation": "under 表示“在……下面”。句意是“猫在桌子下面”。",
+      "knowledge_point": "介词的使用",
+      "options": [],
+      "question": "The cat is ___ the table.（猫在桌子下面。）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 60
+    },
+    {
+      "answer": "next to",
+      "difficulty": 2,
+      "explanation": "next to 表示“紧挨着；在……旁边”。句意是“学校紧挨着公园”。",
+      "knowledge_point": "介词的使用",
+      "options": [],
+      "question": "The school is ___ the park.（学校紧挨着公园。）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 61
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把表示具体某一天的 on 和表示某个月、某年的 in 混淆。",
+      "表示具体时刻通常用 at，不要把 at 和 in、on 随意替换。",
+      "表示地点时要根据地点范围和具体位置选择 in、on 或 at。"
+    ],
+    "core_concept": "介词常用来表示时间、地点和方向等关系。五年级常见介词有 in、on、at、to、from、under、behind、next to 等。",
+    "key_formula": "时间：at + 具体时刻；on + 具体某一天；in + 月份、年份或较长时间段。地点：in + 内部空间；on + 表面；at + 某个具体地点或场所。",
+    "point": "介词的使用",
+    "tips": "先判断句子要表达的是时间、地点还是方向，再根据介词搭配选择。记时间介词可以用口诀：点钟 at，日期 on，年月 in。"
+  }
+}

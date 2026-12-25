@@ -1,0 +1,102 @@
+{
+  "id": "g2down-2026-u1-kp1",
+  "title": "理解平均分与除法算式的联系",
+  "bookId": "g2down-2026",
+  "unitNumber": 1,
+  "unitTitle": "有余数的除法",
+  "kpIndex": 0,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "3",
+      "difficulty": 1,
+      "explanation": "12÷4＝3，所以每人分3个。",
+      "knowledge_point": "理解平均分与除法算式的联系",
+      "options": [],
+      "question": "12个苹果平均分给4人，每人分几个？只填数字。",
+      "type": "calculation",
+      "id": 10001,
+      "score": 10
+    },
+    {
+      "answer": "6盘",
+      "difficulty": 1,
+      "explanation": "18÷3＝6，所以可以放满6盘。",
+      "knowledge_point": "理解平均分与除法算式的联系",
+      "options": [
+        "15盘",
+        "6盘",
+        "3盘",
+        "9盘"
+      ],
+      "question": "18个小番茄，每盘放3个，可以放满几盘？",
+      "type": "choice",
+      "id": 10002,
+      "score": 10
+    },
+    {
+      "answer": "2本",
+      "difficulty": 1,
+      "explanation": "12÷6＝2，所以每人分2本。",
+      "knowledge_point": "理解平均分与除法算式的联系",
+      "options": [
+        "12本",
+        "3本",
+        "2本",
+        "6本"
+      ],
+      "question": "12本书平均分给6人，每人分几本？",
+      "type": "choice",
+      "id": 10003,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 1,
+      "explanation": "20÷5＝4，所以每堆4块。",
+      "knowledge_point": "理解平均分与除法算式的联系",
+      "options": [],
+      "question": "20块积木平均分成5堆，每堆几块？只填数字。",
+      "type": "calculation",
+      "id": 10004,
+      "score": 10
+    },
+    {
+      "answer": "16÷4＝4",
+      "difficulty": 2,
+      "explanation": "已知总数和每袋数量，求袋数，用16÷4＝4。",
+      "knowledge_point": "理解平均分与除法算式的联系",
+      "options": [
+        "16＋4＝20",
+        "16－4＝12",
+        "16÷4＝4",
+        "16÷2＝8"
+      ],
+      "question": "16个梨，每袋装4个。求能装几袋，应该列哪个算式？",
+      "type": "choice",
+      "id": 10005,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "分出的糖分别是2颗、3颗、4颗，每份不一样多，不是平均分。",
+      "knowledge_point": "理解平均分与除法算式的联系",
+      "options": [],
+      "question": "9颗糖分给3人，分别分到2颗、3颗、4颗。这是平均分。判断对错。",
+      "type": "true_false",
+      "id": 10006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把分给几人和每人分几个混淆。",
+      "不看问题，直接把两个数相除。"
+    ],
+    "core_concept": "平均分就是每份同样多。已知总数和份数，可以求每份数量；已知总数和每份数量，可以求份数。没有剩余的平均分，也是学习有余数除法的基础。",
+    "key_formula": "总数÷份数＝每份数量；总数÷每份数量＝份数。",
+    "point": "理解平均分与除法算式的联系",
+    "tips": "先找总数，再看已知的是份数还是每份数量。"
+  }
+}

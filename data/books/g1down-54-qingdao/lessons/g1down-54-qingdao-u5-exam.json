@@ -1,0 +1,88 @@
+{
+  "id": "g1down-54-qingdao-u5-exam",
+  "title": "第 5 单元挑战",
+  "bookId": "g1down-54-qingdao",
+  "unitNumber": 5,
+  "unitTitle": "五 小小存钱罐——人民币的认识",
+  "kpIndex": 7,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "角",
+      "difficulty": 1,
+      "explanation": "“5角”中的5表示数值，“角”表示单位。其余三项都不是这张人民币标明的单位。",
+      "knowledge_point": "认识人民币",
+      "options": [
+        "元",
+        "角",
+        "分",
+        "张"
+      ],
+      "question": "一张人民币标有“5角”。这里的人民币单位是什么？",
+      "type": "choice",
+      "id": 59001,
+      "score": 10
+    },
+    {
+      "answer": "7元5角",
+      "difficulty": 1,
+      "explanation": "5元加2元是7元，再加5角，共7元5角。其余三个选项都不等于这笔钱。",
+      "knowledge_point": "课外实践：模拟购物",
+      "options": [
+        "7元5角",
+        "7元",
+        "6元5角",
+        "8元5角"
+      ],
+      "question": "模拟购物时，顾客拿出1张5元、2张1元纸币和1枚5角硬币，一共拿出了多少钱？",
+      "type": "choice",
+      "id": 59002,
+      "score": 10
+    },
+    {
+      "answer": "60",
+      "difficulty": 1,
+      "explanation": "1元等于10角，6元就是6个10角，合起来是60角。",
+      "knowledge_point": "元、角、分的关系",
+      "options": [],
+      "question": "6元等于多少角？以角为单位，只填写整数。",
+      "type": "calculation",
+      "id": 59003,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "4元加6元是10元，付出的10元正好等于总价，不需要找钱。",
+      "knowledge_point": "课外实践：模拟购物",
+      "options": [],
+      "question": "判断：模拟商店里，一本画册4元，一个小篮子6元。各买一个，付出10元，不需要找钱。",
+      "type": "true_false",
+      "id": 59004,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 2,
+      "explanation": "14元中已有10元，还差14－10＝4元，所以还需要4张1元纸币。",
+      "knowledge_point": "人民币的组合与兑换",
+      "options": [],
+      "question": "要拿出14元，已经拿了1张10元纸币，其余只用1元纸币。还需要几张1元纸币？以张为单位，只填写整数。",
+      "type": "calculation",
+      "id": 59005,
+      "score": 10
+    },
+    {
+      "answer": "8",
+      "difficulty": 2,
+      "explanation": "两件商品共需7+5=12（元），应找回20−12=8（元）。",
+      "knowledge_point": "课外实践：模拟购物",
+      "options": [],
+      "question": "模拟商店里，一个小水桶7元，一把小铲子5元。各买一个，付出20元，应找回多少元？以元为单位，只填写整数。",
+      "type": "calculation",
+      "id": 59006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

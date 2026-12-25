@@ -1,0 +1,98 @@
+{
+  "id": "science-g2up-54-qingdao-u1-exam",
+  "title": "第 1 单元挑战",
+  "bookId": "science-g2up-54-qingdao",
+  "unitNumber": 1,
+  "unitTitle": "第一单元 动物感知环境",
+  "kpIndex": 5,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "眼睛的位置",
+      "difficulty": 2,
+      "explanation": "比较眼睛长在头部的什么地方，研究的是眼睛的位置，不是耳朵、鼻子或尾巴的特点。",
+      "knowledge_point": "动物的眼睛",
+      "options": [
+        "尾巴的形状",
+        "耳朵的大小",
+        "鼻子的长短",
+        "眼睛的位置"
+      ],
+      "question": "小明比较马、羊、牛的眼睛分别长在头部的什么地方。他正在比较什么？",
+      "type": "choice",
+      "id": 19001,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "耳郭是否明显不能作为有没有听觉的判断依据，鸟没有明显的外露耳郭，也能感知声音。",
+      "knowledge_point": "动物的耳朵",
+      "options": [],
+      "question": "小丽没有看到小鸟头上有像兔子那样的耳郭，就断定小鸟听不见声音。这个判断正确吗？",
+      "type": "true_false",
+      "id": 19002,
+      "score": 10
+    },
+    {
+      "answer": "鼻子感知气味",
+      "difficulty": 1,
+      "explanation": "题目明确说明狗在闻气味，联系的是鼻子的嗅觉作用，其余三项不能解释这一行为。",
+      "knowledge_point": "动物的鼻子",
+      "options": [
+        "鼻子感知气味",
+        "耳朵辨别颜色",
+        "眼睛感知味道",
+        "尾巴听见声音"
+      ],
+      "question": "搜救犬闻着留下的气味寻找人员。这个过程主要体现了什么作用？",
+      "type": "choice",
+      "id": 19003,
+      "score": 10
+    },
+    {
+      "answer": "左边遮光，右边不遮光，其他条件尽量相同",
+      "difficulty": 2,
+      "explanation": "比较明暗对蜗牛行为的影响，应主要改变明暗条件。其余做法同时改变食物或干湿条件，不能清楚比较明暗的影响。",
+      "knowledge_point": "观察蜗牛",
+      "options": [
+        "左边放菜叶并遮光，右边不放菜叶且不遮光",
+        "左边湿润并遮光，右边干燥且不遮光",
+        "左边遮光，右边不遮光，其他条件尽量相同",
+        "两边都遮光，只在左边放菜叶"
+      ],
+      "question": "用一个左右相通的盒子观察蜗牛对明暗环境的选择，哪种安排更合适？",
+      "type": "choice",
+      "id": 19004,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "如实记录包括记录没有出现预想结果的情况，不能为得到想要的结论而改写观察结果。",
+      "knowledge_point": "单元实践与复习",
+      "options": [],
+      "question": "观察小动物取食时，即使它没有吃任何一种提供的适宜食物，也应该如实记录。",
+      "type": "true_false",
+      "id": 19005,
+      "score": 10
+    },
+    {
+      "answer": "眼睛看见菜叶，鼻子闻到气味",
+      "difficulty": 2,
+      "explanation": "眼睛与视觉相联系，鼻子与嗅觉相联系。其余选项都把器官与感觉对应错了。",
+      "knowledge_point": "单元实践与复习",
+      "options": [
+        "眼睛看见菜叶，鼻子闻到气味",
+        "眼睛听见叫声，鼻子闻到气味",
+        "耳朵看见菜叶，眼睛听见叫声",
+        "鼻子看见菜叶，耳朵闻到气味"
+      ],
+      "question": "下面哪一项正确描述了动物感官与感知活动的联系？",
+      "type": "choice",
+      "id": 19006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

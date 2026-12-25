@@ -1,0 +1,103 @@
+{
+  "id": "english-g4up-u3-kp18",
+  "title": "综合描述",
+  "bookId": "english-g4up",
+  "unitNumber": 3,
+  "unitTitle": "My friends",
+  "kpIndex": 17,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "friendly",
+      "difficulty": 3,
+      "explanation": "“He helps many people”表示他帮助很多人，因此可以推断他很友好，选 friendly。",
+      "knowledge_point": "综合描述",
+      "options": [
+        "strong",
+        "quiet",
+        "friendly",
+        "thin"
+      ],
+      "question": "My father is very ______. He helps many people.",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "tall",
+      "difficulty": 1,
+      "explanation": "“He is 1.8 meters tall”表示他的身高是1.8米，因此他很高，填 tall。",
+      "knowledge_point": "综合描述",
+      "options": [],
+      "question": "Jack is 1.8 meters ______. He is very tall.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 112
+    },
+    {
+      "answer": "kind",
+      "difficulty": 2,
+      "explanation": "她帮助同学并和大家分享食物，说明她很善良、友好。kind 符合语境。",
+      "knowledge_point": "综合描述",
+      "options": [
+        "kind",
+        "thin",
+        "short",
+        "strong"
+      ],
+      "question": "Amy often helps her classmates and shares her food. She is ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 113
+    },
+    {
+      "answer": "is",
+      "difficulty": 2,
+      "explanation": "主语 Lily 是第三人称单数，be 动词用 is。",
+      "knowledge_point": "综合描述",
+      "options": [],
+      "question": "Lily ______ quiet and helpful.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 114
+    },
+    {
+      "answer": "She is tall and friendly.",
+      "difficulty": 3,
+      "explanation": "题目要求描述 Ann 的外貌和性格。She is tall 描述外貌，and friendly 描述性格。",
+      "knowledge_point": "综合描述",
+      "options": [],
+      "question": "Ann is tall. Ann is friendly. 用一句话描述 Ann。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 115
+    },
+    {
+      "answer": "strong",
+      "difficulty": 2,
+      "explanation": "“He can carry the heavy box”说明他有力气，因此 strong（强壮的）最合适。",
+      "knowledge_point": "综合描述",
+      "options": [
+        "quiet",
+        "strong",
+        "thin",
+        "kind"
+      ],
+      "question": "Ben can carry the heavy box by himself. He is very ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 116
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只根据句子中的一个词猜答案，忽略上下文。",
+      "混淆描述外貌和描述性格的形容词。",
+      "忘记 be 动词后面可以接形容词，如“She is kind.”"
+    ],
+    "core_concept": "综合描述是根据人物的外貌、性格、能力或行为等信息，选择合适的词语或句子来描述人物。阅读时要结合上下文判断描述的内容。",
+    "key_formula": "主语 + be 动词（am/is/are）+ 形容词；主语 + 行为动词 + 其他信息。",
+    "point": "综合描述",
+    "tips": "先看清楚句子描述的是外貌、性格还是行为，再找上下文中的提示。例如，常帮助别人通常说明一个人 friendly 或 kind。"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "id": "english-g5up-54-luke-u5-kp2",
+  "title": "They are having a basketball match.",
+  "bookId": "english-g5up-54-luke",
+  "unitNumber": 5,
+  "unitTitle": "Unit 5 Sports",
+  "kpIndex": 1,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "They are having a basketball match.",
+      "difficulty": 1,
+      "explanation": "they搭配are，are having表示正在进行；其余选项或主谓不一致，或不符合给定的现在情境。",
+      "knowledge_point": "They are having a basketball match.",
+      "options": [
+        "They is having a basketball match.",
+        "They are having a basketball match.",
+        "They had a basketball match.",
+        "They are having a football match."
+      ],
+      "question": "几名男孩此刻正在进行篮球比赛。哪句话准确描述这一情境？",
+      "type": "choice",
+      "id": 50007,
+      "score": 10
+    },
+    {
+      "answer": "He’s running to the basket.",
+      "difficulty": 1,
+      "explanation": "He’s running to the basket表示他正在跑向篮筐，符合题目给出的动作。",
+      "knowledge_point": "They are having a basketball match.",
+      "options": [
+        "He’s swimming.",
+        "He’s joining the Swimming Club.",
+        "He’s running to the basket.",
+        "He’s playing table tennis."
+      ],
+      "question": "Peter此刻正跑向篮筐。别人问“What’s Peter doing?”，应选择哪句回答？",
+      "type": "choice",
+      "id": 50008,
+      "score": 10
+    },
+    {
+      "answer": "He plays well.",
+      "difficulty": 1,
+      "explanation": "plays well表示打得好；另外三个选项分别表示跳得高、拿着球、跑向篮筐。",
+      "knowledge_point": "They are having a basketball match.",
+      "options": [
+        "He jumps high.",
+        "He has the ball.",
+        "He runs to the basket.",
+        "He plays well."
+      ],
+      "question": "观看篮球比赛时，你想称赞一名男孩“他打得好”。应选择哪句话？",
+      "type": "choice",
+      "id": 50009,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "Li Ming是第三人称单数，应说Li Ming is playing basketball.",
+      "knowledge_point": "They are having a basketball match.",
+      "options": [],
+      "question": "判断：表示“李明正在打篮球”可以说“Li Ming are playing basketball.”",
+      "type": "true_false",
+      "id": 50010,
+      "score": 10
+    },
+    {
+      "answer": "shoot the ball",
+      "difficulty": 2,
+      "explanation": "篮球比赛中的shoot the ball表示投篮，不是得球或跑向篮筐。",
+      "knowledge_point": "They are having a basketball match.",
+      "options": [
+        "get the ball",
+        "run to the basket",
+        "jump high",
+        "shoot the ball"
+      ],
+      "question": "在篮球比赛中，哪个短语表示“投篮”？",
+      "type": "choice",
+      "id": 50011,
+      "score": 10
+    },
+    {
+      "answer": "What are they doing?",
+      "difficulty": 2,
+      "explanation": "询问他们正在做什么，用What are they doing?；其他选项分别询问爱好、获胜者和俱乐部选择。",
+      "knowledge_point": "They are having a basketball match.",
+      "options": [
+        "What sport do they like?",
+        "Who won the match?",
+        "What are they doing?",
+        "What club would they like to join?"
+      ],
+      "question": "你想询问几名同学“他们正在做什么”，而不是询问爱好或比赛结果。应选哪个问句？",
+      "type": "choice",
+      "id": 50012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "描述正在进行的动作时，不能只写动词-ing而漏掉be动词。",
+      "He和Li Ming搭配is；they搭配are；I搭配am，不能只按主语人数一概套用is。",
+      "run变为running时要双写n；have变为having时要去掉末尾不发音的e。",
+      "He’s playing basketball.回答正在做什么；He plays well.评价表现，二者作用不同。"
+    ],
+    "core_concept": "在观看篮球比赛的情境中，用What’s Li Ming doing?和What are they doing?询问正在进行的活动，用is或are加动词-ing回答。理解jump high、get the ball、run to the basket、shoot the ball等动作表达，并用He plays well.或Peter is great!评价表现。Are they doing well?询问他们表现是否出色。",
+    "key_formula": "What’s Li Ming doing? — He’s playing basketball.\nWhat are they doing? — They’re playing table tennis.\nAre they doing well? — Yes, they are.",
+    "point": "They are having a basketball match.",
+    "tips": "先确定人物和动作，再检查be动词与-ing形式。区分basket（篮筐）和basketball（篮球）。描述比赛时，可依次说正在做什么、动作怎样、表现如何，不必把所有表现句都改成现在进行时。"
+  }
+}

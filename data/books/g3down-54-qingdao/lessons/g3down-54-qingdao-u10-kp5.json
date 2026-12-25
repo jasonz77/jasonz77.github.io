@@ -1,0 +1,94 @@
+{
+  "id": "g3down-54-qingdao-u10-kp5",
+  "title": "含中括号的混合运算",
+  "bookId": "g3down-54-qingdao",
+  "unitNumber": 10,
+  "unitTitle": "十 小小志愿者——混合运算",
+  "kpIndex": 4,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "2",
+      "difficulty": 1,
+      "explanation": "原式=48÷[6×4]=48÷24=2。",
+      "knowledge_point": "含中括号的混合运算",
+      "options": [],
+      "question": "计算48÷[6×（9-5）]。",
+      "type": "calculation",
+      "id": 100025,
+      "score": 10
+    },
+    {
+      "answer": "12",
+      "difficulty": 1,
+      "explanation": "原式=30-[3×6]=30-18=12。",
+      "knowledge_point": "含中括号的混合运算",
+      "options": [],
+      "question": "计算30-[3×（14-8）]。",
+      "type": "calculation",
+      "id": 100026,
+      "score": 10
+    },
+    {
+      "answer": "3",
+      "difficulty": 1,
+      "explanation": "先算18-10=8，再算5×8=40，最后120÷40=3。30、24、40都不是整个算式的结果。",
+      "knowledge_point": "含中括号的混合运算",
+      "options": [
+        "3",
+        "30",
+        "40",
+        "24"
+      ],
+      "question": "算式120÷[5×（18-10）]的结果是多少？",
+      "type": "choice",
+      "id": 100027,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "原式=160÷[4×8]=160÷32=5，不是10。",
+      "knowledge_point": "含中括号的混合运算",
+      "options": [],
+      "question": "判断：160÷[4×（15-7）]=10。",
+      "type": "true_false",
+      "id": 100028,
+      "score": 10
+    },
+    {
+      "answer": "7",
+      "difficulty": 2,
+      "explanation": "原式=336÷[6×8]=336÷48=7。",
+      "knowledge_point": "含中括号的混合运算",
+      "options": [],
+      "question": "计算336÷[6×（20-12）]。",
+      "type": "calculation",
+      "id": 100029,
+      "score": 10
+    },
+    {
+      "answer": "40",
+      "difficulty": 2,
+      "explanation": "先算27-15=12，再算中括号内的12÷3=4，最后算160÷4=40。",
+      "knowledge_point": "含中括号的混合运算",
+      "options": [],
+      "question": "计算160÷[（27-15）÷3]。",
+      "type": "calculation",
+      "id": 100030,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "有小括号和中括号时，没有先算最里面的小括号。",
+      "需要把整个乘积作为除数，却只给其中的和加小括号。",
+      "以为括号内不再区分乘除与加减。",
+      "脱式时提前漏掉尚未算完的中括号。"
+    ],
+    "core_concept": "一个算式里既有小括号又有中括号，要先算小括号里面的，再算中括号里面的，最后算括号外面的。每一层内部仍要先乘除、后加减，同级从左往右。中括号可以把需要先求出的部分组成一个整体。例如先求两个数的和，再乘几作为除数时，要把这个乘积整体括起来。括号的位置不同，运算顺序和结果可能不同。",
+    "key_formula": "",
+    "point": "含中括号的混合运算",
+    "tips": "按从里到外的顺序逐层计算。算完一层后再去掉该层括号，不要漏掉外层仍然需要的括号。"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "science-g5down-u1-kp18",
+  "title": "生态系统成分",
+  "bookId": "science-g5down",
+  "unitNumber": 1,
+  "unitTitle": "生物与环境",
+  "kpIndex": 17,
+  "kpTotal": 28,
+  "questions": [
+    {
+      "answer": "绿色植物",
+      "difficulty": 1,
+      "explanation": "绿色植物能进行光合作用，制造有机物，并释放氧气。",
+      "knowledge_point": "生态系统成分",
+      "options": [
+        "微生物",
+        "小鱼",
+        "水和砂石",
+        "绿色植物"
+      ],
+      "question": "在生态瓶中，为生物提供氧气的是（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 12
+    },
+    {
+      "answer": "生产者",
+      "difficulty": 1,
+      "explanation": "绿色植物能够通过光合作用制造有机物，在生态系统中属于生产者。",
+      "knowledge_point": "生态系统成分",
+      "options": [
+        "生产者",
+        "消费者",
+        "分解者",
+        "非生物成分"
+      ],
+      "question": "草地上的绿色小草能够制造有机物，它属于（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 114
+    },
+    {
+      "answer": "水",
+      "difficulty": 1,
+      "explanation": "水不具有生命，属于生态系统中的非生物成分；鱼是生物，属于消费者。",
+      "knowledge_point": "生态系统成分",
+      "options": [
+        "小鱼",
+        "水",
+        "水草",
+        "虾"
+      ],
+      "question": "下面属于生态系统非生物成分的是（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 115
+    },
+    {
+      "answer": "细菌和真菌",
+      "difficulty": 2,
+      "explanation": "许多细菌和真菌能分解动植物遗体或排泄物，使其中的物质回到环境中，属于分解者。",
+      "knowledge_point": "生态系统成分",
+      "options": [
+        "绿色植物",
+        "兔子",
+        "细菌和真菌",
+        "阳光和空气"
+      ],
+      "question": "森林中，能够分解动植物遗体的生物主要是（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 116
+    },
+    {
+      "answer": "生产者",
+      "difficulty": 1,
+      "explanation": "大多数绿色植物能自己制造有机物，因此通常属于生产者。",
+      "knowledge_point": "生态系统成分",
+      "options": [],
+      "question": "绿色植物通常属于生态系统中的________。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 117
+    },
+    {
+      "answer": "生产者、消费者、分解者、非生物成分",
+      "difficulty": 2,
+      "explanation": "生态系统既包括生物，也包括非生物环境；生物成分又可分为生产者、消费者和分解者。",
+      "knowledge_point": "生态系统成分",
+      "options": [],
+      "question": "生态系统的成分包括生产者、消费者、分解者和________。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 118
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把生态系统中的生物成分和非生物成分混为一谈。",
+      "认为生态系统只包括动植物，而忽略微生物以及水、空气、土壤、阳光等非生物成分。",
+      "认为绿色植物只能提供氧气，忽略它们还能制造有机物，为其他生物提供食物。"
+    ],
+    "core_concept": "生态系统由生物成分和非生物成分组成。生物成分包括生产者、消费者和分解者；非生物成分包括阳光、空气、水、土壤等。它们相互联系、相互影响，共同构成生态系统。",
+    "key_formula": "生态系统 = 生物成分（生产者、消费者、分解者）+ 非生物成分",
+    "point": "生态系统成分",
+    "tips": "判断时先看对象是不是生物：植物、动物和微生物属于生物成分；阳光、水、空气和土壤等属于非生物成分。绿色植物通常是生产者，动物通常是消费者，能分解动植物遗体或排泄物的细菌、真菌等属于分解者。"
+  }
+}

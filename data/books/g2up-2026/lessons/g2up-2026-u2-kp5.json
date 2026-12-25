@@ -1,0 +1,91 @@
+{
+  "id": "g2up-2026-u2-kp5",
+  "title": "6的乘法口诀",
+  "bookId": "g2up-2026",
+  "unitNumber": 2,
+  "unitTitle": "1～6的表内乘法",
+  "kpIndex": 4,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "id": 25,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "6的乘法口诀",
+      "question": "6×2等于多少？",
+      "options": [],
+      "answer": "12",
+      "explanation": "二六十二。"
+    },
+    {
+      "id": 26,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "6的乘法口诀",
+      "question": "6×4等于多少？",
+      "options": [],
+      "answer": "24",
+      "explanation": "四六二十四。"
+    },
+    {
+      "id": 27,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "6的乘法口诀",
+      "question": "5×6等于多少？",
+      "options": [],
+      "answer": "30",
+      "explanation": "五六三十。"
+    },
+    {
+      "id": 28,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "6的乘法口诀",
+      "question": "六六这句口诀的结果是多少？",
+      "options": [
+        "三十六",
+        "三十",
+        "二十四",
+        "四十二"
+      ],
+      "answer": "三十六",
+      "explanation": "6个6相加是36。"
+    },
+    {
+      "id": 29,
+      "type": "true_false",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "6的乘法口诀",
+      "question": "3×6比2×6多6。",
+      "options": [],
+      "answer": "对",
+      "explanation": "3个6比2个6多一个6。"
+    },
+    {
+      "id": 30,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "6的乘法口诀",
+      "question": "每组6人，4组共有几人？",
+      "options": [],
+      "answer": "24",
+      "explanation": "6×4=24。"
+    }
+  ],
+  "knowledge": {
+    "point": "6的乘法口诀",
+    "core_concept": "用6的乘法口诀计算几个6相加的结果。",
+    "key_formula": "一六得六，二六十二，三六十八，四六二十四，五六三十，六六三十六。",
+    "common_mistakes": [
+      "别把四六二十四和四五二十混淆。"
+    ],
+    "tips": "相邻两个结果相差6，可以用加减6检查。"
+  }
+}

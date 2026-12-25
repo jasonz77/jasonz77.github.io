@@ -1,0 +1,117 @@
+{
+  "id": "english-g6up-u3-kp11",
+  "title": "地点搭配",
+  "bookId": "english-g6up",
+  "unitNumber": 3,
+  "unitTitle": "My weekend plan",
+  "kpIndex": 10,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "bookstore",
+      "difficulty": 1,
+      "explanation": "买字典通常要去书店，bookstore 意为“书店”。",
+      "knowledge_point": "地点搭配",
+      "options": [
+        "cinema",
+        "bookstore",
+        "museum",
+        "hospital"
+      ],
+      "question": "I'm going to buy a dictionary in the ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "library",
+      "difficulty": 1,
+      "explanation": "我们去图书馆借书。borrow 意为“借入、借阅”，library 意为“图书馆”。",
+      "knowledge_point": "地点搭配",
+      "options": [
+        "library",
+        "cinema",
+        "hospital",
+        "post office"
+      ],
+      "question": "We can borrow books from the ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 76
+    },
+    {
+      "answer": "cinema",
+      "difficulty": 1,
+      "explanation": "看电影通常去电影院。cinema 意为“电影院”。",
+      "knowledge_point": "地点搭配",
+      "options": [
+        "museum",
+        "cinema",
+        "bookstore",
+        "library"
+      ],
+      "question": "Let's go to the ______ to see a film.",
+      "score": 5,
+      "type": "choice",
+      "id": 77
+    },
+    {
+      "answer": "hospital",
+      "difficulty": 1,
+      "explanation": "生病了通常要去医院看医生。hospital 意为“医院”。",
+      "knowledge_point": "地点搭配",
+      "options": [
+        "post office",
+        "museum",
+        "hospital",
+        "cinema"
+      ],
+      "question": "If you are ill, you can see a doctor in the ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 78
+    },
+    {
+      "answer": "post office",
+      "difficulty": 2,
+      "explanation": "寄信要去邮局。post office 意为“邮局”。",
+      "knowledge_point": "地点搭配",
+      "options": [
+        "library",
+        "post office",
+        "museum",
+        "bookstore"
+      ],
+      "question": "Amy wants to send a letter. She should go to the ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 79
+    },
+    {
+      "answer": "museum",
+      "difficulty": 2,
+      "explanation": "参观古老的物品可以去博物馆。museum 意为“博物馆”。",
+      "knowledge_point": "地点搭配",
+      "options": [
+        "hospital",
+        "cinema",
+        "museum",
+        "post office"
+      ],
+      "question": "We can see many old things in a ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 80
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只根据句子里的动词选地点，没有注意地点通常提供什么服务。",
+      "混淆意思相近或都可能出现的地点词，例如 bookstore（书店）和 library（图书馆）。"
+    ],
+    "core_concept": "地点搭配是根据人物的活动或需要，选择通常会去的地点。理解地点词的意思，并留意句中的动作和物品，可以帮助判断。",
+    "key_formula": "人物活动或需要 + 合适的地点",
+    "point": "地点搭配",
+    "tips": "做题时先圈出表示活动或需要的关键词，再想一想人们通常去哪里做这件事。"
+  }
+}

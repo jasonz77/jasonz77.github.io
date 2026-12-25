@@ -1,0 +1,106 @@
+{
+  "id": "science-g1up-u2-kp12",
+  "title": "科学记录工具",
+  "bookId": "science-g1up",
+  "unitNumber": 2,
+  "unitTitle": "校园里的植物",
+  "kpIndex": 11,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "餐具",
+      "difficulty": 2,
+      "explanation": "科学考察需要记录和观察工具，餐具与观察实验无关。",
+      "knowledge_point": "科学记录工具",
+      "options": [
+        "记录本",
+        "铅笔",
+        "放大镜",
+        "餐具"
+      ],
+      "question": "去校园观察植物，下列哪样物品通常不需要带？",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "记录本",
+      "difficulty": 1,
+      "explanation": "记录本可以用来写下或画出观察到的内容，是常用的科学记录工具。",
+      "knowledge_point": "科学记录工具",
+      "options": [
+        "记录本",
+        "玩具车",
+        "餐盘",
+        "水杯"
+      ],
+      "question": "观察植物时，哪样工具可以帮助我们记下发现？",
+      "score": 5,
+      "type": "choice",
+      "id": 81
+    },
+    {
+      "answer": "放大镜",
+      "difficulty": 1,
+      "explanation": "放大镜能帮助我们看清植物的细小部分，但它不是用来写或画记录的。",
+      "knowledge_point": "科学记录工具",
+      "options": [
+        "放大镜",
+        "铅笔",
+        "记录本",
+        "橡皮"
+      ],
+      "question": "下面哪样工具主要帮助我们看清细小的叶脉？",
+      "score": 5,
+      "type": "choice",
+      "id": 82
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "铅笔可以写字、画图，帮助我们记录观察到的现象。",
+      "knowledge_point": "科学记录工具",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "观察时可以用铅笔把发现写下来或画下来。",
+      "score": 5,
+      "type": "true_false",
+      "id": 83
+    },
+    {
+      "answer": "记录本",
+      "difficulty": 1,
+      "explanation": "观察到的现象可以写在记录本里，也可以画在记录本里。",
+      "knowledge_point": "科学记录工具",
+      "options": [],
+      "question": "观察时，我们可以把发现写在________里。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 84
+    },
+    {
+      "answer": "图画",
+      "difficulty": 2,
+      "explanation": "除了写文字，也可以用图画记录植物的样子和观察到的细节。",
+      "knowledge_point": "科学记录工具",
+      "options": [],
+      "question": "观察植物时，除了写字，还可以用________记录它的样子。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 85
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把记录工具和观察工具混为一谈：放大镜用来帮助观察，记录本和铅笔用来记录。",
+      "认为看到的内容不用及时记录，容易忘记观察到的细节。",
+      "记录时只写结论，不写观察对象和发现。"
+    ],
+    "core_concept": "科学观察时，可以用不同工具帮助我们看得更清楚、记得更准确。放大镜帮助观察细节；记录本和铅笔帮助记下观察到的现象，也可以用图画来记录。",
+    "key_formula": "观察工具帮助看，记录工具帮助记。",
+    "point": "科学记录工具",
+    "tips": "观察时先仔细看，再及时记录。记录内容要和观察到的事实一致，可以写文字、画图或用简单符号；不确定的地方不要随意猜测。"
+  }
+}

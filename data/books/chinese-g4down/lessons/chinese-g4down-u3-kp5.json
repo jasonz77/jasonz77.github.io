@@ -1,0 +1,93 @@
+{
+  "id": "chinese-g4down-u3-kp5",
+  "title": "诗歌常识",
+  "bookId": "chinese-g4down",
+  "unitNumber": 3,
+  "unitTitle": "现代诗歌",
+  "kpIndex": 4,
+  "kpTotal": 17,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "这是课文《短诗三首》后面的名言积累内容。",
+      "knowledge_point": "诗歌常识",
+      "options": [],
+      "question": "艾青曾说：“诗是人类向未来寄发的信息。”",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "用凝练、有节奏的语言表达情感、描绘事物或展现想象",
+      "difficulty": 1,
+      "explanation": "诗歌通常语言凝练，富有节奏感，常借助想象和具体形象来表达情感。",
+      "knowledge_point": "诗歌常识",
+      "options": [],
+      "question": "诗歌通常用什么样的语言来表达情感、描绘事物或展现想象？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 40
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "古诗常讲究格律和押韵，但现代诗形式较自由，不一定押韵。",
+      "knowledge_point": "诗歌常识",
+      "options": [],
+      "question": "所有诗歌都必须押韵。",
+      "score": 2,
+      "type": "true_false",
+      "id": 41
+    },
+    {
+      "answer": "分行",
+      "difficulty": 1,
+      "explanation": "现代诗常常分行书写，诗行长短可以不同，表达形式比较自由。",
+      "knowledge_point": "诗歌常识",
+      "options": [],
+      "question": "现代诗常常采用________的方式书写。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 42
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "朗读节奏、想象画面、品味语言，有助于理解诗歌描绘的内容和表达的情感；只看字数不能充分理解诗歌。",
+      "knowledge_point": "诗歌常识",
+      "options": [
+        "A.只数每首诗有多少个字",
+        "B.朗读诗句，想象画面并体会情感",
+        "C.只看诗题，不读诗句",
+        "D.把诗句改写成一样长的句子"
+      ],
+      "question": "读诗时，哪种方法更有助于理解诗歌？",
+      "score": 2,
+      "type": "choice",
+      "id": 43
+    },
+    {
+      "answer": "押韵",
+      "difficulty": 2,
+      "explanation": "诗句末尾的字如果读音相近，读起来和谐顺口，这种现象叫押韵。",
+      "knowledge_point": "诗歌常识",
+      "options": [],
+      "question": "有些诗句末尾的字读音相近，读起来和谐顺口，这种现象叫________。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 44
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把诗歌和散文、故事等文体混为一谈。",
+      "认为诗歌必须押韵，忽略现代诗也可以不押韵。",
+      "只关注诗句的字面意思，忽略诗歌中的情感、想象和意象。"
+    ],
+    "core_concept": "诗歌是一种用凝练、有节奏的语言表达情感、描绘事物和展现想象的文学体裁。诗歌有古诗和现代诗等形式；有的讲究押韵、格律，有的形式自由。",
+    "key_formula": "读诗小方法：读节奏、看意象、品语言、悟情感。",
+    "point": "诗歌常识",
+    "tips": "读诗时，可以先有感情地朗读，留意诗句的节奏和韵脚；再想象诗中描绘的画面，体会诗人表达的情感。现代诗常分行书写，语言凝练，富有节奏和想象，但不一定押韵。"
+  }
+}

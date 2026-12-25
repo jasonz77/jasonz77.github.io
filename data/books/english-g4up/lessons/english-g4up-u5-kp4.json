@@ -1,0 +1,98 @@
+{
+  "id": "english-g4up-u5-kp4",
+  "title": "食物词汇词义",
+  "bookId": "english-g4up",
+  "unitNumber": 5,
+  "unitTitle": "Dinner's ready",
+  "kpIndex": 3,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "soup 的中文意思是汤，面条是 noodles。",
+      "knowledge_point": "食物词汇词义",
+      "options": [],
+      "question": "'soup' 的中文意思是 '面条'。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "A",
+      "difficulty": 1,
+      "explanation": "rice 的中文意思是米饭。",
+      "knowledge_point": "食物词汇词义",
+      "options": [
+        "A. 米饭",
+        "B. 面包",
+        "C. 鸡蛋",
+        "D. 苹果"
+      ],
+      "question": "'rice' 的中文意思是什么？",
+      "score": 2,
+      "type": "choice",
+      "id": 42
+    },
+    {
+      "answer": "面包",
+      "difficulty": 1,
+      "explanation": "bread 的中文意思是面包。",
+      "knowledge_point": "食物词汇词义",
+      "options": [],
+      "question": "'bread' 的中文意思是________。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 43
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "egg 的意思是鸡蛋，苹果是 apple。",
+      "knowledge_point": "食物词汇词义",
+      "options": [],
+      "question": "'egg' 的中文意思是 '苹果'。",
+      "score": 2,
+      "type": "true_false",
+      "id": 44
+    },
+    {
+      "answer": "noodles",
+      "difficulty": 2,
+      "explanation": "“面条”用英语说 noodles。",
+      "knowledge_point": "食物词汇词义",
+      "options": [],
+      "question": "“面条”用英语怎么说？________。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 45
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "apple 的中文意思是苹果；汤是 soup。",
+      "knowledge_point": "食物词汇词义",
+      "options": [
+        "A. 汤",
+        "B. 苹果",
+        "C. 米饭",
+        "D. 面条"
+      ],
+      "question": "'apple' 的中文意思是什么？",
+      "score": 2,
+      "type": "choice",
+      "id": 46
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 soup（汤）和 noodles（面条）混淆。",
+      "把 bread（面包）和 rice（米饭）混淆。",
+      "记单词时只记中文意思，不注意单词拼写。"
+    ],
+    "core_concept": "认识并理解常见食物词汇的意思，能根据词义辨认食物，并记住相应的英文单词。",
+    "key_formula": "食物中文名称 ↔ 对应的英文单词",
+    "point": "食物词汇词义",
+    "tips": "可以把食物图片、中文名称和英文单词配对记忆；复习时先看中文想英文，再看英文说中文。"
+  }
+}

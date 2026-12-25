@@ -1,0 +1,102 @@
+{
+  "id": "english-g4down-u3-kp16",
+  "title": "Permission sentence",
+  "bookId": "english-g4down",
+  "unitNumber": 3,
+  "unitTitle": "Weather",
+  "kpIndex": 15,
+  "kpTotal": 16,
+  "questions": [
+    {
+      "answer": "Can,I,go,outside,now",
+      "difficulty": 3,
+      "explanation": "请求许可时用“Can I + 动词原形 + 其他？”组成疑问句。正确句子是 Can I go outside now?，意思是“我现在可以到外面去吗？”",
+      "knowledge_point": "Permission sentence",
+      "options": [
+        "Can",
+        "I",
+        "go",
+        "now",
+        "outside"
+      ],
+      "question": "连词成句：[Can, I, go, now, outside]",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    },
+    {
+      "answer": "Can I use your pencil?",
+      "difficulty": 2,
+      "explanation": "请求许可的句型是“Can I + 动词原形 + 其他？”。use 是动词原形，句末加问号。",
+      "knowledge_point": "Permission sentence",
+      "options": [],
+      "question": "用所给词语组成句子：I / use / your pencil（可以；Can 开头）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 95
+    },
+    {
+      "answer": "Yes, you can.",
+      "difficulty": 2,
+      "explanation": "对 Can I...? 的肯定回答可以说“Yes, you can.”，意思是“可以”。",
+      "knowledge_point": "Permission sentence",
+      "options": [
+        "Yes, you can.",
+        "No, you can't.",
+        "Can I?"
+      ],
+      "question": "—Can I sit here? —______.（可以）",
+      "score": 5,
+      "type": "choice",
+      "id": 96
+    },
+    {
+      "answer": "No, you can't.",
+      "difficulty": 2,
+      "explanation": "根据题意不能在课堂上跑，应回答“No, you can't.”，意思是“不可以”。",
+      "knowledge_point": "Permission sentence",
+      "options": [
+        "Yes, you can.",
+        "No, you can't.",
+        "You can sit here."
+      ],
+      "question": "—Can I run in the classroom? —______.（不可以）",
+      "score": 5,
+      "type": "choice",
+      "id": 97
+    },
+    {
+      "answer": "Can I drink some water?",
+      "difficulty": 3,
+      "explanation": "询问“我可以喝些水吗？”用“Can I + 动词原形 + 其他？”。drink 使用动词原形。",
+      "knowledge_point": "Permission sentence",
+      "options": [],
+      "question": "翻译成英语：我可以喝些水吗？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 98
+    },
+    {
+      "answer": "Can",
+      "difficulty": 1,
+      "explanation": "请求许可时，Can 放在主语 I 前面，构成“Can I...? ”。",
+      "knowledge_point": "Permission sentence",
+      "options": [],
+      "question": "填空：______ I open the door?（我可以打开门吗？）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 99
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "请求许可时，Can 应放在主语前面。",
+      "句末要加问号；now 通常放在句尾。",
+      "回答许可请求时，Yes, you can. 表示可以；No, you can’t. 表示不可以。"
+    ],
+    "core_concept": "Permission sentence（请求许可的句子）常用“Can I + 动词原形 + 其他？”来询问“我可以……吗？”。例如：Can I open the window?（我可以打开窗户吗？）",
+    "key_formula": "Can I + 动词原形 + 其他？\n肯定回答：Yes, you can.\n否定回答：No, you can’t.",
+    "point": "Permission sentence",
+    "tips": "先找出表示请求许可的 Can，再接 I 和动词原形；句末通常用问号。回答时，根据是否允许选择 Yes, you can. 或 No, you can’t."
+  }
+}

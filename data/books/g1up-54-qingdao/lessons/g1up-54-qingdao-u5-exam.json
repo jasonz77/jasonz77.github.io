@@ -1,0 +1,98 @@
+{
+  "id": "g1up-54-qingdao-u5-exam",
+  "title": "第 5 单元挑战",
+  "bookId": "g1up-54-qingdao",
+  "unitNumber": 5,
+  "unitTitle": "五 海鸥回来了——11—20各数的认识",
+  "kpIndex": 9,
+  "kpTotal": 9,
+  "questions": [
+    {
+      "answer": "19",
+      "difficulty": 1,
+      "explanation": "每捆10根，1捆和另外9根合起来是19根。",
+      "knowledge_point": "11—20的数数与组成",
+      "options": [
+        "18",
+        "19",
+        "20",
+        "17"
+      ],
+      "question": "小棒每捆10根。桌上有1捆和另外9根，一共有多少根？",
+      "type": "choice",
+      "id": 59001,
+      "score": 10
+    },
+    {
+      "answer": "12",
+      "difficulty": 1,
+      "explanation": "个位上的8减6得2，再与1个十合起来是12。",
+      "knowledge_point": "十几减几的不退位减法",
+      "options": [],
+      "question": "计算18－6，答案只写数字。",
+      "type": "calculation",
+      "id": 59002,
+      "score": 10
+    },
+    {
+      "answer": "二十",
+      "difficulty": 1,
+      "explanation": "十位上的2表示2个十，个位上的0表示没有剩余的一，20读作二十。",
+      "knowledge_point": "个位、十位与读写数",
+      "options": [
+        "十二",
+        "十一",
+        "十九",
+        "二十"
+      ],
+      "question": "数20的正确读法是哪一个？",
+      "type": "choice",
+      "id": 59003,
+      "score": 10
+    },
+    {
+      "answer": "加数",
+      "difficulty": 1,
+      "explanation": "加法算式中，相加的两个数都叫加数，因此14叫加数；17是和，其余选项是减法各部分的名称。",
+      "knowledge_point": "单元复习与学习评价",
+      "options": [
+        "加数",
+        "被减数",
+        "减数",
+        "差"
+      ],
+      "question": "在算式14＋3＝17中，14叫什么？",
+      "type": "choice",
+      "id": 59004,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "按从小到大的顺序应排成18、19、20。",
+      "knowledge_point": "20以内的数序",
+      "options": [],
+      "question": "把19、18、20按从小到大的顺序排列，结果是19、18、20。",
+      "type": "true_false",
+      "id": 59005,
+      "score": 10
+    },
+    {
+      "answer": "10＋7",
+      "difficulty": 2,
+      "explanation": "10＋7＝17；其余三个算式的得数分别是16、18、19，只有10＋7能表示17。",
+      "knowledge_point": "数的多种表示与计算巩固",
+      "options": [
+        "10＋7",
+        "10＋6",
+        "10＋8",
+        "10＋9"
+      ],
+      "question": "下面哪个算式的得数是17？",
+      "type": "choice",
+      "id": 59006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

@@ -1,0 +1,99 @@
+{
+  "id": "english-g5down-u1-kp4",
+  "title": "字母组合cl和pl的发音规律",
+  "bookId": "english-g5down",
+  "unitNumber": 1,
+  "unitTitle": "My day",
+  "kpIndex": 3,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "/kl/",
+      "difficulty": 1,
+      "explanation": "cl 通常表示 /k/ 和 /l/ 连读，因此 class 开头的 cl 发 /kl/。",
+      "knowledge_point": "字母组合cl和pl的发音规律",
+      "options": [
+        "/kl/",
+        "/pl/",
+        "/sl/"
+      ],
+      "question": "单词 class 开头的 cl 通常发什么音？",
+      "score": 1,
+      "type": "choice",
+      "id": 38
+    },
+    {
+      "answer": "/pl/",
+      "difficulty": 1,
+      "explanation": "pl 通常由 /p/ 和 /l/ 连读而成。",
+      "knowledge_point": "字母组合cl和pl的发音规律",
+      "options": [
+        "/kl/",
+        "/pl/",
+        "/fl/"
+      ],
+      "question": "单词 play 开头的 pl 通常发什么音？",
+      "score": 1,
+      "type": "choice",
+      "id": 39
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "cl 通常读作 /kl/，发音时 /k/ 后面紧接 /l/，中间不加元音。",
+      "knowledge_point": "字母组合cl和pl的发音规律",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "判断：单词 clock 开头的 cl 通常读作 /kl/。",
+      "score": 1,
+      "type": "true_false",
+      "id": 40
+    },
+    {
+      "answer": "pl",
+      "difficulty": 1,
+      "explanation": "plane 以 pl 开头，pl 通常读作 /pl/。",
+      "knowledge_point": "字母组合cl和pl的发音规律",
+      "options": [],
+      "question": "填入字母组合：_____ane（飞机）",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 41
+    },
+    {
+      "answer": "class",
+      "difficulty": 2,
+      "explanation": "class 的开头字母组合是 cl，通常发 /kl/；它由 /k/ 和 /l/ 连读而成。",
+      "knowledge_point": "字母组合cl和pl的发音规律",
+      "options": [],
+      "question": "下面哪个单词的开头字母组合通常发 /kl/：play、class 还是 plane？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 42
+    },
+    {
+      "answer": "不要加元音，应把 /k/ 和 /l/ 连贯地读成 /kl/。",
+      "difficulty": 2,
+      "explanation": "cl 是两个辅音构成的连缀，发音时要从 /k/ 直接过渡到 /l/，不能在中间加元音。",
+      "knowledge_point": "字母组合cl和pl的发音规律",
+      "options": [],
+      "question": "读单词 clean 时，怎样读开头的 cl 才符合发音规律？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 43
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把字母组合 cl、pl 当作一个整体音，只读一个音；实际上它们分别由 /k/+/l/ 和 /p/+/l/ 连读而成。",
+      "读 /l/ 时舌尖没有抵住上齿龈，或在两个辅音之间额外加上元音，导致发音不自然。",
+      "看到相同字母组合就认为一定发音完全相同；应结合具体单词多听、多读。"
+    ],
+    "core_concept": "字母组合 cl 和 pl 通常出现在音节开头，分别表示辅音连缀 /kl/ 和 /pl/。读 cl 时先发 /k/，紧接着发 /l/；读 pl 时先发 /p/，紧接着发 /l/。两个辅音要连贯发出，中间不要加元音。",
+    "key_formula": "cl → /kl/（如 class, clock）；pl → /pl/（如 play, plane）",
+    "point": "字母组合cl和pl的发音规律",
+    "tips": "练习时可以先分开发出两个辅音，再逐渐加快并连起来：/k/…/l/ → /kl/；/p/…/l/ → /pl/。注意 /l/ 要清晰，读单词时不要在辅音之间插入“呃”一类的元音。"
+  }
+}

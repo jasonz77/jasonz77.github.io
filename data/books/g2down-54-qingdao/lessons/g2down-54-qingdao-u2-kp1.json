@@ -1,0 +1,99 @@
+{
+  "id": "g2down-54-qingdao-u2-kp1",
+  "title": "认识毫米",
+  "bookId": "g2down-54-qingdao",
+  "unitNumber": 2,
+  "unitTitle": "二 甜甜的梦——毫米、分米、千米的认识",
+  "kpIndex": 0,
+  "kpTotal": 8,
+  "questions": [
+    {
+      "answer": "毫米",
+      "difficulty": 1,
+      "explanation": "mm是毫米的符号；厘米、分米、米的符号分别是cm、dm、m。",
+      "knowledge_point": "认识毫米",
+      "options": [
+        "毫米",
+        "厘米",
+        "分米",
+        "米"
+      ],
+      "question": "一块薄垫片的厚度记录为2mm，其中mm表示哪个长度单位？",
+      "type": "choice",
+      "id": 20001,
+      "score": 10
+    },
+    {
+      "answer": "6",
+      "difficulty": 1,
+      "explanation": "每厘米平均分成10小格时，每小格长1毫米，6小格长6毫米。",
+      "knowledge_point": "认识毫米",
+      "options": [],
+      "question": "一把直尺每厘米平均分成10小格。一条短线从0刻度起，占6小格，长多少毫米？以毫米为单位，只写准确的整数。",
+      "type": "calculation",
+      "id": 20002,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "相邻两条厘米刻度之间长1厘米，也就是10毫米，不是1毫米。",
+      "knowledge_point": "认识毫米",
+      "options": [],
+      "question": "判断：直尺上从3厘米刻度到4厘米刻度的长度是1毫米。",
+      "type": "true_false",
+      "id": 20003,
+      "score": 10
+    },
+    {
+      "answer": "40",
+      "difficulty": 1,
+      "explanation": "4厘米是4个10毫米，共40毫米。",
+      "knowledge_point": "认识毫米",
+      "options": [],
+      "question": "一根短绳长4厘米，合多少毫米？以毫米为单位，只写准确的整数。",
+      "type": "calculation",
+      "id": 20004,
+      "score": 10
+    },
+    {
+      "answer": "10个",
+      "difficulty": 1,
+      "explanation": "1厘米=10毫米，所以1厘米长的线段包含10个1毫米。其余三个数量都不符合进率。",
+      "knowledge_point": "认识毫米",
+      "options": [
+        "5个",
+        "10个",
+        "1个",
+        "100个"
+      ],
+      "question": "一条长1厘米的线段包含多少个1毫米？",
+      "type": "choice",
+      "id": 20005,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "10张纸叠起来的总厚度与一张纸的厚度不同，不能把总厚度直接当成每张的厚度。",
+      "knowledge_point": "认识毫米",
+      "options": [],
+      "question": "判断：已知10张同样的纸叠起来厚约1毫米，不能据此说每张纸都厚约1毫米。",
+      "type": "true_false",
+      "id": 20006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把直尺上相邻两条厘米刻度之间的整段长度说成1毫米；这一整段长1厘米。",
+      "没有说明直尺的分格情况，就把任意一小格都当成1毫米。",
+      "把屏幕中尺子或物体的显示长度当作实物的准确长度。",
+      "把10张纸厚约1毫米误说成每张纸厚约1毫米。"
+    ],
+    "core_concept": "毫米是较小的长度单位，用mm表示。在每厘米平均分成10小格的直尺上，每小格长1毫米，10毫米就是1厘米。教材用1分硬币、身份证以及10张纸厚约1毫米帮助建立长度表象，这些都是大约的参照，不表示所有实物的厚度完全一样。测量时要依据真实刻度，不能依据图片显示大小判断实物长度。",
+    "key_formula": "1厘米=10毫米",
+    "point": "认识毫米",
+    "tips": "量短小物体时，可以把一端对准直尺0刻度，再观察另一端对应的毫米刻度。数的是刻度之间的小格，不是刻度线的条数。"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "g1down-54-qingdao-u10-exam",
+  "title": "第 10 单元挑战",
+  "bookId": "g1down-54-qingdao",
+  "unitNumber": 10,
+  "unitTitle": "十 儿童乐园——总复习",
+  "kpIndex": 10,
+  "kpTotal": 10,
+  "questions": [
+    {
+      "answer": "83",
+      "difficulty": 1,
+      "explanation": "8个十是80，3个一是3，合起来是83。",
+      "knowledge_point": "100以内数的认识与比较",
+      "options": [],
+      "question": "一个数由8个十和3个一组成，这个数是多少？",
+      "type": "calculation",
+      "id": 109001,
+      "score": 10
+    },
+    {
+      "answer": "厘米",
+      "difficulty": 1,
+      "explanation": "橡皮较短，长4厘米符合实际；4米太长，元和时不是长度单位。",
+      "knowledge_point": "厘米、米与长度测量",
+      "options": [
+        "时",
+        "厘米",
+        "元",
+        "米"
+      ],
+      "question": "一块普通橡皮长4（ ）。括号里填哪个单位符合实际？",
+      "type": "choice",
+      "id": 109002,
+      "score": 10
+    },
+    {
+      "answer": "35",
+      "difficulty": 2,
+      "explanation": "先算27+8=35，再算35+6=41，最后算41−6=35。",
+      "knowledge_point": "100以内加减法",
+      "options": [],
+      "question": "计算：27+8+6−6。",
+      "type": "calculation",
+      "id": 109003,
+      "score": 10
+    },
+    {
+      "answer": "18",
+      "difficulty": 2,
+      "explanation": "三类卡片不重不漏，合计为7+6+5=18（张）。",
+      "knowledge_point": "图形整理与分类统计",
+      "options": [],
+      "question": "一个盒子里只有三角形卡片7张、圆形卡片6张、正方形卡片5张，每张卡片只属于其中一类。共有多少张卡片？答案以张为单位，只写整数。",
+      "type": "calculation",
+      "id": 109004,
+      "score": 10
+    },
+    {
+      "answer": "17",
+      "difficulty": 2,
+      "explanation": "先算已经折了18+25=43只，再算60−43=17只。",
+      "knowledge_point": "加减法解决实际问题",
+      "options": [],
+      "question": "小青计划折60只纸鹤，第一天折18只，第二天折25只。还需要折多少只？答案以只为单位。",
+      "type": "calculation",
+      "id": 109005,
+      "score": 10
+    },
+    {
+      "answer": "6×4",
+      "difficulty": 1,
+      "explanation": "4盒彩笔，每盒6支，就是4个6相加，可用6×4表示。6+4是把每盒支数和盒数相加；6×6和4×4的分组数量不符。",
+      "knowledge_point": "相同加数与乘法表示",
+      "options": [
+        "6+4",
+        "6×4",
+        "4×4",
+        "6×6"
+      ],
+      "question": "有4盒彩笔，每盒6支。哪个乘法算式能表示彩笔的总支数？",
+      "type": "choice",
+      "id": 109006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

@@ -1,0 +1,98 @@
+{
+  "id": "english-g4up-u5-kp5",
+  "title": "餐具词汇词义",
+  "bookId": "english-g4up",
+  "unitNumber": 5,
+  "unitTitle": "Dinner's ready",
+  "kpIndex": 4,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "bowl 的意思是“碗”。",
+      "knowledge_point": "餐具词汇词义",
+      "options": [],
+      "question": "'bowl' 指的是碗。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "knife 的意思是“小刀”，fork 才是“叉子”。",
+      "knowledge_point": "餐具词汇词义",
+      "options": [],
+      "question": "'knife' 的中文意思是 '叉子'。",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "plate 的意思是“盘子”，其余选项分别是碗、勺子和小刀。",
+      "knowledge_point": "餐具词汇词义",
+      "options": [
+        "A. bowl",
+        "B. plate",
+        "C. spoon",
+        "D. knife"
+      ],
+      "question": "“盘子”用英语怎么说？",
+      "score": 2,
+      "type": "choice",
+      "id": 47
+    },
+    {
+      "answer": "勺子",
+      "difficulty": 1,
+      "explanation": "spoon 是“勺子”的意思。",
+      "knowledge_point": "餐具词汇词义",
+      "options": [],
+      "question": "'spoon' 的中文意思是 ______。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 48
+    },
+    {
+      "answer": "fork",
+      "difficulty": 1,
+      "explanation": "fork 意为“叉子”。",
+      "knowledge_point": "餐具词汇词义",
+      "options": [],
+      "question": "“叉子”用英语怎么说？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 49
+    },
+    {
+      "answer": "A",
+      "difficulty": 2,
+      "explanation": "bowl 意为“碗”，常用来盛汤或其他食物。",
+      "knowledge_point": "餐具词汇词义",
+      "options": [
+        "A. bowl",
+        "B. fork",
+        "C. knife",
+        "D. plate"
+      ],
+      "question": "Which word means “碗”?（哪个单词的意思是“碗”？）",
+      "score": 2,
+      "type": "choice",
+      "id": 50
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 knife（小刀）和 fork（叉子）弄混。",
+      "把 bowl（碗）和 plate（盘子）弄混。",
+      "记单词时只记中文意思，不注意单词拼写。"
+    ],
+    "core_concept": "认识常见餐具的英文名称，理解它们的中文意思，并能根据词义选择或拼写相应单词。",
+    "key_formula": "餐具英文词汇：bowl—碗；plate—盘子；spoon—勺子；fork—叉子；knife—小刀。",
+    "point": "餐具词汇词义",
+    "tips": "可以把餐具词汇和日常用餐情境联系起来记忆：用 bowl 盛汤，用 spoon 喝汤；用 fork 叉食物，用 knife 切食物。"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "science-g4up-u3-kp21",
+  "title": "重力方向",
+  "bookId": "science-g4up",
+  "unitNumber": 3,
+  "unitTitle": "运动和力",
+  "kpIndex": 20,
+  "kpTotal": 29,
+  "questions": [
+    {
+      "answer": "重力",
+      "difficulty": 1,
+      "explanation": "地球吸引苹果，使苹果受到重力；重力方向竖直向下。",
+      "knowledge_point": "重力方向",
+      "options": [
+        "浮力",
+        "推力",
+        "重力",
+        "阻力"
+      ],
+      "question": "熟透的苹果落向地面，是由于受到了（___）。",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "竖直向下",
+      "difficulty": 1,
+      "explanation": "地球对物体的重力方向总是竖直向下，指向地球中心附近。",
+      "knowledge_point": "重力方向",
+      "options": [],
+      "question": "重力的方向总是（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 130
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "物体自由下落时，重力会使它向下运动，因此苹果落地可以用重力来解释。",
+      "knowledge_point": "重力方向",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "苹果从树上落向地面，是重力作用的结果。",
+      "score": 5,
+      "type": "true_false",
+      "id": 131
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "重力方向总是竖直向下。斜坡是倾斜的，沿斜坡向下不是重力方向。",
+      "knowledge_point": "重力方向",
+      "options": [
+        "沿着斜坡向下",
+        "竖直向下",
+        "水平方向",
+        "向上"
+      ],
+      "question": "小球在斜坡上滚动时，重力的方向是（___）。",
+      "score": 5,
+      "type": "choice",
+      "id": 132
+    },
+    {
+      "answer": "地球中心",
+      "difficulty": 2,
+      "explanation": "重力方向竖直向下，指向地球中心附近；不同地方的“向下”方向会略有不同。",
+      "knowledge_point": "重力方向",
+      "options": [],
+      "question": "重力方向竖直向下，大致指向（___）附近。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 133
+    },
+    {
+      "answer": "向下",
+      "difficulty": 2,
+      "explanation": "松手后，书本在重力作用下向下运动。重力方向是竖直向下。",
+      "knowledge_point": "重力方向",
+      "options": [],
+      "question": "小明松开手中的书本，书本在重力作用下会向（___）运动。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 134
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把重力方向说成总是指向前方或物体运动的方向。",
+      "把“竖直向下”误认为任何地方都朝着同一个平面方向。"
+    ],
+    "core_concept": "地球会吸引周围的物体，这种吸引力叫重力。重力的方向总是竖直向下，也就是指向地球中心附近。物体下落时，通常是重力使它向下运动。",
+    "key_formula": "重力方向：竖直向下（指向地球中心附近）",
+    "point": "重力方向",
+    "tips": "观察物体自由下落的方向，或用悬挂的细线判断竖直方向。注意：重力方向不是沿着斜坡，也不一定和物体正在运动的方向一致。"
+  }
+}

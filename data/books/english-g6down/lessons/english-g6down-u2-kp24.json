@@ -1,0 +1,106 @@
+{
+  "id": "english-g6down-u2-kp24",
+  "title": "动词原形与过去式对应",
+  "bookId": "english-g6down",
+  "unitNumber": 2,
+  "unitTitle": "Unit 2 Last weekend",
+  "kpIndex": 23,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "A-4,B-3,C-1,D-2",
+      "difficulty": 1,
+      "explanation": "对应规则：wash-washed，study-studied，do-did，go-went。",
+      "knowledge_point": "动词原形与过去式对应",
+      "options": [
+        "wash",
+        "study",
+        "do",
+        "go",
+        "did",
+        "went",
+        "studied",
+        "washed"
+      ],
+      "question": "请将单词原形与其过去式对应。A. wash　B. study　C. do　D. go；1. washed　2. went　3. studied　4. did",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 21
+    },
+    {
+      "answer": "played",
+      "difficulty": 1,
+      "explanation": "play 是规则动词，过去式通常在词尾加 -ed，因此是 played。",
+      "knowledge_point": "动词原形与过去式对应",
+      "options": [],
+      "question": "请写出动词 play 的过去式：Yesterday, we ______ football.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 142
+    },
+    {
+      "answer": "went",
+      "difficulty": 1,
+      "explanation": "go 的过去式是不规则变化，应该记作 went，不能写成 goed。",
+      "knowledge_point": "动词原形与过去式对应",
+      "options": [],
+      "question": "请写出 go 的过去式：They ______ to the park last Sunday.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 143
+    },
+    {
+      "answer": "studied",
+      "difficulty": 2,
+      "explanation": "study 以“辅音字母 + y”结尾，变 y 为 i，再加 -ed，过去式为 studied。",
+      "knowledge_point": "动词原形与过去式对应",
+      "options": [],
+      "question": "请写出动词 study 的过去式：Amy ______ English last night.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 144
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "do 的过去式是 did；doed 是错误形式。",
+      "knowledge_point": "动词原形与过去式对应",
+      "options": [
+        "A. doed",
+        "B. did",
+        "C. does",
+        "D. doing"
+      ],
+      "question": "下列哪一个是 do 的过去式？",
+      "score": 1,
+      "type": "choice",
+      "id": 145
+    },
+    {
+      "answer": "True",
+      "difficulty": 1,
+      "explanation": "wash 是规则动词，通常在词尾加 -ed，过去式为 washed。",
+      "knowledge_point": "动词原形与过去式对应",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "判断正误：wash 的过去式是 washed。",
+      "score": 1,
+      "type": "true_false",
+      "id": 146
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把动词原形和过去式混用，如在表示过去的句子中仍写 go。",
+      "把不规则动词按一般规则加 -ed，如把 do 写成 doed。",
+      "以辅音字母加 y 结尾的动词，误写成直接加 -ed；study 的过去式是 studied。",
+      "拼写过去式时漏写或多写字母。"
+    ],
+    "core_concept": "动词原形表示动作本身；表示过去发生的动作时，通常要使用动词过去式。过去式有规则变化和不规则变化两类，需要结合规则和记忆掌握。",
+    "key_formula": "规则变化：一般情况下，动词原形 + ed；以 e 结尾的动词 + d；以“辅音字母 + y”结尾的动词，变 y 为 i 再 + ed。不规则动词的过去式需要单独记忆。",
+    "point": "动词原形与过去式对应",
+    "tips": "记忆时可以把原形和过去式成对朗读、书写。注意 wash-washed、study-studied 属于规则变化，而 do-did、go-went 属于不规则变化。"
+  }
+}

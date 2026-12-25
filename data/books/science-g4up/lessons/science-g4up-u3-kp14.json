@@ -1,0 +1,92 @@
+{
+  "id": "science-g4up-u3-kp14",
+  "title": "反冲力现象",
+  "bookId": "science-g4up",
+  "unitNumber": 3,
+  "unitTitle": "运动和力",
+  "kpIndex": 13,
+  "kpTotal": 29,
+  "questions": [
+    {
+      "answer": "喷气式飞机",
+      "difficulty": 1,
+      "explanation": "喷气式飞机向后喷出高速气体，飞机因此受到向前的反冲力并向前运动。",
+      "knowledge_point": "反冲力现象",
+      "options": [
+        "划船",
+        "喷气式飞机",
+        "拉开的弓箭",
+        "滑滑板车"
+      ],
+      "question": "下列物体运动时，利用反冲力的是（___）。",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "气球里的空气向后喷出，气球会受到向前的反冲力。",
+      "knowledge_point": "反冲力现象",
+      "options": [],
+      "question": "气球放气时，空气向一个方向喷出，气球可能向相反方向运动。",
+      "score": 5,
+      "type": "true_false",
+      "id": 95
+    },
+    {
+      "answer": "相反",
+      "difficulty": 1,
+      "explanation": "发生反冲时，物体运动的方向与喷出或抛出物质的方向相反。",
+      "knowledge_point": "反冲力现象",
+      "options": [],
+      "question": "物体运动的方向通常与它喷出物质的方向（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 96
+    },
+    {
+      "answer": "向前",
+      "difficulty": 2,
+      "explanation": "气球向后喷出空气，气球受到向前的反冲力，因此会向前运动。",
+      "knowledge_point": "反冲力现象",
+      "options": [],
+      "question": "一个气球口朝后，松开后空气向后喷出，气球会向（___）运动。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 97
+    },
+    {
+      "answer": "喷出空气",
+      "difficulty": 2,
+      "explanation": "气球向后喷出空气，空气与气球的运动方向相反，气球因此向前运动。",
+      "knowledge_point": "反冲力现象",
+      "options": [],
+      "question": "气球向前运动时，气球内的空气向后（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 98
+    },
+    {
+      "answer": "向后喷气",
+      "difficulty": 2,
+      "explanation": "火箭通过向后高速喷出燃气，获得向前的反冲力，从而向前运动。",
+      "knowledge_point": "反冲力现象",
+      "options": [],
+      "question": "火箭向前升空时，主要通过向后（___）获得反冲力。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 99
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把所有靠力运动的现象都看成反冲力；反冲力的关键是物体向一个方向喷出或抛出物质，物体因此向相反方向运动。",
+      "混淆反冲力与弹力：弓箭主要利用弓的弹力使箭射出，不是反冲力。"
+    ],
+    "core_concept": "物体向一个方向喷出或抛出物质时，物体本身会向相反方向运动，这种现象叫反冲。推动物体向前运动的力称为反冲力。",
+    "key_formula": "物体运动方向与喷出或抛出物质的方向相反。",
+    "point": "反冲力现象",
+    "tips": "观察物体是否向某个方向喷出或抛出物质，再判断物体是否向相反方向运动。喷气式飞机向后喷气而向前飞；气球向后喷气会向前飞。划船主要利用船桨划水产生的作用力，弓箭主要利用弓的弹力。"
+  }
+}

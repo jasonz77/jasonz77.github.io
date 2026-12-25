@@ -1,0 +1,103 @@
+{
+  "id": "g1up-54-qingdao-u3-kp7",
+  "title": "得数是8、9的加法",
+  "bookId": "g1up-54-qingdao",
+  "unitNumber": 3,
+  "unitTitle": "三 走进花果山——10以内的加减法",
+  "kpIndex": 6,
+  "kpTotal": 19,
+  "questions": [
+    {
+      "answer": "8",
+      "difficulty": 1,
+      "explanation": "5和3合起来是8，所以5+3=8，只有8正确。",
+      "knowledge_point": "得数是8、9的加法",
+      "options": [
+        "8",
+        "9",
+        "7",
+        "10"
+      ],
+      "question": "5个红色圆片和3个蓝色圆片合在一起，一共有几个圆片？",
+      "type": "choice",
+      "id": 30037,
+      "score": 10
+    },
+    {
+      "answer": "9",
+      "difficulty": 1,
+      "explanation": "把两篮的数量合起来，4+5=9。",
+      "knowledge_point": "得数是8、9的加法",
+      "options": [],
+      "question": "一篮有4个梨，另一篮有5个梨。两篮共有多少个梨？以个为单位，只填写整数。",
+      "type": "calculation",
+      "id": 30038,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "3+5=8，5+3=8，交换两个相加的数，得数不变。",
+      "knowledge_point": "得数是8、9的加法",
+      "options": [],
+      "question": "判断：3+5和5+3的得数相同。",
+      "type": "true_false",
+      "id": 30039,
+      "score": 10
+    },
+    {
+      "answer": "9",
+      "difficulty": 1,
+      "explanation": "2和7合起来是9，所以2+7=9，只有9正确。",
+      "knowledge_point": "得数是8、9的加法",
+      "options": [
+        "8",
+        "7",
+        "9",
+        "10"
+      ],
+      "question": "2只白兔和7只灰兔合在一起，一共有几只兔子？",
+      "type": "choice",
+      "id": 30040,
+      "score": 10
+    },
+    {
+      "answer": "8",
+      "difficulty": 2,
+      "explanation": "从2向右跳6格，依次到3、4、5、6、7、8，最后落在8上。",
+      "knowledge_point": "得数是8、9的加法",
+      "options": [],
+      "question": "数线从左到右依次标着0至9，相邻两个整数之间是一格。从2开始向右跳6格，落在哪个数上？只填写整数。",
+      "type": "calculation",
+      "id": 30041,
+      "score": 10
+    },
+    {
+      "answer": "9+0=9",
+      "difficulty": 2,
+      "explanation": "左筐有9个，右筐没有，用0表示，求两筐总数列9+0=9。其余选项不是相应加法或计算错误。",
+      "knowledge_point": "得数是8、9的加法",
+      "options": [
+        "9+0=9",
+        "9-0=9",
+        "9+0=0",
+        "9+1=10"
+      ],
+      "question": "左筐有9个球，右筐没有球。按先左筐、后右筐的顺序，哪个加法等式表示两筐球的总数？",
+      "type": "choice",
+      "id": 30042,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "合并两部分时漏数或重复数。",
+      "交换两部分的位置后误以为总数会改变。",
+      "把一个数加0算成0，或求总数时误用减法。"
+    ],
+    "core_concept": "把两部分合起来求一共有多少，用加法。利用8、9的组成，可以计算得数是8或9的加法。可以把两部分一起数，也可以从一个数接着往后数；交换两部分的位置，总数不变。",
+    "key_formula": "如：6+2=8，2+6=8；6+3=9，3+6=9；9+0=9。",
+    "point": "得数是8、9的加法",
+    "tips": "先分清两部分分别是多少，再合起来求总数。接着数时，起点不算新添的一个。可以用交换两个相加的数的方法检查，也可以用实物或数线表示计算过程。"
+  }
+}

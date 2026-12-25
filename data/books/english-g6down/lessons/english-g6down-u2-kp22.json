@@ -1,0 +1,88 @@
+{
+  "id": "english-g6down-u2-kp22",
+  "title": "不规则变化",
+  "bookId": "english-g6down",
+  "unitNumber": 2,
+  "unitTitle": "Unit 2 Last weekend",
+  "kpIndex": 21,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "drank",
+      "difficulty": 2,
+      "explanation": "last night 表示过去，drink 的过去式是不规则形式 drank。",
+      "knowledge_point": "不规则变化",
+      "options": [],
+      "question": "I _______ (drink) some tea last night.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 19
+    },
+    {
+      "answer": "went",
+      "difficulty": 1,
+      "explanation": "yesterday 表示过去，go 的过去式是 went，不是 goed。",
+      "knowledge_point": "不规则变化",
+      "options": [],
+      "question": "We _______ (go) to the park yesterday.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 132
+    },
+    {
+      "answer": "saw",
+      "difficulty": 1,
+      "explanation": "see 的不规则过去式是 saw。句中 last Sunday 表示动作发生在过去。",
+      "knowledge_point": "不规则变化",
+      "options": [],
+      "question": "She _______ (see) a rainbow last Sunday.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 133
+    },
+    {
+      "answer": "ate",
+      "difficulty": 2,
+      "explanation": "eat 的不规则过去式是 ate。",
+      "knowledge_point": "不规则变化",
+      "options": [],
+      "question": "Tom _______ (eat) an apple after school yesterday.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 134
+    },
+    {
+      "answer": "put",
+      "difficulty": 2,
+      "explanation": "put 的过去式与原形相同，仍然是 put。",
+      "knowledge_point": "不规则变化",
+      "options": [],
+      "question": "Mum _______ (put) the books on the desk an hour ago.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 135
+    },
+    {
+      "answer": "didn't play",
+      "difficulty": 3,
+      "explanation": "句子是否定句，didn't 后面要接动词原形 play，不能写成 didn't played。",
+      "knowledge_point": "不规则变化",
+      "options": [],
+      "question": "Ben _______ _______ (not play) football yesterday because it rained.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 136
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不规则动词的过去式不能一律加 -ed，需要记住各自的变化形式。",
+      "注意区分原形、过去式和过去分词；本课主要学习一般过去时中的过去式。",
+      "句中出现 last night、yesterday 等表示过去的时间时，动词通常要用过去式。"
+    ],
+    "core_concept": "不规则动词的过去式不遵循“动词原形 + -ed”的规则，通常需要单独记忆。一般过去时中，表示过去发生的动作时，要根据主语和时间选择动词的过去式。",
+    "key_formula": "肯定句：主语 + 不规则动词过去式 + 其他。否定句：主语 + didn't + 动词原形 + 其他。一般疑问句：Did + 主语 + 动词原形 + 其他？",
+    "point": "不规则变化",
+    "tips": "把不规则动词按变化规律或词组分类记忆，并结合过去时间状语造句练习。遇到 did 或 didn't，记得把实义动词还原为原形。"
+  }
+}

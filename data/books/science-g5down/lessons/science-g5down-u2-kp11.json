@@ -1,0 +1,101 @@
+{
+  "id": "science-g5down-u2-kp11",
+  "title": "阻力与形状",
+  "bookId": "science-g5down",
+  "unitNumber": 2,
+  "unitTitle": "船的研究",
+  "kpIndex": 10,
+  "kpTotal": 27,
+  "questions": [
+    {
+      "answer": "尖形",
+      "difficulty": 1,
+      "explanation": "船首设计得较尖，水流更容易从两侧绕过，通常能减小船行驶时受到的水的阻力。",
+      "knowledge_point": "阻力与形状",
+      "options": [
+        "方形",
+        "尖形",
+        "圆头形",
+        "不规则型"
+      ],
+      "question": "为了减小船在行驶中的阻力，船首通常设计成什么形状？",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "阻力",
+      "difficulty": 1,
+      "explanation": "水或空气会阻碍物体运动，这种阻碍运动的力叫阻力。",
+      "knowledge_point": "阻力与形状",
+      "options": [],
+      "question": "物体在水中或空气中运动时，受到的阻碍运动的力叫作____。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 78
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "流线型形状能让水流或气流较顺畅地绕过物体，通常可以减小物体运动时受到的阻力。",
+      "knowledge_point": "阻力与形状",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "物体做成流线型，通常有助于减小它在水中或空气中运动时受到的阻力。",
+      "score": 5,
+      "type": "true_false",
+      "id": 79
+    },
+    {
+      "answer": "尖形",
+      "difficulty": 2,
+      "explanation": "尖形的船首有助于分开水流，使水流从船身两侧绕过，通常可以减小水的阻力。",
+      "knowledge_point": "阻力与形状",
+      "options": [
+        "平直方形",
+        "尖形",
+        "凹凸不平形",
+        "宽大的平头形"
+      ],
+      "question": "同样大小的船，其他条件相同时，哪种船首形状通常更有利于减小水的阻力？",
+      "score": 5,
+      "type": "choice",
+      "id": 80
+    },
+    {
+      "answer": "形状",
+      "difficulty": 2,
+      "explanation": "其他条件相同时，改变物体的形状会影响水流或气流绕过物体的方式，因此会影响阻力大小。",
+      "knowledge_point": "阻力与形状",
+      "options": [],
+      "question": "研究物体形状与阻力的关系时，如果保持材料和大小相同，只改变物体的____，观察到的阻力变化就能帮助我们分析它们之间的关系。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 81
+    },
+    {
+      "answer": "同样大小、材料相同的物体，做成流线型时受到的阻力通常较小。",
+      "difficulty": 3,
+      "explanation": "流线型能让水流或气流较平顺地绕过物体，减少对运动的阻碍。比较时还要确保材料、大小和运动方式等条件相同。",
+      "knowledge_point": "阻力与形状",
+      "options": [],
+      "question": "用一句话说明流线型的形状为什么常被用于船、汽车或飞机。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 82
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为物体表面越大，受到的阻力一定越小；实际还要看物体形状和运动方向。",
+      "认为尖形物体在所有情况下都能减小阻力；效果与物体运动的介质及形状有关。",
+      "把阻力和摩擦力完全等同；阻力是阻碍物体运动的力，水和空气都能产生阻力。"
+    ],
+    "core_concept": "物体在水中或空气中运动时，周围的水或空气会对它产生阻碍运动的力，这种力叫阻力。物体的形状会影响阻力大小：通常，流线型的形状能让水流或气流较顺畅地绕过物体，从而减小阻力。",
+    "key_formula": "本课不涉及计算公式。",
+    "point": "阻力与形状",
+    "tips": "观察船、汽车、飞机等物体的外形，想一想它们怎样让水流或气流顺畅通过。比较阻力时，要尽量保持材料、大小和运动方式相同，只改变形状。"
+  }
+}

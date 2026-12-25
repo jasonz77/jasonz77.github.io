@@ -1,0 +1,96 @@
+{
+  "id": "chinese-g4down-u7-kp21",
+  "title": "文章关键信息",
+  "bookId": "chinese-g4down",
+  "unitNumber": 7,
+  "unitTitle": "为人处世",
+  "kpIndex": 20,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "妇女儿童",
+      "difficulty": 2,
+      "explanation": "船长在指挥自救时首先保护妇女儿童，体现了危急关头优先救助弱者。",
+      "knowledge_point": "文章关键信息",
+      "options": [],
+      "question": "哈尔威船长在指挥自救时，首先保护的是（ ）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 18
+    },
+    {
+      "answer": "指挥自救",
+      "difficulty": 1,
+      "explanation": "题干询问哈尔威船长在危急关头主要做什么；根据题目给出的信息，他组织并指挥救援。",
+      "knowledge_point": "文章关键信息",
+      "options": [],
+      "question": "从题目提供的信息看，哈尔威船长在危急关头主要在做什么？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 127
+    },
+    {
+      "answer": "妇女儿童",
+      "difficulty": 1,
+      "explanation": "题干说明船长首先保护妇女儿童，因此先被保护的是这一群体。",
+      "knowledge_point": "文章关键信息",
+      "options": [
+        "老人和船员",
+        "妇女儿童",
+        "所有乘客同时行动",
+        "船上的工作人员"
+      ],
+      "question": "根据题目提供的信息，哈尔威船长首先保护哪一群体？",
+      "score": 5,
+      "type": "choice",
+      "id": 128
+    },
+    {
+      "answer": "正确",
+      "difficulty": 2,
+      "explanation": "题目提供的信息明确说，哈尔威船长在指挥自救时首先保护妇女儿童。",
+      "knowledge_point": "文章关键信息",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "判断：哈尔威船长在指挥自救时，首先保护妇女儿童。",
+      "score": 5,
+      "type": "true_false",
+      "id": 129
+    },
+    {
+      "answer": "先保护妇女儿童",
+      "difficulty": 2,
+      "explanation": "从题干可提取出关键信息：船长的救援安排有先后顺序，最先保护的是妇女儿童。",
+      "knowledge_point": "文章关键信息",
+      "options": [],
+      "question": "根据题目提供的信息，用一句话概括哈尔威船长救援安排中的“先后顺序”信息：他先（ ）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 130
+    },
+    {
+      "answer": "他先保护妇女儿童，体现了危急时刻优先照顾弱者。",
+      "difficulty": 3,
+      "explanation": "回答应包含原文信息“先保护妇女儿童”，并联系这一行动表现出的优先救助弱者的做法；不能添加题目未提供的具体细节。",
+      "knowledge_point": "文章关键信息",
+      "options": [],
+      "question": "根据题目提供的信息，简要说明哈尔威船长首先保护妇女儿童这条关键信息。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 131
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把文章中的细节都当作关键信息，忽略它们与主要内容的关系。",
+      "只记住人物做了什么，却没有联系当时的情境和原因。",
+      "回答时加入文章没有写出的内容。"
+    ],
+    "core_concept": "文章关键信息是理解文章主要内容不可缺少的内容，常包括人物、事件、时间、地点、原因、经过和结果。阅读时要围绕文章主题寻找相关信息，并依据原文作答。",
+    "key_formula": "概括事件：人物＋在什么情况下＋做了什么＋结果怎样。",
+    "point": "文章关键信息",
+    "tips": "可用“谁、何时何地、遇到什么情况、做了什么、结果如何”帮助梳理信息。若题目问“首先”“最后”“为什么”等，要特别留意表示先后、因果和转折的词语。"
+  }
+}

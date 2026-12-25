@@ -1,0 +1,97 @@
+{
+  "id": "science-g1up-u2-kp15",
+  "title": "植物多样性",
+  "bookId": "science-g1up",
+  "unitNumber": 2,
+  "unitTitle": "校园里的植物",
+  "kpIndex": 14,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "种类很多",
+      "difficulty": 1,
+      "explanation": "校园里可能有乔木、灌木和草本植物等，它们的样子各不相同。",
+      "knowledge_point": "植物多样性",
+      "options": [
+        "都是一样的",
+        "种类很多",
+        "不会枯萎",
+        "不需要阳光"
+      ],
+      "question": "关于校园里的植物，下列说法正确的是？",
+      "score": 5,
+      "type": "choice",
+      "id": 12
+    },
+    {
+      "answer": "不同",
+      "difficulty": 1,
+      "explanation": "植物的高矮、叶子和茎等常常不一样，这体现了植物的多样性。",
+      "knowledge_point": "植物多样性",
+      "options": [],
+      "question": "不同植物的外形可以是________的。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 96
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "有些植物生活在水里，有些植物生活在陆地上。",
+      "knowledge_point": "植物多样性",
+      "options": [],
+      "question": "所有植物都生活在陆地上。",
+      "score": 5,
+      "type": "true_false",
+      "id": 97
+    },
+    {
+      "answer": "水里",
+      "difficulty": 1,
+      "explanation": "荷花、睡莲等植物可以生长在水中，植物的生活环境并不相同。",
+      "knowledge_point": "植物多样性",
+      "options": [
+        "水里",
+        "天空中",
+        "石头里面",
+        "火里"
+      ],
+      "question": "荷花通常生长在哪里？",
+      "score": 5,
+      "type": "choice",
+      "id": 98
+    },
+    {
+      "answer": "叶子",
+      "difficulty": 1,
+      "explanation": "观察叶子的形状、大小和颜色，可以帮助我们发现不同植物之间的差异。",
+      "knowledge_point": "植物多样性",
+      "options": [],
+      "question": "观察植物时，可以看看它的________有什么特点。（答案写出一种）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 99
+    },
+    {
+      "answer": "高矮不同，叶子的形状也可能不同；有的生长在水里，有的生长在陆地上。",
+      "difficulty": 2,
+      "explanation": "植物多种多样，可以从外形和生活环境等方面比较它们。答案合理即可。",
+      "knowledge_point": "植物多样性",
+      "options": [],
+      "question": "说一说两种植物可以有哪些不同。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 100
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为植物都长得一样，或把植物只看作开花的草。",
+      "认为所有植物都需要相同的生长条件。"
+    ],
+    "core_concept": "植物的种类很多，形态和生活环境也各不相同。树木、灌木、草本植物以及水生植物等，都是植物。",
+    "key_formula": "植物多样性 = 种类、形态和生活环境各不相同",
+    "point": "植物多样性",
+    "tips": "观察植物时，可以比较它们的高矮、叶子的形状、茎的样子和生长地点。爱护植物，不随意采摘花草或折断树枝。"
+  }
+}

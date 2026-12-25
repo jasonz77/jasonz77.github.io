@@ -1,0 +1,102 @@
+{
+  "id": "english-g3down-u4-kp25",
+  "title": "一般疑问句",
+  "bookId": "english-g3down",
+  "unitNumber": 4,
+  "unitTitle": "Where is my car?",
+  "kpIndex": 24,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "Is it under the desk?",
+      "difficulty": 3,
+      "explanation": "含有be动词is的一般疑问句，把Is放在主语it前面，其他部分按原顺序排列，句末加问号。",
+      "knowledge_point": "一般疑问句",
+      "options": [
+        "it",
+        "Is",
+        "under",
+        "desk",
+        "the",
+        "?"
+      ],
+      "question": "连词成句：",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    },
+    {
+      "answer": "Is he your friend?",
+      "difficulty": 1,
+      "explanation": "句中有be动词is，把Is放在主语he前面；your friend放在后面，句末加问号。",
+      "knowledge_point": "一般疑问句",
+      "options": [],
+      "question": "把句子改成一般疑问句：He is your friend.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 146
+    },
+    {
+      "answer": "Do you like bananas?",
+      "difficulty": 2,
+      "explanation": "句子中的like是实义动词，主语you前用Do；Do后面的动词用原形like。",
+      "knowledge_point": "一般疑问句",
+      "options": [],
+      "question": "把句子改成一般疑问句：You like bananas.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 147
+    },
+    {
+      "answer": "Does she play football?",
+      "difficulty": 2,
+      "explanation": "主语she是第三人称单数，使用Does开头；Does后面的动词play用原形。",
+      "knowledge_point": "一般疑问句",
+      "options": [],
+      "question": "把句子改成一般疑问句：She plays football.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 148
+    },
+    {
+      "answer": "Yes, it is.",
+      "difficulty": 1,
+      "explanation": "问句以Is开头，肯定回答用Yes，后面用主语it和be动词is。",
+      "knowledge_point": "一般疑问句",
+      "options": [],
+      "question": "回答：Is it a cat?（肯定回答）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 149
+    },
+    {
+      "answer": "Do they have a dog?",
+      "difficulty": 3,
+      "explanation": "have是实义动词，主语they前用Do；把Do放在句首，后接主语和动词原形，句末加问号。",
+      "knowledge_point": "一般疑问句",
+      "options": [
+        "they",
+        "Do",
+        "a",
+        "have",
+        "dog",
+        "?"
+      ],
+      "question": "连词成句：",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 150
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "一般疑问句末尾要用问号。",
+      "不要漏掉句首的助动词或be动词。",
+      "回答一般疑问句时，Yes或No后面的代词和be动词要对应。"
+    ],
+    "core_concept": "一般疑问句是可以用Yes或No回答的问句。通常把be动词（am、is、are）或助动词（如do、does）放在句首，再接其他部分，句末加问号。",
+    "key_formula": "Be动词 + 主语 + 其他部分？\n助动词Do/Does + 主语 + 动词原形 + 其他部分？",
+    "point": "一般疑问句",
+    "tips": "先找句子里的be动词或实义动词：有am、is、are时，把它移到主语前；有实义动词时，根据主语选择Do或Does。记得首字母大写，句末加问号。"
+  }
+}

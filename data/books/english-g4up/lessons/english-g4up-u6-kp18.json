@@ -1,0 +1,88 @@
+{
+  "id": "english-g4up-u6-kp18",
+  "title": "询问职业疑问词",
+  "bookId": "english-g4up",
+  "unitNumber": 6,
+  "unitTitle": "Meet my family!",
+  "kpIndex": 17,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "what",
+      "difficulty": 2,
+      "explanation": "询问职业使用疑问词 what。句子是“What is your uncle's job?”，意思是“你叔叔的工作是什么？”",
+      "knowledge_point": "询问职业疑问词",
+      "options": [],
+      "question": "______ is your uncle's job?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 18
+    },
+    {
+      "answer": "What",
+      "difficulty": 1,
+      "explanation": "询问某人的职业，句首用“What”。",
+      "knowledge_point": "询问职业疑问词",
+      "options": [],
+      "question": "______ does your mother do?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 109
+    },
+    {
+      "answer": "What",
+      "difficulty": 1,
+      "explanation": "询问爸爸的工作是什么，用“What is your father's job?”",
+      "knowledge_point": "询问职业疑问词",
+      "options": [],
+      "question": "______ is your father's job?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 110
+    },
+    {
+      "answer": "What",
+      "difficulty": 2,
+      "explanation": "问句“What do your parents do?”是在询问父母的职业。parents 是复数，所以用 do。",
+      "knowledge_point": "询问职业疑问词",
+      "options": [],
+      "question": "______ do your parents do?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 111
+    },
+    {
+      "answer": "What",
+      "difficulty": 2,
+      "explanation": "询问一位老师的职业，可以说“What is her job?”",
+      "knowledge_point": "询问职业疑问词",
+      "options": [],
+      "question": "______ is her job? She is a teacher.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 112
+    },
+    {
+      "answer": "What",
+      "difficulty": 2,
+      "explanation": "询问一个人的工作，可以用“What does he do?”",
+      "knowledge_point": "询问职业疑问词",
+      "options": [],
+      "question": "______ does your brother do?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 113
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "询问某人的职业时，用 what，不用 who。",
+      "What 后面要搭配 be 动词，如 What is your job?",
+      "询问职业也可以用 What does someone do?，其中 does 后的动词用原形 do。"
+    ],
+    "core_concept": "询问职业时，常用 What is/are ...'s job? 或 What does ... do?。回答时可以说职业名称，例如 He is a doctor.。",
+    "key_formula": "What is/are + 某人的 + job?；What does/do + 某人 + do?",
+    "point": "询问职业疑问词",
+    "tips": "单数人物常用 What is ...'s job? 或 What does ... do?；复数人物常用 What are ...'s jobs? 或 What do ... do?。"
+  }
+}

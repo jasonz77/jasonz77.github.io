@@ -1,0 +1,103 @@
+{
+  "id": "english-g4up-u5-kp1",
+  "title": "食物与餐具词汇",
+  "bookId": "english-g4up",
+  "unitNumber": 5,
+  "unitTitle": "Dinner's ready",
+  "kpIndex": 0,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "rice 是“米饭”，是食物词汇；spoon（勺子）、fork（叉子）和chopsticks（筷子）都是餐具。",
+      "knowledge_point": "食物与餐具词汇",
+      "options": [
+        "spoon",
+        "rice",
+        "fork",
+        "chopsticks"
+      ],
+      "question": "Which word is food?",
+      "score": 1,
+      "type": "choice",
+      "id": 24
+    },
+    {
+      "answer": "叉子",
+      "difficulty": 1,
+      "explanation": "fork 的意思是“叉子”，是一种餐具。",
+      "knowledge_point": "食物与餐具词汇",
+      "options": [],
+      "question": "The English word “fork” means ________.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 25
+    },
+    {
+      "answer": "True",
+      "difficulty": 1,
+      "explanation": "“I eat soup with a spoon.”的意思是“我用勺子喝汤”，句意正确。",
+      "knowledge_point": "食物与餐具词汇",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "“I eat soup with a spoon.” means “我用勺子喝汤。”",
+      "score": 1,
+      "type": "true_false",
+      "id": 26
+    },
+    {
+      "answer": "chopsticks",
+      "difficulty": 2,
+      "explanation": "noodles 是“面条”，通常用 chopsticks（筷子）吃。",
+      "knowledge_point": "食物与餐具词汇",
+      "options": [],
+      "question": "We eat noodles with ________.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 27
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "bread 是“面包”，通常作不可数名词；表达“一些面包”用 some bread，不说 a bread。",
+      "knowledge_point": "食物与餐具词汇",
+      "options": [
+        "a bread",
+        "some bread",
+        "a spoon bread",
+        "two bread"
+      ],
+      "question": "Choose the correct phrase for “一些面包”。",
+      "score": 1,
+      "type": "choice",
+      "id": 28
+    },
+    {
+      "answer": "A spoon is a kind of food.",
+      "difficulty": 2,
+      "explanation": "这句话不正确。spoon 是餐具“勺子”，不是食物。",
+      "knowledge_point": "食物与餐具词汇",
+      "options": [
+        "A spoon is a kind of food.",
+        "A spoon is a kind of tableware."
+      ],
+      "question": "Choose the correct sentence.",
+      "score": 1,
+      "type": "choice",
+      "id": 29
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把可数名词和不可数名词混淆，例如说“a rice”；要说“some rice”或“a bowl of rice”。",
+      "把餐具名称和食物名称混淆，例如 spoon 是“勺子”，不是“汤”。"
+    ],
+    "core_concept": "认识常见食物与餐具的英语词汇，并能在简单句子中询问和表达喜欢吃什么、用什么餐具。",
+    "key_formula": "What would you like? — I'd like some + 食物. / What do you eat with? — I eat it with a spoon/fork/chopsticks.",
+    "point": "食物与餐具词汇",
+    "tips": "记忆词汇时可以把食物和常用餐具配对：soup—spoon（汤—勺子），noodles—chopsticks（面条—筷子），cake—fork（蛋糕—叉子）。注意 rice、bread、milk 等通常作不可数名词，表示一些时可用 some。"
+  }
+}

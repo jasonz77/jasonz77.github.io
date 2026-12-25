@@ -1,0 +1,118 @@
+{
+  "id": "english-g6up-u3-kp12",
+  "title": "疑问词辨析",
+  "bookId": "english-g6up",
+  "unitNumber": 3,
+  "unitTitle": "My weekend plan",
+  "kpIndex": 11,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "When",
+      "difficulty": 2,
+      "explanation": "答句“This afternoon.”表示时间，询问时间用When。",
+      "knowledge_point": "疑问词辨析",
+      "options": [
+        "Where",
+        "What",
+        "When",
+        "Who"
+      ],
+      "question": "— ______ are you going? — This afternoon.",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "How",
+      "difficulty": 3,
+      "explanation": "答句“By bus.”表示交通方式，询问方式用How。",
+      "knowledge_point": "疑问词辨析",
+      "options": [
+        "Where",
+        "When",
+        "How",
+        "What"
+      ],
+      "question": "— ______ are you going to the cinema? — By bus.",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "Where",
+      "difficulty": 2,
+      "explanation": "答句“At the school library.”表示地点，询问地点用Where。",
+      "knowledge_point": "疑问词辨析",
+      "options": [
+        "Who",
+        "Where",
+        "When",
+        "How"
+      ],
+      "question": "— ______ do you read books after school? — At the school library.",
+      "score": 5,
+      "type": "choice",
+      "id": 81
+    },
+    {
+      "answer": "Who",
+      "difficulty": 2,
+      "explanation": "答句“My cousin.”表示人物，询问人物用Who。",
+      "knowledge_point": "疑问词辨析",
+      "options": [
+        "What",
+        "When",
+        "Who",
+        "Where"
+      ],
+      "question": "— ______ is that girl? — She is my cousin.",
+      "score": 5,
+      "type": "choice",
+      "id": 82
+    },
+    {
+      "answer": "What",
+      "difficulty": 2,
+      "explanation": "答句“A storybook.”表示物品，询问是什么用What。",
+      "knowledge_point": "疑问词辨析",
+      "options": [
+        "How",
+        "Who",
+        "What",
+        "When"
+      ],
+      "question": "— ______ is in your schoolbag? — A storybook.",
+      "score": 5,
+      "type": "choice",
+      "id": 83
+    },
+    {
+      "answer": "How",
+      "difficulty": 3,
+      "explanation": "答句“By bike.”表示上学的方式，询问方式用How。",
+      "knowledge_point": "疑问词辨析",
+      "options": [
+        "When",
+        "Where",
+        "Who",
+        "How"
+      ],
+      "question": "— ______ does Ben go to school? — By bike.",
+      "score": 5,
+      "type": "choice",
+      "id": 84
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "混淆疑问词与答句信息：先判断答句回答的是时间、地点、人物、事物还是方式。",
+      "不要只看疑问词，还要注意问句语序：疑问词 + be动词/助动词 + 主语 + 其他成分。",
+      "How many用于询问可数名词的数量；How much常用于询问价格或不可数名词的量。"
+    ],
+    "core_concept": "疑问词用于询问不同的信息。When问时间，Where问地点，Who问人物，What问事物或内容，How问方式或情况。选择疑问词时，可以先看答句提供了什么信息。",
+    "key_formula": "疑问词 + be动词/助动词 + 主语 + 其他成分？",
+    "point": "疑问词辨析",
+    "tips": "做题时先找出答句中的关键信息，再判断要询问哪一类内容：时间用When，地点用Where，人物用Who，事物或内容用What，方式用How。"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "science-g5down-u1-kp21",
+  "title": "生态瓶制作",
+  "bookId": "science-g5down",
+  "unitNumber": 1,
+  "unitTitle": "生物与环境",
+  "kpIndex": 20,
+  "kpTotal": 28,
+  "questions": [
+    {
+      "answer": "变高",
+      "difficulty": 3,
+      "explanation": "生物越多，消耗的氧气和养料越多，对水体及空间的要求相应变高。",
+      "knowledge_point": "生态瓶制作",
+      "options": [
+        "变低",
+        "变高",
+        "没有变化",
+        "不确定"
+      ],
+      "question": "增加生态瓶中生物的数量，对非生物环境的要求会（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 16
+    },
+    {
+      "answer": "适量",
+      "difficulty": 2,
+      "explanation": "生态瓶中生物太少不利于观察生物之间的联系，太多则可能使食物、氧气和空间不足，因此要放入适量的生物。",
+      "knowledge_point": "生态瓶制作",
+      "options": [],
+      "question": "制作生态瓶时，放入的生物数量应该（填写“过多”“适量”或“越多越好”）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 129
+    },
+    {
+      "answer": "阳光",
+      "difficulty": 2,
+      "explanation": "植物需要适宜的光照进行生长，也能通过光合作用为生态瓶中的生物提供氧气和食物来源。",
+      "knowledge_point": "生态瓶制作",
+      "options": [],
+      "question": "生态瓶中的植物需要适宜的（ ），才能较好地生长。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 130
+    },
+    {
+      "answer": "错误",
+      "difficulty": 2,
+      "explanation": "强光暴晒可能使瓶内温度过高，影响水中生物生存，因此生态瓶不宜放在阳光下长时间暴晒。",
+      "knowledge_point": "生态瓶制作",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "生态瓶应放在阳光下长时间暴晒，这样植物才能长得更好。（ ）",
+      "score": 5,
+      "type": "true_false",
+      "id": 131
+    },
+    {
+      "answer": "植物",
+      "difficulty": 3,
+      "explanation": "植物可以为小动物提供食物或栖息场所，也能通过光合作用释放氧气，是生态瓶的重要组成部分。",
+      "knowledge_point": "生态瓶制作",
+      "options": [],
+      "question": "生态瓶中的水生（ ）可以为小动物提供食物或栖息场所。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 132
+    },
+    {
+      "answer": "放入过多动物会增加氧气和食物的消耗，可能使资源不足、水质变差，导致生态瓶中的生物难以生存。",
+      "difficulty": 3,
+      "explanation": "生态瓶的空间和资源有限，生物数量过多会增加对氧气、食物和空间的需求，也可能造成环境变化。",
+      "knowledge_point": "生态瓶制作",
+      "options": [],
+      "question": "为什么制作生态瓶时不能放入过多的小动物？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 133
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把生态瓶当作越密闭越好，忽略瓶内生物仍需要适宜的生存条件。",
+      "认为生物数量越多越好；数量过多会使氧气、食物和空间不足。",
+      "只关注动物，忘记植物、阳光、水和空气等条件也很重要。"
+    ],
+    "core_concept": "生态瓶是一个较小的生态系统。制作时要选择合适的容器，加入适量的水、泥沙和水生植物，再放入少量适合共同生活的小动物，并提供适宜的光照和温度。瓶内生物与环境相互影响，需要保持相对平衡。",
+    "key_formula": "生态瓶稳定运行的基本条件：适宜的生物数量 + 足够的水、空气、食物和空间 + 适宜的光照与温度。",
+    "point": "生态瓶制作",
+    "tips": "制作时先放水和少量干净的泥沙，再放入水生植物，最后少量放入小动物；不要把瓶子塞得太满。观察时记录生物数量、活动情况、水的清澈程度和植物变化。"
+  }
+}

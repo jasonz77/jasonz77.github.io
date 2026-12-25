@@ -1,0 +1,110 @@
+{
+  "id": "english-g3up-54-luke-u5-kp3",
+  "title": "What’s this?",
+  "bookId": "english-g3up-54-luke",
+  "unitNumber": 5,
+  "unitTitle": "Unit 5 Classroom",
+  "kpIndex": 2,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "What’s this?",
+      "difficulty": 1,
+      "explanation": "尺子在说话人手边，询问“这是什么”用What’s this?。What’s that?询问远处物品，另两项是陈述句。",
+      "knowledge_point": "What’s this?",
+      "options": [
+        "What’s this?",
+        "What’s that?",
+        "This is a ruler.",
+        "It’s a ruler."
+      ],
+      "question": "一把尺子放在你手边，你想问“这是什么？”。应说哪句话？",
+      "type": "choice",
+      "id": 50013,
+      "score": 10
+    },
+    {
+      "answer": "It’s a pencil.",
+      "difficulty": 1,
+      "explanation": "指定物品是铅笔，对应pencil。其他选项分别是尺子、橡皮和文具盒。",
+      "knowledge_point": "What’s this?",
+      "options": [
+        "It’s a pencil.",
+        "It’s a ruler.",
+        "It’s an eraser.",
+        "It’s a pencil-case."
+      ],
+      "question": "朋友指着一支铅笔问“What’s this?”。你应怎样准确回答物品名称？",
+      "type": "choice",
+      "id": 50014,
+      "score": 10
+    },
+    {
+      "answer": "What’s that?",
+      "difficulty": 2,
+      "explanation": "物品离说话人较远，询问“那是什么”用What’s that?。What’s this?询问近处物品，另两项是回答。",
+      "knowledge_point": "What’s this?",
+      "options": [
+        "What’s that?",
+        "What’s this?",
+        "It’s a pencil-case.",
+        "It’s an eraser."
+      ],
+      "question": "一个文具盒放在离你较远的桌子上，你想问“那是什么？”。应说哪句话？",
+      "type": "choice",
+      "id": 50015,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "ruler以辅音音素开头，表达“一把尺子”用a ruler。",
+      "knowledge_point": "What’s this?",
+      "options": [],
+      "question": "用a ruler表示“一把尺子”，冠词使用正确。",
+      "type": "true_false",
+      "id": 50016,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "eraser以元音音素开头，前面应使用an，正确表达是an eraser。",
+      "knowledge_point": "What’s this?",
+      "options": [],
+      "question": "用a eraser表示“一块橡皮”，冠词使用正确。",
+      "type": "true_false",
+      "id": 50017,
+      "score": 10
+    },
+    {
+      "answer": "Ll、Mm、Nn",
+      "difficulty": 1,
+      "explanation": "L、M、N对应的小写依次是l、m、n。其他选项都存在大小写不对应的配对。",
+      "knowledge_point": "What’s this?",
+      "options": [
+        "Ll、Mm、Nn",
+        "Lm、Mn、Nl",
+        "Ln、Ml、Nm",
+        "Ll、Mn、Nm"
+      ],
+      "question": "请选择三对大小写字母全部对应正确的一组。",
+      "type": "choice",
+      "id": 50018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "询问物品时混淆this与that，没有以说话人为参照判断近远。",
+      "把询问句What’s this?当作物品名称的回答。",
+      "误说a eraser或an ruler；本课应说an eraser、a ruler。",
+      "混淆pencil（铅笔）和pencil-case（文具盒）。",
+      "把大写L对应的小写l认成其他字母。"
+    ],
+    "core_concept": "本课学习ruler（尺子）、pencil-case（文具盒、铅笔盒）、eraser（橡皮），并复习pencil（铅笔）。询问近处物品用“What’s this?”，询问远处物品用“What’s that?”，回答用“It’s a/an…”接物品名称。结合本课实例体会a与an：a ruler、a pencil、a pencil-case、an eraser；an用于eraser前是因为它以元音音素开头。本课还认读Ll、Mm、Nn。",
+    "key_formula": "What’s this/that? — It’s a/an + 物品名称.",
+    "point": "What’s this?",
+    "tips": "先判断物品相对说话人是近还是远，再用this或that提问；回答时说清物品名称。把问句和答句成对练习，不只背单词。结合an eraser记住冠词用法，并把L与l、M与m、N与n成对认读。"
+  }
+}

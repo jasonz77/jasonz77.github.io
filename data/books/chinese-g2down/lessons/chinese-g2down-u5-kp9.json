@@ -1,0 +1,98 @@
+{
+  "id": "chinese-g2down-u5-kp9",
+  "title": "多音字",
+  "bookId": "chinese-g2down",
+  "unitNumber": 5,
+  "unitTitle": "办法与道理",
+  "kpIndex": 8,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "打倒",
+      "difficulty": 1,
+      "explanation": "“打倒”表示使人或物倒下，其中“倒”读 dǎo；“倒水、倒茶、倒垃圾”表示使东西从容器中流出或移走，其中“倒”读 dào。因此，读音与另外三项不同的是“打倒”。",
+      "knowledge_point": "多音字",
+      "options": [
+        "打倒",
+        "倒水",
+        "倒茶",
+        "倒垃圾"
+      ],
+      "question": "下列词语中，“倒”的读音与其他三项不同的是：",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "“倒下”中的“倒”读 dǎo，表示由直立变成躺下；“倒水”中的“倒”读 dào，表示使水从容器中流出。两处读音不同，所以判断为对。",
+      "knowledge_point": "多音字",
+      "options": [],
+      "question": "判断：“倒下”和“倒水”中的“倒”读音不同。",
+      "score": 3,
+      "type": "true_false",
+      "id": 67
+    },
+    {
+      "answer": "dào",
+      "difficulty": 1,
+      "explanation": "“倒茶”表示把茶从容器中倒出来，其中“倒”读 dào，因此应填 dào。",
+      "knowledge_point": "多音字",
+      "options": [],
+      "question": "给“倒茶”中的“倒”注音：____。（只写一个带声调的拼音音节）",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 68
+    },
+    {
+      "answer": "重来",
+      "difficulty": 2,
+      "explanation": "“重新”表示再来一次，其中“重”读 chóng。“重来”也表示再来一次，其中“重”读 chóng；“重要、重量、重物”中的“重”读 zhòng。因此，读音相同的是“重来”。",
+      "knowledge_point": "多音字",
+      "options": [
+        "重要",
+        "重来",
+        "重量",
+        "重物"
+      ],
+      "question": "“重新”中的“重”读 chóng。下列词语中，“重”的读音与“重新”相同的是：",
+      "score": 5,
+      "type": "choice",
+      "id": 69
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "“重来”表示再来一次，其中“重”读 chóng；“重要”表示意义大，其中“重”读 zhòng。两处读音不同，所以判断为错。",
+      "knowledge_point": "多音字",
+      "options": [],
+      "question": "判断：“重来”和“重要”中的“重”读音相同。",
+      "score": 3,
+      "type": "true_false",
+      "id": 70
+    },
+    {
+      "answer": "dǎo",
+      "difficulty": 3,
+      "explanation": "“摔倒”表示摔得倒下，其中“倒”读 dǎo；“倒水”表示把水从容器中倒出来，其中“倒”读 dào。题目问“摔倒”中的读音，因此应填 dǎo。",
+      "knowledge_point": "多音字",
+      "options": [],
+      "question": "“摔倒”中的“倒”读音与“倒水”中的不同。给“摔倒”中的“倒”注音：____。（只写一个带声调的拼音音节）",
+      "score": 4,
+      "type": "fill_blank_text",
+      "id": 71
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只看字形判断读音，忽略多音字要放在词语中读。",
+      "把“倒下”的“倒”读成 dào；“倒下”读 dǎo，“倒水”读 dào。",
+      "把“重来”和“重要”中的“重”读成相同的音；前者读 chóng，后者读 zhòng。"
+    ],
+    "core_concept": "一个汉字有两个或更多读音时，叫多音字。同一个字放在不同词语里，读音可能不同。例如，“摔倒”中的“倒”读 dǎo；“倒水”中的“倒”读 dào。“重来”中的“重”读 chóng；“重要”中的“重”读 zhòng。",
+    "key_formula": "读多音字：先读完整词语，再结合词语的意思判断读音，最后把词语完整读一遍。例：倒下（dǎo）、倒水（dào）、重来（chóng）、重要（zhòng）。",
+    "point": "多音字",
+    "tips": "遇到多音字，不要只看单个字。先读词语，再想一想词语表达的意思，最后选择合适的读音。注意声调：dǎo和dào不同，chóng和zhòng也不同。"
+  }
+}

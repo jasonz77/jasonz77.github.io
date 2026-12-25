@@ -1,0 +1,104 @@
+{
+  "id": "science-g4up-u1-kp11",
+  "title": "音量描述",
+  "bookId": "science-g4up",
+  "unitNumber": 1,
+  "unitTitle": "声音",
+  "kpIndex": 10,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "音量",
+      "difficulty": 1,
+      "explanation": "声音的大小强弱在科学上称为音量（或响度）。",
+      "knowledge_point": "音量描述",
+      "options": [
+        "音高",
+        "音力",
+        "音量",
+        "音色"
+      ],
+      "question": "我们在形容声音很大、震耳欲聋时，是指声音的：",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "音量",
+      "difficulty": 1,
+      "explanation": "音量描述声音的大小和强弱；音高描述声音的高低。",
+      "knowledge_point": "音量描述",
+      "options": [],
+      "question": "声音的大小和强弱叫作声音的____。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 76
+    },
+    {
+      "answer": "错误",
+      "difficulty": 1,
+      "explanation": "音量表示声音的大小和强弱，音高表示声音的高低，两者不是同一种声音特征。",
+      "knowledge_point": "音量描述",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "音量和音高都表示声音的大小。",
+      "score": 5,
+      "type": "true_false",
+      "id": 77
+    },
+    {
+      "answer": "轻声说话",
+      "difficulty": 1,
+      "explanation": "轻声说话发出的声音通常比较弱，音量较小；大声喊叫的音量通常较大。",
+      "knowledge_point": "音量描述",
+      "options": [
+        "轻声说话",
+        "大声喊叫",
+        "敲响大鼓",
+        "雷声轰鸣"
+      ],
+      "question": "下面哪种情形通常表示音量较小？",
+      "score": 5,
+      "type": "choice",
+      "id": 78
+    },
+    {
+      "answer": "声音较弱，音量较小。",
+      "difficulty": 2,
+      "explanation": "“微弱”表示声音不强，因此音量较小。",
+      "knowledge_point": "音量描述",
+      "options": [],
+      "question": "听到一只小鸟发出微弱的叫声，可以怎样描述它的音量？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 79
+    },
+    {
+      "answer": "错误",
+      "difficulty": 2,
+      "explanation": "音量大小和音高高低是不同的特征。声音可以音量大但音高低，也可以音量小但音高高。",
+      "knowledge_point": "音量描述",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "一个声音听起来比较高，就一定说明它的音量比较大。",
+      "score": 5,
+      "type": "true_false",
+      "id": 80
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把音量和音高混淆：音量表示声音强弱，音高表示声音高低。",
+      "认为声音大就是音高高；声音的大小与声音的高低是不同的特征。",
+      "认为声音很小就一定听不见；是否听得见还与距离和环境等因素有关。"
+    ],
+    "core_concept": "音量描述声音的大小和强弱。声音响亮、震耳欲聋，说明音量较大；声音轻柔、微弱，说明音量较小。音量不同于音高，音高描述声音的高低。",
+    "key_formula": "声音越强，音量通常越大；声音越弱，音量通常越小。",
+    "point": "音量描述",
+    "tips": "比较音量时，注意听声音是强还是弱，不要只凭音调高低判断。生活中可以通过轻声说话、大声喊叫等例子感受音量的变化；在现实环境中不要长时间接触过大的声音。"
+  }
+}

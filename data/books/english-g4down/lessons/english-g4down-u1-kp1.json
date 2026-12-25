@@ -1,0 +1,136 @@
+{
+  "id": "english-g4down-u1-kp1",
+  "title": "学校场所词汇认读与拼写",
+  "bookId": "english-g4down",
+  "unitNumber": 1,
+  "unitTitle": "My school",
+  "kpIndex": 0,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "teachers' office 的意思是“教师办公室”。",
+      "knowledge_point": "学校场所词汇认读与拼写",
+      "options": [],
+      "question": "'teachers' office' 的中文意思是'教师办公室'。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "library 意为“图书馆”，是可以借阅图书的地方。",
+      "knowledge_point": "学校场所词汇认读与拼写",
+      "options": [],
+      "question": "Library 是我们可以借阅图书的地方。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "playground",
+      "difficulty": 1,
+      "explanation": "playground 意为“操场”，通常可以在操场上踢足球。",
+      "knowledge_point": "学校场所词汇认读与拼写",
+      "options": [
+        "playground",
+        "art room",
+        "computer room",
+        "garden"
+      ],
+      "question": "Where do you play football? In the ________.",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "garden",
+      "difficulty": 1,
+      "explanation": "garden 意为“花园”，花园里可以种植漂亮的花。",
+      "knowledge_point": "学校场所词汇认读与拼写",
+      "options": [
+        "library",
+        "garden",
+        "office",
+        "gym"
+      ],
+      "question": "My school has many beautiful flowers in the ________.",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "library",
+      "difficulty": 2,
+      "explanation": "library 意为“图书馆”，go to the library 表示“去图书馆”。",
+      "knowledge_point": "学校场所词汇认读与拼写",
+      "options": [
+        "art room",
+        "library",
+        "garden",
+        "playground"
+      ],
+      "question": "Go to the ________. Read a book.",
+      "score": 5,
+      "type": "choice",
+      "id": 12
+    },
+    {
+      "answer": "students",
+      "difficulty": 2,
+      "explanation": "How many 后面接可数名词复数，因此用 students。",
+      "knowledge_point": "学校场所词汇认读与拼写",
+      "options": [
+        "students",
+        "student",
+        "a student",
+        "the student"
+      ],
+      "question": "How many ________ are there in your school?",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "office",
+      "difficulty": 1,
+      "explanation": "office 意为“办公室”。根据提示，交作业要去教师办公室；teachers' office 中也包含 office。",
+      "knowledge_point": "学校场所词汇认读与拼写",
+      "options": [],
+      "question": "Go to the ________. Hand in the homework. (提示：去老师办公室交作业)",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 16
+    },
+    {
+      "answer": "library（图书馆）",
+      "difficulty": 1,
+      "explanation": "library 的意思是“图书馆”，人们可以在里面读书。A 是办公室，C 是操场，D 是体育馆。",
+      "knowledge_point": "学校场所词汇认读与拼写",
+      "options": [
+        "office（办公室）",
+        "library（图书馆）",
+        "playground（操场）",
+        "gym（体育馆）"
+      ],
+      "question": "Which place do you go to read books?（你去哪个地方读书？）",
+      "score": 5,
+      "type": "choice",
+      "id": 20
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 library（图书馆）和 office（办公室）混淆。",
+      "把 playground（操场）和 gym（体育馆）混淆。",
+      "拼写场所词汇时漏写字母或把两个单词合写，例如把 art room 写成 artroom。",
+      "teachers' office 表示教师办公室；注意 teachers 后面的撇号。"
+    ],
+    "core_concept": "认读并拼写常见学校场所词汇，理解它们的中文意思，并根据场所的用途选择恰当词汇。",
+    "key_formula": "Where do you...? — In/At the + 学校场所. 例如：Where do you read books? — In the library.",
+    "point": "学校场所词汇认读与拼写",
+    "tips": "可以把场所词汇和常见活动联系起来记忆：read books—library，play football—playground，play sports—gym，draw pictures—art room，grow flowers—garden，hand in homework—teachers' office。注意 art room、computer room 等由两个单词组成。"
+  }
+}

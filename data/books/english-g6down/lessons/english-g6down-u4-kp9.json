@@ -1,0 +1,108 @@
+{
+  "id": "english-g6down-u4-kp9",
+  "title": "There be 句型搭配",
+  "bookId": "english-g6down",
+  "unitNumber": 4,
+  "unitTitle": "Unit 4 Then and now",
+  "kpIndex": 8,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "was",
+      "difficulty": 1,
+      "explanation": "library 是单数名词，ten years ago 表示过去，所以用 was。",
+      "knowledge_point": "There be 句型搭配",
+      "options": [
+        "is",
+        "was",
+        "are",
+        "were"
+      ],
+      "question": "There _____ no library in my school ten years ago.",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "are",
+      "difficulty": 1,
+      "explanation": "flowers 是复数名词，句子描述现在的情况，所以用 are。",
+      "knowledge_point": "There be 句型搭配",
+      "options": [
+        "is",
+        "are",
+        "was",
+        "were"
+      ],
+      "question": "There _____ some flowers in the garden now.",
+      "score": 5,
+      "type": "choice",
+      "id": 65
+    },
+    {
+      "answer": "were",
+      "difficulty": 2,
+      "explanation": "two bridges 是复数，last year 表示过去，所以用 were。",
+      "knowledge_point": "There be 句型搭配",
+      "options": [
+        "is",
+        "are",
+        "was",
+        "were"
+      ],
+      "question": "There _____ two bridges near the village last year.",
+      "score": 5,
+      "type": "choice",
+      "id": 66
+    },
+    {
+      "answer": "is",
+      "difficulty": 2,
+      "explanation": "milk 是不可数名词，句子描述现在的情况，所以用 is。",
+      "knowledge_point": "There be 句型搭配",
+      "options": [
+        "is",
+        "are",
+        "was",
+        "were"
+      ],
+      "question": "There _____ a little milk in the glass.",
+      "score": 5,
+      "type": "choice",
+      "id": 67
+    },
+    {
+      "answer": "There were three pictures on the wall yesterday.",
+      "difficulty": 2,
+      "explanation": "three pictures 是复数，yesterday 表示过去，因此用 There were。改为一般疑问句时，将 were 提到句首。",
+      "knowledge_point": "There be 句型搭配",
+      "options": [],
+      "question": "把句子改为一般疑问句：There were three pictures on the wall yesterday.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 68
+    },
+    {
+      "answer": "was",
+      "difficulty": 2,
+      "explanation": "a big tree 是单数，five years ago 表示过去，所以用 was。",
+      "knowledge_point": "There be 句型搭配",
+      "options": [],
+      "question": "There _____ a big tree in front of the house five years ago.（填入适当的 be 动词）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 69
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "There be 句型中，be 动词要与后面的名词在数上保持一致，不与 There 保持一致。",
+      "看到 yesterday、last year、ago 等表示过去的时间词，要用 was 或 were。",
+      "有多个名词时，通常根据紧跟 be 动词的名词确定 be 动词的形式。"
+    ],
+    "core_concept": "There be 句型表示“某处有某人或某物”。be 动词根据后面紧跟的名词以及句子的时态变化：一般现在时中，单数名词或不可数名词用 is，复数名词用 are；一般过去时中，单数名词或不可数名词用 was，复数名词用 were。",
+    "key_formula": "一般现在时：There is + 单数名词/不可数名词；There are + 复数名词。一般过去时：There was + 单数名词/不可数名词；There were + 复数名词。",
+    "point": "There be 句型搭配",
+    "tips": "先找出 There be 后面紧跟的名词，判断它是单数、复数还是不可数；再看句中的时间词，判断用现在时还是过去时。例如：There is a book. There are two books. There was some milk yesterday. There were many students last week."
+  }
+}

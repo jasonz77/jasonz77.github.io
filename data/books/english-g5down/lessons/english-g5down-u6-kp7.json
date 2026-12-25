@@ -1,0 +1,91 @@
+{
+  "id": "english-g5down-u6-kp7",
+  "title": "词义理解",
+  "bookId": "english-g5down",
+  "unitNumber": 6,
+  "unitTitle": "Work quietly!",
+  "kpIndex": 6,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "“Take turns”表示“轮流”，例如大家轮流回答问题，不是“各走各的”。",
+      "knowledge_point": "词义理解",
+      "options": [],
+      "question": "“Take turns”的意思是“各走各的”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "“Keep to the right”表示“靠右行”，常用于提示行走或行车时靠右。",
+      "knowledge_point": "词义理解",
+      "options": [],
+      "question": "“Keep to the right”的意思是“靠右行”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "轮流",
+      "difficulty": 1,
+      "explanation": "“Take turns”是固定短语，意思是“轮流”。",
+      "knowledge_point": "词义理解",
+      "options": [],
+      "question": "“Take turns”的意思是______。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 57
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "“Keep quiet”表示“保持安静”，常用于提醒人们不要大声说话。",
+      "knowledge_point": "词义理解",
+      "options": [
+        "保持整洁",
+        "保持安静",
+        "保持靠右"
+      ],
+      "question": "“Keep quiet”是什么意思？",
+      "score": 2,
+      "type": "choice",
+      "id": 58
+    },
+    {
+      "answer": "穿过马路",
+      "difficulty": 2,
+      "explanation": "“Cross the road”表示“穿过马路”。",
+      "knowledge_point": "词义理解",
+      "options": [],
+      "question": "“Cross the road”的意思是______。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 59
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "“Wait in line”表示“排队等候”，不是“插队”。",
+      "knowledge_point": "词义理解",
+      "options": [],
+      "question": "“Wait in line”的意思是“插队”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 60
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要只根据英文单词的字面意思猜测整个短语的意思，要结合短语和语境理解。",
+      "注意区分相近表达的意思，例如“take turns”表示“轮流”，不是“各走各的”。"
+    ],
+    "core_concept": "词义理解是根据单词、短语的表达和使用语境，理解它们对应的中文意思。",
+    "key_formula": "结合表达本身和上下文，判断词义。",
+    "point": "词义理解",
+    "tips": "遇到不熟悉的表达时，先看它是否是固定短语，再结合句子或生活场景判断意思。"
+  }
+}

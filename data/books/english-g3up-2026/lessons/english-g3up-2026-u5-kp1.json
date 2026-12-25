@@ -1,0 +1,118 @@
+{
+  "id": "english-g3up-2026-u5-kp1",
+  "title": "描述颜色与调色",
+  "bookId": "english-g3up-2026",
+  "unitNumber": 5,
+  "unitTitle": "The colourful world",
+  "kpIndex": 0,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "green",
+      "difficulty": 1,
+      "explanation": "题干说明草是绿色的，green表示绿色。",
+      "knowledge_point": "描述颜色与调色",
+      "options": [
+        "black",
+        "green",
+        "red",
+        "white"
+      ],
+      "question": "这片草是绿色的。补全句子：The grass is ____.",
+      "type": "choice",
+      "id": 50001,
+      "score": 10
+    },
+    {
+      "answer": "orange",
+      "difficulty": 1,
+      "explanation": "orange可以表示橙色；duck、bear和flower分别表示鸭子、熊和花，不是颜色词。",
+      "knowledge_point": "描述颜色与调色",
+      "options": [
+        "duck",
+        "flower",
+        "bear",
+        "orange"
+      ],
+      "question": "下面哪个词可以表示一种颜色？",
+      "type": "choice",
+      "id": 50002,
+      "score": 10
+    },
+    {
+      "answer": "It's purple.",
+      "difficulty": 1,
+      "explanation": "purple表示紫色；回答“What colour is it?”可以用“It's purple.”。",
+      "knowledge_point": "描述颜色与调色",
+      "options": [
+        "It's orange.",
+        "It's green.",
+        "It's white.",
+        "It's purple."
+      ],
+      "question": "一朵花是紫色的。有人指着它问“What colour is it?”，应怎样回答？",
+      "type": "choice",
+      "id": 50003,
+      "score": 10
+    },
+    {
+      "answer": "green",
+      "difficulty": 1,
+      "explanation": "按题干给出的规则，蓝色与黄色颜料调成绿色，green表示绿色。",
+      "knowledge_point": "描述颜色与调色",
+      "options": [
+        "pink",
+        "purple",
+        "black",
+        "green"
+      ],
+      "question": "按本单元的颜料调色规则，蓝色与黄色调成绿色。补全句子：Blue and yellow make ____.",
+      "type": "choice",
+      "id": 50004,
+      "score": 10
+    },
+    {
+      "answer": "brown",
+      "difficulty": 1,
+      "explanation": "在“a brown bear”中，brown表示棕色，描述熊的颜色；bear表示熊。",
+      "knowledge_point": "描述颜色与调色",
+      "options": [
+        "flower",
+        "grass",
+        "brown",
+        "bear"
+      ],
+      "question": "在短语“a brown bear”中，哪个词描述颜色？",
+      "type": "choice",
+      "id": 50005,
+      "score": 10
+    },
+    {
+      "answer": "yellow",
+      "difficulty": 2,
+      "explanation": "题干规定红色加黄色颜料调成橙色，因此应向红色颜料中加入黄色颜料。",
+      "knowledge_point": "描述颜色与调色",
+      "options": [
+        "purple",
+        "brown",
+        "green",
+        "yellow"
+      ],
+      "question": "已知本单元的颜料调色规则为：red + yellow → orange。已有红色颜料，要按这条规则调出橙色，还应加入哪种颜色？",
+      "type": "choice",
+      "id": 50006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把颜色词和物品名称混淆。",
+      "混淆brown、purple、orange等颜色词的意思。",
+      "把颜料调色规则与其他混色情境混为一谈。"
+    ],
+    "core_concept": "识记常见颜色词，用简单句描述颜色，并按本单元的颜料调色规则判断混合后的颜色。",
+    "key_formula": "What colour is it? — It's + 颜色。颜料调色：red + blue → purple；blue + yellow → green；red + yellow → orange。",
+    "point": "描述颜色与调色",
+    "tips": "先辨认颜色词，再看清题目中的两种颜料；调色规则不能不加区分地用于所有混色情境。"
+  }
+}

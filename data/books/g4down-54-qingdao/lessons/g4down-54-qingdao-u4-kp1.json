@@ -1,0 +1,110 @@
+{
+  "id": "g4down-54-qingdao-u4-kp1",
+  "title": "认识正数和负数",
+  "bookId": "g4down-54-qingdao",
+  "unitNumber": 4,
+  "unitTitle": "四 中国的热极——认识负数",
+  "kpIndex": 0,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "-6℃",
+      "difficulty": 1,
+      "explanation": "零下温度用负数表示，零下6摄氏度记为-6℃；其他选项的符号或数值不符。",
+      "knowledge_point": "认识正数和负数",
+      "options": [
+        "-6℃",
+        "+6℃",
+        "0℃",
+        "-16℃"
+      ],
+      "question": "零下6摄氏度应怎样表示？",
+      "type": "choice",
+      "id": 40001,
+      "score": 10
+    },
+    {
+      "answer": "正数",
+      "difficulty": 1,
+      "explanation": "+5带正号，是正数，不是负数或0。",
+      "knowledge_point": "认识正数和负数",
+      "options": [
+        "既是正数又是负数",
+        "正数",
+        "负数",
+        "0"
+      ],
+      "question": "数+5属于哪一类？",
+      "type": "choice",
+      "id": 40002,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "0既不是正数，也不是负数，不能因为它没有负号就把它归为正数。",
+      "knowledge_point": "认识正数和负数",
+      "options": [],
+      "question": "0没有负号，所以0是正数。",
+      "type": "true_false",
+      "id": 40003,
+      "score": 10
+    },
+    {
+      "answer": "负四分之三",
+      "difficulty": 2,
+      "explanation": "先读负号“负”，再读分数3/4为“四分之三”。其他选项漏读符号、读反分数或读错符号。",
+      "knowledge_point": "认识正数和负数",
+      "options": [
+        "负四分之三",
+        "四分之三",
+        "负三分之四",
+        "正四分之三"
+      ],
+      "question": "分数-3/4应读作什么？",
+      "type": "choice",
+      "id": 40004,
+      "score": 10
+    },
+    {
+      "answer": "-2.6",
+      "difficulty": 2,
+      "explanation": "-2.6带负号，是负数；+2.6和2/5是正数，0既不是正数也不是负数。",
+      "knowledge_point": "认识正数和负数",
+      "options": [
+        "2/5",
+        "+2.6",
+        "0",
+        "-2.6"
+      ],
+      "question": "下面哪个数是负数？",
+      "type": "choice",
+      "id": 40005,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "正号通常可以省略，所以没有写正号的7仍是正数。",
+      "knowledge_point": "认识正数和负数",
+      "options": [],
+      "question": "整数7虽然没有写“+”号，但它仍是正数。",
+      "type": "true_false",
+      "id": 40006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把0误认为正数或负数。",
+      "认为没有写正号的数一定不是正数。",
+      "读负数时漏读“负”字，或写负数时漏写负号。",
+      "认为只有整数才有正负，小数和分数没有正负。",
+      "把0℃理解为没有温度。"
+    ],
+    "core_concept": "借助温度认识正数与负数：0℃是零上与零下的分界，零上温度可用正数表示，零下温度用负数表示。以海平面为基准，高于海平面的高度记正，低于海平面的高度记负。正数前的“+”是正号，通常可以省略；负数前的“-”是负号，读作“负”。整数、小数和分数都可以有正负，如+6、-4、+1.2、-0.8、+2/3、-1/4。0既不是正数，也不是负数。",
+    "key_formula": "",
+    "point": "认识正数和负数",
+    "tips": "认数时先看正负号，并把0单独考虑。读小数、分数时不要漏读符号，例如-0.8读作“负零点八”，-1/4读作“负四分之一”。"
+  }
+}

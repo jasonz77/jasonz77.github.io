@@ -1,0 +1,118 @@
+{
+  "id": "english-g4up-u2-kp13",
+  "title": "疑问词",
+  "bookId": "english-g4up",
+  "unitNumber": 2,
+  "unitTitle": "My schoolbag",
+  "kpIndex": 12,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "Where",
+      "difficulty": 2,
+      "explanation": "答语说明铅笔盒在桌子上，是在回答地点，因此用Where提问。",
+      "knowledge_point": "疑问词",
+      "options": [
+        "What",
+        "Where",
+        "Who",
+        "How"
+      ],
+      "question": "-______ is your pencil box? -It's on the desk.",
+      "score": 5,
+      "type": "choice",
+      "id": 11
+    },
+    {
+      "answer": "Who",
+      "difficulty": 1,
+      "explanation": "答语是一个人的姓名，说明问题询问的是人物，因此用Who。",
+      "knowledge_point": "疑问词",
+      "options": [
+        "Who",
+        "Where",
+        "When",
+        "What"
+      ],
+      "question": "-______ is that girl? -She is Amy.",
+      "score": 5,
+      "type": "choice",
+      "id": 84
+    },
+    {
+      "answer": "What",
+      "difficulty": 1,
+      "explanation": "答语说的是喜欢的水果，问题询问“喜欢什么”，所以用What。",
+      "knowledge_point": "疑问词",
+      "options": [
+        "When",
+        "What",
+        "Who",
+        "Where"
+      ],
+      "question": "-______ do you like? -I like apples.",
+      "score": 5,
+      "type": "choice",
+      "id": 85
+    },
+    {
+      "answer": "When",
+      "difficulty": 2,
+      "explanation": "答语中的“at seven”表示时间，因此用When询问什么时候。",
+      "knowledge_point": "疑问词",
+      "options": [
+        "How",
+        "Who",
+        "When",
+        "Where"
+      ],
+      "question": "-______ do you get up? -At seven.",
+      "score": 5,
+      "type": "choice",
+      "id": 86
+    },
+    {
+      "answer": "How old",
+      "difficulty": 2,
+      "explanation": "答语说明年龄是十岁，询问年龄要用How old。",
+      "knowledge_point": "疑问词",
+      "options": [
+        "How old",
+        "What",
+        "Where",
+        "Who"
+      ],
+      "question": "-______ are you? -I'm ten years old.",
+      "score": 5,
+      "type": "choice",
+      "id": 87
+    },
+    {
+      "answer": "How",
+      "difficulty": 2,
+      "explanation": "答语说明去学校的方式是乘公共汽车，询问方式用How。",
+      "knowledge_point": "疑问词",
+      "options": [
+        "Where",
+        "Who",
+        "How",
+        "When"
+      ],
+      "question": "-______ do you go to school? -By bus.",
+      "score": 5,
+      "type": "choice",
+      "id": 88
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "看到疑问词就不看答语内容，容易选错。",
+      "Where问地点，Who问人物，What问事物或做什么，When问时间，How常问方式或情况。",
+      "疑问词放在句首，句末通常加问号。"
+    ],
+    "core_concept": "疑问词用来询问不同的信息。常见疑问词有：what（什么）、where（哪里）、who（谁）、when（什么时候）、how（怎样；如何）、how old（多大）。回答问题时，要根据答语提供的信息选择合适的疑问词。",
+    "key_formula": "疑问词 + 一般疑问句语序 + 其他内容？例如：Where is your book? / What do you like?",
+    "point": "疑问词",
+    "tips": "先看答语：地点用Where，人物用Who，事物或活动用What，时间用When，年龄用How old，方式或状态常用How。"
+  }
+}

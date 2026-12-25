@@ -1,0 +1,98 @@
+{
+  "id": "english-g6down-u2-kp5",
+  "title": "一般过去时特征词",
+  "bookId": "english-g6down",
+  "unitNumber": 2,
+  "unitTitle": "Unit 2 Last weekend",
+  "kpIndex": 4,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "last weekend 意为“上周末”，不是“下周末”。",
+      "knowledge_point": "一般过去时特征词",
+      "options": [],
+      "question": "'last weekend' 意为“下周末”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "yesterday 意为“昨天”，是表示过去时间的常见词。",
+      "knowledge_point": "一般过去时特征词",
+      "options": [
+        "A. tomorrow",
+        "B. yesterday",
+        "C. next week",
+        "D. now"
+      ],
+      "question": "下面哪个词表示过去的时间？",
+      "score": 2,
+      "type": "choice",
+      "id": 47
+    },
+    {
+      "answer": "two days ago",
+      "difficulty": 1,
+      "explanation": "ago 放在时间段之后，two days ago 意为“两天前”，表示过去的时间。",
+      "knowledge_point": "一般过去时特征词",
+      "options": [],
+      "question": "“两天前”用英语怎么说？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 48
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "last night 意为“昨晚”，表示过去的时间；next night 表示“下一晚”，now 表示“现在”。",
+      "knowledge_point": "一般过去时特征词",
+      "options": [
+        "A. next night",
+        "B. last night",
+        "C. every night",
+        "D. now"
+      ],
+      "question": "哪个短语通常表示过去的时间？",
+      "score": 2,
+      "type": "choice",
+      "id": 49
+    },
+    {
+      "answer": "in 2020",
+      "difficulty": 2,
+      "explanation": "in 2020 表示“在2020年”。当说话时间晚于2020年时，它指向过去；年份要根据实际语境判断。",
+      "knowledge_point": "一般过去时特征词",
+      "options": [],
+      "question": "按当前语境，“在2020年”可用哪个英语时间短语表示？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 50
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "ago 通常放在表示时间长度的词语后面，例如 three hours ago（几小时前），不能说 ago three hours。",
+      "knowledge_point": "一般过去时特征词",
+      "options": [],
+      "question": "'ago three days' 是“几天前”的正确表达。",
+      "score": 2,
+      "type": "true_false",
+      "id": 51
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 last 理解成“下一个”；last weekend 是“上周末”。",
+      "认为 yesterday 只表示“昨天早上”；它通常表示“昨天”，具体时段可以用 yesterday morning、yesterday afternoon 等表达。",
+      "误以为看到过去时间词，句子里的所有动词都要变成过去式；判断时还要看句子的实际语境和谓语结构。"
+    ],
+    "core_concept": "一般过去时常用来描述过去某个时间发生的动作或存在的状态。句中常出现表示过去时间的词语或短语，它们能帮助判断动作发生在过去。",
+    "key_formula": "一般过去时常见特征词：yesterday（昨天）；last + 时间段（如 last night、last week、last year）；时间段 + ago（如 two days ago、a year ago）；具体的过去年份或日期（如 in 2020、on Monday）；以及表示过去的时间短语，如 the day before yesterday（前天）。",
+    "point": "一般过去时特征词",
+    "tips": "读句子时先找时间词，再结合句意判断动作是否发生在过去。常见搭配有：yesterday morning（昨天早上）、last Sunday（上周日）、three hours ago（三小时前）、in 2019（在2019年）。注意 last 后面常接时间段或具体日期；ago 放在时间段之后。"
+  }
+}

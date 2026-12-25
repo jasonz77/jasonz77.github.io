@@ -1,0 +1,103 @@
+{
+  "id": "english-g5down-u3-kp2",
+  "title": "节日、活动与月份的对应",
+  "bookId": "english-g5down",
+  "unitNumber": 3,
+  "unitTitle": "My school calendar",
+  "kpIndex": 1,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "中国国庆节在10月1日，但题目说的是 October，实际是对的。 ",
+      "knowledge_point": "节日、活动与月份的对应",
+      "options": [],
+      "question": "National Day in China is in October.",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "March",
+      "difficulty": 1,
+      "explanation": "植树节在3月12日，所以选择 March。",
+      "knowledge_point": "节日、活动与月份的对应",
+      "options": [
+        "March",
+        "April",
+        "May",
+        "June"
+      ],
+      "question": "Tree Planting Day is in _________.",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "September",
+      "difficulty": 2,
+      "explanation": "中国教师节在9月10日，所以选择 September。",
+      "knowledge_point": "节日、活动与月份的对应",
+      "options": [
+        "August",
+        "September",
+        "October",
+        "November"
+      ],
+      "question": "Teachers' Day is in ________.",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "June",
+      "difficulty": 1,
+      "explanation": "儿童节在6月1日，月份英文是 June。",
+      "knowledge_point": "节日、活动与月份的对应",
+      "options": [],
+      "question": "Children's Day is in ________.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 19
+    },
+    {
+      "answer": "National Day is in October.",
+      "difficulty": 2,
+      "explanation": "National Day is in October（十月）。“is in + 月份”用于表达节日所在的月份。",
+      "knowledge_point": "节日、活动与月份的对应",
+      "options": [
+        "National Day is in January.",
+        "National Day is in October.",
+        "National Day is in June.",
+        "National Day is in March."
+      ],
+      "question": "Which sentence is correct?",
+      "score": 5,
+      "type": "choice",
+      "id": 21
+    },
+    {
+      "answer": "January",
+      "difficulty": 1,
+      "explanation": "New Year's Day（一月一日）在一月，January 是“一月”。",
+      "knowledge_point": "节日、活动与月份的对应",
+      "options": [],
+      "question": "New Year's Day is in ________.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 24
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把节日所在的月份和具体日期混淆，例如植树节在3月，具体日期是3月12日。",
+      "月份名称首字母要大写，如 June、October。",
+      "sport meet 是“运动会”，不是月份或节日。"
+    ],
+    "core_concept": "学习常见节日和校园活动对应的月份，并能用英语表达。",
+    "key_formula": "节日或活动 + is in + 月份. 例如：Children's Day is in June.",
+    "point": "节日、活动与月份的对应",
+    "tips": "记住月份英语名称：January（一月）、March（三月）、June（六月）、September（九月）、October（十月）。回答“某节日在哪个月”时，可以用“It's in + 月份”或“某节日 is in + 月份”。"
+  }
+}

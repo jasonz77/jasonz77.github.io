@@ -1,0 +1,91 @@
+{
+  "id": "g2up-2026-u5-kp1",
+  "title": "7～9的乘法口诀",
+  "bookId": "g2up-2026",
+  "unitNumber": 5,
+  "unitTitle": "7～9的表内乘、除法",
+  "kpIndex": 0,
+  "kpTotal": 3,
+  "questions": [
+    {
+      "id": 1,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "7～9的乘法口诀",
+      "question": "7×6等于多少？",
+      "options": [],
+      "answer": "42",
+      "explanation": "六七四十二。"
+    },
+    {
+      "id": 2,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "7～9的乘法口诀",
+      "question": "8×7等于多少？",
+      "options": [],
+      "answer": "56",
+      "explanation": "七八五十六。"
+    },
+    {
+      "id": 3,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "7～9的乘法口诀",
+      "question": "9×8等于多少？",
+      "options": [],
+      "answer": "72",
+      "explanation": "八九七十二。"
+    },
+    {
+      "id": 4,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "7～9的乘法口诀",
+      "question": "9×9等于多少？",
+      "options": [],
+      "answer": "81",
+      "explanation": "九九八十一。"
+    },
+    {
+      "id": 5,
+      "type": "true_false",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "7～9的乘法口诀",
+      "question": "8×9和9×8的积相等。",
+      "options": [],
+      "answer": "对",
+      "explanation": "交换乘数的位置，积不变。"
+    },
+    {
+      "id": 6,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "7～9的乘法口诀",
+      "question": "计算7×9，用哪句口诀？",
+      "options": [
+        "七九六十三",
+        "七八五十六",
+        "八九七十二",
+        "六九五十四"
+      ],
+      "answer": "七九六十三",
+      "explanation": "7×9=63。"
+    }
+  ],
+  "knowledge": {
+    "point": "7～9的乘法口诀",
+    "core_concept": "用7、8、9的乘法口诀计算表内乘法，结合已有口诀理解规律。",
+    "key_formula": "七八五十六，八九七十二，九九八十一。",
+    "common_mistakes": [
+      "背口诀时要核对积，不要只记顺口的声音。"
+    ],
+    "tips": "用前一句的积加7、8或9，帮助检查下一句。"
+  }
+}

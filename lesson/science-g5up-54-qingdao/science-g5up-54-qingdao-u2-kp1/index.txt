@@ -1,0 +1,70 @@
+1:"$Sreact.fragment"
+3:I[1857,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"ThemeProvider"]
+4:I[1312,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"ToastProvider"]
+5:I[5881,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"DailyRewardWatcher"]
+6:I[2812,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"AchievementWatcher"]
+7:I[9392,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"LeagueWatcher"]
+8:I[2327,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"IntroAudioUnlock"]
+9:I[5341,[],""]
+a:I[2510,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","8039","static/chunks/app/error-2438034c232fa80b.js"],"default"]
+b:I[25,[],""]
+c:I[2907,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","4345","static/chunks/app/not-found-096e3fd66aca17db.js"],"Mascot"]
+d:I[9664,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","4345","static/chunks/app/not-found-096e3fd66aca17db.js"],""]
+e:I[7273,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"BottomNav"]
+12:I[4255,["4219","static/chunks/app/global-error-51a7474d83d75251.js"],"default"]
+:HL["/_next/static/media/ee40bb094c99a29a-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/798810a541dc9d84.css","style"]
+:HL["/_next/static/css/5bb9113110164293.css","style"]
+2:T695,
+(function () {
+  
+  var learnerId = "default";
+  try {
+    var selectedLearner = null;
+    try { selectedLearner = sessionStorage.getItem("csf-active-learner-v1"); } catch (e) {}
+    selectedLearner = selectedLearner || localStorage.getItem("csf-active-learner-v1");
+    var learners = JSON.parse(localStorage.getItem("csf-learners-v1") || "[]");
+    if (Array.isArray(learners) && learners.some(function (p) { return p && p.id === selectedLearner && /^[a-zA-Z0-9-]+$/.test(p.id); })) learnerId = selectedLearner;
+  } catch (e) {}
+  function learnerKey(base) { return learnerId === "default" ? base : base + ":learner:" + learnerId; }
+
+  try {
+    var DARK_THEMES = { theme_midnight: "#0F1419", theme_obsidian: "#08090C" };
+    var equipped = "";
+    try {
+      var raw = localStorage.getItem(learnerKey("csf-progress-v1"));
+      if (raw) equipped = (JSON.parse(raw).state || {}).equippedTheme || "";
+    } catch (e) {}
+    var mode = localStorage.getItem(learnerKey("csf-theme-mode"));
+    var sysDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    var cosmeticDark = Object.prototype.hasOwnProperty.call(DARK_THEMES, equipped);
+    var dark = cosmeticDark || mode === "dark" || (mode !== "light" && sysDark);
+    if (dark) {
+      var root = document.documentElement;
+      root.classList.add("theme-dark");
+      root.style.colorScheme = "dark";
+      root.style.backgroundColor = cosmeticDark ? DARK_THEMES[equipped] : "#131F24";
+    }
+  } catch (e) {}
+  if ("serviceWorker" in navigator && true) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register("/sw.js").catch(function () {});
+    });
+  }
+})();
+0:{"P":null,"b":"is_QvDhf3RC-IoWlfeijL","p":"","c":["","lesson","science-g5up-54-qingdao","science-g5up-54-qingdao-u2-kp1",""],"i":false,"f":[[["",{"children":["lesson",{"children":[["book","science-g5up-54-qingdao","d"],{"children":[["lesson","science-g5up-54-qingdao-u2-kp1","d"],{"children":["__PAGE__",{}]}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/798810a541dc9d84.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/5bb9113110164293.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","className":"__variable_389d7e","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]}],["$","body",null,{"className":"min-h-screen bg-bg","children":["$","$L3",null,{"children":["$","$L4",null,{"children":[["$","$L5",null,{}],["$","$L6",null,{}],["$","$L7",null,{}],["$","$L8",null,{}],["$","$L9",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"min-h-screen bg-bg-soft flex flex-col items-center justify-center px-6 py-12 text-center","children":[["$","$Lc",null,{"size":128,"mood":"think","animate":false}],["$","h1",null,{"className":"text-2xl font-extrabold text-ink mt-6","children":"这页走丢了"}],["$","p",null,{"className":"text-sm text-ink-light leading-relaxed mt-3 max-w-xs","children":"链接可能已更新。回到学习页面，继续刚才的学习吧。"}],["$","$Ld",null,{"href":"/","className":"btn-chunky-primary mt-7","children":"返回学习页面"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$Le",null,{}]]}]}]}]]}]]}],{"children":["lesson",["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["book","science-g5up-54-qingdao","d"],["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["lesson","science-g5up-54-qingdao-u2-kp1","d"],"$Lf",{"children":["__PAGE__","$L10",{},null,false]},null,false]},null,false]},null,false]},null,false],"$L11",false]],"m":"$undefined","G":["$12",[]],"s":false,"S":true}
+14:I[5104,[],"OutletBoundary"]
+16:I[7158,[],"AsyncMetadataOutlet"]
+18:I[5104,[],"ViewportBoundary"]
+1a:I[5104,[],"MetadataBoundary"]
+1b:"$Sreact.suspense"
+f:["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+10:["$","$1","c",{"children":["$L13",null,["$","$L14",null,{"children":["$L15",["$","$L16",null,{"promise":"$@17"}]]}]]}]
+11:["$","$1","h",{"children":[null,[["$","$L18",null,{"children":"$L19"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L1a",null,{"children":["$","div",null,{"hidden":true,"children":["$","$1b",null,{"fallback":null,"children":"$L1c"}]}]}]]}]
+19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#58CC02"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#131F24"}]]
+15:null
+1d:I[6505,[],"IconMark"]
+17:{"metadata":[["$","title","0",{"children":"聪聪学堂"}],["$","meta","1",{"name":"description","content":"全科免费，人人可学的小学AI学习平台"}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","4",{"name":"apple-mobile-web-app-title","content":"聪聪学堂"}],["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","6",{"rel":"icon","href":"/icons/icon.svg","type":"image/svg+xml"}],["$","link","7",{"rel":"apple-touch-icon","href":"/icons/apple-touch-icon.png","sizes":"180x180"}],["$","$L1d","8",{}]],"error":null,"digest":"$undefined"}
+1c:"$17:metadata"
+1e:I[2532,["5172","static/chunks/app/lesson/%5Bbook%5D/%5Blesson%5D/page-adb9c06260e4f428.js"],"default"]
+13:["$","$L1e",null,{"lesson":{"id":"science-g5up-54-qingdao-u2-kp1","title":"空气的成分","bookId":"science-g5up-54-qingdao","unitNumber":2,"unitTitle":"第二单元 我们周围的空气","kpIndex":0,"kpTotal":4,"questions":[{"answer":"它由氮气、氧气等多种气体组成","difficulty":1,"explanation":"混合物由多种物质组成。空气含有多种气体，因此属于混合物；是否看得见、是否流动或能否装入瓶中，都不能单独作为判定混合物的依据。","knowledge_point":"空气的成分","options":["它通常看不见","它能装入瓶中","它由氮气、氧气等多种气体组成","它能够流动"],"question":"判断空气是混合物，最直接的依据是什么？","type":"choice","id":20001,"score":10},{"answer":"氮气","difficulty":1,"explanation":"教材给出的近似体积比例中，氮气约占78%，高于氧气及其他单种气体，是空气中占比最大的气体。","knowledge_point":"空气的成分","options":["二氧化碳","水蒸气","氮气","氧气"],"question":"按照本册教材给出的空气体积组成，哪种气体所占比例最大？","type":"choice","id":20002,"score":10},{"answer":"氧气能支持燃烧","difficulty":2,"explanation":"燃烧更旺的现象支持氧气具有助燃作用。它不能说明氧气本身是燃料，也不能说明其他气体都有同样性质，更不能证明瓶中氧气已经耗尽。","knowledge_point":"空气的成分","options":["氧气本身就是木条的燃料","所有气体都能使木条燃烧更旺","氧气能支持燃烧","瓶中的氧气已经全部用完"],"question":"教师把燃烧的木条伸入一瓶氧气中，木条燃烧更旺。这一现象支持哪项结论？","type":"choice","id":20003,"score":10},{"answer":"氮气可用于保护食品，二氧化碳可用于制作碳酸饮料","difficulty":1,"explanation":"教材图文列出了氮气保护食品和二氧化碳制作碳酸饮料的用途。其余选项把氧气、氮气、二氧化碳的用途或干冰的组成对应错了。","knowledge_point":"空气的成分","options":["氮气可用于保护食品，二氧化碳可用于制作碳酸饮料","氧气用于隔绝氧气灭火，氮气是干冰的主要成分","二氧化碳用于给病人供氧，氧气用于制氮肥","氮气是干冰，二氧化碳是纯氧"],"question":"下面哪组气体与用途的对应关系符合本课介绍？","type":"choice","id":20004,"score":10},{"answer":"错","difficulty":2,"explanation":"蜡烛实验中水位会受多种因素影响，不能把水位变化直接等同于被消耗氧气的精确体积，更不能据此精确测定空气中氧气的比例。","knowledge_point":"空气的成分","options":[],"question":"在教师组织的瓶内蜡烛燃烧实验中，只要蜡烛熄灭后水位上升，就可以把水位上升量直接当作空气中氧气比例的精确测量结果。","type":"true_false","id":20005,"score":10},{"answer":"错","difficulty":2,"explanation":"干冰是固态二氧化碳，不是普通水冰。徒手接触可能冻伤；在较密闭空间使用还可能造成危险，学生不能自行操作。","knowledge_point":"空气的成分","options":[],"question":"干冰和普通水冰是同一种物质，所以学生可以徒手拿干冰玩耍。","type":"true_false","id":20006,"score":10}],"knowledge":{"common_mistakes":["把空气当作单一气体，或把二氧化碳等其他气体约占1%误写成二氧化碳单独约占1%。","把蜡烛熄灭理解成瓶中全部氧气都已耗尽，或者把剩余气体当成纯氮气。","把蜡烛熄灭后的水位变化当成氧气体积比例的精确测量。","把氧气支持燃烧说成氧气本身是供燃烧的燃料。","仅凭不支持燃烧这一点，在未限定气体种类时就认定未知气体一定是二氧化碳。","认为干冰只是普通冰，可以徒手拿取或在密闭空间随意使用。"],"core_concept":"人类活动、动物生存和植物生长都与空气有关。空气是由多种气体组成的混合物。按本册教材给出的大致体积比例，氮气约占78%，氧气约占21%，其他气体约占1%；图中其他气体包括稀有气体约0.94%、二氧化碳约0.03%、水蒸气和杂质约0.03%，这些是本教材的近似示意数据，不宜理解为任何地点和时刻都不变。氧气支持燃烧；在本单元讨论的通常条件下，二氧化碳既不燃烧也不支持燃烧。瓶内蜡烛实验可以观察火焰熄灭、水位变化及剩余气体对木条燃烧的作用，但不能据此精确测定氧气比例或确认全部成分。氧气可用于供氧和助燃；氮气可用于保护食品、制氮肥等；二氧化碳可用于制作碳酸饮料、制冷、适量补充以提高作物产量和作为灭火剂。干冰是固态二氧化碳，有冻伤和在较密闭空间造成窒息的风险。","key_formula":"","point":"空气的成分","tips":"先记录现象，再说明能由现象支持哪些推想，不把推想写成已经测得的事实。比较气体用途时联系性质，但不能认为一种用途只可能使用一种气体。氧气瓶要避免油脂接触、高温、暴晒和撞击；二氧化碳储罐也要远离高温、热源和火源。学生不自行操作高压气瓶、干冰或明火。拓展时可查阅科学家探索空气成分的历程，记录探索方法与证据，不把现代比例当成一次实验就得到的结论。"}},"chestSlot":null,"nextLessonId":"science-g5up-54-qingdao-u2-kp2"}]

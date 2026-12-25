@@ -1,0 +1,99 @@
+{
+  "id": "g3down-54-qingdao-u4-kp3",
+  "title": "用小数表示金额",
+  "bookId": "g3down-54-qingdao",
+  "unitNumber": 4,
+  "unitTitle": "四 家居中的学问——小数的初步认识",
+  "kpIndex": 2,
+  "kpTotal": 9,
+  "questions": [
+    {
+      "answer": "0.3元",
+      "difficulty": 1,
+      "explanation": "3角是3/10元，写成小数是0.3元。",
+      "knowledge_point": "用小数表示金额",
+      "options": [
+        "0.3元",
+        "0.03元",
+        "3元",
+        "3.3元"
+      ],
+      "question": "3角用元作单位表示，下面哪一个正确？",
+      "type": "choice",
+      "id": 40013,
+      "score": 10
+    },
+    {
+      "answer": "0.08元",
+      "difficulty": 1,
+      "explanation": "8分是8/100元，即0.08元；0.8元表示8角。",
+      "knowledge_point": "用小数表示金额",
+      "options": [
+        "0.18元",
+        "0.8元",
+        "0.08元",
+        "8元"
+      ],
+      "question": "8分用元作单位表示，下面哪一个正确？",
+      "type": "choice",
+      "id": 40014,
+      "score": 10
+    },
+    {
+      "answer": "2.4",
+      "difficulty": 1,
+      "explanation": "2元4角中，2表示整元数，小数点后的4表示4角，写作2.4元。",
+      "knowledge_point": "用小数表示金额",
+      "options": [],
+      "question": "2元4角等于多少元？填写准确的小数数值，不带单位。",
+      "type": "calculation",
+      "id": 40015,
+      "score": 10
+    },
+    {
+      "answer": "6",
+      "difficulty": 1,
+      "explanation": "0.6元是6/10元，也就是6角。",
+      "knowledge_point": "用小数表示金额",
+      "options": [],
+      "question": "0.6元等于多少角？填写准确的整数数值，不带单位。",
+      "type": "calculation",
+      "id": 40016,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "10.2元的整数部分10表示10元，小数点后的2表示2角。",
+      "knowledge_point": "用小数表示金额",
+      "options": [],
+      "question": "判断：10.2元就是10元2角。",
+      "type": "true_false",
+      "id": 40017,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "0.09元是9分，9角应写作0.9元。",
+      "knowledge_point": "用小数表示金额",
+      "options": [],
+      "question": "判断：0.09元就是9角。",
+      "type": "true_false",
+      "id": 40018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把角和分混淆，将几分写成零点几元。",
+      "金额不足1元时漏写小数点前的0。",
+      "表示几元零几分时，漏写表示没有整角的0。",
+      "把以元为单位的小数直接当作角数或分数。"
+    ],
+    "core_concept": "1元等于10角，也等于100分。用元作单位时，1角是0.1元，1分是0.01元。几元几角可以写成一位小数；表示到分时，可以写成两位小数，小数点后第一位对应角，第二位对应分。例如3元2角写作3.2元，3元零2分写作3.02元。本课只学习金额的表示与换写，不学习小数乘除法。",
+    "key_formula": "1元＝10角＝100分；1角＝0.1元；1分＝0.01元。",
+    "point": "用小数表示金额",
+    "tips": "先认清题目单位是元、角还是分。用元作单位时，没有整元要写0；写到分时，没有整角也要在相应位置写0。换写前后应表示同样多的钱。"
+  }
+}

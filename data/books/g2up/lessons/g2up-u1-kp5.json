@@ -1,0 +1,103 @@
+{
+  "id": "g2up-u1-kp5",
+  "title": "米的认识 with 单位换算",
+  "bookId": "g2up",
+  "unitNumber": 1,
+  "unitTitle": "长度单位",
+  "kpIndex": 4,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "100",
+      "difficulty": 1,
+      "explanation": "1米等于100厘米，所以空格里填100。",
+      "knowledge_point": "米的认识 with 单位换算",
+      "options": [],
+      "question": "1米=___厘米。（只填一个数字）",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 19
+    },
+    {
+      "answer": "米",
+      "difficulty": 1,
+      "explanation": "操场一圈的长度较长，用米表示更合适；厘米通常用来表示较短的长度。",
+      "knowledge_point": "米的认识 with 单位换算",
+      "options": [
+        "厘米",
+        "米",
+        "千克",
+        "小时"
+      ],
+      "question": "测量校园操场一圈的长度，选用哪种单位比较合适？",
+      "score": 5,
+      "type": "choice",
+      "id": 28
+    },
+    {
+      "answer": "300",
+      "difficulty": 2,
+      "explanation": "1米等于100厘米，3米是3个100厘米，因此3米等于300厘米。",
+      "knowledge_point": "米的认识 with 单位换算",
+      "options": [],
+      "question": "3米=___厘米。（只填一个数字）",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 29
+    },
+    {
+      "answer": "这张纸条长100厘米。",
+      "difficulty": 2,
+      "explanation": "题目给出纸条长1米。因为1米等于100厘米，所以这张纸条也长100厘米。",
+      "knowledge_point": "米的认识 with 单位换算",
+      "options": [
+        "这张纸条长10厘米。",
+        "这张纸条长100厘米。",
+        "这张纸条长1厘米。",
+        "这张纸条长100米。"
+      ],
+      "question": "一张纸条长1米。下面哪句话说得对？",
+      "score": 5,
+      "type": "choice",
+      "id": 30
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "1米等于100厘米。100厘米大于90厘米，所以1米比90厘米长，题目中的说法不正确，应判断为错。",
+      "knowledge_point": "米的认识 with 单位换算",
+      "options": [],
+      "question": "判断：1米比90厘米短。答案只写“对”或“错”。",
+      "score": 5,
+      "type": "true_false",
+      "id": 31
+    },
+    {
+      "answer": "小红",
+      "difficulty": 2,
+      "explanation": "1米等于100厘米。小明的绳子长90厘米，小红的绳子长1米，也就是100厘米。因为100厘米大于90厘米，所以小红的绳子长。",
+      "knowledge_point": "米的认识 with 单位换算",
+      "options": [
+        "小明",
+        "小红",
+        "两人一样长",
+        "无法比较"
+      ],
+      "question": "小明的绳子长90厘米，小红的绳子长1米。谁的绳子长？",
+      "score": 5,
+      "type": "choice",
+      "id": 32
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把1米记成10厘米；正确关系是1米=100厘米。",
+      "只比较数字、不看单位；比较前应先把长度换成相同单位。",
+      "给长度选单位时不考虑物体的实际长短；较长的长度常用米，较短的长度常用厘米。"
+    ],
+    "core_concept": "米和厘米都是长度单位。米常用来表示较长的长度，厘米常用来表示较短的长度。1米等于100厘米，同一长度可以用米或厘米表示。比如，2米等于200厘米。",
+    "key_formula": "1米=100厘米；几米换算成厘米时，用米数乘100。",
+    "point": "米的认识 with 单位换算",
+    "tips": "先看题目要用什么单位，再根据1米=100厘米换算。比较两段长度时，先统一单位，再比较数值。"
+  }
+}

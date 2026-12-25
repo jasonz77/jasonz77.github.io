@@ -1,0 +1,101 @@
+{
+  "id": "english-g4down-u3-kp12",
+  "title": "Weather asking",
+  "bookId": "english-g4down",
+  "unitNumber": 3,
+  "unitTitle": "Weather",
+  "kpIndex": 11,
+  "kpTotal": 16,
+  "questions": [
+    {
+      "answer": "whats",
+      "difficulty": 2,
+      "explanation": "完整句子是 “What’s the weather like today?”，空格处填写 What’s。按题目要求使用小写且不写标点，因此答案为 whats。",
+      "knowledge_point": "Weather asking",
+      "options": [],
+      "question": "____ the weather like today?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 19
+    },
+    {
+      "answer": "What’s the weather like today?",
+      "difficulty": 1,
+      "explanation": "“今天天气怎么样？”可以问 “What’s the weather like today?”。What’s 是 what is 的缩写，不能漏掉撇号。",
+      "knowledge_point": "Weather asking",
+      "options": [
+        "What’s the weather like today?",
+        "What the weather like today?",
+        "How weather is today?",
+        "What’s the weather today like it?"
+      ],
+      "question": "选出询问“今天天气怎么样？”的正确句子。",
+      "score": 5,
+      "type": "choice",
+      "id": 75
+    },
+    {
+      "answer": "How’s the weather today?",
+      "difficulty": 1,
+      "explanation": "询问天气还可以说 “How’s the weather today?”，意思是“今天天气怎么样？”",
+      "knowledge_point": "Weather asking",
+      "options": [
+        "What’s the weather today?",
+        "How’s the weather today?",
+        "Where’s the weather today?"
+      ],
+      "question": "选出正确的天气问句。",
+      "score": 5,
+      "type": "choice",
+      "id": 76
+    },
+    {
+      "answer": "sunny",
+      "difficulty": 1,
+      "explanation": "sunny 意为“晴朗的”，常用来描述天气：It’s sunny.",
+      "knowledge_point": "Weather asking",
+      "options": [],
+      "question": "It’s ____ today.（今天阳光明媚。）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 77
+    },
+    {
+      "answer": "cloudy",
+      "difficulty": 2,
+      "explanation": "cloudy 意为“多云的”。描述天气时可以说 “It’s cloudy.”",
+      "knowledge_point": "Weather asking",
+      "options": [
+        "cloudy",
+        "windy",
+        "rainy"
+      ],
+      "question": "天空中有许多云，可以说：It’s ____.",
+      "score": 5,
+      "type": "choice",
+      "id": 78
+    },
+    {
+      "answer": "It’s rainy.",
+      "difficulty": 2,
+      "explanation": "rainy 意为“下雨的”。回答天气问句时可以用 “It’s + 天气形容词”，所以答案是 “It’s rainy.”",
+      "knowledge_point": "Weather asking",
+      "options": [],
+      "question": "用 rainy 回答：What’s the weather like today?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 79
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "忘记在 What 后使用 is。",
+      "把 What's 拼成 whats；注意撇号表示缩写。",
+      "混淆询问天气的 What’s the weather like? 和询问天气状况的 How’s the weather?；两种问法都常用。"
+    ],
+    "core_concept": "询问天气时，可以说 “What’s the weather like today?”（今天天气怎么样？）或 “How’s the weather today?”（今天天气怎么样？）。回答时可说 “It’s sunny.”（天气晴朗。）或 “It’s rainy.”（下雨。）等。",
+    "key_formula": "What’s the weather like (today)? — It’s + 天气形容词.\nHow’s the weather (today)? — It’s + 天气形容词.",
+    "point": "Weather asking",
+    "tips": "What's 是 what is 的缩写；问句中的 like 表示“怎么样”。描述天气时，sunny、rainy、cloudy、windy 等形容词常放在 It’s 后面。"
+  }
+}

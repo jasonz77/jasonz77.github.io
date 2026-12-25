@@ -1,0 +1,104 @@
+{
+  "id": "g1down-54-qingdao-u2-kp1",
+  "title": "数到100",
+  "bookId": "g1down-54-qingdao",
+  "unitNumber": 2,
+  "unitTitle": "二 丰收了——100以内数的认识",
+  "kpIndex": 0,
+  "kpTotal": 9,
+  "questions": [
+    {
+      "answer": "40",
+      "difficulty": 1,
+      "explanation": "1个1个地往后数，39之后是40。",
+      "knowledge_point": "数到100",
+      "options": [
+        "39",
+        "40",
+        "41",
+        "38"
+      ],
+      "question": "1个1个地往后数，39后面的第一个数是多少？",
+      "type": "choice",
+      "id": 20001,
+      "score": 10
+    },
+    {
+      "answer": "100",
+      "difficulty": 1,
+      "explanation": "99个一再添1个一就是100个一，也就是1个百。",
+      "knowledge_point": "数到100",
+      "options": [
+        "100",
+        "98",
+        "90",
+        "99"
+      ],
+      "question": "已有99根小棒，再添1根，一共有多少根？",
+      "type": "choice",
+      "id": 20002,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "每10个一组成1个十，所以10个一合起来是1个十。",
+      "knowledge_point": "数到100",
+      "options": [],
+      "question": "判断：10个一合起来是1个十。",
+      "type": "true_false",
+      "id": 20003,
+      "score": 10
+    },
+    {
+      "answer": "63",
+      "difficulty": 2,
+      "explanation": "从59接着数4次，依次是60、61、62、63。",
+      "knowledge_point": "数到100",
+      "options": [
+        "60",
+        "62",
+        "63",
+        "64"
+      ],
+      "question": "从59开始，每次往后数1个，接着数4次，不把59算作一次，最后数到多少？",
+      "type": "choice",
+      "id": 20004,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "89后面应是90，再后面才是91，原来的数法漏掉了90。",
+      "knowledge_point": "数到100",
+      "options": [],
+      "question": "判断：1个1个地往后数，88、89、91、92的数法没有漏数。",
+      "type": "true_false",
+      "id": 20005,
+      "score": 10
+    },
+    {
+      "answer": "90",
+      "difficulty": 1,
+      "explanation": "9个十就是九十，写作90。",
+      "knowledge_point": "数到100",
+      "options": [],
+      "question": "9个十合起来是多少？填整数。",
+      "type": "calculation",
+      "id": 20006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "跨整十数数时漏数，例如把59后面的数数成61。",
+      "把99后面的数仍当作两位数。",
+      "把10个一是十和10个十是一百混淆。",
+      "接着数时没有分清起始数是否计入次数。"
+    ],
+    "core_concept": "100以内可以1个1个地顺着数，后一个数比前一个数多1。遇到29、39、49等数，再往后数1个就到下一个整十数；99后面是100。10个一是1个十，10个十是1个百。用小棒或计数器操作时，个位满十要换成1个十，十位满十要换成1个百。",
+    "key_formula": "10个一＝1个十；10个十＝1个百。",
+    "point": "数到100",
+    "tips": "跨整十时放慢一点，先确认个位已经满十。数到99再添1就是100。本课数数不超过100；可以用成捆小棒检查有没有漏数。"
+  }
+}

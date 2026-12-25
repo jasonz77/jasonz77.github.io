@@ -1,0 +1,116 @@
+{
+  "id": "english-g5up-jingtong-2026-u2-kp3",
+  "title": "询问与介绍职业",
+  "bookId": "english-g5up-jingtong-2026",
+  "unitNumber": 2,
+  "unitTitle": "Jobs",
+  "kpIndex": 2,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "id": 20016,
+      "type": "choice",
+      "question": "想问朋友爸爸的职业，应该说什么？",
+      "options": [
+        "Whose bag is it?",
+        "What is your father’s job?",
+        "Are you from Egypt?",
+        "Where is your pencil?"
+      ],
+      "answer": "What is your father’s job?",
+      "explanation": "What is your father’s job? 询问爸爸从事什么职业。",
+      "knowledge_point": "询问与介绍职业",
+      "difficulty": 1,
+      "score": 10
+    },
+    {
+      "id": 20017,
+      "type": "choice",
+      "question": "Leo 的妈妈是作家，哪句介绍正确？",
+      "options": [
+        "She is a write.",
+        "She is a writer.",
+        "She is writer a.",
+        "She are a writer."
+      ],
+      "answer": "She is a writer.",
+      "explanation": "作家是 writer；She 后使用 is，单个职业前用 a。",
+      "knowledge_point": "询问与介绍职业",
+      "difficulty": 1,
+      "score": 10
+    },
+    {
+      "id": 20018,
+      "type": "choice",
+      "question": "补全问答：Is she a reporter? — Yes, ____.",
+      "options": [
+        "she am",
+        "she is",
+        "she do",
+        "she are"
+      ],
+      "answer": "she is",
+      "explanation": "以 Is she 开头的一般疑问句，肯定回答用 Yes, she is。",
+      "knowledge_point": "询问与介绍职业",
+      "difficulty": 1,
+      "score": 10
+    },
+    {
+      "id": 20019,
+      "type": "choice",
+      "question": "He is a driver. 这里介绍的是什么？",
+      "options": [
+        "身高",
+        "物品归属",
+        "国籍",
+        "职业"
+      ],
+      "answer": "职业",
+      "explanation": "driver 是司机，句子介绍他的职业。",
+      "knowledge_point": "询问与介绍职业",
+      "difficulty": 1,
+      "score": 10
+    },
+    {
+      "id": 20020,
+      "type": "choice",
+      "question": "补全句子：My mother ____ a nurse.",
+      "options": [
+        "am",
+        "be",
+        "is",
+        "are"
+      ],
+      "answer": "is",
+      "explanation": "My mother 是第三人称单数，使用 is。",
+      "knowledge_point": "询问与介绍职业",
+      "difficulty": 1,
+      "score": 10
+    },
+    {
+      "id": 20021,
+      "type": "choice",
+      "question": "你的爸爸是工人，应该怎样介绍？",
+      "options": [
+        "My father is a work.",
+        "My father is a worker.",
+        "My father are a worker.",
+        "My father is a factory."
+      ],
+      "answer": "My father is a worker.",
+      "explanation": "worker 表示工人，factory 表示工厂。",
+      "knowledge_point": "询问与介绍职业",
+      "difficulty": 1,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "point": "询问与介绍职业",
+    "core_concept": "用 What is ... job? 询问职业，用 He is a ... 或 She is a ... 回答。",
+    "key_formula": "",
+    "tips": "单个职业名词通常带 a 或 an；职业与工作地点不同。",
+    "common_mistakes": [
+      "单个职业名词通常带 a 或 an；职业与工作地点不同。"
+    ]
+  }
+}

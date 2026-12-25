@@ -1,0 +1,195 @@
+{
+  "id": "g1up-u1-kp1",
+  "title": "数一数，认一认",
+  "bookId": "g1up",
+  "unitNumber": 1,
+  "unitTitle": "准备课",
+  "kpIndex": 0,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "id": 1001,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 1,
+      "knowledge_point": "数一数，认一认",
+      "question": "一共有几个苹果？",
+      "options": [
+        "4",
+        "2",
+        "3"
+      ],
+      "answer": "3",
+      "explanation": "每个只数一次，最后数到3，一共有3个苹果。",
+      "numberTask": {
+        "stage": "guided",
+        "visual": {
+          "kind": "count",
+          "count": 3,
+          "emoji": "🍎",
+          "label": "苹果",
+          "layout": "line"
+        },
+        "hints": [
+          "点过的做个记号，每个只数一次。",
+          "从一个角开始，点一个数一个，最后数到几就是几个。"
+        ]
+      }
+    },
+    {
+      "id": 1002,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 1,
+      "knowledge_point": "数一数，认一认",
+      "question": "一共有几个苹果？",
+      "options": [
+        "6",
+        "4",
+        "5"
+      ],
+      "answer": "5",
+      "explanation": "每个只数一次，最后数到5，一共有5个苹果。",
+      "numberTask": {
+        "stage": "independent",
+        "visual": {
+          "kind": "count",
+          "count": 5,
+          "emoji": "🍎",
+          "label": "苹果",
+          "layout": "scatter"
+        },
+        "hints": [
+          "点过的做个记号，每个只数一次。",
+          "从一个角开始，点一个数一个，最后数到几就是几个。"
+        ]
+      }
+    },
+    {
+      "id": 1003,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 1,
+      "knowledge_point": "数一数，认一认",
+      "question": "一共有几个苹果？",
+      "options": [
+        "5",
+        "6",
+        "4"
+      ],
+      "answer": "5",
+      "explanation": "每个只数一次，最后数到5，一共有5个苹果。",
+      "numberTask": {
+        "stage": "independent",
+        "visual": {
+          "kind": "count",
+          "count": 5,
+          "emoji": "🍎",
+          "label": "苹果",
+          "layout": "line"
+        },
+        "hints": [
+          "点过的做个记号，每个只数一次。",
+          "从一个角开始，点一个数一个，最后数到几就是几个。"
+        ]
+      }
+    },
+    {
+      "id": 1004,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 1,
+      "knowledge_point": "数一数，认一认",
+      "question": "一共有几个苹果？",
+      "options": [
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": "8",
+      "explanation": "每个只数一次，最后数到8，一共有8个苹果。",
+      "numberTask": {
+        "stage": "independent",
+        "visual": {
+          "kind": "count",
+          "count": 8,
+          "emoji": "🍎",
+          "label": "苹果",
+          "layout": "frame"
+        },
+        "hints": [
+          "点过的做个记号，每个只数一次。",
+          "从一个角开始，点一个数一个，最后数到几就是几个。"
+        ]
+      }
+    },
+    {
+      "id": 1005,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "数一数，认一认",
+      "question": "一共有几只小鸟？",
+      "options": [
+        "6",
+        "7",
+        "5"
+      ],
+      "answer": "6",
+      "explanation": "每个只数一次，最后数到6，一共有6只小鸟。",
+      "numberTask": {
+        "stage": "transfer",
+        "visual": {
+          "kind": "count",
+          "count": 6,
+          "emoji": "🐦",
+          "label": "小鸟",
+          "layout": "scatter"
+        },
+        "hints": [
+          "点过的做个记号，每个只数一次。",
+          "从一个角开始，点一个数一个，最后数到几就是几个。"
+        ]
+      }
+    },
+    {
+      "id": 1006,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "数一数，认一认",
+      "question": "一共有几只小鸟？",
+      "options": [
+        "8",
+        "9",
+        "10"
+      ],
+      "answer": "10",
+      "explanation": "每个只数一次，最后数到10，一共有10只小鸟。",
+      "numberTask": {
+        "stage": "transfer",
+        "visual": {
+          "kind": "count",
+          "count": 10,
+          "emoji": "🐦",
+          "label": "小鸟",
+          "layout": "frame"
+        },
+        "hints": [
+          "点过的做个记号，每个只数一次。",
+          "从一个角开始，点一个数一个，最后数到几就是几个。"
+        ]
+      }
+    }
+  ],
+  "knowledge": {
+    "point": "数一数，认一认",
+    "core_concept": "一个不漏地数到10，把物体和数字对起来。",
+    "key_formula": "点一个，数一个；最后数到几，就是几个。",
+    "tips": "可以自己试，也可以点“给我一点提示”。学会以后换一种情境再练。",
+    "common_mistakes": [
+      "物体摆得疏或密，数量不会变。"
+    ]
+  },
+  "legacyPracticeLessonId": "g1up-u1-kp4"
+}

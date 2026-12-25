@@ -1,0 +1,117 @@
+{
+  "id": "g3up-beishida-2026-u1-kp2",
+  "title": "买文具",
+  "bookId": "g3up-beishida-2026",
+  "unitNumber": 1,
+  "unitTitle": "混合运算",
+  "kpIndex": 1,
+  "kpTotal": 3,
+  "questions": [
+    {
+      "type": "choice",
+      "question": "计算：72÷6+7=？",
+      "options": [
+        "29",
+        "19",
+        "18",
+        "21"
+      ],
+      "answer": "19",
+      "explanation": "先算除法72÷6=12，再加7得19。",
+      "knowledge_point": "买文具",
+      "difficulty": 1,
+      "score": 10,
+      "id": 10101
+    },
+    {
+      "type": "choice",
+      "question": "计算：64÷4+5=？",
+      "options": [
+        "21",
+        "31",
+        "23",
+        "20"
+      ],
+      "answer": "21",
+      "explanation": "先算除法64÷4=16，再加5得21。",
+      "knowledge_point": "买文具",
+      "difficulty": 1,
+      "score": 10,
+      "id": 10102
+    },
+    {
+      "type": "choice",
+      "question": "计算：72÷6+6=？",
+      "options": [
+        "17",
+        "20",
+        "18",
+        "28"
+      ],
+      "answer": "18",
+      "explanation": "先算除法72÷6=12，再加6得18。",
+      "knowledge_point": "买文具",
+      "difficulty": 1,
+      "score": 10,
+      "id": 10103
+    },
+    {
+      "type": "choice",
+      "question": "计算：64÷6+7=？",
+      "options": [
+        "19",
+        "27",
+        "16",
+        "17"
+      ],
+      "answer": "17",
+      "explanation": "先算除法64÷6=10，再加7得17。",
+      "knowledge_point": "买文具",
+      "difficulty": 1,
+      "score": 10,
+      "id": 10104
+    },
+    {
+      "type": "choice",
+      "question": "计算：64÷4+6=？",
+      "options": [
+        "21",
+        "24",
+        "22",
+        "32"
+      ],
+      "answer": "22",
+      "explanation": "先算除法64÷4=16，再加6得22。",
+      "knowledge_point": "买文具",
+      "difficulty": 1,
+      "score": 10,
+      "id": 10105
+    },
+    {
+      "type": "choice",
+      "question": "计算：48÷6+3=？",
+      "options": [
+        "11",
+        "13",
+        "10",
+        "21"
+      ],
+      "answer": "11",
+      "explanation": "先算除法48÷6=8，再加3得11。",
+      "knowledge_point": "买文具",
+      "difficulty": 1,
+      "score": 10,
+      "id": 10106
+    }
+  ],
+  "knowledge": {
+    "point": "买文具",
+    "core_concept": "本课学习买文具，结合教材情境理解方法并能解决简单问题。",
+    "key_formula": "见教材例题",
+    "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+    "common_mistakes": [
+      "没有读清题目条件就列式。",
+      "计算后忘记检查或写单位。"
+    ]
+  }
+}

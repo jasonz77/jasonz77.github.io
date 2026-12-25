@@ -1,0 +1,104 @@
+{
+  "id": "english-g5down-u5-kp2",
+  "title": "询问物品归属 (Whose句型)",
+  "bookId": "english-g5down",
+  "unitNumber": 5,
+  "unitTitle": "Whose dog is it?",
+  "kpIndex": 1,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "Whose 的意思是“谁的”；Who's 通常是 who is 或 who has 的缩写。",
+      "knowledge_point": "询问物品归属 (Whose句型)",
+      "options": [],
+      "question": "“Whose”的意思是“那是谁”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "Whose",
+      "difficulty": 1,
+      "explanation": "句意是“这是谁的帽子？”询问物品属于谁要用 Whose。",
+      "knowledge_point": "询问物品归属 (Whose句型)",
+      "options": [
+        "Who",
+        "What",
+        "Whose",
+        "Where"
+      ],
+      "question": "— ________ hat is this? — It's Mike's.",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "yours",
+      "difficulty": 2,
+      "explanation": "yours 是名词性物主代词，可以单独使用，表示“你们的”。your 是形容词性物主代词，后面还要接名词。",
+      "knowledge_point": "询问物品归属 (Whose句型)",
+      "options": [
+        "you",
+        "yours",
+        "your",
+        "mine"
+      ],
+      "question": "— Are these ________? — Yes, they're ours.",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "Whose",
+      "difficulty": 2,
+      "explanation": "句意是“这些是谁的钢笔？它们是她的。”询问归属用 Whose，句首首字母要大写。",
+      "knowledge_point": "询问物品归属 (Whose句型)",
+      "options": [],
+      "question": "___ pens are these? They are hers.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 19
+    },
+    {
+      "answer": "Whose is it?",
+      "difficulty": 1,
+      "explanation": "Whose 放在句首，后接 is it，构成“它是谁的？”",
+      "knowledge_point": "询问物品归属 (Whose句型)",
+      "options": [
+        "is",
+        "Whose",
+        "it",
+        "?"
+      ],
+      "question": "连词成句：is / Whose / it / ?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "They are Lily's.",
+      "difficulty": 2,
+      "explanation": "these 指复数物品，所以用 They are；Lily's 表示“莉莉的”。",
+      "knowledge_point": "询问物品归属 (Whose句型)",
+      "options": [],
+      "question": "根据提示写出答句：Whose books are these?（Lily）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 24
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "Whose 意为“谁的”，用于询问物品属于谁；Who's 是 who is 或 who has 的缩写，意思不同。",
+      "Whose 后面可以直接接名词，如 Whose hat is this?",
+      "your、my 等形容词性物主代词后面要接名词；yours、mine 等名词性物主代词可以单独使用。",
+      "回答物品归属时，单数可用 It's + 名词所有格或物主代词；复数可用 They're + 名词所有格或物主代词。"
+    ],
+    "core_concept": "Whose 用来询问物品属于谁，常见句型有“Whose + 名词 + is/are + this/that/these/those?”和“Whose is this/that?”。回答时可说“It's + 人名+'s.”“It's mine/yours/his/hers/ours/theirs.”；复数物品则用“They're + ...”。",
+    "key_formula": "Whose + 名词 + is/are + 指示代词?；Whose + is/are + 指示代词?；回答：It's/They're + 名词所有格或名词性物主代词。",
+    "point": "询问物品归属 (Whose句型)",
+    "tips": "先看要询问的是“谁的”，再用 Whose；接着根据物品数量选择 is 或 are。回答时也要注意单复数，并区分 your + 名词与 yours 单独使用。"
+  }
+}

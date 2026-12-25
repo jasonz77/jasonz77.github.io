@@ -1,0 +1,99 @@
+{
+  "id": "g2down-54-qingdao-u3-kp5",
+  "title": "三位数不退位减法",
+  "bookId": "g2down-54-qingdao",
+  "unitNumber": 3,
+  "unitTitle": "三 勤劳的小蜜蜂——万以内的加减法（一）",
+  "kpIndex": 4,
+  "kpTotal": 14,
+  "questions": [
+    {
+      "answer": "322",
+      "difficulty": 1,
+      "explanation": "个位9−7=2，十位6−4=2，百位5−2=3，所以差是322。",
+      "knowledge_point": "三位数不退位减法",
+      "options": [],
+      "question": "计算569−247。",
+      "type": "calculation",
+      "id": 30025,
+      "score": 10
+    },
+    {
+      "answer": "365",
+      "difficulty": 1,
+      "explanation": "个位7−2=5，十位8−2=6，百位6−3=3，所以差是365。",
+      "knowledge_point": "三位数不退位减法",
+      "options": [],
+      "question": "计算687−322。",
+      "type": "calculation",
+      "id": 30026,
+      "score": 10
+    },
+    {
+      "answer": "308",
+      "difficulty": 2,
+      "explanation": "个位8−0=8，十位2−2=0，百位5−2=3，所以差是308，中间的0不能漏写。",
+      "knowledge_point": "三位数不退位减法",
+      "options": [],
+      "question": "计算528−220。",
+      "type": "calculation",
+      "id": 30027,
+      "score": 10
+    },
+    {
+      "answer": "十位",
+      "difficulty": 1,
+      "explanation": "47中的4表示4个十，应写在被减数十位上的8下面。",
+      "knowledge_point": "三位数不退位减法",
+      "options": [
+        "十位",
+        "百位",
+        "个位",
+        "千位"
+      ],
+      "question": "用竖式计算986−47时，减数47中的4应与被减数的哪个数位对齐？",
+      "type": "choice",
+      "id": 30028,
+      "score": 10
+    },
+    {
+      "answer": "768−423",
+      "difficulty": 2,
+      "explanation": "768−423的个位8≥3、十位6≥2、百位7≥4，各位都够减。其余三题分别存在个位或十位不够减的情况。",
+      "knowledge_point": "三位数不退位减法",
+      "options": [
+        "768−423",
+        "753−428",
+        "642−351",
+        "581−236"
+      ],
+      "question": "下面哪一道算式的每个数位都够减，不需要退位？",
+      "type": "choice",
+      "id": 30029,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "个位6−4=2，十位7−2=5，百位8−0=8，所以876−24=852，不是652。",
+      "knowledge_point": "三位数不退位减法",
+      "options": [],
+      "question": "判断：876−24=652。",
+      "type": "true_false",
+      "id": 30030,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "相同数位没有对齐，把十位上的数减到百位上。",
+      "减数是两位数时，把被减数百位上的数字也减掉。",
+      "某个数位相减得0时漏写0，改变了其他数字的数位。",
+      "看到被减数较大就认为一定不用退位，没有逐位检查。"
+    ],
+    "core_concept": "求两个数量相差多少，或从原有数量中去掉一部分求剩余数量，通常用减法。三位数不退位减法中，被减数每个数位上的数字都不小于减数对应数位上的数字。列竖式时，相同数位对齐，从个位算起，逐位相减。减数是两位数时，百位可看作0。例如684−52=632；560−230=330，末尾的0要保留。",
+    "key_formula": "",
+    "point": "三位数不退位减法",
+    "tips": "先逐位检查是否够减，再列竖式。差的中间或末尾有0时要按数位写好；求相差数量时，要用较大的数量减较小的数量。"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "id": "g1down-2026-u5-kp2",
+  "title": "两位数减一位数（退位）的笔算",
+  "bookId": "g1down-2026",
+  "unitNumber": 5,
+  "unitTitle": "100以内的笔算加、减法",
+  "kpIndex": 1,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "15",
+      "difficulty": 1,
+      "explanation": "个位4不够减9，从十位退1。14减9得5，十位剩1，结果是15。",
+      "knowledge_point": "两位数减一位数（退位）的笔算",
+      "options": [
+        "35",
+        "15",
+        "14",
+        "25"
+      ],
+      "question": "用竖式计算：24－9＝？",
+      "type": "choice",
+      "id": 50007,
+      "score": 10
+    },
+    {
+      "answer": "24",
+      "difficulty": 1,
+      "explanation": "个位不够减，从十位退1。12减8得4，十位剩2，结果是24。",
+      "knowledge_point": "两位数减一位数（退位）的笔算",
+      "options": [
+        "34",
+        "24",
+        "14",
+        "26"
+      ],
+      "question": "用竖式计算：32－8＝？",
+      "type": "choice",
+      "id": 50008,
+      "score": 10
+    },
+    {
+      "answer": "54",
+      "difficulty": 2,
+      "explanation": "个位不够减，从十位退1。13减9得4，十位剩5，结果是54。",
+      "knowledge_point": "两位数减一位数（退位）的笔算",
+      "options": [
+        "64",
+        "53",
+        "44",
+        "54"
+      ],
+      "question": "用竖式计算：63－9＝？",
+      "type": "choice",
+      "id": 50009,
+      "score": 10
+    },
+    {
+      "answer": "45",
+      "difficulty": 2,
+      "explanation": "送出后剩下的支数是54－9。个位退位后算14－9＝5，十位剩4，还剩45支。",
+      "knowledge_point": "两位数减一位数（退位）的笔算",
+      "options": [
+        "46",
+        "45",
+        "35",
+        "55"
+      ],
+      "question": "盒子里有54支彩笔，送给同学9支。还剩多少支？",
+      "type": "choice",
+      "id": 50010,
+      "score": 10
+    },
+    {
+      "answer": "38",
+      "difficulty": 2,
+      "explanation": "拿走后剩下的个数是46－8。个位退位后算16－8＝8，十位剩3，还剩38个。",
+      "knowledge_point": "两位数减一位数（退位）的笔算",
+      "options": [
+        "38",
+        "28",
+        "48",
+        "36"
+      ],
+      "question": "篮子里有46个苹果，拿走8个。还剩多少个？",
+      "type": "choice",
+      "id": 50011,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "个位2不够减7，从十位退1。12减7得5，十位剩4，结果是45。",
+      "knowledge_point": "两位数减一位数（退位）的笔算",
+      "options": [],
+      "question": "小青算52－7。她说：“个位不够减，从十位退1，结果是45。”她说得对吗？",
+      "type": "true_false",
+      "id": 50012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "个位不够减时忘记从十位退1。",
+      "十位退1后，计算十位时忘记少了1。",
+      "把退来的1个十当作1个一。"
+    ],
+    "core_concept": "相同数位对齐，从个位减起。个位不够减时，从十位退1作10，与原来的个位数合起来再减。",
+    "key_formula": "个位不够减：从十位退1，个位加10后再减。",
+    "point": "两位数减一位数（退位）的笔算",
+    "tips": "一位数与个位对齐。退1个十，个位多10，十位少1。"
+  }
+}

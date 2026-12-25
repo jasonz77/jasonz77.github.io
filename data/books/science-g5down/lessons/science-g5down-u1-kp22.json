@@ -1,0 +1,101 @@
+{
+  "id": "science-g5down-u1-kp22",
+  "title": "植物生长",
+  "bookId": "science-g5down",
+  "unitNumber": 1,
+  "unitTitle": "生物与环境",
+  "kpIndex": 21,
+  "kpTotal": 28,
+  "questions": [
+    {
+      "answer": "必须有",
+      "difficulty": 2,
+      "explanation": "种子发芽不一定需要光，但绿豆芽长成幼苗后，需要阳光进行光合作用，制造生长所需的养料。",
+      "knowledge_point": "植物生长",
+      "options": [
+        "不需要",
+        "必须有",
+        "有没有都行",
+        "只在晚上需要"
+      ],
+      "question": "绿豆芽的生长（ ）阳光。",
+      "score": 5,
+      "type": "choice",
+      "id": 17
+    },
+    {
+      "answer": "水、空气和适宜的温度",
+      "difficulty": 2,
+      "explanation": "种子发芽需要吸收水分、呼吸空气，并处在适宜的温度下；阳光通常不是种子发芽的必要条件。",
+      "knowledge_point": "植物生长",
+      "options": [
+        "水、空气和适宜的温度",
+        "阳光、肥料和土壤",
+        "只有阳光",
+        "只有肥料"
+      ],
+      "question": "种子发芽通常需要哪些条件？",
+      "score": 5,
+      "type": "choice",
+      "id": 134
+    },
+    {
+      "answer": "×",
+      "difficulty": 2,
+      "explanation": "种子发芽通常不需要阳光，但幼苗长出叶子后，需要阳光进行光合作用。",
+      "knowledge_point": "植物生长",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "种子发芽和幼苗生长都必须有阳光。",
+      "score": 5,
+      "type": "true_false",
+      "id": 135
+    },
+    {
+      "answer": "根",
+      "difficulty": 1,
+      "explanation": "植物的根通常从土壤中吸收水分和矿物质，也能帮助植物固定在土壤里。",
+      "knowledge_point": "植物生长",
+      "options": [],
+      "question": "植物通常用（ ）吸收土壤中的水分和矿物质。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 136
+    },
+    {
+      "answer": "阳光",
+      "difficulty": 1,
+      "explanation": "幼苗长出叶子后，需要阳光进行光合作用，制造生长所需的养料。",
+      "knowledge_point": "植物生长",
+      "options": [],
+      "question": "幼苗长出叶子后，需要（ ）进行光合作用。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 137
+    },
+    {
+      "answer": "适量的水、空气、适宜的温度和阳光",
+      "difficulty": 2,
+      "explanation": "植物不同生长阶段的需要有所不同。种子发芽需要水、空气和适宜的温度；幼苗生长还需要阳光。水太多可能导致土壤中的空气不足，因此浇水应适量。",
+      "knowledge_point": "植物生长",
+      "options": [],
+      "question": "植物的幼苗要健康生长，通常需要哪些基本条件？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 138
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把种子发芽和幼苗生长混为一谈：种子发芽通常不需要阳光，但幼苗生长需要光。",
+      "认为植物只需要阳光；植物生长还需要适量的水、空气和适宜的温度。",
+      "认为植物的根只负责固定植物；根还能吸收水分和矿物质。"
+    ],
+    "core_concept": "植物生长需要适宜的环境条件。种子在有水、空气和适宜温度时可以发芽，通常不需要阳光；幼苗长出叶子后，需要阳光进行光合作用，制造生长所需的养料。植物的根吸收水分和矿物质，茎支撑植物并输送水分和养料，叶片是制造养料的重要部分。",
+    "key_formula": "种子发芽：适量的水 + 空气 + 适宜的温度；幼苗生长：还需要阳光。",
+    "point": "植物生长",
+    "tips": "观察植物生长时，可以保持土壤湿润但不积水，并让幼苗获得适量阳光。若要比较阳光对生长的影响，可让两盆相同植物接受相同的水和温度，只改变光照条件，并连续观察、记录。"
+  }
+}

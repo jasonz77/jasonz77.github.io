@@ -1,0 +1,108 @@
+{
+  "id": "english-g5down-u4-kp1",
+  "title": "序数词的构成与缩写规则",
+  "bookId": "english-g5down",
+  "unitNumber": 4,
+  "unitTitle": "When is the art show?",
+  "kpIndex": 0,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "second",
+      "difficulty": 1,
+      "explanation": "2 的序数词是 second，属于特殊形式，不是按照一般规则写成 twoth。",
+      "knowledge_point": "序数词的构成与缩写规则",
+      "options": [
+        "twoth",
+        "second",
+        "twentieth",
+        "two"
+      ],
+      "question": "基数词 two 的序数词是什么？",
+      "score": 1,
+      "type": "choice",
+      "id": 24
+    },
+    {
+      "answer": "5th",
+      "difficulty": 1,
+      "explanation": "five 的序数词是 fifth，缩写为 5th。",
+      "knowledge_point": "序数词的构成与缩写规则",
+      "options": [
+        "5st",
+        "5nd",
+        "5rd",
+        "5th"
+      ],
+      "question": "序数词 fifth 的正确缩写是什么？",
+      "score": 1,
+      "type": "choice",
+      "id": 25
+    },
+    {
+      "answer": "twelfth",
+      "difficulty": 2,
+      "explanation": "twelve 变成序数词时，先把 ve 改为 f，再加 th，写作 twelfth。",
+      "knowledge_point": "序数词的构成与缩写规则",
+      "options": [
+        "twelveth",
+        "twelfth",
+        "twelvth",
+        "twelveths"
+      ],
+      "question": "基数词 twelve 的序数词是什么？",
+      "score": 1,
+      "type": "choice",
+      "id": 26
+    },
+    {
+      "answer": "thirteenth",
+      "difficulty": 2,
+      "explanation": "13 的序数词是 thirteenth。缩写时注意 13 属于特殊的 11、12、13 这一组，因此写 13th。",
+      "knowledge_point": "序数词的构成与缩写规则",
+      "options": [
+        "threeteenth",
+        "thirteenth",
+        "thirtyth",
+        "thirteenth"
+      ],
+      "question": "基数词 thirteen 的序数词是什么？",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 27
+    },
+    {
+      "answer": "20th",
+      "difficulty": 2,
+      "explanation": "twenty 变为 twentieth，缩写为 20th。以辅音字母加 y 结尾的基数词通常变 y 为 i，再加 eth。",
+      "knowledge_point": "序数词的构成与缩写规则",
+      "options": [],
+      "question": "请写出序数词 twentieth 的数字缩写：____。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 28
+    },
+    {
+      "answer": "23rd",
+      "difficulty": 2,
+      "explanation": "23 的个位是 3，且不是以 13 结尾，因此序数词缩写用 rd，写作 23rd。",
+      "knowledge_point": "序数词的构成与缩写规则",
+      "options": [],
+      "question": "学校运动会中，小明获得第二十三名。用数字和序数词缩写表示“第二十三”：____。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 29
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把序数词缩写中的字母写成与基数词末尾相同的字母，例如把 first 写成 1th。",
+      "只记住一般规律，忽略 1、2、3 的特殊变化和 11、12、13 的例外。",
+      "忘记序数词常用于表示顺序、日期或名次。"
+    ],
+    "core_concept": "序数词表示人或事物的顺序，常见形式是在基数词后加 -th；1、2、3 有特殊形式，部分词还需改变拼写。序数词的数字缩写通常由数字加序数词末尾字母组成。",
+    "key_formula": "一般：基数词 + th；1st = first，2nd = second，3rd = third。以 8 结尾的 eight 去掉 t 再加 h（eighth）；以辅音字母 + y 结尾的词，变 y 为 i 再加 eth（twentieth）。缩写：1st、2nd、3rd；其他通常为数字 + th，但 11th、12th、13th 是例外。",
+    "point": "序数词的构成与缩写规则",
+    "tips": "先认清特殊词 first、second、third，再用一般规则。注意 fifth、eighth、ninth、twelfth 和 twentieth 等拼写变化。写缩写时看数字的末两位：11、12、13 都用 th；其余数字通常看个位，1 用 st，2 用 nd，3 用 rd，其他用 th。"
+  }
+}

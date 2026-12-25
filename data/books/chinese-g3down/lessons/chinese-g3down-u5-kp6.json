@@ -1,0 +1,103 @@
+{
+  "id": "chinese-g3down-u5-kp6",
+  "title": "字音辨析",
+  "bookId": "chinese-g3down",
+  "unitNumber": 5,
+  "unitTitle": "大胆想象",
+  "kpIndex": 5,
+  "kpTotal": 15,
+  "questions": [
+    {
+      "answer": "巧克力（qiǎo）",
+      "difficulty": 1,
+      "explanation": "答案是“巧克力（qiǎo）”。“巧”读qiǎo，声母是q，韵母是iao，第三声。“关系”的“系”读xì，“馋嘴”的“馋”读chán，“甚至”的“甚”读shèn，因此其余选项标音不正确。",
+      "knowledge_point": "字音辨析",
+      "options": [
+        "巧克力（qiǎo）",
+        "关系（jì）",
+        "馋嘴（cán）",
+        "甚至（shèng）"
+      ],
+      "question": "下列各项括号内标出的第一个字的读音，正确的一项是：",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "xì",
+      "difficulty": 1,
+      "explanation": "答案是“xì”。“关系”中的“系”读xì，第四声；这里填写的是带声调的拼音。",
+      "knowledge_point": "字音辨析",
+      "options": [],
+      "question": "“关系”中的“系”读（　）。（填写带声调的拼音）",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 42
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "答案是“错”。“树梢”中的“梢”读shāo，第一声，不读第四声，所以题目中的说法不正确。",
+      "knowledge_point": "字音辨析",
+      "options": [],
+      "question": "判断：“树梢”中的“梢”读第四声。",
+      "score": 3,
+      "type": "true_false",
+      "id": 43
+    },
+    {
+      "answer": "甚至（shèn）",
+      "difficulty": 2,
+      "explanation": "答案是“甚至（shèn）”。“甚至”中的“甚”读shèn，第四声；shèng、shēn和shěn的声调都与正确读音不同。",
+      "knowledge_point": "字音辨析",
+      "options": [
+        "甚至（shèng）",
+        "甚至（shèn）",
+        "甚至（shēn）",
+        "甚至（shěn）"
+      ],
+      "question": "下列哪一项正确标出了“甚至”中“甚”的读音？",
+      "score": 5,
+      "type": "choice",
+      "id": 44
+    },
+    {
+      "answer": "dān",
+      "difficulty": 3,
+      "explanation": "答案是“dān”。“担心”中的“担”读dān，声母是d，韵母是an，第一声。按声母、韵母、声调核对，正确读音是dān。",
+      "knowledge_point": "字音辨析",
+      "options": [],
+      "question": "“担心”中的“担”读（　）。（填写带声调的拼音）",
+      "score": 4,
+      "type": "fill_blank_text",
+      "id": 45
+    },
+    {
+      "answer": "苹果（píng）",
+      "difficulty": 2,
+      "explanation": "答案是“苹果（píng）”。“苹”读píng，声母是p，韵母是ing，第二声；pǐng和pín的声调或韵母不对，bǐng的声母不对。",
+      "knowledge_point": "字音辨析",
+      "options": [
+        "苹果（pǐng）",
+        "苹果（pín）",
+        "苹果（píng）",
+        "苹果（bǐng）"
+      ],
+      "question": "下列哪一项正确标出了“苹果”中“苹”的读音？",
+      "score": 5,
+      "type": "choice",
+      "id": 46
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把“系”在“关系”中读成jì；这里读xì，第四声。",
+      "把“馋”的声母或声调读错；“馋”读chán，第二声。",
+      "把“甚”误读成shèng；“甚至”中的“甚”读shèn，第四声。"
+    ],
+    "core_concept": "字音辨析是根据字所在的词语，核对声母、韵母和声调是否正确。例如，“关系”的“系”读xì，“树梢”的“梢”读shāo，“担心”的“担”读dān。",
+    "key_formula": "辨读方法：找出要辨析的字；把字放回词语中；核对声母、韵母和声调。比较读音时，可按声母、韵母、声调的顺序检查。",
+    "point": "字音辨析",
+    "tips": "读词语时要结合具体语境，不只看字形。比较标音时，声母、韵母、声调都要核对；如果其中一项不同，标音就不正确。"
+  }
+}

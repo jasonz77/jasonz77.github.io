@@ -1,0 +1,99 @@
+{
+  "id": "chinese-g2up-u8-kp19",
+  "title": "生字识记",
+  "bookId": "chinese-g2up",
+  "unitNumber": 8,
+  "unitTitle": "相处",
+  "kpIndex": 18,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "竖",
+      "difficulty": 1,
+      "explanation": "“爪”按笔顺写作撇、竖撇、竖、捺，共四笔。依次从第一笔数，第三笔是“竖”。",
+      "knowledge_point": "生字识记",
+      "options": [],
+      "question": "“爪”字的第三笔是（____）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 16
+    },
+    {
+      "answer": "zhǎo",
+      "difficulty": 1,
+      "explanation": "在“爪子”这个词里，“爪”读zhǎo，声调是第三声。因此答案是zhǎo。",
+      "knowledge_point": "生字识记",
+      "options": [
+        "zǎo",
+        "zhǎo",
+        "zhào",
+        "zhuǎ"
+      ],
+      "question": "“爪子”的“爪”读哪个音？",
+      "score": 5,
+      "type": "choice",
+      "id": 117
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "“暖”左边是日字旁，“温”左边是三点水，所以“暖”和“温”左边部件相同的说法不正确，答案是“错”。",
+      "knowledge_point": "生字识记",
+      "options": [],
+      "question": "判断：“暖”和“温”左边的部件相同。（____）",
+      "score": 5,
+      "type": "true_false",
+      "id": 118
+    },
+    {
+      "answer": "温暖",
+      "difficulty": 1,
+      "explanation": "“温暖”中含有“暖”字；“温和”“温水”“温习”都不含“暖”字。因此答案是“温暖”。",
+      "knowledge_point": "生字识记",
+      "options": [
+        "温和",
+        "温暖",
+        "温水",
+        "温习"
+      ],
+      "question": "选出含有“暖”字的词语。",
+      "score": 5,
+      "type": "choice",
+      "id": 119
+    },
+    {
+      "answer": "爪",
+      "difficulty": 2,
+      "explanation": "小猫脚上的尖爪可以叫“爪子”，所以句子应写成“小猫伸出爪子”。“瓜子”是食品，不符合句意。答案是“爪”。",
+      "knowledge_point": "生字识记",
+      "options": [],
+      "question": "从“爪、瓜”中选字填空：小猫伸出（____）子。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 120
+    },
+    {
+      "answer": "暖",
+      "difficulty": 2,
+      "explanation": "“暖”左边是日字旁，“温”左边是三点水，“处”左边是夂。三字中只有“暖”左边是日字旁，所以答案是“暖”。",
+      "knowledge_point": "生字识记",
+      "options": [],
+      "question": "在“暖、温、处”中，写出左边是日字旁的字：____。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 121
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "“爪子”中的“爪”读zhǎo；不能把这个词里的读音直接当作“爪”在所有词语中的读音。",
+      "按笔顺数“爪”的笔画时，容易把第二笔竖撇看成普通撇，或漏数一笔。",
+      "“暖”左边是日字旁，“温”左边是三点水；两个字意思有关，不代表部件相同。",
+      "找词语中的目标字时要逐字核对，不能只凭词语意思判断。"
+    ],
+    "core_concept": "识记生字可以观察读音、笔画、部件和它所在的词语。比如，“爪子”里的“爪”读zhǎo；“暖”和“温”左边的部件不同。这里举出的字词依据本次提供的旧题整理，不能确认是本课完整的指定生字表。",
+    "key_formula": "先看要认读音、数笔画、辨部件还是找字词，再用对应方法：把字放进词语中读；按笔顺逐笔数；观察字的左右部件；逐字核对词语。",
+    "point": "生字识记",
+    "tips": "读音放在具体词语里辨认；数笔画时从第一笔开始，按顺序逐笔数；辨部件时看清字形左右两边；找目标字时逐字检查。"
+  }
+}

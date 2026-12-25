@@ -1,0 +1,96 @@
+{
+  "id": "english-g6down-u2-kp2",
+  "title": "一般过去时肯定句陈述",
+  "bookId": "english-g6down",
+  "unitNumber": 2,
+  "unitTitle": "Unit 2 Last weekend",
+  "kpIndex": 1,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "yesterday 表示“昨天”，句子要用一般过去时。play 是规则动词，过去式为 played。",
+      "knowledge_point": "一般过去时肯定句陈述",
+      "options": [
+        "play",
+        "played",
+        "plays",
+        "playing"
+      ],
+      "question": "选出正确答案：We ____ basketball yesterday.",
+      "score": 1,
+      "type": "choice",
+      "id": 30
+    },
+    {
+      "answer": "went",
+      "difficulty": 1,
+      "explanation": "last Sunday 表示过去的时间。go 的过去式是不规则变化 went。",
+      "knowledge_point": "一般过去时肯定句陈述",
+      "options": [],
+      "question": "用括号中动词的正确形式填空：Tom ____ (go) to the park last Sunday.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 31
+    },
+    {
+      "answer": "They watched a film last night.",
+      "difficulty": 2,
+      "explanation": "watch 是规则动词，过去式为 watched。把主语、过去式和时间状语按肯定句语序排列即可。",
+      "knowledge_point": "一般过去时肯定句陈述",
+      "options": [],
+      "question": "将词语连成句子：a film / watched / They / last night",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 32
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "句中有 two days ago，表示过去；visit 的过去式是 visited，因此句子正确。",
+      "knowledge_point": "一般过去时肯定句陈述",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "判断正误：Lucy visited her grandma two days ago.",
+      "score": 1,
+      "type": "true_false",
+      "id": 33
+    },
+    {
+      "answer": "was",
+      "difficulty": 2,
+      "explanation": "主语 The weather 是第三人称单数，be 动词过去式用 was。",
+      "knowledge_point": "一般过去时肯定句陈述",
+      "options": [],
+      "question": "用括号中动词的正确形式填空：The weather ____ (be) sunny yesterday.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 34
+    },
+    {
+      "answer": "The students cleaned the classroom last Friday.",
+      "difficulty": 2,
+      "explanation": "clean 是规则动词，过去式为 cleaned。一般过去时肯定句使用“主语 + 动词过去式 + 其他”的语序。",
+      "knowledge_point": "一般过去时肯定句陈述",
+      "options": [],
+      "question": "根据提示写句子：the students / clean / the classroom / last Friday",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 35
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "规则动词一般在动词后加 -ed；以不发音的 e 结尾时加 -d；辅音字母加 y 结尾时，通常把 y 改成 i 再加 -ed。",
+      "部分动词是不规则变化，如 go→went、see→saw，需要单独记忆。",
+      "一般过去时肯定句中的动词用过去式；不要误用动词原形或 am/is/are。"
+    ],
+    "core_concept": "一般过去时肯定句用于陈述过去某个时间发生的动作或存在的状态。句中常有 yesterday、last week、two days ago 等表示过去的时间词。",
+    "key_formula": "主语 + 动词过去式 + 其他。例如：We played football yesterday.",
+    "point": "一般过去时肯定句陈述",
+    "tips": "先找句子中的主语和表示过去的时间，再把谓语动词变成过去式。规则动词按拼写规则变化，不规则动词查表记忆。be 动词的过去式是 was 或 were，例如：I was happy. / They were at home."
+  }
+}

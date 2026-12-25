@@ -1,0 +1,94 @@
+{
+  "id": "english-g5down-u4-kp6",
+  "title": "序数词的构成",
+  "bookId": "english-g5down",
+  "unitNumber": 4,
+  "unitTitle": "When is the art show?",
+  "kpIndex": 5,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "two 对应的序数词是 second，是不规则变化，不是在 two 后直接加 nd。",
+      "knowledge_point": "序数词的构成",
+      "options": [],
+      "question": "'second' 变序数词直接在 two 后面加 nd。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "fourth",
+      "difficulty": 1,
+      "explanation": "four 的序数词通常在词尾加 -th，写作 fourth。",
+      "knowledge_point": "序数词的构成",
+      "options": [],
+      "question": "填空：four 的序数词是 ______。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 52
+    },
+    {
+      "answer": "fifth",
+      "difficulty": 2,
+      "explanation": "five 以 -ve 结尾，变序数词时把 ve 改为 f，再加 -th，写作 fifth。",
+      "knowledge_point": "序数词的构成",
+      "options": [],
+      "question": "five 的序数词是哪一个？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 53
+    },
+    {
+      "answer": "twentieth",
+      "difficulty": 2,
+      "explanation": "twenty 以辅音字母加 y 结尾，变序数词时把 y 改为 ie，再加 -th。",
+      "knowledge_point": "序数词的构成",
+      "options": [],
+      "question": "填空：twenty 的序数词是 ______。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 54
+    },
+    {
+      "answer": "3rd",
+      "difficulty": 1,
+      "explanation": "three 的序数词是 third，缩写为 3rd。",
+      "knowledge_point": "序数词的构成",
+      "options": [
+        "3th",
+        "3rd",
+        "3nd",
+        "3st"
+      ],
+      "question": "three 的序数词缩写是哪一个？",
+      "score": 2,
+      "type": "choice",
+      "id": 55
+    },
+    {
+      "answer": "ninth",
+      "difficulty": 2,
+      "explanation": "nine 变序数词时去掉词尾 e，再加 -th，写作 ninth。",
+      "knowledge_point": "序数词的构成",
+      "options": [],
+      "question": "填空：nine 的序数词是 ______。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 56
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把所有序数词都当作在基数词后加 -th。",
+      "漏掉 first、second、third 等不规则变化。",
+      "拼写时忘记去掉部分词尾或改 y 为 ie。",
+      "把序数词缩写中的数字与字母搭配写错。"
+    ],
+    "core_concept": "序数词表示顺序，常见构成方法有：基数词后加 -th；特殊词 first、second、third；以 -ve 结尾的词把 ve 改成 f 再加 -th；以辅音字母加 y 结尾的词把 y 改成 ie 再加 -th；以不发音的 e 结尾的词通常去 e 再加 -th。序数词常用缩写形式表示，如 1st、2nd、3rd、4th。",
+    "key_formula": "基数词 → 序数词：常见情况加 -th；one → first，two → second，three → third；five → fifth，twelve → twelfth；twenty → twentieth；nine → ninth。",
+    "point": "序数词的构成",
+    "tips": "记忆时可先记住 first、second、third 三个特殊词，再掌握常见拼写变化。写缩写时，1、2、3 分别搭配 st、nd、rd；其他数字通常搭配 th。"
+  }
+}

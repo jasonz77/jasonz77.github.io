@@ -1,0 +1,98 @@
+{
+  "id": "english-g6up-u4-kp11",
+  "title": "Translation",
+  "bookId": "english-g6up",
+  "unitNumber": 4,
+  "unitTitle": "I have a pen pal",
+  "kpIndex": 10,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "pen pal",
+      "difficulty": 1,
+      "explanation": "pen pal 意为“笔友”。",
+      "knowledge_point": "Translation",
+      "options": [
+        "schoolmate",
+        "pen pal",
+        "teacher",
+        "doctor"
+      ],
+      "question": "选取“笔友”的正确英文表达。",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "我喜欢读书。",
+      "difficulty": 1,
+      "explanation": "I 意为“我”，like reading 意为“喜欢读书”，整句可译为“我喜欢读书。”",
+      "knowledge_point": "Translation",
+      "options": [],
+      "question": "把句子 “I like reading.” 翻译成中文。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 71
+    },
+    {
+      "answer": "She is my friend.",
+      "difficulty": 2,
+      "explanation": "“她”译为 She，“是”译为 is，“我的朋友”译为 my friend。",
+      "knowledge_point": "Translation",
+      "options": [],
+      "question": "把“她是我的朋友。”翻译成英文。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 72
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "“早上好”通常译为 Good morning。A 是“晚安”，C 是“再见”，D 是“谢谢”。",
+      "knowledge_point": "Translation",
+      "options": [
+        "Good night.",
+        "Good morning.",
+        "Goodbye.",
+        "Thank you."
+      ],
+      "question": "“早上好”对应的英文是哪一项？",
+      "score": 5,
+      "type": "choice",
+      "id": 73
+    },
+    {
+      "answer": "I have two cats.",
+      "difficulty": 2,
+      "explanation": "“我有”译为 I have，“两只猫”译为 two cats。数量大于一时，名词 cat 要用复数 cats。",
+      "knowledge_point": "Translation",
+      "options": [],
+      "question": "把“我有两只猫。”翻译成英文。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 74
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "句子表达的是“他每天步行去学校。”逐词理解后，再按自然的中文语序表达即可。",
+      "knowledge_point": "Translation",
+      "options": [],
+      "question": "判断正误： “He walks to school every day.” 可以翻译为“他每天步行去学校。”",
+      "score": 5,
+      "type": "true_false",
+      "id": 75
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只逐字翻译，不根据语境调整语序或选择合适词义。",
+      "遗漏冠词、代词或 be 动词等必要成分。",
+      "忽略英语大小写和标点规则。"
+    ],
+    "core_concept": "Translation（翻译）是理解一种语言表达的意思，再用另一种语言自然、准确地表达出来。英译中和中译英时，应先读懂整句话，再留意词义、语序、语法和语境。",
+    "key_formula": "翻译步骤：读懂原句 → 确认关键词和语境 → 按目标语言习惯组织句子 → 检查语法、拼写和标点。",
+    "point": "Translation",
+    "tips": "翻译时不要只把单词逐个替换。先弄清楚句子表达的完整意思；中译英时检查主语、动词、时态和大小写，英译中时用自然通顺的中文表达。遇到多种词义时，结合上下文选择。"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "g3up-2026-u6-kp3",
+  "title": "同分母分数的简单计算",
+  "bookId": "g3up-2026",
+  "unitNumber": 6,
+  "unitTitle": "分数的初步认识",
+  "kpIndex": 2,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "5/9",
+      "difficulty": 1,
+      "explanation": "同分母相加，分母9不变，分子相加：2+3=5，所以结果是5/9。",
+      "knowledge_point": "同分母分数的简单计算",
+      "options": [],
+      "question": "计算：2/9+3/9。结果用分母为9的分数表示。",
+      "type": "calculation",
+      "id": 60013,
+      "score": 10
+    },
+    {
+      "answer": "2/7",
+      "difficulty": 1,
+      "explanation": "同分母相减，分母7不变，分子相减：6-4=2，所以结果是2/7。",
+      "knowledge_point": "同分母分数的简单计算",
+      "options": [],
+      "question": "计算：6/7-4/7。结果用分母为7的分数表示。",
+      "type": "calculation",
+      "id": 60014,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "同分母分数的分数单位相同，计算时分母保持不变，分子相加或相减。",
+      "knowledge_point": "同分母分数的简单计算",
+      "options": [],
+      "question": "同分母分数相加或相减时，分母保持不变。",
+      "type": "true_false",
+      "id": 60015,
+      "score": 10
+    },
+    {
+      "answer": "7/8",
+      "difficulty": 1,
+      "explanation": "把1看作8/8，再计算：8/8-1/8=7/8。",
+      "knowledge_point": "同分母分数的简单计算",
+      "options": [],
+      "question": "计算：1-1/8。结果用分母为8的分数表示。",
+      "type": "calculation",
+      "id": 60016,
+      "score": 10
+    },
+    {
+      "answer": "2/6",
+      "difficulty": 1,
+      "explanation": "分母6不变，分子相减：5-3=2，结果为2/6。",
+      "knowledge_point": "同分母分数的简单计算",
+      "options": [
+        "2/6",
+        "8/6",
+        "2/12",
+        "1/6"
+      ],
+      "question": "计算5/6-3/6，结果用分母为6的分数表示。正确结果是哪一个？",
+      "type": "choice",
+      "id": 60017,
+      "score": 10
+    },
+    {
+      "answer": "5/10",
+      "difficulty": 2,
+      "explanation": "求一共用去的份额，用加法：2/10+3/10=5/10。分母10不变，分子2与3相加。",
+      "knowledge_point": "同分母分数的简单计算",
+      "options": [],
+      "question": "一条彩带，第一次用去了全长的2/10，第二次用去了全长的3/10。一共用去了这条彩带的几分之几？用分母为10的分数表示。",
+      "type": "calculation",
+      "id": 60018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "加减时把分母也相加或相减。",
+      "计算1减分数时，没有把1看作与所减分数同分母的分数。",
+      "没有根据题意分清应求合起来的份额还是相差的份额。"
+    ],
+    "core_concept": "同分母分数的分数单位相同，相加或相减时分母不变，只把分子相加或相减。计算1减一个分数时，可以先把1写成分子、分母都等于这个分数分母的分数。",
+    "key_formula": "a/n+b/n=(a+b)/n；a/n-b/n=(a-b)/n；1=n/n。这里n为正整数，本单元加法的和不超过1，减法的结果不小于0。",
+    "point": "同分母分数的简单计算",
+    "tips": "把分数想成相同大小的份：加减的是份数，每份的大小不变。"
+  }
+}

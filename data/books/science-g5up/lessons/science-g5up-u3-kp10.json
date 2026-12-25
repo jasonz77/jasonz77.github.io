@@ -1,0 +1,96 @@
+{
+  "id": "science-g5up-u3-kp10",
+  "title": "时间的计量",
+  "bookId": "science-g5up",
+  "unitNumber": 3,
+  "unitTitle": "计量时间",
+  "kpIndex": 9,
+  "kpTotal": 11,
+  "questions": [
+    {
+      "answer": "1",
+      "difficulty": 1,
+      "explanation": "摆动一个来回是从一侧摆到另一侧再回到出发位置。题目中的说法对应常见秒摆每个完整来回约用1秒；不同摆钟的摆长不同，周期也可能不同。",
+      "knowledge_point": "时间的计量",
+      "options": [],
+      "question": "当我们观察周期约为1秒的机械摆钟时，摆锤摆动（___）个来回约经过1秒钟。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 19
+    },
+    {
+      "answer": "60",
+      "difficulty": 1,
+      "explanation": "1分等于60秒，所以60秒也就是1分。",
+      "knowledge_point": "时间的计量",
+      "options": [],
+      "question": "1分等于（___）秒。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 59
+    },
+    {
+      "answer": "秒",
+      "difficulty": 1,
+      "explanation": "秒是计量时间的单位；米是长度单位，千克是质量单位，升是容积单位。",
+      "knowledge_point": "时间的计量",
+      "options": [
+        "米",
+        "秒",
+        "千克",
+        "升"
+      ],
+      "question": "下面哪个是计量时间的单位？",
+      "score": 5,
+      "type": "choice",
+      "id": 60
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "时间单位之间有固定的换算关系：1小时=60分，1分=60秒。",
+      "knowledge_point": "时间的计量",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "1小时等于60分，1分等于60秒。",
+      "score": 5,
+      "type": "true_false",
+      "id": 61
+    },
+    {
+      "answer": "90",
+      "difficulty": 2,
+      "explanation": "1分=60秒，1分30秒=60秒+30秒=90秒。",
+      "knowledge_point": "时间的计量",
+      "options": [],
+      "question": "1分30秒等于（___）秒。",
+      "score": 5,
+      "type": "calculation",
+      "id": 62
+    },
+    {
+      "answer": "10时20分",
+      "difficulty": 2,
+      "explanation": "从9时35分到10时先经过25分；再从10时到10时20分经过20分，共经过45分。",
+      "knowledge_point": "时间的计量",
+      "options": [],
+      "question": "小明从9时35分开始读书，到10时20分结束。他读书用了多长时间？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 63
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把摆动一次和摆动一个来回混为一谈；一个来回是摆锤从一侧摆到另一侧再回到原处。",
+      "认为所有摆钟的摆动周期都完全相同；摆长不同，摆动快慢也可能不同。",
+      "混淆时、分、秒之间的进率；1小时=60分，1分=60秒。"
+    ],
+    "core_concept": "时间可以用秒、分、时等单位计量。秒是较小的时间单位，常用钟表或秒表测量；摆钟可利用摆的有规律摆动来计时。摆动一个来回，指摆锤从一侧出发，经过另一侧后回到出发位置。",
+    "key_formula": "1小时=60分；1分=60秒；1小时=3600秒。经过时间=结束时刻−开始时刻。",
+    "point": "时间的计量",
+    "tips": "计算经过时间时，先看清开始和结束时刻，再根据需要换算单位。跨过整点时，可以分段计算；单位不同时，先统一单位再比较或计算。"
+  }
+}

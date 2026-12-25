@@ -1,0 +1,103 @@
+{
+  "id": "english-g3up-u1-kp15",
+  "title": "持有表达",
+  "bookId": "english-g3up",
+  "unitNumber": 1,
+  "unitTitle": "Hello!",
+  "kpIndex": 14,
+  "kpTotal": 15,
+  "questions": [
+    {
+      "type": "fill_blank_text",
+      "score": 5,
+      "difficulty": 1,
+      "knowledge_point": "持有表达",
+      "question": "只填入本课表示“有”的词：I ___ a pen.",
+      "options": [],
+      "answer": "have",
+      "explanation": "本课用“I have...”表达“我有……”。句子中的主语是I，表示“有”时用have，因此空格填have。",
+      "id": 16
+    },
+    {
+      "type": "choice",
+      "score": 5,
+      "difficulty": 1,
+      "knowledge_point": "持有表达",
+      "question": "选择合适的词填空：I have ___ orange.",
+      "options": [
+        "a",
+        "an",
+        "is",
+        "are"
+      ],
+      "answer": "an",
+      "explanation": "orange开头是元音音素，因此单数名词orange前用an。",
+      "id": 68
+    },
+    {
+      "type": "fill_blank_text",
+      "score": 5,
+      "difficulty": 1,
+      "knowledge_point": "持有表达",
+      "question": "只填a或an：I have ___ pencil.",
+      "options": [],
+      "answer": "a",
+      "explanation": "pencil开头是辅音音素，因此单数名词pencil前用a。",
+      "id": 69
+    },
+    {
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "持有表达",
+      "question": "选出表达“我有一支蜡笔”的正确句子。",
+      "options": [
+        "I has a crayon.",
+        "I have an crayon.",
+        "My have a crayon.",
+        "I have a crayon."
+      ],
+      "answer": "I have a crayon.",
+      "explanation": "表示“我有”要用I have。crayon开头是辅音音素，所以前面用a。",
+      "id": 70
+    },
+    {
+      "type": "true_false",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "持有表达",
+      "question": "Ben说“I have a bag.”时，句子中的I指说话人Ben。",
+      "options": [],
+      "answer": "对",
+      "explanation": "I表示说话的人。因为这句话由Ben说出，所以I指Ben。",
+      "id": 71
+    },
+    {
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "持有表达",
+      "question": "Lily说：“I have a book and a ruler.” 根据她的话，Lily有哪两件物品？",
+      "options": [
+        "一本书和一把尺子",
+        "一本书和一支钢笔",
+        "一个书包和一把尺子",
+        "两本书"
+      ],
+      "answer": "一本书和一把尺子",
+      "explanation": "a book表示一本书，a ruler表示一把尺子，and把两件物品连接起来。因此Lily有一本书和一把尺子。",
+      "id": 72
+    }
+  ],
+  "knowledge": {
+    "point": "持有表达",
+    "core_concept": "用“I have...”表示“我有……”。说一种物品时，常用“I have a/an + 单数物品名词”。a或an根据后面紧接的单词开头的发音来选：辅音音素开头用a，如a bag；元音音素开头用an，如an egg。",
+    "key_formula": "I have a/an + 单数物品名词. 例如：I have an eraser.（我有一块橡皮。）",
+    "tips": "先确认句子要表达“我有”，再用I have。接着看a/an后面紧接的单词，听它开头的发音：辅音音素用a，元音音素用an。最后检查物品是否为单数。",
+    "common_mistakes": [
+      "表示“我有”时把have误写成has。",
+      "只看单词的首字母、不听开头的发音来选择a或an。",
+      "在单数物品名词前漏掉a或an，或误用复数名词。"
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "g1down-54-qingdao-u4-kp10",
+  "title": "我学会了吗——单元复习",
+  "bookId": "g1down-54-qingdao",
+  "unitNumber": 4,
+  "unitTitle": "四 绿色行动——100以内的加减法（一）",
+  "kpIndex": 9,
+  "kpTotal": 10,
+  "questions": [
+    {
+      "answer": "35",
+      "difficulty": 1,
+      "explanation": "求两种果树的总数，用加法：20＋15＝35。",
+      "knowledge_point": "我学会了吗——单元复习",
+      "options": [],
+      "question": "果园里只有苹果树和梨树，有20棵苹果树、15棵梨树。果树一共有多少棵？以棵为单位，结果写整数。",
+      "type": "calculation",
+      "id": 40055,
+      "score": 10
+    },
+    {
+      "answer": "35",
+      "difficulty": 1,
+      "explanation": "求多多少，用减法：42－7＝35。",
+      "knowledge_point": "我学会了吗——单元复习",
+      "options": [],
+      "question": "图书角有42本故事书和7本科普书。故事书比科普书多多少本？以本为单位，结果写整数。",
+      "type": "calculation",
+      "id": 40056,
+      "score": 10
+    },
+    {
+      "answer": "26",
+      "difficulty": 1,
+      "explanation": "16加10，增加1个十，个位6不变，得到26。",
+      "knowledge_point": "我学会了吗——单元复习",
+      "options": [],
+      "question": "花坛里有16朵红花和10朵黄花。一共有多少朵花？以朵为单位，结果写整数。",
+      "type": "calculation",
+      "id": 40057,
+      "score": 10
+    },
+    {
+      "answer": "8",
+      "difficulty": 1,
+      "explanation": "求用去的数量，用原来数量减剩下数量：38－30＝8。",
+      "knowledge_point": "我学会了吗——单元复习",
+      "options": [],
+      "question": "一盒粉笔原有38支，用去一些后还剩30支。用去了多少支？以支为单位，结果写整数。",
+      "type": "calculation",
+      "id": 40058,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "8＋7＝15，20＋5＝25，所以18＋7＝25。",
+      "knowledge_point": "我学会了吗——单元复习",
+      "options": [],
+      "question": "判断：18＋7＝25。",
+      "type": "true_false",
+      "id": 40059,
+      "score": 10
+    },
+    {
+      "answer": "29",
+      "difficulty": 2,
+      "explanation": "把32分成20和12，12－3＝9，20＋9＝29。",
+      "knowledge_point": "我学会了吗——单元复习",
+      "options": [],
+      "question": "计算32－3，结果写整数。",
+      "type": "calculation",
+      "id": 40060,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不读问题，看到两个数量就相加。",
+      "加减整十数时改动个位，加减一位数时混淆数位。",
+      "个位相加满十时忘记进位，个位不够减时忘记退位。",
+      "依靠图示计数时漏数或重复数。"
+    ],
+    "core_concept": "复习本单元100以内两位数加一位数、加整十数、减一位数和减整十数的口算。加一位数先看个位相加是否满十，满十要进1个十；减一位数先看个位够不够减，不够要退1个十作10个一。加减整十数时先算整十部分，个位不变。结合图文信息，选择加法或减法解决求总数、求相差数等问题，并能提出有条件、能解答的数学问题。",
+    "key_formula": "10个一＝1个十；总数＝一部分＋另一部分；相差数＝较大数－较小数",
+    "point": "我学会了吗——单元复习",
+    "tips": "读清条件和问题，计算后检查结果是否合理。把不明白的问题记入“问题口袋”，与同伴交流；回顾自己是否积极提问、认真思考、会用所学知识、愿意合作。"
+  }
+}

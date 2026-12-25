@@ -1,0 +1,91 @@
+{
+  "id": "science-g4down-u2-kp21",
+  "title": "隐蔽连接",
+  "bookId": "science-g4down",
+  "unitNumber": 2,
+  "unitTitle": "电路",
+  "kpIndex": 20,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "6",
+      "difficulty": 2,
+      "explanation": "4个接线柱两两组合，组合数为4×3÷2＝6。分别是1—2、1—3、1—4、2—3、2—4、3—4。同一对不因交换顺序而重复计算。",
+      "knowledge_point": "隐蔽连接",
+      "options": [],
+      "question": "一个具有4个接线柱的接线盒，最多可以产生（ ）组不同的检测组合。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 20
+    },
+    {
+      "answer": "先检查电路检测器是否能正常工作，再逐对检测并记录结果。",
+      "difficulty": 1,
+      "explanation": "检测器本身正常，检测结果才有参考价值；逐对检测并记录可以避免遗漏或重复。",
+      "knowledge_point": "隐蔽连接",
+      "options": [],
+      "question": "检测接线盒内部的隐蔽连接前，应该先做什么？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 125
+    },
+    {
+      "answer": "错误",
+      "difficulty": 1,
+      "explanation": "接线柱之间是否通路不能只凭外观判断，应使用电路检测器逐对检测。",
+      "knowledge_point": "隐蔽连接",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "接线盒外面看起来相邻的两个接线柱，里面一定连接在一起。（ ）",
+      "score": 5,
+      "type": "true_false",
+      "id": 126
+    },
+    {
+      "answer": "3",
+      "difficulty": 2,
+      "explanation": "3个接线柱两两组合为1—2、1—3、2—3，共3组；也可用3×2÷2＝3计算。",
+      "knowledge_point": "隐蔽连接",
+      "options": [],
+      "question": "一个接线盒有3个接线柱。要把每一对接线柱都检测一次，需要检测（ ）组。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 127
+    },
+    {
+      "answer": "小灯泡发亮，说明这两个接线柱之间形成了通路；小灯泡不亮，说明这次检测没有测到通路。",
+      "difficulty": 2,
+      "explanation": "电流能通过连接在检测器两端的接线柱时，小灯泡会发亮。若不亮，可能是这两个接线柱之间不通，也应确认检测器和接触是否正常。",
+      "knowledge_point": "隐蔽连接",
+      "options": [],
+      "question": "用正常的电路检测器检测一对接线柱时，小灯泡发亮通常说明什么？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 128
+    },
+    {
+      "answer": "依次检测1—2、1—3、1—4、2—3、2—4、3—4。",
+      "difficulty": 3,
+      "explanation": "先从接线柱1开始，分别与2、3、4检测；再检测2与3、2与4；最后检测3与4。这样每一对都检测一次，没有漏测或重复。",
+      "knowledge_point": "隐蔽连接",
+      "options": [],
+      "question": "有编号为1、2、3、4的4个接线柱。请写出一种不遗漏、不重复的逐对检测顺序。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 129
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把接线柱的个数当成检测组合数。",
+      "只检测部分接线柱之间的连接，漏掉其他组合。",
+      "把同一组接线柱的顺序颠倒后重复计数，例如把1—2和2—1算成两组。"
+    ],
+    "core_concept": "接线盒外部看不见内部导线时，可以用电路检测器逐对检测接线柱之间是否通电，据此推测盒内的连接情况。检测时，逐一记录每一对接线柱的结果；同一对只算一次。",
+    "key_formula": "n个接线柱两两组成的不同检测组合数为 n×(n−1)÷2。",
+    "point": "隐蔽连接",
+    "tips": "先给接线柱编号，再按顺序检测并打勾记录。例如4个接线柱可依次检测1—2、1—3、1—4、2—3、2—4、3—4，共6组。检测器每次使用前都要先检查是否正常。"
+  }
+}

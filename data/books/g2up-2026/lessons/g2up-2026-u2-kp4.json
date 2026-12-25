@@ -1,0 +1,91 @@
+{
+  "id": "g2up-2026-u2-kp4",
+  "title": "乘加、乘减",
+  "bookId": "g2up-2026",
+  "unitNumber": 2,
+  "unitTitle": "1～6的表内乘法",
+  "kpIndex": 3,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "id": 19,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "乘加、乘减",
+      "question": "3×4+2等于多少？",
+      "options": [],
+      "answer": "14",
+      "explanation": "先算3×4=12，再算12+2=14。"
+    },
+    {
+      "id": 20,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "乘加、乘减",
+      "question": "5×3-4等于多少？",
+      "options": [],
+      "answer": "11",
+      "explanation": "先算5×3=15，再算15-4=11。"
+    },
+    {
+      "id": 21,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "乘加、乘减",
+      "question": "2+4×3应先算哪一步？",
+      "options": [
+        "4×3",
+        "2+4",
+        "2+3",
+        "4+3"
+      ],
+      "answer": "4×3",
+      "explanation": "乘法先于加法。"
+    },
+    {
+      "id": 22,
+      "type": "true_false",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "乘加、乘减",
+      "question": "4×3-2=4×1。",
+      "options": [],
+      "answer": "错",
+      "explanation": "左边先算4×3=12，再减2得10；右边是4。"
+    },
+    {
+      "id": 23,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "乘加、乘减",
+      "question": "3盒每盒4支笔，另外还有1支，一共有几支？",
+      "options": [],
+      "answer": "13",
+      "explanation": "4×3+1=13。"
+    },
+    {
+      "id": 24,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "乘加、乘减",
+      "question": "4排椅子每排5把，搬走3把，还剩几把？",
+      "options": [],
+      "answer": "17",
+      "explanation": "5×4-3=17。"
+    }
+  ],
+  "knowledge": {
+    "point": "乘加、乘减",
+    "core_concept": "规则排列中多出或少了几个，可以先算整齐部分，再加上或减去。",
+    "key_formula": "在不含括号的乘加、乘减算式中，先乘后加减。",
+    "common_mistakes": [
+      "不要把先算乘法误记成一律从左向右。"
+    ],
+    "tips": "把完整的几组圈出来，再处理多余或缺少的部分。"
+  }
+}

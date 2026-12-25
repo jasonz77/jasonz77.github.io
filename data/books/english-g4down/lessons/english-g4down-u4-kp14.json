@@ -1,0 +1,101 @@
+{
+  "id": "english-g4down-u4-kp14",
+  "title": "句子理解",
+  "bookId": "english-g4down",
+  "unitNumber": 4,
+  "unitTitle": "At the farm",
+  "kpIndex": 13,
+  "kpTotal": 19,
+  "questions": [
+    {
+      "answer": "horses",
+      "difficulty": 2,
+      "explanation": "句意是“这些______正在吃草”。horses（马）是动物，符合“吃草”的语意；potatoes（马铃薯）和 carrots（胡萝卜）是植物，hens（母鸡）通常不以吃草为主要特征。",
+      "knowledge_point": "句子理解",
+      "options": [
+        "potatoes",
+        "hens",
+        "carrots",
+        "horses"
+      ],
+      "question": "The ______ are eating grass.",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "她正在读一本书。",
+      "difficulty": 1,
+      "explanation": "She 表示“她”，is reading 表示“正在读”，a book 表示“一本书”，所以句意是“她正在读一本书”。",
+      "knowledge_point": "句子理解",
+      "options": [
+        "她正在读一本书。",
+        "她正在写一本书。",
+        "她正在看一本电影。",
+        "她每天买一本书。"
+      ],
+      "question": "What does “She is reading a book.” mean?",
+      "score": 5,
+      "type": "choice",
+      "id": 85
+    },
+    {
+      "answer": "True",
+      "difficulty": 2,
+      "explanation": "句子意思是“汤姆每天早上步行去学校”。根据句子中的 every morning（每天早上）和 walks to school（步行去学校），判断正确。",
+      "knowledge_point": "句子理解",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "“Tom walks to school every morning.” means Tom goes to school on foot each morning.",
+      "score": 5,
+      "type": "true_false",
+      "id": 86
+    },
+    {
+      "answer": "is",
+      "difficulty": 2,
+      "explanation": "句意是“我的猫正在椅子上睡觉”。主语 My cat 是单数，表示正在发生的动作时用 is sleeping。",
+      "knowledge_point": "句子理解",
+      "options": [],
+      "question": "My cat ______ sleeping on the chair.（我的猫正在椅子上睡觉。）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 87
+    },
+    {
+      "answer": "The girl is flying a kite.",
+      "difficulty": 2,
+      "explanation": "The girl 表示“那个女孩”，is flying a kite 表示“正在放风筝”，整句意思是“那个女孩正在放风筝”。",
+      "knowledge_point": "句子理解",
+      "options": [],
+      "question": "把词语排成通顺的句子：a kite / is / The girl / flying。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 88
+    },
+    {
+      "answer": "它们在雨天时使用。",
+      "difficulty": 3,
+      "explanation": "句子中的 They 指雨伞；when it rains 表示“下雨时”，所以整句意思是“雨伞在下雨时帮助我们保持干燥”。",
+      "knowledge_point": "句子理解",
+      "options": [],
+      "question": "“Umbrellas help us stay dry when it rains.” 的意思是什么？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 89
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只认识单词，不结合句子整体意思判断。",
+      "忽略主语和谓语的搭配，以及名词单复数。",
+      "遇到不熟悉的词就猜，未利用句中线索。"
+    ],
+    "core_concept": "句子理解是结合句中的关键词、语法结构和上下文，弄清句子表达的人、事物、动作或状态。",
+    "key_formula": "先看关键词和句子结构，再联系上下文判断整句意思，并检查选项是否符合语意和语法。",
+    "point": "句子理解",
+    "tips": "读句子时，先圈出熟悉的关键词；再找主语和动作；最后把选项代入句中读一遍，检查意思是否合理、语法是否正确。"
+  }
+}

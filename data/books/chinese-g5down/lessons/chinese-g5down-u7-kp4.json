@@ -1,0 +1,103 @@
+{
+  "id": "chinese-g5down-u7-kp4",
+  "title": "字音辨析",
+  "bookId": "chinese-g5down",
+  "unitNumber": 7,
+  "unitTitle": "异域风情",
+  "kpIndex": 3,
+  "kpTotal": 19,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "答案是“错”。“纵横交错”形容横的、竖的交叉在一起，其中“横”表示横向，读 héng，不读 hèng。",
+      "knowledge_point": "字音辨析",
+      "options": [],
+      "question": "“纵横交错”中的“横”在这里读作 hèng。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "答案是“对”。“哗笑”指许多人同时喧闹地笑，其中“哗”读 huá。",
+      "knowledge_point": "字音辨析",
+      "options": [],
+      "question": "“哗笑”的“哗”字读音是 huá。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "hèng",
+      "difficulty": 2,
+      "explanation": "答案是 hèng。“蛮横”形容态度强硬、不讲理，“横”在这里读 hèng；“纵横交错”中的“横”表示横向，读 héng。",
+      "knowledge_point": "字音辨析",
+      "options": [
+        "héng",
+        "hèng",
+        "hóng",
+        "hēng"
+      ],
+      "question": "“他说话态度蛮横，不肯听劝”中的“横”读什么音？",
+      "score": 2,
+      "type": "choice",
+      "id": 37
+    },
+    {
+      "answer": "huá",
+      "difficulty": 2,
+      "explanation": "答案是 huá。题目给出的词语是“哗笑”，其中“哗”读 huá。判断时要依据完整词语，不能只凭“哗”字在其他词语中的读音来猜。",
+      "knowledge_point": "字音辨析",
+      "options": [
+        "huā",
+        "huá",
+        "huà",
+        "huǎ"
+      ],
+      "question": "人群中传来一阵“哗笑”，“哗”读什么音？",
+      "score": 2,
+      "type": "choice",
+      "id": 38
+    },
+    {
+      "answer": "“横”读 héng，“哗”读 huá",
+      "difficulty": 3,
+      "explanation": "答案是“横”读 héng，“哗”读 huá。“纵横交错”中的“横”表示横向，与“纵”相对，读 héng；“哗笑”中的“哗”表示人声喧闹，读 huá。两个字都要放回各自的完整词语中辨读。",
+      "knowledge_point": "字音辨析",
+      "options": [
+        "“横”读 hèng，“哗”读 huā",
+        "“横”读 héng，“哗”读 huá",
+        "“横”读 hèng，“哗”读 huá",
+        "“横”读 héng，“哗”读 huā"
+      ],
+      "question": "读词语“纵横交错”和“哗笑”，根据词义判断两个目标字的读音，哪项正确？",
+      "score": 2,
+      "type": "choice",
+      "id": 39
+    },
+    {
+      "answer": "héng",
+      "difficulty": 2,
+      "explanation": "答案是 héng。“纵横交错”形容横竖交叉在一起，其中“横”表示横向，读 héng。题目要求只写带声调符号的拼音。",
+      "knowledge_point": "字音辨析",
+      "options": [],
+      "question": "在“纵横交错”一词中，“横”读什么音？只写带声调符号的拼音。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 40
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把“蛮横”的 hèng 套用到“纵横交错”中；要结合完整词语和词义辨音。",
+      "把“哗笑”的“哗”读成 huā；应记住该词读 huá。",
+      "看到同一个字就认为它在所有词中读音相同；多音字要放回具体词语中判断。"
+    ],
+    "core_concept": "字音辨析要把字放进完整词语中，结合词义判断。同一个字在不同词语中可能有不同读音，例如“纵横交错”的“横”读 héng，“蛮横”的“横”读 hèng；“哗笑”的“哗”读 huá。",
+    "key_formula": "先读完整词语，再联系词义，最后判断目标字的读音。",
+    "point": "字音辨析",
+    "tips": "遇到容易读错的字，可以先说明词语的意思，再比较含有同一个字的词语。辨读时注意声调，读完后再核对拼音。"
+  }
+}

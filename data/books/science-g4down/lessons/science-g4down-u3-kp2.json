@@ -1,0 +1,103 @@
+{
+  "id": "science-g4down-u3-kp2",
+  "title": "矿物的特征与岩石组成",
+  "bookId": "science-g4down",
+  "unitNumber": 3,
+  "unitTitle": "岩石与土壤",
+  "kpIndex": 1,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "岩石可以由一种或多种矿物组成，许多岩石含有多种矿物。",
+      "knowledge_point": "矿物的特征与岩石组成",
+      "options": [],
+      "question": "所有的岩石都是由一种矿物组成的。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "无釉瓷板",
+      "difficulty": 2,
+      "explanation": "将矿物在无釉瓷板上轻轻摩擦，可以观察留下的粉末颜色，这种颜色称为条痕颜色。",
+      "knowledge_point": "矿物的特征与岩石组成",
+      "options": [
+        "白纸",
+        "玻璃板",
+        "无釉瓷板",
+        "木板"
+      ],
+      "question": "我们要观察矿物的条痕颜色，需要将其放在（）上轻轻摩擦。",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "云母",
+      "difficulty": 2,
+      "explanation": "花岗岩常由石英、长石和云母等矿物组成。石英常有玻璃光泽，云母常呈片状。",
+      "knowledge_point": "矿物的特征与岩石组成",
+      "options": [
+        "金刚石",
+        "云母",
+        "方解石",
+        "硫磺"
+      ],
+      "question": "花岗岩常见的矿物组成中，除了石英和长石，还有（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "金属光泽",
+      "difficulty": 3,
+      "explanation": "金属光泽是矿物反光特征的一种。观察光泽可以帮助辨认矿物，但通常还要结合其他特征。",
+      "knowledge_point": "矿物的特征与岩石组成",
+      "options": [
+        "丝绸光泽",
+        "金属光泽",
+        "玻璃光泽",
+        "蜡烛光泽"
+      ],
+      "question": "下列矿物光泽中，通常最像金属表面反光的是（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 12
+    },
+    {
+      "answer": "5",
+      "difficulty": 2,
+      "explanation": "题目所列步骤中，先采集、清理和分类，再装入标本盒并贴上标签，贴标签是第五步。",
+      "knowledge_point": "矿物的特征与岩石组成",
+      "options": [],
+      "question": "按题目所列的标本制作步骤，采集、清理、分类、装盒编号之后，贴上标签是第（）步。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 19
+    },
+    {
+      "answer": "石英",
+      "difficulty": 2,
+      "explanation": "石英通常透明或半透明；不过，矿物样品的透明程度也可能因颜色、杂质或颗粒状态而不同。",
+      "knowledge_point": "矿物的特征与岩石组成",
+      "options": [],
+      "question": "石英、长石、云母三种常见矿物中，通常透明或半透明的是（）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把岩石和矿物当成同一种东西。矿物是组成岩石的基本物质，岩石通常由一种或多种矿物组成。",
+      "只凭矿物的表面颜色判断矿物种类；条痕、光泽、透明度和硬度等特征也能帮助辨认。",
+      "认为岩石的组成和外观都完全相同；不同岩石的矿物组成、颗粒大小和颜色可能不同。"
+    ],
+    "core_concept": "矿物是组成岩石的基本物质。岩石由一种或多种矿物组成，花岗岩常由石英、长石和云母等矿物组成。观察矿物时，可以比较颜色、条痕、光泽、透明度和硬度等特征。",
+    "key_formula": "岩石＝一种或多种矿物组成的集合",
+    "point": "矿物的特征与岩石组成",
+    "tips": "观察矿物时，可以先看颜色和光泽，再观察条痕和透明度，并比较硬度。观察条痕要在无釉瓷板上轻轻摩擦；操作时注意安全，不要用手触摸尖锐碎片。"
+  }
+}

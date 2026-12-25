@@ -1,0 +1,107 @@
+{
+  "id": "science-g3up-2026-u2-kp5",
+  "title": "冰熔化了",
+  "bookId": "science-g3up-2026",
+  "unitNumber": 2,
+  "unitTitle": "水",
+  "kpIndex": 4,
+  "kpTotal": 8,
+  "questions": [
+    {
+      "answer": "液态",
+      "difficulty": 1,
+      "explanation": "冰是固态的水，熔化后成为液态水。",
+      "knowledge_point": "冰熔化了",
+      "options": [
+        "液态",
+        "气态",
+        "仍然是固态和气态",
+        "固态"
+      ],
+      "question": "冰完全熔化后，得到的水是什么状态？",
+      "type": "choice",
+      "id": 20025,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "冰仅仅被敲碎而没有出现液态水，仍然是固态，不属于熔化。",
+      "knowledge_point": "冰熔化了",
+      "options": [],
+      "question": "一块冰被敲成许多小块，没有出现液态水，这就说明冰已经熔化。",
+      "type": "true_false",
+      "id": 20026,
+      "score": 10
+    },
+    {
+      "answer": "冰块变小，同时出现液态水",
+      "difficulty": 2,
+      "explanation": "出现液态水并且冰块逐渐变小，表明固态冰正在变成液态水。",
+      "knowledge_point": "冰熔化了",
+      "options": [
+        "冰块从桌子左边移到右边",
+        "冰块变小，同时出现液态水",
+        "冰块裂成两块，没有水出现",
+        "冰块被放进另一个空盘子"
+      ],
+      "question": "哪种观察结果最能说明冰正在熔化？",
+      "type": "choice",
+      "id": 20027,
+      "score": 10
+    },
+    {
+      "answer": "冰从温暖的手掌吸收了热量",
+      "difficulty": 2,
+      "explanation": "手掌比冰暖，热量可以从手掌传给冰，促使冰熔化。",
+      "knowledge_point": "冰熔化了",
+      "options": [
+        "手掌把冰变成了沙子",
+        "冰从温暖的手掌吸收了热量",
+        "手把冰变成了盐",
+        "手掌使冰失去了全部水分"
+      ],
+      "question": "用温暖的手掌焐冰块，冰逐渐熔化。最合理的解释是什么？",
+      "type": "choice",
+      "id": 20028,
+      "score": 10
+    },
+    {
+      "answer": "冰、水和水蒸气",
+      "difficulty": 1,
+      "explanation": "冰、水和水蒸气分别是水的固态、液态和气态，是同一种物质的不同状态。",
+      "knowledge_point": "冰熔化了",
+      "options": [
+        "冰、水和水蒸气",
+        "冰、沙子和空气",
+        "冰、食盐和沙子",
+        "水、食盐和空气"
+      ],
+      "question": "下面哪一组都是同一种物质的不同状态？",
+      "type": "choice",
+      "id": 20029,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "阳光不是冰熔化的唯一热量来源。温暖的室内环境也能向冰传递热量。",
+      "knowledge_point": "冰熔化了",
+      "options": [],
+      "question": "把冰放在温暖的室内，即使没有阳光直接照射，冰也可能逐渐熔化。",
+      "type": "true_false",
+      "id": 20030,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把冰敲碎误认为熔化；碎冰仍是固态。",
+      "认为只有阳光照射才能使冰熔化；冰也能从温暖的周围环境吸收热量。"
+    ],
+    "core_concept": "冰吸收热量后可以从固态变成液态水，这种变化叫熔化。水、冰和水蒸气是同一种物质的不同状态。",
+    "key_formula": "固态冰吸收热量 → 液态水",
+    "point": "冰熔化了",
+    "tips": "观察是否出现液态水，不能仅凭冰块变碎判断熔化。比较方法时应保持冰块大小、初始温度等条件相同。"
+  }
+}

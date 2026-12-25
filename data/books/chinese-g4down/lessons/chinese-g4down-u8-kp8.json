@@ -1,0 +1,108 @@
+{
+  "id": "chinese-g4down-u8-kp8",
+  "title": "多音字辨析",
+  "bookId": "chinese-g4down",
+  "unitNumber": 8,
+  "unitTitle": "童话世界",
+  "kpIndex": 7,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "冲刷",
+      "difficulty": 1,
+      "explanation": "“冲床、冲劲、冲着”中的“冲”读 chòng；“冲刷”中的“冲”读 chōng，因此选“冲刷”。",
+      "knowledge_point": "多音字辨析",
+      "options": [
+        "冲床",
+        "冲劲",
+        "冲着",
+        "冲刷"
+      ],
+      "question": "下列词语中，加点字“冲”的发音与其他三项不同的是：",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "A",
+      "difficulty": 1,
+      "explanation": "“为难”表示感到难办，“难”读 nán；“灾难”表示灾祸，“难”读 nàn。选项A中的两个读音相同，均为 nán。",
+      "knowledge_point": "多音字辨析",
+      "options": [
+        "为难（nán）　困难（nán）",
+        "灾难（nán）　难过（nán）",
+        "难民（nàn）　难题（nàn）",
+        "责难（nán）　避难（nán）"
+      ],
+      "question": "下面哪组词语中，加点字“难”的读音相同？",
+      "score": 5,
+      "type": "choice",
+      "id": 59
+    },
+    {
+      "answer": "A",
+      "difficulty": 1,
+      "explanation": "“好客”和“好学”中的“好”都读 hào，表示喜爱；“好看”中的“好”读 hǎo。",
+      "knowledge_point": "多音字辨析",
+      "options": [
+        "好客（hào）",
+        "好看（hào）",
+        "好学（hǎo）",
+        "好奇（hǎo）"
+      ],
+      "question": "下列词语中，加点字读音标注正确的一项是：",
+      "score": 5,
+      "type": "choice",
+      "id": 60
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "“处理”中的“处”读 chǔ；“到处”中的“处”读 chù；“相处”中的“处”读 chǔ；“住处”中的“处”读 chù。只有B项标注正确。",
+      "knowledge_point": "多音字辨析",
+      "options": [
+        "处（chù）理",
+        "到处（chù）",
+        "相处（chù）",
+        "住处（chǔ）"
+      ],
+      "question": "下列词语中，加点字读音标注正确的一项是：",
+      "score": 5,
+      "type": "choice",
+      "id": 61
+    },
+    {
+      "answer": "shé",
+      "difficulty": 1,
+      "explanation": "“折”有多个读音。“折断”表示弄断，读 zhé；“折本”表示亏本，读 shé。此处应填 shé。",
+      "knowledge_point": "多音字辨析",
+      "options": [],
+      "question": "“折本”中的“折”读作____。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 62
+    },
+    {
+      "answer": "行（xíng）：行走、行动；行（háng）：银行、行业。",
+      "difficulty": 2,
+      "explanation": "“行”读 xíng 时，常表示走、做或可以；读 háng 时，常用于表示行业、行列或商店。具体读音要根据词语和意思判断。",
+      "knowledge_point": "多音字辨析",
+      "options": [],
+      "question": "请给多音字“行”的两个读音各写一个词语，并分别注音。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 63
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只根据字形判断读音，忽略字在不同词语中的意思和用法。",
+      "把多音字的某一个读音当作固定读音，放进词语后不再辨析。",
+      "遇到不熟悉的词语时，凭感觉选择读音。"
+    ],
+    "core_concept": "多音字是一个字有两个或两个以上读音的字。辨析时要结合词语的意思和具体用法，判断它在这个词语中应该读什么音。",
+    "key_formula": "辨多音字：看词语，辨意思，定读音。",
+    "point": "多音字辨析",
+    "tips": "先把词语读熟，再联系词语的意思判断字音。可以把同一个字的不同读音分别组词记忆；不确定时查字典，并留意词语中的习惯读音。"
+  }
+}

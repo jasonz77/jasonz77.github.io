@@ -1,0 +1,99 @@
+{
+  "id": "g2up-54-qingdao-u4-kp8",
+  "title": "0除以非0的数",
+  "bookId": "g2up-54-qingdao",
+  "unitNumber": 4,
+  "unitTitle": "四 森林里的故事——除法的初步认识",
+  "kpIndex": 7,
+  "kpTotal": 10,
+  "questions": [
+    {
+      "answer": "0",
+      "difficulty": 1,
+      "explanation": "没有红花可分，平均分给4个小组，每组仍是0朵。",
+      "knowledge_point": "0除以非0的数",
+      "options": [],
+      "question": "盒子里有0朵红花，把这些红花平均分给4个小组，每组分到几朵？以朵为单位，只填整数。",
+      "type": "calculation",
+      "id": 40043,
+      "score": 10
+    },
+    {
+      "answer": "0",
+      "difficulty": 1,
+      "explanation": "0除以非0的数得0，所以0÷8=0；8、1、无法确定都不正确。",
+      "knowledge_point": "0除以非0的数",
+      "options": [
+        "无法确定",
+        "0",
+        "1",
+        "8"
+      ],
+      "question": "0÷8的结果是多少？",
+      "type": "choice",
+      "id": 40044,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "0个物品平均分成9份，每份仍是0个，因此0÷9=0。",
+      "knowledge_point": "0除以非0的数",
+      "options": [],
+      "question": "判断：0÷9=0。",
+      "type": "true_false",
+      "id": 40045,
+      "score": 10
+    },
+    {
+      "answer": "0÷6",
+      "difficulty": 2,
+      "explanation": "0÷6=0；0+6=6，6−0=6，6÷6=1。因此只有0÷6符合要求。",
+      "knowledge_point": "0除以非0的数",
+      "options": [
+        "6÷6",
+        "0+6",
+        "6−0",
+        "0÷6"
+      ],
+      "question": "下面哪个算式的结果是0？",
+      "type": "choice",
+      "id": 40046,
+      "score": 10
+    },
+    {
+      "answer": "0",
+      "difficulty": 1,
+      "explanation": "7×0的结果是0，表示物品数量为0。",
+      "knowledge_point": "0除以非0的数",
+      "options": [],
+      "question": "计算7×0，只填整数。",
+      "type": "calculation",
+      "id": 40047,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "0+4=4，而0÷4=0，两个结果不相等。",
+      "knowledge_point": "0除以非0的数",
+      "options": [],
+      "question": "判断：0+4与0÷4的结果相等。",
+      "type": "true_false",
+      "id": 40048,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为没有物品就不能求每份数量；实际上0个物品平均分成几份，每份仍是0个。",
+      "把0÷8算成8，混淆了份数和每份数量。",
+      "把0加一个数与0除以一个非0的数混淆。",
+      "忽略除数必须是非0的数这一条件。"
+    ],
+    "core_concept": "把0个物品平均分给几个对象，每个对象都分到0个。因此，0除以一个非0的数得0。要分清0的加法、乘法和除法：例如0+4=4，4×0=0，0÷4=0。",
+    "key_formula": "0÷一个非0的数=0",
+    "point": "0除以非0的数",
+    "tips": "先看运算符号，再看0在算式中的位置。理解0÷4时，可以想象4个空盘子：没有物品可分，每盘都是0个。不要把加法的结果搬到除法中。"
+  }
+}

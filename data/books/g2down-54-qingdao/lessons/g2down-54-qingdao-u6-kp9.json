@@ -1,0 +1,105 @@
+{
+  "id": "g2down-54-qingdao-u6-kp9",
+  "title": "认识斤和两",
+  "bookId": "g2down-54-qingdao",
+  "unitNumber": 6,
+  "unitTitle": "六 动物趣闻——克、千克、吨的认识",
+  "kpIndex": 8,
+  "kpTotal": 10,
+  "questions": [
+    {
+      "answer": "500克",
+      "difficulty": 1,
+      "explanation": "按本课关系，1斤=500克。",
+      "knowledge_point": "认识斤和两",
+      "options": [
+        "500克",
+        "50克",
+        "100克",
+        "1000克"
+      ],
+      "question": "售货员说一袋豆子净重1斤。按本课的换算关系，这相当于多少克？",
+      "type": "choice",
+      "id": 60049,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 1,
+      "explanation": "1千克=2斤，2千克=2×2=4斤。",
+      "knowledge_point": "认识斤和两",
+      "options": [],
+      "question": "按1千克=2斤计算，2千克水果相当于多少斤？答案以斤为单位，只写整数。",
+      "type": "calculation",
+      "id": 60050,
+      "score": 10
+    },
+    {
+      "answer": "10两",
+      "difficulty": 1,
+      "explanation": "1斤=10两，因此这袋红枣也可以说重10两。",
+      "knowledge_point": "认识斤和两",
+      "options": [
+        "2两",
+        "1两",
+        "5两",
+        "10两"
+      ],
+      "question": "一袋红枣重1斤。按本课的换算关系，下面哪种表示与它的质量相同？",
+      "type": "choice",
+      "id": 60051,
+      "score": 10
+    },
+    {
+      "answer": "100",
+      "difficulty": 1,
+      "explanation": "1两=50克，2两=50×2=100克。",
+      "knowledge_point": "认识斤和两",
+      "options": [],
+      "question": "按1两=50克计算，2两花生重多少克？答案以克为单位，只写整数。",
+      "type": "calculation",
+      "id": 60052,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "1两=50克，不是500克；500克对应1斤。",
+      "knowledge_point": "认识斤和两",
+      "options": [],
+      "question": "按本课给出的关系，1两和500克表示相同的质量。",
+      "type": "true_false",
+      "id": 60053,
+      "score": 10
+    },
+    {
+      "answer": "一样重",
+      "difficulty": 1,
+      "explanation": "1斤=500克，所以两袋糖的质量相同。",
+      "knowledge_point": "认识斤和两",
+      "options": [
+        "乙袋更重",
+        "甲袋更重",
+        "甲袋比乙袋轻50克",
+        "一样重"
+      ],
+      "question": "甲袋糖净重1斤，乙袋糖净重500克。按1斤=500克比较，两袋糖的质量关系是怎样的？",
+      "type": "choice",
+      "id": 60054,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把1斤=10两误记为1斤=10克。",
+      "把1千克=2斤的对应关系写反。",
+      "把1斤=500克误写成1斤=50克。",
+      "把1两=50克误写成1两=500克。",
+      "只比较数字大小，不看斤、两、克等单位。"
+    ],
+    "core_concept": "了解日常生活中有些地区使用斤和两表示物品的轻重。本课按教材给出的关系认识：1斤=10两，1千克=2斤，1斤=500克，1两=50克。重点是理解常见表达及简单对应，不进行复杂的混合单位换算。",
+    "key_formula": "1斤=10两；1千克=2斤；1斤=500克；1两=50克",
+    "point": "认识斤和两",
+    "tips": "把“1斤、500克”和“1两、50克”分别配对记忆。比较质量前先看单位，必要时作简单换算；不把生活中的斤、两与千克、克混写。"
+  }
+}

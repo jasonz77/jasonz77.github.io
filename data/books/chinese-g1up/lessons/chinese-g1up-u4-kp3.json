@@ -1,0 +1,108 @@
+{
+  "id": "chinese-g1up-u4-kp3",
+  "title": "整体认读音节应用",
+  "bookId": "chinese-g1up",
+  "unitNumber": 4,
+  "unitTitle": "汉语拼音（二）：复韵母与鼻韵母",
+  "kpIndex": 2,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "type": "true_false",
+      "score": 2,
+      "difficulty": 1,
+      "knowledge_point": "整体认读音节应用",
+      "question": "yi是一个整体认读音节，可以直接读出来。",
+      "options": [],
+      "answer": "对",
+      "explanation": "yi属于整体认读音节。认读时把整个音节连起来读，不用先拆成声母和韵母再拼。",
+      "id": 2
+    },
+    {
+      "type": "true_false",
+      "score": 2,
+      "difficulty": 1,
+      "knowledge_point": "整体认读音节应用",
+      "question": "zhi、chi、shi需要拆成声母和韵母，再拼读。",
+      "options": [],
+      "answer": "错",
+      "explanation": "zhi、chi、shi都是整体认读音节，应把整个音节连起来直接认读，不用拆开拼读。",
+      "id": 5
+    },
+    {
+      "type": "choice",
+      "score": 5,
+      "difficulty": 1,
+      "knowledge_point": "整体认读音节应用",
+      "question": "下列音节中，哪个是整体认读音节？",
+      "options": [
+        "ba",
+        "yue",
+        "mei",
+        "tian"
+      ],
+      "answer": "yue",
+      "explanation": "yue是整体认读音节，应把整个音节连起来认读。ba、mei、tian不属于整体认读音节。",
+      "id": 8
+    },
+    {
+      "type": "choice",
+      "score": 5,
+      "difficulty": 1,
+      "knowledge_point": "整体认读音节应用",
+      "question": "“圆形”的“圆”读yuán。哪个音节表示这个读音？",
+      "options": [
+        "yú",
+        "yǔ",
+        "yuán",
+        "yàn"
+      ],
+      "answer": "yuán",
+      "explanation": "“圆形”的“圆”读yuán，声调是第二声，拼写为yuán。yuan是整体认读音节，认读时把整个音节连起来读。",
+      "id": 14
+    },
+    {
+      "type": "choice",
+      "score": 5,
+      "difficulty": 1,
+      "knowledge_point": "整体认读音节应用",
+      "question": "哪一组音节和汉字对应正确？",
+      "options": [
+        "zǐ—五，wǔ—子，rì—鱼，yú—日",
+        "zǐ—子，wǔ—五，rì—日，yú—鱼",
+        "zǐ—日，wǔ—鱼，rì—子，yú—五",
+        "zǐ—鱼，wǔ—日，rì—五，yú—子"
+      ],
+      "answer": "zǐ—子，wǔ—五，rì—日，yú—鱼",
+      "explanation": "子读zǐ，五读wǔ，日读rì，鱼读yú。把每个音节的声调和对应汉字逐一核对，只有这一组全部正确。",
+      "id": 21
+    },
+    {
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "整体认读音节应用",
+      "question": "小华要把zi、yu、ma、shi放进“直接读”或“先拼一拼”两个盒子。哪种放法正确？",
+      "options": [
+        "zi、yu、shi放进“直接读”盒，ma放进“先拼一拼”盒",
+        "zi、yu、ma放进“直接读”盒，shi放进“先拼一拼”盒",
+        "ma、shi放进“直接读”盒，zi、yu放进“先拼一拼”盒",
+        "zi、ma放进“直接读”盒，yu、shi放进“先拼一拼”盒"
+      ],
+      "answer": "zi、yu、shi放进“直接读”盒，ma放进“先拼一拼”盒",
+      "explanation": "zi、yu、shi都是整体认读音节，应该放进“直接读”盒。ma不是整体认读音节，可以按声母和韵母拼读，因此放进“先拼一拼”盒。",
+      "id": 24
+    }
+  ],
+  "knowledge": {
+    "point": "整体认读音节应用",
+    "core_concept": "整体认读音节要把整个音节连起来直接认读，不用先拆成声母和韵母再拼。例如，yī、wǔ、yú、yuán都是整体认读音节。看到音节时，要看清完整拼写，再判断它是不是整体认读音节。",
+    "key_formula": "看清整个音节；是整体认读音节，就直接认读，不拆开拼。",
+    "tips": "可以按三步来认读：①看清音节里的字母；②想一想它是不是整体认读音节；③如果是，就把整个音节连起来读。整体认读音节有zhi、chi、shi、ri、zi、ci、si、yi、wu、yu、ye、yue、yuan、yin、yun、ying。注意：yu里的u上面不写两点。",
+    "common_mistakes": [
+      "把整体认读音节拆成声母和韵母，再拼读；例如把yu拆开来拼。",
+      "看漏字母或看错字母，例如把yuan看成yan。",
+      "读音节对应汉字时漏标或读错声调，例如把zǐ写成zi。"
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "id": "english-g5up-jingtong-2026-u3-kp3",
+  "title": "询问工作与学习地点",
+  "bookId": "english-g5up-jingtong-2026",
+  "unitNumber": 3,
+  "unitTitle": "Workplaces",
+  "kpIndex": 2,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "id": 30016,
+      "type": "choice",
+      "question": "想问对方在哪里工作，应该说什么？",
+      "options": [
+        "Where do you work?",
+        "Whose book is this?",
+        "Where are you from?",
+        "What is your job?"
+      ],
+      "answer": "Where do you work?",
+      "explanation": "Where do you work? 询问工作地点。",
+      "knowledge_point": "询问工作与学习地点",
+      "difficulty": 1,
+      "score": 10
+    },
+    {
+      "id": 30017,
+      "type": "choice",
+      "question": "想问对方在哪里学习，应该说什么？",
+      "options": [
+        "What do you want to be?",
+        "Where do you study?",
+        "Is this yours?",
+        "Who is stronger?"
+      ],
+      "answer": "Where do you study?",
+      "explanation": "Where do you study? 询问学习地点。",
+      "knowledge_point": "询问工作与学习地点",
+      "difficulty": 1,
+      "score": 10
+    },
+    {
+      "id": 30018,
+      "type": "choice",
+      "question": "补全句子：I work at a ____.（银行）",
+      "options": [
+        "driver",
+        "country",
+        "bank",
+        "farmer"
+      ],
+      "answer": "bank",
+      "explanation": "bank 是银行，表示工作地点。",
+      "knowledge_point": "询问工作与学习地点",
+      "difficulty": 1,
+      "score": 10
+    },
+    {
+      "id": 30019,
+      "type": "choice",
+      "question": "I study at a middle school. 说明什么？",
+      "options": [
+        "我想当记者",
+        "我来自英国",
+        "我在一所医院工作",
+        "我在一所中学学习"
+      ],
+      "answer": "我在一所中学学习",
+      "explanation": "study 表示学习，middle school 表示中学。",
+      "knowledge_point": "询问工作与学习地点",
+      "difficulty": 1,
+      "score": 10
+    },
+    {
+      "id": 30020,
+      "type": "choice",
+      "question": "再次见到熟悉的老师，哪句话合适？",
+      "options": [
+        "What a mess!",
+        "Nice to see you!",
+        "Put it away!",
+        "Whose teacher is it?"
+      ],
+      "answer": "Nice to see you!",
+      "explanation": "Nice to see you! 可用于再次见到熟悉的人时问好。",
+      "knowledge_point": "询问工作与学习地点",
+      "difficulty": 1,
+      "score": 10
+    },
+    {
+      "id": 30021,
+      "type": "choice",
+      "question": "Ms Chen 是对陈老师的称呼。Ms 有什么含义？",
+      "options": [
+        "女士，不指明婚姻状况",
+        "只用于男性",
+        "只用于已婚女性",
+        "只用于未婚女性"
+      ],
+      "answer": "女士，不指明婚姻状况",
+      "explanation": "Ms 不说明女性是否结婚，可用于姓氏前。",
+      "knowledge_point": "询问工作与学习地点",
+      "difficulty": 1,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "point": "询问工作与学习地点",
+    "core_concept": "用 Where do you work? 询问工作地点，用 Where do you study? 询问学习地点。",
+    "key_formula": "",
+    "tips": "work 表示工作，study 在这里表示学习；不要把地点回答成职业。",
+    "common_mistakes": [
+      "work 表示工作，study 在这里表示学习；不要把地点回答成职业。"
+    ]
+  }
+}

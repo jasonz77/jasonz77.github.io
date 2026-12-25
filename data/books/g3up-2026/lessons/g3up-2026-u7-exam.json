@@ -1,0 +1,88 @@
+{
+  "id": "g3up-2026-u7-exam",
+  "title": "第 7 单元挑战",
+  "bookId": "g3up-2026",
+  "unitNumber": 7,
+  "unitTitle": "复习与关联",
+  "kpIndex": 3,
+  "kpTotal": 3,
+  "questions": [
+    {
+      "answer": "800",
+      "difficulty": 2,
+      "explanation": "先算乘法：125×6=750，再算加法：750+50=800。",
+      "knowledge_point": "数与运算的联系",
+      "options": [
+        "1250",
+        "300",
+        "800",
+        "750"
+      ],
+      "question": "计算125×6+50，结果是多少？",
+      "type": "choice",
+      "id": 79001,
+      "score": 10
+    },
+    {
+      "answer": "10",
+      "difficulty": 2,
+      "explanation": "先求小红做的朵数：8-3=5（朵）；再求小军做的朵数：5×2=10（朵）。",
+      "knowledge_point": "数量关系与分步解决问题",
+      "options": [
+        "13",
+        "5",
+        "8",
+        "10"
+      ],
+      "question": "小明做了8朵纸花，小红比小明少做3朵。小军做的朵数是小红的2倍。小军做了多少朵纸花？",
+      "type": "choice",
+      "id": 79002,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "1米等于100厘米，不是10厘米。",
+      "knowledge_point": "图形测量与实践综合",
+      "options": [],
+      "question": "1米等于10厘米。",
+      "type": "true_false",
+      "id": 79003,
+      "score": 10
+    },
+    {
+      "answer": "384",
+      "difficulty": 2,
+      "explanation": "先求每箱的瓶数：6×8=48（瓶）；再求8箱的瓶数：48×8=384（瓶）。",
+      "knowledge_point": "数量关系与分步解决问题",
+      "options": [],
+      "question": "一箱饮料有6排，每排8瓶。这样的8箱共有多少瓶？",
+      "type": "calculation",
+      "id": 79004,
+      "score": 10
+    },
+    {
+      "answer": "400",
+      "difficulty": 1,
+      "explanation": "1米=100厘米，4米是4个100厘米，即400厘米。",
+      "knowledge_point": "图形测量与实践综合",
+      "options": [],
+      "question": "一条绳子长4米，合多少厘米？",
+      "type": "calculation",
+      "id": 79005,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "6×12=72；6×10+6×2=60+12=72。两个算式的结果相等。",
+      "knowledge_point": "数与运算的联系",
+      "options": [],
+      "question": "算式6×12和6×10+6×2的结果相等。",
+      "type": "true_false",
+      "id": 79006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

@@ -1,0 +1,105 @@
+{
+  "id": "g1down-2026-u7-kp3",
+  "title": "综合运用100以内口算与笔算加减法",
+  "bookId": "g1down-2026",
+  "unitNumber": 7,
+  "unitTitle": "复习与关联",
+  "unitLabel": "复习与关联",
+  "kpIndex": 2,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "55",
+      "difficulty": 1,
+      "explanation": "先算62－2＝60，再算60－5＝55。",
+      "knowledge_point": "综合运用100以内口算与笔算加减法",
+      "options": [],
+      "question": "计算：62－7＝？",
+      "type": "calculation",
+      "id": 70013,
+      "score": 10
+    },
+    {
+      "answer": "加3个十，得57",
+      "difficulty": 2,
+      "explanation": "30是3个十。27中的2个十加3个十得5个十，7个一不变，结果是57。",
+      "knowledge_point": "综合运用100以内口算与笔算加减法",
+      "options": [
+        "加3个十，得57",
+        "十位和个位都加3，得60",
+        "只把个位变成0，得20",
+        "加3个一，得30"
+      ],
+      "question": "口算27＋30时，下面哪一种想法正确？",
+      "type": "choice",
+      "id": 70014,
+      "score": 10
+    },
+    {
+      "answer": "27",
+      "difficulty": 2,
+      "explanation": "个位6减9不够，从十位退1。16－9＝7，十位剩4，4－2＝2，结果是27。",
+      "knowledge_point": "综合运用100以内口算与笔算加减法",
+      "options": [],
+      "question": "计算：56－29＝？",
+      "type": "calculation",
+      "id": 70015,
+      "score": 10
+    },
+    {
+      "answer": "74",
+      "difficulty": 2,
+      "explanation": "个位8＋6＝14，写4，向十位进1；十位2＋4＋1＝7，所以得74。",
+      "knowledge_point": "综合运用100以内口算与笔算加减法",
+      "options": [
+        "64",
+        "74",
+        "72",
+        "84"
+      ],
+      "question": "计算：28＋46＝？",
+      "type": "choice",
+      "id": 70016,
+      "score": 10
+    },
+    {
+      "answer": "48",
+      "difficulty": 2,
+      "explanation": "借出后有63－20＝43本，归还后有43＋5＝48本。",
+      "knowledge_point": "综合运用100以内口算与笔算加减法",
+      "options": [],
+      "question": "图书角原来有63本书，借出20本，又归还5本。现在有多少本书？",
+      "type": "calculation",
+      "id": 70017,
+      "score": 10
+    },
+    {
+      "answer": "52",
+      "difficulty": 3,
+      "explanation": "上车后有38＋27＝65人，下车后有65－13＝52人。",
+      "knowledge_point": "综合运用100以内口算与笔算加减法",
+      "options": [
+        "42",
+        "50",
+        "55",
+        "52"
+      ],
+      "question": "一辆公交车上原来有38人。到站后，先上车27人，再下车13人。离站时车上有多少人？",
+      "type": "choice",
+      "id": 70018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "列竖式时没有把相同数位对齐。",
+      "个位相加满十时忘记进1。",
+      "十位退1后，忘记十位要少1。",
+      "连加、连减和加减混合运算没有从左往右算。"
+    ],
+    "core_concept": "几个一和几个一相加减，几个十和几个十相加减。口算时可按数的组成分步计算。笔算时相同数位对齐，从个位算起；个位满十向十位进1，不够减时从十位退1。",
+    "key_formula": "10个一＝1个十；没有括号的连加、连减和加减混合运算，从左往右算。",
+    "point": "综合运用100以内口算与笔算加减法",
+    "tips": "分清加的是几个一还是几个十。算完检查进位、退位，也可以用加减法之间的关系验算。"
+  }
+}

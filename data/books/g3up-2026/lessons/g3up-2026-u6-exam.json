@@ -1,0 +1,88 @@
+{
+  "id": "g3up-2026-u6-exam",
+  "title": "第 6 单元挑战",
+  "bookId": "g3up-2026",
+  "unitNumber": 6,
+  "unitTitle": "分数的初步认识",
+  "kpIndex": 4,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "五分之三",
+      "difficulty": 1,
+      "explanation": "读分数时先读分母，再读“分之”，最后读分子，所以3/5读作五分之三。",
+      "knowledge_point": "分数的含义与读写",
+      "options": [
+        "五分之三",
+        "五分之一",
+        "三分之一",
+        "三分之五"
+      ],
+      "question": "分数3/5读作什么？",
+      "type": "choice",
+      "id": 69001,
+      "score": 10
+    },
+    {
+      "answer": "<",
+      "difficulty": 1,
+      "explanation": "两个分数分母相同，比较分子即可。2小于4，所以2/7小于4/7。",
+      "knowledge_point": "分数的大小比较",
+      "options": [
+        "=",
+        "<",
+        "无法判断",
+        ">"
+      ],
+      "question": "在括号里填入正确的比较符号：2/7（ ）4/7。",
+      "type": "choice",
+      "id": 69002,
+      "score": 10
+    },
+    {
+      "answer": "5/8",
+      "difficulty": 1,
+      "explanation": "同分母分数相加，分母不变，分子相加：2/8+3/8=5/8。",
+      "knowledge_point": "同分母分数的简单计算",
+      "options": [],
+      "question": "计算：2/8+3/8。结果用分母为8的分数表示。",
+      "type": "calculation",
+      "id": 69003,
+      "score": 10
+    },
+    {
+      "answer": "8",
+      "difficulty": 2,
+      "explanation": "12个球平均分成3份，每份12÷3=4个；取其中2份，共4×2=8个。",
+      "knowledge_point": "把一组物品看作整体",
+      "options": [],
+      "question": "把12个球平均分成3份，取其中2份，取出多少个球？",
+      "type": "calculation",
+      "id": 69004,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "只有把整体平均分成两份时，每一份才是整体的1/2。大小不同的两块不能各占这个苹果的1/2。",
+      "knowledge_point": "分数的含义与读写",
+      "options": [],
+      "question": "一个苹果分成大小不同的两块，每一块都是这个苹果的1/2。",
+      "type": "true_false",
+      "id": 69005,
+      "score": 10
+    },
+    {
+      "answer": "3/6",
+      "difficulty": 1,
+      "explanation": "把6个圆片看作一个整体，每个圆片算一份，共有6份；涂色的3个占其中3份，所以是3/6。",
+      "knowledge_point": "把一组物品看作整体",
+      "options": [],
+      "question": "有6个大小相同的圆片，把它们看作一个整体。每个圆片算一份，其中3个涂了颜色。涂色部分占整体的几分之几？用分母为6的分数表示。",
+      "type": "calculation",
+      "id": 69006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

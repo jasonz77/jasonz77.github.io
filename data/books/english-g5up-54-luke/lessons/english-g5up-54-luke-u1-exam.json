@@ -1,0 +1,103 @@
+{
+  "id": "english-g5up-54-luke-u1-exam",
+  "title": "第 1 单元挑战",
+  "bookId": "english-g5up-54-luke",
+  "unitNumber": 1,
+  "unitTitle": "Unit 1 Teachers’ Day",
+  "kpIndex": 5,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "Thank you.",
+      "difficulty": 1,
+      "explanation": "收到教师节祝福时应表示感谢。其余选项分别询问人物、描述年龄或表示时间，不适合回应祝福。",
+      "knowledge_point": "Lesson 1 She's very kind.",
+      "options": [
+        "Thank you.",
+        "Who is it?",
+        "He is young.",
+        "Ten years ago."
+      ],
+      "question": "学生对老师说“Happy Teachers’ Day!”。老师要表示感谢，应选择哪句话？",
+      "type": "choice",
+      "id": 19001,
+      "score": 10
+    },
+    {
+      "answer": "His hair was black then.",
+      "difficulty": 2,
+      "explanation": "“他的”用his，hair表示头发，描述那时的状态用was。其余选项分别误用了her、were或is。",
+      "knowledge_point": "Lesson 2 He was young then.",
+      "options": [
+        "His hair was black then.",
+        "Her hair was black then.",
+        "His hair were black then.",
+        "His hair is black then."
+      ],
+      "question": "选择表示“他的头发那时是黑色的”的正确句子。",
+      "type": "choice",
+      "id": 19002,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "The girls是复数主语，描述过去状态应使用were，不能使用was。",
+      "knowledge_point": "Lesson 3 They were active in class.",
+      "options": [],
+      "question": "判断句子是否正确：The girls was thin ten years ago.",
+      "type": "true_false",
+      "id": 19003,
+      "score": 10
+    },
+    {
+      "answer": "现在仍然喜欢讲故事。",
+      "difficulty": 2,
+      "explanation": "still表示“仍然”，likes telling stories表示“喜欢讲故事”。句子既没有说现在不喜欢，也没有说喜欢听故事。",
+      "knowledge_point": "Lesson 4 Again, please!",
+      "options": [
+        "现在仍然喜欢听故事。",
+        "现在仍然喜欢讲故事。",
+        "只在三十年前喜欢讲故事。",
+        "现在不再喜欢讲故事。"
+      ],
+      "question": "介绍一位老师时说“He still likes telling stories.”，这句话表达什么意思？",
+      "type": "choice",
+      "id": 19004,
+      "score": 10
+    },
+    {
+      "answer": "Anne帮助了Helen。",
+      "difficulty": 2,
+      "explanation": "With Anne’s help表示“在Anne的帮助下”，she指Helen。因此得到帮助的是Helen，提供帮助的是Anne。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "Anne帮助了Helen。",
+        "Helen成为了Anne的老师。",
+        "Helen帮助了Anne。",
+        "Anne成为了作家。"
+      ],
+      "question": "阅读：“Helen Keller worked very hard. With Anne’s help, she became a great writer.” 哪项正确说明了两人的帮助关系？",
+      "type": "choice",
+      "id": 19005,
+      "score": 10
+    },
+    {
+      "answer": "He was short then. Now he is tall.",
+      "difficulty": 3,
+      "explanation": "过去个子矮用was short，现在个子高用is tall。其余选项或颠倒特征，或将现在和过去的动词形式用错。",
+      "knowledge_point": "Lesson 4 Again, please!",
+      "options": [
+        "He was short then. Now he is tall.",
+        "He was tall then. Now he is short.",
+        "He is short then. Now he was tall.",
+        "He were short then. Now he are tall."
+      ],
+      "question": "一位男教师小时候个子矮，现在个子高。选择与这些信息相符且语法正确的介绍。",
+      "type": "choice",
+      "id": 19006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

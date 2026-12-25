@@ -1,0 +1,88 @@
+{
+  "id": "g3up-54-qingdao-u4-exam",
+  "title": "第 4 单元挑战",
+  "bookId": "g3up-54-qingdao",
+  "unitNumber": 4,
+  "unitTitle": "四 庆元旦——时、分、秒的认识",
+  "kpIndex": 9,
+  "kpTotal": 9,
+  "questions": [
+    {
+      "answer": "60",
+      "difficulty": 1,
+      "explanation": "1时=60分，所以应填60。",
+      "knowledge_point": "认识时和分",
+      "options": [],
+      "question": "1时等于多少分？以分为单位，只写整数。",
+      "type": "calculation",
+      "id": 49001,
+      "score": 10
+    },
+    {
+      "answer": "15秒",
+      "difficulty": 1,
+      "explanation": "正常钟面的秒针每走1小格经过1秒，走15小格经过15秒。其余选项都不符合。",
+      "knowledge_point": "认识秒",
+      "options": [
+        "3秒",
+        "15秒",
+        "30秒",
+        "75秒"
+      ],
+      "question": "正常钟面上，秒针沿顺时针方向走了15小格，经过多长时间？",
+      "type": "choice",
+      "id": 49002,
+      "score": 10
+    },
+    {
+      "answer": "8:45",
+      "difficulty": 2,
+      "explanation": "时针在8和9之间，表示8时多；分针指向9，表示45分，因此是8:45。其余三项的小时或分钟不符合条件。",
+      "knowledge_point": "认读和记录时刻",
+      "options": [
+        "8:45",
+        "8:09",
+        "9:45",
+        "9:08"
+      ],
+      "question": "一个正常钟面上，时针在8和9之间，分针指向9。现在的时刻是哪一个？",
+      "type": "choice",
+      "id": 49003,
+      "score": 10
+    },
+    {
+      "answer": "420",
+      "difficulty": 2,
+      "explanation": "1时=60分，7时是7个60分，7×60=420，单位是分。",
+      "knowledge_point": "时间单位换算与比较",
+      "options": [],
+      "question": "7时等于多少分？以分为单位，只写整数。",
+      "type": "calculation",
+      "id": 49004,
+      "score": 10
+    },
+    {
+      "answer": "92",
+      "difficulty": 2,
+      "explanation": "按题设的推算方法，46×2=92，推算1分钟走92步。",
+      "knowledge_point": "一分钟测量实践",
+      "options": [],
+      "question": "小林半分钟走了46步。假设接下来的半分钟也走46步，推算他1分钟走多少步？以步为单位，只写整数。",
+      "type": "calculation",
+      "id": 49005,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "6分=360秒，360秒大于350秒，所以判断正确。",
+      "knowledge_point": "时间单位换算与比较",
+      "options": [],
+      "question": "判断：6分比350秒长。",
+      "type": "true_false",
+      "id": 49006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

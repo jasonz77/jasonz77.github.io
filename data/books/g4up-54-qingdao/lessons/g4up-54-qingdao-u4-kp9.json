@@ -1,0 +1,104 @@
+{
+  "id": "g4up-54-qingdao-u4-kp9",
+  "title": "梯形与等腰梯形",
+  "bookId": "g4up-54-qingdao",
+  "unitNumber": 4,
+  "unitTitle": "四 巧手小工匠——认识多边形",
+  "kpIndex": 8,
+  "kpTotal": 12,
+  "questions": [
+    {
+      "answer": "梯形",
+      "difficulty": 1,
+      "explanation": "只有一组对边平行符合梯形的定义。平行四边形和长方形都有两组对边分别平行；三角形只有三条边，不符合四边形条件。",
+      "knowledge_point": "梯形与等腰梯形",
+      "options": [
+        "平行四边形",
+        "长方形",
+        "梯形",
+        "三角形"
+      ],
+      "question": "一个四边形只有一组对边平行。根据这一条件，它是什么图形？",
+      "type": "choice",
+      "id": 40049,
+      "score": 10
+    },
+    {
+      "answer": "AD和BC",
+      "difficulty": 1,
+      "explanation": "AB和CD互相平行，是两条底；另外两边AD和BC是腰。AC和BD是对角线；AB和BC包含一条底，因此其余三项都不是两条腰。",
+      "knowledge_point": "梯形与等腰梯形",
+      "options": [
+        "AB和CD",
+        "AD和BC",
+        "AC和BD",
+        "AB和BC"
+      ],
+      "question": "梯形ABCD的顶点按边界顺序排列，AB与CD平行，AD与BC不平行。它的两条腰是哪两条线段？",
+      "type": "choice",
+      "id": 40050,
+      "score": 10
+    },
+    {
+      "answer": "9",
+      "difficulty": 1,
+      "explanation": "等腰梯形的两条腰相等，一条腰长9厘米，另一条腰也长9厘米。两条底的长度不影响这一判断。",
+      "knowledge_point": "梯形与等腰梯形",
+      "options": [],
+      "question": "一个等腰梯形的两条底分别长8厘米和14厘米，一条腰长9厘米。另一条腰长多少厘米？答案只写数字。",
+      "type": "calculation",
+      "id": 40051,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "转动不改变边之间的平行关系，只有一组对边平行的特征仍然保留，所以它仍是梯形。",
+      "knowledge_point": "梯形与等腰梯形",
+      "options": [],
+      "question": "把一张梯形纸片在桌面上转动，使原来水平的两条底变成竖直方向，它就不再是梯形。",
+      "type": "true_false",
+      "id": 40052,
+      "score": 10
+    },
+    {
+      "answer": "PH",
+      "difficulty": 2,
+      "explanation": "P在上底上，H在下底上，PH与下底垂直，所以PH是一条高。PQ不垂直于底，不能作高；AB和CD本身是底边，也不是连接两底的高。",
+      "knowledge_point": "梯形与等腰梯形",
+      "options": [
+        "CD",
+        "AB",
+        "PQ",
+        "PH"
+      ],
+      "question": "梯形ABCD的顶点按边界顺序排列，AB为上底，CD为下底。点P在AB上，点H和点Q在CD上，PH垂直于CD，PQ不垂直于CD。哪条线段是连接两底的一条高？",
+      "type": "choice",
+      "id": 40053,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "这条腰连接两条底，且与下底垂直；两底平行，所以它也与上底垂直，符合高的要求。",
+      "knowledge_point": "梯形与等腰梯形",
+      "options": [],
+      "question": "一个梯形的一条腰与下底垂直，那么这条腰也可以作为这个梯形的一条高。",
+      "type": "true_false",
+      "id": 40054,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "判断梯形时漏掉“只有”，把两组对边分别平行的图形也算作梯形。",
+      "把两条腰认成两条底，忘记底是互相平行的那组对边。",
+      "把等腰误解成两条底相等，而不是两条腰相等。",
+      "把任意连接两底的斜线段都当成高，没有检查是否垂直。"
+    ],
+    "core_concept": "只有一组对边平行的四边形叫作梯形。互相平行的两条边是上底和下底，另外两条边是腰。两腰相等的梯形叫作等腰梯形。从一条底边上的一点到另一条底边的垂直线段叫作梯形的高。辨认和测量时，先确定平行的两底，再确定与底垂直的高。转动图形不会改变平行关系和边长，梯形转动后仍然是梯形。上底、下底的称呼结合图形的摆放位置说明，不能只凭长短判断。",
+    "key_formula": "",
+    "point": "梯形与等腰梯形",
+    "tips": "先检查是否只有一组对边平行，再认底和腰。测量底时沿底边测量，测量高时沿垂直于底的方向测量，不能把斜腰的长度当成高。如果一条腰本来就与底垂直，它也可以作为一条高。"
+  }
+}

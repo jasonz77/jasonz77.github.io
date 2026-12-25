@@ -1,0 +1,101 @@
+{
+  "id": "science-g5down-u2-kp22",
+  "title": "潜艇原理",
+  "bookId": "science-g5down",
+  "unitNumber": 2,
+  "unitTitle": "船的研究",
+  "kpIndex": 21,
+  "kpTotal": 27,
+  "questions": [
+    {
+      "answer": "改变自身重力",
+      "difficulty": 2,
+      "explanation": "潜艇通过压载舱充水或排水，改变自身总重量，从而改变重力与浮力的关系，实现下潜或上浮。",
+      "knowledge_point": "潜艇原理",
+      "options": [
+        "改变自身重力",
+        "改变水的密度",
+        "改变自身形状",
+        "改变水的浮力"
+      ],
+      "question": "潜水艇是通过改变什么来实现上浮和下沉的？",
+      "score": 5,
+      "type": "choice",
+      "id": 17
+    },
+    {
+      "answer": "压载舱",
+      "difficulty": 1,
+      "explanation": "压载舱可以进水或排水，是潜艇调节自身重量的重要部分。",
+      "knowledge_point": "潜艇原理",
+      "options": [],
+      "question": "潜艇通过向________进水或排水来调节自身重量。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 133
+    },
+    {
+      "answer": "下沉",
+      "difficulty": 1,
+      "explanation": "压载舱进水后，潜艇整体变重；当重力大于浮力时，潜艇会下沉。",
+      "knowledge_point": "潜艇原理",
+      "options": [
+        "上浮",
+        "下沉",
+        "停留在水面",
+        "水平方向加速"
+      ],
+      "question": "潜艇压载舱进水、整体变重后，通常会怎样运动？",
+      "score": 5,
+      "type": "choice",
+      "id": 134
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "压缩空气可以把压载舱中的水排出，使潜艇整体变轻，进而上浮。",
+      "knowledge_point": "潜艇原理",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "潜艇利用压缩空气排出压载舱中的水，可以使潜艇上浮。",
+      "score": 5,
+      "type": "true_false",
+      "id": 135
+    },
+    {
+      "answer": "重力等于浮力",
+      "difficulty": 2,
+      "explanation": "当重力和浮力大小相等时，潜艇可保持在水下的一定深度，不继续上浮或下沉。",
+      "knowledge_point": "潜艇原理",
+      "options": [],
+      "question": "潜艇停留在水下某一深度时，重力和浮力的关系是________。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 136
+    },
+    {
+      "answer": "排出压载舱中的水，使潜艇变轻，浮力大于重力，潜艇便会上浮。",
+      "difficulty": 3,
+      "explanation": "潜艇上浮时需要使自身重力小于浮力。用压缩空气排出压载舱中的水，可以减轻潜艇整体重量；浮力大于重力时，潜艇上浮。",
+      "knowledge_point": "潜艇原理",
+      "options": [],
+      "question": "请简要说明潜艇怎样才能从水下上浮。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 137
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把潜艇上浮、下沉说成改变水的密度或潜艇形状。",
+      "认为压载舱充水后潜艇变重是因为水的浮力消失。",
+      "忽略潜艇上浮、下沉时，浮力和重力大小关系的变化。"
+    ],
+    "core_concept": "潜艇主要通过压载舱调节自身的重力与浮力关系来改变深度。下潜时，压载舱进水，潜艇整体变重，重力大于浮力；上浮时，压缩空气把压载舱中的水排出，潜艇整体变轻，浮力大于重力。重力和浮力相等时，潜艇可以停留在一定深度。",
+    "key_formula": "重力大于浮力→下沉；重力小于浮力→上浮；重力等于浮力→悬浮或停留在一定深度。",
+    "point": "潜艇原理",
+    "tips": "记住“进水下沉、排水上浮、平衡悬停”。判断运动方向时，比较重力和浮力的大小。"
+  }
+}

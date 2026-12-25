@@ -1,0 +1,89 @@
+{
+  "id": "g2down-2026-u4-kp2",
+  "title": "三位数减法的笔算与验算",
+  "bookId": "g2down-2026",
+  "unitNumber": 4,
+  "unitTitle": "万以内的加法和减法",
+  "kpIndex": 1,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "352",
+      "difficulty": 1,
+      "explanation": "个位6－4＝2，十位5－0＝5，百位9－6＝3。验算：352＋604＝956。",
+      "knowledge_point": "三位数减法的笔算与验算",
+      "options": [],
+      "question": "用竖式计算956－604＝？",
+      "type": "calculation",
+      "id": 40007,
+      "score": 10
+    },
+    {
+      "answer": "326",
+      "difficulty": 2,
+      "explanation": "个位5不够减9，退1后算15－9＝6。十位退位后是0，再向百位退1，10－8＝2。百位7－4＝3。验算：326＋489＝815。",
+      "knowledge_point": "三位数减法的笔算与验算",
+      "options": [],
+      "question": "用竖式计算815－489＝？",
+      "type": "calculation",
+      "id": 40008,
+      "score": 10
+    },
+    {
+      "answer": "195",
+      "difficulty": 2,
+      "explanation": "个位6－1＝5。十位0不够减1，向百位退1，10－1＝9。百位退位后是6，6－5＝1。验算：195＋511＝706。",
+      "knowledge_point": "三位数减法的笔算与验算",
+      "options": [],
+      "question": "用竖式计算706－511＝？",
+      "type": "calculation",
+      "id": 40009,
+      "score": 10
+    },
+    {
+      "answer": "274",
+      "difficulty": 2,
+      "explanation": "剩下的路程是603－329。个位不够减，十位又是0，先从百位退1给十位，再从十位退1给个位。13－9＝4，9－2＝7，5－3＝2，所以还要走274米。验算：274＋329＝603。",
+      "knowledge_point": "三位数减法的笔算与验算",
+      "options": [],
+      "question": "从公园入口沿一条步道走到出口，全长603米。小宁已沿这条步道走了329米。到出口还要走多少米？",
+      "type": "calculation",
+      "id": 40010,
+      "score": 10
+    },
+    {
+      "answer": "305",
+      "difficulty": 2,
+      "explanation": "减数＝被减数－差，所以减数是583－278＝305。验算：583－305＝278。",
+      "knowledge_point": "三位数减法的笔算与验算",
+      "options": [],
+      "question": "一道减法中，被减数是583，差是278，减数是多少？",
+      "type": "calculation",
+      "id": 40011,
+      "score": 10
+    },
+    {
+      "answer": "195",
+      "difficulty": 2,
+      "explanation": "剩下的本数是680－485＝195。验算：195＋485＝680。",
+      "knowledge_point": "三位数减法的笔算与验算",
+      "options": [],
+      "question": "图书角原有680本书，借出485本，还剩多少本？",
+      "type": "calculation",
+      "id": 40012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "相同数位没有对齐。",
+      "退位后忘记把前一位减1。",
+      "中间有0，需要连续退位时处理错误。",
+      "混淆减数和被减数。"
+    ],
+    "core_concept": "笔算减法时，相同数位对齐，从个位减起；哪一位不够减，就从前一位退1，在本位加10再减。前一位是0时，要继续向更高位退1。可以用差加减数验算，也可以用被减数减差验算。",
+    "key_formula": "差＝被减数－减数；减数＝被减数－差；被减数＝减数＋差",
+    "point": "三位数减法的笔算与验算",
+    "tips": "退位后做好记号。验算时，减数与差相加应等于被减数。四位数减法也遵循相同的数位和退位规则。"
+  }
+}

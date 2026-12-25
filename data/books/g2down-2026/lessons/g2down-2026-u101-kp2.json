@@ -1,0 +1,113 @@
+{
+  "id": "g2down-2026-u101-kp2",
+  "title": "读出整时与几时半",
+  "bookId": "g2down-2026",
+  "unitNumber": 101,
+  "unitTitle": "时间在哪里",
+  "unitLabel": "起始活动",
+  "kpIndex": 1,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "3时",
+      "difficulty": 1,
+      "explanation": "分针指向12表示整时，时针指向3，所以是3时。",
+      "knowledge_point": "读出整时与几时半",
+      "options": [
+        "12时半",
+        "3时",
+        "3时半",
+        "12时"
+      ],
+      "question": "一个钟面上，时针指向3，分针指向12。时间是？",
+      "type": "choice",
+      "id": 1010007,
+      "score": 10
+    },
+    {
+      "answer": "8时半",
+      "difficulty": 1,
+      "explanation": "分针指向6表示30分，时针在8和9之间，所以是8时半。",
+      "knowledge_point": "读出整时与几时半",
+      "options": [
+        "8时",
+        "9时半",
+        "6时半",
+        "8时半"
+      ],
+      "question": "一个钟面上，分针指向6，时针在8和9之间。时间是？",
+      "type": "choice",
+      "id": 1010008,
+      "score": 10
+    },
+    {
+      "answer": "12时",
+      "difficulty": 1,
+      "explanation": "时针和分针都指向12，表示12时整。",
+      "knowledge_point": "读出整时与几时半",
+      "options": [
+        "12时半",
+        "6时",
+        "12时",
+        "6时半"
+      ],
+      "question": "一个只有时针和分针的钟面上，两根针都指向12。时间是？",
+      "type": "choice",
+      "id": 1010009,
+      "score": 10
+    },
+    {
+      "answer": "分针指向6，时针在6和7的中间",
+      "difficulty": 2,
+      "explanation": "6时半是6时30分，分针指向6，时针走到6和7的中间。",
+      "knowledge_point": "读出整时与几时半",
+      "options": [
+        "分针指向12，时针指向6",
+        "分针指向6，时针在7和8的中间",
+        "分针指向12，时针指向7",
+        "分针指向6，时针在6和7的中间"
+      ],
+      "question": "小明用钟面模型表示6时半。下面哪种摆法正确？",
+      "type": "choice",
+      "id": 1010010,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "正常钟表的分针指向12时，表示整时。",
+      "knowledge_point": "读出整时与几时半",
+      "options": [],
+      "question": "正常钟表的钟面上，分针指向12时，表示整时。",
+      "type": "true_false",
+      "id": 1010011,
+      "score": 10
+    },
+    {
+      "answer": "2时半",
+      "difficulty": 2,
+      "explanation": "分针指向6、时针在2和3之间，表示2时半，与开始时间相同。",
+      "knowledge_point": "读出整时与几时半",
+      "options": [
+        "2时",
+        "3时半",
+        "2时半",
+        "6时半"
+      ],
+      "question": "手工活动下午2时半开始。小丽看到钟面上分针指向6，时针在2和3之间，正好到开始时间。这个钟面读作什么？",
+      "type": "choice",
+      "id": 1010012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把分针指向6读成6分。",
+      "读几时半时，把小时数读成后一个数字。"
+    ],
+    "core_concept": "整时时分针指向12，时针指向几就是几时。几时半时分针指向6，时针在相邻两个小时数字的中间。30分是半小时。",
+    "key_formula": "半小时＝30分；整时分针指向12；几时半分针指向6",
+    "point": "读出整时与几时半",
+    "tips": "先看分针，再看时针。12时半的时针在12和1之间。"
+  }
+}

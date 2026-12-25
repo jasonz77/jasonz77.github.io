@@ -1,0 +1,123 @@
+{
+  "id": "english-g3up-u3-kp1",
+  "title": "健康状况询问与回应",
+  "bookId": "english-g3up",
+  "unitNumber": 3,
+  "unitTitle": "Look at me!",
+  "kpIndex": 0,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "“How are you?”可以用来询问对方的健康或近况。",
+      "knowledge_point": "健康状况询问与回应",
+      "options": [],
+      "question": "询问别人身体状况时，可以说 “How are you?”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "Very well, thanks.",
+      "difficulty": 1,
+      "explanation": "“Very well, thanks.”是对“How are you?”的自然回应，意思是“很好，谢谢”。",
+      "knowledge_point": "健康状况询问与回应",
+      "options": [
+        "Good morning.",
+        "Nice to meet you.",
+        "Very well, thanks.",
+        "My name is Mike."
+      ],
+      "question": "— How are you? — ________",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "Let's go to school!",
+      "difficulty": 2,
+      "explanation": "“Let's...”可以用来邀请别人一起做某事。“Let's go to school!”意为“我们一起去上学吧！”。",
+      "knowledge_point": "健康状况询问与回应",
+      "options": [
+        "Let's go to school!",
+        "Great!",
+        "Good morning.",
+        "This is Chen Jie."
+      ],
+      "question": "Sarah 想邀请 Chen Jie 一起去上学，她可以说：",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "How are you?",
+      "difficulty": 2,
+      "explanation": "对方说“I'm fine, thank you.”后，可以礼貌地回问“How are you?”。",
+      "knowledge_point": "健康状况询问与回应",
+      "options": [
+        "Bye.",
+        "How are you?",
+        "How old are you?",
+        "Happy birthday."
+      ],
+      "question": "对方说 “I'm fine, thank you.” 之后，你可以礼貌地回问：",
+      "score": 5,
+      "type": "choice",
+      "id": 12
+    },
+    {
+      "answer": "are",
+      "difficulty": 2,
+      "explanation": "固定表达是“How are you?”；主语you搭配are。",
+      "knowledge_point": "健康状况询问与回应",
+      "options": [],
+      "question": "How ________ you?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 17
+    },
+    {
+      "answer": "Very,well,thanks",
+      "difficulty": 2,
+      "explanation": "正确语序为“Very well, thanks.”，意思是“很好，谢谢”。",
+      "knowledge_point": "健康状况询问与回应",
+      "options": [
+        "Very",
+        "well",
+        "thanks"
+      ],
+      "question": "连词成句：Very / well / thanks",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "Let's,go,to,school",
+      "difficulty": 2,
+      "explanation": "“Let's go to school.”意为“我们一起去上学吧。”",
+      "knowledge_point": "健康状况询问与回应",
+      "options": [
+        "Let's",
+        "go",
+        "to",
+        "school"
+      ],
+      "question": "连词成句：Let's / go / to / school",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把“How are you?”误解为只询问身体健康；它也可以询问近况。",
+      "回答“How are you?”时，不能只说“Thanks.”；可以说“I'm fine, thank you.”或“Very well, thanks.”",
+      "“How are you?”中的be动词要用are，不能用is或am。"
+    ],
+    "core_concept": "用“How are you?”询问对方的健康或近况，并用“I'm fine, thank you.”、“Very well, thanks.”等表达回应。回应后也可以礼貌地问“How are you?”",
+    "key_formula": "— How are you? — I'm fine, thank you. / Very well, thanks. — How are you?",
+    "point": "健康状况询问与回应",
+    "tips": "可以把对话记成：先问“How are you?”，再回答“I'm fine, thank you.”，然后回问“How are you?”。注意“How are you?”里的you搭配are。"
+  }
+}

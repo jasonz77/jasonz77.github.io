@@ -1,0 +1,70 @@
+1:"$Sreact.fragment"
+3:I[1857,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"ThemeProvider"]
+4:I[1312,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"ToastProvider"]
+5:I[5881,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"DailyRewardWatcher"]
+6:I[2812,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"AchievementWatcher"]
+7:I[9392,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"LeagueWatcher"]
+8:I[2327,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"IntroAudioUnlock"]
+9:I[5341,[],""]
+a:I[2510,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","8039","static/chunks/app/error-2438034c232fa80b.js"],"default"]
+b:I[25,[],""]
+c:I[2907,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","5911","static/chunks/5911-4f6ccd4495ab6dd1.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","6602","static/chunks/6602-35eff4b9cc01c1f0.js","8386","static/chunks/app/stories/%5Bbook%5D/page-e9244d15bb32fbef.js"],"Mascot"]
+d:I[9664,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","4345","static/chunks/app/not-found-096e3fd66aca17db.js"],""]
+e:I[7273,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"BottomNav"]
+12:I[4255,["4219","static/chunks/app/global-error-51a7474d83d75251.js"],"default"]
+:HL["/_next/static/media/ee40bb094c99a29a-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/798810a541dc9d84.css","style"]
+:HL["/_next/static/css/5bb9113110164293.css","style"]
+2:T695,
+(function () {
+  
+  var learnerId = "default";
+  try {
+    var selectedLearner = null;
+    try { selectedLearner = sessionStorage.getItem("csf-active-learner-v1"); } catch (e) {}
+    selectedLearner = selectedLearner || localStorage.getItem("csf-active-learner-v1");
+    var learners = JSON.parse(localStorage.getItem("csf-learners-v1") || "[]");
+    if (Array.isArray(learners) && learners.some(function (p) { return p && p.id === selectedLearner && /^[a-zA-Z0-9-]+$/.test(p.id); })) learnerId = selectedLearner;
+  } catch (e) {}
+  function learnerKey(base) { return learnerId === "default" ? base : base + ":learner:" + learnerId; }
+
+  try {
+    var DARK_THEMES = { theme_midnight: "#0F1419", theme_obsidian: "#08090C" };
+    var equipped = "";
+    try {
+      var raw = localStorage.getItem(learnerKey("csf-progress-v1"));
+      if (raw) equipped = (JSON.parse(raw).state || {}).equippedTheme || "";
+    } catch (e) {}
+    var mode = localStorage.getItem(learnerKey("csf-theme-mode"));
+    var sysDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    var cosmeticDark = Object.prototype.hasOwnProperty.call(DARK_THEMES, equipped);
+    var dark = cosmeticDark || mode === "dark" || (mode !== "light" && sysDark);
+    if (dark) {
+      var root = document.documentElement;
+      root.classList.add("theme-dark");
+      root.style.colorScheme = "dark";
+      root.style.backgroundColor = cosmeticDark ? DARK_THEMES[equipped] : "#131F24";
+    }
+  } catch (e) {}
+  if ("serviceWorker" in navigator && true) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register("/sw.js").catch(function () {});
+    });
+  }
+})();
+0:{"P":null,"b":"is_QvDhf3RC-IoWlfeijL","p":"","c":["","stories","chinese-g4up","chinese-g4up-s16-v2",""],"i":false,"f":[[["",{"children":["stories",{"children":[["book","chinese-g4up","d"],{"children":[["story","chinese-g4up-s16-v2","d"],{"children":["__PAGE__",{}]}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/798810a541dc9d84.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/5bb9113110164293.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","className":"__variable_389d7e","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]}],["$","body",null,{"className":"min-h-screen bg-bg","children":["$","$L3",null,{"children":["$","$L4",null,{"children":[["$","$L5",null,{}],["$","$L6",null,{}],["$","$L7",null,{}],["$","$L8",null,{}],["$","$L9",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"min-h-screen bg-bg-soft flex flex-col items-center justify-center px-6 py-12 text-center","children":[["$","$Lc",null,{"size":128,"mood":"think","animate":false}],["$","h1",null,{"className":"text-2xl font-extrabold text-ink mt-6","children":"这页走丢了"}],["$","p",null,{"className":"text-sm text-ink-light leading-relaxed mt-3 max-w-xs","children":"链接可能已更新。回到学习页面，继续刚才的学习吧。"}],["$","$Ld",null,{"href":"/","className":"btn-chunky-primary mt-7","children":"返回学习页面"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$Le",null,{}]]}]}]}]]}]]}],{"children":["stories",["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["book","chinese-g4up","d"],["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["story","chinese-g4up-s16-v2","d"],["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":"$Lf","templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__","$L10",{},null,false]},null,false]},null,false]},null,false]},null,false],"$L11",false]],"m":"$undefined","G":["$12",[]],"s":false,"S":true}
+14:I[5104,[],"OutletBoundary"]
+16:I[7158,[],"AsyncMetadataOutlet"]
+18:I[5104,[],"ViewportBoundary"]
+1a:I[5104,[],"MetadataBoundary"]
+1b:"$Sreact.suspense"
+f:["$","$Lb",null,{}]
+10:["$","$1","c",{"children":["$L13",null,["$","$L14",null,{"children":["$L15",["$","$L16",null,{"promise":"$@17"}]]}]]}]
+11:["$","$1","h",{"children":[null,[["$","$L18",null,{"children":"$L19"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L1a",null,{"children":["$","div",null,{"hidden":true,"children":["$","$1b",null,{"fallback":null,"children":"$L1c"}]}]}]]}]
+19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#58CC02"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#131F24"}]]
+15:null
+1d:I[6505,[],"IconMark"]
+17:{"metadata":[["$","title","0",{"children":"聪聪学堂"}],["$","meta","1",{"name":"description","content":"全科免费，人人可学的小学AI学习平台"}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","4",{"name":"apple-mobile-web-app-title","content":"聪聪学堂"}],["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","6",{"rel":"icon","href":"/icons/icon.svg","type":"image/svg+xml"}],["$","link","7",{"rel":"apple-touch-icon","href":"/icons/apple-touch-icon.png","sizes":"180x180"}],["$","$L1d","8",{}]],"error":null,"digest":"$undefined"}
+1c:"$17:metadata"
+1e:I[1692,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","5911","static/chunks/5911-4f6ccd4495ab6dd1.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","5316","static/chunks/5316-df8ee07954d7c1f1.js","1648","static/chunks/app/stories/%5Bbook%5D/%5Bstory%5D/page-c5efb81b8cf086e5.js"],"default"]
+13:["$","$L1e",null,{"story":{"id":"chinese-g4up-s16-v2","bookId":"chinese-g4up","unitNumber":8,"unitTitle":"历史故事与人生启示","storyIndex":2,"title":"桥洞里的回旋","language":"Chinese","sentences":[{"text":"秋末，青溪连下了三日雨。"},{"text":"石匠的徒弟阿禾跟着师父到镇外查看石桥。"},{"text":"桥头石尺上的水线升了两格，桥洞下的水却细得像一条带子。"},{"text":"师父让他去通知河边人家，把堆着的粮袋搬高些。"},{"text":"桥那头几户人家住得低，门前还堆着待晒的柴捆。"},{"text":"阿禾正要走，忽然看见桥墩旁的枯叶绕着一个地方打转，怎么也漂不出去。"},{"text":"他蹲下看，水面不时鼓起小泡，桥洞深处还传来闷闷的撞击声。"},{"text":"“上游的水涨了，怎么这里反而流得慢？”他问。"},{"text":"师父摸了摸石缝，说：“也许是水急，先别靠近。”"},{"text":"可阿禾看见一根新折的柳枝横在洞口，枝梢被水压得发颤，旁边还卡着一个破木筐。"},{"text":"他想起昨夜河边的柳树被风刮断，枝条顺水漂走了。"},{"text":"“枝子卡住了桥洞，水才退不开。”阿禾指给师父看。"},{"text":"师父查看后，让村民在两岸站稳，并备好粗绳。"},{"text":"阿禾把粗绳系成圈，用长竹竿将圈套住柳枝分叉；师父确认套牢后，大家才一齐拉绳。"},{"text":"柳枝只晃了一下，桥洞里立刻响起更重的水声。"},{"text":"阿禾没有叫人再猛拉，而是让大家等水势稍缓，改从斜处牵。"},{"text":"第二次，枝条带着破木筐滑出洞口，水流随即宽了起来。"},{"text":"河水仍高，却不再顶着桥墩打旋，石尺上的水线也慢慢停住。"},{"text":"阿禾赶去通知河边人家搬高粮袋和柴捆，直到各家都安顿好。"},{"text":"天亮后，师父在修桥簿上记下堵塞位置，让阿禾画下回旋水纹。"},{"text":"阿禾收起竹竿，发现鞋边沾着泥，心里却踏实。"}],"questions":[{"id":1,"type":"choice","question":"最后从桥洞里滑出来的是什么？","options":["一根柳枝和一捆枯叶","一根柳枝和一只破木筐","一根粗绳和一只破木筐","一截柳枝和一块旧木板"],"answer":"一根柳枝和一只破木筐","explanation":"正确答案是“一根柳枝和一只破木筐”。第17句写枝条带着破木筐滑出洞口，第10句也写洞口卡着破木筐。","skill":"retrieval","evidence_sentence_indices":[10,17]},{"id":2,"type":"fill_blank_text","question":"请从第6句原文中抄写一个2字词语，表示枯叶绕圈而漂不出去：____。","options":[],"answer":"打转","explanation":"应填原文中的“打转”。第6句写枯叶绕着一个地方打转，怎么也漂不出去。","skill":"vocabulary","evidence_sentence_indices":[6]},{"id":3,"type":"choice","question":"阿禾发现桥洞的异常线索，又在第一次拉动不顺后改变做法。由此可以推知他具有怎样的品质？","options":["他耐心细致，发现木筐后只盯着堵物，没留意水势变化。","他听从师父提醒，所以整个过程都只按师父吩咐行动。","他观察细致，遇到办法不奏效时能冷静调整。","他做事果断，见到枝条就独自下水清理。"],"answer":"他观察细致，遇到办法不奏效时能冷静调整。","explanation":"可以推知阿禾“观察细致，遇到办法不奏效时能冷静调整”。第6、7、10、12句写他留心水流、声音和堵在洞口的物件；第15、16句写第一次拉动不顺后，他等水势稍缓并改变牵拉方向。","skill":"inference","evidence_sentence_indices":[6,7,10,12,15,16]},{"id":4,"type":"choice","question":"第15句“柳枝只晃了一下，桥洞里立刻响起更重的水声”有什么表达效果？","options":["写出第一次牵拉效果有限、水流压力仍在，为阿禾改变牵拉办法作铺垫。","说明柳枝已被拉松，水流即将恢复，为众人停止清理作铺垫。","用水声表现破木筐已撞开桥洞，暗示木筐先于柳枝滑出。","强调水位突然下降，让师父确认河水已经退去。"],"answer":"写出第一次牵拉效果有限、水流压力仍在，为阿禾改变牵拉办法作铺垫。","explanation":"这句话“写出第一次牵拉效果有限、水流压力仍在，为阿禾改变牵拉办法作铺垫”。第15句写柳枝只晃了一下、水声更重；紧接着第16句，阿禾让大家等水势稍缓并改变牵拉方向。","skill":"expression","evidence_sentence_indices":[15,16]},{"id":5,"type":"choice","question":"哪一项最准确地概括了故事的主要经过？","options":["阿禾发现桥洞被堵，先通知住户搬东西，再和众人清理，水流随后转顺。","师父发现桥洞被柳枝和木筐堵住，带众人清理后水流转顺。","阿禾发现桥洞被柳枝和木筐堵住，众人清理后河水完全退去。","阿禾发现桥洞被柳枝和木筐堵住，和众人合力清理后及时通知住户，水流逐渐转顺。"],"answer":"阿禾发现桥洞被柳枝和木筐堵住，和众人合力清理后及时通知住户，水流逐渐转顺。","explanation":"概括项“阿禾发现桥洞被柳枝和木筐堵住，和众人合力清理后及时通知住户，水流逐渐转顺”涵盖了主要经过：阿禾发现并判断堵塞原因，大家合力清理，河水转顺后他赶去通知住户。","skill":"retrieval","evidence_sentence_indices":[6,10,12,13,14,16,17,18,19]}]},"backHref":"/stories/chinese-g4up/"}]

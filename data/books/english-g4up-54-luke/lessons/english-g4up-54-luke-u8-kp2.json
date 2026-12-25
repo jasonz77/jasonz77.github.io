@@ -1,0 +1,115 @@
+{
+  "id": "english-g4up-54-luke-u8-kp2",
+  "title": "星期与课程问答",
+  "bookId": "english-g4up-54-luke",
+  "unitNumber": 8,
+  "unitTitle": "Review",
+  "kpIndex": 1,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "It’s Friday.",
+      "difficulty": 1,
+      "explanation": "已知今天是星期五，应回答 It’s Friday.；其他选项分别说课程、天气和喜好。",
+      "knowledge_point": "星期与课程问答",
+      "options": [
+        "It’s Friday.",
+        "We have English.",
+        "It’s windy.",
+        "I like music."
+      ],
+      "question": "已知今天是星期五。回答“What day is today?”应选哪一句？",
+      "type": "choice",
+      "id": 80007,
+      "score": 10
+    },
+    {
+      "answer": "学科、课程",
+      "difficulty": 1,
+      "explanation": "subjects 在这个问句中表示学科、课程，不表示星期、季节或运动。",
+      "knowledge_point": "星期与课程问答",
+      "options": [
+        "星期",
+        "季节",
+        "运动",
+        "学科、课程"
+      ],
+      "question": "在“What subjects do we have on Monday?”中，subjects 是什么意思？",
+      "type": "choice",
+      "id": 80008,
+      "score": 10
+    },
+    {
+      "answer": "We have art and music.",
+      "difficulty": 2,
+      "explanation": "给定课程是美术和音乐，对应 art and music；另外三项的课程都与给定安排不符。",
+      "knowledge_point": "星期与课程问答",
+      "options": [
+        "We have Chinese and English.",
+        "We have English and PE.",
+        "We have art and music.",
+        "We have science and Chinese."
+      ],
+      "question": "假设某班星期五有美术和音乐。有人问“What subjects do we have on Friday?”，应怎样回答？",
+      "type": "choice",
+      "id": 80009,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "Monday 是星期一，English 可以表示英语这门学科，两者类别不同。",
+      "knowledge_point": "星期与课程问答",
+      "options": [],
+      "question": "判断正误：Monday 是星期名称，English 可以是学科名称。",
+      "type": "true_false",
+      "id": 80010,
+      "score": 10
+    },
+    {
+      "answer": "on",
+      "difficulty": 2,
+      "explanation": "表示在具体星期几时用 on，因此这里用 on Wednesday。",
+      "knowledge_point": "星期与课程问答",
+      "options": [
+        "at",
+        "in",
+        "on",
+        "to"
+      ],
+      "question": "补全句子，表示“星期三我们有哪些课程”：What subjects do we have ___ Wednesday?",
+      "type": "choice",
+      "id": 80011,
+      "score": 10
+    },
+    {
+      "answer": "What day is today?",
+      "difficulty": 1,
+      "explanation": "What day is today? 询问今天是星期几；其余三个问句分别询问课程、爱好和天气。",
+      "knowledge_point": "星期与课程问答",
+      "options": [
+        "What day is today?",
+        "What subjects do we have on Monday?",
+        "What’s your hobby?",
+        "How’s the weather?"
+      ],
+      "question": "你想问“今天是星期几？”，应使用哪一个问句？",
+      "type": "choice",
+      "id": 80012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "用学科名称回答 What day is today?，没有回答星期。",
+      "用星期名称回答 What subjects do we have...?，没有列出课程。",
+      "在具体星期名称前误用 in 或 at；本课使用 on Monday 等表达。",
+      "书写星期名称和 Chinese、English 等学科名时忽略大写。",
+      "根据个人实际课表猜答案，没有使用题目给定的课程安排。"
+    ],
+    "core_concept": "Task 2借助转盘复习星期与课程问答。What day is today? 询问今天是星期几；What subjects do we have on Monday? 询问星期一有哪些课程。回答时分别使用 It’s + 星期名称和 We have + 学科名称。转盘是练习工具，不代表学生真实课表。",
+    "key_formula": "What day is today? — It’s + 星期名称. What subjects do we have on + 星期名称? — We have + 学科名称.",
+    "point": "星期与课程问答",
+    "tips": "先区分 day 与 subjects，再找指定星期的信息。多个学科可用 and 连接；不要将问星期、问课程和问天气混为一谈。"
+  }
+}

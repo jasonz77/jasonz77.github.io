@@ -1,0 +1,103 @@
+{
+  "id": "english-g3up-54-luke-u4-exam",
+  "title": "第 4 单元挑战",
+  "bookId": "english-g3up-54-luke",
+  "unitNumber": 4,
+  "unitTitle": "Unit 4 Body",
+  "kpIndex": 4,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "leg",
+      "difficulty": 1,
+      "explanation": "leg表示腿；head是头，arm是胳膊，foot是脚。",
+      "knowledge_point": "This is my head.",
+      "options": [
+        "foot",
+        "arm",
+        "leg",
+        "head"
+      ],
+      "question": "哪个英语单词表示“腿”？",
+      "type": "choice",
+      "id": 49001,
+      "score": 10
+    },
+    {
+      "answer": "No. This is my leg.",
+      "difficulty": 2,
+      "explanation": "同伴把小明的腿误认成胳膊，小明应先否定，再介绍自己的腿。其余选项分别表示肯定错误指认、自己也一样、自己有两只眼睛，都不能纠正这次错误。",
+      "knowledge_point": "This is my head.",
+      "options": [
+        "No. This is my leg.",
+        "Yes. This is my arm.",
+        "Me, too!",
+        "I have two eyes."
+      ],
+      "question": "同伴指着小明的腿，对小明说“This is your arm.”。小明要纠正这个错误，应说哪句话？",
+      "type": "choice",
+      "id": 49002,
+      "score": 10
+    },
+    {
+      "answer": "mouth",
+      "difficulty": 1,
+      "explanation": "mouth表示嘴，nose表示鼻子，face表示脸，tail表示尾巴。",
+      "knowledge_point": "I have a face.",
+      "options": [
+        "mouth",
+        "nose",
+        "face",
+        "tail"
+      ],
+      "question": "要把“我有一张嘴”说成英语，应在“I have a ___.”中填入哪个词？",
+      "type": "choice",
+      "id": 49003,
+      "score": 10
+    },
+    {
+      "answer": "我也有一个鼻子！",
+      "difficulty": 2,
+      "explanation": "nose表示鼻子，too表示也；句子不是指认鼻子，也不是说有两个鼻子。",
+      "knowledge_point": "I have a face.",
+      "options": [
+        "这是你的鼻子。",
+        "摸你的鼻子。",
+        "我也有一个鼻子！",
+        "我有两个鼻子！"
+      ],
+      "question": "“I have a nose, too!”的意思是哪一项？",
+      "type": "choice",
+      "id": 49004,
+      "score": 10
+    },
+    {
+      "answer": "ears",
+      "difficulty": 2,
+      "explanation": "表达两只耳朵要用two ears；ear是单数，eyes是眼睛，hands是手。",
+      "knowledge_point": "I have two eyes.",
+      "options": [
+        "ears",
+        "eyes",
+        "ear",
+        "hands"
+      ],
+      "question": "要表达“我有两只耳朵”，应在“I have two ___.”中填入哪一项？",
+      "type": "choice",
+      "id": 49005,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "接龙要求保留已有内容并添加新句，只说新增句会漏掉已有内容。",
+      "knowledge_point": "Again, please!",
+      "options": [],
+      "question": "判断：接龙规则是先重复已有的“This is my head. I have a mouth.”，再添加“I have a nose.”；小东只说“I have a nose.”，就完成了这次接龙要求。",
+      "type": "true_false",
+      "id": 49006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

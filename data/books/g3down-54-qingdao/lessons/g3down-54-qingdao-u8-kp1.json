@@ -1,0 +1,99 @@
+{
+  "id": "g3down-54-qingdao-u8-kp1",
+  "title": "除数是整十数的口算",
+  "bookId": "g3down-54-qingdao",
+  "unitNumber": 8,
+  "unitTitle": "八 收获的季节——除数是两位数的除法",
+  "kpIndex": 0,
+  "kpTotal": 14,
+  "questions": [
+    {
+      "answer": "5",
+      "difficulty": 1,
+      "explanation": "150是15个十，30是3个十，15÷3=5。",
+      "knowledge_point": "除数是整十数的口算",
+      "options": [],
+      "question": "口算150÷30。",
+      "type": "calculation",
+      "id": 80001,
+      "score": 10
+    },
+    {
+      "answer": "20",
+      "difficulty": 1,
+      "explanation": "800是80个十，40是4个十，80÷4=20。",
+      "knowledge_point": "除数是整十数的口算",
+      "options": [],
+      "question": "口算800÷40。",
+      "type": "calculation",
+      "id": 80002,
+      "score": 10
+    },
+    {
+      "answer": "8",
+      "difficulty": 1,
+      "explanation": "560是56个十，70是7个十，56÷7=8。6、7、9都不符合70×商=560。",
+      "knowledge_point": "除数是整十数的口算",
+      "options": [
+        "8",
+        "7",
+        "9",
+        "6"
+      ],
+      "question": "口算560÷70，得数是多少？",
+      "type": "choice",
+      "id": 80003,
+      "score": 10
+    },
+    {
+      "answer": "3",
+      "difficulty": 2,
+      "explanation": "1小时=60分钟，180÷60=3，所以平均每分钟做3个。",
+      "knowledge_point": "除数是整十数的口算",
+      "options": [],
+      "question": "手工组1小时做180个纸花，平均每分钟做多少个？答案以个为单位。",
+      "type": "calculation",
+      "id": 80004,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "900是90个十，30是3个十，90÷3=30，所以900÷30=30，不是3。",
+      "knowledge_point": "除数是整十数的口算",
+      "options": [],
+      "question": "判断：900÷30=3。",
+      "type": "true_false",
+      "id": 80005,
+      "score": 10
+    },
+    {
+      "answer": "7",
+      "difficulty": 1,
+      "explanation": "求红球数量是蓝球的几倍，计算280÷40=7；4、6、8都不正确。",
+      "knowledge_point": "除数是整十数的口算",
+      "options": [
+        "4",
+        "7",
+        "8",
+        "6"
+      ],
+      "question": "体育室有红球280个、蓝球40个，红球的数量是蓝球的多少倍？",
+      "type": "choice",
+      "id": 80006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把600看作6个十，弄错计数单位。",
+      "只凭末尾有0就随意去掉0，导致结果少算或多算一个0。",
+      "求一个数是另一个数的几倍时，颠倒两个数的顺序。",
+      "涉及时间换算时，不先把单位统一。"
+    ],
+    "core_concept": "整十、整百数除以整十数，可以把两个数都看成若干个十，借助已学除法口算；也可以想除数乘几等于被除数。例如，420是42个十，70是7个十，42÷7=6，所以420÷70=6。求甲数量是乙数量的几倍，用甲数量除以乙数量，不能机械地理解为总是用大数除以小数。",
+    "key_formula": "甲数量÷乙数量＝甲数量是乙数量的几倍",
+    "point": "除数是整十数的口算",
+    "tips": "先统一计数单位，再计算个数之间的除法；也可用乘法反推并检查。当前小课不以商不变的性质作为讲解依据。"
+  }
+}

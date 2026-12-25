@@ -1,0 +1,90 @@
+{
+  "id": "g3up-54-qingdao-u10-kp6",
+  "title": "简单同分母分数加法",
+  "bookId": "g3up-54-qingdao",
+  "unitNumber": 10,
+  "unitTitle": "十 我当小厨师——分数的初步认识",
+  "kpIndex": 5,
+  "kpTotal": 9,
+  "questions": [
+    {
+      "answer": "5/8",
+      "difficulty": 1,
+      "explanation": "3个八分之一加2个八分之一是5个八分之一，结果为5/8。",
+      "knowledge_point": "简单同分母分数加法",
+      "options": [],
+      "question": "计算3/8＋2/8。答案用a/b形式表示。",
+      "type": "calculation",
+      "id": 100031,
+      "score": 10
+    },
+    {
+      "answer": "6/7",
+      "difficulty": 1,
+      "explanation": "分母7不变，分子相加：4＋2＝6，所以结果是6/7。",
+      "knowledge_point": "简单同分母分数加法",
+      "options": [],
+      "question": "计算4/7＋2/7。答案用a/b形式表示。",
+      "type": "calculation",
+      "id": 100032,
+      "score": 10
+    },
+    {
+      "answer": "4/9",
+      "difficulty": 1,
+      "explanation": "2个九分之一加2个九分之一是4个九分之一，即4/9。",
+      "knowledge_point": "简单同分母分数加法",
+      "options": [],
+      "question": "计算2/9＋2/9。答案用a/b形式表示。",
+      "type": "calculation",
+      "id": 100033,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "分母8不变，分子4＋3＝7，所以4/8＋3/8＝7/8。",
+      "knowledge_point": "简单同分母分数加法",
+      "options": [],
+      "question": "判断：4/8＋3/8＝7/8。",
+      "type": "true_false",
+      "id": 100034,
+      "score": 10
+    },
+    {
+      "answer": "3/10",
+      "difficulty": 2,
+      "explanation": "两部分以同一条彩带为整体且不重叠，合起来占1/10＋2/10＝3/10。",
+      "knowledge_point": "简单同分母分数加法",
+      "options": [],
+      "question": "一条彩带平均分成10段等长的小段。取其中1段涂红色，另外2段涂蓝色。红色和蓝色部分合起来占整条彩带全长的几分之几？答案用a/b形式表示。",
+      "type": "calculation",
+      "id": 100035,
+      "score": 10
+    },
+    {
+      "answer": "1",
+      "difficulty": 2,
+      "explanation": "4个九分之一加5个九分之一，共9个九分之一，正好是全部9份，所以4/9＋5/9＝9/9＝1。",
+      "knowledge_point": "简单同分母分数加法",
+      "options": [],
+      "question": "计算4/9＋5/9，结果表示几个完整的整体？答案写整数。",
+      "type": "calculation",
+      "id": 100036,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "分子相加时，把分母也相加。",
+      "只记住计算方法，却说不清是在合并几个相同的分数单位。",
+      "实际情境中没有确认两个部分是否以同一个整体为依据。",
+      "合并涂色或使用的部分时，没有注意这些部分是否重叠。",
+      "所有等份都已合起来时，没有认识到结果可以用1表示。"
+    ],
+    "core_concept": "分母相同的分数，分数单位相同。把它们相加，就是把相同分数单位的个数合起来，因此分母不变，分子相加。可以用平均分后的涂色图或数小份的方法说明。若合起来正好包含整体的全部等份，结果就是1。",
+    "key_formula": "同分母分数相加，分母不变，分子相加。",
+    "point": "简单同分母分数加法",
+    "tips": "先把分数说成“几个几分之一”，再把个数相加。情境题要确认整体相同、合并部分不重叠。计算后检查分母有没有改变，并想一想结果是否正好等于一个整体。"
+  }
+}

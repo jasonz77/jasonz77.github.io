@@ -1,0 +1,102 @@
+{
+  "id": "g1up-2026-u2-kp4",
+  "title": "理解加法、减法及相关数量关系",
+  "bookId": "g1up-2026",
+  "unitNumber": 2,
+  "unitTitle": "6～10的认识和加、减法",
+  "kpIndex": 3,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "加法",
+      "difficulty": 1,
+      "explanation": "求红球和蓝球合起来有多少，要用加法。",
+      "knowledge_point": "理解加法、减法及相关数量关系",
+      "options": [
+        "数顺序",
+        "减法",
+        "加法",
+        "比较大小"
+      ],
+      "question": "篮子里只有4个红球和3个蓝球。求一共有几个球，应该用哪种运算？",
+      "type": "choice",
+      "id": 20019,
+      "score": 10
+    },
+    {
+      "answer": "减法",
+      "difficulty": 1,
+      "explanation": "从8颗中去掉吃掉的3颗，求剩下多少，用减法。",
+      "knowledge_point": "理解加法、减法及相关数量关系",
+      "options": [
+        "数顺序",
+        "加法",
+        "减法",
+        "比较大小"
+      ],
+      "question": "桌上有8颗葡萄，吃掉3颗。求还剩几颗，应该用哪种运算？",
+      "type": "choice",
+      "id": 20020,
+      "score": 10
+    },
+    {
+      "answer": "6",
+      "difficulty": 1,
+      "explanation": "把两盒的数量合起来：2＋4＝6。",
+      "knowledge_point": "理解加法、减法及相关数量关系",
+      "options": [],
+      "question": "两盒彩笔分别有2支和4支。两盒合起来有几支？",
+      "type": "calculation",
+      "id": 20021,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 1,
+      "explanation": "从9块中拿走5块，剩下9－5＝4块。",
+      "knowledge_point": "理解加法、减法及相关数量关系",
+      "options": [],
+      "question": "盘里有9块饼干，拿走5块。盘里还剩几块？",
+      "type": "calculation",
+      "id": 20022,
+      "score": 10
+    },
+    {
+      "answer": "6－2＝4",
+      "difficulty": 1,
+      "explanation": "6是原有数量，2是取出的数量。求剩下多少，应算6－2＝4。其余算式不能直接表示从6枚中取出2枚后求剩余数量。",
+      "knowledge_point": "理解加法、减法及相关数量关系",
+      "options": [
+        "6－5＝1",
+        "6＋2＝8",
+        "2＋4＝6",
+        "6－2＝4"
+      ],
+      "question": "盒子里有6枚棋子，取出2枚。哪个算式直接求出盒子里还剩多少枚？",
+      "type": "choice",
+      "id": 20023,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "两组物品合起来求总数，用加法。",
+      "knowledge_point": "理解加法、减法及相关数量关系",
+      "options": [],
+      "question": "判断：一组有4朵花，另一组有3朵花。求两组一共有几朵花，用加法。",
+      "type": "true_false",
+      "id": 20024,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "求两部分合起来有多少时误用减法。",
+      "没有分清总数、取走的数量和剩下的数量。"
+    ],
+    "core_concept": "把两部分合起来求总数，用加法。从总数中去掉一部分求另一部分，用减法。同一组分与合可以帮助理解相关的加法和减法，也可以用来检查结果。",
+    "key_formula": "部分＋部分＝总数；总数－一部分＝另一部分。",
+    "point": "理解加法、减法及相关数量关系",
+    "tips": "先说清已知什么、要求什么，再判断是合起来还是去掉一部分。"
+  }
+}

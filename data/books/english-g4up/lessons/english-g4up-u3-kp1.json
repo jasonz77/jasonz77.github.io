@@ -1,0 +1,100 @@
+{
+  "id": "english-g4up-u3-kp1",
+  "title": "人物外貌与性格描述",
+  "bookId": "english-g4up",
+  "unitNumber": 3,
+  "unitTitle": "My friends",
+  "kpIndex": 0,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "tall表示“高的”，用来描述人物身高。句意是“Tom很高”。",
+      "knowledge_point": "人物外貌与性格描述",
+      "options": [
+        "A. kind",
+        "B. tall",
+        "C. funny"
+      ],
+      "question": "Tom is very _____. He is taller than his classmates.（Tom很_____，他比同学们高。）",
+      "score": 1,
+      "type": "choice",
+      "id": 24
+    },
+    {
+      "answer": "A",
+      "difficulty": 1,
+      "explanation": "描述女孩时用she，be动词用is。She is shy意为“她很害羞”。",
+      "knowledge_point": "人物外貌与性格描述",
+      "options": [
+        "A. She is shy.",
+        "B. He are shy.",
+        "C. She am shy."
+      ],
+      "question": "哪句话正确地描述一位害羞的女孩？",
+      "score": 1,
+      "type": "choice",
+      "id": 25
+    },
+    {
+      "answer": "kind",
+      "difficulty": 1,
+      "explanation": "句子描述的是帮助他人的好性格，kind表示“友善的、善良的”。",
+      "knowledge_point": "人物外貌与性格描述",
+      "options": [],
+      "question": "My teacher helps everyone. She is very _____.（我的老师帮助每一个人。她很_____。）",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 26
+    },
+    {
+      "answer": "has",
+      "difficulty": 2,
+      "explanation": "主语Ben是第三人称单数，表示“有”时用has。Ben has short hair意为“Ben留着短发”。",
+      "knowledge_point": "人物外貌与性格描述",
+      "options": [],
+      "question": "Ben _____ short hair.（Ben留着短发。）",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 27
+    },
+    {
+      "answer": "False",
+      "difficulty": 1,
+      "explanation": "kind表示“友善的、善良的”，不是“高的”；tall才表示“高的”。",
+      "knowledge_point": "人物外貌与性格描述",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "“kind” means “tall”.（kind的意思是“高的”。）",
+      "score": 1,
+      "type": "true_false",
+      "id": 28
+    },
+    {
+      "answer": "She is funny and has long hair.",
+      "difficulty": 2,
+      "explanation": "描述女孩的性格时可说She is funny；描述她的头发时可说She has long hair。注意she后用is，have要变为has。",
+      "knowledge_point": "人物外貌与性格描述",
+      "options": [],
+      "question": "用英文写一句话，描述一个女孩“很有趣，而且留着长发”。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 29
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "描述外貌时，注意形容词放在名词前，如a tall boy。",
+      "描述某人时，he用于男孩或男性，she用于女孩或女性；不要混用。",
+      "be动词要与主语一致：I am，he/she is，they are。",
+      "描述性格时，可用kind、funny、quiet等形容词；不要把外貌和性格词混淆。"
+    ],
+    "core_concept": "用简单的英语形容词描述人物的外貌与性格，并用完整句子介绍人物。",
+    "key_formula": "主语 + be动词（am/is/are）+ 形容词；主语 + have/has + 外貌特征。",
+    "point": "人物外貌与性格描述",
+    "tips": "先确定描述的是谁，再选择合适的代词和be动词。描述外貌可用tall（高的）、short（矮的）、long hair（长头发）；描述性格可用kind（友善的）、funny（有趣的）、shy（害羞的）。例如：She is kind. She has long hair."
+  }
+}

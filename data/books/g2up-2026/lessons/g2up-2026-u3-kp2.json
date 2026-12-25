@@ -1,0 +1,91 @@
+{
+  "id": "g2up-2026-u3-kp2",
+  "title": "平均分：求有几份",
+  "bookId": "g2up-2026",
+  "unitNumber": 3,
+  "unitTitle": "1～6的表内除法",
+  "kpIndex": 1,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "id": 7,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "平均分：求有几份",
+      "question": "12颗糖每3颗装一袋，可以装几袋？",
+      "options": [],
+      "answer": "4",
+      "explanation": "12÷3=4，商表示袋数。"
+    },
+    {
+      "id": 8,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "平均分：求有几份",
+      "question": "18朵花每6朵插一瓶，可插几瓶？",
+      "options": [],
+      "answer": "3",
+      "explanation": "18÷6=3。"
+    },
+    {
+      "id": 9,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "平均分：求有几份",
+      "question": "20个苹果，每5个装一袋。20÷5=4中的4表示什么？",
+      "options": [
+        "4袋",
+        "每袋4个",
+        "一共有4个苹果",
+        "还剩4个苹果"
+      ],
+      "answer": "4袋",
+      "explanation": "每袋5个，4表示可以装成的袋数。"
+    },
+    {
+      "id": 10,
+      "type": "true_false",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "平均分：求有几份",
+      "question": "15支笔每3支装一盒，可以装5盒。",
+      "options": [],
+      "answer": "对",
+      "explanation": "15÷3=5。"
+    },
+    {
+      "id": 11,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "平均分：求有几份",
+      "question": "24人每6人一组，可以分成几组？",
+      "options": [],
+      "answer": "4",
+      "explanation": "24÷6=4。"
+    },
+    {
+      "id": 12,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "平均分：求有几份",
+      "question": "8块饼干每2块装一包，可以装几包？",
+      "options": [],
+      "answer": "4",
+      "explanation": "8÷2=4。"
+    }
+  ],
+  "knowledge": {
+    "point": "平均分：求有几份",
+    "core_concept": "每几个分成一份，求能分成几份，也可以用除法。",
+    "key_formula": "总数÷每份数=份数。",
+    "common_mistakes": [
+      "区分题目是在问每份几个，还是一共有几份。"
+    ],
+    "tips": "用圈一圈、分一分的方法理解每份数与份数。"
+  }
+}

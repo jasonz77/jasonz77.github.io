@@ -1,0 +1,114 @@
+{
+  "id": "english-g4up-54-luke-u1-kp2",
+  "title": "What’s your favourite subject?",
+  "bookId": "english-g4up-54-luke",
+  "unitNumber": 1,
+  "unitTitle": "Unit 1 School Life",
+  "kpIndex": 1,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "What’s your favourite subject?",
+      "difficulty": 1,
+      "explanation": "该句直接询问最喜欢的学科；其余分别询问今天的课程、是否喜欢科学或介绍音乐教室。",
+      "knowledge_point": "What’s your favourite subject?",
+      "options": [
+        "What’s your favourite subject?",
+        "What subjects do we have today?",
+        "Do you like science?",
+        "This is the music room."
+      ],
+      "question": "你想知道同伴最喜欢哪门学科，而不只是问他喜不喜欢科学。应选哪句话？",
+      "type": "choice",
+      "id": 10007,
+      "score": 10
+    },
+    {
+      "answer": "My favourite subject is PE.",
+      "difficulty": 1,
+      "explanation": "只有该项准确表达最喜欢体育；第二项仅表示喜欢，第三项是有体育课，第四项换成了美术。",
+      "knowledge_point": "What’s your favourite subject?",
+      "options": [
+        "My favourite subject is PE.",
+        "I like PE.",
+        "We have PE.",
+        "My favourite subject is art."
+      ],
+      "question": "哪句话准确表达“我最喜欢的学科是体育”？",
+      "type": "choice",
+      "id": 10008,
+      "score": 10
+    },
+    {
+      "answer": "maths",
+      "difficulty": 1,
+      "explanation": "maths表示数学；science是科学，English是英语，computer studies是计算机课。",
+      "knowledge_point": "What’s your favourite subject?",
+      "options": [
+        "maths",
+        "English",
+        "science",
+        "computer studies"
+      ],
+      "question": "填入学科名称，使句子表示“我喜欢数学”：I like ___.",
+      "type": "choice",
+      "id": 10009,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "I like science.只说明喜欢科学，没有明确说科学是最喜欢的学科。",
+      "knowledge_point": "What’s your favourite subject?",
+      "options": [],
+      "question": "只根据“I like science.”这一句话，就一定能断定说话人最喜欢的学科是科学。判断正误。",
+      "type": "true_false",
+      "id": 10010,
+      "score": 10
+    },
+    {
+      "answer": "subject",
+      "difficulty": 1,
+      "explanation": "询问最喜欢的一门学科时用单数subject；subjects是复数，另外两项不是学科这一类别。",
+      "knowledge_point": "What’s your favourite subject?",
+      "options": [
+        "subject",
+        "subjects",
+        "classmate",
+        "playground"
+      ],
+      "question": "要询问“你最喜欢的一门学科是什么”，补全问句：What’s your favourite ___?",
+      "type": "choice",
+      "id": 10011,
+      "score": 10
+    },
+    {
+      "answer": "Maths club",
+      "difficulty": 2,
+      "explanation": "调查结果明确最喜欢数学，所以应加入Maths club；其他三个组别与这项偏好不符。",
+      "knowledge_point": "What’s your favourite subject?",
+      "options": [
+        "Maths club",
+        "Music club",
+        "Art club",
+        "PE club"
+      ],
+      "question": "按最喜欢的学科分组。虚构学生Leo的调查记录是“最喜欢数学”。他应加入哪一组？",
+      "type": "choice",
+      "id": 10012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把I like...一律译为最喜欢；它只明确表示喜欢，最喜欢可用favourite表达。",
+      "询问最喜欢的一门学科时把subject误写为subjects。",
+      "把What’s your favourite subject?与询问课程安排的What subjects do you have...?混淆。",
+      "认为所有课程名称都应小写；Chinese、English始终保留大写首字母，PE用大写，science、maths、computer studies等在普通句中通常小写。"
+    ],
+    "core_concept": "本课学习询问和表达最喜欢的学科。What’s your favourite subject?可以用It’s...、My favourite subject is...或明确的学科名称简答。favourite表示最喜欢的。I like maths.表示喜欢数学，并不单凭这一句就确定数学是最喜欢的学科。学习science、English、maths、computer studies等课程名称，并通过调查记录偏好，按Chinese、Maths、Music、Art、English、PE、Science等组别分组汇报。",
+    "key_formula": "",
+    "point": "What’s your favourite subject?",
+    "tips": "听到favourite要关注最喜欢的学科；听到I like只确定喜欢。调查时逐人记录，不把一个人的偏好套给所有人；分组时让课程名称与组名对应。"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "english-g4down-u4-kp9",
+  "title": "指代远处的物体",
+  "bookId": "english-g4down",
+  "unitNumber": 4,
+  "unitTitle": "At the farm",
+  "kpIndex": 8,
+  "kpTotal": 19,
+  "questions": [
+    {
+      "answer": "those",
+      "difficulty": 1,
+      "explanation": "cows是复数，且问句指远处的奶牛，因此用those。",
+      "knowledge_point": "指代远处的物体",
+      "options": [
+        "this",
+        "that",
+        "those",
+        "me"
+      ],
+      "question": "Are ________ cows? Yes, they are.",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "that",
+      "difficulty": 1,
+      "explanation": "远处的一个苹果是单数，用that指代。",
+      "knowledge_point": "指代远处的物体",
+      "options": [
+        "this",
+        "these",
+        "that",
+        "those"
+      ],
+      "question": "Look at ________ apple over there.",
+      "score": 5,
+      "type": "choice",
+      "id": 61
+    },
+    {
+      "answer": "Those",
+      "difficulty": 1,
+      "explanation": "birds是复数，且在远处，用Those；复数主语与are搭配。",
+      "knowledge_point": "指代远处的物体",
+      "options": [
+        "That",
+        "Those",
+        "This",
+        "It"
+      ],
+      "question": "________ birds are beautiful. They are over there.",
+      "score": 5,
+      "type": "choice",
+      "id": 62
+    },
+    {
+      "answer": "Is that a bus?",
+      "difficulty": 2,
+      "explanation": "远处只有一辆公交车，用that；单数指示代词的疑问句用Is that...?",
+      "knowledge_point": "指代远处的物体",
+      "options": [],
+      "question": "连词成句：that / a bus / Is / ?（表示远处的一辆公交车）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 63
+    },
+    {
+      "answer": "those",
+      "difficulty": 2,
+      "explanation": "shoes是复数，指远处的多双鞋，应填those。",
+      "knowledge_point": "指代远处的物体",
+      "options": [],
+      "question": "These are my shoes here. ________ shoes over there are yours.（填一个词）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 64
+    },
+    {
+      "answer": "they are",
+      "difficulty": 2,
+      "explanation": "问句中的those指远处的复数物体，回答时用they代替，并与are搭配。",
+      "knowledge_point": "指代远处的物体",
+      "options": [],
+      "question": "Are those oranges? Yes, ________.（填两个词）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 65
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把远处的单数物体和复数物体混淆：远处一个用that，远处多个用those。",
+      "this和these指近处；that和those指远处。",
+      "问句用Are those...?时，回答通常用Yes, they are.或No, they aren't.；问句用Is that...?时，回答通常用Yes, it is.或No, it isn't."
+    ],
+    "core_concept": "指远处的一个人或物，用that；指远处的多个人或物，用those。that和those常与表示距离较远的词或情境搭配。",
+    "key_formula": "远处单数：That is + 单数名词. / Is that ...? 远处复数：Those are + 复数名词. / Are those ...?",
+    "point": "指代远处的物体",
+    "tips": "先判断所指对象是远处还是近处，再判断是一个还是多个：远处单数选that，远处复数选those。"
+  }
+}

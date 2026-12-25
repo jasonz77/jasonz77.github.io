@@ -1,0 +1,93 @@
+{
+  "id": "science-g4down-u1-kp25",
+  "title": "茎的形态",
+  "bookId": "science-g4down",
+  "unitNumber": 1,
+  "unitTitle": "植物的生长变化",
+  "kpIndex": 24,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "直立茎",
+      "difficulty": 2,
+      "explanation": "凤仙花的茎直立向上生长，按生长方式分类属于直立茎。",
+      "knowledge_point": "茎的形态",
+      "options": [],
+      "question": "凤仙花的茎直立生长于地面，这种茎被称为（）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    },
+    {
+      "answer": "沿地面生长",
+      "difficulty": 1,
+      "explanation": "匍匐茎通常贴近地面向四周伸展，草莓的茎是常见例子。",
+      "knowledge_point": "茎的形态",
+      "options": [],
+      "question": "匍匐茎通常怎样生长？",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 146
+    },
+    {
+      "answer": "攀缘茎",
+      "difficulty": 2,
+      "explanation": "爬山虎借助吸盘攀附在墙面等物体上生长，属于攀缘茎。",
+      "knowledge_point": "茎的形态",
+      "options": [],
+      "question": "爬山虎的茎借助吸盘攀附在墙面上生长，这种茎属于（）。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 147
+    },
+    {
+      "answer": "缠绕茎",
+      "difficulty": 2,
+      "explanation": "牵牛花的茎会缠绕支架向上生长，属于缠绕茎。",
+      "knowledge_point": "茎的形态",
+      "options": [],
+      "question": "牵牛花的茎缠绕着支架向上生长，这种茎属于（）。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 148
+    },
+    {
+      "answer": "错误",
+      "difficulty": 2,
+      "explanation": "匍匐茎是茎的一种形态，虽然贴近地面生长，但不能因此把它当作根。",
+      "knowledge_point": "茎的形态",
+      "options": [],
+      "question": "判断：匍匐茎贴着地面生长，所以它其实是根。（）",
+      "score": 3,
+      "type": "true_false",
+      "id": 149
+    },
+    {
+      "answer": "B",
+      "difficulty": 3,
+      "explanation": "直立茎向上生长；沿地面伸展的是匍匐茎，攀附物体的是攀缘茎，缠绕支撑物的是缠绕茎。",
+      "knowledge_point": "茎的形态",
+      "options": [
+        "A. 沿地面生长的茎是直立茎",
+        "B. 直立向上生长的茎是直立茎",
+        "C. 缠绕支架生长的茎是攀缘茎",
+        "D. 借助吸盘攀附墙面的茎是匍匐茎"
+      ],
+      "question": "下面关于茎的形态的说法，正确的是哪一项？",
+      "score": 4,
+      "type": "choice",
+      "id": 150
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把茎的形态与茎的颜色、粗细等特征混为一谈。",
+      "匍匐茎沿地面生长，不等于根；攀缘茎借助其他物体向上生长。",
+      "有些植物的茎会随着生长方式变化，观察时要看它通常怎样生长。"
+    ],
+    "core_concept": "茎的形态可以根据生长方式来认识。常见的有直立茎、匍匐茎、攀缘茎和缠绕茎：直立茎向上生长；匍匐茎沿地面生长；攀缘茎依靠卷须、吸盘等结构攀附；缠绕茎则缠绕在其他物体上生长。观察植物时，可以留意茎的生长方向以及它是否依靠其他物体。",
+    "key_formula": "按生长方式观察茎：向上直立→直立茎；沿地面伸展→匍匐茎；借助结构攀附→攀缘茎；缠绕支撑物→缠绕茎。",
+    "point": "茎的形态",
+    "tips": "观察植物时，先看茎朝哪个方向生长，再看它是否沿地面伸展、攀附或缠绕支撑物。注意不要只凭茎的粗细或颜色判断类型。"
+  }
+}

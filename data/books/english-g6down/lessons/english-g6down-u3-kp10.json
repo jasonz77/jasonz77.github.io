@@ -1,0 +1,99 @@
+{
+  "id": "english-g6down-u3-kp10",
+  "title": "交通方式表达",
+  "bookId": "english-g6down",
+  "unitNumber": 3,
+  "unitTitle": "Unit 3 Where did you go?",
+  "kpIndex": 9,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "By plane.",
+      "difficulty": 2,
+      "explanation": "How did you go there? 询问过去去那里的交通方式，By plane. 表示“乘飞机”。",
+      "knowledge_point": "交通方式表达",
+      "options": [
+        "By plane.",
+        "Fine, thanks.",
+        "At 7:00.",
+        "With my parents."
+      ],
+      "question": "How did you go there?",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "by bus",
+      "difficulty": 1,
+      "explanation": "“乘公共汽车”常说 by bus。by 后直接接交通工具，一般不加 a。",
+      "knowledge_point": "交通方式表达",
+      "options": [],
+      "question": "We went to the park ______.（乘公共汽车）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 71
+    },
+    {
+      "answer": "How did you go to school?",
+      "difficulty": 2,
+      "explanation": "询问过去的出行方式用“How did + 主语 + go to...?”，did 后的动词用原形 go。",
+      "knowledge_point": "交通方式表达",
+      "options": [],
+      "question": "连词成句：you / how / go / did / to school",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 72
+    },
+    {
+      "answer": "on foot",
+      "difficulty": 1,
+      "explanation": "“步行”用固定表达 on foot，不说 by foot。",
+      "knowledge_point": "交通方式表达",
+      "options": [],
+      "question": "I usually go to school ______.（步行）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 73
+    },
+    {
+      "answer": "went",
+      "difficulty": 2,
+      "explanation": "句子中的 yesterday 表示过去，因此用 go 的过去式 went。",
+      "knowledge_point": "交通方式表达",
+      "options": [],
+      "question": "My family ______ to Shanghai by train yesterday.（go）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 74
+    },
+    {
+      "answer": "By bike.",
+      "difficulty": 2,
+      "explanation": "How do you go to school? 询问日常上学方式。By bike. 表示“骑自行车”。",
+      "knowledge_point": "交通方式表达",
+      "options": [
+        "By bike.",
+        "At home.",
+        "Every Monday.",
+        "My sister."
+      ],
+      "question": "How do you go to school?",
+      "score": 5,
+      "type": "choice",
+      "id": 75
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "询问过去的交通方式时，忘记使用 did 和动词原形 go。",
+      "把 by 后的交通工具写成复数或加冠词，例如误写为 by a bus；通常说 by bus、by train。",
+      "混淆 by bus 和 on foot；步行要说 on foot。",
+      "回答交通方式问题时，答成时间、地点或同行的人，而不是出行方式。"
+    ],
+    "core_concept": "本课学习询问和表达交通方式。询问过去怎么去某地，常用“How did you go to...?”；询问现在或一般情况，常用“How do you go to...?”。回答时可以用“主语 + went/go + to... + by + 交通工具”，也可以简答“By + 交通工具.”。步行用“on foot”。",
+    "key_formula": "过去：How did + 主语 + go to + 地点? — 主语 + went to + 地点 + by + 交通工具.；现在：How do/does + 主语 + go to + 地点? — 主语 + go/goes to + 地点 + by + 交通工具.；步行：on foot。",
+    "point": "交通方式表达",
+    "tips": "常见表达：by bus（乘公共汽车）、by car（乘小汽车）、by train（乘火车）、by plane（乘飞机）、by bike（骑自行车）、by subway（乘地铁）、on foot（步行）。问过去经历时用“How did you go...?”，回答完整句可用“I went...”；问日常方式时用“How do you go...?”。注意“by + 交通工具”通常不加冠词，而 on foot 是固定表达。"
+  }
+}

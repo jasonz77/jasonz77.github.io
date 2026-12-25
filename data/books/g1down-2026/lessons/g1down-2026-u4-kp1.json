@@ -1,0 +1,108 @@
+{
+  "id": "g1down-2026-u4-kp1",
+  "title": "两位数加、减整十数",
+  "bookId": "g1down-2026",
+  "unitNumber": 4,
+  "unitTitle": "100以内的口算加、减法",
+  "kpIndex": 0,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "50",
+      "difficulty": 1,
+      "explanation": "3个十加2个十是5个十，所以30＋20＝50。",
+      "knowledge_point": "两位数加、减整十数",
+      "options": [],
+      "question": "30＋20＝？",
+      "type": "calculation",
+      "id": 40001,
+      "score": 10
+    },
+    {
+      "answer": "47",
+      "difficulty": 1,
+      "explanation": "6个十减2个十是4个十，个位的7不变，所以67−20＝47。",
+      "knowledge_point": "两位数加、减整十数",
+      "options": [
+        "65",
+        "87",
+        "40",
+        "47"
+      ],
+      "question": "67−20＝？",
+      "type": "choice",
+      "id": 40002,
+      "score": 10
+    },
+    {
+      "answer": "74",
+      "difficulty": 1,
+      "explanation": "4个十加3个十是7个十，个位的4不变，所以44＋30＝74。",
+      "knowledge_point": "两位数加、减整十数",
+      "options": [
+        "70",
+        "14",
+        "47",
+        "74"
+      ],
+      "question": "44＋30＝？",
+      "type": "choice",
+      "id": 40003,
+      "score": 10
+    },
+    {
+      "answer": "30",
+      "difficulty": 2,
+      "explanation": "50−20＝30，所以还剩30个气球。",
+      "knowledge_point": "两位数加、减整十数",
+      "options": [
+        "70",
+        "20",
+        "30",
+        "40"
+      ],
+      "question": "有50个气球，拿走20个，还剩多少个？",
+      "type": "choice",
+      "id": 40004,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "8个十减3个十是5个十，所以80−30＝50。",
+      "knowledge_point": "两位数加、减整十数",
+      "options": [],
+      "question": "判断：80−30＝50。",
+      "type": "true_false",
+      "id": 40005,
+      "score": 10
+    },
+    {
+      "answer": "57",
+      "difficulty": 2,
+      "explanation": "已有37页，再读20页，37＋20＝57。第57页接在这次读完的地方。",
+      "knowledge_point": "两位数加、减整十数",
+      "options": [
+        "39",
+        "50",
+        "57",
+        "17"
+      ],
+      "question": "小文已经按顺序读完一本书的前37页，今天接着读了20页。他现在读完了前多少页？",
+      "type": "choice",
+      "id": 40006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把加、减的整十数当成几个一。",
+      "十位算对了，却把原来的个位丢掉。",
+      "整十数运算只写十的个数，漏写末尾的0。"
+    ],
+    "core_concept": "两位数加、减整十数，都是几个十与几个十相加、减，个位不变。整十数加、减整十数是其中个位为0的情况。",
+    "key_formula": "例如：34＋20＝54；57−30＝27；30＋20＝50。",
+    "point": "两位数加、减整十数",
+    "tips": "先看加、减的是几个十，算完检查个位有没有改变。"
+  }
+}

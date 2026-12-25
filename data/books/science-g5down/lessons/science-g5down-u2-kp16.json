@@ -1,0 +1,106 @@
+{
+  "id": "science-g5down-u2-kp16",
+  "title": "船的历史",
+  "bookId": "science-g5down",
+  "unitNumber": 2,
+  "unitTitle": "船的研究",
+  "kpIndex": 15,
+  "kpTotal": 27,
+  "questions": [
+    {
+      "answer": "核潜艇",
+      "difficulty": 2,
+      "explanation": "核潜艇利用核反应堆产生动力，属于现代机械动力船。",
+      "knowledge_point": "船的历史",
+      "options": [
+        "帆船",
+        "独木舟",
+        "核潜艇",
+        "摇橹木船"
+      ],
+      "question": "下列哪种船只属于典型的现代机械动力船？",
+      "score": 5,
+      "type": "choice",
+      "id": 11
+    },
+    {
+      "answer": "独木舟",
+      "difficulty": 1,
+      "explanation": "独木舟通常由一段树干加工而成，是较为简单的早期船只之一。",
+      "knowledge_point": "船的历史",
+      "options": [
+        "独木舟",
+        "蒸汽船",
+        "核潜艇",
+        "现代货轮"
+      ],
+      "question": "哪种船通常是把一段树干加工成船身？",
+      "score": 5,
+      "type": "choice",
+      "id": 103
+    },
+    {
+      "answer": "风力",
+      "difficulty": 1,
+      "explanation": "帆船张起船帆，借助风推动船只航行。",
+      "knowledge_point": "船的历史",
+      "options": [
+        "风力",
+        "核能",
+        "太阳光直接推动船身",
+        "蒸汽"
+      ],
+      "question": "传统帆船主要借助什么力量航行？",
+      "score": 5,
+      "type": "choice",
+      "id": 104
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "从帆船到机械动力船，反映了人们制造船只和利用动力的技术进步。",
+      "knowledge_point": "船的历史",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "船的发展体现了人类造船技术和动力技术的进步。",
+      "score": 5,
+      "type": "true_false",
+      "id": 105
+    },
+    {
+      "answer": "帆船",
+      "difficulty": 2,
+      "explanation": "帆船利用风力航行，在历史上曾广泛用于运输、捕鱼和远航。",
+      "knowledge_point": "船的历史",
+      "options": [],
+      "question": "利用风力航行、船上装有船帆的船叫作____。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 106
+    },
+    {
+      "answer": "动力",
+      "difficulty": 2,
+      "explanation": "比较船的动力，可以看出船是依靠人力、风力还是机械装置等力量航行。",
+      "knowledge_point": "船的历史",
+      "options": [],
+      "question": "比较独木舟、帆船和现代机械动力船时，可以从船的材料、用途和____等方面进行观察。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 107
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把船的发展简单理解为木船变成铁船；船的动力方式也经历了重要变化。",
+      "认为船帆只是装饰。早期帆船借助风力航行。",
+      "混淆船的材料、动力和用途：它们是认识船只发展的不同角度。"
+    ],
+    "core_concept": "船的发展与人们的生活和技术进步有关。人类早期使用独木舟等简单船只，后来发明了利用风力的帆船，再逐渐发展出以机械为动力的船。现代船只种类很多，材料、动力和用途也各不相同。",
+    "key_formula": "船的发展线索：简单船只 → 帆船（利用风力）→ 机械动力船（利用发动机等动力装置）",
+    "point": "船的历史",
+    "tips": "认识船的历史时，可以从三个方面比较：船用什么材料制成、靠什么动力航行、主要有什么用途。发展顺序能帮助我们理解技术变化，但不表示早期船只完全消失；今天仍有人使用帆船、独木舟等船只。"
+  }
+}

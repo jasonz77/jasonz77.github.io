@@ -1,0 +1,106 @@
+{
+  "id": "science-g1up-u2-kp11",
+  "title": "植物的特征",
+  "bookId": "science-g1up",
+  "unitNumber": 2,
+  "unitTitle": "校园里的植物",
+  "kpIndex": 10,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "绿色",
+      "difficulty": 1,
+      "explanation": "大多数植物的叶片含有叶绿素，所以通常呈绿色，但也有叶片呈其他颜色的植物。",
+      "knowledge_point": "植物的特征",
+      "options": [
+        "红色",
+        "蓝色",
+        "绿色",
+        "紫色"
+      ],
+      "question": "大多数植物的叶子是什么颜色的？",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "根",
+      "difficulty": 1,
+      "explanation": "根通常长在土里，帮助植物固定在土壤中，也能吸收水分。",
+      "knowledge_point": "植物的特征",
+      "options": [
+        "根",
+        "花",
+        "果实",
+        "种子"
+      ],
+      "question": "植物通常用哪个部分吸收土壤中的水分？",
+      "score": 5,
+      "type": "choice",
+      "id": 76
+    },
+    {
+      "answer": "叶",
+      "difficulty": 1,
+      "explanation": "叶子是植物常见的部分。不同植物的叶子，形状和大小可能不同。",
+      "knowledge_point": "植物的特征",
+      "options": [
+        "叶",
+        "石头",
+        "云",
+        "沙子"
+      ],
+      "question": "下面哪一个是植物常见的部分？",
+      "score": 5,
+      "type": "choice",
+      "id": 77
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "植物是有生命的生物，会生长和变化。",
+      "knowledge_point": "植物的特征",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "植物是有生命的，会慢慢生长。",
+      "score": 5,
+      "type": "true_false",
+      "id": 78
+    },
+    {
+      "answer": "水",
+      "difficulty": 1,
+      "explanation": "植物生长需要水。植物还需要空气和适宜的阳光等条件。",
+      "knowledge_point": "植物的特征",
+      "options": [],
+      "question": "植物生长需要________。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 79
+    },
+    {
+      "answer": "种子",
+      "difficulty": 2,
+      "explanation": "许多植物会结出果实，果实里常能找到种子；种子可以长成新的植物。",
+      "knowledge_point": "植物的特征",
+      "options": [],
+      "question": "许多植物的果实里有________，它可以长成新的植物。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 80
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为所有植物都有绿色的叶子，其实有些植物的叶子会呈现其他颜色。",
+      "认为植物都长在土里，其实有些植物生活在水中，或依附在其他物体上。",
+      "把植物和动物混为一谈；植物通常不会像动物那样走动，但会生长和变化。"
+    ],
+    "core_concept": "植物是有生命的生物。植物种类很多，常见部分有根、茎、叶，有些植物还会开花、结果、产生种子。植物会生长，也需要水、空气和适宜的阳光等条件。",
+    "key_formula": "植物的常见部分：根、茎、叶；有些植物还会开花、结果、产生种子。",
+    "point": "植物的特征",
+    "tips": "观察植物时，可以看看它的根、茎、叶，以及有没有花、果实和种子；不同植物的外形和颜色可能不同，不要只凭一个特征判断。"
+  }
+}

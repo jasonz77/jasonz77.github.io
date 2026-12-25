@@ -1,0 +1,101 @@
+{
+  "id": "science-g5down-u1-kp26",
+  "title": "光合作用产物",
+  "bookId": "science-g5down",
+  "unitNumber": 1,
+  "unitTitle": "生物与环境",
+  "kpIndex": 25,
+  "kpTotal": 28,
+  "questions": [
+    {
+      "answer": "叶",
+      "difficulty": 2,
+      "explanation": "叶片含有叶绿体，是植物进行光合作用的主要器官。",
+      "knowledge_point": "光合作用产物",
+      "options": [],
+      "question": "植物进行光合作用的主要器官是（ ）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 21
+    },
+    {
+      "answer": "氧气",
+      "difficulty": 1,
+      "explanation": "植物进行光合作用时，会制造养料并释放氧气。",
+      "knowledge_point": "光合作用产物",
+      "options": [],
+      "question": "植物进行光合作用时，除了制造养料，还会释放（ ）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 154
+    },
+    {
+      "answer": "养料（主要是糖类）",
+      "difficulty": 2,
+      "explanation": "光合作用能把水和二氧化碳转化成植物生长所需的养料，主要是糖类。",
+      "knowledge_point": "光合作用产物",
+      "options": [],
+      "question": "光合作用产生的养料主要属于哪一类物质？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 155
+    },
+    {
+      "answer": "×",
+      "difficulty": 2,
+      "explanation": "水和二氧化碳是光合作用的原料；光合作用的产物主要是养料和氧气。",
+      "knowledge_point": "光合作用产物",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "水和二氧化碳是光合作用的产物。（ ）",
+      "score": 5,
+      "type": "true_false",
+      "id": 156
+    },
+    {
+      "answer": "氧气",
+      "difficulty": 2,
+      "explanation": "光合作用产生的氧气会释放到周围环境中。",
+      "knowledge_point": "光合作用产物",
+      "options": [
+        "水蒸气",
+        "氧气",
+        "二氧化碳",
+        "泥土"
+      ],
+      "question": "植物进行光合作用时，会向周围释放哪种气体？",
+      "score": 5,
+      "type": "choice",
+      "id": 157
+    },
+    {
+      "answer": "养料和氧气",
+      "difficulty": 3,
+      "explanation": "光合作用利用水和二氧化碳制造养料，同时释放氧气；两者都是光合作用的产物。",
+      "knowledge_point": "光合作用产物",
+      "options": [
+        "水和二氧化碳",
+        "养料和氧气",
+        "阳光和水",
+        "土壤和氧气"
+      ],
+      "question": "下列哪一组都是光合作用的产物？",
+      "score": 5,
+      "type": "choice",
+      "id": 158
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把水和二氧化碳当作光合作用的产物；它们是光合作用的原料。",
+      "只记得植物制造了养料，却忽略光合作用还会释放氧气。",
+      "认为光合作用只发生在叶片；叶是主要器官，植物绿色部分也可能进行光合作用。"
+    ],
+    "core_concept": "在有光的条件下，植物利用叶绿体把水和二氧化碳转化成养料（主要是糖类），并释放氧气。养料可供植物生长，也可转化为淀粉等物质储存起来。",
+    "key_formula": "水 + 二氧化碳 —（光、叶绿体）→ 养料（主要是糖类） + 氧气",
+    "point": "光合作用产物",
+    "tips": "记住“原料进、产物出”：水和二氧化碳进入光合作用过程，养料和氧气由此产生。"
+  }
+}

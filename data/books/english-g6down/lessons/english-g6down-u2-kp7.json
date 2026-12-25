@@ -1,0 +1,93 @@
+{
+  "id": "english-g6down-u2-kp7",
+  "title": "陈述句时态",
+  "bookId": "english-g6down",
+  "unitNumber": 2,
+  "unitTitle": "Unit 2 Last weekend",
+  "kpIndex": 6,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "句中yesterday表示过去，动词clean使用过去式cleaned，时态正确。",
+      "knowledge_point": "陈述句时态",
+      "options": [],
+      "question": "'I cleaned my room yesterday.' 是正确的一般过去时句子。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "plays",
+      "difficulty": 1,
+      "explanation": "every day表示经常发生的动作，用一般现在时；主语Tom是第三人称单数，动词play要加-s。",
+      "knowledge_point": "陈述句时态",
+      "options": [],
+      "question": "Tom ______ football every day.（play）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 57
+    },
+    {
+      "answer": "is reading",
+      "difficulty": 2,
+      "explanation": "Look提示动作正在发生，用现在进行时，结构为主语 + am/is/are + 动词-ing。主语she配is，read变为reading。",
+      "knowledge_point": "陈述句时态",
+      "options": [
+        "A. reads",
+        "B. is reading",
+        "C. read"
+      ],
+      "question": "Look! She ______ a book now.",
+      "score": 2,
+      "type": "choice",
+      "id": 58
+    },
+    {
+      "answer": "went",
+      "difficulty": 2,
+      "explanation": "last Sunday表示过去，句子用一般过去时。go的过去式是不规则变化went。",
+      "knowledge_point": "陈述句时态",
+      "options": [],
+      "question": "We ______ to the park last Sunday.（go）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 59
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "now表示动作正在发生，应使用现在进行时。正确句子是：They are playing basketball now。",
+      "knowledge_point": "陈述句时态",
+      "options": [],
+      "question": "'They play basketball now.' 是表示“他们现在正在打篮球”的正确句子。",
+      "score": 2,
+      "type": "true_false",
+      "id": 60
+    },
+    {
+      "answer": "has",
+      "difficulty": 3,
+      "explanation": "usually表示通常发生的动作，用一般现在时；主语My sister是第三人称单数，have要变为has。",
+      "knowledge_point": "陈述句时态",
+      "options": [],
+      "question": "My sister usually ______ breakfast at seven.（have）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 61
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "看到时间状语后，要检查动词形式是否与时间相符。",
+      "一般现在时中，主语是第三人称单数时，动词通常要加-s或-es。",
+      "一般过去时的否定句和疑问句中，使用did后，主要动词要用原形。",
+      "be动词的时态形式与主语相配：一般现在时用am、is、are；一般过去时用was、were。"
+    ],
+    "core_concept": "陈述句用来说明事实、状态或发生的事情。判断陈述句时态时，可结合时间状语、句意和谓语动词形式。小学阶段常见时态包括一般现在时、现在进行时和一般过去时。",
+    "key_formula": "一般现在时：主语 + 动词原形（第三人称单数 + 动词-s/-es）；现在进行时：主语 + am/is/are + 动词-ing；一般过去时：主语 + 动词过去式。",
+    "point": "陈述句时态",
+    "tips": "先找时间提示词，再看谓语结构。often、every day等常提示一般现在时；now、look等常提示现在进行时；yesterday、last week等常提示一般过去时。注意不规则动词的过去式，如go—went、see—saw。"
+  }
+}

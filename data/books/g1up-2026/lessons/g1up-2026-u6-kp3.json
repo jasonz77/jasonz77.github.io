@@ -1,0 +1,113 @@
+{
+  "id": "g1up-2026-u6-kp3",
+  "title": "比较数量并用符号表示大小关系",
+  "bookId": "g1up-2026",
+  "unitNumber": 6,
+  "unitTitle": "复习与关联",
+  "unitLabel": "复习与关联",
+  "kpIndex": 2,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "<",
+      "difficulty": 1,
+      "explanation": "8比11小，所以填“<”。",
+      "knowledge_point": "比较数量并用符号表示大小关系",
+      "options": [
+        "<",
+        "＋",
+        ">",
+        "="
+      ],
+      "question": "在8〇11中，〇里填什么符号，能正确表示大小关系？",
+      "type": "choice",
+      "id": 60013,
+      "score": 10
+    },
+    {
+      "answer": "=",
+      "difficulty": 1,
+      "explanation": "7＋5＝12，两边相等。",
+      "knowledge_point": "比较数量并用符号表示大小关系",
+      "options": [
+        "<",
+        ">",
+        "=",
+        "－"
+      ],
+      "question": "在7＋5〇12中，〇里填什么符号，能正确表示大小关系？",
+      "type": "choice",
+      "id": 60014,
+      "score": 10
+    },
+    {
+      "answer": ">",
+      "difficulty": 2,
+      "explanation": "14－4＝10，10大于7。",
+      "knowledge_point": "比较数量并用符号表示大小关系",
+      "options": [
+        "<",
+        ">",
+        "=",
+        "＋"
+      ],
+      "question": "在14－4〇7中，〇里填什么符号，能正确表示大小关系？",
+      "type": "choice",
+      "id": 60015,
+      "score": 10
+    },
+    {
+      "answer": "<",
+      "difficulty": 1,
+      "explanation": "小猫有9个，小狗有12个，9小于12。",
+      "knowledge_point": "比较数量并用符号表示大小关系",
+      "options": [
+        "<",
+        "=",
+        ">",
+        "＋"
+      ],
+      "question": "小猫有9个玩具球，小狗有12个玩具球。用9〇12比较它们的数量，〇里填什么符号？",
+      "type": "choice",
+      "id": 60016,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "16由1个十和6个一组成，去掉4个一，剩下1个十和2个一，所以16－4＝12。",
+      "knowledge_point": "比较数量并用符号表示大小关系",
+      "options": [],
+      "question": "判断：16－4＝12。",
+      "type": "true_false",
+      "id": 60017,
+      "score": 10
+    },
+    {
+      "answer": "<",
+      "difficulty": 2,
+      "explanation": "红花有9＋3＝12朵，黄花有8＋5＝13朵，12小于13。",
+      "knowledge_point": "比较数量并用符号表示大小关系",
+      "options": [
+        ">",
+        "<",
+        "－",
+        "="
+      ],
+      "question": "红花原有9朵，又添3朵；黄花原有8朵，又添5朵。比较现在的数量：9＋3〇8＋5。〇里填什么符号？",
+      "type": "choice",
+      "id": 60018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把大于号和小于号的方向弄反。",
+      "比较算式时，没有先算出得数。"
+    ],
+    "core_concept": "比较数、算式的得数或情境中的数量，用“>”“<”或“=”表示大小关系。",
+    "key_formula": "左边大用“>”；左边小用“<”；两边相等用“=”。",
+    "point": "比较数量并用符号表示大小关系",
+    "tips": "有算式先计算；符号开口朝大数，尖端朝小数。"
+  }
+}

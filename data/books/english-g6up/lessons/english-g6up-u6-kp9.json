@@ -1,0 +1,111 @@
+{
+  "id": "english-g6up-u6-kp9",
+  "title": "词义理解",
+  "bookId": "english-g6up",
+  "unitNumber": 6,
+  "unitTitle": "How do you feel?",
+  "kpIndex": 8,
+  "kpTotal": 21,
+  "questions": [
+    {
+      "answer": "sad",
+      "difficulty": 1,
+      "explanation": "考试不及格通常会让人感到伤心，因此选 sad（伤心的）。",
+      "knowledge_point": "词义理解",
+      "options": [
+        "happy",
+        "proud",
+        "sad",
+        "excited"
+      ],
+      "question": "I failed the math test. I am very ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "thirsty",
+      "difficulty": 1,
+      "explanation": "走了很长时间后，想喝水，说明“我”口渴了。thirsty 意为“口渴的”。",
+      "knowledge_point": "词义理解",
+      "options": [
+        "hungry",
+        "thirsty",
+        "sleepy",
+        "cold"
+      ],
+      "question": "We walked for a long time. I want to drink some water. I am ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 63
+    },
+    {
+      "answer": "under",
+      "difficulty": 1,
+      "explanation": "猫在桌子下面，under 意为“在……下面”。",
+      "knowledge_point": "词义理解",
+      "options": [
+        "on",
+        "under",
+        "behind",
+        "near"
+      ],
+      "question": "The cat is ______ the table. You can see it below the table.",
+      "score": 5,
+      "type": "choice",
+      "id": 64
+    },
+    {
+      "answer": "tall",
+      "difficulty": 2,
+      "explanation": "她比班里其他同学都高，tall 意为“高的”。",
+      "knowledge_point": "词义理解",
+      "options": [
+        "short",
+        "young",
+        "tall",
+        "kind"
+      ],
+      "question": "Lily is taller than everyone else in her class. Lily is ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 65
+    },
+    {
+      "answer": "True",
+      "difficulty": 1,
+      "explanation": "句子说 Ben has a fever（发烧了），所以他不舒服。ill 意为“生病的”，判断为正确。",
+      "knowledge_point": "词义理解",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "Ben has a fever, so he is ill. Here, “ill” means “sick.”",
+      "score": 5,
+      "type": "true_false",
+      "id": 66
+    },
+    {
+      "answer": "clean",
+      "difficulty": 2,
+      "explanation": "句子说房间里没有灰尘，说明房间很干净。clean 意为“干净的”。",
+      "knowledge_point": "词义理解",
+      "options": [],
+      "question": "There is no dirt in the room. The room is ______.（根据句意填入一个合适的英语单词。）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 67
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只根据单个汉语释义猜词，忽略句子里的线索。",
+      "把意思相近的词混淆，或忽略词语的感情色彩。",
+      "忘记结合上下文判断一个词在句子中的具体含义。"
+    ],
+    "core_concept": "词义理解是根据已学词义、句子内容和上下文线索，判断词语在具体语境中的意思。可以先读懂整句话，再留意动作、感受、原因或结果等提示，最后选择最符合语境的词。",
+    "key_formula": "读上下文 → 找线索 → 判断词义 → 代入检查",
+    "point": "词义理解",
+    "tips": "先读完整句话，不要急着看选项；圈出提示词或描述结果的部分；将选出的词放回句子中，检查意思是否通顺。注意区分含义相近或感情色彩不同的词，如 happy（开心）、sad（伤心）、tired（疲倦）和 excited（兴奋）。"
+  }
+}

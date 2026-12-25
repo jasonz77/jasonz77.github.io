@@ -1,0 +1,98 @@
+{
+  "id": "g2up-54-qingdao-u1-kp6",
+  "title": "4的乘法口诀",
+  "bookId": "g2up-54-qingdao",
+  "unitNumber": 1,
+  "unitTitle": "一 看杂技——表内乘法（一）",
+  "kpIndex": 5,
+  "kpTotal": 11,
+  "questions": [
+    {
+      "answer": "4",
+      "difficulty": 1,
+      "explanation": "1组有4片，1×4=4，口诀是一四得四。",
+      "knowledge_point": "4的乘法口诀",
+      "options": [],
+      "question": "一组拼图片有4片，只取这样的一组，共取多少片？以片为单位，填整数。",
+      "type": "calculation",
+      "id": 10031,
+      "score": 10
+    },
+    {
+      "answer": "三四十二",
+      "difficulty": 1,
+      "explanation": "3×4=12，对应三四十二。其他选项分别表示2×4、4×4、4×5。",
+      "knowledge_point": "4的乘法口诀",
+      "options": [
+        "二四得八",
+        "三四十二",
+        "四四十六",
+        "四五二十"
+      ],
+      "question": "计算3×4，直接使用哪句规范的乘法口诀？",
+      "type": "choice",
+      "id": 10032,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "2个4相加是4+4=8，不是6。",
+      "knowledge_point": "4的乘法口诀",
+      "options": [],
+      "question": "判断：2个4相加的和是6。",
+      "type": "true_false",
+      "id": 10033,
+      "score": 10
+    },
+    {
+      "answer": "16",
+      "difficulty": 2,
+      "explanation": "每串4片，共4串，4×4=16。",
+      "knowledge_point": "4的乘法口诀",
+      "options": [],
+      "question": "4串纸树叶，每串有4片。共有多少片纸树叶？以片为单位，填整数。",
+      "type": "calculation",
+      "id": 10034,
+      "score": 10
+    },
+    {
+      "answer": "4+4+4+4+4",
+      "difficulty": 2,
+      "explanation": "5组，每组4颗，应是5个4相加。其余选项分别是4个5、4个4、5与4相加，不符合所问的分组表示。",
+      "knowledge_point": "4的乘法口诀",
+      "options": [
+        "5+5+5+5",
+        "4+4+4+4",
+        "4+4+4+4+4",
+        "5+4"
+      ],
+      "question": "纽扣分成5组，每组4颗。按每组写出一个加数，哪个连加算式表示纽扣总数？",
+      "type": "choice",
+      "id": 10035,
+      "score": 10
+    },
+    {
+      "answer": "12",
+      "difficulty": 2,
+      "explanation": "3个托盘，每盘4个，共4×3=12个，用三四十二计算。",
+      "knowledge_point": "4的乘法口诀",
+      "options": [],
+      "question": "3个托盘，每盘放4个面包。共有多少个面包？以个为单位，填整数。",
+      "type": "calculation",
+      "id": 10036,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把规范口诀“三四十二”误说成“四三十二”。",
+      "把3个4的和记成8或16，没有检查每增加1个4，总数就增加4。",
+      "把3个4相加误算成3+4。"
+    ],
+    "core_concept": "结合每组4个的摆放，理解1个4到5个4的总数依次是4、8、12、16、20。对应口诀是一四得四、二四得八、三四十二、四四十六、四五二十。口诀既能帮助求总数，也能帮助计算交换两个因数位置后的相应算式。",
+    "key_formula": "1×4=4，2×4=8，3×4=12，4×4=16，5×4=20",
+    "point": "4的乘法口诀",
+    "tips": "先摆出或想象几个4，再用连加说明总数。记不清时按4、8、12、16、20依次增加4检查。本课先掌握乘法与口诀，不提前把乘加作为本课的新知识。"
+  }
+}

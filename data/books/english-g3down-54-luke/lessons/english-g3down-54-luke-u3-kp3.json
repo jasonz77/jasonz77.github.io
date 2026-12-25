@@ -1,0 +1,109 @@
+{
+  "id": "english-g3down-54-luke-u3-kp3",
+  "title": "How many monkeys can you see?",
+  "bookId": "english-g3down-54-luke",
+  "unitNumber": 3,
+  "unitTitle": "Unit 3 Animals",
+  "kpIndex": 2,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "fourteen",
+      "difficulty": 1,
+      "explanation": "从小到大数数时，thirteen表示13，紧接着是14，即fourteen；其他选项不表示14。",
+      "knowledge_point": "How many monkeys can you see?",
+      "options": [
+        "thirteen",
+        "fourteen",
+        "fifteen",
+        "sixteen"
+      ],
+      "question": "按从小到大的顺序用英语数数，thirteen后面紧接着哪个数词？",
+      "type": "choice",
+      "id": 30013,
+      "score": 10
+    },
+    {
+      "answer": "twenty",
+      "difficulty": 1,
+      "explanation": "nineteen表示19，后面紧接20，即twenty；其他选项分别表示18、19和12。",
+      "knowledge_point": "How many monkeys can you see?",
+      "options": [
+        "eighteen",
+        "nineteen",
+        "twenty",
+        "twelve"
+      ],
+      "question": "按从小到大的顺序用英语数数，nineteen后面紧接着哪个数词？",
+      "type": "choice",
+      "id": 30014,
+      "score": 10
+    },
+    {
+      "answer": "How many tigers can you see?",
+      "difficulty": 2,
+      "explanation": "询问数量用How many，后接复数tigers，再接can you see；其他选项分别存在单复数错误、询问内容不符或语序错误。",
+      "knowledge_point": "How many monkeys can you see?",
+      "options": [
+        "How many tiger can you see?",
+        "What are these?",
+        "How many tigers can you see?",
+        "How many can see tigers?"
+      ],
+      "question": "你想问“你能看见多少只老虎？”，哪句话正确？",
+      "type": "choice",
+      "id": 30015,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "thirteen表示13，所以Thirteen.可回答数量为13。",
+      "knowledge_point": "How many monkeys can you see?",
+      "options": [],
+      "question": "判断：你能看见13只兔子时，可以用“Thirteen.”回答“How many rabbits can you see?”。",
+      "type": "true_false",
+      "id": 30016,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "eighteen表示18，nineteen才表示19。",
+      "knowledge_point": "How many monkeys can you see?",
+      "options": [],
+      "question": "判断：英语数词eighteen表示19。",
+      "type": "true_false",
+      "id": 30017,
+      "score": 10
+    },
+    {
+      "answer": "Ss",
+      "difficulty": 1,
+      "explanation": "swan的首字母是s，对应的大小写字母组是Ss；其他三组分别是Rr、Tt、Qq。",
+      "knowledge_point": "How many monkeys can you see?",
+      "options": [
+        "Rr",
+        "Tt",
+        "Ss",
+        "Qq"
+      ],
+      "question": "单词swan的首字母属于哪一组大小写字母？",
+      "type": "choice",
+      "id": 30018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "混淆eleven和twelve，或把它们的顺序记反。",
+      "混淆thirteen与其他十几的数词，点数时跳过或重复数词。",
+      "在How many后把monkeys、rabbits误写成单数形式。",
+      "把Rr、Ss、Tt的大小写配对弄错，或与rabbit、swan、tiger的首字母对应错。"
+    ],
+    "core_concept": "学习11—20的英语数词：eleven、twelve、thirteen、fourteen、fifteen、sixteen、seventeen、eighteen、nineteen、twenty。询问能看见的动物数量，用“How many + 动物名称复数 + can you see?”，如“How many monkeys can you see?”；回答可用数词，也可加上动物名称复数。点数要让每个数词对应一个对象。学习Rr、Ss、Tt的认读与书写，rabbit、swan、tiger的首字母分别是r、s、t。",
+    "key_formula": "",
+    "point": "How many monkeys can you see?",
+    "tips": "先练习按顺序说出11—20，再逐个点数。书写字母时分清大小写，并参照教材四线格中的字形、位置和笔顺。"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "id": "english-g6up-u5-kp15",
+  "title": "主谓一致",
+  "bookId": "english-g6up",
+  "unitNumber": 5,
+  "unitTitle": "What does he do?",
+  "kpIndex": 14,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "goes",
+      "difficulty": 2,
+      "explanation": "主语 She 是第三人称单数，一般现在时谓语动词 go 要加 -es，变为 goes。",
+      "knowledge_point": "主谓一致",
+      "options": [
+        "go",
+        "goes",
+        "going",
+        "to go"
+      ],
+      "question": "She ______ to work by bus.",
+      "score": 5,
+      "type": "choice",
+      "id": 12
+    },
+    {
+      "answer": "likes",
+      "difficulty": 1,
+      "explanation": "Tom 是第三人称单数，一般现在时动词 like 要加 -s，变为 likes。",
+      "knowledge_point": "主谓一致",
+      "options": [
+        "like",
+        "likes",
+        "liking",
+        "to like"
+      ],
+      "question": "Tom ______ apples.",
+      "score": 5,
+      "type": "choice",
+      "id": 96
+    },
+    {
+      "answer": "play",
+      "difficulty": 1,
+      "explanation": "They 是复数主语，一般现在时使用动词原形 play。",
+      "knowledge_point": "主谓一致",
+      "options": [
+        "plays",
+        "play",
+        "playing",
+        "to plays"
+      ],
+      "question": "They ______ football after school.",
+      "score": 5,
+      "type": "choice",
+      "id": 97
+    },
+    {
+      "answer": "is",
+      "difficulty": 1,
+      "explanation": "The cat 是单数名词，be 动词要用 is。",
+      "knowledge_point": "主谓一致",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "question": "The cat ______ under the table.",
+      "score": 5,
+      "type": "choice",
+      "id": 98
+    },
+    {
+      "answer": "are",
+      "difficulty": 1,
+      "explanation": "We 是复数人称代词，be 动词要用 are。",
+      "knowledge_point": "主谓一致",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "question": "We ______ good friends.",
+      "score": 5,
+      "type": "choice",
+      "id": 99
+    },
+    {
+      "answer": "watches",
+      "difficulty": 2,
+      "explanation": "My brother 是第三人称单数；watch 以 ch 结尾，一般现在时第三人称单数形式加 -es，写作 watches。",
+      "knowledge_point": "主谓一致",
+      "options": [
+        "watch",
+        "watchs",
+        "watches",
+        "watching"
+      ],
+      "question": "My brother ______ TV in the evening.",
+      "score": 5,
+      "type": "choice",
+      "id": 100
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "主语是 he、she、it 或单数名词时，常忘记在一般现在时谓语动词后加 -s 或 -es。",
+      "主语是复数名词或 I、you 时，误用动词的第三人称单数形式。",
+      "看到离谓语动词最近的名词就决定动词形式，忽略真正的主语。"
+    ],
+    "core_concept": "主谓一致是指句子的主语和谓语动词在人称和数上保持一致。一般现在时中，主语是第三人称单数时，谓语动词通常加 -s 或 -es；其他主语通常使用动词原形。be 动词要根据主语选择 am、is 或 are。",
+    "key_formula": "一般现在时：第三人称单数主语 + 动词-s/-es；I/you/复数主语 + 动词原形。be 动词：I + am；he/she/it/单数名词 + is；you/复数主语 + are。",
+    "point": "主谓一致",
+    "tips": "先找到句子的主语，再判断它是单数还是复数以及是否为第三人称，最后选择相应的谓语形式。注意不要被主语后面的其他名词干扰。"
+  }
+}

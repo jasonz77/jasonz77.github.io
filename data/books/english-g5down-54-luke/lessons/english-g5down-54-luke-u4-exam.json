@@ -1,0 +1,103 @@
+{
+  "id": "english-g5down-54-luke-u4-exam",
+  "title": "第 4 单元挑战",
+  "bookId": "english-g5down-54-luke",
+  "unitNumber": 4,
+  "unitTitle": "Unit 4 Neighbourhood",
+  "kpIndex": 5,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "She is from Ottawa.",
+      "difficulty": 1,
+      "explanation": "Jenny明确说自己也来自Ottawa。其余三个地点均不符合所给原句；已去掉与Ottawa存在包含关系的Canada选项。",
+      "knowledge_point": "He lives next to me.",
+      "options": [
+        "She is from Ottawa.",
+        "She is from Beijing.",
+        "She is from London.",
+        "She is from Paris."
+      ],
+      "question": "Jenny说：“Oh! I’m from Ottawa, too!” 根据这句话，Jenny来自哪里？",
+      "type": "choice",
+      "id": 49001,
+      "score": 10
+    },
+    {
+      "answer": "No, there isn't.",
+      "difficulty": 1,
+      "explanation": "题目明确附近没有体育馆，因此应否定回答Is there...?，用No, there isn't.；有体育中心不等于有体育馆。",
+      "knowledge_point": "Is there a gym around?",
+      "options": [
+        "Yes, there is.",
+        "No, they aren't.",
+        "Yes, there are.",
+        "No, there isn't."
+      ],
+      "question": "一名访客问：“Is there a gym around?” 已知附近没有体育馆，但有体育中心。选择对这个问题正确的简短回答。",
+      "type": "choice",
+      "id": 49002,
+      "score": 10
+    },
+    {
+      "answer": "She tries to follow the women.",
+      "difficulty": 2,
+      "explanation": "them指前一句正在唱京剧的women；Jenny tries to follow them表示Jenny试着跟着她们学。",
+      "knowledge_point": "They are having lots of fun.",
+      "options": [
+        "She tries to follow the women.",
+        "She tries to follow Andy.",
+        "She is skating.",
+        "She is playing Chinese chess."
+      ],
+      "question": "阅读：“Some women are singing Beijing Opera under the tree. Jenny tries to follow them.” Jenny试着做什么？",
+      "type": "choice",
+      "id": 49003,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "can hear表示“能听到”，不是“听不到”。",
+      "knowledge_point": "Again, please!",
+      "options": [],
+      "question": "Nick说：“When I’m at home, I can hear the birds sing.” 判断：Nick在家听不到鸟儿唱歌。",
+      "type": "true_false",
+      "id": 49004,
+      "score": 10
+    },
+    {
+      "answer": "In the afternoon.",
+      "difficulty": 2,
+      "explanation": "It rained in the afternoon明确说明下午下雨；其他时间均不符合这句话。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "At noon.",
+        "In the morning.",
+        "At night.",
+        "In the afternoon."
+      ],
+      "question": "故事中的一句话是：“It rained in the afternoon, so she came back.” 这句话说明什么时候下雨了？",
+      "type": "choice",
+      "id": 49005,
+      "score": 10
+    },
+    {
+      "answer": "They are playing games near the garden.",
+      "difficulty": 2,
+      "explanation": "They对应复数主语，are playing表示正在玩；near the garden表示在花园附近。其他选项分别漏掉be动词、改变地点或误用动词形式。",
+      "knowledge_point": "Is there a gym around?",
+      "options": [
+        "They are playing games near the garden.",
+        "They playing games near the garden.",
+        "They are playing games behind the garden.",
+        "They are play games near the garden."
+      ],
+      "question": "几个孩子此刻正在花园附近玩游戏。选择语法正确且完整表达这一意思的句子。",
+      "type": "choice",
+      "id": 49006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

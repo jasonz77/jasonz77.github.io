@@ -1,0 +1,103 @@
+{
+  "id": "g1up-54-qingdao-u3-kp9",
+  "title": "借助图形找未知数",
+  "bookId": "g1up-54-qingdao",
+  "unitNumber": 3,
+  "unitTitle": "三 走进花果山——10以内的加减法",
+  "kpIndex": 8,
+  "kpTotal": 19,
+  "questions": [
+    {
+      "answer": "4",
+      "difficulty": 1,
+      "explanation": "已有4个，还要补画4个才能有8个，所以□填4；其他选项不能使总数成为8。",
+      "knowledge_point": "借助图形找未知数",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "question": "纸上已有4个圆，要补画一些，使圆的总数成为8个。算式4+□=8中的□填几？",
+      "type": "choice",
+      "id": 30049,
+      "score": 10
+    },
+    {
+      "answer": "2",
+      "difficulty": 1,
+      "explanation": "7个加上2个是9个，所以要补画2个。",
+      "knowledge_point": "借助图形找未知数",
+      "options": [],
+      "question": "纸上从左到右排着7个正方形，要补画到9个。还要画多少个正方形？以个为单位，只填写整数。",
+      "type": "calculation",
+      "id": 30050,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "8个圆圈去2个后剩6个，不是5个。",
+      "knowledge_point": "借助图形找未知数",
+      "options": [],
+      "question": "判断：纸上有8个圆，圈去2个后，没有被圈的圆有5个。",
+      "type": "true_false",
+      "id": 30051,
+      "score": 10
+    },
+    {
+      "answer": "3",
+      "difficulty": 2,
+      "explanation": "8个三角形要留下5个，需要圈去3个，因为8-3=5，只有3正确。",
+      "knowledge_point": "借助图形找未知数",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "2"
+      ],
+      "question": "纸上有8个三角形，要圈去一些，使没有被圈的三角形正好有5个。算式8-□=5中的□填几？",
+      "type": "choice",
+      "id": 30052,
+      "score": 10
+    },
+    {
+      "answer": "5",
+      "difficulty": 2,
+      "explanation": "已有的方格分成左边5个和右边4个，5+4=9，所以□填5。",
+      "knowledge_point": "借助图形找未知数",
+      "options": [],
+      "question": "一横排共有9个方格，右边4个涂黄色，其余涂绿色。用□+4=9记录两部分的数量，□填几？只填写整数。",
+      "type": "calculation",
+      "id": 30053,
+      "score": 10
+    },
+    {
+      "answer": "7",
+      "difficulty": 2,
+      "explanation": "只求圆的数量，合并3个红圆和4个蓝圆，3+4=7；2个三角形不计入。只有7正确。",
+      "knowledge_point": "借助图形找未知数",
+      "options": [
+        "9",
+        "6",
+        "7",
+        "5"
+      ],
+      "question": "纸上有3个红圆、4个蓝圆和2个黄色三角形。纸上一共有几个圆？",
+      "type": "choice",
+      "id": 30054,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把还要补画的数量误当成最后的总数。",
+      "把圈去的数量与没有圈去的数量混淆。",
+      "填数后不检查算式，或重复计算同一个图形。"
+    ],
+    "core_concept": "用圆、三角形、正方形等表示数量，可以通过补画或圈去找到算式中缺少的数。补画时看已有多少、要达到多少；圈去时看原有多少、要剩多少。填出的数必须同时符合图形数量和算式关系，不需要使用移项方法。",
+    "key_formula": "已有数量+补画数量=总数量；原有数量-圈去数量=剩下数量。",
+    "point": "借助图形找未知数",
+    "tips": "先数清已有图形，再按目标补画或圈去；每个图形只数一次。把找到的数填回□，重新算一遍。综合情境中只选择与所问问题有关的数量。"
+  }
+}

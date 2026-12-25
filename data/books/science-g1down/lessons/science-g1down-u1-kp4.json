@@ -1,0 +1,106 @@
+{
+  "id": "science-g1down-u1-kp4",
+  "title": "根据特征给物体分类",
+  "bookId": "science-g1down",
+  "unitNumber": 1,
+  "unitTitle": "我们周围的物体",
+  "kpIndex": 3,
+  "kpTotal": 10,
+  "questions": [
+    {
+      "answer": "颜色",
+      "difficulty": 2,
+      "explanation": "红色、绿色和黄色都是颜色，因此分类标准是颜色。",
+      "knowledge_point": "根据特征给物体分类",
+      "options": [
+        "形状",
+        "大小",
+        "颜色",
+        "轻重"
+      ],
+      "question": "我们可以根据（）将物体分为红色的、绿色的和黄色的。",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "形状",
+      "difficulty": 1,
+      "explanation": "圆、方、尖描述的是物体的形状，所以是按形状分类。",
+      "knowledge_point": "根据特征给物体分类",
+      "options": [
+        "轻重",
+        "形状",
+        "颜色",
+        "厚薄"
+      ],
+      "question": "把圆圆的珠子、方方的红砖和尖尖的积木放在一起观察，按什么特征分类？",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "大小",
+      "difficulty": 1,
+      "explanation": "“大”和“小”表示物体的大小，题目是按大小分组。",
+      "knowledge_point": "根据特征给物体分类",
+      "options": [
+        "颜色",
+        "大小",
+        "形状",
+        "轻重"
+      ],
+      "question": "把积木分成大积木和小积木，使用的分类标准是（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 37
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "一次分类应先确定一种标准，并按同一标准观察和分组。",
+      "knowledge_point": "根据特征给物体分类",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "把物体分组前，先确定一种分类标准，会让分类更清楚。",
+      "score": 5,
+      "type": "true_false",
+      "id": 38
+    },
+    {
+      "answer": "形状",
+      "difficulty": 1,
+      "explanation": "圆形和方形是两种形状，因此应按形状进行分类。",
+      "knowledge_point": "根据特征给物体分类",
+      "options": [],
+      "question": "把圆形纸片和方形纸片分成两组，是根据物体的____分类。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 39
+    },
+    {
+      "answer": "轻重",
+      "difficulty": 2,
+      "explanation": "“较轻”和“较重”表示物体的轻重。颜色、形状和大小都不是这次分类依据。",
+      "knowledge_point": "根据特征给物体分类",
+      "options": [],
+      "question": "有几件玩具，要把较轻的放一组、较重的放一组。这次分类使用的标准是____。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 40
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "分类前没有先确定分类标准，导致分类依据不一致。",
+      "把不同特征混在一起分类，例如一会儿看颜色、一会儿看形状。",
+      "只关注物体的名称，没有观察物体的实际特征。"
+    ],
+    "core_concept": "物体有许多特征，例如颜色、形状、大小、轻重和材料。分类就是先选定一种特征作为标准，再把符合这一标准的物体放在一起。使用同一种标准，分类结果才清楚、有条理。",
+    "key_formula": "先确定一种分类标准，再按这一标准把物体分组。",
+    "point": "根据特征给物体分类",
+    "tips": "分类前先问自己“我按什么来分？”，再逐个观察物体是否符合标准。同一次分类只使用一种标准；如果想换标准，可以重新分类。"
+  }
+}

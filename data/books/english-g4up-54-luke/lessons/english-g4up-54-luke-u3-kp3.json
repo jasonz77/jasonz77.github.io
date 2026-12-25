@@ -1,0 +1,114 @@
+{
+  "id": "english-g4up-54-luke-u3-kp3",
+  "title": "What do you do on Saturday?",
+  "bookId": "english-g4up-54-luke",
+  "unitNumber": 3,
+  "unitTitle": "Unit 3 Days of the Week",
+  "kpIndex": 2,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "What do you do on Sunday?",
+      "difficulty": 1,
+      "explanation": "该句询问星期日做什么；其余问句分别询问当天星期、星期六活动和星期二课程。",
+      "knowledge_point": "What do you do on Saturday?",
+      "options": [
+        "What day is today?",
+        "What do you do on Saturday?",
+        "What do you do on Sunday?",
+        "What subjects do we have on Tuesday?"
+      ],
+      "question": "想问同伴“你星期日做什么”，应选哪个问句？",
+      "type": "choice",
+      "id": 30013,
+      "score": 10
+    },
+    {
+      "answer": "I often play basketball.",
+      "difficulty": 1,
+      "explanation": "often表示经常，play basketball表示打篮球；其他选项改变了活动或表达的含义。",
+      "knowledge_point": "What do you do on Saturday?",
+      "options": [
+        "I often play football.",
+        "I often play basketball.",
+        "I can play basketball.",
+        "I often play the piano."
+      ],
+      "question": "选择准确表达“我经常打篮球”的句子。",
+      "type": "choice",
+      "id": 30014,
+      "score": 10
+    },
+    {
+      "answer": "often",
+      "difficulty": 1,
+      "explanation": "often意为经常；today是今天，Monday是星期一，picture是图画。",
+      "knowledge_point": "What do you do on Saturday?",
+      "options": [
+        "Monday",
+        "picture",
+        "today",
+        "often"
+      ],
+      "question": "要表达“我经常画画”，选择合适的词：“I ___ draw pictures.”",
+      "type": "choice",
+      "id": 30015,
+      "score": 10
+    },
+    {
+      "answer": "星期六",
+      "difficulty": 1,
+      "explanation": "Saturday表示星期六，不是星期日、星期一或星期五。",
+      "knowledge_point": "What do you do on Saturday?",
+      "options": [
+        "星期五",
+        "星期一",
+        "星期日",
+        "星期六"
+      ],
+      "question": "小明纠正同伴说：“No! It’s Saturday today.” 这句话说明今天是星期几？",
+      "type": "choice",
+      "id": 30016,
+      "score": 10
+    },
+    {
+      "answer": "picture",
+      "difficulty": 1,
+      "explanation": "picture的规范拼写是p-i-c-t-u-r-e；其余选项有字母遗漏或顺序错误。",
+      "knowledge_point": "What do you do on Saturday?",
+      "options": [
+        "pictrue",
+        "pictur",
+        "picture",
+        "pitcure"
+      ],
+      "question": "下面哪个选项是“图画”的正确英语拼写？",
+      "type": "choice",
+      "id": 30017,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "Let’s go and play表示邀请大家一起去玩，不是在询问星期。",
+      "knowledge_point": "What do you do on Saturday?",
+      "options": [],
+      "question": "判断正误：“Let’s go and play.”可以用来邀请别人一起去玩。",
+      "type": "true_false",
+      "id": 30018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "混淆Saturday星期六和Sunday星期日。",
+      "把询问周末活动的问句当成询问当天星期。",
+      "把often理解为将要，误将习惯说成将来计划。",
+      "误认为回答必须带often才正确；often用于明确表达经常，并非每个合适回答都必须包含它。"
+    ],
+    "core_concept": "学习Saturday、Sunday，用What do you do on Saturday或Sunday询问周末活动，用I often或We often加活动说明经常做的事。理解主对话中把星期六当成上学日的误会，以及Let’s go and play的邀请。练习football、picture、draw、play的拼写。",
+    "key_formula": "What do you do on + 星期? — I/We often + 活动.",
+    "point": "What do you do on Saturday?",
+    "tips": "often通常放在本课活动动词之前，例如I often play basketball。踢足球用play football，弹钢琴用play the piano。询问哪一天，就围绕哪一天的活动回答；经常性活动不等同于未来计划。"
+  }
+}

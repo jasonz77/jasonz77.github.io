@@ -1,0 +1,96 @@
+{
+  "id": "science-g1down-u1-kp7",
+  "title": "认识空气及其特征",
+  "bookId": "science-g1down",
+  "unitNumber": 1,
+  "unitTitle": "我们周围的物体",
+  "kpIndex": 6,
+  "kpTotal": 10,
+  "questions": [
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "空气就在我们周围。它通常看不见，但可以用塑料袋接住，使袋子鼓起来，说明空气真实存在。",
+      "knowledge_point": "认识空气及其特征",
+      "options": [
+        "A. 看不见就不存在",
+        "B. 空气就在我们周围",
+        "C. 空气只在水里"
+      ],
+      "question": "关于空气，下面哪种说法正确？",
+      "score": 1,
+      "type": "choice",
+      "id": 49
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "空气通常没有颜色、没有气味，我们一般看不见它。",
+      "knowledge_point": "认识空气及其特征",
+      "options": [],
+      "question": "空气通常看不见，也没有颜色和气味。",
+      "score": 1,
+      "type": "true_false",
+      "id": 50
+    },
+    {
+      "answer": "空气",
+      "difficulty": 1,
+      "explanation": "空气就在我们周围，虽然通常看不见，却真实存在。",
+      "knowledge_point": "认识空气及其特征",
+      "options": [],
+      "question": "我们周围到处都有______。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 51
+    },
+    {
+      "answer": "空气占据空间",
+      "difficulty": 2,
+      "explanation": "把袋子撑开后扎紧，袋子会鼓起来，是因为里面装进了空气，说明空气占据了袋内的空间。",
+      "knowledge_point": "认识空气及其特征",
+      "options": [],
+      "question": "塑料袋接住空气后会鼓起来，这说明了什么？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 52
+    },
+    {
+      "answer": "空气流动",
+      "difficulty": 2,
+      "explanation": "空气流动起来就形成了风。风能使树叶、纸条或旗子飘动。",
+      "knowledge_point": "认识空气及其特征",
+      "options": [],
+      "question": "风是怎样形成的？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 53
+    },
+    {
+      "answer": "A",
+      "difficulty": 2,
+      "explanation": "风就是流动的空气。空气流动时能推动轻小的物体，因此纸条可能会飘动。",
+      "knowledge_point": "认识空气及其特征",
+      "options": [
+        "A. 空气在流动",
+        "B. 空气消失了",
+        "C. 纸条变成了空气"
+      ],
+      "question": "打开窗户后，桌上的轻纸条飘动了，可能是因为：",
+      "score": 2,
+      "type": "choice",
+      "id": 54
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为空气看不见，所以不存在。",
+      "认为空气没有颜色就没有特征。",
+      "认为只有吹风时才有空气。"
+    ],
+    "core_concept": "空气是我们周围的一种气体。空气通常看不见、摸不着，也没有颜色和气味，但它真实存在，并且占据空间。风是空气流动形成的。",
+    "key_formula": "空气占据空间；空气流动形成风。",
+    "point": "认识空气及其特征",
+    "tips": "可用塑料袋接住空气，再把袋口扎紧，感受袋子鼓起来，说明空气占据空间；观察飘动的纸条或树叶，知道空气流动会形成风。不要把未知气体放进袋中，也不要随意闻或尝不明物质。"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": "english-g5down-u4-kp15",
+  "title": "序数词缩写规则",
+  "bookId": "english-g5down",
+  "unitNumber": 4,
+  "unitTitle": "When is the art show?",
+  "kpIndex": 14,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "21st",
+      "difficulty": 2,
+      "explanation": "21读作twenty-first，末尾个位是1，且不属于11、12、13结尾的例外，因此缩写为21st。",
+      "knowledge_point": "序数词缩写规则",
+      "options": [
+        "21th",
+        "21st",
+        "21rd",
+        "21nd"
+      ],
+      "question": "Which of the following is correct?",
+      "score": 5,
+      "type": "choice",
+      "id": 12
+    },
+    {
+      "answer": "2nd",
+      "difficulty": 1,
+      "explanation": "2读作second，个位是2，因此序数词缩写为2nd。",
+      "knowledge_point": "序数词缩写规则",
+      "options": [
+        "2st",
+        "2nd",
+        "2rd",
+        "2th"
+      ],
+      "question": "Which is the correct ordinal abbreviation for 2?",
+      "score": 5,
+      "type": "choice",
+      "id": 97
+    },
+    {
+      "answer": "12th",
+      "difficulty": 2,
+      "explanation": "12虽然个位是2，但以12结尾的数字是例外，统一使用th。",
+      "knowledge_point": "序数词缩写规则",
+      "options": [
+        "12nd",
+        "12th",
+        "12st",
+        "12rd"
+      ],
+      "question": "Choose the correct abbreviation for the ordinal number 12.",
+      "score": 5,
+      "type": "choice",
+      "id": 98
+    },
+    {
+      "answer": "23rd",
+      "difficulty": 2,
+      "explanation": "23不以13结尾，个位是3，因此使用rd，写作23rd。",
+      "knowledge_point": "序数词缩写规则",
+      "options": [
+        "23th",
+        "23nd",
+        "23rd",
+        "23st"
+      ],
+      "question": "Which abbreviation is correct for the ordinal number 23?",
+      "score": 5,
+      "type": "choice",
+      "id": 99
+    },
+    {
+      "answer": "40th",
+      "difficulty": 1,
+      "explanation": "40的个位是0，不符合st、nd或rd的条件，所以使用th。",
+      "knowledge_point": "序数词缩写规则",
+      "options": [
+        "40st",
+        "40nd",
+        "40rd",
+        "40th"
+      ],
+      "question": "What is the correct ordinal abbreviation for 40?",
+      "score": 5,
+      "type": "choice",
+      "id": 100
+    },
+    {
+      "answer": "111th",
+      "difficulty": 3,
+      "explanation": "111以11结尾，是特殊例外，所以使用th，而不是根据个位1写st。",
+      "knowledge_point": "序数词缩写规则",
+      "options": [
+        "111st",
+        "111nd",
+        "111rd",
+        "111th"
+      ],
+      "question": "Which abbreviation is correct for the ordinal number 111?",
+      "score": 5,
+      "type": "choice",
+      "id": 101
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要只看序数词最后两个数字来决定后缀；要看数字个位数，11、12、13是例外。",
+      "序数词缩写要把数字与对应的后缀连写，中间不加空格或句点。"
+    ],
+    "core_concept": "序数词表示顺序，如 first（第一）、second（第二）、third（第三）。数字缩写通常由数字加上序数词末尾的两个字母构成。",
+    "key_formula": "通常：1 → st，2 → nd，3 → rd，其他数字 → th。例外：以11、12、13结尾的数字一律用 th。",
+    "point": "序数词缩写规则",
+    "tips": "先检查数字最后两位是不是11、12或13；如果是，写th。否则再看个位数：1写st，2写nd，3写rd，其余写th。"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "g2down-54-qingdao-u2-kp3",
+  "title": "长度单位换算与比较",
+  "bookId": "g2down-54-qingdao",
+  "unitNumber": 2,
+  "unitTitle": "二 甜甜的梦——毫米、分米、千米的认识",
+  "kpIndex": 2,
+  "kpTotal": 8,
+  "questions": [
+    {
+      "answer": "60",
+      "difficulty": 1,
+      "explanation": "1分米=10厘米，6分米就是60厘米。",
+      "knowledge_point": "长度单位换算与比较",
+      "options": [],
+      "question": "一根彩带长6分米，合多少厘米？以厘米为单位，只写准确的整数。",
+      "type": "calculation",
+      "id": 20013,
+      "score": 10
+    },
+    {
+      "answer": "9",
+      "difficulty": 1,
+      "explanation": "90毫米里面有9个10毫米，所以是9厘米。",
+      "knowledge_point": "长度单位换算与比较",
+      "options": [],
+      "question": "一根小棒长90毫米，合多少厘米？以厘米为单位，只写准确的整数。",
+      "type": "calculation",
+      "id": 20014,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "2米=20分米，20分米比19分米长，因此原判断错误。",
+      "knowledge_point": "长度单位换算与比较",
+      "options": [],
+      "question": "判断：2米比19分米短。",
+      "type": "true_false",
+      "id": 20015,
+      "score": 10
+    },
+    {
+      "answer": "55厘米",
+      "difficulty": 2,
+      "explanation": "5分米=50厘米，4分米=40厘米，500毫米=50厘米。55厘米比其余三项都长。",
+      "knowledge_point": "长度单位换算与比较",
+      "options": [
+        "5分米",
+        "55厘米",
+        "4分米",
+        "500毫米"
+      ],
+      "question": "下面四根绳中，哪一根最长？",
+      "type": "choice",
+      "id": 20016,
+      "score": 10
+    },
+    {
+      "answer": "7",
+      "difficulty": 2,
+      "explanation": "32毫米与38毫米合起来是70毫米，70毫米=7厘米。",
+      "knowledge_point": "长度单位换算与比较",
+      "options": [],
+      "question": "把长32毫米和38毫米的两根小棒首尾紧接摆成一条直线，不重叠也不留空隙，总长多少厘米？以厘米为单位，只写准确的整数。",
+      "type": "calculation",
+      "id": 20017,
+      "score": 10
+    },
+    {
+      "answer": "14",
+      "difficulty": 2,
+      "explanation": "2分米=20厘米，20厘米减去6厘米，剩14厘米。",
+      "knowledge_point": "长度单位换算与比较",
+      "options": [],
+      "question": "一条纸带长2分米，剪去6厘米，剩多少厘米？以厘米为单位，只写准确的整数。",
+      "type": "calculation",
+      "id": 20018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把米、分米、厘米、毫米之间的进率混淆。",
+      "只比较数字，不先把不同单位的长度化成相同单位。",
+      "直接把不同单位前的数字相加减，漏掉单位换算。",
+      "换算后没有检查结果，如把几十厘米错写成几十分米。"
+    ],
+    "core_concept": "米、分米、厘米、毫米是已经学过的长度单位，1米=10分米，1分米=10厘米，1厘米=10毫米。换算时可以想一个大单位包含几个小单位，或一段长度中有几个相同的大单位。比较不同单位的长度以及进行简单长度加减时，应先统一单位。",
+    "key_formula": "1米=10分米；1分米=10厘米；1厘米=10毫米",
+    "point": "长度单位换算与比较",
+    "tips": "先看单位，再做换算，最后比较或计算。可用相反方向的换算检查答案，确认换算前后表示的是同一长度。"
+  }
+}

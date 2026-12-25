@@ -1,0 +1,98 @@
+{
+  "id": "g5up-2026-u5-exam",
+  "title": "第 5 单元挑战",
+  "bookId": "g5up-2026",
+  "unitNumber": 5,
+  "unitTitle": "用字母表示数和数量关系",
+  "kpIndex": 7,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "a²",
+      "difficulty": 1,
+      "explanation": "正方形面积等于边长乘边长，a×a=a²。2a表示两个a相加，不是面积公式。",
+      "knowledge_point": "用字母表示数量与运算关系",
+      "options": [
+        "2a",
+        "4a",
+        "a²",
+        "a+2"
+      ],
+      "question": "一块正方形手帕的边长是a分米。它的面积是多少平方分米？",
+      "type": "choice",
+      "id": 59001,
+      "score": 10
+    },
+    {
+      "answer": "22",
+      "difficulty": 1,
+      "explanation": "把a=7代入，得3a+1=3×7+1=22。",
+      "knowledge_point": "含有字母的式子的求值",
+      "options": [],
+      "question": "当a=7时，3a+1的值是多少？",
+      "type": "calculation",
+      "id": 59002,
+      "score": 10
+    },
+    {
+      "answer": "2n",
+      "difficulty": 2,
+      "explanation": "卖出2箱后剩下4-2=2箱，每箱n个，共剩2n个。",
+      "knowledge_point": "用字母表示常见数量关系",
+      "options": [
+        "4+n",
+        "2n",
+        "4n",
+        "n-2"
+      ],
+      "question": "每箱有n个苹果，原有4箱，整箱卖出2箱后还剩多少个苹果？",
+      "type": "choice",
+      "id": 59003,
+      "score": 10
+    },
+    {
+      "answer": "5(a+b)",
+      "difficulty": 2,
+      "explanation": "两种果汁各买5瓶，总价为5a+5b。根据分配律，5a+5b=5(a+b)。",
+      "knowledge_point": "用字母表示运算定律与计算公式",
+      "options": [
+        "10(a+b)",
+        "a+5b",
+        "5ab",
+        "5(a+b)"
+      ],
+      "question": "苹果汁每瓶a元，橙汁每瓶b元，各买5瓶。总价5a+5b元可以改写成下面哪个式子？",
+      "type": "choice",
+      "id": 59004,
+      "score": 10
+    },
+    {
+      "answer": "4.5",
+      "difficulty": 2,
+      "explanation": "由2m+3=12，两边同时减3，得2m=9；再同时除以2，得m=4.5。检验：2×4.5+3=12。",
+      "knowledge_point": "等式的基本性质及求未知数",
+      "options": [],
+      "question": "两个同样的空纸箱，每个质量为m千克，放入的物品共重3千克。总质量为12千克，关系是2m+3=12。每个空纸箱重多少千克？",
+      "type": "calculation",
+      "id": 59005,
+      "score": 10
+    },
+    {
+      "answer": "4n+1",
+      "difficulty": 2,
+      "explanation": "第1条用5颗，以后每增加1条多用4颗。第n条用5+4(n-1)=4n+1颗，也可从1+4n理解。",
+      "knowledge_point": "用字母表示规律",
+      "options": [
+        "n+4",
+        "4n+1",
+        "4n-1",
+        "5n"
+      ],
+      "question": "按同一规律制作彩珠链：第1条用5颗珠子，第2条用9颗，第3条用13颗，以后每条都比前一条多4颗。第n条用多少颗珠子？",
+      "type": "choice",
+      "id": 59006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

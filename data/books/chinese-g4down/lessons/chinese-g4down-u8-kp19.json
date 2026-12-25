@@ -1,0 +1,106 @@
+{
+  "id": "chinese-g4down-u8-kp19",
+  "title": "人物与作品配对",
+  "bookId": "chinese-g4down",
+  "unitNumber": 8,
+  "unitTitle": "童话世界",
+  "kpIndex": 18,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "A-3，B-2，C-1，D-4",
+      "difficulty": 1,
+      "explanation": "王葆是《宝葫芦的秘密》中的人物；小人鱼出自《海的女儿》；自私的巨人出自《巨人的花园》；稻草人是《稻草人》中的人物。",
+      "knowledge_point": "人物与作品配对",
+      "options": [
+        "王葆",
+        "小人鱼",
+        "自私的巨人",
+        "稻草人",
+        "《巨人的花园》",
+        "《海的女儿》",
+        "《宝葫芦的秘密》",
+        "《稻草人》"
+      ],
+      "question": "请将下列童话人物与其对应的作品连起来。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 19
+    },
+    {
+      "answer": "A-2，B-1，C-3",
+      "difficulty": 1,
+      "explanation": "葫芦娃出自《葫芦兄弟》；匹诺曹出自《木偶奇遇记》；丑小鸭出自《丑小鸭》。",
+      "knowledge_point": "人物与作品配对",
+      "options": [
+        "葫芦娃",
+        "匹诺曹",
+        "丑小鸭",
+        "《丑小鸭》",
+        "《葫芦兄弟》",
+        "《木偶奇遇记》"
+      ],
+      "question": "请将人物与对应的作品连起来：A.葫芦娃，B.匹诺曹，C.丑小鸭；1.《木偶奇遇记》，2.《葫芦兄弟》，3.《丑小鸭》。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 114
+    },
+    {
+      "answer": "《海的女儿》",
+      "difficulty": 1,
+      "explanation": "小人鱼是安徒生童话《海的女儿》中的主人公。",
+      "knowledge_point": "人物与作品配对",
+      "options": [],
+      "question": "小人鱼出自哪部作品？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 115
+    },
+    {
+      "answer": "《巨人的花园》",
+      "difficulty": 2,
+      "explanation": "自私的巨人是《巨人的花园》中的人物，故事写了巨人态度改变后，花园重新迎来春天。",
+      "knowledge_point": "人物与作品配对",
+      "options": [],
+      "question": "有一位巨人起初不让孩子们进入自己的花园，后来改变了态度。这位巨人出自哪部作品？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 116
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "王葆是《宝葫芦的秘密》中的人物。",
+      "knowledge_point": "人物与作品配对",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "判断：王葆是《宝葫芦的秘密》中的人物。",
+      "score": 2,
+      "type": "true_false",
+      "id": 117
+    },
+    {
+      "answer": "《稻草人》",
+      "difficulty": 1,
+      "explanation": "稻草人是叶圣陶童话《稻草人》中的人物。",
+      "knowledge_point": "人物与作品配对",
+      "options": [],
+      "question": "请写出稻草人对应的作品名称。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 118
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把人物和作品名称相近误当作人物与作品的对应关系。",
+      "混淆不同童话中的人物，建议结合人物经历或作品内容记忆。"
+    ],
+    "core_concept": "人物与作品配对，就是根据人物出自哪篇作品，把人物和作品名称对应起来。",
+    "key_formula": "人物 → 出自的作品",
+    "point": "人物与作品配对",
+    "tips": "先读清人物和作品名称，再回忆人物经历或故事情节；不确定时，可以用作品内容反向核对人物。"
+  }
+}

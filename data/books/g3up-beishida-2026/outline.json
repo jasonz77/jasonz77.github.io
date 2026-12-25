@@ -1,0 +1,812 @@
+{
+  "textbook": "（根据2022年版课程标准修订）义务教育教科书·数学三年级上册（北师大版·2026秋版）",
+  "publisherLabel": "北师大版",
+  "sourceEdition": "2022课标修订版 · 北京师范大学出版社",
+  "edition": "beishida-2026",
+  "editionLabel": "北师大版·2026秋版",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "混合运算",
+      "knowledge_points": [
+        {
+          "name": "小熊购物",
+          "description": "结合北师大版教材学习小熊购物",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        },
+        {
+          "name": "买文具",
+          "description": "结合北师大版教材学习买文具",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        },
+        {
+          "name": "过河",
+          "description": "结合北师大版教材学习过河",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        }
+      ],
+      "examLessonId": "g3up-beishida-2026-u1-exam",
+      "examQuestionCount": 6
+    },
+    {
+      "unit_number": 2,
+      "title": "测量（二）",
+      "knowledge_points": [
+        {
+          "name": "铅笔有多长",
+          "description": "结合北师大版教材学习铅笔有多长",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        },
+        {
+          "name": "1千米有多长",
+          "description": "结合北师大版教材学习1千米有多长",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        },
+        {
+          "name": "旗杆有多高",
+          "description": "结合北师大版教材学习旗杆有多高",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        }
+      ],
+      "examLessonId": "g3up-beishida-2026-u2-exam",
+      "examQuestionCount": 6
+    },
+    {
+      "unit_number": 101,
+      "title": "记录我们的校园",
+      "knowledge_points": [
+        {
+          "name": "美丽的校园",
+          "description": "结合北师大版教材学习美丽的校园",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        },
+        {
+          "name": "校园里的八个方向",
+          "description": "结合北师大版教材学习校园里的八个方向",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        },
+        {
+          "name": "有趣的“几点钟方向”",
+          "description": "结合北师大版教材学习有趣的“几点钟方向”",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        },
+        {
+          "name": "介绍美丽的校园",
+          "description": "结合北师大版教材学习介绍美丽的校园",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        }
+      ],
+      "label": "综合实践",
+      "examLessonId": "g3up-beishida-2026-u101-exam",
+      "examQuestionCount": 6
+    },
+    {
+      "unit_number": 3,
+      "title": "大数加与减（二）",
+      "knowledge_points": [
+        {
+          "name": "捐书",
+          "description": "结合北师大版教材学习捐书",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        },
+        {
+          "name": "小小养殖场",
+          "description": "结合北师大版教材学习小小养殖场",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        },
+        {
+          "name": "节余多少钱",
+          "description": "结合北师大版教材学习节余多少钱",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        },
+        {
+          "name": "身高的增长",
+          "description": "结合北师大版教材学习身高的增长",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        },
+        {
+          "name": "里程表",
+          "description": "结合北师大版教材学习里程表",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        }
+      ],
+      "examLessonId": "g3up-beishida-2026-u3-exam",
+      "examQuestionCount": 6
+    },
+    {
+      "unit_number": 4,
+      "title": "我们生活的空间（一）",
+      "knowledge_points": [
+        {
+          "name": "看一看（一）",
+          "description": "结合北师大版教材学习看一看（一）",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        },
+        {
+          "name": "看一看（二）",
+          "description": "结合北师大版教材学习看一看（二）",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        },
+        {
+          "name": "看一看（三）",
+          "description": "结合北师大版教材学习看一看（三）",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        },
+        {
+          "name": "看一看（四）",
+          "description": "结合北师大版教材学习看一看（四）",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        }
+      ],
+      "examLessonId": "g3up-beishida-2026-u4-exam",
+      "examQuestionCount": 6
+    },
+    {
+      "unit_number": 5,
+      "title": "认识图形",
+      "knowledge_points": [
+        {
+          "name": "认识角",
+          "description": "结合北师大版教材学习认识角",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        },
+        {
+          "name": "比一比",
+          "description": "结合北师大版教材学习比一比",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        },
+        {
+          "name": "认识直角",
+          "description": "结合北师大版教材学习认识直角",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        },
+        {
+          "name": "长方形与正方形",
+          "description": "结合北师大版教材学习长方形与正方形",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        },
+        {
+          "name": "欣赏与设计",
+          "description": "结合北师大版教材学习欣赏与设计",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        }
+      ],
+      "examLessonId": "g3up-beishida-2026-u5-exam",
+      "examQuestionCount": 6
+    },
+    {
+      "unit_number": 102,
+      "title": "搭配中的学问",
+      "knowledge_points": [
+        {
+          "name": "搭配中的学问",
+          "description": "结合北师大版教材学习搭配中的学问",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        }
+      ],
+      "label": "数学好玩",
+      "examLessonId": "g3up-beishida-2026-u102-exam",
+      "examQuestionCount": 6
+    },
+    {
+      "unit_number": 6,
+      "title": "乘除法的应用（二）",
+      "knowledge_points": [
+        {
+          "name": "包饺子",
+          "description": "结合北师大版教材学习包饺子",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        },
+        {
+          "name": "需要多少钱",
+          "description": "结合北师大版教材学习需要多少钱",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        },
+        {
+          "name": "丰收了",
+          "description": "结合北师大版教材学习丰收了",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        },
+        {
+          "name": "植树",
+          "description": "结合北师大版教材学习植树",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        }
+      ],
+      "examLessonId": "g3up-beishida-2026-u6-exam",
+      "examQuestionCount": 6
+    },
+    {
+      "unit_number": 7,
+      "title": "认识小数",
+      "knowledge_points": [
+        {
+          "name": "水果店",
+          "description": "结合北师大版教材学习水果店",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        },
+        {
+          "name": "量身高",
+          "description": "结合北师大版教材学习量身高",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        },
+        {
+          "name": "货比三家",
+          "description": "结合北师大版教材学习货比三家",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        },
+        {
+          "name": "存零用钱",
+          "description": "结合北师大版教材学习存零用钱",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        },
+        {
+          "name": "竹子的生长",
+          "description": "结合北师大版教材学习竹子的生长",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        },
+        {
+          "name": "生活中的小数",
+          "description": "结合北师大版教材学习生活中的小数",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        }
+      ],
+      "examLessonId": "g3up-beishida-2026-u7-exam",
+      "examQuestionCount": 6
+    },
+    {
+      "unit_number": 8,
+      "title": "调查与记录",
+      "knowledge_points": [
+        {
+          "name": "评选吉祥物",
+          "description": "结合北师大版教材学习评选吉祥物",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        },
+        {
+          "name": "购买水果",
+          "description": "结合北师大版教材学习购买水果",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        }
+      ],
+      "examLessonId": "g3up-beishida-2026-u8-exam",
+      "examQuestionCount": 6
+    },
+    {
+      "unit_number": 103,
+      "title": "探索年月日的秘密",
+      "knowledge_points": [
+        {
+          "name": "走进年月日",
+          "description": "结合北师大版教材学习走进年月日",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        },
+        {
+          "name": "年月日知多少",
+          "description": "结合北师大版教材学习年月日知多少",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        },
+        {
+          "name": "一天有多长",
+          "description": "结合北师大版教材学习一天有多长",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        },
+        {
+          "name": "畅谈年月日",
+          "description": "结合北师大版教材学习畅谈年月日",
+          "difficulty": 1,
+          "question_types": [
+            "choice"
+          ]
+        }
+      ],
+      "label": "综合实践",
+      "examLessonId": "g3up-beishida-2026-u103-exam",
+      "examQuestionCount": 6
+    }
+  ],
+  "bookId": "g3up-beishida-2026",
+  "grade": 3,
+  "semester": "up",
+  "subject": "math",
+  "lessons": [
+    {
+      "id": "g3up-beishida-2026-u1-kp1",
+      "title": "小熊购物",
+      "unitNumber": 1,
+      "unitTitle": "混合运算",
+      "kpIndex": 0,
+      "kpTotal": 3,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u1-kp2",
+      "title": "买文具",
+      "unitNumber": 1,
+      "unitTitle": "混合运算",
+      "kpIndex": 1,
+      "kpTotal": 3,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u1-kp3",
+      "title": "过河",
+      "unitNumber": 1,
+      "unitTitle": "混合运算",
+      "kpIndex": 2,
+      "kpTotal": 3,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u2-kp1",
+      "title": "铅笔有多长",
+      "unitNumber": 2,
+      "unitTitle": "测量（二）",
+      "kpIndex": 0,
+      "kpTotal": 3,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u2-kp2",
+      "title": "1千米有多长",
+      "unitNumber": 2,
+      "unitTitle": "测量（二）",
+      "kpIndex": 1,
+      "kpTotal": 3,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u2-kp3",
+      "title": "旗杆有多高",
+      "unitNumber": 2,
+      "unitTitle": "测量（二）",
+      "kpIndex": 2,
+      "kpTotal": 3,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u101-kp1",
+      "title": "美丽的校园",
+      "unitNumber": 101,
+      "unitTitle": "记录我们的校园",
+      "unitLabel": "综合实践",
+      "kpIndex": 0,
+      "kpTotal": 4,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u101-kp2",
+      "title": "校园里的八个方向",
+      "unitNumber": 101,
+      "unitTitle": "记录我们的校园",
+      "unitLabel": "综合实践",
+      "kpIndex": 1,
+      "kpTotal": 4,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u101-kp3",
+      "title": "有趣的“几点钟方向”",
+      "unitNumber": 101,
+      "unitTitle": "记录我们的校园",
+      "unitLabel": "综合实践",
+      "kpIndex": 2,
+      "kpTotal": 4,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u101-kp4",
+      "title": "介绍美丽的校园",
+      "unitNumber": 101,
+      "unitTitle": "记录我们的校园",
+      "unitLabel": "综合实践",
+      "kpIndex": 3,
+      "kpTotal": 4,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u3-kp1",
+      "title": "捐书",
+      "unitNumber": 3,
+      "unitTitle": "大数加与减（二）",
+      "kpIndex": 0,
+      "kpTotal": 5,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u3-kp2",
+      "title": "小小养殖场",
+      "unitNumber": 3,
+      "unitTitle": "大数加与减（二）",
+      "kpIndex": 1,
+      "kpTotal": 5,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u3-kp3",
+      "title": "节余多少钱",
+      "unitNumber": 3,
+      "unitTitle": "大数加与减（二）",
+      "kpIndex": 2,
+      "kpTotal": 5,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u3-kp4",
+      "title": "身高的增长",
+      "unitNumber": 3,
+      "unitTitle": "大数加与减（二）",
+      "kpIndex": 3,
+      "kpTotal": 5,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u3-kp5",
+      "title": "里程表",
+      "unitNumber": 3,
+      "unitTitle": "大数加与减（二）",
+      "kpIndex": 4,
+      "kpTotal": 5,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u4-kp1",
+      "title": "看一看（一）",
+      "unitNumber": 4,
+      "unitTitle": "我们生活的空间（一）",
+      "kpIndex": 0,
+      "kpTotal": 4,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u4-kp2",
+      "title": "看一看（二）",
+      "unitNumber": 4,
+      "unitTitle": "我们生活的空间（一）",
+      "kpIndex": 1,
+      "kpTotal": 4,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u4-kp3",
+      "title": "看一看（三）",
+      "unitNumber": 4,
+      "unitTitle": "我们生活的空间（一）",
+      "kpIndex": 2,
+      "kpTotal": 4,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u4-kp4",
+      "title": "看一看（四）",
+      "unitNumber": 4,
+      "unitTitle": "我们生活的空间（一）",
+      "kpIndex": 3,
+      "kpTotal": 4,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u5-kp1",
+      "title": "认识角",
+      "unitNumber": 5,
+      "unitTitle": "认识图形",
+      "kpIndex": 0,
+      "kpTotal": 5,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u5-kp2",
+      "title": "比一比",
+      "unitNumber": 5,
+      "unitTitle": "认识图形",
+      "kpIndex": 1,
+      "kpTotal": 5,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u5-kp3",
+      "title": "认识直角",
+      "unitNumber": 5,
+      "unitTitle": "认识图形",
+      "kpIndex": 2,
+      "kpTotal": 5,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u5-kp4",
+      "title": "长方形与正方形",
+      "unitNumber": 5,
+      "unitTitle": "认识图形",
+      "kpIndex": 3,
+      "kpTotal": 5,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u5-kp5",
+      "title": "欣赏与设计",
+      "unitNumber": 5,
+      "unitTitle": "认识图形",
+      "kpIndex": 4,
+      "kpTotal": 5,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u102-kp1",
+      "title": "搭配中的学问",
+      "unitNumber": 102,
+      "unitTitle": "搭配中的学问",
+      "unitLabel": "数学好玩",
+      "kpIndex": 0,
+      "kpTotal": 1,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u6-kp1",
+      "title": "包饺子",
+      "unitNumber": 6,
+      "unitTitle": "乘除法的应用（二）",
+      "kpIndex": 0,
+      "kpTotal": 4,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u6-kp2",
+      "title": "需要多少钱",
+      "unitNumber": 6,
+      "unitTitle": "乘除法的应用（二）",
+      "kpIndex": 1,
+      "kpTotal": 4,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u6-kp3",
+      "title": "丰收了",
+      "unitNumber": 6,
+      "unitTitle": "乘除法的应用（二）",
+      "kpIndex": 2,
+      "kpTotal": 4,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u6-kp4",
+      "title": "植树",
+      "unitNumber": 6,
+      "unitTitle": "乘除法的应用（二）",
+      "kpIndex": 3,
+      "kpTotal": 4,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u7-kp1",
+      "title": "水果店",
+      "unitNumber": 7,
+      "unitTitle": "认识小数",
+      "kpIndex": 0,
+      "kpTotal": 6,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u7-kp2",
+      "title": "量身高",
+      "unitNumber": 7,
+      "unitTitle": "认识小数",
+      "kpIndex": 1,
+      "kpTotal": 6,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u7-kp3",
+      "title": "货比三家",
+      "unitNumber": 7,
+      "unitTitle": "认识小数",
+      "kpIndex": 2,
+      "kpTotal": 6,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u7-kp4",
+      "title": "存零用钱",
+      "unitNumber": 7,
+      "unitTitle": "认识小数",
+      "kpIndex": 3,
+      "kpTotal": 6,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u7-kp5",
+      "title": "竹子的生长",
+      "unitNumber": 7,
+      "unitTitle": "认识小数",
+      "kpIndex": 4,
+      "kpTotal": 6,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u7-kp6",
+      "title": "生活中的小数",
+      "unitNumber": 7,
+      "unitTitle": "认识小数",
+      "kpIndex": 5,
+      "kpTotal": 6,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u8-kp1",
+      "title": "评选吉祥物",
+      "unitNumber": 8,
+      "unitTitle": "调查与记录",
+      "kpIndex": 0,
+      "kpTotal": 2,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u8-kp2",
+      "title": "购买水果",
+      "unitNumber": 8,
+      "unitTitle": "调查与记录",
+      "kpIndex": 1,
+      "kpTotal": 2,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u103-kp1",
+      "title": "走进年月日",
+      "unitNumber": 103,
+      "unitTitle": "探索年月日的秘密",
+      "unitLabel": "综合实践",
+      "kpIndex": 0,
+      "kpTotal": 4,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u103-kp2",
+      "title": "年月日知多少",
+      "unitNumber": 103,
+      "unitTitle": "探索年月日的秘密",
+      "unitLabel": "综合实践",
+      "kpIndex": 1,
+      "kpTotal": 4,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u103-kp3",
+      "title": "一天有多长",
+      "unitNumber": 103,
+      "unitTitle": "探索年月日的秘密",
+      "unitLabel": "综合实践",
+      "kpIndex": 2,
+      "kpTotal": 4,
+      "questionCount": 6
+    },
+    {
+      "id": "g3up-beishida-2026-u103-kp4",
+      "title": "畅谈年月日",
+      "unitNumber": 103,
+      "unitTitle": "探索年月日的秘密",
+      "unitLabel": "综合实践",
+      "kpIndex": 3,
+      "kpTotal": 4,
+      "questionCount": 6
+    }
+  ]
+}

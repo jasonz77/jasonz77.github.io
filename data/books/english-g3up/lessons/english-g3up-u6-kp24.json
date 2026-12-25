@@ -1,0 +1,101 @@
+{
+  "id": "english-g3up-u6-kp24",
+  "title": "短语互译",
+  "bookId": "english-g3up",
+  "unitNumber": 6,
+  "unitTitle": "Happy birthday!",
+  "kpIndex": 23,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "A-4，B-3，C-2，D-1",
+      "difficulty": 2,
+      "explanation": "so many—这么多，this one—这个，how many—多少，how old—多大。",
+      "knowledge_point": "短语互译",
+      "options": [
+        "so many",
+        "this one",
+        "how many",
+        "how old",
+        "多大",
+        "多少",
+        "这个",
+        "这么多"
+      ],
+      "question": "将下列短语与中文意思连线：A. so many；B. this one；C. how many；D. how old。选项：1. 多大；2. 多少；3. 这个；4. 这么多。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 21
+    },
+    {
+      "answer": "这么多",
+      "difficulty": 1,
+      "explanation": "so many 表示“这么多”，常用来描述数量多。",
+      "knowledge_point": "短语互译",
+      "options": [],
+      "question": "将短语 so many 翻译成中文：________。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 142
+    },
+    {
+      "answer": "this one",
+      "difficulty": 1,
+      "explanation": "“这个”指一个离说话人较近的人或物，可以说 this one。",
+      "knowledge_point": "短语互译",
+      "options": [],
+      "question": "将“这个”翻译成英语：________。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 143
+    },
+    {
+      "answer": "多少",
+      "difficulty": 1,
+      "explanation": "how many 用来询问可数事物的数量，意思是“多少”。",
+      "knowledge_point": "短语互译",
+      "options": [],
+      "question": "How many 的中文意思是________。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 144
+    },
+    {
+      "answer": "How old",
+      "difficulty": 2,
+      "explanation": "询问年龄时使用 how old，意思是“多大”。",
+      "knowledge_point": "短语互译",
+      "options": [],
+      "question": "将“多大”翻译成英语：________。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 145
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "this one 是“这个”；how many 是“多少”，不是“这么多”。",
+      "knowledge_point": "短语互译",
+      "options": [
+        "A. how many",
+        "B. this one",
+        "C. so many"
+      ],
+      "question": "哪个短语的意思是“这个”？",
+      "score": 1,
+      "type": "choice",
+      "id": 146
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 how many（多少）和 how old（多大）混淆。",
+      "把 this one（这个）误译成“这些”。",
+      "看到 many 就只翻译成“许多”，忽略 so 表示“这么”。"
+    ],
+    "core_concept": "短语互译要先理解各个词的意思，再结合短语整体含义翻译。so many 表示“这么多”，this one 表示“这个”，how many 用来询问数量，how old 用来询问年龄。",
+    "key_formula": "so many＝这么多；this one＝这个；how many＝多少；how old＝多大",
+    "point": "短语互译",
+    "tips": "先找短语中的关键词：many 常与数量有关，old 常与年龄有关；this one 指“这个”，so many 表示“这么多”。翻译时要结合短语整体意思。"
+  }
+}

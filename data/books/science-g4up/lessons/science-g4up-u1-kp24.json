@@ -1,0 +1,90 @@
+{
+  "id": "science-g4up-u1-kp24",
+  "title": "科学术语",
+  "bookId": "science-g4up",
+  "unitNumber": 1,
+  "unitTitle": "声音",
+  "kpIndex": 23,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "音高",
+      "difficulty": 2,
+      "explanation": "音高也叫音调，物体振动的快慢影响声音的音高。",
+      "knowledge_point": "科学术语",
+      "options": [],
+      "question": "物体振动的快慢决定了声音的（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "振动",
+      "difficulty": 1,
+      "explanation": "物体振动会产生声音，这是描述声音产生的基本科学术语。",
+      "knowledge_point": "科学术语",
+      "options": [],
+      "question": "物体通过（___）发出声音。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 141
+    },
+    {
+      "answer": "响度",
+      "difficulty": 2,
+      "explanation": "响度描述声音的强弱，也就是我们通常说的声音大小。",
+      "knowledge_point": "科学术语",
+      "options": [],
+      "question": "声音的强弱通常用（___）来描述。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 142
+    },
+    {
+      "answer": "错误",
+      "difficulty": 2,
+      "explanation": "音高表示声音的高低，响度表示声音的强弱，两者含义不同。",
+      "knowledge_point": "科学术语",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "音高和响度是同一个科学术语，都表示声音的大小。（ ）",
+      "score": 5,
+      "type": "true_false",
+      "id": 143
+    },
+    {
+      "answer": "快",
+      "difficulty": 2,
+      "explanation": "物体振动越快，声音的音高通常越高；振动越慢，音高通常越低。",
+      "knowledge_point": "科学术语",
+      "options": [],
+      "question": "其他条件相近时，物体振动越（___），发出的声音音高通常越高。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 144
+    },
+    {
+      "answer": "音高",
+      "difficulty": 2,
+      "explanation": "题目比较的是声音的高低，应使用“音高”这一科学术语，而不是表示声音强弱的“响度”。",
+      "knowledge_point": "科学术语",
+      "options": [],
+      "question": "小明说：“这根弦振动得更快，所以发出的声音更高。”这里的“更高”描述的是声音的（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 145
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把音高和响度混为一谈：音高由振动快慢决定，响度与振动幅度等因素有关。",
+      "日常说的“声音高低”对应音高；声音的“大小”通常对应响度。"
+    ],
+    "core_concept": "科学术语是科学学习中用来准确描述现象、事物和规律的词语。学习声音时，要正确理解“振动”“音高”“响度”等术语。物体振动会产生声音；振动越快，声音的音高通常越高；振动幅度越大，声音通常越响。",
+    "key_formula": "振动快慢（频率）影响音高；振动幅度影响响度。",
+    "point": "科学术语",
+    "tips": "遇到科学术语时，可以联系具体现象理解，并区分意思相近但指向不同的词。例如，比较声音的高低时关注音高，比较声音的大小时关注响度。"
+  }
+}

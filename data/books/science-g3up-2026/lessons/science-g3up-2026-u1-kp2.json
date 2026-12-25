@@ -1,0 +1,112 @@
+{
+  "id": "science-g3up-2026-u1-kp2",
+  "title": "认识气温计",
+  "bookId": "science-g3up-2026",
+  "unitNumber": 1,
+  "unitTitle": "天气",
+  "kpIndex": 1,
+  "kpTotal": 8,
+  "questions": [
+    {
+      "answer": "摄氏度",
+      "difficulty": 1,
+      "explanation": "℃是摄氏度的符号。",
+      "knowledge_point": "认识气温计",
+      "options": [
+        "千克",
+        "摄氏度",
+        "小时",
+        "毫米"
+      ],
+      "question": "气温计上的℃表示什么单位？",
+      "type": "choice",
+      "id": 10007,
+      "score": 10
+    },
+    {
+      "answer": "液柱顶端对应的刻度",
+      "difficulty": 1,
+      "explanation": "液柱顶端对应的刻度表示气温计的读数。",
+      "knowledge_point": "认识气温计",
+      "options": [
+        "外壳的形状",
+        "气温计的长度",
+        "玻璃泡的颜色",
+        "液柱顶端对应的刻度"
+      ],
+      "question": "读气温计时，应该看什么来确定读数？",
+      "type": "choice",
+      "id": 10008,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "液柱顶端在0℃刻度以下，表示温度低于0℃。",
+      "knowledge_point": "认识气温计",
+      "options": [],
+      "question": "气温计液柱顶端在0℃刻度以下，表示气温高于0℃。",
+      "type": "true_false",
+      "id": 10009,
+      "score": 10
+    },
+    {
+      "answer": "0℃",
+      "difficulty": 1,
+      "explanation": "液柱顶端对着0℃刻度，读数就是0℃，读作零摄氏度。",
+      "knowledge_point": "认识气温计",
+      "options": [
+        "1℃",
+        "0℃",
+        "10℃",
+        "-1℃"
+      ],
+      "question": "气温计液柱顶端正好对着0℃刻度，读数是多少？",
+      "type": "choice",
+      "id": 10010,
+      "score": 10
+    },
+    {
+      "answer": "零下四摄氏度，-4℃",
+      "difficulty": 2,
+      "explanation": "低于0℃四度，应读作零下四摄氏度，写作-4℃。",
+      "knowledge_point": "认识气温计",
+      "options": [
+        "零下四摄氏度，-4℃",
+        "四摄氏度，-4℃",
+        "四摄氏度，4℃",
+        "零下四摄氏度，4℃"
+      ],
+      "question": "气温计液柱顶端在0℃刻度以下四度，哪项读法和写法都正确？",
+      "type": "choice",
+      "id": 10011,
+      "score": 10
+    },
+    {
+      "answer": "19℃",
+      "difficulty": 2,
+      "explanation": "每小格为1℃，18℃与20℃之间的中间刻度为19℃。",
+      "knowledge_point": "认识气温计",
+      "options": [
+        "19℃",
+        "18℃",
+        "20℃",
+        "21℃"
+      ],
+      "question": "一支气温计每小格表示1℃。液柱顶端正好在18℃和20℃之间的中间刻度，读数是多少？",
+      "type": "choice",
+      "id": 10012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "混淆温度数值和摄氏度单位符号。",
+      "读零下温度时漏掉“零下”或负号。"
+    ],
+    "core_concept": "气温计可测量气温，具有玻璃泡、液柱和刻度等结构；常用单位是摄氏度，符号为℃。液柱顶端对应的刻度表示读数。",
+    "key_formula": "无",
+    "point": "认识气温计",
+    "tips": "先看单位和每小格表示的温度，再读液柱顶端对应的刻度；低于0℃时注意负号。"
+  }
+}

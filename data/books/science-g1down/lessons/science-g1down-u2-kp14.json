@@ -1,0 +1,106 @@
+{
+  "id": "science-g1down-u2-kp14",
+  "title": "动物的繁殖",
+  "bookId": "science-g1down",
+  "unitNumber": 2,
+  "unitTitle": "动物",
+  "kpIndex": 13,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "小蚕苗",
+      "difficulty": 3,
+      "explanation": "蚕卵孵化出来的是蚕的幼虫，也叫蚕宝宝或小蚕苗，不是蝴蝶、蜻蜓或蚂蚁。",
+      "knowledge_point": "动物的繁殖",
+      "options": [
+        "小蝴蝶",
+        "小蜻蜓",
+        "小蚕苗",
+        "小蚂蚁"
+      ],
+      "question": "老师把蚕卵放在教室里，过一段时间会孵化出：",
+      "score": 5,
+      "type": "choice",
+      "id": 11
+    },
+    {
+      "answer": "小鸡",
+      "difficulty": 1,
+      "explanation": "小鸡是从鸡蛋里孵化出来的。",
+      "knowledge_point": "动物的繁殖",
+      "options": [
+        "小猫",
+        "小鸡",
+        "小狗",
+        "小兔"
+      ],
+      "question": "鸡蛋孵化后通常会出来什么？",
+      "score": 5,
+      "type": "choice",
+      "id": 88
+    },
+    {
+      "answer": "错误",
+      "difficulty": 1,
+      "explanation": "猫会生下小猫，不是从蛋里孵出来的。",
+      "knowledge_point": "动物的繁殖",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "小猫是从蛋里孵出来的。",
+      "score": 5,
+      "type": "true_false",
+      "id": 89
+    },
+    {
+      "answer": "幼崽",
+      "difficulty": 2,
+      "explanation": "刚出生或刚孵化的小动物叫幼崽，例如小鸡、小猫和蚕宝宝。",
+      "knowledge_point": "动物的繁殖",
+      "options": [],
+      "question": "刚出生或刚孵化的小动物，可以叫作动物的______。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 90
+    },
+    {
+      "answer": "兔子会生下小兔",
+      "difficulty": 2,
+      "explanation": "兔子不是从蛋里孵化出来的；母兔会生下小兔。",
+      "knowledge_point": "动物的繁殖",
+      "options": [
+        "兔子会生下小兔",
+        "兔子会孵出小鸡",
+        "兔子会生下小鱼",
+        "兔子会孵出小蝴蝶"
+      ],
+      "question": "下面哪句话说得对？",
+      "score": 5,
+      "type": "choice",
+      "id": 91
+    },
+    {
+      "answer": "蝴蝶",
+      "difficulty": 3,
+      "explanation": "蝴蝶会产卵，卵孵化后先成为毛毛虫，毛毛虫再经过变化成为蝴蝶。",
+      "knowledge_point": "动物的繁殖",
+      "options": [],
+      "question": "毛毛虫长大并经过变化后，会变成______。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 92
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "误以为所有动物都是从蛋里孵出来的。",
+      "把幼崽和其他动物的幼崽混淆，例如认为蚕卵会孵出小蝴蝶。",
+      "认为动物长大后就不再繁殖。"
+    ],
+    "core_concept": "动物会繁殖后代。不同动物繁殖后代的方式不同：有些动物产卵，幼崽从卵里孵化出来；有些动物直接生下幼崽。幼崽会逐渐长大，成为成体。",
+    "key_formula": "动物繁殖后代：有的产卵，有的直接生下幼崽。",
+    "point": "动物的繁殖",
+    "tips": "观察动物时，可以留意它们是产卵还是生下幼崽，也可以观察幼崽长大后的变化。记住：鸡蛋孵出小鸡，蚕卵孵出蚕宝宝，猫和狗会生下幼崽。"
+  }
+}

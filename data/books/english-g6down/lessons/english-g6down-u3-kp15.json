@@ -1,0 +1,106 @@
+{
+  "id": "english-g6down-u3-kp15",
+  "title": "综合理解",
+  "bookId": "english-g6down",
+  "unitNumber": 3,
+  "unitTitle": "Unit 3 Where did you go?",
+  "kpIndex": 14,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "looked",
+      "difficulty": 3,
+      "explanation": "过去看起来像实验室，描述的是过去的情况，所以用 look 的过去式 looked；now 表示现在是健身房。",
+      "knowledge_point": "综合理解",
+      "options": [
+        "look",
+        "looks",
+        "looked",
+        "looking"
+      ],
+      "question": "It ___ like a lab, but it is a gym now.",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "yesterday 表示昨天，句子描述过去发生的事情，动词用过去式 visited。",
+      "knowledge_point": "综合理解",
+      "options": [
+        "A. visit",
+        "B. visited",
+        "C. visits",
+        "D. visiting"
+      ],
+      "question": "We ___ the science museum yesterday.",
+      "score": 5,
+      "type": "choice",
+      "id": 94
+    },
+    {
+      "answer": "A",
+      "difficulty": 2,
+      "explanation": "now 表示现在；主语 My brother 是第三人称单数，所以一般现在时动词用 likes。",
+      "knowledge_point": "综合理解",
+      "options": [
+        "A. likes",
+        "B. liked",
+        "C. like",
+        "D. liking"
+      ],
+      "question": "My brother ___ reading storybooks now.",
+      "score": 5,
+      "type": "choice",
+      "id": 95
+    },
+    {
+      "answer": "False",
+      "difficulty": 2,
+      "explanation": "句中 last year 表示过去，通常要用一般过去时；go 的过去式是 went，不是 goes。",
+      "knowledge_point": "综合理解",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "判断正误：They goes to the park last year.",
+      "score": 5,
+      "type": "true_false",
+      "id": 96
+    },
+    {
+      "answer": "were playing",
+      "difficulty": 3,
+      "explanation": "at 8 o'clock last night 表示昨晚八点这一过去时刻，强调当时正在进行的动作。主语 We 对应 were，play 加 -ing。",
+      "knowledge_point": "综合理解",
+      "options": [],
+      "question": "补全句子：We ___ (play) basketball at 8 o'clock last night.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 97
+    },
+    {
+      "answer": "The girl walks to school every day, but she went by bus yesterday.",
+      "difficulty": 3,
+      "explanation": "every day 表示经常发生的习惯，用一般现在时；主语 The girl 是第三人称单数，因此用 walks。yesterday 表示过去，go 用过去式 went。",
+      "knowledge_point": "综合理解",
+      "options": [],
+      "question": "根据提示完成句子：The girl ___ (walk) to school every day, but she ___ (go) by bus yesterday.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 98
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "看到句子中有 but 就认定前后时态不同；要根据各分句的时间线索和语境判断。",
+      "忽略主语是第三人称单数时一般现在时动词需要加 -s 或 -es。",
+      "混淆一般过去时和过去进行时：前者表示过去发生或存在的情况，后者强调过去某一时刻正在进行的动作。"
+    ],
+    "core_concept": "综合理解是结合句子的语法、时间线索和上下文来判断意思，并选择合适的词语或时态。遇到 but、now、yesterday、last year 等词时，要判断它们分别对应的时间，再看句子主语和动词形式是否匹配。",
+    "key_formula": "一般现在时：主语（第三人称单数）+ 动词-s/-es；一般过去时：主语 + 动词过去式；过去进行时：主语 + was/were + 动词-ing。",
+    "point": "综合理解",
+    "tips": "做题时可以按顺序检查：①找时间词；②确认句子说的是过去、现在还是正在发生；③核对主语与动词形式；④结合转折词和上下文验证句意。"
+  }
+}

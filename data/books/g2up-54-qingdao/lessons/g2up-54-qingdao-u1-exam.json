@@ -1,0 +1,93 @@
+{
+  "id": "g2up-54-qingdao-u1-exam",
+  "title": "第 1 单元挑战",
+  "bookId": "g2up-54-qingdao",
+  "unitNumber": 1,
+  "unitTitle": "一 看杂技——表内乘法（一）",
+  "kpIndex": 11,
+  "kpTotal": 11,
+  "questions": [
+    {
+      "answer": "3个5相加",
+      "difficulty": 1,
+      "explanation": "按每袋为一组，共3组，每组5颗，所以表示3个5相加。其余选项不符合题目指定的分组。",
+      "knowledge_point": "几个几与乘法表示",
+      "options": [
+        "3个5相加",
+        "5个3相加",
+        "3个2相加",
+        "5个5相加"
+      ],
+      "question": "有3袋珠子，每袋5颗。按每袋为一组，珠子总数应表示为几个几相加？",
+      "type": "choice",
+      "id": 19001,
+      "score": 10
+    },
+    {
+      "answer": "8",
+      "difficulty": 1,
+      "explanation": "2组，每组4个，共4+4=8个。",
+      "knowledge_point": "4的乘法口诀",
+      "options": [],
+      "question": "2个小组制作纸风车，每组制作4个。共制作多少个纸风车？以个为单位，填整数。",
+      "type": "calculation",
+      "id": 19002,
+      "score": 10
+    },
+    {
+      "answer": "3+3+3+3",
+      "difficulty": 1,
+      "explanation": "每盒3枚，4盒就是4个3相加。其余选项分别表示把组数与每组数量相加、3个4相加和只有3盒的数量；题目要求按每盒写一个加数，因此只有3+3+3+3符合要求。",
+      "knowledge_point": "单元复习与自评",
+      "options": [
+        "3+3+3+3",
+        "4+3",
+        "4+4+4",
+        "3+3+3"
+      ],
+      "question": "4盒胸章，每盒3枚。按每盒写出一个加数，哪个连加算式表示这4盒胸章的总枚数？",
+      "type": "choice",
+      "id": 19003,
+      "score": 10
+    },
+    {
+      "answer": "15",
+      "difficulty": 1,
+      "explanation": "每排5盆，3排共有3个5，用三五十五计算，3×5=15。",
+      "knowledge_point": "5的乘法口诀",
+      "options": [],
+      "question": "花架上摆了3排花，每排5盆，一共有多少盆花？以盆为单位，填整数。",
+      "type": "calculation",
+      "id": 19004,
+      "score": 10
+    },
+    {
+      "answer": "三五十五",
+      "difficulty": 1,
+      "explanation": "5×3=15，使用“三五十五”；其他三句口诀分别对应积10、12、20。",
+      "knowledge_point": "口诀整理与记忆",
+      "options": [
+        "二五一十",
+        "三四十二",
+        "三五十五",
+        "四五二十"
+      ],
+      "question": "计算5×3，直接使用哪句乘法口诀？",
+      "type": "choice",
+      "id": 19005,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "2袋每袋5颗，是2个5相加，应算5+5=10，也可算2×5=10。2+5=7不能求出总颗数。",
+      "knowledge_point": "单元复习与自评",
+      "options": [],
+      "question": "判断：2袋彩珠，每袋5颗，求彩珠的总颗数可以列式2+5。",
+      "type": "true_false",
+      "id": 19006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

@@ -1,0 +1,118 @@
+{
+  "id": "english-g4down-u3-kp11",
+  "title": "Basic greetings",
+  "bookId": "english-g4down",
+  "unitNumber": 3,
+  "unitTitle": "Weather",
+  "kpIndex": 10,
+  "kpTotal": 16,
+  "questions": [
+    {
+      "answer": "Good night",
+      "difficulty": 2,
+      "explanation": "睡觉前说晚安用 Good night。",
+      "knowledge_point": "Basic greetings",
+      "options": [
+        "Good morning",
+        "Good afternoon",
+        "Good night",
+        "Goodbye"
+      ],
+      "question": "Time to go to bed. ____!",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "Good morning",
+      "difficulty": 1,
+      "explanation": "上午见面时通常说 Good morning，表示“早上好”。",
+      "knowledge_point": "Basic greetings",
+      "options": [
+        "Good night",
+        "Good morning",
+        "Goodbye",
+        "Good afternoon"
+      ],
+      "question": "It is 8:00 a.m. You meet your teacher. You say, “____!”",
+      "score": 5,
+      "type": "choice",
+      "id": 70
+    },
+    {
+      "answer": "Good afternoon",
+      "difficulty": 1,
+      "explanation": "下午见面时可以说 Good afternoon，表示“下午好”。",
+      "knowledge_point": "Basic greetings",
+      "options": [
+        "Good afternoon",
+        "Good morning",
+        "Good night",
+        "Bye"
+      ],
+      "question": "It is 3:00 p.m. You see your friend. You say, “____!”",
+      "score": 5,
+      "type": "choice",
+      "id": 71
+    },
+    {
+      "answer": "Bye",
+      "difficulty": 1,
+      "explanation": "Bye 是常见的“再见”，朋友分别时可以使用。",
+      "knowledge_point": "Basic greetings",
+      "options": [
+        "Hello",
+        "Bye",
+        "Good morning",
+        "Nice to meet you"
+      ],
+      "question": "You are leaving your friend. What can you say?",
+      "score": 5,
+      "type": "choice",
+      "id": 72
+    },
+    {
+      "answer": "Nice to meet you, too.",
+      "difficulty": 2,
+      "explanation": "别人说 Nice to meet you（很高兴认识你）时，可以回答 Nice to meet you, too（我也很高兴认识你）。",
+      "knowledge_point": "Basic greetings",
+      "options": [
+        "Good night.",
+        "Nice to meet you, too.",
+        "Good morning.",
+        "Goodbye."
+      ],
+      "question": "A: Nice to meet you.  B: ____",
+      "score": 5,
+      "type": "choice",
+      "id": 73
+    },
+    {
+      "answer": "Hello!",
+      "difficulty": 1,
+      "explanation": "Hello 是常见的打招呼用语，表示“你好”。",
+      "knowledge_point": "Basic greetings",
+      "options": [
+        "Hello!",
+        "Goodbye!",
+        "Good night!",
+        "Good afternoon!"
+      ],
+      "question": "You see your classmate at school. You can say, “____!”",
+      "score": 5,
+      "type": "choice",
+      "id": 74
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 Good night（晚安）和 Goodbye（再见）混淆：Good night 常用于晚上道晚安或睡前告别；Goodbye 用于告别。",
+      "Good morning 用于上午问候，Good afternoon 用于下午问候，注意根据时间选择。",
+      "初次见面时可说 Nice to meet you；回应时说 Nice to meet you, too."
+    ],
+    "core_concept": "学习在常见情境中使用英语问候语和告别语，并能根据时间、场合及对话内容作出恰当回应。",
+    "key_formula": "问候：Hello! / Hi! / Good morning! / Good afternoon!；告别：Goodbye! / Bye! / Good night!；初次见面：Nice to meet you. — Nice to meet you, too.",
+    "point": "Basic greetings",
+    "tips": "先判断情境：见面时打招呼，离开时道别；上午用 Good morning，下午用 Good afternoon，晚上睡前或夜间告别时可说 Good night。熟悉的朋友之间常用 Hi 或 Bye。"
+  }
+}

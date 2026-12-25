@@ -1,0 +1,91 @@
+{
+  "id": "science-g1up-u2-kp4",
+  "title": "植物的基本特征",
+  "bookId": "science-g1up",
+  "unitNumber": 2,
+  "unitTitle": "校园里的植物",
+  "kpIndex": 3,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "观察植物要爱护植物，不能随意采摘。",
+      "knowledge_point": "植物的基本特征",
+      "options": [],
+      "question": "我们观察校园里的植物时，可以随便把花摘下来回家看。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "植物",
+      "difficulty": 1,
+      "explanation": "植物是有生命的生物，能生长，也需要适宜的生活条件。",
+      "knowledge_point": "植物的基本特征",
+      "options": [],
+      "question": "能生长、需要水和阳光等生活条件的生物，很多属于____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 42
+    },
+    {
+      "answer": "根",
+      "difficulty": 1,
+      "explanation": "根通常生长在土里，能帮助植物固定在土中，并吸收水分。",
+      "knowledge_point": "植物的基本特征",
+      "options": [],
+      "question": "植物的哪个部分通常长在土里？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 43
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "植物的种类很多，外形和叶片形状也各不相同。",
+      "knowledge_point": "植物的基本特征",
+      "options": [],
+      "question": "不同植物的叶子可能有不同的形状。",
+      "score": 2,
+      "type": "true_false",
+      "id": 44
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "给植物浇适量的水，并让它生活在适宜的环境中，是照料植物的好方法。不能随意折断枝条或摘花。",
+      "knowledge_point": "植物的基本特征",
+      "options": [
+        "A. 折下枝条玩",
+        "B. 适量浇水并认真观察",
+        "C. 把叶子都摘下来"
+      ],
+      "question": "下面哪种做法是在爱护植物？",
+      "score": 2,
+      "type": "choice",
+      "id": 45
+    },
+    {
+      "answer": "水",
+      "difficulty": 1,
+      "explanation": "植物生长需要水。给植物浇水时要适量，不能把植物长时间泡在水里。",
+      "knowledge_point": "植物的基本特征",
+      "options": [],
+      "question": "植物生长需要____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 46
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为所有植物都长得一样，或都能开花结果。",
+      "观察植物时随意采摘、踩踏或损伤植物。"
+    ],
+    "core_concept": "植物是有生命的生物。它们通常能生长，需要水、空气和适宜的阳光；植物的形态多种多样，许多植物有根、茎、叶、花、果实和种子。",
+    "key_formula": "观察植物：看一看形状和颜色，找一找根、茎、叶等部分；不采摘、不踩踏。",
+    "point": "植物的基本特征",
+    "tips": "观察时可以比较不同植物的高矮、颜色、叶片形状和生长环境。植物的根有时藏在土里，不容易直接看到；并不是每种植物在任何时候都能看到花或果实。"
+  }
+}

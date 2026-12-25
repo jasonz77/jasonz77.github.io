@@ -1,0 +1,98 @@
+{
+  "id": "science-g4down-u2-kp16",
+  "title": "电池结构",
+  "bookId": "science-g4down",
+  "unitNumber": 2,
+  "unitTitle": "电路",
+  "kpIndex": 15,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "正极",
+      "difficulty": 2,
+      "explanation": "常见圆柱形干电池的铜帽端标有“+”，是正极；另一端是负极。",
+      "knowledge_point": "电池结构",
+      "options": [
+        "负极",
+        "正极",
+        "南极",
+        "北极"
+      ],
+      "question": "干电池铜帽一端是（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "2",
+      "difficulty": 1,
+      "explanation": "普通干电池有正极和负极两个连接点。",
+      "knowledge_point": "电池结构",
+      "options": [],
+      "question": "普通干电池通常有（ ）个连接点。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 19
+    },
+    {
+      "answer": "负极",
+      "difficulty": 1,
+      "explanation": "常见圆柱形干电池没有铜帽的一端是负极，通常标有“−”。",
+      "knowledge_point": "电池结构",
+      "options": [],
+      "question": "常见圆柱形干电池上，标有“−”的一端是（ ）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 101
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "电池的正极和负极是两个不同的连接点；“南极”和“北极”是地理或磁体相关说法，不是电池两极的名称。",
+      "knowledge_point": "电池结构",
+      "options": [
+        "只有正极",
+        "有正极和负极",
+        "只有负极",
+        "有南极和北极"
+      ],
+      "question": "普通干电池的两个连接点分别叫什么？",
+      "score": 5,
+      "type": "choice",
+      "id": 102
+    },
+    {
+      "answer": "闭合",
+      "difficulty": 2,
+      "explanation": "电池两极与用电器连接后形成闭合电路，电流才能通过电路，用电器才可能工作。",
+      "knowledge_point": "电池结构",
+      "options": [],
+      "question": "电池两极与导线、用电器连接成（ ）电路，用电器才能工作。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 103
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "电池的两极不能直接用导线连在一起，这会造成短路。连接用电器时，应让电流经过用电器，形成闭合回路。",
+      "knowledge_point": "电池结构",
+      "options": [],
+      "question": "判断：用导线把电池的正极和负极直接连在一起，是正确的电池使用方法。（ ）",
+      "score": 5,
+      "type": "true_false",
+      "id": 104
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把电池的正极和负极混淆。",
+      "认为电池只有一个连接点。",
+      "认为电池只要接上一根导线就能让用电器工作。"
+    ],
+    "core_concept": "普通干电池有正极和负极两个连接点。常见圆柱形干电池的铜帽端是正极（+），另一端的金属底部是负极（−）。电流需要通过闭合的电路才能使小灯泡等用电器工作。",
+    "key_formula": "普通干电池：铜帽端＝正极（+）；另一端＝负极（−）。",
+    "point": "电池结构",
+    "tips": "观察电池外壳上的“+”“−”标记来辨认正、负极；使用电池连接电路时，要让电池的两极分别接入电路，形成闭合回路。不要把电池两极直接用导线连接，以免短路。"
+  }
+}

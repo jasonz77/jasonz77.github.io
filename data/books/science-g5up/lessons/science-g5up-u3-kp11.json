@@ -1,0 +1,92 @@
+{
+  "id": "science-g5up-u3-kp11",
+  "title": "实验数据处理",
+  "bookId": "science-g5up",
+  "unitNumber": 3,
+  "unitTitle": "计量时间",
+  "kpIndex": 10,
+  "kpTotal": 11,
+  "questions": [
+    {
+      "answer": "1",
+      "difficulty": 2,
+      "explanation": "15秒内摆动15次，每次所用时间为15÷15＝1秒。",
+      "knowledge_point": "实验数据处理",
+      "options": [],
+      "question": "如果要让摆在15秒内正好摆动15次，那么摆动1次需要（___）秒。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 20
+    },
+    {
+      "answer": "3",
+      "difficulty": 1,
+      "explanation": "平均数＝数据总和÷数据个数。（4＋5＋6）÷3＝15÷3＝5。注意应填入数字5。",
+      "knowledge_point": "实验数据处理",
+      "options": [],
+      "question": "小明测得小车在3秒内行驶的距离分别是4米、5米和6米，这三次测量的平均距离是（___）米。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 64
+    },
+    {
+      "answer": "错误",
+      "difficulty": 1,
+      "explanation": "比较实验数据时，单位必须统一。1米等于100厘米，不能只看数字大小。",
+      "knowledge_point": "实验数据处理",
+      "options": [],
+      "question": "判断：测得甲物体长度为80厘米，乙物体长度为1米，所以甲物体比乙物体长。",
+      "score": 5,
+      "type": "true_false",
+      "id": 65
+    },
+    {
+      "answer": "20",
+      "difficulty": 2,
+      "explanation": "总路程除以时间可以求平均每秒行驶的路程：60÷3＝20米。",
+      "knowledge_point": "实验数据处理",
+      "options": [],
+      "question": "某小车3秒共行驶60米，平均每秒行驶（___）米。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 66
+    },
+    {
+      "answer": "8厘米",
+      "difficulty": 2,
+      "explanation": "三次测量的平均长度为（7＋8＋9）÷3＝24÷3＝8厘米。",
+      "knowledge_point": "实验数据处理",
+      "options": [],
+      "question": "小华测量同一片叶子的长度三次，分别是7厘米、8厘米和9厘米。叶子的平均长度是多少？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 67
+    },
+    {
+      "answer": "C",
+      "difficulty": 2,
+      "explanation": "记录实验数据时，应如实记录并标明单位。只挑选自己希望看到的数据，或漏掉单位，都不利于正确比较和分析。",
+      "knowledge_point": "实验数据处理",
+      "options": [
+        "A. 只记录最符合预想的数据",
+        "B. 记录数字，不必写单位",
+        "C. 如实记录每次测量结果，并写清单位"
+      ],
+      "question": "整理实验测量数据时，哪种做法正确？",
+      "score": 5,
+      "type": "choice",
+      "id": 68
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把总时间和实验次数混淆，忘记用总时间除以次数。",
+      "计算平均值时漏掉某个数据，或把数据相加后没有除以数据个数。",
+      "记录数据时漏写单位，或把不同单位的数据直接比较。"
+    ],
+    "core_concept": "实验数据处理是把测量或观察得到的数据整理、计算和比较，从中发现规律。处理数据时要先看清数据的含义和单位，再选择合适的方法，例如求平均值、计算每次所需时间或制成表格。",
+    "key_formula": "平均值＝数据总和÷数据个数；每次所需时间＝总时间÷次数。",
+    "point": "实验数据处理",
+    "tips": "先读清题目中的总量、次数和单位，再列式计算；计算后检查结果是否合理，并在答案中写上单位。多次测量得到的数据有差异时，可以求平均值来减少偶然误差的影响。"
+  }
+}

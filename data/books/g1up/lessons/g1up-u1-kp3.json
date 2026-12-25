@@ -1,0 +1,207 @@
+{
+  "id": "g1up-u1-kp3",
+  "title": "分一分，够不够",
+  "bookId": "g1up",
+  "unitNumber": 1,
+  "unitTitle": "准备课",
+  "kpIndex": 2,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "id": 1201,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 1,
+      "knowledge_point": "分一分，够不够",
+      "question": "每只小猫分一个碗，够不够？",
+      "options": [
+        "不够",
+        "刚好够",
+        "够，还有剩下"
+      ],
+      "answer": "刚好够",
+      "explanation": "3只小猫，每只分一个，需要3个碗。有3个，所以刚好够。",
+      "numberTask": {
+        "stage": "guided",
+        "visual": {
+          "kind": "share",
+          "learners": 3,
+          "resources": 3,
+          "learnerEmoji": "🐱",
+          "resourceEmoji": "🥣",
+          "learnerLabel": "小猫",
+          "resourceLabel": "碗"
+        },
+        "hints": [
+          "试着给每个朋友放一个。",
+          "每人一个。还有朋友没分到就是不够，每人都有且没有剩下就是刚好。"
+        ]
+      }
+    },
+    {
+      "id": 1202,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 1,
+      "knowledge_point": "分一分，够不够",
+      "question": "每只小猫分一个碗，够不够？",
+      "options": [
+        "不够",
+        "刚好够",
+        "够，还有剩下"
+      ],
+      "answer": "不够",
+      "explanation": "4只小猫，每只分一个，需要4个碗。有3个，所以不够。",
+      "numberTask": {
+        "stage": "independent",
+        "visual": {
+          "kind": "share",
+          "learners": 4,
+          "resources": 3,
+          "learnerEmoji": "🐱",
+          "resourceEmoji": "🥣",
+          "learnerLabel": "小猫",
+          "resourceLabel": "碗"
+        },
+        "hints": [
+          "试着给每个朋友放一个。",
+          "每人一个。还有朋友没分到就是不够，每人都有且没有剩下就是刚好。"
+        ]
+      }
+    },
+    {
+      "id": 1203,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 1,
+      "knowledge_point": "分一分，够不够",
+      "question": "每只小猫分一个碗，够不够？",
+      "options": [
+        "不够",
+        "刚好够",
+        "够，还有剩下"
+      ],
+      "answer": "够，还有剩下",
+      "explanation": "3只小猫，每只分一个，需要3个碗。有5个，所以够，还有剩下。",
+      "numberTask": {
+        "stage": "independent",
+        "visual": {
+          "kind": "share",
+          "learners": 3,
+          "resources": 5,
+          "learnerEmoji": "🐱",
+          "resourceEmoji": "🥣",
+          "learnerLabel": "小猫",
+          "resourceLabel": "碗"
+        },
+        "hints": [
+          "试着给每个朋友放一个。",
+          "每人一个。还有朋友没分到就是不够，每人都有且没有剩下就是刚好。"
+        ]
+      }
+    },
+    {
+      "id": 1204,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 1,
+      "knowledge_point": "分一分，够不够",
+      "question": "每只小猫分一个碗，够不够？",
+      "options": [
+        "不够",
+        "刚好够",
+        "够，还有剩下"
+      ],
+      "answer": "刚好够",
+      "explanation": "5只小猫，每只分一个，需要5个碗。有5个，所以刚好够。",
+      "numberTask": {
+        "stage": "independent",
+        "visual": {
+          "kind": "share",
+          "learners": 5,
+          "resources": 5,
+          "learnerEmoji": "🐱",
+          "resourceEmoji": "🥣",
+          "learnerLabel": "小猫",
+          "resourceLabel": "碗"
+        },
+        "hints": [
+          "试着给每个朋友放一个。",
+          "每人一个。还有朋友没分到就是不够，每人都有且没有剩下就是刚好。"
+        ]
+      }
+    },
+    {
+      "id": 1205,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "分一分，够不够",
+      "question": "每只小熊分一个杯子，够不够？",
+      "options": [
+        "不够",
+        "刚好够",
+        "够，还有剩下"
+      ],
+      "answer": "够，还有剩下",
+      "explanation": "4只小熊，每只分一个，需要4个杯子。有5个，所以够，还有剩下。",
+      "numberTask": {
+        "stage": "transfer",
+        "visual": {
+          "kind": "share",
+          "learners": 4,
+          "resources": 5,
+          "learnerEmoji": "🐻",
+          "resourceEmoji": "🥤",
+          "learnerLabel": "小熊",
+          "resourceLabel": "杯子"
+        },
+        "hints": [
+          "试着给每个朋友放一个。",
+          "每人一个。还有朋友没分到就是不够，每人都有且没有剩下就是刚好。"
+        ]
+      }
+    },
+    {
+      "id": 1206,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "分一分，够不够",
+      "question": "每只小熊分一个杯子，够不够？",
+      "options": [
+        "不够",
+        "刚好够",
+        "够，还有剩下"
+      ],
+      "answer": "不够",
+      "explanation": "5只小熊，每只分一个，需要5个杯子。有4个，所以不够。",
+      "numberTask": {
+        "stage": "transfer",
+        "visual": {
+          "kind": "share",
+          "learners": 5,
+          "resources": 4,
+          "learnerEmoji": "🐻",
+          "resourceEmoji": "🥤",
+          "learnerLabel": "小熊",
+          "resourceLabel": "杯子"
+        },
+        "hints": [
+          "试着给每个朋友放一个。",
+          "每人一个。还有朋友没分到就是不够，每人都有且没有剩下就是刚好。"
+        ]
+      }
+    }
+  ],
+  "knowledge": {
+    "point": "分一分，够不够",
+    "core_concept": "给每个朋友分一个，判断够不够。",
+    "key_formula": "一个配一个，看看有没有剩下。",
+    "tips": "可以自己试，也可以点“给我一点提示”。学会以后换一种情境再练。",
+    "common_mistakes": [
+      "先让每个都配上，再判断够不够。"
+    ]
+  },
+  "legacyPracticeLessonId": "g1up-u1-kp6"
+}

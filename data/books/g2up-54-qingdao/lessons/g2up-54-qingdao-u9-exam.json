@@ -1,0 +1,83 @@
+{
+  "id": "g2up-54-qingdao-u9-exam",
+  "title": "第 9 单元挑战",
+  "bookId": "g2up-54-qingdao",
+  "unitNumber": 9,
+  "unitTitle": "九 休闲假日——解决问题",
+  "kpIndex": 6,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "38",
+      "difficulty": 1,
+      "explanation": "先求装盒的积木：7×5=35（块）；再求总数：35+3=38（块）。",
+      "knowledge_point": "先乘后加解决问题",
+      "options": [],
+      "question": "5盒积木，每盒7块，盒外另有3块。共有多少块积木？答案以块为单位。",
+      "type": "calculation",
+      "id": 99001,
+      "score": 10
+    },
+    {
+      "answer": "7",
+      "difficulty": 1,
+      "explanation": "先求费用：6×3=18（元）；再求找零：25-18=7（元）。",
+      "knowledge_point": "先乘后减解决问题",
+      "options": [],
+      "question": "每本练习本6元，买3本，付出25元。应找回多少元？",
+      "type": "calculation",
+      "id": 99002,
+      "score": 10
+    },
+    {
+      "answer": "3",
+      "difficulty": 1,
+      "explanation": "先求每盒彩泥的价钱：35÷5=7（元）；再比较：7-4=3（元）。",
+      "knowledge_point": "先除后减解决问题",
+      "options": [],
+      "question": "5盒相同的彩泥共35元，一盒彩笔4元。一盒彩泥比一盒彩笔贵多少元？",
+      "type": "calculation",
+      "id": 99003,
+      "score": 10
+    },
+    {
+      "answer": "20",
+      "difficulty": 2,
+      "explanation": "先求新买的贴纸：24÷3=8（张）；再求总数：12+8=20（张）。",
+      "knowledge_point": "先除后加解决问题",
+      "options": [],
+      "question": "小安原有12张贴纸，又花24元买贴纸，每张3元。现在共有多少张贴纸？",
+      "type": "calculation",
+      "id": 99004,
+      "score": 10
+    },
+    {
+      "answer": "12",
+      "difficulty": 2,
+      "explanation": "先算输入算式：7×2=14；再按规则减少2：14-2=12。",
+      "knowledge_point": "两步问题综合练习",
+      "options": [],
+      "question": "一个魔术箱先算出输入算式的结果，再减去2作为输出。输入7×2，输出多少？",
+      "type": "calculation",
+      "id": 99005,
+      "score": 10
+    },
+    {
+      "answer": "先求一份甲套餐的价钱，再求两种套餐的单价差",
+      "difficulty": 2,
+      "explanation": "甲套餐每份24÷3=8（元），比乙套餐贵8-5=3（元）。其他选项把总价当作单价，或没有求出所需的单价差。",
+      "knowledge_point": "单元复习与自评",
+      "options": [
+        "先求一份甲套餐的价钱，再求两种套餐的单价差",
+        "先把24元与5元相加，再减3元",
+        "直接用24元减5元",
+        "先求一份甲套餐的价钱，再与5元相加"
+      ],
+      "question": "3份相同的甲套餐共24元，乙套餐每份5元。要求一份甲套餐比一份乙套餐贵多少元，哪种方法正确？",
+      "type": "choice",
+      "id": 99006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

@@ -1,0 +1,93 @@
+{
+  "id": "english-g6up-u4-kp5",
+  "title": "Grammar: Subject-verb agreement",
+  "bookId": "english-g6up",
+  "unitNumber": 4,
+  "unitTitle": "I have a pen pal",
+  "kpIndex": 4,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "主语 He 是第三人称单数。在一般现在时中，动词 like 要加 -s，变成 likes。",
+      "knowledge_point": "Grammar: Subject-verb agreement",
+      "options": [],
+      "question": "在句子 'He likes singing.' 中，likes 是动词 like 的三单形式。",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "reads",
+      "difficulty": 1,
+      "explanation": "主语 Lily 是第三人称单数，一般现在时中动词 read 要加 -s，因此填 reads。",
+      "knowledge_point": "Grammar: Subject-verb agreement",
+      "options": [],
+      "question": "用括号中动词的正确形式填空：Lily ______ (read) a book every evening.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 45
+    },
+    {
+      "answer": "watch",
+      "difficulty": 1,
+      "explanation": "主语 They 是复数，一般现在时中行为动词用原形，因此填 watch。",
+      "knowledge_point": "Grammar: Subject-verb agreement",
+      "options": [],
+      "question": "用括号中动词的正确形式填空：They ______ (watch) cartoons after school.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 46
+    },
+    {
+      "answer": "A",
+      "difficulty": 2,
+      "explanation": "主语 My brother 是第三人称单数，动词 go 要加 -es，故选 goes。",
+      "knowledge_point": "Grammar: Subject-verb agreement",
+      "options": [
+        "A. goes",
+        "B. go",
+        "C. going",
+        "D. are go"
+      ],
+      "question": "选择正确的词填空：My brother ______ to school by bus.",
+      "score": 2,
+      "type": "choice",
+      "id": 47
+    },
+    {
+      "answer": "are",
+      "difficulty": 2,
+      "explanation": "You 和 Jack 由 and 连接，表示两个人，作复数主语，因此 be 动词用 are。",
+      "knowledge_point": "Grammar: Subject-verb agreement",
+      "options": [],
+      "question": "用正确的 be 动词填空：You and Jack ______ good friends.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 48
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "“The dogs”是复数主语，应搭配 are。原句应改为 “The dogs are hungry.”",
+      "knowledge_point": "Grammar: Subject-verb agreement",
+      "options": [],
+      "question": "判断句子是否正确：The dogs is hungry.",
+      "score": 2,
+      "type": "true_false",
+      "id": 49
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "主语是 he、she、it 或单数名词时，忘记给一般现在时动词加 -s 或 -es。",
+      "主语是复数名词时，误给动词加 -s。",
+      "有 and 连接的两个主语时，误把它们当作单数主语。"
+    ],
+    "core_concept": "主谓一致指句子的主语和谓语动词在人称和数上相互匹配。小学阶段最常见的情况是一般现在时：主语为 he、she、it 或单数名词时，动词通常加 -s 或 -es；主语为 I、you、we、they 或复数名词时，动词使用原形。be 动词也要随主语变化：I am；he/she/it is；you/we/they are。",
+    "key_formula": "一般现在时：第三人称单数主语 + 动词-s/-es；其他主语 + 动词原形。be 动词：I am；单数第三人称 is；you/we/they 及复数主语 are。",
+    "point": "Grammar: Subject-verb agreement",
+    "tips": "先找句子的主语，再判断主语是单数还是复数、是否为第三人称，最后选择对应的动词形式。注意：and 连接两个不同的人或事物时，通常作复数主语；主语是 he/she/it 时，一般现在时动词常加 -s 或 -es。"
+  }
+}

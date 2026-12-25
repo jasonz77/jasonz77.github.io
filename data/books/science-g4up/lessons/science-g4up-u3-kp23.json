@@ -1,0 +1,94 @@
+{
+  "id": "science-g4up-u3-kp23",
+  "title": "弹簧测力计使用",
+  "bookId": "science-g4up",
+  "unitNumber": 3,
+  "unitTitle": "运动和力",
+  "kpIndex": 22,
+  "kpTotal": 29,
+  "questions": [
+    {
+      "answer": "0",
+      "difficulty": 2,
+      "explanation": "使用前要检查指针是否指在零刻度上；若没有对准，应先调零或按要求处理后再测量。",
+      "knowledge_point": "弹簧测力计使用",
+      "options": [
+        "0",
+        "1",
+        "5",
+        "最大"
+      ],
+      "question": "在使用弹簧测力计前，必须要检查指针是否指在（___）刻度上。",
+      "score": 5,
+      "type": "choice",
+      "id": 17
+    },
+    {
+      "answer": "测量力的大小",
+      "difficulty": 1,
+      "explanation": "弹簧测力计通过弹簧伸长等变化来显示力的大小，是常用的测力工具。",
+      "knowledge_point": "弹簧测力计使用",
+      "options": [],
+      "question": "弹簧测力计主要用来测量什么？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 140
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "所测力不能超过测力计的最大刻度，否则可能使弹簧受损，影响测量。",
+      "knowledge_point": "弹簧测力计使用",
+      "options": [],
+      "question": "只要能把物体挂上去，测量时即使指针超过最大刻度也没有关系。（判断对错）",
+      "score": 5,
+      "type": "true_false",
+      "id": 141
+    },
+    {
+      "answer": "与指针相平",
+      "difficulty": 2,
+      "explanation": "读数时视线应与指针相平，避免从斜上方或斜下方观察造成读数误差。",
+      "knowledge_point": "弹簧测力计使用",
+      "options": [],
+      "question": "读弹簧测力计时，视线应怎样观察指针？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 142
+    },
+    {
+      "answer": "牛顿",
+      "difficulty": 2,
+      "explanation": "力的常用单位是牛顿，简称牛，符号是N。读数时要写清单位。",
+      "knowledge_point": "弹簧测力计使用",
+      "options": [],
+      "question": "弹簧测力计测得的力通常用什么单位表示？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 143
+    },
+    {
+      "answer": "先检查指针是否对准零刻度，再沿测力计的测量方向平稳施力；读数时视线与指针相平，并记录单位。",
+      "difficulty": 3,
+      "explanation": "规范测量包括检查零刻度、方向正确、施力平稳、不超过量程，以及正确读数并记录单位。",
+      "knowledge_point": "弹簧测力计使用",
+      "options": [],
+      "question": "简要说出使用弹簧测力计测量力时应注意的步骤或事项。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 144
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "使用前没有检查指针是否对准零刻度。",
+      "读数时视线没有与指针相平，容易读错刻度。",
+      "所测力超过弹簧测力计的最大刻度，可能损坏测力计。",
+      "拉力方向与弹簧测力计的测量方向不一致。"
+    ],
+    "core_concept": "弹簧测力计是测量力大小的工具。使用前先检查指针是否指在零刻度；测量时让测力计的轴线与受力方向一致，平稳地拉动或悬挂物体；读数时视线与指针相平，并注意刻度和单位。",
+    "key_formula": "测量值 = 指针所指的刻度值；读数时要同时看清刻度数值和单位。",
+    "point": "弹簧测力计使用",
+    "tips": "测量前先看零刻度和量程；测量时不要超过最大刻度，也不要突然用力；读数时让视线正对指针，并记录单位。"
+  }
+}

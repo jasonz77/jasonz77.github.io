@@ -1,0 +1,99 @@
+{
+  "id": "g3down-54-qingdao-u4-kp1",
+  "title": "认识小数与读写小数",
+  "bookId": "g3down-54-qingdao",
+  "unitNumber": 4,
+  "unitTitle": "四 家居中的学问——小数的初步认识",
+  "kpIndex": 0,
+  "kpTotal": 9,
+  "questions": [
+    {
+      "answer": "零点二六",
+      "difficulty": 1,
+      "explanation": "小数点后的2和6要逐个读出，所以0.26读作“零点二六”。",
+      "knowledge_point": "认识小数与读写小数",
+      "options": [
+        "零点零二六",
+        "零点二六",
+        "零点二十六",
+        "二点六"
+      ],
+      "question": "小数0.26的正确读法是哪一个？",
+      "type": "choice",
+      "id": 40001,
+      "score": 10
+    },
+    {
+      "answer": "1.7",
+      "difficulty": 1,
+      "explanation": "“一点七”的整数部分是1，小数点后是7，写作1.7。",
+      "knowledge_point": "认识小数与读写小数",
+      "options": [],
+      "question": "把“一点七”写成小数。填写准确数值。",
+      "type": "calculation",
+      "id": 40002,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "3.04的小数点后依次是0和4，应读作“三点零四”。",
+      "knowledge_point": "认识小数与读写小数",
+      "options": [],
+      "question": "判断：3.04读作“三点零四”。",
+      "type": "true_false",
+      "id": 40003,
+      "score": 10
+    },
+    {
+      "answer": "5.09",
+      "difficulty": 2,
+      "explanation": "“五点零九”的整数部分是5，小数点后依次写0和9，因此写作5.09。",
+      "knowledge_point": "认识小数与读写小数",
+      "options": [
+        "5.9",
+        "0.59",
+        "5.09",
+        "50.9"
+      ],
+      "question": "“五点零九”应写成哪个小数？",
+      "type": "choice",
+      "id": 40004,
+      "score": 10
+    },
+    {
+      "answer": "0.82",
+      "difficulty": 2,
+      "explanation": "整数部分写0，小数点后按顺序写8和2，得到0.82。",
+      "knowledge_point": "认识小数与读写小数",
+      "options": [],
+      "question": "把“零点八二”写成小数。填写准确数值。",
+      "type": "calculation",
+      "id": 40005,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "6.3应读作“六点三”；“六十三”写作63，与6.3不同。",
+      "knowledge_point": "认识小数与读写小数",
+      "options": [],
+      "question": "判断：6.3读作“六十三”。",
+      "type": "true_false",
+      "id": 40006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把小数点后的数字合起来按整数读。",
+      "漏读或漏写小数点后的0。",
+      "把小数点位置写错。",
+      "整数部分是0时，漏写小数点前的0。"
+    ],
+    "core_concept": "像0.2、0.36、1.5这样的数是小数，中间的点叫作小数点。读小数时，整数部分按整数的读法读，小数点读作“点”，小数点后的数字从左到右逐个读出，其中的0也要读。写小数时，先写整数部分，再写小数点，最后按顺序写出小数部分。本课学习一位、两位小数的认识和读写，不展开完整的小数数位体系。",
+    "key_formula": "",
+    "point": "认识小数与读写小数",
+    "tips": "例如0.26读作“零点二六”，不能读作“零点二十六”；“三点零四”写作3.04，不能漏掉小数点后的0。写完可以再读一遍核对。"
+  }
+}

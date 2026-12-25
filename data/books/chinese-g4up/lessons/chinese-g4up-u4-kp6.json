@@ -1,0 +1,102 @@
+{
+  "id": "chinese-g4up-u4-kp6",
+  "title": "多音字读音选择",
+  "bookId": "chinese-g4up",
+  "unitNumber": 4,
+  "unitTitle": "神话故事",
+  "kpIndex": 5,
+  "kpTotal": 8,
+  "questions": [
+    {
+      "answer": "宁死不降",
+      "difficulty": 1,
+      "explanation": "答案是“宁死不降”。“投降”表示屈服，其中“降”读xiáng；“宁死不降”也表示宁可牺牲也不屈服，所以“降”同样读xiáng。“降临、降落、降生”中的“降”读jiàng。",
+      "knowledge_point": "多音字读音选择",
+      "options": [
+        "降临",
+        "降落",
+        "宁死不降",
+        "下降"
+      ],
+      "question": "下列词语中“降”字的读音与“投降”相同的一项是：",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "zhòng",
+      "difficulty": 1,
+      "explanation": "答案是zhòng。“重要”表示要紧，其中“重”读zhòng；“重新”表示再一次，其中“重”读chóng。",
+      "knowledge_point": "多音字读音选择",
+      "options": [],
+      "question": "“这是一项重要任务”中的“重”读音是______。（填拼音，标声调）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 37
+    },
+    {
+      "answer": "重新",
+      "difficulty": 2,
+      "explanation": "答案是“重新”。题目说小明要把画再画一次，“重新”表示再一次，其中“重”读chóng；“重要”中的“重”读zhòng。",
+      "knowledge_point": "多音字读音选择",
+      "options": [
+        "重要",
+        "重新",
+        "重复",
+        "重量"
+      ],
+      "question": "小明觉得第一次画得不满意，决定再画一次。下列哪个词语中的“重”读chóng，最适合表示“再画一次”？",
+      "score": 3,
+      "type": "choice",
+      "id": 38
+    },
+    {
+      "answer": "jiàng",
+      "difficulty": 2,
+      "explanation": "答案是jiàng。“气温下降”表示气温变低，“降”读jiàng；表示屈服的“投降”读xiáng。",
+      "knowledge_point": "多音字读音选择",
+      "options": [],
+      "question": "“傍晚以后，气温下降了”中的“降”读音是______。（填拼音，标声调）",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 39
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "答案是“对”。“重来”表示再来一次，其中“重”读chóng；“重点”中的“重”表示重要，读zhòng。因此这两个词中的“重”读音不同。",
+      "knowledge_point": "多音字读音选择",
+      "options": [],
+      "question": "判断：在“重来”和“重点”中，“重”的读音不同。",
+      "score": 3,
+      "type": "true_false",
+      "id": 40
+    },
+    {
+      "answer": "重（chóng）",
+      "difficulty": 3,
+      "explanation": "答案是“重（chóng）”。题目说明他要再做一次实验，“重做”表示再做一次，其中“重”读chóng；“重量”表示物体有多重，其中“重”读zhòng。应根据句意“再做一次”选择“重（chóng）”。",
+      "knowledge_point": "多音字读音选择",
+      "options": [
+        "重（zhòng）",
+        "重（chóng）",
+        "两种读音都可以",
+        "这个字不读音"
+      ],
+      "question": "实验记录写着：“第一次结果不准确，小林决定重做一次。”句中的“重”应读哪一个音？",
+      "score": 4,
+      "type": "choice",
+      "id": 41
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把“降”固定读成一个音，不结合词语意思判断；“降落”读jiàng，“投降”读xiáng。",
+      "把“重”在“重要”和“重新”中读成同一个音；“重要”读zhòng，“重新”读chóng。"
+    ],
+    "core_concept": "多音字在不同词语中可能读音不同。判断时要把字放回完整词语或句子，结合词义选择读音。例如“降落”表示落下，读jiàng；“投降”表示屈服，读xiáng。",
+    "key_formula": "方法：读完整词语或句子 → 想一想词语的意思 → 联系学过的读音判断。例：“重要”表示要紧，读zhòng；“重新”表示再一次，读chóng。",
+    "point": "多音字读音选择",
+    "tips": "先读完整的词，再结合意思判断目标字的读音。遇到不熟悉的词，可以用熟悉的词语对照辨别，并注意读音要按题目要求标调或不标调。"
+  }
+}

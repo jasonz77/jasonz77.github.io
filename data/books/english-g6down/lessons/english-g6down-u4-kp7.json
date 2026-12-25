@@ -1,0 +1,104 @@
+{
+  "id": "english-g6down-u4-kp7",
+  "title": "形容词最高级",
+  "bookId": "english-g6down",
+  "unitNumber": 4,
+  "unitTitle": "Unit 4 Then and now",
+  "kpIndex": 6,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "big是重读闭音节单词，末尾只有一个辅音字母g，变最高级时要双写g再加-est，写作biggest。",
+      "knowledge_point": "形容词最高级",
+      "options": [],
+      "question": "the biggest 表示“最大的”，双写了字母g。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "hottest",
+      "difficulty": 2,
+      "explanation": "hot是重读闭音节单词，变最高级时双写末尾的t再加-est；空格前已有the，因此填hottest。",
+      "knowledge_point": "形容词最高级",
+      "options": [
+        "hot",
+        "hotter",
+        "hottest",
+        "the hottest"
+      ],
+      "question": "The sun is the ______ star in our system.",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "coldest",
+      "difficulty": 2,
+      "explanation": "cold是短形容词，最高级通常在词尾加-est，写作coldest。",
+      "knowledge_point": "形容词最高级",
+      "options": [],
+      "question": "Winter is the _____ season of the year in China.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 18
+    },
+    {
+      "answer": "largest",
+      "difficulty": 2,
+      "explanation": "large以不发音的e结尾，变最高级时直接加-st，写作largest。",
+      "knowledge_point": "形容词最高级",
+      "options": [
+        "large",
+        "larger",
+        "largest",
+        "the largest"
+      ],
+      "question": "The blue whale is the ______ animal in the world.",
+      "score": 5,
+      "type": "choice",
+      "id": 57
+    },
+    {
+      "answer": "happiest",
+      "difficulty": 2,
+      "explanation": "happy以辅音字母加y结尾，变最高级时把y变成i，再加-est，写作happiest。",
+      "knowledge_point": "形容词最高级",
+      "options": [],
+      "question": "Lily is the _____ girl in her family. (happy)",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 58
+    },
+    {
+      "answer": "best",
+      "difficulty": 3,
+      "explanation": "good的最高级是不规则变化best。句中有of the three，表示在三个人中比较，因此用最高级。",
+      "knowledge_point": "形容词最高级",
+      "options": [
+        "good",
+        "better",
+        "best",
+        "the goodest"
+      ],
+      "question": "Tom is the ______ player of the three.",
+      "score": 5,
+      "type": "choice",
+      "id": 59
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "最高级前通常要加the，但形容词性物主代词等限定词已出现时，不再加the。",
+      "以不发音的e结尾的形容词，通常直接加st，如largest。",
+      "重读闭音节结尾且末尾只有一个辅音字母的形容词，通常双写该辅音字母再加est，如big—biggest。",
+      "以辅音字母加y结尾的形容词，通常变y为i再加est，如happy—happiest。"
+    ],
+    "core_concept": "形容词最高级用于三者或三者以上的人或事物之间进行比较，表示“最……”。",
+    "key_formula": "主语 + be动词 + the + 形容词最高级 + 比较范围。",
+    "point": "形容词最高级",
+    "tips": "常见标志有in、of以及“one of the”等。短形容词通常加-est；较长的形容词通常在前面加most，如the most beautiful。部分形容词有不规则变化，如good—best，bad—worst。"
+  }
+}

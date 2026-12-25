@@ -1,0 +1,93 @@
+{
+  "id": "science-g4down-54-qingdao-u4-exam",
+  "title": "第 4 单元挑战",
+  "bookId": "science-g4down-54-qingdao",
+  "unitNumber": 4,
+  "unitTitle": "第四单元 地球和地表",
+  "kpIndex": 7,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "地球对空中的物体也能施加引力",
+      "difficulty": 2,
+      "explanation": "球尚未接触地面时已经受到地球引力，说明这种力不需要直接接触。",
+      "knowledge_point": "地球引力",
+      "options": [
+        "球落地后才开始受到地球引力",
+        "地球对空中的物体也能施加引力",
+        "地球引力只作用于苹果",
+        "地球引力就是空气的推力"
+      ],
+      "question": "一只球离开手后落向地面。关于这一过程，哪种解释正确？",
+      "type": "choice",
+      "id": 49001,
+      "score": 10
+    },
+    {
+      "answer": "流水带来的泥沙可以在下游堆积",
+      "difficulty": 2,
+      "explanation": "泥沙随水流移动后，在下游堆积成沙洲，说明流水不仅能冲刷地表，还能通过搬运和堆积塑造地表。其余选项均与给出的观察不符。",
+      "knowledge_point": "地表的变化",
+      "options": [
+        "流水带来的泥沙可以在下游堆积",
+        "沙洲出现说明河水没有搬运泥沙",
+        "河水只能改变水面，不能改变河床",
+        "泥沙进入河流后都会立即消失"
+      ],
+      "question": "连续观察一条河流，发现上游有泥沙随水流移动，下游逐渐形成了一片由泥沙堆成的沙洲。这说明什么？",
+      "type": "choice",
+      "id": 49002,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "挖掘、钻探能够直接了解的深度有限，不能据此声称已经直接看到了地球全部内部结构。",
+      "knowledge_point": "地球内部有什么",
+      "options": [],
+      "question": "科学家已经通过钻探直接看到了从地表到地心的全部结构，因此不再需要研究地震波。",
+      "type": "true_false",
+      "id": 49003,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "比较不同时期的海陆分布，可以认识海陆分布发生过变化，但不能仅凭这种比较确定某次地震发生的日期。",
+      "knowledge_point": "地表的变化",
+      "options": [],
+      "question": "比较约6500万年前和现在的海陆分布资料，只要发现海陆分布不同，就能确定某次地震发生的具体日期。",
+      "type": "true_false",
+      "id": 49004,
+      "score": 10
+    },
+    {
+      "answer": "保护头部，保存体力，适时发出求救信号",
+      "difficulty": 2,
+      "explanation": "被困时应保护自己、保存体力，适时求救，而不是不断喊叫或盲目移动危险物。",
+      "knowledge_point": "地震",
+      "options": [
+        "用力推动身旁所有支撑物",
+        "点火照明并等待",
+        "一直大声喊叫，直到筋疲力尽",
+        "保护头部，保存体力，适时发出求救信号"
+      ],
+      "question": "地震后，一名学生被困，暂时无法安全脱险。以下哪种做法更合适？",
+      "type": "choice",
+      "id": 49005,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "采石会取走原有岩石，建水坝会改变局部地表和水域状况；不能因为它们是人类活动，就认为它们不会改变地表。",
+      "knowledge_point": "地表的变化",
+      "options": [],
+      "question": "采石和建水坝虽然都是人类活动，但也可能改变当地的地表形态。",
+      "type": "true_false",
+      "id": 49006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

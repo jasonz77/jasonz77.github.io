@@ -1,0 +1,99 @@
+{
+  "id": "english-g6up-u4-kp12",
+  "title": "Auxiliary verb: does",
+  "bookId": "english-g6up",
+  "unitNumber": 4,
+  "unitTitle": "I have a pen pal",
+  "kpIndex": 11,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "he doesn't",
+      "difficulty": 2,
+      "explanation": "Does 开头的一般疑问句，否定回答用 No, 主语 + doesn't。此处主语是 he。",
+      "knowledge_point": "Auxiliary verb: does",
+      "options": [
+        "he does",
+        "he is",
+        "he doesn't",
+        "he isn't"
+      ],
+      "question": "—Does he live on a farm? —No, ________.",
+      "score": 5,
+      "type": "choice",
+      "id": 11
+    },
+    {
+      "answer": "Does",
+      "difficulty": 1,
+      "explanation": "主语 Lily 是第三人称单数，构成一般疑问句时用 Does；后面的动词用原形 like。",
+      "knowledge_point": "Auxiliary verb: does",
+      "options": [],
+      "question": "______ Lily like apples?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 76
+    },
+    {
+      "answer": "doesn't",
+      "difficulty": 2,
+      "explanation": "主语 My brother 是第三人称单数，否定句用 doesn't；doesn't 后面的动词用原形 play。",
+      "knowledge_point": "Auxiliary verb: does",
+      "options": [],
+      "question": "My brother ________ play basketball on Mondays.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 77
+    },
+    {
+      "answer": "Does your mother cook dinner every day?",
+      "difficulty": 2,
+      "explanation": "your mother 是第三人称单数。把一般现在时句子改为一般疑问句时，用 Does 放在主语前，动词 cooks 改为原形 cook。",
+      "knowledge_point": "Auxiliary verb: does",
+      "options": [],
+      "question": "将句子改为一般疑问句：Your mother cooks dinner every day.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 78
+    },
+    {
+      "answer": "does",
+      "difficulty": 1,
+      "explanation": "主语 The dog 是第三人称单数，简短回答中用 does。",
+      "knowledge_point": "Auxiliary verb: does",
+      "options": [],
+      "question": "—Does the dog run fast? —Yes, it ________.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 79
+    },
+    {
+      "answer": "Does",
+      "difficulty": 2,
+      "explanation": "当句子用 does 提问时，后面的实义动词要用原形，因此应说 Does Anna go，而不是 Does Anna goes。",
+      "knowledge_point": "Auxiliary verb: does",
+      "options": [
+        "Do",
+        "Does",
+        "Is",
+        "Are"
+      ],
+      "question": "______ Anna go to school by bus?",
+      "score": 5,
+      "type": "choice",
+      "id": 80
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "does 用于第三人称单数主语，如 he、she、it 或单数名词；I、you、we、they 不用 does。",
+      "does 后面的实义动词要用原形，不能再加 -s，例如 Does she like ...?，不是 Does she likes ...?",
+      "含 does 的一般疑问句，肯定回答用 Yes, 主语 + does；否定回答用 No, 主语 + doesn't。",
+      "doesn't 后面的实义动词也用原形，例如 He doesn't play ...。"
+    ],
+    "core_concept": "Does 是助动词 do 的第三人称单数形式，常用于一般现在时中，帮助构成以 he、she、it 或单数名词为主语的一般疑问句和否定句。句子中用了 does 或 doesn't 后，实义动词用原形。",
+    "key_formula": "一般疑问句：Does + 第三人称单数主语 + 动词原形 ...?；肯定回答：Yes, 主语 + does.；否定回答：No, 主语 + doesn't.；否定句：第三人称单数主语 + doesn't + 动词原形。",
+    "point": "Auxiliary verb: does",
+    "tips": "看到 he、she、it 或单数名词时，先判断是否需要 does。疑问句或否定句里若已经有 does/doesn't，实义动词不要再加 -s。"
+  }
+}

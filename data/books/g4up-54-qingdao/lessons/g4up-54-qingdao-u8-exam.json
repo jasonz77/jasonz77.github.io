@@ -1,0 +1,83 @@
+{
+  "id": "g4up-54-qingdao-u8-exam",
+  "title": "第 8 单元挑战",
+  "bookId": "g4up-54-qingdao",
+  "unitNumber": 8,
+  "unitTitle": "八 今天我当家——小数乘法",
+  "kpIndex": 10,
+  "kpTotal": 10,
+  "questions": [
+    {
+      "answer": "17.4",
+      "difficulty": 1,
+      "explanation": "先算29×6=174，再按2.9的一位小数点上小数点，得17.4。",
+      "knowledge_point": "小数乘整数",
+      "options": [],
+      "question": "计算2.9×6，填写准确结果。",
+      "type": "calculation",
+      "id": 89001,
+      "score": 10
+    },
+    {
+      "answer": "18.9",
+      "difficulty": 2,
+      "explanation": "长的一半是9×0.5=4.5米，对应长方形的面积是4.5×4.2=18.9平方米。",
+      "knowledge_point": "小数乘法与面积测量",
+      "options": [],
+      "question": "一块长方形活动场地长9米、宽4.2米。沿长的中点将它分成两个相同的长方形，每个长方形的面积是多少平方米？填写准确数值。",
+      "type": "calculation",
+      "id": 89002,
+      "score": 10
+    },
+    {
+      "answer": "132.6",
+      "difficulty": 2,
+      "explanation": "全年有12个月，全年接待游客11.05×12=132.6万人。",
+      "knowledge_point": "小数乘整数的应用与规律",
+      "options": [],
+      "question": "某景区平均每月接待游客11.05万人，按12个月计算，全年接待游客多少万人？以万人为单位，填写准确数值，不写单位。",
+      "type": "calculation",
+      "id": 89003,
+      "score": 10
+    },
+    {
+      "answer": "23.63",
+      "difficulty": 2,
+      "explanation": "乙种米每千克4.5×1.5=6.75元，购买3.5千克的准确金额为6.75×3.5=23.625元。千分位是5，四舍五入到分为23.63元。",
+      "knowledge_point": "小数连乘与积的近似值",
+      "options": [],
+      "question": "甲种米每千克4.5元，乙种米的单价是甲种米的1.5倍。买3.5千克乙种米需要多少元？先求准确金额，再四舍五入到分，以元为单位填写保留两位小数的数值。",
+      "type": "calculation",
+      "id": 89004,
+      "score": 10
+    },
+    {
+      "answer": "0.322",
+      "difficulty": 2,
+      "explanation": "23×14=322，两个因数共有三位小数，所以积为0.322。其余三个选项的小数点位置都不正确。",
+      "knowledge_point": "小数乘小数",
+      "options": [
+        "0.0322",
+        "0.322",
+        "3.22",
+        "32.2"
+      ],
+      "question": "2.3×0.14的准确结果是哪一个？",
+      "type": "choice",
+      "id": 89005,
+      "score": 10
+    },
+    {
+      "answer": "240",
+      "difficulty": 2,
+      "explanation": "先提取共同因数3.2×7.5：原式=3.2×7.5×（6+4）=24×10=240。",
+      "knowledge_point": "小数乘法运算律与简算",
+      "options": [],
+      "question": "用简便方法计算3.2×7.5×6+3.2×7.5×4，填写准确结果。",
+      "type": "calculation",
+      "id": 89006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

@@ -1,0 +1,116 @@
+{
+  "id": "english-g3down-u4-kp11",
+  "title": "指示代词",
+  "bookId": "english-g3down",
+  "unitNumber": 4,
+  "unitTitle": "Where is my car?",
+  "kpIndex": 10,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "under",
+      "difficulty": 1,
+      "explanation": "under 表示“在……下面”。句中括号提示的是位置，因此选 under。注意：under 是介词，不是指示代词。",
+      "knowledge_point": "指示代词",
+      "options": [
+        "on",
+        "in",
+        "under",
+        "to"
+      ],
+      "question": "Look! The cat is ___ the chair. (在椅子下面)",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "This",
+      "difficulty": 1,
+      "explanation": "句子指离说话人近的一本书，且只有一本，所以用 this；this 后搭配 is。",
+      "knowledge_point": "指示代词",
+      "options": [
+        "This",
+        "These",
+        "Those",
+        "They"
+      ],
+      "question": "___ is my book. (这本书是我的。)",
+      "score": 5,
+      "type": "choice",
+      "id": 76
+    },
+    {
+      "answer": "Those",
+      "difficulty": 1,
+      "explanation": "句子指较远处的苹果，而且苹果不止一个，因此用 those。",
+      "knowledge_point": "指示代词",
+      "options": [
+        "This",
+        "That",
+        "These",
+        "Those"
+      ],
+      "question": "___ apples over there are red.",
+      "score": 5,
+      "type": "choice",
+      "id": 77
+    },
+    {
+      "answer": "These",
+      "difficulty": 1,
+      "explanation": "These 表示“这些”，指近处的多个物品；复数主语后用 are。",
+      "knowledge_point": "指示代词",
+      "options": [
+        "This",
+        "That",
+        "These",
+        "Those"
+      ],
+      "question": "___ are my pencils here.",
+      "score": 5,
+      "type": "choice",
+      "id": 78
+    },
+    {
+      "answer": "That",
+      "difficulty": 1,
+      "explanation": "that 表示“那个”，用于指较远处的一个人或物；单数主语搭配 is。",
+      "knowledge_point": "指示代词",
+      "options": [
+        "That",
+        "Those"
+      ],
+      "question": "___ is a bird in the tree over there.",
+      "score": 5,
+      "type": "choice",
+      "id": 79
+    },
+    {
+      "answer": "Those",
+      "difficulty": 1,
+      "explanation": "Those 表示“那些”，指较远处的多个物品。句中 are 和 shoes 也提示应选复数形式。",
+      "knowledge_point": "指示代词",
+      "options": [
+        "This",
+        "That",
+        "These",
+        "Those"
+      ],
+      "question": "___ shoes over there are new.",
+      "score": 5,
+      "type": "choice",
+      "id": 80
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 this 和 these、that 和 those 搭配混淆：this、that 后接单数名词，these、those 后接复数名词。",
+      "忽略指示代词与 be 动词的搭配：this/that is，these/those are。",
+      "把表示位置的介词（如 under）误当成指示代词。"
+    ],
+    "core_concept": "指示代词用来指明某人或某物。this（这个）和 these（这些）通常指离说话人较近的人或物；that（那个）和 those（那些）通常指离说话人较远的人或物。this、that 指一个，these、those 指多个。",
+    "key_formula": "近处：this + 单数名词 / these + 复数名词；远处：that + 单数名词 / those + 复数名词。单独使用时：This/That is ...；These/Those are ...。",
+    "point": "指示代词",
+    "tips": "先判断所指的人或物是近还是远，再判断是一个还是多个。this、that 常与 is 搭配，these、those 常与 are 搭配。"
+  }
+}

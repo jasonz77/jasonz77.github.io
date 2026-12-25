@@ -1,0 +1,102 @@
+{
+  "id": "g1up-2026-u5-kp4",
+  "title": "掌握5、4、3、2加几的计算思路",
+  "bookId": "g1up-2026",
+  "unitNumber": 5,
+  "unitTitle": "20以内的进位加法",
+  "kpIndex": 3,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "12",
+      "difficulty": 1,
+      "explanation": "把7分成5和2，先算5+5=10，再算10+2=12。",
+      "knowledge_point": "掌握5、4、3、2加几的计算思路",
+      "options": [
+        "11",
+        "13",
+        "14",
+        "12"
+      ],
+      "question": "5+7=",
+      "type": "choice",
+      "id": 50019,
+      "score": 10
+    },
+    {
+      "answer": "11",
+      "difficulty": 1,
+      "explanation": "交换位置想8+3。把3分成2和1，先算8+2=10，再加1得11。",
+      "knowledge_point": "掌握5、4、3、2加几的计算思路",
+      "options": [],
+      "question": "3+8=",
+      "type": "calculation",
+      "id": 50020,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "9分成6和3，4加6得10，再加3得13。",
+      "knowledge_point": "掌握5、4、3、2加几的计算思路",
+      "options": [],
+      "question": "计算4+9时，可以把9分成6和3，先算4+6=10，再算10+3=13。",
+      "type": "true_false",
+      "id": 50021,
+      "score": 10
+    },
+    {
+      "answer": "11",
+      "difficulty": 1,
+      "explanation": "交换位置想9+2。把2分成1和1，先算9+1=10，再加1得11。",
+      "knowledge_point": "掌握5、4、3、2加几的计算思路",
+      "options": [
+        "10",
+        "13",
+        "12",
+        "11"
+      ],
+      "question": "2+9=",
+      "type": "choice",
+      "id": 50022,
+      "score": 10
+    },
+    {
+      "answer": "1",
+      "difficulty": 2,
+      "explanation": "7分成6和1。拿出6和4凑成10后，还剩1。",
+      "knowledge_point": "掌握5、4、3、2加几的计算思路",
+      "options": [],
+      "question": "计算4+7时，从7中拿出6和4凑成10。7还剩几？",
+      "type": "calculation",
+      "id": 50023,
+      "score": 10
+    },
+    {
+      "answer": "13",
+      "difficulty": 2,
+      "explanation": "把8分成5和3，先算5+5=10，再算10+3=13。",
+      "knowledge_point": "掌握5、4、3、2加几的计算思路",
+      "options": [
+        "13",
+        "12",
+        "11",
+        "14"
+      ],
+      "question": "桌上有5张卡片，又放上8张。现在有多少张卡片？",
+      "type": "choice",
+      "id": 50024,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "拆分加数后，两部分合起来不等于原来的数。",
+      "凑成10后，忘记加上剩下的数。"
+    ],
+    "core_concept": "计算5、4、3、2加几时，可以交换加数的位置，想熟悉的算式；也可以把一个加数分成两部分，先凑成10，再加剩下的数。",
+    "key_formula": "5+8=8+5=13；4+9=4+6+3=13。",
+    "point": "掌握5、4、3、2加几的计算思路",
+    "tips": "先看哪个数离10更近，选择自己熟悉的方法。"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "g2up-2026-u5-kp3",
+  "title": "7～9乘除法整理和应用",
+  "bookId": "g2up-2026",
+  "unitNumber": 5,
+  "unitTitle": "7～9的表内乘、除法",
+  "kpIndex": 2,
+  "kpTotal": 3,
+  "questions": [
+    {
+      "id": 13,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "7～9乘除法整理和应用",
+      "question": "每盒8支笔，7盒共有几支？",
+      "options": [],
+      "answer": "56",
+      "explanation": "8×7=56。"
+    },
+    {
+      "id": 14,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "7～9乘除法整理和应用",
+      "question": "72个橘子每9个装一袋，可以装几袋？",
+      "options": [],
+      "answer": "8",
+      "explanation": "72÷9=8。"
+    },
+    {
+      "id": 15,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "7～9乘除法整理和应用",
+      "question": "49元买7本同样的本子，每本几元？",
+      "options": [],
+      "answer": "7",
+      "explanation": "49÷7=7。"
+    },
+    {
+      "id": 16,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "7～9乘除法整理和应用",
+      "question": "9名同学每人做8朵花，求总数应该选哪个算式？",
+      "options": [
+        "8×9",
+        "9÷8",
+        "9-8",
+        "9+8"
+      ],
+      "answer": "8×9",
+      "explanation": "每人8朵，共9人，求总数用乘法。"
+    },
+    {
+      "id": 17,
+      "type": "true_false",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "7～9乘除法整理和应用",
+      "question": "把56本书平均分给8组，每组7本。",
+      "options": [],
+      "answer": "对",
+      "explanation": "56÷8=7。"
+    },
+    {
+      "id": 18,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "7～9乘除法整理和应用",
+      "question": "每张门票9元，8张门票一共多少元？",
+      "options": [],
+      "answer": "72",
+      "explanation": "9×8=72。"
+    }
+  ],
+  "knowledge": {
+    "point": "7～9乘除法整理和应用",
+    "core_concept": "已知每份数和份数求总数用乘法；已知总数求每份数或份数用除法。",
+    "key_formula": "每份数×份数=总数；总数÷每份数=份数。",
+    "common_mistakes": [
+      "读题时先确定未知的是总数、份数还是每份数。"
+    ],
+    "tips": "用一句话说明为什么选乘法或除法。"
+  }
+}

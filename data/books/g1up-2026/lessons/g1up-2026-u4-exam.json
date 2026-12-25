@@ -1,0 +1,93 @@
+{
+  "id": "g1up-2026-u4-exam",
+  "title": "第 4 单元挑战",
+  "bookId": "g1up-2026",
+  "unitNumber": 4,
+  "unitTitle": "11～20的认识",
+  "kpIndex": 5,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "十二",
+      "difficulty": 1,
+      "explanation": "从10接着数，先数11，再数12。12读作十二。",
+      "knowledge_point": "认识11～20并正确读写这些数",
+      "options": [
+        "十一",
+        "二十",
+        "十二",
+        "十三"
+      ],
+      "question": "从10接着往后数，不把10算进去：先数11，再数到几？选出这个数的读法。",
+      "type": "choice",
+      "id": 49001,
+      "score": 10
+    },
+    {
+      "answer": "十位上的1表示1个十，个位上的6表示6个一",
+      "difficulty": 2,
+      "explanation": "从右边起，第一位是个位，第二位是十位。16中的1表示1个十，6表示6个一。",
+      "knowledge_point": "理解十位和个位表示的数位意义",
+      "options": [
+        "十位上的6表示6个十，个位上的1表示1个一",
+        "十位和个位上的数字都表示几个一",
+        "十位上的1表示1个一，个位上的6表示6个十",
+        "十位上的1表示1个十，个位上的6表示6个一"
+      ],
+      "question": "数16中的1和6分别表示什么？",
+      "type": "choice",
+      "id": 49002,
+      "score": 10
+    },
+    {
+      "answer": "17",
+      "difficulty": 2,
+      "explanation": "14后面的第一个数是15，第二个数是16，第三个数是17。",
+      "knowledge_point": "掌握11～20的组成及数的顺序",
+      "options": [],
+      "question": "按整数顺序往后数，14后面的第三个数是几？不把14算进去。",
+      "type": "calculation",
+      "id": 49003,
+      "score": 10
+    },
+    {
+      "answer": "17＜19",
+      "difficulty": 1,
+      "explanation": "17和19的十位都是1，个位上7小于9，所以17＜19。其余三个关系都不正确。",
+      "knowledge_point": "比较20以内数的大小",
+      "options": [
+        "17＜19",
+        "17＝19",
+        "17＜16",
+        "17＞19"
+      ],
+      "question": "下面哪个大小关系是正确的？",
+      "type": "choice",
+      "id": 49004,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 2,
+      "explanation": "求剩下多少，用减法。19减去10剩9，再减去5剩4，所以19－15＝4。",
+      "knowledge_point": "认识加法与减法算式中的数量关系",
+      "options": [],
+      "question": "盒子里有19支铅笔，拿走15支，还剩几支？",
+      "type": "calculation",
+      "id": 49005,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "18比16大，不是比16小，所以这句话错了。",
+      "knowledge_point": "比较20以内数的大小",
+      "options": [],
+      "question": "判断：18比16小。",
+      "type": "true_false",
+      "id": 49006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

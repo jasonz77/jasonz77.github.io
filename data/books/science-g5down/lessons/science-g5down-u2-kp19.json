@@ -1,0 +1,101 @@
+{
+  "id": "science-g5down-u2-kp19",
+  "title": "工程方案",
+  "bookId": "science-g5down",
+  "unitNumber": 2,
+  "unitTitle": "船的研究",
+  "kpIndex": 18,
+  "kpTotal": 27,
+  "questions": [
+    {
+      "answer": "任务需求和标准",
+      "difficulty": 1,
+      "explanation": "工程设计的第一步是明确任务目标和评价标准，例如小船需要承载多少物品、行驶多远。",
+      "knowledge_point": "工程方案",
+      "options": [
+        "船的外观",
+        "任务需求和标准",
+        "使用的材料价格",
+        "船的速度"
+      ],
+      "question": "在设计小船时，首先需要考虑的是什么？",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "先明确作品要完成的任务和评价标准，才能判断设计方案是否合适。",
+      "knowledge_point": "工程方案",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "设计工程作品时，应先弄清楚任务需求和评价标准。",
+      "score": 5,
+      "type": "true_false",
+      "id": 118
+    },
+    {
+      "answer": "测试",
+      "difficulty": 1,
+      "explanation": "制作完成后要通过测试了解作品是否达到任务要求。",
+      "knowledge_point": "工程方案",
+      "options": [],
+      "question": "工程作品制作完成后，通常要进行______，检查它是否符合要求。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 119
+    },
+    {
+      "answer": "先明确小船要完成的任务和评价标准，再提出、比较设计想法，选择材料并制定方案，制作后进行测试和改进。",
+      "difficulty": 2,
+      "explanation": "工程设计需要围绕任务需求和标准展开，并通过测试发现问题、改进方案。",
+      "knowledge_point": "工程方案",
+      "options": [],
+      "question": "请简要写出设计一艘小船的大致步骤。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 120
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "比较方案应关注能否满足任务要求、材料是否合适以及结构是否可行，而不是只选外观最漂亮的方案。",
+      "knowledge_point": "工程方案",
+      "options": [
+        "选自己最喜欢的颜色",
+        "比较各方案是否符合需求和标准",
+        "选择图画得最复杂的方案",
+        "不测试，直接制作"
+      ],
+      "question": "小组提出了几种小船设计方案，怎样选择更合理？",
+      "score": 5,
+      "type": "choice",
+      "id": 121
+    },
+    {
+      "answer": "先检查船底是否平稳、材料连接是否牢固，并根据测试中发现的问题调整船体结构后再次测试。",
+      "difficulty": 2,
+      "explanation": "改进应依据测试结果，找出未达到标准的原因，再调整设计并重新测试。",
+      "knowledge_point": "工程方案",
+      "options": [],
+      "question": "测试时发现小船装上物品后容易侧翻，你可以怎样改进方案？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 122
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只关注作品外观，忽略任务需求和评价标准。",
+      "没有先制订方案就直接制作，导致材料浪费或作品不符合要求。",
+      "测试后只看结果，不根据发现的问题改进设计。"
+    ],
+    "core_concept": "工程方案是为了解决问题、满足任务需求而制订的设计计划。通常要先明确需求和标准，再提出想法、选择材料并绘制或描述设计方案，制作后通过测试发现问题并改进。",
+    "key_formula": "明确需求与标准 → 提出并比较想法 → 制订设计方案 → 制作与测试 → 根据结果改进",
+    "point": "工程方案",
+    "tips": "制订方案时可以画草图并标注材料、结构和关键尺寸；比较想法时要围绕需求和标准，而不是只凭喜好；测试和改进是工程设计的重要环节。"
+  }
+}

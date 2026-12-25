@@ -1,0 +1,108 @@
+{
+  "id": "english-g5down-u6-kp8",
+  "title": "现在进行时一般疑问句",
+  "bookId": "english-g5down",
+  "unitNumber": 6,
+  "unitTitle": "Work quietly!",
+  "kpIndex": 7,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "Yes, they are.",
+      "difficulty": 1,
+      "explanation": "问句中的主语是they，be动词是are。肯定简短回答为“Yes, they are.”",
+      "knowledge_point": "现在进行时一般疑问句",
+      "options": [
+        "Yes, they are.",
+        "No, they are.",
+        "Yes, they do.",
+        "No, they do."
+      ],
+      "question": "— Are they eating lunch? — ________",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "Are they playing together?",
+      "difficulty": 3,
+      "explanation": "把be动词Are放在主语they前，playing是动词-ing形式，句末加问号。",
+      "knowledge_point": "现在进行时一般疑问句",
+      "options": [
+        "Are",
+        "they",
+        "playing",
+        "together"
+      ],
+      "question": "将下列单词连成句子：",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    },
+    {
+      "answer": "Is she reading a book?",
+      "difficulty": 1,
+      "explanation": "主语she搭配be动词is。构成一般疑问句时，将Is放在主语前，read变为reading。",
+      "knowledge_point": "现在进行时一般疑问句",
+      "options": [],
+      "question": "将句子“She is reading a book.”改为一般疑问句。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 61
+    },
+    {
+      "answer": "Yes, I am.",
+      "difficulty": 2,
+      "explanation": "问句以Are you开头，肯定回答时主语通常改为I，并使用am。",
+      "knowledge_point": "现在进行时一般疑问句",
+      "options": [
+        "Yes, I am.",
+        "Yes, I are.",
+        "Yes, you are.",
+        "Yes, I do."
+      ],
+      "question": "— Are you drawing a picture? — ________",
+      "score": 5,
+      "type": "choice",
+      "id": 62
+    },
+    {
+      "answer": "Are the boys running?",
+      "difficulty": 2,
+      "explanation": "the boys是复数主语，使用Are；一般疑问句中Are放在主语前，run变为running。",
+      "knowledge_point": "现在进行时一般疑问句",
+      "options": [],
+      "question": "用run的正确形式完成句子：______ the boys ______ in the playground?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 63
+    },
+    {
+      "answer": "No, he isn't.",
+      "difficulty": 2,
+      "explanation": "问句中的主语是he，be动词是is。否定简短回答为“No, he is not.”，常缩写为“No, he isn't.”",
+      "knowledge_point": "现在进行时一般疑问句",
+      "options": [
+        "No, he isn't.",
+        "No, he aren't.",
+        "No, he doesn't.",
+        "Yes, he isn't."
+      ],
+      "question": "— Is Tom sleeping now? — ________（否定回答）",
+      "score": 5,
+      "type": "choice",
+      "id": 64
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "回答时be动词与主语不一致，如将“Yes, I am.”误写成“Yes, I are.”",
+      "忘记将动词变为-ing形式。",
+      "把一般疑问句写成陈述语序，如误写成“They are playing?”。"
+    ],
+    "core_concept": "现在进行时的一般疑问句用来询问某人此刻是否正在做某事。回答时用Yes或No，并使用与主语相匹配的be动词。",
+    "key_formula": "Am/Is/Are + 主语 + 动词-ing + 其他？\n肯定回答：Yes, + 主语 + am/is/are.\n否定回答：No, + 主语 + am/is/are + not.",
+    "point": "现在进行时一般疑问句",
+    "tips": "将陈述句中的am/is/are移到主语前，再把主要动词变为-ing形式。简短回答时，问you通常答I或we；问he、she、they等则用相应主语回答，并注意be动词搭配。"
+  }
+}

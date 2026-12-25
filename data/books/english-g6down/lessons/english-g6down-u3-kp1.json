@@ -1,0 +1,103 @@
+{
+  "id": "english-g6down-u3-kp1",
+  "title": "高频不规则动词过去式转换",
+  "bookId": "english-g6down",
+  "unitNumber": 3,
+  "unitTitle": "Unit 3 Where did you go?",
+  "kpIndex": 0,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "went",
+      "difficulty": 1,
+      "explanation": "go 的过去式是不规则变化 went，不是 goed。",
+      "knowledge_point": "高频不规则动词过去式转换",
+      "options": [],
+      "question": "Yesterday, Amy _____ to the park with her brother.（go）",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 24
+    },
+    {
+      "answer": "saw",
+      "difficulty": 1,
+      "explanation": "see 的过去式是 saw。句中有 last Sunday，表示过去的时间。",
+      "knowledge_point": "高频不规则动词过去式转换",
+      "options": [
+        "see",
+        "saw",
+        "seed",
+        "seeing"
+      ],
+      "question": "We _____ a big bird in the tree last Sunday.",
+      "score": 1,
+      "type": "choice",
+      "id": 25
+    },
+    {
+      "answer": "bought",
+      "difficulty": 2,
+      "explanation": "buy 的过去式是 bought，表示“买了”。",
+      "knowledge_point": "高频不规则动词过去式转换",
+      "options": [],
+      "question": "Dad _____ some apples at the market yesterday.（buy）",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 26
+    },
+    {
+      "answer": "ate",
+      "difficulty": 2,
+      "explanation": "eat 的过去式是 ate。含有 did 的一般疑问句中，动词要用原形，所以填 eat。",
+      "knowledge_point": "高频不规则动词过去式转换",
+      "options": [
+        "ate",
+        "eats",
+        "eat",
+        "eating"
+      ],
+      "question": "Did you _____ breakfast this morning?",
+      "score": 1,
+      "type": "choice",
+      "id": 27
+    },
+    {
+      "answer": "taught",
+      "difficulty": 2,
+      "explanation": "teach 的过去式是 taught，拼写不按规则加 -ed。",
+      "knowledge_point": "高频不规则动词过去式转换",
+      "options": [],
+      "question": "Ms Green _____ us English last year.（teach）",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 28
+    },
+    {
+      "answer": "read",
+      "difficulty": 2,
+      "explanation": "read 的过去式拼写与原形相同，但过去式读作 /red/。表示过去的时间时，这里填 read。",
+      "knowledge_point": "高频不规则动词过去式转换",
+      "options": [
+        "read",
+        "reads",
+        "readed",
+        "reading"
+      ],
+      "question": "Tom _____ a storybook before bed last night.",
+      "score": 1,
+      "type": "choice",
+      "id": 29
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把不规则动词过去式误写成“动词原形 + -ed”，如把 go 写成 goed。",
+      "混淆拼写相近的过去式，如 teach—taught、think—thought。",
+      "把过去式误用在 did 后面；did 后应使用动词原形。"
+    ],
+    "core_concept": "不规则动词的过去式通常不按“动词原形 + -ed”的规则变化，需要记住每个动词对应的形式。",
+    "key_formula": "肯定句：主语 + 不规则动词过去式；否定句或一般疑问句中有 did 时：did + 动词原形。",
+    "point": "高频不规则动词过去式转换",
+    "tips": "按变化规律分组记忆，并结合例句练习：go—went，come—came，see—saw，eat—ate，have—had，do—did，make—made，take—took，buy—bought，bring—brought，think—thought，teach—taught，say—said，tell—told，get—got，write—wrote，read—read（过去式读作 /red/）。练习时先找出句子表达的时间，再判断是否需要使用过去式。"
+  }
+}

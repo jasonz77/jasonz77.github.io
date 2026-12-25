@@ -1,0 +1,70 @@
+1:"$Sreact.fragment"
+3:I[1857,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"ThemeProvider"]
+4:I[1312,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"ToastProvider"]
+5:I[5881,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"DailyRewardWatcher"]
+6:I[2812,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"AchievementWatcher"]
+7:I[9392,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"LeagueWatcher"]
+8:I[2327,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"IntroAudioUnlock"]
+9:I[5341,[],""]
+a:I[2510,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","8039","static/chunks/app/error-2438034c232fa80b.js"],"default"]
+b:I[25,[],""]
+c:I[2907,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","5911","static/chunks/5911-4f6ccd4495ab6dd1.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","6602","static/chunks/6602-35eff4b9cc01c1f0.js","8386","static/chunks/app/stories/%5Bbook%5D/page-e9244d15bb32fbef.js"],"Mascot"]
+d:I[9664,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","4345","static/chunks/app/not-found-096e3fd66aca17db.js"],""]
+e:I[7273,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"BottomNav"]
+12:I[4255,["4219","static/chunks/app/global-error-51a7474d83d75251.js"],"default"]
+:HL["/_next/static/media/ee40bb094c99a29a-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/798810a541dc9d84.css","style"]
+:HL["/_next/static/css/5bb9113110164293.css","style"]
+2:T695,
+(function () {
+  
+  var learnerId = "default";
+  try {
+    var selectedLearner = null;
+    try { selectedLearner = sessionStorage.getItem("csf-active-learner-v1"); } catch (e) {}
+    selectedLearner = selectedLearner || localStorage.getItem("csf-active-learner-v1");
+    var learners = JSON.parse(localStorage.getItem("csf-learners-v1") || "[]");
+    if (Array.isArray(learners) && learners.some(function (p) { return p && p.id === selectedLearner && /^[a-zA-Z0-9-]+$/.test(p.id); })) learnerId = selectedLearner;
+  } catch (e) {}
+  function learnerKey(base) { return learnerId === "default" ? base : base + ":learner:" + learnerId; }
+
+  try {
+    var DARK_THEMES = { theme_midnight: "#0F1419", theme_obsidian: "#08090C" };
+    var equipped = "";
+    try {
+      var raw = localStorage.getItem(learnerKey("csf-progress-v1"));
+      if (raw) equipped = (JSON.parse(raw).state || {}).equippedTheme || "";
+    } catch (e) {}
+    var mode = localStorage.getItem(learnerKey("csf-theme-mode"));
+    var sysDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    var cosmeticDark = Object.prototype.hasOwnProperty.call(DARK_THEMES, equipped);
+    var dark = cosmeticDark || mode === "dark" || (mode !== "light" && sysDark);
+    if (dark) {
+      var root = document.documentElement;
+      root.classList.add("theme-dark");
+      root.style.colorScheme = "dark";
+      root.style.backgroundColor = cosmeticDark ? DARK_THEMES[equipped] : "#131F24";
+    }
+  } catch (e) {}
+  if ("serviceWorker" in navigator && true) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register("/sw.js").catch(function () {});
+    });
+  }
+})();
+0:{"P":null,"b":"is_QvDhf3RC-IoWlfeijL","p":"","c":["","stories","chinese-g5down","chinese-g5down-s3-v2",""],"i":false,"f":[[["",{"children":["stories",{"children":[["book","chinese-g5down","d"],{"children":[["story","chinese-g5down-s3-v2","d"],{"children":["__PAGE__",{}]}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/798810a541dc9d84.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/5bb9113110164293.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","className":"__variable_389d7e","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]}],["$","body",null,{"className":"min-h-screen bg-bg","children":["$","$L3",null,{"children":["$","$L4",null,{"children":[["$","$L5",null,{}],["$","$L6",null,{}],["$","$L7",null,{}],["$","$L8",null,{}],["$","$L9",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"min-h-screen bg-bg-soft flex flex-col items-center justify-center px-6 py-12 text-center","children":[["$","$Lc",null,{"size":128,"mood":"think","animate":false}],["$","h1",null,{"className":"text-2xl font-extrabold text-ink mt-6","children":"这页走丢了"}],["$","p",null,{"className":"text-sm text-ink-light leading-relaxed mt-3 max-w-xs","children":"链接可能已更新。回到学习页面，继续刚才的学习吧。"}],["$","$Ld",null,{"href":"/","className":"btn-chunky-primary mt-7","children":"返回学习页面"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$Le",null,{}]]}]}]}]]}]]}],{"children":["stories",["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["book","chinese-g5down","d"],["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["story","chinese-g5down-s3-v2","d"],["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":"$Lf","templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__","$L10",{},null,false]},null,false]},null,false]},null,false]},null,false],"$L11",false]],"m":"$undefined","G":["$12",[]],"s":false,"S":true}
+14:I[5104,[],"OutletBoundary"]
+16:I[7158,[],"AsyncMetadataOutlet"]
+18:I[5104,[],"ViewportBoundary"]
+1a:I[5104,[],"MetadataBoundary"]
+1b:"$Sreact.suspense"
+f:["$","$Lb",null,{}]
+10:["$","$1","c",{"children":["$L13",null,["$","$L14",null,{"children":["$L15",["$","$L16",null,{"promise":"$@17"}]]}]]}]
+11:["$","$1","h",{"children":[null,[["$","$L18",null,{"children":"$L19"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L1a",null,{"children":["$","div",null,{"hidden":true,"children":["$","$1b",null,{"fallback":null,"children":"$L1c"}]}]}]]}]
+19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#58CC02"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#131F24"}]]
+15:null
+1d:I[6505,[],"IconMark"]
+17:{"metadata":[["$","title","0",{"children":"聪聪学堂"}],["$","meta","1",{"name":"description","content":"全科免费，人人可学的小学AI学习平台"}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","4",{"name":"apple-mobile-web-app-title","content":"聪聪学堂"}],["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","6",{"rel":"icon","href":"/icons/icon.svg","type":"image/svg+xml"}],["$","link","7",{"rel":"apple-touch-icon","href":"/icons/apple-touch-icon.png","sizes":"180x180"}],["$","$L1d","8",{}]],"error":null,"digest":"$undefined"}
+1c:"$17:metadata"
+1e:I[1692,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","5911","static/chunks/5911-4f6ccd4495ab6dd1.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","5316","static/chunks/5316-df8ee07954d7c1f1.js","1648","static/chunks/app/stories/%5Bbook%5D/%5Bstory%5D/page-c5efb81b8cf086e5.js"],"default"]
+13:["$","$L1e",null,{"story":{"id":"chinese-g5down-s3-v2","bookId":"chinese-g5down","unitNumber":2,"unitTitle":"古典名著之旅","storyIndex":1,"title":"渡口的红布","language":"Chinese","sentences":[{"text":"山脚下有个老渡口，河面窄，水却深。"},{"text":"每逢涨水，守渡人就敲铜钟，让两岸的人收船。"},{"text":"阿砚跟着师父老周学撑船，第一次独自守夜。"},{"text":"临走前，老周指着岸边石阶说：“水到第三道刻痕，再敲钟。”"},{"text":"阿砚点头，把铜钟擦得发亮。"},{"text":"夜色落下来，河上只剩一盏油灯。"},{"text":"他守在棚里，隔一会儿便到石阶旁看水。"},{"text":"前两道刻痕渐渐没入水中，第三道还露着半截。"},{"text":"这时，水面漂来一束新折的柳枝，枝叶朝下，缠着一截红布。"},{"text":"阿砚捞起红布，发现边缘沾着新泥，像是刚从上游冲下来的。"},{"text":"他抬头望去，黑暗里听不见人声，只听见河水比先前急了。"},{"text":"“还没到第三道，不能敲。”他想起师父的话。"},{"text":"可棚外拴着的两只小船，船头正一点点转向河心。"},{"text":"阿砚解下腰间的短绳，把船缆又绕了一圈，手心已被粗麻磨红。"},{"text":"他仍没有敲钟，先取下挂在棚柱上的小木板，在上面写下“上游急水”，塞进渡口的信筒。"},{"text":"信筒通向对岸的驿亭，白日里有人定时取信。"},{"text":"片刻后，河心忽然传来闷响，一根大木撞上石墩。"},{"text":"浪头越过第三道刻痕，木桩也跟着晃动。"},{"text":"阿砚抓起木槌，连敲三下，钟声穿过夜色。"},{"text":"两岸的灯一盏盏亮起，船夫们赶来收缆。"},{"text":"老周披衣奔到岸边，见小船都拴牢了，才长长吐出一口气。"},{"text":"“你先稳住小船，又把上游的险情送了信，做得稳当。”他说。"},{"text":"阿砚这才发现，自己一直攥着那截红布。"},{"text":"天亮后，驿亭送来回信：上游山沟塌方，急水正是从那里冲下来的。"},{"text":"老周把红布夹进渡口的簿册里，旁边写下阿砚的名字。"},{"text":"后来每逢夜守，阿砚仍照着刻痕看水，也总先看看河面有没有新漂来的东西。"}],"questions":[{"id":1,"type":"fill_blank_text","question":"从原文找出阿砚写在小木板上的警示语，按原文填写4个字：________。","options":[],"answer":"上游急水","explanation":"第15句写阿砚在木板上写下“上游急水”，原文这四个字就是答案。","skill":"retrieval","evidence_sentence_indices":[15]},{"id":2,"type":"choice","question":"老周告诉阿砚，什么时候该敲铜钟？","options":["水位到第三道刻痕时再敲钟","水面出现异常漂浮物时就敲钟","第三道刻痕还露出半截时就敲钟","水位刚到第二道刻痕时就敲钟"],"answer":"水位到第三道刻痕时再敲钟","explanation":"第4句中老周说“水到第三道刻痕，再敲钟”，所以“水位到第三道刻痕时再敲钟”符合约定；第三道刻痕还露着半截时，水位尚未到达。","skill":"retrieval","evidence_sentence_indices":[4,8]},{"id":3,"type":"choice","question":"联系上下文，“闷响”最可能指怎样的声音？","options":["尖锐而连续的摩擦声","响亮而悠长的回声","低沉而不响亮的声音","清脆而短促的敲击声"],"answer":"低沉而不响亮的声音","explanation":"第17句写大木撞上石墩，和“低沉而不响亮的声音”相符；清脆的敲击声、尖锐的摩擦声和悠长的回声都不符合这次沉重撞击的语境。","skill":"vocabulary","evidence_sentence_indices":[17]},{"id":4,"type":"choice","question":"阿砚先加固船缆、留下警示，又等水到刻痕才敲钟。从这些做法可以看出他怎样？","options":["遇到危险先等船夫赶来，自己不作处理","观察细致、做事稳妥，发现异常便先防范","见到红布便慌了神，立刻敲钟求助","守规矩却不知变通，没到刻痕就完全不管水情"],"answer":"观察细致、做事稳妥，发现异常便先防范","explanation":"“观察细致、做事稳妥，发现异常便先防范”概括了阿砚的表现：他留意到小船转向河心，便加固船缆、留下警示，同时按约定等水到刻痕才敲钟。","skill":"inference","evidence_sentence_indices":[12,13,14,15,19]},{"id":5,"type":"choice","question":"第19句写“钟声穿过夜色”，主要让读者感受到什么？","options":["船夫早已听到上游消息，所以钟声只是再次确认","阿砚等老周赶到后才敲钟，钟声召集大家一起收船","钟声说明水位已经越过第三道刻痕，木桩开始晃动","钟声在夜里传得远，提醒两岸的人赶来收船"],"answer":"钟声在夜里传得远，提醒两岸的人赶来收船","explanation":"“钟声在夜里传得远，提醒两岸的人赶来收船”点出了这句话的表达效果。第20句紧接着写两岸灯亮、船夫赶来，说明钟声起到了提醒作用。","skill":"expression","evidence_sentence_indices":[19,20]},{"id":6,"type":"choice","question":"结尾写阿砚后来仍看刻痕、留意河面漂来的东西，主要有什么作用？","options":["照应这次守夜的发现，表现他此后仍保持观察的习惯","把故事转到老周记录姓名，说明阿砚不再参加夜守","说明他后来只按刻痕守渡，不再留意河面上的漂浮物","交代他又发现一截红布，证明上游再次发生塌方"],"answer":"照应这次守夜的发现，表现他此后仍保持观察的习惯","explanation":"“照应这次守夜的发现，表现他此后仍保持观察的习惯”是结尾的作用。前文的柳枝、红布引起阿砚留意上游，结尾写他继续观察漂来的东西，呼应了这次经历。","skill":"structure","evidence_sentence_indices":[9,10,24,26]}]},"backHref":"/stories/chinese-g5down/"}]

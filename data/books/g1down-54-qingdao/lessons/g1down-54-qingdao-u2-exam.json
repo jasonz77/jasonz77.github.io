@@ -1,0 +1,93 @@
+{
+  "id": "g1down-54-qingdao-u2-exam",
+  "title": "第 2 单元挑战",
+  "bookId": "g1down-54-qingdao",
+  "unitNumber": 2,
+  "unitTitle": "二 丰收了——100以内数的认识",
+  "kpIndex": 9,
+  "kpTotal": 9,
+  "questions": [
+    {
+      "answer": "80",
+      "difficulty": 1,
+      "explanation": "逐一往后数是78、79、80，因此最后数到80。",
+      "knowledge_point": "数到100",
+      "options": [
+        "81",
+        "79",
+        "78",
+        "80"
+      ],
+      "question": "从77开始，每次往后数1个，接着数3次，不把77算作一次，最后数到多少？",
+      "type": "choice",
+      "id": 29001,
+      "score": 10
+    },
+    {
+      "answer": "57",
+      "difficulty": 1,
+      "explanation": "每次增加5，42、47、52后面应接57。",
+      "knowledge_point": "百数表与数的规律",
+      "options": [
+        "53",
+        "62",
+        "55",
+        "57"
+      ],
+      "question": "从42开始，每次增加5，依次得到42、47、52，接下来的一个数是多少？",
+      "type": "choice",
+      "id": 29002,
+      "score": 10
+    },
+    {
+      "answer": "六十四",
+      "difficulty": 1,
+      "explanation": "64的十位是6，读作六十；个位是4，接着读四，合起来读作六十四。",
+      "knowledge_point": "数的组成与读写",
+      "options": [
+        "六十四",
+        "四十四",
+        "六十",
+        "四十六"
+      ],
+      "question": "64的正确读法是哪一项？",
+      "type": "choice",
+      "id": 29003,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "按照题目给出的排列方法，同一竖列向下每格增加10，26下面应是36，不是27。",
+      "knowledge_point": "百数表与数的规律",
+      "options": [],
+      "question": "把1到100按每行10个数排列，第一行从左到右是1到10，第二行是11到20，其余依次排列。判断：26正下方紧挨着的数是27。",
+      "type": "true_false",
+      "id": 29004,
+      "score": 10
+    },
+    {
+      "answer": "60",
+      "difficulty": 2,
+      "explanation": "10个10个地数：10、20、30、40、50、60，6组共有60枚。",
+      "knowledge_point": "分组数数与估数",
+      "options": [],
+      "question": "纽扣已经分成6组，每组10枚，没有剩余。一共有多少枚纽扣？以枚为单位，填整数。",
+      "type": "calculation",
+      "id": 29005,
+      "score": 10
+    },
+    {
+      "answer": "100",
+      "difficulty": 1,
+      "explanation": "6个十加4个十是10个十，也就是100。",
+      "knowledge_point": "整十数加减整十数",
+      "options": [],
+      "question": "计算：60＋40的结果是多少？填整数。",
+      "type": "calculation",
+      "id": 29006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

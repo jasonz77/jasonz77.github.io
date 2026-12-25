@@ -1,0 +1,89 @@
+{
+  "id": "english-g5down-u4-kp20",
+  "title": "序数词拼写",
+  "bookId": "english-g5down",
+  "unitNumber": 4,
+  "unitTitle": "When is the art show?",
+  "kpIndex": 19,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "third",
+      "difficulty": 2,
+      "explanation": "3rd 的完整拼写是 third。",
+      "knowledge_point": "序数词拼写",
+      "options": [],
+      "question": "The sports meet is on October ___ (3rd).",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 17
+    },
+    {
+      "answer": "first",
+      "difficulty": 1,
+      "explanation": "1st 的完整拼写是 first。它是特殊拼写，不是 oneth。",
+      "knowledge_point": "序数词拼写",
+      "options": [],
+      "question": "New Year's Day is on January ___ (1st).",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 122
+    },
+    {
+      "answer": "fourth",
+      "difficulty": 1,
+      "explanation": "4th 写作 fourth，在基数词 four 后加 th。",
+      "knowledge_point": "序数词拼写",
+      "options": [],
+      "question": "My birthday is on May ___ (4th).",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 123
+    },
+    {
+      "answer": "fifth",
+      "difficulty": 2,
+      "explanation": "5th 写作 fifth。five 变为序数词时，要把 ve 改为 f，再加 th。",
+      "knowledge_point": "序数词拼写",
+      "options": [],
+      "question": "Amy finished in ___ place (5th).",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 124
+    },
+    {
+      "answer": "eighth",
+      "difficulty": 2,
+      "explanation": "8th 写作 eighth。注意拼写中有 gh，再加 t h。",
+      "knowledge_point": "序数词拼写",
+      "options": [],
+      "question": "Our classroom is on the ___ floor (8th).",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 125
+    },
+    {
+      "answer": "twentieth",
+      "difficulty": 3,
+      "explanation": "20th 写作 twentieth。twenty 变序数词时，先把 y 改为 ie，再加 th。",
+      "knowledge_point": "序数词拼写",
+      "options": [],
+      "question": "The school library opened on September ___ (20th).",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 126
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把序数词写成基数词，如把 fifth 写成 five。",
+      "忘记 first、second、third 的特殊拼写。",
+      "把以 -ve 结尾的基数词变成序数词时，误写为直接加 th；如 five 应变为 fifth。",
+      "拼写整十序数词时，忘记把 y 改为 ie，如 twentieth。"
+    ],
+    "core_concept": "序数词表示次序，常用于日期、名次和楼层等。许多序数词由基数词加 -th 构成，但 first、second、third 的拼写特殊；以 -ve 结尾的 five、twelve 等拼写变化较大；以辅音字母加 y 结尾的整十数要先把 y 改为 ie，再加 th。",
+    "key_formula": "常见规律：基数词 + th → 序数词；first、second、third 特殊记；five → fifth，twelve → twelfth；twenty → twentieth。",
+    "point": "序数词拼写",
+    "tips": "可以把容易出错的词成组记忆：one—first，two—second，three—third；five—fifth，eight—eighth，nine—ninth；twelve—twelfth，twenty—twentieth。写日期时，先读括号中的数字，再写出对应的序数词。"
+  }
+}

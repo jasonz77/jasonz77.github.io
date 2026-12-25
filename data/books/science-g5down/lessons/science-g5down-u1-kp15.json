@@ -1,0 +1,101 @@
+{
+  "id": "science-g5down-u1-kp15",
+  "title": "光合作用",
+  "bookId": "science-g5down",
+  "unitNumber": 1,
+  "unitTitle": "生物与环境",
+  "kpIndex": 14,
+  "kpTotal": 28,
+  "questions": [
+    {
+      "answer": "有水的方向",
+      "difficulty": 2,
+      "explanation": "植物的根具有向水性，会朝着水分较充足的方向生长，以获取生长所需的水。这是根的生长特性，并不是光合作用本身。",
+      "knowledge_point": "光合作用",
+      "options": [
+        "有水的方向",
+        "有光的方向",
+        "空气充足的方向",
+        "垂直向上"
+      ],
+      "question": "绿豆芽的根会朝着什么方向生长？（ ）",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "光合作用利用光能，将水和二氧化碳转化成植物生长所需的养分，并释放氧气。",
+      "knowledge_point": "光合作用",
+      "options": [
+        "A. 水和二氧化碳",
+        "B. 养分和氧气",
+        "C. 阳光和水",
+        "D. 土壤和空气"
+      ],
+      "question": "绿色植物进行光合作用后，主要会产生什么？（ ）",
+      "score": 5,
+      "type": "choice",
+      "id": 100
+    },
+    {
+      "answer": "光",
+      "difficulty": 1,
+      "explanation": "植物需要光能进行光合作用，叶片中的叶绿素能帮助植物利用光能。",
+      "knowledge_point": "光合作用",
+      "options": [],
+      "question": "绿色植物进行光合作用需要利用____能。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 101
+    },
+    {
+      "answer": "二氧化碳",
+      "difficulty": 2,
+      "explanation": "植物进行光合作用时，会从空气中获得二氧化碳，并利用它与水制造养分。",
+      "knowledge_point": "光合作用",
+      "options": [],
+      "question": "光合作用的一种重要原料是水，另一种重要原料是____。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 102
+    },
+    {
+      "answer": "√",
+      "difficulty": 1,
+      "explanation": "光合作用会释放氧气，因此绿色植物能为周围环境补充氧气。",
+      "knowledge_point": "光合作用",
+      "options": [
+        "√",
+        "×"
+      ],
+      "question": "绿色植物进行光合作用时会释放氧气。（ ）",
+      "score": 5,
+      "type": "true_false",
+      "id": 103
+    },
+    {
+      "answer": "养分和氧气",
+      "difficulty": 2,
+      "explanation": "光合作用把水和二氧化碳转化成植物生长所需的养分，同时释放氧气。",
+      "knowledge_point": "光合作用",
+      "options": [],
+      "question": "补全句子：植物利用光能，把水和二氧化碳转化成____，并释放____。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 104
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为植物只要有阳光就能进行光合作用，忽略水和二氧化碳也是重要条件。",
+      "把光合作用误认为植物只吸收养分、不制造养分。",
+      "认为植物的根朝着有光的方向生长；根通常具有向水性和向地性。"
+    ],
+    "core_concept": "光合作用是绿色植物利用光能，把水和二氧化碳转化成自身生长所需的养分，并释放氧气的过程。叶片中的叶绿素能帮助植物利用光能。",
+    "key_formula": "水＋二氧化碳——（光照、叶绿素）→ 养分（主要是糖类）＋氧气",
+    "point": "光合作用",
+    "tips": "可以把植物想象成用阳光工作的“小工厂”：根吸收水，叶片从空气中获得二氧化碳，叶绿素利用光能制造养分，并释放氧气。学习时可分别记住光合作用的条件、原料和产物。植物的根朝水生长属于向水性，与光合作用的过程不是一回事。"
+  }
+}

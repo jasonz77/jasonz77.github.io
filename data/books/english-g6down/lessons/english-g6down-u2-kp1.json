@@ -1,0 +1,98 @@
+{
+  "id": "english-g6down-u2-kp1",
+  "title": "动词过去式的规则变化",
+  "bookId": "english-g6down",
+  "unitNumber": 2,
+  "unitTitle": "Unit 2 Last weekend",
+  "kpIndex": 0,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "cleaned",
+      "difficulty": 1,
+      "explanation": "clean不属于特殊结尾，规则动词通常直接加-ed，变为cleaned。",
+      "knowledge_point": "动词过去式的规则变化",
+      "options": [],
+      "question": "把动词clean变成过去式：Yesterday, we ____ the classroom.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 24
+    },
+    {
+      "answer": "lived",
+      "difficulty": 1,
+      "explanation": "live以不发音的字母e结尾，因此只加-d，变为lived。",
+      "knowledge_point": "动词过去式的规则变化",
+      "options": [],
+      "question": "把动词live变成过去式：My grandparents ____ in this house ten years ago.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 25
+    },
+    {
+      "answer": "studied",
+      "difficulty": 2,
+      "explanation": "Study以辅音字母加y结尾，变过去式时先把y改为i，再加-ed，因此是studied。",
+      "knowledge_point": "动词过去式的规则变化",
+      "options": [
+        "studied",
+        "studyed",
+        "studid",
+        "studies"
+      ],
+      "question": "选择正确的过去式：study → ____",
+      "score": 1,
+      "type": "choice",
+      "id": 26
+    },
+    {
+      "answer": "stopped",
+      "difficulty": 2,
+      "explanation": "stop是重读闭音节单音节词，末尾为“辅音-元音-辅音”，所以双写末尾的p，再加-ed。",
+      "knowledge_point": "动词过去式的规则变化",
+      "options": [],
+      "question": "把动词stop变成过去式：The bus ____ near the school yesterday.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 27
+    },
+    {
+      "answer": "played",
+      "difficulty": 2,
+      "explanation": "play以元音字母a+y结尾，不把y改成i，直接加-ed，变为played。",
+      "knowledge_point": "动词过去式的规则变化",
+      "options": [
+        "plaied",
+        "played",
+        "playd"
+      ],
+      "question": "动词play的过去式是哪一个？",
+      "score": 1,
+      "type": "choice",
+      "id": 28
+    },
+    {
+      "answer": "went",
+      "difficulty": 2,
+      "explanation": "go的过去式是went，属于不规则变化，不按规则加-ed。",
+      "knowledge_point": "动词过去式的规则变化",
+      "options": [],
+      "question": "填入go的过去式：We ____ to the park last Sunday.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 29
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "辅音字母+y结尾的动词，常先把y改成i，再加-ed，如study→studied；元音字母+y结尾则直接加-ed，如play→played。",
+      "以不发音的字母e结尾的动词，只加-d，如live→lived。",
+      "部分以“辅音字母+元音字母+辅音字母”结尾的重读单音节动词，要双写末尾辅音字母再加-ed，如stop→stopped。",
+      "并非所有动词都按规则变化；不规则动词需单独记忆，如go→went。"
+    ],
+    "core_concept": "规则动词的过去式通常通过在动词原形后加词尾构成，用来表示过去发生的动作或状态。",
+    "key_formula": "一般情况：动词原形+ed（work→worked）；以不发音的e结尾：+d（live→lived）；辅音字母+y结尾：变y为i再+ed（study→studied）；重读闭音节且末尾为“辅音-元音-辅音”时：双写末尾辅音字母再+ed（stop→stopped）。",
+    "point": "动词过去式的规则变化",
+    "tips": "先看动词结尾，再判断适用哪条规则：一般加-ed；以不发音的e结尾加-d；辅音字母+y结尾改y为i再加-ed；符合重读闭音节条件时双写末尾辅音字母再加-ed。注意区分规则动词和不规则动词。"
+  }
+}

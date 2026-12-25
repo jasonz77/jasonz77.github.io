@@ -1,0 +1,98 @@
+{
+  "id": "english-g4down-u1-kp3",
+  "title": "确认场所的一般疑问句",
+  "bookId": "english-g4down",
+  "unitNumber": 1,
+  "unitTitle": "My school",
+  "kpIndex": 2,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "Do you have...? 的否定回答是 No, I don't.；如果回答者代表一个集体，也可以说 No, we don't。",
+      "knowledge_point": "确认场所的一般疑问句",
+      "options": [],
+      "question": "Do you have a library? 的否定回答是 'No, I don't.'",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "it is",
+      "difficulty": 1,
+      "explanation": "Is this...? 的肯定简短回答是 Yes, it is.，用 it 指代 this。",
+      "knowledge_point": "确认场所的一般疑问句",
+      "options": [
+        "it is",
+        "it isn't",
+        "this is",
+        "is it"
+      ],
+      "question": "Is this the music room? Yes, ________.",
+      "score": 5,
+      "type": "choice",
+      "id": 11
+    },
+    {
+      "answer": "Yes, we do",
+      "difficulty": 3,
+      "explanation": "We have one 表示“我们有一间”，所以前面的回答应为肯定形式 Yes, we do.。",
+      "knowledge_point": "确认场所的一般疑问句",
+      "options": [
+        "No",
+        "Yes, we do",
+        "Yes, we don't",
+        "No, we do"
+      ],
+      "question": "Do you have a music room? ________. We have one.",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "isn't",
+      "difficulty": 2,
+      "explanation": "Is that...? 的否定简短回答是 No, it isn't.。",
+      "knowledge_point": "确认场所的一般疑问句",
+      "options": [],
+      "question": "Is that the art room? No, it ________.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 19
+    },
+    {
+      "answer": "Yes, it is.",
+      "difficulty": 1,
+      "explanation": "Is that...? 询问“那是……吗？”，肯定回答用 Yes, it is.。",
+      "knowledge_point": "确认场所的一般疑问句",
+      "options": [],
+      "question": "Is that the library? Yes, ________.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 24
+    },
+    {
+      "answer": "No, we don't",
+      "difficulty": 2,
+      "explanation": "Do you have...? 的否定简短回答用 No, we don't.。",
+      "knowledge_point": "确认场所的一般疑问句",
+      "options": [],
+      "question": "Do you have a computer room? No, ________.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 25
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "回答 Is this/that...? 时用 it 作答，不要用 this 或 that。",
+      "回答 Do you have...? 时用 do 或 don't，不要用 is 或 isn't。",
+      "Yes 后面接肯定形式，No 后面接否定形式。"
+    ],
+    "core_concept": "确认场所时，可以用 Is this/that the...? 询问“这是/那是……吗？”，也可以用 Do you have a...? 询问“你们有……吗？”。",
+    "key_formula": "Is this/that the + 场所名称? — Yes, it is. / No, it isn't.；Do you have a + 场所名称? — Yes, we do. / No, we don't.",
+    "point": "确认场所的一般疑问句",
+    "tips": "先看疑问句开头：Is 开头，回答用 it is 或 it isn't；Do you have 开头，回答用 we do 或 we don't。"
+  }
+}

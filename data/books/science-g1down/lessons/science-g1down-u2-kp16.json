@@ -1,0 +1,110 @@
+{
+  "id": "science-g1down-u2-kp16",
+  "title": "动物的运动方式",
+  "bookId": "science-g1down",
+  "unitNumber": 2,
+  "unitTitle": "动物",
+  "kpIndex": 15,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "蛞蝓（鼻涕虫）",
+      "difficulty": 1,
+      "explanation": "蛞蝓和蜗牛主要靠身体腹面爬行，运动方式相似。",
+      "knowledge_point": "动物的运动方式",
+      "options": [
+        "蜻蜓",
+        "蛞蝓（鼻涕虫）",
+        "金鱼",
+        "小猫"
+      ],
+      "question": "下列动物中，运动方式和蜗牛最像的是：",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "飞行",
+      "difficulty": 1,
+      "explanation": "蜻蜓用翅膀在空中飞行。",
+      "knowledge_point": "动物的运动方式",
+      "options": [
+        "游泳",
+        "飞行",
+        "爬行",
+        "跳跃"
+      ],
+      "question": "蜻蜓主要用什么方式运动？",
+      "score": 5,
+      "type": "choice",
+      "id": 98
+    },
+    {
+      "answer": "游泳",
+      "difficulty": 1,
+      "explanation": "金鱼生活在水中，主要靠鱼鳍和身体摆动游泳。",
+      "knowledge_point": "动物的运动方式",
+      "options": [
+        "奔跑",
+        "飞行",
+        "游泳",
+        "爬行"
+      ],
+      "question": "金鱼在水中主要怎样运动？",
+      "score": 5,
+      "type": "choice",
+      "id": 99
+    },
+    {
+      "answer": "行走和奔跑",
+      "difficulty": 1,
+      "explanation": "小猫用四条腿行走，也能奔跑。",
+      "knowledge_point": "动物的运动方式",
+      "options": [
+        "行走和奔跑",
+        "飞行和游泳",
+        "爬行和滑行",
+        "跳跃和飞行"
+      ],
+      "question": "小猫常用什么方式在地面上移动？",
+      "score": 5,
+      "type": "choice",
+      "id": 100
+    },
+    {
+      "answer": "爬行",
+      "difficulty": 1,
+      "explanation": "蜗牛用身体腹面贴着地面缓慢移动，这种方式叫爬行。",
+      "knowledge_point": "动物的运动方式",
+      "options": [],
+      "question": "蜗牛主要靠身体腹面移动，这种运动方式是________。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 101
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "有些动物能够用不止一种方式运动，例如小猫可以行走，也可以奔跑。",
+      "knowledge_point": "动物的运动方式",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "有些动物可以用多种方式运动。",
+      "score": 5,
+      "type": "true_false",
+      "id": 102
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为动物只能用一种方式运动。",
+      "把相似的运动方式和相同的运动方式混为一谈。"
+    ],
+    "core_concept": "不同动物的运动方式各有特点。动物会根据身体结构和生活环境，采用爬行、行走、奔跑、跳跃、飞行、游泳等方式运动；有些动物还能用多种方式运动。",
+    "key_formula": "观察动物的身体特点和运动表现，可以判断它的运动方式。",
+    "point": "动物的运动方式",
+    "tips": "观察时要注意动物实际的运动表现，不要只凭外形猜测。同一种动物也可能会有不止一种运动方式。"
+  }
+}

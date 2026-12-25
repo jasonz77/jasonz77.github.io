@@ -1,0 +1,97 @@
+{
+  "id": "science-g1up-u2-kp10",
+  "title": "校园植物调查",
+  "bookId": "science-g1up",
+  "unitNumber": 2,
+  "unitTitle": "校园里的植物",
+  "kpIndex": 9,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "站在树下仰望",
+      "difficulty": 1,
+      "explanation": "站在安全的位置观察高树，不爬树也不伤害树木。",
+      "knowledge_point": "校园植物调查",
+      "options": [
+        "爬到树顶看",
+        "站在树下仰望",
+        "把树砍倒看",
+        "闭上眼想象"
+      ],
+      "question": "我们要观察一棵很高的树，最好的方法是？",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "1",
+      "difficulty": 1,
+      "explanation": "可以先选一个地点，例如花坛，仔细观察并记录那里的植物，再逐步调查其他地点。",
+      "knowledge_point": "校园植物调查",
+      "options": [],
+      "question": "我们在校园里观察了（___）个不同地点的植物。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 19
+    },
+    {
+      "answer": "看叶子的形状和颜色，并把发现画下来或写下来",
+      "difficulty": 1,
+      "explanation": "观察叶子的样子并及时记录，可以帮助我们记住植物的特点。",
+      "knowledge_point": "校园植物调查",
+      "options": [],
+      "question": "调查校园植物时，想知道叶子是什么样的，可以怎么观察？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 72
+    },
+    {
+      "answer": "×",
+      "difficulty": 1,
+      "explanation": "随意采摘会伤害花草。我们可以留在原地观察和记录。",
+      "knowledge_point": "校园植物调查",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "为了观察校园里的花，我们可以把花摘下来带回教室。",
+      "score": 5,
+      "type": "true_false",
+      "id": 73
+    },
+    {
+      "answer": "花坛旁",
+      "difficulty": 1,
+      "explanation": "记录植物生长的地点和附近环境，可以帮助我们了解它在哪里生长。",
+      "knowledge_point": "校园植物调查",
+      "options": [],
+      "question": "小明看到一棵植物长在花坛旁。他可以把植物生长的地点记录为（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 74
+    },
+    {
+      "answer": "先观察整体，再靠近观察叶子等细节；不采摘植物，并记录它生长的地点。",
+      "difficulty": 2,
+      "explanation": "从整体到局部能帮助我们有条理地观察；不损伤植物并记录环境，是校园植物调查的好方法。",
+      "knowledge_point": "校园植物调查",
+      "options": [],
+      "question": "请说出调查花坛里一株植物时，两种安全又有用的做法。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 75
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "采摘花草带回去观察，可能伤害植物；应尽量在原地观察。",
+      "只记录植物的样子，不记录它生长的地点和周围环境。",
+      "观察时只看不记录，回去后容易忘记细节。",
+      "为了闻或摸而随意接触不认识的植物。"
+    ],
+    "core_concept": "校园植物调查是到校园里实地观察植物，了解植物的样子、生长地点和周围环境，并把发现记录下来。",
+    "key_formula": "观察与记录 = 看 + 闻（先确认安全）+ 摸（先确认安全）+ 测量 + 记录环境",
+    "point": "校园植物调查",
+    "tips": "先选择安全的小区域，再从远到近、从整体到局部观察。可以记录植物的叶子、茎、花或果实，以及它生长在哪里、附近有什么。不要采摘或损伤植物；不认识的植物不要闻、摸或品尝。"
+  }
+}

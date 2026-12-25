@@ -1,0 +1,95 @@
+{
+  "id": "science-g5down-u1-kp27",
+  "title": "生态系统概念",
+  "bookId": "science-g5down",
+  "unitNumber": 1,
+  "unitTitle": "生物与环境",
+  "kpIndex": 26,
+  "kpTotal": 28,
+  "questions": [
+    {
+      "answer": "生产者",
+      "difficulty": 2,
+      "explanation": "植物能利用阳光、水和二氧化碳制造有机物，为自己和其他生物提供食物，因此在生态系统中通常充当生产者。",
+      "knowledge_point": "生态系统概念",
+      "options": [],
+      "question": "植物在生态系统中充当的角色被称为（ ）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "生物与它们周围的非生物环境相互作用、相互影响",
+      "difficulty": 2,
+      "explanation": "生态系统不是单独的生物或环境，而是一定区域内生物和非生物环境共同组成、彼此影响的整体。",
+      "knowledge_point": "生态系统概念",
+      "options": [],
+      "question": "生态系统是一定区域内的（ ）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 159
+    },
+    {
+      "answer": "A",
+      "difficulty": 2,
+      "explanation": "池塘中有鱼、植物等生物，也有水、阳光和泥土等非生物环境，这些因素相互联系，构成一个生态系统。",
+      "knowledge_point": "生态系统概念",
+      "options": [
+        "A. 池塘",
+        "B. 一条鱼",
+        "C. 一块石头",
+        "D. 一片树叶"
+      ],
+      "question": "下面哪一项最能作为一个生态系统的例子？",
+      "score": 5,
+      "type": "choice",
+      "id": 160
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "生态系统既包括生物，也包括水、空气、阳光和土壤等非生物环境。",
+      "knowledge_point": "生态系统概念",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "生态系统只由动物和植物等生物组成。",
+      "score": 5,
+      "type": "true_false",
+      "id": 161
+    },
+    {
+      "answer": "分解者",
+      "difficulty": 2,
+      "explanation": "细菌和许多真菌能分解生物遗体和排泄物，使其中的物质回到环境中，因此通常属于分解者。",
+      "knowledge_point": "生态系统概念",
+      "options": [],
+      "question": "细菌和许多真菌能分解生物遗体，它们通常被称为（ ）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 162
+    },
+    {
+      "answer": "相互联系、相互影响",
+      "difficulty": 3,
+      "explanation": "森林中的树木、昆虫和鸟类等生物会受阳光、水和土壤等环境影响；生物的生长和活动也会影响周围环境，因此生态系统中的各部分彼此联系、相互影响。",
+      "knowledge_point": "生态系统概念",
+      "options": [],
+      "question": "森林里既有生物，也有阳光、水和土壤等环境因素。它们之间的关系可以用“（ ）”来概括。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 163
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把生态系统只理解为生物的集合，忽略阳光、水、空气和土壤等非生物因素。",
+      "认为一个地方只要有生物就是完整的生态系统，没有考虑生物与环境之间的联系。"
+    ],
+    "core_concept": "生态系统是指在一定区域内，生物与它们周围的非生物环境相互作用、相互影响而形成的统一整体。池塘、森林和草原都可以是生态系统。",
+    "key_formula": "生态系统＝一定区域内的生物＋非生物环境＋它们之间的相互作用",
+    "point": "生态系统概念",
+    "tips": "判断一个区域是不是生态系统，可以想一想：这里有哪些生物？有哪些非生物环境？它们之间是否有相互联系和影响？植物能制造有机物，通常是生产者；动物不能自己制造食物，通常是消费者；细菌和真菌等能分解生物遗体和排泄物，通常是分解者。"
+  }
+}

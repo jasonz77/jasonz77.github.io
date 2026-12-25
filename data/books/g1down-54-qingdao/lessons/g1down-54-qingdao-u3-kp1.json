@@ -1,0 +1,109 @@
+{
+  "id": "g1down-54-qingdao-u3-kp1",
+  "title": "认识五种平面图形",
+  "bookId": "g1down-54-qingdao",
+  "unitNumber": 3,
+  "unitTitle": "三 牧童——认识图形",
+  "kpIndex": 0,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "圆",
+      "difficulty": 1,
+      "explanation": "圆的边界是圆圆的曲线，没有直边。",
+      "knowledge_point": "认识五种平面图形",
+      "options": [
+        "正方形",
+        "圆",
+        "三角形",
+        "长方形"
+      ],
+      "question": "哪一种图形的边界是圆圆的曲线，没有直边？",
+      "type": "choice",
+      "id": 30001,
+      "score": 10
+    },
+    {
+      "answer": "三角形",
+      "difficulty": 1,
+      "explanation": "三条直边首尾相接围成三角形。",
+      "knowledge_point": "认识五种平面图形",
+      "options": [
+        "长方形",
+        "正方形",
+        "三角形",
+        "圆"
+      ],
+      "question": "一个封闭图形由三条直边首尾相接围成，它是什么图形？",
+      "type": "choice",
+      "id": 30002,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "转动只改变摆放方向，不改变图形名称。",
+      "knowledge_point": "认识五种平面图形",
+      "options": [],
+      "question": "判断：把三角形纸片转一个方向，它就不再是三角形。",
+      "type": "true_false",
+      "id": 30003,
+      "score": 10
+    },
+    {
+      "answer": "平行四边形",
+      "difficulty": 2,
+      "explanation": "上下横边一样长，下面整体向右错开，左右边同向倾斜，形成教材中所认识的平行四边形。",
+      "knowledge_point": "认识五种平面图形",
+      "options": [
+        "三角形",
+        "长方形",
+        "平行四边形",
+        "圆"
+      ],
+      "question": "一个图形有四条直边：上、下两条边水平且一样长，下边比上边整体向右错开一小段；连接它们左端和右端的两条边都向右下方倾斜。它是什么图形？",
+      "type": "choice",
+      "id": 30004,
+      "score": 10
+    },
+    {
+      "answer": "长方形",
+      "difficulty": 1,
+      "explanation": "两长两短，四个角都方正，是这里要辨认的长方形。",
+      "knowledge_point": "认识五种平面图形",
+      "options": [
+        "正方形",
+        "长方形",
+        "圆",
+        "三角形"
+      ],
+      "question": "一个图形有四条直边，上、下两条一样长，左、右两条一样短，四个角都像课本封面的角一样方正。它是什么图形？",
+      "type": "choice",
+      "id": 30005,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "图形的大小不同，不影响它们都属于圆。",
+      "knowledge_point": "认识五种平面图形",
+      "options": [],
+      "question": "判断：一个大圆和一个小圆虽然大小不同，但它们的形状名称都是圆。",
+      "type": "true_false",
+      "id": 30006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只根据长长的、尖尖的等单一印象判断图形。",
+      "把图形转动后的摆放方向当成形状变化。",
+      "把长方形转斜就认作课本中斜斜的平行四边形。",
+      "认为大小不同的同类图形名称也不同。"
+    ],
+    "core_concept": "本单元认识长方形、正方形、平行四边形、三角形和圆。三角形有三条直边；圆的边界圆圆的，没有直边；长方形、正方形和平行四边形都要结合完整外形辨认。长方形和正方形的角像课本封面的角一样方正。图形只改变大小或摆放方向，名称不变。",
+    "key_formula": "",
+    "point": "认识五种平面图形",
+    "tips": "先看完整边界，再比较边的条数和整体形状。辨认四边的图形时，不能只凭向一侧倾斜或长长的来判断，要看边怎样相接。"
+  }
+}

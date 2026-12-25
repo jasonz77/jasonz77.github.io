@@ -1,0 +1,96 @@
+{
+  "id": "english-g3down-u4-kp4",
+  "title": "方位介词辨析",
+  "bookId": "english-g3down",
+  "unitNumber": 4,
+  "unitTitle": "Where is my car?",
+  "kpIndex": 3,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "under 表示“在……下面”，desk 表示“课桌”，所以 under the desk 是“在课桌下面”。",
+      "knowledge_point": "方位介词辨析",
+      "options": [],
+      "question": "'under the desk' 的中文意思是'在桌子下面'。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "in 表示“在……里面”，所以“在盒子里”是 in the box。",
+      "knowledge_point": "方位介词辨析",
+      "options": [
+        "A. on the box",
+        "B. in the box",
+        "C. behind the box"
+      ],
+      "question": "“在盒子里面”用英语怎么说？",
+      "score": 2,
+      "type": "choice",
+      "id": 42
+    },
+    {
+      "answer": "under",
+      "difficulty": 1,
+      "explanation": "under 表示“在……下面”。",
+      "knowledge_point": "方位介词辨析",
+      "options": [],
+      "question": "The ball is ___ the chair. 球在椅子下面。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 43
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "on 表示“在……上面”，behind 表示“在……后面”，两者意思不同。",
+      "knowledge_point": "方位介词辨析",
+      "options": [],
+      "question": "'behind the door' 的意思是“在门上面”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 44
+    },
+    {
+      "answer": "next to",
+      "difficulty": 2,
+      "explanation": "next to 表示“在……旁边”，所以句子说书包在椅子旁边。",
+      "knowledge_point": "方位介词辨析",
+      "options": [],
+      "question": "The schoolbag is ___ the chair. 书包在椅子旁边。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 45
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "on 表示物品在某个表面上，因此“书在桌子上”是 The book is on the desk.",
+      "knowledge_point": "方位介词辨析",
+      "options": [
+        "A. The book is in the desk.",
+        "B. The book is on the desk.",
+        "C. The book is under the desk."
+      ],
+      "question": "哪句话表示“书在桌子上”？",
+      "score": 2,
+      "type": "choice",
+      "id": 46
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "混淆 in 和 on：in 表示在里面，on 表示在……上面。",
+      "把 under 和 behind 混淆：under 表示在下面，behind 表示在后面。",
+      "表达方位时忘记在名词前加 the 或其他限定词。"
+    ],
+    "core_concept": "方位介词用来说明人或物所在的位置。常见的有 in（在里面）、on（在……上面）、under（在……下面）、behind（在……后面）和 next to（在……旁边）。",
+    "key_formula": "人或物 + be动词 + 方位介词 + 地点名词。例：The cat is under the chair.（猫在椅子下面。）",
+    "point": "方位介词辨析",
+    "tips": "可以想象一个物品和一个盒子的位置来记忆：在盒子里是 in，在盒子上是 on，在盒子下是 under，在盒子后是 behind，在盒子旁是 next to。"
+  }
+}

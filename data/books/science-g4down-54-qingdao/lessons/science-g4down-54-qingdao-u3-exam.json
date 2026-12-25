@@ -1,0 +1,98 @@
+{
+  "id": "science-g4down-54-qingdao-u3-exam",
+  "title": "第 3 单元挑战",
+  "bookId": "science-g4down-54-qingdao",
+  "unitNumber": 3,
+  "unitTitle": "第三单元 春夏星空",
+  "kpIndex": 4,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "保留原记录，注明云层遮挡，并按计划继续观察",
+      "difficulty": 2,
+      "explanation": "连续观察应如实记录。因云层遮挡未看清星星时，应注明原因，不能补画未经观察的位置，也不必删除其他日期的有效记录。",
+      "knowledge_point": "春夏星空复习与评价",
+      "options": [
+        "把没有看清的星全部记作已经消失",
+        "照着前一天的记录补画当天的星星",
+        "删除此前所有清楚的观察记录",
+        "保留原记录，注明云层遮挡，并按计划继续观察"
+      ],
+      "question": "小组计划连续一周每天20:00观察同一星座，第三晚因云层遮挡没有看清。怎样处理这次记录最合理？",
+      "type": "choice",
+      "id": 39001,
+      "score": 10
+    },
+    {
+      "answer": "乙星",
+      "difficulty": 2,
+      "explanation": "视星等数值越大，星看起来越暗。四个数值中，0最小，因此乙星看起来最亮。",
+      "knowledge_point": "8 看星空",
+      "options": [
+        "丁星",
+        "丙星",
+        "甲星",
+        "乙星"
+      ],
+      "question": "四颗星的视星等分别为：甲星2等、乙星0等、丙星4等、丁星3等。按视星等数值越大、星越暗的规律，哪颗星看起来最亮？",
+      "type": "choice",
+      "id": 39002,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "绕北极星逆时针转动是从地面观察北天星空时呈现的现象，不能据此认定这些恒星实际绕北极星公转。",
+      "knowledge_point": "10 夏季星空",
+      "options": [],
+      "question": "从地面观察到北天其他星呈绕北极星逆时针转动的现象，就能认定这些恒星实际都绕北极星公转。",
+      "type": "true_false",
+      "id": 39003,
+      "score": 10
+    },
+    {
+      "answer": "狮子座",
+      "difficulty": 1,
+      "explanation": "本课介绍春季显著星座时，除北方的大熊座、小熊座外，还介绍了面向南方可见的狮子座。",
+      "knowledge_point": "9 春季星空",
+      "options": [
+        "天琴座",
+        "天鹰座",
+        "狮子座",
+        "天蝎座"
+      ],
+      "question": "本单元介绍的春季星空中，面向南方还能观察到哪个显著星座？",
+      "type": "choice",
+      "id": 39004,
+      "score": 10
+    },
+    {
+      "answer": "开阳",
+      "difficulty": 2,
+      "explanation": "比较题干提供的距离，78光年最小，因此四颗星中开阳到地球最近。这是读取和比较资料，不需要进行星体运行计算。",
+      "knowledge_point": "9 春季星空",
+      "options": [
+        "瑶光",
+        "开阳",
+        "天枢",
+        "天璇"
+      ],
+      "question": "一份北斗七星模型资料给出：天枢到地球124光年，天璇79光年，开阳78光年，瑶光101光年。只比较这四颗星，哪颗到地球最近？",
+      "type": "choice",
+      "id": 39005,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "本课所说的“大火星”是天蝎座中的红色亮星心宿二，不是行星火星。",
+      "knowledge_point": "10 夏季星空",
+      "options": [],
+      "question": "夏季星空中，天蝎座的心宿二又叫“大火星”，所以心宿二就是行星火星。",
+      "type": "true_false",
+      "id": 39006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

@@ -1,0 +1,100 @@
+{
+  "id": "english-g5down-u6-kp22",
+  "title": "词汇翻译",
+  "bookId": "english-g5down",
+  "unitNumber": 6,
+  "unitTitle": "Work quietly!",
+  "kpIndex": 21,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "保持整洁",
+      "difficulty": 1,
+      "explanation": "“keep clean”表示“保持整洁”，注意不要与“keep quiet”（保持安静）混淆。",
+      "knowledge_point": "词汇翻译",
+      "options": [
+        "保持安静",
+        "保持整洁",
+        "轮流",
+        "给我看看"
+      ],
+      "question": "短语“keep clean”的意思是什么？",
+      "score": 5,
+      "type": "choice",
+      "id": 20
+    },
+    {
+      "answer": "保持安静",
+      "difficulty": 1,
+      "explanation": "keep quiet 的意思是“保持安静”。",
+      "knowledge_point": "词汇翻译",
+      "options": [],
+      "question": "请将 keep quiet 翻译成中文。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 129
+    },
+    {
+      "answer": "轮流",
+      "difficulty": 1,
+      "explanation": "take turns 表示“轮流”，例如轮流做某件事。",
+      "knowledge_point": "词汇翻译",
+      "options": [],
+      "question": "take turns 的中文意思是________。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 130
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "show me 的意思是“给我看看”，所以题干翻译正确。",
+      "knowledge_point": "词汇翻译",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "“show me”的意思是“给我看看”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 131
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "keep clean 表示“保持整洁”，因此应选择 B。",
+      "knowledge_point": "词汇翻译",
+      "options": [
+        "A. 轮流",
+        "B. 保持整洁",
+        "C. 给我看看",
+        "D. 保持安静"
+      ],
+      "question": "keep clean 的中文意思是什么？",
+      "score": 2,
+      "type": "choice",
+      "id": 132
+    },
+    {
+      "answer": "给我看看",
+      "difficulty": 2,
+      "explanation": "show me 由 show（展示、给……看）和 me（我）组成，短语意思是“给我看看”。",
+      "knowledge_point": "词汇翻译",
+      "options": [],
+      "question": "请将 show me 翻译成中文。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 133
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要只按单个单词逐字翻译短语，要结合短语的整体意思。",
+      "注意区分意思相近的短语，如 keep clean 是“保持整洁”，keep quiet 是“保持安静”。"
+    ],
+    "core_concept": "词汇翻译是把英语单词或短语的意思用恰当的中文表达出来。翻译短语时，应理解整体含义，并结合语境选择自然、准确的中文说法。",
+    "key_formula": "英语单词或短语 → 理解整体含义 → 联系语境 → 选择恰当的中文表达",
+    "point": "词汇翻译",
+    "tips": "先读完整短语，再回忆它的意思；遇到不熟悉的短语，可以联系熟悉的词语和句子情境来判断。"
+  }
+}

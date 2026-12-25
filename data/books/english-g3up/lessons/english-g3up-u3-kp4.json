@@ -1,0 +1,108 @@
+{
+  "id": "english-g3up-u3-kp4",
+  "title": "字母Ee至Ii的音形辨析",
+  "bookId": "english-g3up",
+  "unitNumber": 3,
+  "unitTitle": "Look at me!",
+  "kpIndex": 3,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "字母表中 f 的后面是 g。",
+      "knowledge_point": "字母Ee至Ii的音形辨析",
+      "options": [],
+      "question": "字母 'f' 的后面一个字母是 'g'。",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "e",
+      "difficulty": 1,
+      "explanation": "elephant 以字母 e 开头。",
+      "knowledge_point": "字母Ee至Ii的音形辨析",
+      "options": [
+        "f",
+        "e",
+        "g",
+        "h"
+      ],
+      "question": "单词 'elephant' 的首字母是：",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "ink",
+      "difficulty": 1,
+      "explanation": "ink 中的 i 通常读短音 /ɪ/；ice cream 中 i 读字母名称音 /aɪ/。green、red、blue 的首字母分别不是 i。",
+      "knowledge_point": "字母Ee至Ii的音形辨析",
+      "options": [
+        "ink",
+        "green",
+        "red",
+        "blue"
+      ],
+      "question": "哪个单词中的字母 'i' 发音与 'ice cream' 的首字母 i 不同？",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "G",
+      "difficulty": 1,
+      "explanation": "大写 G 的小写形式是 g。",
+      "knowledge_point": "字母Ee至Ii的音形辨析",
+      "options": [
+        "e",
+        "f",
+        "g",
+        "h"
+      ],
+      "question": "字母 G 的小写形式是：",
+      "score": 2,
+      "type": "choice",
+      "id": 26
+    },
+    {
+      "answer": "F",
+      "difficulty": 1,
+      "explanation": "E、F、G、H、I 按字母表顺序排列，G 前面是 F。",
+      "knowledge_point": "字母Ee至Ii的音形辨析",
+      "options": [],
+      "question": "在字母序列 E、F、G、H、I 中，G 前面的字母是 ____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 27
+    },
+    {
+      "answer": "H",
+      "difficulty": 1,
+      "explanation": "H 的字母名称读作 /eɪtʃ/，首音与单词 hat 的首字母 h 相对应。",
+      "knowledge_point": "字母Ee至Ii的音形辨析",
+      "options": [
+        "E",
+        "F",
+        "H",
+        "I"
+      ],
+      "question": "单词 'hat' 的首字母是：",
+      "score": 2,
+      "type": "choice",
+      "id": 28
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "容易混淆大写字母 E、F、G、H、I 的外形和顺序。",
+      "只记住字母名称，忽略字母在单词中的常见发音。",
+      "把字母 I 的名称音 /aɪ/ 和它在 ink 中的短音 /ɪ/ 混为一谈。"
+    ],
+    "core_concept": "认识并按顺序读写字母 E、F、G、H、I 的大小写；能在简单单词中辨认它们，并注意字母名称与字母在单词中的发音不同。",
+    "key_formula": "字母顺序：E, F, G, H, I；小写：e, f, g, h, i。字母名称分别为 /iː/, /ef/, /dʒiː/, /eɪtʃ/, /aɪ/。",
+    "point": "字母Ee至Ii的音形辨析",
+    "tips": "记顺序时可分段朗读“E, F, G, H, I”；看单词时先找首字母，再结合单词读音辨认。注意区分字母名称和字母在单词中的发音，例如 I 的名称音与 ink 中 i 的发音不同。"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "english-g3up-54-luke-u8-kp5",
+  "title": "Task 5 Read and act.",
+  "bookId": "english-g3up-54-luke",
+  "unitNumber": 8,
+  "unitTitle": "Review",
+  "kpIndex": 4,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "Two books.",
+      "difficulty": 1,
+      "explanation": "两本书用Two books.；Two book.单复数不正确，其他两项的数量或物品不符。",
+      "knowledge_point": "Task 5 Read and act.",
+      "options": [
+        "Two book.",
+        "Two books.",
+        "One book.",
+        "Two pens."
+      ],
+      "question": "捐赠盒里明确放着2本书。回答盒里书的数量，应选哪一项？",
+      "type": "choice",
+      "id": 80025,
+      "score": 10
+    },
+    {
+      "answer": "one book",
+      "difficulty": 1,
+      "explanation": "one后使用单数book；其他选项存在单复数错误或表示多本书。",
+      "knowledge_point": "Task 5 Read and act.",
+      "options": [
+        "one books",
+        "two book",
+        "one book",
+        "two books"
+      ],
+      "question": "登记“1本书”时，哪一组英语表达正确且数量相符？",
+      "type": "choice",
+      "id": 80026,
+      "score": 10
+    },
+    {
+      "answer": "books",
+      "difficulty": 2,
+      "explanation": "How many后用可数名词复数；题目要求询问书，因此选books，而不是pens。",
+      "knowledge_point": "Task 5 Read and act.",
+      "options": [
+        "book",
+        "pen",
+        "pens",
+        "books"
+      ],
+      "question": "要询问书的数量，请补全“How many ____?”。哪一项正确？",
+      "type": "choice",
+      "id": 80027,
+      "score": 10
+    },
+    {
+      "answer": "Three books and two pens.",
+      "difficulty": 2,
+      "explanation": "three对应三，two对应二；两类物品的数量都大于一，分别使用books和pens。其余选项有数量或单复数错误。",
+      "knowledge_point": "Task 5 Read and act.",
+      "options": [
+        "Three books and two pens.",
+        "Three book and two pens.",
+        "Three books and two pen.",
+        "Two books and three pens."
+      ],
+      "question": "一份捐赠记录写着“3本书、2支钢笔”。哪一项完整、正确地表达了这份记录？",
+      "type": "choice",
+      "id": 80028,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "Thank you!是表达感谢的礼貌用语，不负责说明具体数量。",
+      "knowledge_point": "Task 5 Read and act.",
+      "options": [],
+      "question": "接收捐赠用品时说“Thank you!”，是在表达感谢。",
+      "type": "true_false",
+      "id": 80029,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "one后应用单数pen，“1支钢笔”的正确词组是one pen。",
+      "knowledge_point": "Task 5 Read and act.",
+      "options": [],
+      "question": "捐赠清单上只有1支钢笔，把它写成“one pens”是正确的。",
+      "type": "true_false",
+      "id": 80030,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "在How many后使用book、pen等单数名词。",
+      "忽略数量，把one book写成one books，或把two pens写成two pen。",
+      "把Thank you!误认为询问数量的表达。"
+    ],
+    "core_concept": "在捐赠学习用品的场景中复习询问数量、报告数量和表达感谢。How many books?询问书的数量，How many pens?询问钢笔的数量。回答时让数词与名词单复数对应：one后用单数，数量大于一时book、pen分别用books、pens；and可连接两类物品。Thank you!用于表达感谢。",
+    "key_formula": "How many + 可数名词复数?；one + 单数名词；大于一的数量 + 复数名词；Thank you!",
+    "point": "Task 5 Read and act.",
+    "tips": "先核对是哪种物品、数量是多少，再选单复数。角色表演可先询问两类物品，再分别报告数量，最后表达感谢。"
+  }
+}

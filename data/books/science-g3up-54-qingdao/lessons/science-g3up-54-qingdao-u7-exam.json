@@ -1,0 +1,98 @@
+{
+  "id": "science-g3up-54-qingdao-u7-exam",
+  "title": "第 7 单元挑战",
+  "bookId": "science-g3up-54-qingdao",
+  "unitNumber": 7,
+  "unitTitle": "第七单元 仪器与制作",
+  "kpIndex": 4,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "量程为100 ml的量筒",
+      "difficulty": 2,
+      "explanation": "85 ml超过50 ml量筒的量程；100 ml量筒能够一次容纳并测量这些水。天平测质量，沙漏测时间。",
+      "knowledge_point": "量筒",
+      "options": [
+        "量程为100 ml的量筒",
+        "量程为50 ml的量筒",
+        "天平",
+        "沙漏"
+      ],
+      "question": "要一次量取85 ml水，不分次量取，下面哪种工具合适？",
+      "type": "choice",
+      "id": 79001,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "杯子形状不同，相同体积的水可能具有不同的液面高度，不能仅凭液面高低判断水量。",
+      "knowledge_point": "量筒",
+      "options": [],
+      "question": "一个细高杯和一个宽矮杯中都装有水，只要细高杯的液面更高，就一定说明细高杯里的水更多。",
+      "type": "true_false",
+      "id": 79002,
+      "score": 10
+    },
+    {
+      "answer": "23克",
+      "difficulty": 2,
+      "explanation": "称量前已调平，物品放左盘；称量平衡后，物体质量为砝码总质量加游码示数，即20＋3＝23克。其他三个数值均不符合相加规则。",
+      "knowledge_point": "天平",
+      "options": [
+        "17克",
+        "20克",
+        "23克",
+        "3克"
+      ],
+      "question": "一架托盘天平称量前已经正确调平。把物品放在左盘，右盘放总质量为20克的砝码，游码示数为3克时天平平衡。物品质量是多少？",
+      "type": "choice",
+      "id": 79003,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "只有一次恰好达到目标，不能说明每次都能达到目标。还应反复测试并记录，必要时改进。",
+      "knowledge_point": "沙漏",
+      "options": [],
+      "question": "自制沙漏只测试了一次，沙子恰好一分钟流完，就可以保证以后每次都准确计时一分钟。",
+      "type": "true_false",
+      "id": 79004,
+      "score": 10
+    },
+    {
+      "answer": "为跳绳活动计时",
+      "difficulty": 1,
+      "explanation": "经测试的沙漏可以用于活动计时，不能直接测出水的体积、物体的质量或面团内部结构。",
+      "knowledge_point": "沙漏",
+      "options": [
+        "为跳绳活动计时",
+        "观察面团内部的孔洞",
+        "称出面粉的质量",
+        "测出一杯水的体积"
+      ],
+      "question": "一个自制沙漏经过反复测试，沙子全部流完所需时间接近一分钟。下面哪项活动适合使用它？",
+      "type": "choice",
+      "id": 79005,
+      "score": 10
+    },
+    {
+      "answer": "酵母发酵产生的二氧化碳使面团膨大",
+      "difficulty": 2,
+      "explanation": "酵母菌使面团中的部分糖发酵，产生酒精和二氧化碳。其中二氧化碳气体使面团膨大并形成孔洞；其余解释不符合这一过程。",
+      "knowledge_point": "面团长大了",
+      "options": [
+        "酵母发酵产生的二氧化碳使面团膨大",
+        "只要盖住盆，任何面团都会自行产生大量气体",
+        "面粉在盆中变成了砝码",
+        "面团吸进了盆外的沙子"
+      ],
+      "question": "加入酵母的面团在发面过程中逐渐膨大，内部出现许多孔洞。下面哪种解释正确？",
+      "type": "choice",
+      "id": 79006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

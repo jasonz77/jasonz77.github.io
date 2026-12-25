@@ -1,0 +1,98 @@
+{
+  "id": "science-g4up-54-qingdao-u4-exam",
+  "title": "第 4 单元挑战",
+  "bookId": "science-g4up-54-qingdao",
+  "unitNumber": 4,
+  "unitTitle": "第四单元 消化与呼吸",
+  "kpIndex": 6,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "水、无机盐、维生素",
+      "difficulty": 1,
+      "explanation": "这三项都是营养成分。阳光、泥土不是营养成分；唾液、胃液、胆汁是帮助消化的液体，不是营养成分的分类。",
+      "knowledge_point": "15 食物的营养",
+      "options": [
+        "水、无机盐、维生素",
+        "淀粉、氧气、阳光",
+        "泥土、空气、矿物",
+        "唾液、胃液、胆汁"
+      ],
+      "question": "以下哪一组的三项全部属于食物中的营养成分？",
+      "type": "choice",
+      "id": 49001,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "食物残渣主要通过排便排出，不能说所有食物残渣都通过肺呼出。呼吸、排汗、排尿等还与排出代谢废物有关。",
+      "knowledge_point": "16 食物到哪里去了",
+      "options": [],
+      "question": "人体不能消化、吸收的食物残渣，最终全部通过肺呼出体外。",
+      "type": "true_false",
+      "id": 49002,
+      "score": 10
+    },
+    {
+      "answer": "不喝生水",
+      "difficulty": 1,
+      "explanation": "不喝生水直接针对饮水传播风险。其余做法分别增加食物污染、手部污染或蝇虫传播的风险，不能预防经水传播。",
+      "knowledge_point": "17 肠道传染病",
+      "options": [
+        "不喝生水",
+        "把熟食放在苍蝇能接触的地方",
+        "便后不洗手就吃东西",
+        "让蟑螂接触餐具"
+      ],
+      "question": "为了减少肠道传染病经饮用水传播的风险，应采取哪项做法？",
+      "type": "choice",
+      "id": 49003,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "呼出气体中二氧化碳增多，不等于呼出气体是纯二氧化碳。",
+      "knowledge_point": "18 我们的呼吸",
+      "options": [],
+      "question": "人体呼出的气体是纯二氧化碳，不含其他气体。",
+      "type": "true_false",
+      "id": 49004,
+      "score": 10
+    },
+    {
+      "answer": "按压鼻夹并调整口罩，使周边贴合面部",
+      "difficulty": 2,
+      "explanation": "教材要求按压鼻夹并调整贴合。露出鼻子、移到下颌或故意留缝，都不符合规范佩戴要求。",
+      "knowledge_point": "19 呼吸道传染病",
+      "options": [
+        "将口罩全部移到下颌处",
+        "把鼻子露在口罩外",
+        "按压鼻夹并调整口罩，使周边贴合面部",
+        "故意让口罩两侧留出大缝"
+      ],
+      "question": "佩戴带鼻夹的褶皱式口罩时，已经展开口罩并覆盖口、鼻、下颌，接下来哪种操作正确？",
+      "type": "choice",
+      "id": 49005,
+      "score": 10
+    },
+    {
+      "answer": "食道供食物通过，气管供呼吸时的气体通过",
+      "difficulty": 2,
+      "explanation": "食道属于食物经过的通道，气管属于呼吸通道。两者不是同一器官，也不互相代替。",
+      "knowledge_point": "消化与呼吸单元复习",
+      "options": [
+        "食道与气管是同一个器官的两个名称",
+        "食道和气管都只供气体通过",
+        "食道和气管都只供食物通过",
+        "食道供食物通过，气管供呼吸时的气体通过"
+      ],
+      "question": "整理消化与呼吸知识时，怎样区分食道和气管的主要作用？",
+      "type": "choice",
+      "id": 49006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

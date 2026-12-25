@@ -1,0 +1,100 @@
+{
+  "id": "science-g5down-u4-kp19",
+  "title": "热传递方式",
+  "bookId": "science-g5down",
+  "unitNumber": 4,
+  "unitTitle": "热",
+  "kpIndex": 18,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "对流",
+      "difficulty": 2,
+      "explanation": "液体和气体属于流体，受热后较热的部分会上升、较冷的部分会下降，流体的整体运动带动热量传递，这种方式叫热对流。",
+      "knowledge_point": "热传递方式",
+      "options": [],
+      "question": "热在液体和气体中主要通过（）的方式进行传递。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "热传导",
+      "difficulty": 1,
+      "explanation": "热量通过物体内部或相互接触的物体传递，称为热传导。金属勺是固体，热量会沿着勺子传递。",
+      "knowledge_point": "热传递方式",
+      "options": [
+        "热传导",
+        "热对流",
+        "热辐射"
+      ],
+      "question": "把金属勺放进热汤里，勺柄逐渐变热，主要是通过哪种方式传递热量？",
+      "score": 5,
+      "type": "choice",
+      "id": 111
+    },
+    {
+      "answer": "热辐射",
+      "difficulty": 2,
+      "explanation": "太阳与地球之间有很大的空间，热量不需要通过物体直接接触或流体整体流动来传递，这种方式叫热辐射。",
+      "knowledge_point": "热传递方式",
+      "options": [],
+      "question": "太阳的热量传到地球，主要通过（）的方式。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 112
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "热传导常见于固体中。热量会从温度较高的部分传向温度较低的部分。",
+      "knowledge_point": "热传递方式",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "热传导可以使热量在固体中从较热的部分传向较冷的部分。",
+      "score": 5,
+      "type": "true_false",
+      "id": 113
+    },
+    {
+      "answer": "热对流",
+      "difficulty": 2,
+      "explanation": "锅里的水受热后，热水上升、冷水下沉，水整体流动并带动热量传递，这主要是热对流。",
+      "knowledge_point": "热传递方式",
+      "options": [
+        "热传导",
+        "热对流",
+        "热辐射",
+        "热传导和热辐射"
+      ],
+      "question": "烧水时，锅里的水受热后上下流动，使整锅水逐渐变热。主要的热传递方式是什么？",
+      "score": 5,
+      "type": "choice",
+      "id": 114
+    },
+    {
+      "answer": "热传导、热对流和热辐射",
+      "difficulty": 3,
+      "explanation": "热可以通过物体或接触传递（热传导）、通过液体或气体流动传递（热对流），也可以通过热辐射传递。",
+      "knowledge_point": "热传递方式",
+      "options": [],
+      "question": "热传递的三种主要方式是（）、（）和（）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 115
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把热传导、热对流和热辐射混为一谈。",
+      "认为热对流发生在固体中；热对流主要发生在液体和气体中。",
+      "认为热只能通过接触传递；热辐射不需要物质直接接触。"
+    ],
+    "core_concept": "热会从温度较高的物体或部位传向温度较低的物体或部位。热传递主要有三种方式：热传导、热对流和热辐射。热传导常见于固体中；热对流主要发生在液体和气体中；热辐射可以在没有空气等物质传递的情况下传递热量，例如太阳把热传到地球。",
+    "key_formula": "热传递方向：高温处（物体）→低温处（物体）。",
+    "point": "热传递方式",
+    "tips": "判断热传递方式时，先看热量通过什么过程传递：靠物体内部或相互接触传递，通常是热传导；靠液体或气体整体流动传递，是热对流；不依靠物质直接接触、以辐射形式传递，是热辐射。实际生活中，多种方式常会同时发生。"
+  }
+}

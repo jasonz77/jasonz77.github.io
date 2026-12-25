@@ -1,0 +1,109 @@
+{
+  "id": "g1up-54-qingdao-u4-kp3",
+  "title": "认识左右",
+  "bookId": "g1up-54-qingdao",
+  "unitNumber": 4,
+  "unitTitle": "四 有趣的游戏——认识位置",
+  "kpIndex": 2,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "左眼",
+      "difficulty": 1,
+      "explanation": "口令明确要求指自己的左眼，应选择左眼，而不是右眼或耳朵。",
+      "knowledge_point": "认识左右",
+      "options": [
+        "左眼",
+        "右眼",
+        "左耳",
+        "右耳"
+      ],
+      "question": "身体部位游戏的口令是：“指一指你自己的左眼。”你应指哪个部位？",
+      "type": "choice",
+      "id": 40013,
+      "score": 10
+    },
+    {
+      "answer": "右脚",
+      "difficulty": 1,
+      "explanation": "要求抬起的是自己的右脚，不能换成左脚或手。",
+      "knowledge_point": "认识左右",
+      "options": [
+        "左脚",
+        "右脚",
+        "右手",
+        "左手"
+      ],
+      "question": "游戏口令是：“抬起你自己的右脚。”应抬起哪个部位？",
+      "type": "choice",
+      "id": 40014,
+      "score": 10
+    },
+    {
+      "answer": "右边",
+      "difficulty": 1,
+      "explanation": "“靠右边走”中的右边，应按自己行进的方向确定。",
+      "knowledge_point": "认识左右",
+      "options": [
+        "下面",
+        "左边",
+        "右边",
+        "上面"
+      ],
+      "question": "小航上楼梯，要按“上下楼梯靠右边走”的要求行走。他应靠自己行进方向的哪边走？",
+      "type": "choice",
+      "id": 40015,
+      "score": 10
+    },
+    {
+      "answer": "左手",
+      "difficulty": 1,
+      "explanation": "题目说明贴有星星的是左手，因此要举起贴有星星的手，就应举起左手。",
+      "knowledge_point": "认识左右",
+      "options": [
+        "左脚",
+        "右脚",
+        "左手",
+        "右手"
+      ],
+      "question": "小苗的左手贴着一颗星星，右手没有贴。老师请她举起贴有星星的那只手。她应举起哪只手？",
+      "type": "choice",
+      "id": 40016,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "左脚在自己身体左边，右脚在自己身体右边，两者不同。",
+      "knowledge_point": "认识左右",
+      "options": [],
+      "question": "以自己的身体为参照，左脚和右脚都在身体的左边。",
+      "type": "true_false",
+      "id": 40017,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "判断自己身体的左右时，右耳和右手属于身体的同一侧，都是右侧。",
+      "knowledge_point": "认识左右",
+      "options": [],
+      "question": "以自己的身体为参照，右耳与右手在身体的同一侧。",
+      "type": "true_false",
+      "id": 40018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把左手、右手或左脚、右脚混淆。",
+      "认为每个人都一定用右手写字，把写字习惯当作判断左右的唯一依据。",
+      "把画面左边直接当作画中人物自己的左边。",
+      "说靠右走时，没有按自己行进的方向确定右边。"
+    ],
+    "core_concept": "可以借助自己的左手、右手、左脚、右脚认识左右，并辨认左眼、右耳等身体部位。描述位置时要明确以谁为参照。教材用右手写字、稍息伸左脚等实例帮助认识左右，并展示上下楼梯靠右走等生活应用；人物自己的左右不能直接用画面左右代替。",
+    "key_formula": "",
+    "point": "认识左右",
+    "tips": "先认清自己的左右手，再联系同侧的眼、耳和脚。做身体部位游戏时听清口令；上下楼梯靠右走，要按自己行进方向的右边判断。"
+  }
+}

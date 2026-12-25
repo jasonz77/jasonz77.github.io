@@ -1,0 +1,103 @@
+{
+  "id": "english-g4up-54-luke-u3-exam",
+  "title": "第 3 单元挑战",
+  "bookId": "english-g4up-54-luke",
+  "unitNumber": 3,
+  "unitTitle": "Unit 3 Days of the Week",
+  "kpIndex": 5,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "It’s Monday.",
+      "difficulty": 1,
+      "explanation": "已知今天是星期一，询问星期应回答It’s Monday；其余选项分别表达喜好、课程和活动。",
+      "knowledge_point": "What day is today?",
+      "options": [
+        "I like Monday.",
+        "We have maths on Monday.",
+        "It’s Monday.",
+        "I can dance on Monday."
+      ],
+      "question": "今天是星期一。有人问“What day is today?”，应选哪句回答？",
+      "type": "choice",
+      "id": 39001,
+      "score": 10
+    },
+    {
+      "answer": "We can make things on Thursday.",
+      "difficulty": 2,
+      "explanation": "We表示我们，can表示可以，make things表示制作物品，on Thursday表示在星期四；其余选项改变了人物、活动或星期。",
+      "knowledge_point": "I can dance on Friday.",
+      "options": [
+        "I can make things on Thursday.",
+        "We can make things on Tuesday.",
+        "We can draw pictures on Thursday.",
+        "We can make things on Thursday."
+      ],
+      "question": "选择表达“我们星期四可以制作物品”的句子。",
+      "type": "choice",
+      "id": 39002,
+      "score": 10
+    },
+    {
+      "answer": "Sunday",
+      "difficulty": 2,
+      "explanation": "问句中的on Sunday明确询问星期日，不能根据回答中的活动改判为其他星期。",
+      "knowledge_point": "What do you do on Saturday?",
+      "options": [
+        "Saturday",
+        "Sunday",
+        "Friday",
+        "Monday"
+      ],
+      "question": "一段新对话是：“What do you do on Sunday?”“I often draw pictures.” 问话者询问的是哪一天的活动？",
+      "type": "choice",
+      "id": 39003,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "have English表示上英语课，不能理解为踢足球；踢足球是play football。",
+      "knowledge_point": "Again, please!",
+      "options": [],
+      "question": "判断正误：“We have English today.”的意思是“我们今天踢足球”。",
+      "type": "true_false",
+      "id": 39004,
+      "score": 10
+    },
+    {
+      "answer": "七天都被排除了",
+      "difficulty": 2,
+      "explanation": "所给两段话合起来排除了Monday至Sunday全部七天，并非只排除工作日或只排除周末。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "只排除了星期一",
+        "只排除了星期一至星期五",
+        "只排除了星期六和星期日",
+        "七天都被排除了"
+      ],
+      "question": "阿凡提先说“But not Monday, not Tuesday, and not Wednesday.”，接着说“No. Not Thursday, not Friday, not Saturday, and not Sunday.” 这些话合起来说明什么？",
+      "type": "choice",
+      "id": 39005,
+      "score": 10
+    },
+    {
+      "answer": "What day is today?",
+      "difficulty": 2,
+      "explanation": "星期翻牌显示的是当天星期，应询问What day is today；其他问句询问活动、课程或颜色。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "What day is today?",
+        "What colour would you like?",
+        "What do you do on Saturday?",
+        "What subjects do we have on Tuesday?"
+      ],
+      "question": "两名同学用星期翻牌练习。甲想问乙“今天是星期几”，乙准备根据翻牌回答“It’s Tuesday.”。甲应问哪一句？",
+      "type": "choice",
+      "id": 39006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

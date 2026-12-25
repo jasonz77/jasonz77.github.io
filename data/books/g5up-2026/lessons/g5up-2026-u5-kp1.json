@@ -1,0 +1,113 @@
+{
+  "id": "g5up-2026-u5-kp1",
+  "title": "用字母表示数量与运算关系",
+  "bookId": "g5up-2026",
+  "unitNumber": 5,
+  "unitTitle": "用字母表示数和数量关系",
+  "kpIndex": 0,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "a²",
+      "difficulty": 1,
+      "explanation": "a×a可以写作a²，读作“a的平方”。2a表示a+a，不是a×a。",
+      "knowledge_point": "用字母表示数量与运算关系",
+      "options": [
+        "a",
+        "2a",
+        "a²",
+        "a+2"
+      ],
+      "question": "两个a相乘，积可以简写成什么？",
+      "type": "choice",
+      "id": 50001,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "数字与字母相乘，可以省略乘号，把数字写在字母前面，所以7×a可以写成7a。",
+      "knowledge_point": "用字母表示数量与运算关系",
+      "options": [],
+      "question": "7×a可以写成7a。对还是错？",
+      "type": "true_false",
+      "id": 50002,
+      "score": 10
+    },
+    {
+      "answer": "n-3",
+      "difficulty": 1,
+      "explanation": "剩余数量等于原有数量减去取出数量，即n-3个。",
+      "knowledge_point": "用字母表示数量与运算关系",
+      "options": [
+        "3-n",
+        "3n",
+        "n-3",
+        "n+3"
+      ],
+      "question": "盒中原有n个球，n是大于或等于3的整数。取出3个后还剩多少个？",
+      "type": "choice",
+      "id": 50003,
+      "score": 10
+    },
+    {
+      "answer": "ab",
+      "difficulty": 1,
+      "explanation": "每层a本，b层共有a×b本。字母与字母相乘，乘号可以省略，写作ab。",
+      "knowledge_point": "用字母表示数量与运算关系",
+      "options": [
+        "ab",
+        "2ab",
+        "a-b",
+        "a+b"
+      ],
+      "question": "书架有b层，每层放a本书。a、b都是正整数。把总本数a×b省略乘号后，应写成什么？",
+      "type": "choice",
+      "id": 50004,
+      "score": 10
+    },
+    {
+      "answer": "a+b",
+      "difficulty": 1,
+      "explanation": "没有重叠或长度损耗，总长就是两段绳子的长度之和，即a+b米。",
+      "knowledge_point": "用字母表示数量与运算关系",
+      "options": [
+        "a+b",
+        "ab",
+        "a-b",
+        "2(a+b)"
+      ],
+      "question": "两段绳子分别长a米和b米。把它们首尾连接，接头处不重叠，也没有长度损耗。总长是多少米？",
+      "type": "choice",
+      "id": 50005,
+      "score": 10
+    },
+    {
+      "answer": "3x+2",
+      "difficulty": 2,
+      "explanation": "3个大盒装3x个球，再加2个散球，共3x+2个。",
+      "knowledge_point": "用字母表示数量与运算关系",
+      "options": [
+        "3x+2",
+        "2x+3",
+        "3(x+2)",
+        "x+5"
+      ],
+      "question": "每个大盒装x个球，3个大盒外还有2个散球。一共有多少个球？",
+      "type": "choice",
+      "id": 50006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "忽略字母取值要符合情境。",
+      "把数量关系的方向写反。",
+      "把a²与2a混淆。"
+    ],
+    "core_concept": "用字母表示数，用含有字母的式子表示数量及其关系。字母的取值要符合实际情境。字母与字母相乘时，乘号可以记作点或省略；两个相同字母相乘可以写成平方形式。",
+    "key_formula": "6×m=6m；1×a=a；a×b=ab；a×a=a²，读作“a的平方”；2a=a+a。",
+    "point": "用字母表示数量与运算关系",
+    "tips": "先说明字母表示什么。省略数字与字母之间的乘号时，一般把数字写在字母前面。a²表示两个a相乘，2a表示两个a相加。"
+  }
+}

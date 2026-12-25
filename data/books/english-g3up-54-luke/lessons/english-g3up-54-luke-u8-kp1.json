@@ -1,0 +1,108 @@
+{
+  "id": "english-g3up-54-luke-u8-kp1",
+  "title": "Task 1 Ask and answer.",
+  "bookId": "english-g3up-54-luke",
+  "unitNumber": 8,
+  "unitTitle": "Review",
+  "kpIndex": 0,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "Hello!",
+      "difficulty": 1,
+      "explanation": "Hello!用于打招呼；其他三项分别表示感谢、询问数量和表达颜色喜好。",
+      "knowledge_point": "Task 1 Ask and answer.",
+      "options": [
+        "Thank you!",
+        "Hello!",
+        "How many pens?",
+        "I like yellow."
+      ],
+      "question": "在角色游戏开始时，需要先向伙伴说“你好！”。应选哪句话？",
+      "type": "choice",
+      "id": 80001,
+      "score": 10
+    },
+    {
+      "answer": "询问对方姓名",
+      "difficulty": 1,
+      "explanation": "What’s your name?询问对方叫什么名字，不是在问颜色、数量或身体部位。",
+      "knowledge_point": "Task 1 Ask and answer.",
+      "options": [
+        "询问物品数量",
+        "介绍自己的身体部位",
+        "表达颜色喜好",
+        "询问对方姓名"
+      ],
+      "question": "角色游戏中，一名学生说“What’s your name?”，他正在做什么？",
+      "type": "choice",
+      "id": 80002,
+      "score": 10
+    },
+    {
+      "answer": "My name’s Ann.",
+      "difficulty": 2,
+      "explanation": "My name’s Ann.正确表达“我的名字是Ann”。其余选项缺少必要成分或混用了询问姓名的结构。",
+      "knowledge_point": "Task 1 Ask and answer.",
+      "options": [
+        "My name Ann.",
+        "My names Ann.",
+        "What’s name Ann?",
+        "My name’s Ann."
+      ],
+      "question": "角色卡要求介绍“我的名字是Ann”。下列哪句话正确？",
+      "type": "choice",
+      "id": 80003,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "Nice to meet you.表示“很高兴认识你”，不是询问姓名。",
+      "knowledge_point": "Task 1 Ask and answer.",
+      "options": [],
+      "question": "“Nice to meet you.”的意思是“你叫什么名字？”。",
+      "type": "true_false",
+      "id": 80004,
+      "score": 10
+    },
+    {
+      "answer": "name is",
+      "difficulty": 2,
+      "explanation": "介绍姓名时，name’s是name is的缩写；其他选项都不是这里的完整形式。",
+      "knowledge_point": "Task 1 Ask and answer.",
+      "options": [
+        "name are",
+        "name is",
+        "name am",
+        "name do"
+      ],
+      "question": "在“My name’s Ben.”中，name’s是哪一项的缩写？",
+      "type": "choice",
+      "id": 80005,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "My name’s后面的Jim是说话人介绍的姓名。",
+      "knowledge_point": "Task 1 Ask and answer.",
+      "options": [],
+      "question": "在虚构角色对话中，一人说“My name’s Jim.”，这句话介绍的角色姓名是Jim。",
+      "type": "true_false",
+      "id": 80006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把“What’s your name?”写成“What your name?”，漏掉必要的成分。",
+      "把“My name’s …”中的name’s写成names；这里name’s是name is的缩写。",
+      "把询问姓名、介绍姓名和初次见面的礼貌表达混为一谈。"
+    ],
+    "core_concept": "复习见面问候、询问姓名、介绍姓名和初次见面的礼貌表达。Hello!用于打招呼；What’s your name?用于询问对方姓名；My name’s …用于介绍自己的姓名；Nice to meet you.表示“很高兴认识你”。角色活动使用给定的虚构姓名，不要求提供真实个人信息。",
+    "key_formula": "Hello!；What’s your name? — My name’s + 姓名.；Nice to meet you.",
+    "point": "Task 1 Ask and answer.",
+    "tips": "先判断说话目的，再选表达。注意What’s、name’s中的撇号。遇到留给自己交流的内容，可以联系实际作答。"
+  }
+}

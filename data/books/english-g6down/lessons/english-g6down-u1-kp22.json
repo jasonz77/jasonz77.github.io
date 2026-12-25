@@ -1,0 +1,106 @@
+{
+  "id": "english-g6down-u1-kp22",
+  "title": "特殊疑问句",
+  "bookId": "english-g6down",
+  "unitNumber": 1,
+  "unitTitle": "Unit 1 How tall are you?",
+  "kpIndex": 21,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "How,tall,are,you,?",
+      "difficulty": 3,
+      "explanation": "询问身高的特殊疑问句结构为“How tall + be 动词 + 主语 + ?”。",
+      "knowledge_point": "特殊疑问句",
+      "options": [
+        "are",
+        "How",
+        "you",
+        "tall",
+        "?"
+      ],
+      "question": "请将单词排列成句：(are, How, you, tall, ?)",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    },
+    {
+      "answer": "Where",
+      "difficulty": 1,
+      "explanation": "询问地点用 Where，句意为“你住在哪里？”。",
+      "knowledge_point": "特殊疑问句",
+      "options": [
+        "What",
+        "Where",
+        "When"
+      ],
+      "question": "选择合适的疑问词：____ do you live?",
+      "score": 5,
+      "type": "choice",
+      "id": 128
+    },
+    {
+      "answer": "What",
+      "difficulty": 1,
+      "explanation": "询问物品或事情用 What，句意为“你的名字是什么？”。",
+      "knowledge_point": "特殊疑问句",
+      "options": [
+        "Who",
+        "What",
+        "Where"
+      ],
+      "question": "选择合适的疑问词：____ is your name?",
+      "score": 5,
+      "type": "choice",
+      "id": 129
+    },
+    {
+      "answer": "When does Tom get up?",
+      "difficulty": 2,
+      "explanation": "询问时间用 When；主语 Tom 是第三人称单数，因此用 does，后面的动词用原形 get。",
+      "knowledge_point": "特殊疑问句",
+      "options": [],
+      "question": "用 when 改写句子，询问 Tom 起床的时间：Tom gets up at seven.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 130
+    },
+    {
+      "answer": "Who",
+      "difficulty": 2,
+      "explanation": "询问“谁”用 Who。Who is that boy? 意为“那个男孩是谁？”。",
+      "knowledge_point": "特殊疑问句",
+      "options": [
+        "Who",
+        "When",
+        "How"
+      ],
+      "question": "选择合适的疑问词：____ is that boy?",
+      "score": 5,
+      "type": "choice",
+      "id": 131
+    },
+    {
+      "answer": "How many apples do you have?",
+      "difficulty": 3,
+      "explanation": "询问可数名词的数量用 How many；主语 you 作一般现在时疑问句时用 do，实义动词 have 用原形。",
+      "knowledge_point": "特殊疑问句",
+      "options": [],
+      "question": "将单词排列成句：(many, apples, How, do, you, have, ?)",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 132
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "特殊疑问词要放在句首。",
+      "句中已有 be 动词时，不要再添加 do 或 does。",
+      "使用助动词 do 或 does 时，后面的实义动词要用原形。"
+    ],
+    "core_concept": "特殊疑问句用来询问具体信息，通常不能用 yes 或 no 来回答。常见的特殊疑问词有 what（什么）、who（谁）、where（哪里）、when（什么时候）、why（为什么）、which（哪一个）、whose（谁的）、how（怎样、如何）。",
+    "key_formula": "特殊疑问词 + be 动词 + 主语 + 其他？；特殊疑问词 + do/does + 主语 + 动词原形 + 其他？",
+    "point": "特殊疑问句",
+    "tips": "先根据要询问的信息选择疑问词，再判断句中是否有 be 动词或需要使用 do、does。询问年龄常用 How old，询问身高常用 How tall，询问数量常用 How many。"
+  }
+}

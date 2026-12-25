@@ -1,0 +1,103 @@
+{
+  "id": "english-g4up-54-luke-u1-exam",
+  "title": "第 1 单元挑战",
+  "bookId": "english-g4up-54-luke",
+  "unitNumber": 1,
+  "unitTitle": "Unit 1 School Life",
+  "kpIndex": 5,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "We have art and PE this afternoon.",
+      "difficulty": 2,
+      "explanation": "题目明确下午有美术和体育，只有该项同时符合课程和时间；其余三项分别改变了课程或时间。",
+      "knowledge_point": "We have Chinese.",
+      "options": [
+        "We have art and PE this afternoon.",
+        "We have art and English this afternoon.",
+        "We have art and PE this morning.",
+        "We have Chinese and PE this afternoon."
+      ],
+      "question": "课程表显示：今天上午有语文、英语，下午有美术、体育。哪句话准确介绍今天下午的课程？",
+      "type": "choice",
+      "id": 19001,
+      "score": 10
+    },
+    {
+      "answer": "最喜欢科学",
+      "difficulty": 1,
+      "explanation": "favourite明确表示“最喜欢的”，不能理解成不喜欢或当天有该课程。",
+      "knowledge_point": "What’s your favourite subject?",
+      "options": [
+        "不喜欢科学",
+        "最喜欢体育",
+        "最喜欢科学",
+        "今天只有科学课"
+      ],
+      "question": "Eva说：“My favourite subject is science.”她表达了什么？",
+      "type": "choice",
+      "id": 19002,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "make things表示制作物品，不是打篮球；打篮球是play basketball。",
+      "knowledge_point": "We sing here.",
+      "options": [],
+      "question": "“We make things here.”的意思是“我们在这里打篮球”。判断正误。",
+      "type": "true_false",
+      "id": 19003,
+      "score": 10
+    },
+    {
+      "answer": "face",
+      "difficulty": 2,
+      "explanation": "cake和face中的a都读/eɪ/；其余三个词没有字母a，也不属于这一发音组。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "tell",
+        "door",
+        "face",
+        "red"
+      ],
+      "question": "cake中的字母a读/eɪ/。下面哪个词中的字母a也读这个音？",
+      "type": "choice",
+      "id": 19004,
+      "score": 10
+    },
+    {
+      "answer": "去看电影",
+      "difficulty": 1,
+      "explanation": "go to the movies表示去看电影，不能据此推断去上学、聚会或打球。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "去打篮球",
+        "去上学",
+        "去看电影",
+        "去生日聚会"
+      ],
+      "question": "故事中介绍猴子的原句是“He is going to the movies.”根据这句话，猴子要做什么？",
+      "type": "choice",
+      "id": 19005,
+      "score": 10
+    },
+    {
+      "answer": "Chinese club",
+      "difficulty": 2,
+      "explanation": "按最喜欢的学科分组，最喜欢语文的学生加入Chinese club；其余组名与该偏好不一致。",
+      "knowledge_point": "What’s your favourite subject?",
+      "options": [
+        "Maths club",
+        "English club",
+        "Chinese club",
+        "Science club"
+      ],
+      "question": "班级按最喜欢的学科分组。虚构学生May说：“My favourite subject is Chinese.”她应加入哪一组？",
+      "type": "choice",
+      "id": 19006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

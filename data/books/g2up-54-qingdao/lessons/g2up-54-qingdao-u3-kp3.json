@@ -1,0 +1,103 @@
+{
+  "id": "g2up-54-qingdao-u3-kp3",
+  "title": "7的乘法口诀",
+  "bookId": "g2up-54-qingdao",
+  "unitNumber": 3,
+  "unitTitle": "三 凯蒂学艺——表内乘法（二）",
+  "kpIndex": 2,
+  "kpTotal": 14,
+  "questions": [
+    {
+      "answer": "四七二十八",
+      "difficulty": 1,
+      "explanation": "7×4=28，用口诀四七二十八，其余三项的积都不正确。",
+      "knowledge_point": "7的乘法口诀",
+      "options": [
+        "四七二十四",
+        "四七二十八",
+        "四七三十二",
+        "四七三十五"
+      ],
+      "question": "计算7×4，应使用下面哪句口诀？",
+      "type": "choice",
+      "id": 30013,
+      "score": 10
+    },
+    {
+      "answer": "35",
+      "difficulty": 1,
+      "explanation": "7+7+7+7+7是5个7相加，用五七三十五，结果是35。",
+      "knowledge_point": "7的乘法口诀",
+      "options": [],
+      "question": "计算7+7+7+7+7。答案只写数字。",
+      "type": "calculation",
+      "id": 30014,
+      "score": 10
+    },
+    {
+      "answer": "0",
+      "difficulty": 1,
+      "explanation": "7×0=0，不能把因数0当作1、2或7，所以其余选项均不正确。",
+      "knowledge_point": "7的乘法口诀",
+      "options": [
+        "0",
+        "7",
+        "14",
+        "49"
+      ],
+      "question": "7×0的积是多少？",
+      "type": "choice",
+      "id": 30015,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "6个7相加是42，49是7个7相加的结果。",
+      "knowledge_point": "7的乘法口诀",
+      "options": [],
+      "question": "判断：6个7相加等于49。",
+      "type": "true_false",
+      "id": 30016,
+      "score": 10
+    },
+    {
+      "answer": "21",
+      "difficulty": 2,
+      "explanation": "1个星期7天，3个星期是3个7天，7×3=21天。",
+      "knowledge_point": "7的乘法口诀",
+      "options": [],
+      "question": "1个星期有7天，3个星期共有多少天？以天为单位，答案只写数字。",
+      "type": "calculation",
+      "id": 30017,
+      "score": 10
+    },
+    {
+      "answer": "7",
+      "difficulty": 2,
+      "explanation": "七七四十九，7×7=49，括号里应填7。4、5、6与7相乘分别得28、35、42。",
+      "knowledge_point": "7的乘法口诀",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "question": "要使7×（ ）=49成立，括号里应填哪个数？",
+      "type": "choice",
+      "id": 30018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把六七四十二和七七四十九混淆。",
+      "把几个7相加误算成几加7。",
+      "看错因数0，例如把7×0误读为7×9。"
+    ],
+    "core_concept": "从1个7到7个7，结果依次是7、14、21、28、35、42、49，每增加一个7，结果就增加7。相应的口诀是：一七得七、二七十四、三七二十一、四七二十八、五七三十五、六七四十二、七七四十九。口诀可以用于相应的乘法计算。1个星期有7天，几个星期的天数可以联系几个7来理解。本课练习还包含7×0，计算时要看清0，7×0=0。",
+    "key_formula": "1×7=7，2×7=14，3×7=21，4×7=28，5×7=35，6×7=42，7×7=49；7×0=0",
+    "point": "7的乘法口诀",
+    "tips": "按每次加7的顺序编口诀，再把口诀和算式一一对应。顺着背时积每次增加7，倒着背时积每次减少7；含0的算式要单独看清。"
+  }
+}

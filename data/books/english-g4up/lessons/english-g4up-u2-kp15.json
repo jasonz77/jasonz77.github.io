@@ -1,0 +1,118 @@
+{
+  "id": "english-g4up-u2-kp15",
+  "title": "名词辨析",
+  "bookId": "english-g4up",
+  "unitNumber": 2,
+  "unitTitle": "My schoolbag",
+  "kpIndex": 14,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "candies",
+      "difficulty": 3,
+      "explanation": "根据教材情景，表达书包里的多颗糖果，常用复数 candies。",
+      "knowledge_point": "名词辨析",
+      "options": [
+        "candies",
+        "candy",
+        "a candy",
+        "the candy"
+      ],
+      "question": "Please put your ____ in your schoolbag.",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "an",
+      "difficulty": 1,
+      "explanation": "apple 是以元音音素开头的可数名词单数，前面用 an。",
+      "knowledge_point": "名词辨析",
+      "options": [
+        "a",
+        "an",
+        "some",
+        "many"
+      ],
+      "question": "I have ____ apple in my lunch box.",
+      "score": 5,
+      "type": "choice",
+      "id": 94
+    },
+    {
+      "answer": "milk 是不可数名词",
+      "difficulty": 2,
+      "explanation": "句子中 milk 表示牛奶，通常作不可数名词，不加 a/an，也通常不变复数。因此 milk 是不可数名词。",
+      "knowledge_point": "名词辨析",
+      "options": [
+        "book 是可数名词",
+        "milk 是不可数名词",
+        "apples 是可数名词复数",
+        "candy 一定是可数名词"
+      ],
+      "question": "Which sentence correctly uses an uncountable noun?（哪句话正确使用了不可数名词？）",
+      "score": 5,
+      "type": "choice",
+      "id": 95
+    },
+    {
+      "answer": "boxes",
+      "difficulty": 2,
+      "explanation": "box 以 x 结尾，变复数时通常加 -es，写作 boxes。",
+      "knowledge_point": "名词辨析",
+      "options": [
+        "boxs",
+        "boxes",
+        "boxies",
+        "a box"
+      ],
+      "question": "There are three ____ under the desk.",
+      "score": 5,
+      "type": "choice",
+      "id": 96
+    },
+    {
+      "answer": "feet",
+      "difficulty": 3,
+      "explanation": "foot 的复数形式是不规则变化 feet。句中 two 表示两个，因此用复数。",
+      "knowledge_point": "名词辨析",
+      "options": [
+        "foots",
+        "foot",
+        "feet",
+        "a feet"
+      ],
+      "question": "The elephant has four ____ .",
+      "score": 5,
+      "type": "choice",
+      "id": 97
+    },
+    {
+      "answer": "不可数名词",
+      "difficulty": 2,
+      "explanation": "句子中的 water 表示“水”，通常是不可数名词，不加 a/an，也通常不变复数。",
+      "knowledge_point": "名词辨析",
+      "options": [
+        "可数名词",
+        "不可数名词",
+        "可数名词复数",
+        "专有名词"
+      ],
+      "question": "判断句中 water 的类别：We drink water every day.",
+      "score": 5,
+      "type": "choice",
+      "id": 98
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "可数名词单数通常不能单独出现，前面需要冠词、指示词等限定词。",
+      "不可数名词通常没有复数形式，也不与 a/an 连用。",
+      "有些名词变复数时要改变拼写，例如 candy 变 candies。"
+    ],
+    "core_concept": "名词用来表示人、事物、地点或名称。辨析名词时，要看它表示的事物是否可数，以及句子表达的是一个还是多个，并选择合适的单复数形式。",
+    "key_formula": "可数名词单数：a/an + 名词；可数名词复数：名词 + 复数词尾或不规则变化；不可数名词：通常不加 a/an，也通常不变复数。",
+    "point": "名词辨析",
+    "tips": "先找句子中的数量信息和限定词，再判断名词是可数还是不可数。可数名词单数常见形式有 a book、an apple；多个可数名词常用复数形式，如 books、apples。candy 表示糖果时常作不可数名词，也可指一颗或一块糖果；表示多颗糖果时，常用 candies。"
+  }
+}

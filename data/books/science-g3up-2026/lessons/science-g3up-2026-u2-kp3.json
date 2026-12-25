@@ -1,0 +1,108 @@
+{
+  "id": "science-g3up-2026-u2-kp3",
+  "title": "水沸腾了",
+  "bookId": "science-g3up-2026",
+  "unitNumber": 2,
+  "unitTitle": "水",
+  "kpIndex": 2,
+  "kpTotal": 8,
+  "questions": [
+    {
+      "answer": "许多细小水滴",
+      "difficulty": 1,
+      "explanation": "可见的白气主要是水蒸气遇冷后形成的许多细小水滴。",
+      "knowledge_point": "水沸腾了",
+      "options": [
+        "许多细小水滴",
+        "许多食盐颗粒",
+        "酒精灯产生的火焰",
+        "看得见的气态水"
+      ],
+      "question": "烧水时，壶口上方出现的白气主要由什么组成？",
+      "type": "choice",
+      "id": 20013,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "水蒸气本身看不见；白气由细小水滴组成。看不到白气不能证明没有水蒸气。",
+      "knowledge_point": "水沸腾了",
+      "options": [],
+      "question": "水蒸气本身是白色的，因此只要没有看到白气，就说明空气中没有水蒸气。",
+      "type": "true_false",
+      "id": 20014,
+      "score": 10
+    },
+    {
+      "answer": "100",
+      "difficulty": 1,
+      "explanation": "通常气压条件下，水约在100摄氏度时沸腾。",
+      "knowledge_point": "水沸腾了",
+      "options": [
+        "4",
+        "100",
+        "50",
+        "0"
+      ],
+      "question": "在通常气压条件下，水加热到约多少摄氏度会沸腾？",
+      "type": "choice",
+      "id": 20015,
+      "score": 10
+    },
+    {
+      "answer": "外焰",
+      "difficulty": 1,
+      "explanation": "酒精灯外焰温度最高，实验中通常使用外焰加热。",
+      "knowledge_point": "水沸腾了",
+      "options": [
+        "外焰",
+        "焰心",
+        "三个部分温度完全相同",
+        "内焰"
+      ],
+      "question": "酒精灯火焰分为外焰、内焰和焰心。通常用于加热的是哪一部分？",
+      "type": "choice",
+      "id": 20016,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "熄灭酒精灯应使用灯帽盖灭，不能用嘴吹灭。",
+      "knowledge_point": "水沸腾了",
+      "options": [],
+      "question": "实验结束时，可以用嘴吹灭酒精灯。",
+      "type": "true_false",
+      "id": 20017,
+      "score": 10
+    },
+    {
+      "answer": "玻璃泡浸在水中，不碰杯底和杯壁，视线与液柱顶端相平",
+      "difficulty": 2,
+      "explanation": "玻璃泡应测量水的温度而不是直接接触容器；读数时平视液柱顶端可减少读数误差。",
+      "knowledge_point": "水沸腾了",
+      "options": [
+        "把温度计取出，等液柱下降后再读数",
+        "玻璃泡紧压杯底，从上方向下看液柱",
+        "玻璃泡浸在水中，不碰杯底和杯壁，视线与液柱顶端相平",
+        "玻璃泡放在水面上方，只测空气温度"
+      ],
+      "question": "用液体温度计测量烧杯中水的温度，哪种做法正确？",
+      "type": "choice",
+      "id": 20018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把可见的白气当成水蒸气本身；白气主要由细小水滴组成。",
+      "测温时使温度计玻璃泡碰到容器底部或侧壁。",
+      "用嘴吹灭酒精灯，或加热刚结束就触碰器材。"
+    ],
+    "core_concept": "水受热时温度通常先升高。在通常气压条件下，水约在100摄氏度沸腾。水蒸气看不见，遇冷形成的许多细小水滴可以呈现为白气。",
+    "key_formula": "液态水受热 → 水蒸气；水蒸气遇冷 → 细小水滴",
+    "point": "水沸腾了",
+    "tips": "加热实验须在教师指导下进行并戴护目镜；温度计玻璃泡浸入水中但不碰容器，读数时视线与液柱顶端相平。"
+  }
+}

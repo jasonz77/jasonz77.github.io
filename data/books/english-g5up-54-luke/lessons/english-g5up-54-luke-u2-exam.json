@@ -1,0 +1,103 @@
+{
+  "id": "english-g5up-54-luke-u2-exam",
+  "title": "第 2 单元挑战",
+  "bookId": "english-g5up-54-luke",
+  "unitNumber": 2,
+  "unitTitle": "Unit 2 Feelings",
+  "kpIndex": 5,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "She's dancing. She's happy.",
+      "difficulty": 1,
+      "explanation": "题干明确给出正在跳舞和高兴两项信息。第一项同时符合；其余选项分别改变了动作或情绪。",
+      "knowledge_point": "He's excited.",
+      "options": [
+        "She's dancing. She's happy.",
+        "She's reading. She's happy.",
+        "She's dancing. She's sad.",
+        "She's running. She's angry."
+      ],
+      "question": "Lucy正在跳舞，而且很高兴。哪项同时准确描述她的动作和情绪？",
+      "type": "choice",
+      "id": 29001,
+      "score": 10
+    },
+    {
+      "answer": "Were you happy yesterday?",
+      "difficulty": 2,
+      "explanation": "询问对方昨天的情绪，主语用you，过去的be动词用were；其余选项的主谓搭配或时间表达不符。",
+      "knowledge_point": "Was he happy?",
+      "options": [
+        "Were you happy yesterday?",
+        "Was you happy yesterday?",
+        "Are you happy yesterday?",
+        "Were you happily yesterday?"
+      ],
+      "question": "你想询问同伴“你昨天高兴吗？”，哪句正确？",
+      "type": "choice",
+      "id": 29002,
+      "score": 10
+    },
+    {
+      "answer": "He can't find his cap.",
+      "difficulty": 1,
+      "explanation": "题干指定担心的原因是找不到帽子。只有第一项准确表达这个原因。",
+      "knowledge_point": "Wang Hong is worried.",
+      "options": [
+        "He can't find his cap.",
+        "He can't find his book.",
+        "He is watching a game.",
+        "He is dancing in the rain."
+      ],
+      "question": "Ben因为找不到自己的帽子而担心。哪句准确说明他担心的原因？",
+      "type": "choice",
+      "id": 29003,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "may表示可能，不能据此推断所有人每次都会有同样的感受。",
+      "knowledge_point": "Again, please!",
+      "options": [],
+      "question": "读句子：“When we see yellow, we may feel warm and happy.” 判断：这句话表示所有人每次看到黄色都一定高兴。",
+      "type": "true_false",
+      "id": 29004,
+      "score": 10
+    },
+    {
+      "answer": "happy",
+      "difficulty": 1,
+      "explanation": "happy表示高兴的；其他三项依次表示生气的、难过的和担心的。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "happy",
+        "angry",
+        "sad",
+        "worried"
+      ],
+      "question": "花园故事结尾写道：“Everyone is happy.” 哪个词表达结尾时大家的情绪？",
+      "type": "choice",
+      "id": 29005,
+      "score": 10
+    },
+    {
+      "answer": "was",
+      "difficulty": 2,
+      "explanation": "yesterday提示过去时间，单数主语Ben后用was。is表示现在，were与这里的单数主语不搭配，be原形不能直接作本句谓语。",
+      "knowledge_point": "Was he happy?",
+      "options": [
+        "was",
+        "is",
+        "be",
+        "were"
+      ],
+      "question": "选择合适的词：Ben _____ sad yesterday, but he is happy now.",
+      "type": "choice",
+      "id": 29006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

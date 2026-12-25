@@ -1,0 +1,103 @@
+{
+  "id": "english-g5up-u3-kp6",
+  "title": "味道形容词",
+  "bookId": "english-g5up",
+  "unitNumber": 3,
+  "unitTitle": "What would you like?",
+  "kpIndex": 5,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "sweet 意为“甜的”，咸的通常说 salty。",
+      "knowledge_point": "味道形容词",
+      "options": [],
+      "question": "单词“sweet”的意思是“咸的”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "hot",
+      "difficulty": 1,
+      "explanation": "hot 可以表示“热的”。结合“I don't like it”可理解为茶太烫了。",
+      "knowledge_point": "味道形容词",
+      "options": [
+        "hot",
+        "fresh",
+        "delicious",
+        "healthy"
+      ],
+      "question": "This tea is _____. I don't like it.",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "sour",
+      "difficulty": 2,
+      "explanation": "sour 表示“酸的”。葡萄不甜时，可以用 sour 描述其味道。",
+      "knowledge_point": "味道形容词",
+      "options": [],
+      "question": "The grapes are _____. They are not sweet.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 18
+    },
+    {
+      "answer": "delicious",
+      "difficulty": 1,
+      "explanation": "delicious 意为“美味的”，用来描述食物很好吃。",
+      "knowledge_point": "味道形容词",
+      "options": [
+        "delicious",
+        "sour",
+        "hot",
+        "fresh"
+      ],
+      "question": "The cake tastes very _____. I want another piece.",
+      "score": 5,
+      "type": "choice",
+      "id": 52
+    },
+    {
+      "answer": "They are fresh.",
+      "difficulty": 2,
+      "explanation": "oranges 是复数名词，所以用 They are；fresh 表示“新鲜的”。",
+      "knowledge_point": "味道形容词",
+      "options": [],
+      "question": "用 fresh 补全句子：The oranges are new and good to eat. _____",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 53
+    },
+    {
+      "answer": "辣的",
+      "difficulty": 2,
+      "explanation": "hot 除了表示“热的”，也可以表示“辣的”。在句子中，chili 通常指辣椒，因此 hot 表示“辣的”。",
+      "knowledge_point": "味道形容词",
+      "options": [
+        "热的",
+        "辣的",
+        "甜的",
+        "新鲜的"
+      ],
+      "question": "In “This chili is hot,” what does “hot” mean?",
+      "score": 5,
+      "type": "choice",
+      "id": 54
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 hot 只理解为“热的”，忽略它还可以表示“辣的”。",
+      "混淆 sweet（甜的）和 sour（酸的）；salty 才表示“咸的”。",
+      "单个食物前用 It is + 形容词；复数食物前用 They are + 形容词。"
+    ],
+    "core_concept": "味道和食物特征形容词可以用来描述食物。fresh 表示新鲜的，healthy 表示健康的，delicious 表示美味的，hot 表示热的或辣的，sweet 表示甜的。",
+    "key_formula": "It is + 形容词. / They are + 形容词.",
+    "point": "味道形容词",
+    "tips": "将意思相近或相反的词放在一起记忆，例如 sweet（甜的）和 sour（酸的）；结合食物情境理解 hot 可以表示“热的”或“辣的”。描述一种食物用 It is，描述多种食物用 They are。"
+  }
+}

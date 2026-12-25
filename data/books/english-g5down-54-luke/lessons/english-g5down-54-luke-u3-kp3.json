@@ -1,0 +1,114 @@
+{
+  "id": "english-g5down-54-luke-u3-kp3",
+  "title": "How can we keep healthy?",
+  "bookId": "english-g5down-54-luke",
+  "unitNumber": 3,
+  "unitTitle": "Unit 3 Health",
+  "kpIndex": 2,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "睡眠",
+      "difficulty": 1,
+      "explanation": "have enough sleep表示有充足的睡眠；其余三项不属于sleep的含义。",
+      "knowledge_point": "How can we keep healthy?",
+      "options": [
+        "睡眠",
+        "药物",
+        "糖果",
+        "电脑游戏"
+      ],
+      "question": "健康建议“We should have enough sleep.”中的sleep指什么？",
+      "type": "choice",
+      "id": 30013,
+      "score": 10
+    },
+    {
+      "answer": "We shouldn’t eat too much junk food.",
+      "difficulty": 1,
+      "explanation": "该句准确表达不应该吃太多垃圾食品；第二项肯否定相反，后两项在shouldn’t后没有使用动词原形。",
+      "knowledge_point": "How can we keep healthy?",
+      "options": [
+        "We shouldn’t eat too much junk food.",
+        "We should eat too much junk food.",
+        "We shouldn’t eats too much junk food.",
+        "We shouldn’t eating too much junk food."
+      ],
+      "question": "选择语法正确且表示“我们不应该吃太多垃圾食品”的句子。",
+      "type": "choice",
+      "id": 30014,
+      "score": 10
+    },
+    {
+      "answer": "eat",
+      "difficulty": 1,
+      "explanation": "should后接动词原形eat；eats、eating、ate都不符合这里的结构。",
+      "knowledge_point": "How can we keep healthy?",
+      "options": [
+        "eat",
+        "eats",
+        "ate",
+        "eating"
+      ],
+      "question": "选择符合语法的词：We should ___ vegetables every day.",
+      "type": "choice",
+      "id": 30015,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "for too long限定时间太长，所以句子不等于完全禁止玩电脑游戏。",
+      "knowledge_point": "How can we keep healthy?",
+      "options": [],
+      "question": "判断：“We shouldn’t play computer games for too long.”强调不要玩太久，并不等于完全不能玩电脑游戏。",
+      "type": "true_false",
+      "id": 30016,
+      "score": 10
+    },
+    {
+      "answer": "眼睛",
+      "difficulty": 2,
+      "explanation": "our eyes表示我们的眼睛；其他部位均没有在给出的句子中出现。",
+      "knowledge_point": "How can we keep healthy?",
+      "options": [
+        "牙齿",
+        "双脚",
+        "眼睛",
+        "双手"
+      ],
+      "question": "阅读两句健康提示：“We shouldn’t play computer games for too long. It’s bad for our eyes.”提示指出，玩电脑游戏太久对哪个部位不好？",
+      "type": "choice",
+      "id": 30017,
+      "score": 10
+    },
+    {
+      "answer": "We should do sports every day.",
+      "difficulty": 2,
+      "explanation": "该句属于运动建议；其余三句分别属于睡眠、食物选择和控制垃圾食品摄入。",
+      "knowledge_point": "How can we keep healthy?",
+      "options": [
+        "We should do sports every day.",
+        "We should have enough sleep.",
+        "We should eat fruit and vegetables.",
+        "We shouldn’t eat too much junk food."
+      ],
+      "question": "整理健康建议时，哪一句应放入“运动”栏目，而不是“睡眠”或“饮食”栏目？",
+      "type": "choice",
+      "id": 30018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "在should或shouldn’t后使用has、eats或动词-ing形式；这里应接动词原形。",
+      "漏掉too long，把不要玩太久误解为完全不能玩。",
+      "混淆healthy与health：keep healthy中的healthy是形容词，our health中的health是名词。",
+      "漏掉too much，改变不要吃太多垃圾食品的原意。"
+    ],
+    "core_concept": "围绕运动、睡眠、饮食和电脑游戏理解健康建议。用“We should + 动词原形”表达应该做的事，用“We shouldn’t + 动词原形”表达不应该做的事。教材提倡每天运动、保证充足睡眠、每天吃水果和蔬菜，不要玩电脑游戏太久，不要吃太多垃圾食品。能够按活动、饮食等方面分类讨论，并用简短句子写健康建议。",
+    "key_formula": "主语 + should/shouldn’t + 动词原形。",
+    "point": "How can we keep healthy?",
+    "tips": "写建议时先确定意思是应该还是不应该，再检查动词是否为原形。保留every day、enough、too much、for too long等限定语，避免改变句意。"
+  }
+}

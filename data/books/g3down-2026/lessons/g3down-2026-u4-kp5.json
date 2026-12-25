@@ -1,0 +1,104 @@
+{
+  "id": "g3down-2026-u4-kp5",
+  "title": "区分面积和周长",
+  "bookId": "g3down-2026",
+  "unitNumber": 4,
+  "unitTitle": "图形的面积",
+  "kpIndex": 4,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "面积",
+      "difficulty": 1,
+      "explanation": "要覆盖多大的面，问的是面的大小，应求面积。",
+      "knowledge_point": "区分面积和周长",
+      "options": [
+        "面积",
+        "质量",
+        "周长",
+        "长度"
+      ],
+      "question": "给桌面铺一层纸，想知道纸要覆盖多大的面，应求桌面的什么？",
+      "type": "choice",
+      "id": 40025,
+      "score": 10
+    },
+    {
+      "answer": "周长",
+      "difficulty": 1,
+      "explanation": "沿花坛四周围一圈，求的是边线一周的长度，也就是周长。",
+      "knowledge_point": "区分面积和周长",
+      "options": [
+        "面积",
+        "周长",
+        "宽",
+        "边数"
+      ],
+      "question": "沿长方形花坛四周安装一圈围栏，不留入口。要知道围栏总长度，应求花坛的什么？",
+      "type": "choice",
+      "id": 40026,
+      "score": 10
+    },
+    {
+      "answer": "24",
+      "difficulty": 1,
+      "explanation": "正方形周长＝边长×4，6×4＝24分米。",
+      "knowledge_point": "区分面积和周长",
+      "options": [],
+      "question": "一个正方形地垫边长是6分米，它的周长是多少分米？",
+      "type": "calculation",
+      "id": 40027,
+      "score": 10
+    },
+    {
+      "answer": "36",
+      "difficulty": 1,
+      "explanation": "长方形面积＝长×宽，9×4＝36平方厘米。",
+      "knowledge_point": "区分面积和周长",
+      "options": [],
+      "question": "长方形画纸长9厘米、宽4厘米。它的面积是多少平方厘米？",
+      "type": "calculation",
+      "id": 40028,
+      "score": 10
+    },
+    {
+      "answer": "3",
+      "difficulty": 2,
+      "explanation": "正方形的4条边一样长，边长＝周长÷4，12÷4＝3厘米。",
+      "knowledge_point": "区分面积和周长",
+      "options": [],
+      "question": "一个正方形的周长是12厘米，它的边长是多少厘米？",
+      "type": "calculation",
+      "id": 40029,
+      "score": 10
+    },
+    {
+      "answer": "面积相同，周长不同",
+      "difficulty": 3,
+      "explanation": "甲的面积是4×1＝4平方厘米，周长是（4＋1）×2＝10厘米。乙的面积是2×2＝4平方厘米，周长是2×4＝8厘米。因此面积相同，周长不同。",
+      "knowledge_point": "区分面积和周长",
+      "options": [
+        "面积相同，周长不同",
+        "周长相同，面积不同",
+        "面积和周长都相同",
+        "面积和周长都不同"
+      ],
+      "question": "甲长方形长4厘米、宽1厘米；乙正方形边长2厘米。比较它们的面积和周长，哪个说法正确？",
+      "type": "choice",
+      "id": 40030,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把面积和周长当成同一种量。",
+      "计算周长时漏掉边，或计算面积时把边长相加。",
+      "给面积和周长写相同的单位。",
+      "认为面积相等的图形，周长也一定相等。"
+    ],
+    "core_concept": "面积表示物体表面或封闭图形的大小；周长表示封闭图形一周的长度。面积和周长意义不同，单位也不同。",
+    "key_formula": "长方形面积＝长×宽；长方形周长＝（长＋宽）×2；正方形面积＝边长×边长；正方形周长＝边长×4",
+    "point": "区分面积和周长",
+    "tips": "铺满、涂色、占地通常与面积有关；围一圈、边线总长通常与周长有关。面积用面积单位，周长用长度单位。"
+  }
+}

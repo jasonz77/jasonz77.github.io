@@ -1,0 +1,89 @@
+{
+  "id": "g2up-54-qingdao-u8-kp4",
+  "title": "解决至少需要多少的问题",
+  "bookId": "g2up-54-qingdao",
+  "unitNumber": 8,
+  "unitTitle": "八 野营——有余数的除法",
+  "kpIndex": 3,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "6",
+      "difficulty": 1,
+      "explanation": "16÷3＝5……1，5顶住满后还有1人，需再用1顶，共6顶。",
+      "knowledge_point": "解决至少需要多少的问题",
+      "options": [],
+      "question": "每顶帐篷最多住3人，16人都要同时入住，至少需要多少顶帐篷？以顶为单位填写。",
+      "type": "calculation",
+      "id": 80019,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 1,
+      "explanation": "13÷4＝3……1，3箱装满后还有1个杯子，至少需4箱。",
+      "knowledge_point": "解决至少需要多少的问题",
+      "options": [],
+      "question": "每个箱子最多装4个杯子，13个杯子全部装箱，至少需要多少个箱子？以个为单位填写。",
+      "type": "calculation",
+      "id": 80020,
+      "score": 10
+    },
+    {
+      "answer": "5",
+      "difficulty": 2,
+      "explanation": "22÷5＝4……2，4辆车坐满后还有2名乘客，至少需5辆。",
+      "knowledge_point": "解决至少需要多少的问题",
+      "options": [],
+      "question": "每辆车最多乘坐5名乘客，22名乘客要同时乘车出发，至少需要多少辆车？以辆为单位填写。",
+      "type": "calculation",
+      "id": 80021,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 1,
+      "explanation": "24÷6＝4，正好装完，没有剩余，不必再增加箱子。",
+      "knowledge_point": "解决至少需要多少的问题",
+      "options": [],
+      "question": "每个箱子最多装6个球，24个球全部装箱，至少需要多少个箱子？以个为单位填写。",
+      "type": "calculation",
+      "id": 80022,
+      "score": 10
+    },
+    {
+      "answer": "6",
+      "difficulty": 2,
+      "explanation": "35÷6＝5……5，5箱装满后还剩5本，需再用1箱，至少6箱。",
+      "knowledge_point": "解决至少需要多少的问题",
+      "options": [],
+      "question": "每个箱子最多放6本书，35本书全部装箱，至少需要多少个箱子？以个为单位填写。",
+      "type": "calculation",
+      "id": 80023,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "19÷4＝4……3，4辆车最多乘坐16名乘客，还有3名需要乘车，至少需5辆。",
+      "knowledge_point": "解决至少需要多少的问题",
+      "options": [],
+      "question": "判断：每辆车最多乘坐4名乘客，19名乘客要同时乘车出发，至少需要4辆车。",
+      "type": "true_false",
+      "id": 80024,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "直接用商作答，漏掉仍需安置的剩余人或物。",
+      "把余数当作需要再增加的车辆或箱子数量。",
+      "不看是否有剩余，整除时也把商加1。",
+      "混淆至少需要几个容器与最多能装满几个容器。"
+    ],
+    "core_concept": "每个容器或位置有确定的最大容量，要求把全部人或物都安置好时，先用总数除以每个的容量。有余数，表示装满若干个后还有剩余，仍需再用1个；没有余数，所需数量就是商。",
+    "key_formula": "有余数时，至少需要的数量＝商＋1；正好分完时，至少需要的数量＝商。",
+    "point": "解决至少需要多少的问题",
+    "tips": "先检查是否要求全部装入或同时乘坐，再看是否有余数。比如每盒最多放7支笔，16支笔全部装盒，16÷7＝2……2，剩2支也要装，所以至少需要3盒。"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "english-g3down-u4-kp3",
+  "title": "元音字母o在闭音节中的发音",
+  "bookId": "english-g3down",
+  "unitNumber": 4,
+  "unitTitle": "Where is my car?",
+  "kpIndex": 2,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "hot",
+      "difficulty": 1,
+      "explanation": "hot 中的 o 后面有辅音字母 t，构成常见的闭音节，o 通常发短音。",
+      "knowledge_point": "元音字母o在闭音节中的发音",
+      "options": [
+        "hot",
+        "home",
+        "go",
+        "nose"
+      ],
+      "question": "下面哪个单词中的字母 o 通常发短音？",
+      "score": 1,
+      "type": "choice",
+      "id": 36
+    },
+    {
+      "answer": "True",
+      "difficulty": 1,
+      "explanation": "dog 是常见的闭音节单词，o 后面有辅音字母 g，通常发短音。",
+      "knowledge_point": "元音字母o在闭音节中的发音",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "单词 dog 中的 o 通常发短音。",
+      "score": 1,
+      "type": "true_false",
+      "id": 37
+    },
+    {
+      "answer": "box",
+      "difficulty": 1,
+      "explanation": "box 中的 o 后面有辅音字母 x，o 通常发短音；box 是符合本课规律的常见例词。",
+      "knowledge_point": "元音字母o在闭音节中的发音",
+      "options": [],
+      "question": "补全单词：b__x（提示：盒子）",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 38
+    },
+    {
+      "answer": "hot",
+      "difficulty": 1,
+      "explanation": "hot 中 o 后面有辅音字母 t，是常见的闭音节短音 o。home 中 o 通常发 /oʊ/，不属于本课要找的短音。",
+      "knowledge_point": "元音字母o在闭音节中的发音",
+      "options": [],
+      "question": "在 hot 和 home 中，哪个单词的 o 通常发短音？",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 39
+    },
+    {
+      "answer": "dog",
+      "difficulty": 2,
+      "explanation": "dog 以辅音音素 /g/ 收尾，o 被后面的辅音封闭，通常发短音。",
+      "knowledge_point": "元音字母o在闭音节中的发音",
+      "options": [],
+      "question": "看图或根据提示写出单词：d__g（提示：狗）",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 40
+    },
+    {
+      "answer": "fox 中的 o 通常发短音；nose 中的 o 通常发 /oʊ/。",
+      "difficulty": 2,
+      "explanation": "fox 的 o 后有辅音字母 x，是常见闭音节短音 o；nose 中 o 后接辅音字母后还有不发音的 e，常见规律是 o 发字母名称音 /oʊ/。",
+      "knowledge_point": "元音字母o在闭音节中的发音",
+      "options": [],
+      "question": "比较 fox 和 nose：哪个单词中的 o 通常发短音？另一个单词中的 o 通常发什么音？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 41
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把字母 o 的字母名称读音 /oʊ/ 和它在闭音节中的短音 /ɒ/（美式英语中常读作 /ɑː/）混淆。",
+      "只看单词里有没有字母 o，没有注意 o 后面是否由辅音字母封闭音节。",
+      "把所有含 o 的单词都套用同一种发音规则；英语中有不少不符合常见规律的单词。"
+    ],
+    "core_concept": "闭音节通常以辅音音素结尾，元音字母被后面的辅音“关住”。在常见的单音节闭音节词中，字母 o 通常发短音，例如 hot、dog、box 中的 o。美式英语中这个短音常读作 /ɑː/，英式英语中常读作 /ɒ/。具体音色会因口音而不同。",
+    "key_formula": "常见规律：o + 一个或多个辅音音素结尾 → o 通常发短音 /ɒ/（美式英语中常为 /ɑː/），如 hot、dog、box。",
+    "point": "元音字母o在闭音节中的发音",
+    "tips": "练习时可以把单词分成两组朗读：hot、dog、box、fox；再和 nose、home、go 对比。前一组是常见的闭音节短音，后一组的 o 通常发字母名称音 /oʊ/。本课重点是识别常见规律，不必记复杂音标。"
+  }
+}

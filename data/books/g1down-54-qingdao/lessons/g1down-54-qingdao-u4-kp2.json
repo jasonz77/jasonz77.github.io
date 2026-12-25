@@ -1,0 +1,98 @@
+{
+  "id": "g1down-54-qingdao-u4-kp2",
+  "title": "两位数加整十数",
+  "bookId": "g1down-54-qingdao",
+  "unitNumber": 4,
+  "unitTitle": "四 绿色行动——100以内的加减法（一）",
+  "kpIndex": 1,
+  "kpTotal": 10,
+  "questions": [
+    {
+      "answer": "58",
+      "difficulty": 1,
+      "explanation": "40+10=50，50+8=58。",
+      "knowledge_point": "两位数加整十数",
+      "options": [],
+      "question": "计算48+10，写出整数结果。",
+      "type": "calculation",
+      "id": 40007,
+      "score": 10
+    },
+    {
+      "answer": "72",
+      "difficulty": 1,
+      "explanation": "30+40=70，70+2=72。",
+      "knowledge_point": "两位数加整十数",
+      "options": [],
+      "question": "计算32+40，写出整数结果。",
+      "type": "calculation",
+      "id": 40008,
+      "score": 10
+    },
+    {
+      "answer": "67",
+      "difficulty": 1,
+      "explanation": "27+40=67。67正确；27没有增加，60漏掉个位7，69也不是正确的和。",
+      "knowledge_point": "两位数加整十数",
+      "options": [
+        "69",
+        "67",
+        "27",
+        "60"
+      ],
+      "question": "花圃有27盆花，又搬来40盆。现在有多少盆？",
+      "type": "choice",
+      "id": 40009,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "25+3=28，25+30=55，两个得数不同。",
+      "knowledge_point": "两位数加整十数",
+      "options": [],
+      "question": "判断：25+3和25+30的得数相同。",
+      "type": "true_false",
+      "id": 40010,
+      "score": 10
+    },
+    {
+      "answer": "86",
+      "difficulty": 1,
+      "explanation": "60+20=80，80+6=86。",
+      "knowledge_point": "两位数加整十数",
+      "options": [],
+      "question": "计算66+20，写出整数结果。",
+      "type": "calculation",
+      "id": 40011,
+      "score": 10
+    },
+    {
+      "answer": "78",
+      "difficulty": 2,
+      "explanation": "18+20=38，38+30=68，68+10=78。78符合规则；48、68、88都不是四个数的总和。",
+      "knowledge_point": "两位数加整十数",
+      "options": [
+        "78",
+        "48",
+        "68",
+        "88"
+      ],
+      "question": "一个数字游戏规定：中心数等于四个角上的数的和。四个角上的数分别是18、20、30、10，中心数是多少？",
+      "type": "choice",
+      "id": 40012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把整十数当成一位数加到个位上。",
+      "十位相加后又改变个位。",
+      "把加3和加30混为一谈。"
+    ],
+    "core_concept": "整十数表示几个十。两位数加整十数，先把整十部分相加，再加原来的个位数，个位不变。摆小棒或拨计数器时，增加的是整捆小棒或十位上的珠子。要能与加一位数比较，并用来求总数、比较大小。数字组合游戏应先明确规则，再按规则计算。",
+    "key_formula": "两位数加整十数：十位上的数相加，个位不变。",
+    "point": "两位数加整十数",
+    "tips": "例如37+20，先算30+20=50，再算50+7=57；37+2则是39。连续加几个整十数时，可以一步一步算。"
+  }
+}

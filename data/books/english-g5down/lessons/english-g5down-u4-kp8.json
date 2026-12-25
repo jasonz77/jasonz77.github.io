@@ -1,0 +1,99 @@
+{
+  "id": "english-g5down-u4-kp8",
+  "title": "序数词的拼写",
+  "bookId": "english-g5down",
+  "unitNumber": 4,
+  "unitTitle": "When is the art show?",
+  "kpIndex": 7,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "twelve 变成序数词时，拼写为 twelfth。",
+      "knowledge_point": "序数词的拼写",
+      "options": [],
+      "question": "'twelfth' 的拼写是正确的（第十二）。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "first",
+      "difficulty": 1,
+      "explanation": "one 的序数词是不规则形式 first，表示第一。",
+      "knowledge_point": "序数词的拼写",
+      "options": [],
+      "question": "请写出 one 的序数词：____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 62
+    },
+    {
+      "answer": "third",
+      "difficulty": 1,
+      "explanation": "three 的序数词是 third，表示“第三”。",
+      "knowledge_point": "序数词的拼写",
+      "options": [
+        "third",
+        "threeth",
+        "thirth",
+        "three"
+      ],
+      "question": "Which is the correct spelling of “第三”？",
+      "score": 2,
+      "type": "choice",
+      "id": 63
+    },
+    {
+      "answer": "fifth",
+      "difficulty": 2,
+      "explanation": "five 变成序数词时，去掉 ve，改为 f，再加 th：fifth。",
+      "knowledge_point": "序数词的拼写",
+      "options": [],
+      "question": "写出 five 的序数词：____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 64
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "以 y 结尾的 twenty 变为序数词时，把 y 改成 ie，再加 th，拼作 twentieth。",
+      "knowledge_point": "序数词的拼写",
+      "options": [],
+      "question": "'twentyth' 是“第二十”的正确拼写。",
+      "score": 2,
+      "type": "true_false",
+      "id": 65
+    },
+    {
+      "answer": "sixth",
+      "difficulty": 2,
+      "explanation": "six 变成序数词时，直接在词尾加 th，拼作 sixth。",
+      "knowledge_point": "序数词的拼写",
+      "options": [
+        "sixth",
+        "sixthth",
+        "sikth",
+        "sixeth"
+      ],
+      "question": "下面哪个是 six 的序数词？",
+      "score": 2,
+      "type": "choice",
+      "id": 66
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把基数词直接加上 th，如把 five 写成 fiveth。",
+      "漏掉不规则变化，如 first、second、third。",
+      "拼写以 y 结尾的序数词时，忘记把 y 改成 ie，如 twentieth。",
+      "把 twelve 变成序数词时，误写成 twelveth。"
+    ],
+    "core_concept": "序数词表示顺序，常见序数词由基数词变化而来。多数词在词尾加 th；first、second、third 是特殊变化；以 ve 结尾的 five、twelve 分别变为 fifth、twelfth；以 y 结尾的词通常把 y 改为 ie，再加 th，如 twentieth。",
+    "key_formula": "基数词 → 序数词：多数加 th；one→first，two→second，three→third；five→fifth，twelve→twelfth；以 y 结尾时 y→ie，再加 th。",
+    "point": "序数词的拼写",
+    "tips": "记忆时可把特殊拼写分组背诵：1st–3rd（first、second、third），5th 和 12th（fifth、twelfth），以及以 y 结尾的词（如 twentieth）。写完后检查词尾和字母变化。"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "id": "g5down-54-qingdao-u4-kp1",
+  "title": "圆柱的认识",
+  "bookId": "g5down-54-qingdao",
+  "unitNumber": 4,
+  "unitTitle": "四 冰淇淋盒有多大——圆柱和圆锥",
+  "kpIndex": 0,
+  "kpTotal": 13,
+  "questions": [
+    {
+      "answer": "两个大小相同的圆形底面和一个曲面侧面",
+      "difficulty": 1,
+      "explanation": "圆柱有两个大小相同的圆形底面，围在两个底面之间的是曲面侧面。",
+      "knowledge_point": "圆柱的认识",
+      "options": [
+        "两个大小相同的圆形底面和一个曲面侧面",
+        "三个圆形底面",
+        "一个圆形底面和一个曲面侧面",
+        "两个大小不同的圆形底面和一个平面侧面"
+      ],
+      "question": "圆柱由哪些面围成？",
+      "type": "choice",
+      "id": 40001,
+      "score": 10
+    },
+    {
+      "answer": "高",
+      "difficulty": 1,
+      "explanation": "两个底面之间的距离叫作圆柱的高。",
+      "knowledge_point": "圆柱的认识",
+      "options": [
+        "高",
+        "侧面",
+        "底面周长",
+        "底面直径"
+      ],
+      "question": "圆柱的两个底面之间的距离叫什么？",
+      "type": "choice",
+      "id": 40002,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "横放只改变摆放方向，不改变圆柱的形体特征。",
+      "knowledge_point": "圆柱的认识",
+      "options": [],
+      "question": "圆柱横放后就不再是圆柱。",
+      "type": "true_false",
+      "id": 40003,
+      "score": 10
+    },
+    {
+      "answer": "侧面",
+      "difficulty": 1,
+      "explanation": "围成圆柱的曲面叫作侧面；两个圆形面才是底面。",
+      "knowledge_point": "圆柱的认识",
+      "options": [
+        "底面",
+        "高",
+        "侧面",
+        "顶点"
+      ],
+      "question": "围在圆柱两个圆形底面之间的曲面叫什么？",
+      "type": "choice",
+      "id": 40004,
+      "score": 10
+    },
+    {
+      "answer": "圆形",
+      "difficulty": 1,
+      "explanation": "圆柱的两个底面都是圆形，并且大小相同。",
+      "knowledge_point": "圆柱的认识",
+      "options": [
+        "圆形",
+        "三角形",
+        "长方形",
+        "梯形"
+      ],
+      "question": "圆柱的两个底面分别是什么平面图形？",
+      "type": "choice",
+      "id": 40005,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "高是两个底面之间的距离，底面直径是底面内经过圆心、两端在圆周上的线段的长度，两者不一定相等。",
+      "knowledge_point": "圆柱的认识",
+      "options": [],
+      "question": "任何圆柱的高都一定等于它的底面直径。",
+      "type": "true_false",
+      "id": 40006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把圆柱的曲面侧面说成平面。",
+      "认为圆柱横放或斜放后就不是圆柱。",
+      "认为圆柱的两个底面可以大小不同。",
+      "认为圆柱的高一定等于底面直径。",
+      "认为有两个圆形面的物体一定是圆柱，忽略侧面形状。"
+    ],
+    "core_concept": "本课认识的圆柱有两个大小相同、互相平行的圆形底面，围在两个底面之间的是曲面侧面；两个底面之间的距离叫作高。圆柱的侧面不是平面，底面直径和高是不同的量，数值可以相等，也可以不相等。圆柱可以竖放、横放或倾斜摆放，摆放方向不改变它的形状和各部分名称。辨认时应综合检查底面和侧面的特征。",
+    "key_formula": "",
+    "point": "圆柱的认识",
+    "tips": "先找两个大小相同的圆形底面，再检查侧面。找高时关注两底面之间的垂直距离，不按纸面上、下方向判断。生活中的罐、筒等通常是近似圆柱形，讨论几何特征时不计装饰和细小凸起。"
+  }
+}

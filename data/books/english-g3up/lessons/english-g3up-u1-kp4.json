@@ -1,0 +1,103 @@
+{
+  "id": "english-g3up-u1-kp4",
+  "title": "见面问候",
+  "bookId": "english-g3up",
+  "unitNumber": 1,
+  "unitTitle": "Hello!",
+  "kpIndex": 3,
+  "kpTotal": 15,
+  "questions": [
+    {
+      "type": "true_false",
+      "score": 2,
+      "difficulty": 1,
+      "knowledge_point": "见面问候",
+      "question": "当你想告诉别人你叫陈杰时，你可以说：'Hello, Chen Jie.'",
+      "options": [],
+      "answer": "错",
+      "explanation": "'Hello, Chen Jie.' 是向陈杰问好，不是在介绍自己的名字。介绍自己可以说 I'm Chen Jie. 或 My name's Chen Jie.",
+      "id": 1
+    },
+    {
+      "type": "true_false",
+      "score": 2,
+      "difficulty": 1,
+      "knowledge_point": "见面问候",
+      "question": "'Hi' 和 'Hello' 意思相近，都可以用来打招呼。",
+      "options": [],
+      "answer": "对",
+      "explanation": "Hi 和 Hello 都可以在见面时用来问好。",
+      "id": 2
+    },
+    {
+      "type": "choice",
+      "score": 5,
+      "difficulty": 1,
+      "knowledge_point": "见面问候",
+      "question": "哪一组英文短语和中文意思全部对应正确？",
+      "options": [
+        "Goodbye—再见；Hello—你好；My name's—我的名字是；Me too—我也一样",
+        "Goodbye—你好；Hello—再见；My name's—我的名字是；Me too—我也一样",
+        "Goodbye—再见；Hello—你好；My name's—我也一样；Me too—我的名字是",
+        "Goodbye—再见；Hello—你好；My name's—再见；Me too—我也一样"
+      ],
+      "answer": "Goodbye—再见；Hello—你好；My name's—我的名字是；Me too—我也一样",
+      "explanation": "Goodbye 表示“再见”，Hello 表示“你好”，My name's 表示“我的名字是”，Me too 表示“我也一样”。只有这组配对全部正确。",
+      "id": 21
+    },
+    {
+      "type": "choice",
+      "score": 2,
+      "difficulty": 1,
+      "knowledge_point": "见面问候",
+      "question": "有人问你“What's your name?”，哪一句可以用来介绍自己的名字？",
+      "options": [
+        "Goodbye, Ben.",
+        "My name's Ben.",
+        "What's your name?",
+        "Hello, Ben."
+      ],
+      "answer": "My name's Ben.",
+      "explanation": "My name's 后面可以接说话人的名字，用来介绍自己。What's your name? 是询问姓名；Hello 用于问好，Goodbye 用于道别。",
+      "id": 24
+    },
+    {
+      "type": "fill_blank_text",
+      "score": 2,
+      "difficulty": 1,
+      "knowledge_point": "见面问候",
+      "question": "按句子开头补上名字：I'm ___。句意是“我是 Amy”。",
+      "options": [],
+      "answer": "Amy",
+      "explanation": "I'm 后面接说话人的名字。句意给出的名字是 Amy，因此空格填 Amy。",
+      "id": 25
+    },
+    {
+      "type": "choice",
+      "score": 2,
+      "difficulty": 2,
+      "knowledge_point": "见面问候",
+      "question": "May 见到新同学 Tom 并说：“Hello! I'm May.” 哪句话适合 Tom 接着说？",
+      "options": [
+        "Goodbye, May!",
+        "What's your name?",
+        "Hi, May! I'm Tom.",
+        "My name's May."
+      ],
+      "answer": "Hi, May! I'm Tom.",
+      "explanation": "Tom 可以先回应 May 的问好，再介绍自己的名字。Goodbye 用于道别；What's your name? 是询问姓名；My name's May. 表示说话人的名字是 May，与已知的 Tom 不符。",
+      "id": 26
+    }
+  ],
+  "knowledge": {
+    "point": "见面问候",
+    "core_concept": "见面时可以用 Hello! 或 Hi! 问好；介绍自己的名字可以说 I'm + 名字. 或 My name's + 名字.；询问对方姓名可以说 What's your name?；离开时可以说 Goodbye! 或 Bye!。例如：I'm Leo. 表示“我是 Leo”；What's your name? 表示“你叫什么名字？”",
+    "key_formula": "问好：Hello! / Hi!；介绍自己：I'm + 名字. / My name's + 名字.；询问姓名：What's your name?；道别：Goodbye! / Bye!",
+    "tips": "先判断是在见面还是要离开：见面用 Hello 或 Hi，离开用 Goodbye 或 Bye。介绍自己时，在 I'm 或 My name's 后说自己的名字；询问别人姓名时记得说完整的 What's your name?",
+    "common_mistakes": [
+      "把问候语当作自我介绍。Hello 和 Hi 用来问好；介绍自己的名字要用 I'm... 或 My name's...。",
+      "询问姓名时漏掉 your。完整句型是 What's your name?。",
+      "把 Goodbye 或 Bye 用在见面问好时。这两个词通常用于道别。"
+    ]
+  }
+}

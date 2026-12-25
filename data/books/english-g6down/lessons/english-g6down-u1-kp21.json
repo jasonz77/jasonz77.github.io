@@ -1,0 +1,102 @@
+{
+  "id": "english-g6down-u1-kp21",
+  "title": "比较级句式",
+  "bookId": "english-g6down",
+  "unitNumber": 1,
+  "unitTitle": "Unit 1 How tall are you?",
+  "kpIndex": 20,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "I,am,taller,than,you",
+      "difficulty": 2,
+      "explanation": "比较级句式的语序是“主语 + be动词 + 形容词比较级 + than + 比较对象”，所以句子是 I am taller than you.",
+      "knowledge_point": "比较级句式",
+      "options": [
+        "than",
+        "I",
+        "taller",
+        "am",
+        "you"
+      ],
+      "question": "请将单词排列成句：(than, I, taller, am, you)",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "B. older",
+      "difficulty": 1,
+      "explanation": "old 是短形容词，比较级通常在词尾加 -er，变为 older。",
+      "knowledge_point": "比较级句式",
+      "options": [
+        "old",
+        "older",
+        "more old",
+        "oldest"
+      ],
+      "question": "选出正确答案：My sister is ___ than me.",
+      "score": 5,
+      "type": "choice",
+      "id": 123
+    },
+    {
+      "answer": "True",
+      "difficulty": 1,
+      "explanation": "tall 的比较级是 taller；“Tom is taller than Ben.”的结构和意思都正确。",
+      "knowledge_point": "比较级句式",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "判断正误：Tom is taller than Ben. 的意思是“汤姆比本高”。",
+      "score": 5,
+      "type": "true_false",
+      "id": 124
+    },
+    {
+      "answer": "bigger",
+      "difficulty": 2,
+      "explanation": "big 是重读闭音节单词，变比较级时要双写末尾辅音字母 g，再加 -er：big → bigger。",
+      "knowledge_point": "比较级句式",
+      "options": [],
+      "question": "填空：An elephant is ______ (big) than a dog.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 125
+    },
+    {
+      "answer": "more beautiful",
+      "difficulty": 2,
+      "explanation": "beautiful 是较长的形容词，通常在前面加 more 构成比较级，因此是 more beautiful。",
+      "knowledge_point": "比较级句式",
+      "options": [],
+      "question": "填空：This flower is ______ (beautiful) than that one.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 126
+    },
+    {
+      "answer": "Our classroom is cleaner than theirs.",
+      "difficulty": 3,
+      "explanation": "clean 的比较级是 cleaner。比较“我们的教室”和“他们的教室”时，句式为“主语 + be动词 + 比较级 + than + 比较对象”，因此答案是 Our classroom is cleaner than theirs.",
+      "knowledge_point": "比较级句式",
+      "options": [],
+      "question": "用 clean 的正确形式完成句子：Our classroom is ______ than theirs.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 127
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "比较级前通常加 -er 或 more，不要把两种形式重复使用，如 more taller。",
+      "比较对象要放在 than 后面。",
+      "使用 than 比较时，要确保比较双方属于同一类事物。"
+    ],
+    "core_concept": "比较级用于比较两个人或事物，常见句式为“主语 + be动词 + 形容词比较级 + than + 比较对象”。短形容词通常加 -er，如 tall → taller；部分形容词要先变形，如 big → bigger；较长的形容词通常在前面加 more，如 beautiful → more beautiful。",
+    "key_formula": "A + be动词 + 形容词比较级 + than + B.（A比B更……）",
+    "point": "比较级句式",
+    "tips": "先找出比较的两方，再确认句子的主语和be动词；最后把形容词变成比较级，并在比较对象前使用 than。"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "id": "chinese-g6down-u3-kp9",
+  "title": "多音字读音选择",
+  "bookId": "chinese-g6down",
+  "unitNumber": 3,
+  "unitTitle": "让真情在笔尖流露",
+  "kpIndex": 8,
+  "kpTotal": 12,
+  "questions": [
+    {
+      "answer": "jǐn",
+      "difficulty": 1,
+      "explanation": "答案是jǐn。“尽管”作连词、表示“虽然”时，“尽”读第三声jǐn；“尽力”中的“尽”读第四声jìn。判断时要结合完整词语的意思。",
+      "knowledge_point": "多音字读音选择",
+      "options": [
+        "jìn",
+        "jǐn",
+        "jìng",
+        "jǐng"
+      ],
+      "question": "“尽管”表示“虽然”时，“尽”字的读音是：",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "jìn",
+      "difficulty": 1,
+      "explanation": "答案是jìn。“尽责”表示尽到应尽的责任，“尽”读第四声；“尽管”作“虽然”讲时读第三声jǐn。",
+      "knowledge_point": "多音字读音选择",
+      "options": [
+        "jǐn",
+        "jìn",
+        "jìng",
+        "jǐng"
+      ],
+      "question": "“他认真尽责，按时完成了任务。”句中“尽”字应读哪一个音？",
+      "score": 5,
+      "type": "choice",
+      "id": 53
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "答案是对。“薄雾”中的“薄”读bó；“薄”也有其他读音，例如“薄片”读báo、“薄荷”读bò，因此要结合词语判断。",
+      "knowledge_point": "多音字读音选择",
+      "options": [],
+      "question": "判断：“薄雾”中的“薄”读bó。",
+      "score": 5,
+      "type": "true_false",
+      "id": 54
+    },
+    {
+      "answer": "bò",
+      "difficulty": 2,
+      "explanation": "答案是bò。“薄荷”是一种植物，“薄”在“薄荷”中读bò；“薄雾”中的“薄”读bó，“薄片”中的“薄”读báo。",
+      "knowledge_point": "多音字读音选择",
+      "options": [
+        "báo",
+        "bó",
+        "bò",
+        "pò"
+      ],
+      "question": "“薄荷”中“薄”字应读哪一个音？",
+      "score": 5,
+      "type": "choice",
+      "id": 55
+    },
+    {
+      "answer": "对",
+      "difficulty": 3,
+      "explanation": "答案是对。“尽量”表示尽可能时，“尽”读jǐn；“尽心”表示竭尽心力，“尽”读jìn。句中“请尽量”表达尽可能做好准备，因此读jǐn。",
+      "knowledge_point": "多音字读音选择",
+      "options": [],
+      "question": "判断：句子“请尽量提前准备”中的“尽”读jìn。",
+      "score": 5,
+      "type": "true_false",
+      "id": 56
+    },
+    {
+      "answer": "薄片",
+      "difficulty": 3,
+      "explanation": "答案是“薄片”。“薄片”中的“薄”读báo；“薄雾”中的“薄”读bó，“薄荷”中的“薄”读bò。三种读音要依据具体词语辨别。",
+      "knowledge_point": "多音字读音选择",
+      "options": [
+        "薄雾",
+        "薄片",
+        "薄荷",
+        "单薄"
+      ],
+      "question": "下面哪个词语中的“薄”读báo？",
+      "score": 5,
+      "type": "choice",
+      "id": 57
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只看单个字，不结合完整词语或句子意思判断读音。",
+      "把“尽管”中的“尽”读成jìn；“尽管”作“虽然”讲时读jǐn。",
+      "把“尽量”中的“尽”一律读成jìn；表示尽可能时读jǐn。",
+      "看到“薄”就只想到báo；“薄”在不同词语中可能读báo、bó或bò。"
+    ],
+    "core_concept": "多音字是有两个或多个读音的字。读音常随词语和意思变化，判断时要把字放回完整词语或句子中，结合词义确定读音。例如，“尽管”作“虽然”讲时读jǐn，“尽力”读jìn；“薄雾”读bó，“薄荷”读bò。",
+    "key_formula": "辨读步骤：读完整词语或句子 → 联系词义 → 选择读音 → 用熟悉的词语核对。例：“尽管”（虽然）读jǐn，“尽力”（竭尽力量）读jìn。",
+    "point": "多音字读音选择",
+    "tips": "先默读完整词语或句子，确认它表达的意思，再判断目标字的读音。遇到熟悉的词可以用它作参照；不要只凭单个字的字形或平时最常见的读音作判断。"
+  }
+}

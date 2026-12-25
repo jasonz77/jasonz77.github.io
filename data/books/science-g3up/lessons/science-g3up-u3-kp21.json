@@ -1,0 +1,106 @@
+{
+  "id": "science-g3up-u3-kp21",
+  "title": "风力等级观察",
+  "bookId": "science-g3up",
+  "unitNumber": 3,
+  "unitTitle": "天气",
+  "kpIndex": 20,
+  "kpTotal": 27,
+  "questions": [
+    {
+      "answer": "南风 4级",
+      "difficulty": 2,
+      "explanation": "烟向北飘，说明风从南方吹来，因此是南风；树枝摇动表示风力较强，按常见观察描述约为4级。",
+      "knowledge_point": "风力等级观察",
+      "options": [
+        "北风 1级",
+        "南风 4级",
+        "南风 1级",
+        "西风 2级"
+      ],
+      "question": "当我们看到烟飘向北方，树枝摇动，这时的风向和风力大约是（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "风从西方吹来，是西风。",
+      "difficulty": 1,
+      "explanation": "风向表示风吹来的方向。旗子飘向东边，说明风从西边吹来，所以是西风。",
+      "knowledge_point": "风力等级观察",
+      "options": [],
+      "question": "旗子飘向东方，风向是什么？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 129
+    },
+    {
+      "answer": "×",
+      "difficulty": 1,
+      "explanation": "风向表示风吹来的方向，不是风吹去的方向。",
+      "knowledge_point": "风力等级观察",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "风向是指风吹去的方向。（ ）",
+      "score": 5,
+      "type": "true_false",
+      "id": 130
+    },
+    {
+      "answer": "风力",
+      "difficulty": 1,
+      "explanation": "风力表示风的强弱；风向表示风吹来的方向。",
+      "knowledge_point": "风力等级观察",
+      "options": [],
+      "question": "表示风有多强的名称是______。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 131
+    },
+    {
+      "answer": "东风",
+      "difficulty": 2,
+      "explanation": "风从东方吹来时叫东风。风向按风吹来的方向命名。",
+      "knowledge_point": "风力等级观察",
+      "options": [
+        "东风",
+        "西风",
+        "南风",
+        "北风"
+      ],
+      "question": "风从东方吹来，这种风叫（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 132
+    },
+    {
+      "answer": "2级",
+      "difficulty": 2,
+      "explanation": "微风轻轻吹动树叶，表示风力较小，按常见观察描述可估计为约2级。",
+      "knowledge_point": "风力等级观察",
+      "options": [
+        "0级",
+        "2级",
+        "4级",
+        "6级"
+      ],
+      "question": "观察时发现微风轻轻吹动树叶，风力大约是（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 133
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把风向说成风吹去的方向；风向是风吹来的方向。",
+      "只凭单一现象判断风力；应观察烟、旗帜、树枝等多个线索。",
+      "把风力等级和风向混淆；风向表示方向，风力表示风的强弱。"
+    ],
+    "core_concept": "风向是风吹来的方向，可观察烟、旗帜或风向标来判断；风力表示风的强弱，可以根据风对烟、旗帜、树枝等物体造成的影响作大致估计。观察时要注意安全，并结合多个现象判断。",
+    "key_formula": "风向看风从哪里来；风力看风有多强。",
+    "point": "风力等级观察",
+    "tips": "观察烟飘向哪里时，风向应判断为相反方向。例如烟向北飘，说明风从南方吹来，是南风。树枝摇动说明风力较强，按常见观察描述可估计为约4级。不同环境下现象可能有所差异，判断时应综合观察。"
+  }
+}

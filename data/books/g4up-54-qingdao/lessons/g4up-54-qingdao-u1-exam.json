@@ -1,0 +1,88 @@
+{
+  "id": "g4up-54-qingdao-u1-exam",
+  "title": "第 1 单元挑战",
+  "bookId": "g4up-54-qingdao",
+  "unitNumber": 1,
+  "unitTitle": "一 泰山古树——计算器",
+  "kpIndex": 6,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "显示屏",
+      "difficulty": 1,
+      "explanation": "显示屏用于显示输入的数字和计算结果；数字键区用于输入数字，运算符号键用于选择运算，等号键用于求结果。",
+      "knowledge_point": "认识计算器与基本操作",
+      "options": [
+        "显示屏",
+        "数字键区",
+        "运算符号键",
+        "等号键"
+      ],
+      "question": "计算器上用于显示输入数字和计算结果的部分叫什么？",
+      "type": "choice",
+      "id": 19001,
+      "score": 10
+    },
+    {
+      "answer": "269",
+      "difficulty": 2,
+      "explanation": "先算32×7=224，再算224+45=269。",
+      "knowledge_point": "用计算器计算混合运算",
+      "options": [],
+      "question": "用计算器计算32×7+45，结果是多少？",
+      "type": "calculation",
+      "id": 19002,
+      "score": 10
+    },
+    {
+      "answer": "计算一个尚未算过的同类算式并核对预测",
+      "difficulty": 2,
+      "explanation": "实际计算预测对应的算式，才能直接核对预测是否正确。重复抄写、只看因数或直接宣布规律成立，都不能完成检验。",
+      "knowledge_point": "用计算器探索算式规律",
+      "options": [
+        "把已有结果抄写三遍",
+        "直接宣布所有乘法都有相同规律",
+        "计算一个尚未算过的同类算式并核对预测",
+        "只看因数，不计算结果"
+      ],
+      "question": "小林用计算器计算了一组结构相同的乘法算式，并预测了下一道同类算式的积。接下来哪种做法能够直接检验这次预测？",
+      "type": "choice",
+      "id": 19003,
+      "score": 10
+    },
+    {
+      "answer": "300",
+      "difficulty": 2,
+      "explanation": "每盒25元，12盒共需25×12=300元。",
+      "knowledge_point": "用计算器解决实际问题",
+      "options": [],
+      "question": "学校买12盒彩笔，每盒25元，没有其他费用。一共需要多少元？答案以元为单位。",
+      "type": "calculation",
+      "id": 19004,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "先乘3再加2，得到4×3+2=14；先加2再乘3，得到（4+2）×3=18。两个结果不同。",
+      "knowledge_point": "数表与运算流程探究",
+      "options": [],
+      "question": "一个流程要求从4开始，先乘3，再加2。小华改成先加2，再乘3，并说最终结果相同。这个说法对吗？",
+      "type": "true_false",
+      "id": 19005,
+      "score": 10
+    },
+    {
+      "answer": "315",
+      "difficulty": 2,
+      "explanation": "三种蔬菜的总质量为86+94+135=315千克。",
+      "knowledge_point": "我学会了吗：单元复习",
+      "options": [],
+      "question": "商店购入青菜86千克、萝卜94千克、土豆135千克。这三种蔬菜一共多少千克？答案以千克为单位。",
+      "type": "calculation",
+      "id": 19006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

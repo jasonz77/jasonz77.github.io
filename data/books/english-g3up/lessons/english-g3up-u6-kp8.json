@@ -1,0 +1,96 @@
+{
+  "id": "english-g3up-u6-kp8",
+  "title": "年龄询问",
+  "bookId": "english-g3up",
+  "unitNumber": 6,
+  "unitTitle": "Happy birthday!",
+  "kpIndex": 7,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "“How old are you?”是询问年龄的常见表达，回答可以说“I’m nine years old.”。",
+      "knowledge_point": "年龄询问",
+      "options": [],
+      "question": "回答年龄时可以使用“I’m nine years old.”",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "How old are you?",
+      "difficulty": 1,
+      "explanation": "询问对方年龄时，常用“How old are you?”。",
+      "knowledge_point": "年龄询问",
+      "options": [],
+      "question": "根据中文补全句子：“你多大了？” __________",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 62
+    },
+    {
+      "answer": "I’m ten years old.",
+      "difficulty": 1,
+      "explanation": "回答年龄可以使用“I’m + 年龄 + years old.”。",
+      "knowledge_point": "年龄询问",
+      "options": [],
+      "question": "根据提示写句子：我十岁了。（提示：I / ten）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 63
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "“How old”用来询问年龄，因此“How old are you?”的意思是“你多大了？”。",
+      "knowledge_point": "年龄询问",
+      "options": [
+        "A. How are you?",
+        "B. How old are you?",
+        "C. How many are you?"
+      ],
+      "question": "“你多大了？”用英语怎么说？",
+      "score": 2,
+      "type": "choice",
+      "id": 64
+    },
+    {
+      "answer": "years",
+      "difficulty": 2,
+      "explanation": "年龄大于一岁时，通常在数字后使用“years old”。",
+      "knowledge_point": "年龄询问",
+      "options": [],
+      "question": "填入合适的词：I’m eight ______ old.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 65
+    },
+    {
+      "answer": "A",
+      "difficulty": 2,
+      "explanation": "“How old is he?”询问男孩的年龄，回答“他八岁了”可以说“He is eight years old.”。",
+      "knowledge_point": "年龄询问",
+      "options": [
+        "A. He is eight years old.",
+        "B. I am eight years old.",
+        "C. She is eight years old."
+      ],
+      "question": "Amy问：“How old is Tom?” 哪个回答合适？",
+      "score": 2,
+      "type": "choice",
+      "id": 66
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "询问年龄时不要把“How old”说成“How many years”。",
+      "回答年龄常用“I’m … years old.”，也可以简说“I’m …”。",
+      "注意问句中的主语：问对方时用“How old are you?”，询问他人时要相应改变主语。"
+    ],
+    "core_concept": "学习询问和回答年龄的基本表达，能理解并使用“How old are you?”及“I’m … years old.”。",
+    "key_formula": "How old are you? — I’m + 年龄 + years old.",
+    "point": "年龄询问",
+    "tips": "可以用自己的实际年龄练习问答。注意“How old”表示“多大”，回答中的“years old”表示“岁”。数字后面通常加“years old”，但年龄为一岁时用“year old”。"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "g4down-54-qingdao-u1-exam",
+  "title": "第 1 单元挑战",
+  "bookId": "g4down-54-qingdao",
+  "unitNumber": 1,
+  "unitTitle": "一 走进动物园——简易方程",
+  "kpIndex": 9,
+  "kpTotal": 9,
+  "questions": [
+    {
+      "answer": "3x+5=20",
+      "difficulty": 1,
+      "explanation": "x+5没有等号；8−n<6是不等式；15+5=20不含未知数。只有3x+5=20是含有未知数的等式。",
+      "knowledge_point": "认识方程",
+      "options": [
+        "x+5",
+        "15+5=20",
+        "3x+5=20",
+        "8−n<6"
+      ],
+      "question": "下面哪个式子是方程？",
+      "type": "choice",
+      "id": 19001,
+      "score": 10
+    },
+    {
+      "answer": "62",
+      "difficulty": 1,
+      "explanation": "设长颈鹿有x只，列方程3x+2=188。两边减2得3x=186，再除以3得x=62。检验：3×62+2=188。",
+      "knowledge_point": "列方程解决倍数加减问题",
+      "options": [],
+      "question": "动物园里梅花鹿有188只，比长颈鹿只数的3倍多2只。列方程求长颈鹿的只数。只填写数值，单位为只，按整数填写。",
+      "type": "calculation",
+      "id": 19002,
+      "score": 10
+    },
+    {
+      "answer": "两边同时加上8",
+      "difficulty": 1,
+      "explanation": "左边原来减去8，同时加上8才能使左边只剩x。两边同时减去8不能达到目的；其余两项两边操作不同。",
+      "knowledge_point": "等式的性质：加与减",
+      "options": [
+        "两边同时加上8",
+        "两边同时减去8",
+        "左边加上8，右边减去8",
+        "只在左边加上8"
+      ],
+      "question": "由等式x−8=14变形，要使左边只剩x，并保持两边相等，应怎样操作？",
+      "type": "choice",
+      "id": 19003,
+      "score": 10
+    },
+    {
+      "answer": "6x+2=74",
+      "difficulty": 2,
+      "explanation": "5个x与1个x合起来是6个x，再加2等于74，故选6x+2=74。其余三项分别漏掉一个x、把加2写成减2或漏掉加2，均不符合题意。",
+      "knowledge_point": "合并未知数项解决和倍差倍问题",
+      "options": [
+        "6x+2=74",
+        "5x+2=74",
+        "6x−2=74",
+        "6x=74"
+      ],
+      "question": "一个数的5倍与这个数相加，再加2，结果是74。设这个数为x，下面哪个方程符合题意？",
+      "type": "choice",
+      "id": 19004,
+      "score": 10
+    },
+    {
+      "answer": "20",
+      "difficulty": 1,
+      "explanation": "两边同时减去8，得x=28−8=20。检验：20+8=28，等于原方程右边。",
+      "knowledge_point": "解加减方程与检验",
+      "options": [],
+      "question": "解方程x+8=28，并自行代入检验。只填写x的值，按整数填写。",
+      "type": "calculation",
+      "id": 19005,
+      "score": 10
+    },
+    {
+      "answer": "10",
+      "difficulty": 2,
+      "explanation": "设相遇用了x分钟，列方程63x+57x=1200，合并得120x=1200，解得x=10。检验：630+570=1200。",
+      "knowledge_point": "列方程解决综合实际问题",
+      "options": [],
+      "question": "甲、乙两地相距1200米，两人同时从两地出发，沿同一条道路相向而行，速度分别为每分钟63米和57米。列方程求相遇时间。只填写数值，单位为分钟，按整数填写。",
+      "type": "calculation",
+      "id": 19006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

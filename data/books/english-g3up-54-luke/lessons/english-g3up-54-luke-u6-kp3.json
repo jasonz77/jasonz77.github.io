@@ -1,0 +1,115 @@
+{
+  "id": "english-g3up-54-luke-u6-kp3",
+  "title": "I like green.",
+  "bookId": "english-g3up-54-luke",
+  "unitNumber": 6,
+  "unitTitle": "Unit 6 Colours",
+  "kpIndex": 2,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "What colour do you like?",
+      "difficulty": 1,
+      "explanation": "只有What colour do you like?询问颜色喜好。其余三句分别询问某物、钢笔和铅笔的颜色。",
+      "knowledge_point": "I like green.",
+      "options": [
+        "What colour is it?",
+        "What colour is the pen?",
+        "What colour do you like?",
+        "What colour is the pencil?"
+      ],
+      "question": "英语句子“你喜欢什么颜色？”是哪一句？",
+      "type": "choice",
+      "id": 60013,
+      "score": 10
+    },
+    {
+      "answer": "I like orange.",
+      "difficulty": 1,
+      "explanation": "I like orange.表示喜欢橙色。It's orange.描述物品颜色；I like black.表示喜欢黑色；I like green.表示喜欢绿色。",
+      "knowledge_point": "I like green.",
+      "options": [
+        "I like black.",
+        "I like green.",
+        "It's orange.",
+        "I like orange."
+      ],
+      "question": "小丽想说“我喜欢橙色”，应选择哪一句？",
+      "type": "choice",
+      "id": 60014,
+      "score": 10
+    },
+    {
+      "answer": "blue and white",
+      "difficulty": 2,
+      "explanation": "blue and white是蓝色和白色。blue and yellow把白色换成黄色，green and white把蓝色换成绿色，white只保留白色。",
+      "knowledge_point": "I like green.",
+      "options": [
+        "blue and yellow",
+        "green and white",
+        "blue and white",
+        "white"
+      ],
+      "question": "要表达“我喜欢蓝色和白色”，请补全：I like ____.",
+      "type": "choice",
+      "id": 60015,
+      "score": 10
+    },
+    {
+      "answer": "s",
+      "difficulty": 1,
+      "explanation": "S对应的小写是s；r、t、p分别对应大写R、T、P。",
+      "knowledge_point": "I like green.",
+      "options": [
+        "r",
+        "s",
+        "t",
+        "p"
+      ],
+      "question": "大写字母S对应的小写字母是哪一个？",
+      "type": "choice",
+      "id": 60016,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "I like green.是陈述句，意思是“我喜欢绿色”，不是询问对方是否喜欢绿色。",
+      "knowledge_point": "I like green.",
+      "options": [],
+      "question": "“I like green.”的意思是“你喜欢绿色吗？”。判断正误。",
+      "type": "true_false",
+      "id": 60017,
+      "score": 10
+    },
+    {
+      "answer": "I like yellow and orange.",
+      "difficulty": 2,
+      "explanation": "正确选项用I like表达喜欢，并完整列出黄色和橙色。It's yellow and orange.描述物品颜色；I like yellow and black.换成了黑色；I like orange.漏掉了黄色。",
+      "knowledge_point": "I like green.",
+      "options": [
+        "It's yellow and orange.",
+        "I like yellow and black.",
+        "I like yellow and orange.",
+        "I like orange."
+      ],
+      "question": "小林要完整表达“我喜欢黄色和橙色”，应选择哪一句？",
+      "type": "choice",
+      "id": 60018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把What colour do you like?当成询问物品实际颜色。",
+      "表达颜色喜好时漏掉like，或用It's ...代替I like ...。",
+      "想表达同时喜欢两种颜色时漏掉and，或误用表示“或者”的or。",
+      "混淆black（黑色）和orange（橙色）。",
+      "把Rr、Ss、Tt的大小写对应关系记错。"
+    ],
+    "core_concept": "用What colour do you like?询问对方喜欢什么颜色，用I like ...表达自己的颜色喜好。例如I like green.表示“我喜欢绿色”；I like blue and white.表示“我喜欢蓝色和白色”。本课学习orange（橙色），巩固black（黑色）以及已学的颜色词。个人喜欢的颜色不一定就是某件物品的实际颜色。本课还认读Rr、Ss、Tt：R对应r，S对应s，T对应t。",
+    "key_formula": "",
+    "point": "I like green.",
+    "tips": "听到do you like，要注意问题在问喜好。喜欢两种颜色时，可以用and把两个颜色词连接起来。认读字母时，把同一个字母的大写和小写配成一组。"
+  }
+}

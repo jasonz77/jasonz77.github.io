@@ -1,0 +1,97 @@
+{
+  "id": "english-g5up-u5-kp4",
+  "title": "语音：字母组合ai和ay的发音",
+  "bookId": "english-g5up",
+  "unitNumber": 5,
+  "unitTitle": "There is a big bed",
+  "kpIndex": 3,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "rainy 中的 ai 和 Monday 中的 ay 都发 /eɪ/。",
+      "knowledge_point": "语音：字母组合ai和ay的发音",
+      "options": [],
+      "question": "单词 rainy 和 Monday 中的字母组合发音相同。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "bad",
+      "difficulty": 2,
+      "explanation": "rain、wait 和 day 中的 ai 或 ay 发 /eɪ/；bad 中的 a 发 /æ/。",
+      "knowledge_point": "语音：字母组合ai和ay的发音",
+      "options": [
+        "rain",
+        "wait",
+        "day",
+        "bad"
+      ],
+      "question": "Which word has a different vowel sound?（哪个单词的元音发音不同？）",
+      "score": 5,
+      "type": "choice",
+      "id": 11
+    },
+    {
+      "answer": "day",
+      "difficulty": 2,
+      "explanation": "rain 和 wait 中的 ai、day 和 say 中的 ay 在这些常见单词里都发 /eɪ/。只有 day 的字母组合 ay 位于单词末尾，因此选 A。",
+      "knowledge_point": "语音：字母组合ai和ay的发音",
+      "options": [
+        "day",
+        "rain",
+        "wait",
+        "say"
+      ],
+      "question": "下列哪个单词中的字母组合 ay 位于单词末尾，并发 /eɪ/？",
+      "score": 5,
+      "type": "choice",
+      "id": 21
+    },
+    {
+      "answer": "/eɪ/",
+      "difficulty": 1,
+      "explanation": "在常见单词 rain 中，字母组合 ai 通常发 /eɪ/。",
+      "knowledge_point": "语音：字母组合ai和ay的发音",
+      "options": [],
+      "question": "rain 中的字母组合 ai 通常发什么音？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 29
+    },
+    {
+      "answer": "ay",
+      "difficulty": 2,
+      "explanation": "day 末尾的 ay 通常发 /eɪ/，如 day、say。",
+      "knowledge_point": "语音：字母组合ai和ay的发音",
+      "options": [],
+      "question": "填入字母组合：d___（天），使单词发音中包含 /eɪ/。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 30
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "ai 常见于单词中间，例如 train；ay 常见于单词末尾，例如 play。两者在这些词中都发 /eɪ/。",
+      "knowledge_point": "语音：字母组合ai和ay的发音",
+      "options": [],
+      "question": "train 和 play 中的 ai 与 ay 都发 /eɪ/。",
+      "score": 2,
+      "type": "true_false",
+      "id": 31
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 ai 和 ay 当成两种不同的发音；在常见单词中，它们通常都发 /eɪ/。",
+      "认为 ai 或 ay 在任何单词中都一定发 /eɪ/；遇到新单词时仍要结合单词和语境学习。"
+    ],
+    "core_concept": "字母组合 ai 和 ay 在许多常见单词中发字母名称音 /eɪ/，如 rain、wait、day 和 say。通常 ai 出现在单词中间，如 rain；ay 常出现在单词末尾，如 day。",
+    "key_formula": "ai、ay → 常见发音 /eɪ/；rain、wait、day、say",
+    "point": "语音：字母组合ai和ay的发音",
+    "tips": "先找出单词中的 ai 或 ay，再把它们连起来读作 /eɪ/。可用 rain 和 day 对比练习；读到不熟悉的单词时，注意倾听并查证发音。"
+  }
+}

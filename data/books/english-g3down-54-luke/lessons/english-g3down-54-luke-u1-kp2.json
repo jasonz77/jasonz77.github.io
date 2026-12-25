@@ -1,0 +1,114 @@
+{
+  "id": "english-g3down-54-luke-u1-kp2",
+  "title": "Do you like fish?",
+  "bookId": "english-g3down-54-luke",
+  "unitNumber": 1,
+  "unitTitle": "Unit 1 Food and Drinks",
+  "kpIndex": 1,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "Yes, I do.",
+      "difficulty": 1,
+      "explanation": "Do you like ...?的本课标准肯定简答为Yes, I do.；Yes, I am.和Yes, please.不对应这种喜好问句，No, I don’t.是否定回答。",
+      "knowledge_point": "Do you like fish?",
+      "options": [
+        "Yes, please.",
+        "Yes, I am.",
+        "Yes, I do.",
+        "No, I don’t."
+      ],
+      "question": "同伴问：“Do you like rice?”你喜欢米饭，要作肯定简答，应选哪一句？",
+      "type": "choice",
+      "id": 10007,
+      "score": 10
+    },
+    {
+      "answer": "No, I don’t.",
+      "difficulty": 1,
+      "explanation": "不喜欢时用No, I don’t.；Yes, I do.是肯定回答，另外两项不能构成本课所学的正确否定简答。",
+      "knowledge_point": "Do you like fish?",
+      "options": [
+        "Yes, I do.",
+        "No, I don’t.",
+        "No, I do.",
+        "No, I am."
+      ],
+      "question": "同伴问：“Do you like chicken?”你不喜欢鸡肉，要作否定简答，应选哪一句？",
+      "type": "choice",
+      "id": 10008,
+      "score": 10
+    },
+    {
+      "answer": "米饭",
+      "difficulty": 1,
+      "explanation": "rice表示米饭；鱼、鸡肉和蔬菜分别对应fish、chicken和vegetables。",
+      "knowledge_point": "Do you like fish?",
+      "options": [
+        "鱼",
+        "鸡肉",
+        "米饭",
+        "蔬菜"
+      ],
+      "question": "单词rice表示哪一种食物？",
+      "type": "choice",
+      "id": 10009,
+      "score": 10
+    },
+    {
+      "answer": "午餐吃什么？",
+      "difficulty": 2,
+      "explanation": "What’s for lunch?询问午餐吃什么，不是询问喜好，也不是询问早餐或晚餐。",
+      "knowledge_point": "Do you like fish?",
+      "options": [
+        "你喜欢午餐吗？",
+        "午餐吃什么？",
+        "晚餐吃什么？",
+        "早餐吃什么？"
+      ],
+      "question": "英语问句“What’s for lunch?”表达什么意思？",
+      "type": "choice",
+      "id": 10010,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "Do you like ...?用于询问对方是否喜欢某物，所以这句话是在问是否喜欢蔬菜。",
+      "knowledge_point": "Do you like fish?",
+      "options": [],
+      "question": "判断正误：“Do you like vegetables?”是在询问对方是否喜欢蔬菜。",
+      "type": "true_false",
+      "id": 10011,
+      "score": 10
+    },
+    {
+      "answer": "鱼和米饭",
+      "difficulty": 2,
+      "explanation": "fish是鱼，rice是米饭，and连接两种食物；另外三项都替换了句中至少一种食物。",
+      "knowledge_point": "Do you like fish?",
+      "options": [
+        "鱼和米饭",
+        "鸡肉和米饭",
+        "鱼和面包",
+        "蔬菜和鸡肉"
+      ],
+      "question": "一个孩子介绍自己的喜好：“I like fish and rice.”他喜欢哪两种食物？",
+      "type": "choice",
+      "id": 10012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "想询问对方喜好，却使用陈述句I like ...。",
+      "用Yes, I am.回答Do you like ...?，没有使用本课的Yes, I do.。",
+      "否定回答漏掉don’t，误说No, I do.。",
+      "混淆lunch与breakfast、dinner的意思。"
+    ],
+    "core_concept": "本课在购物和午餐情境中学习fish（鱼、鱼肉）、vegetables（蔬菜）、rice（米饭）、chicken（鸡肉）。询问对方是否喜欢某种食物，用Do you like ...?；肯定回答Yes, I do.，否定回答No, I don’t.。What’s for lunch, mum?表示“妈妈，午餐吃什么？”回答时可以列出食物。歌谣用于巩固词汇和朗读节奏，不作为主对话收录。",
+    "key_formula": "Do you like + 食物名称?\nYes, I do.\nNo, I don’t.",
+    "point": "Do you like fish?",
+    "tips": "看到Do you like ...?，先判断自己的喜好再回答。表达自己喜欢仍用I like ...。朗读食物名称时注意vegetables的词形，不把rice和chicken混淆。"
+  }
+}

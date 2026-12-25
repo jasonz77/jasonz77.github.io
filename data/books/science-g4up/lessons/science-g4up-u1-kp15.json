@@ -1,0 +1,98 @@
+{
+  "id": "science-g4up-u1-kp15",
+  "title": "耳朵功能",
+  "bookId": "science-g4up",
+  "unitNumber": 1,
+  "unitTitle": "声音",
+  "kpIndex": 14,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "收集声波",
+      "difficulty": 1,
+      "explanation": "耳廓位于外耳，主要帮助收集周围的声波，并使声波进入耳道。",
+      "knowledge_point": "耳朵功能",
+      "options": [
+        "收集声波",
+        "产生振动",
+        "传递振动",
+        "转化信号"
+      ],
+      "question": "耳廓的主要作用是：",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "鼓膜",
+      "difficulty": 1,
+      "explanation": "声波沿耳道到达鼓膜，使鼓膜发生振动。",
+      "knowledge_point": "耳朵功能",
+      "options": [],
+      "question": "耳道末端有一层薄膜，受到声波作用会发生振动，它叫作____。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 96
+    },
+    {
+      "answer": "传递振动",
+      "difficulty": 2,
+      "explanation": "听小骨位于中耳，主要作用是把鼓膜的振动传递到内耳。",
+      "knowledge_point": "耳朵功能",
+      "options": [
+        "收集声波",
+        "传递振动",
+        "把振动转化为神经信号",
+        "将神经信号传给大脑"
+      ],
+      "question": "中耳中的听小骨主要有什么作用？",
+      "score": 5,
+      "type": "choice",
+      "id": 97
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "耳蜗能把传入内耳的振动转化为神经信号，信号传到大脑后，我们才能听到声音。",
+      "knowledge_point": "耳朵功能",
+      "options": [],
+      "question": "耳蜗能帮助把振动转化为神经信号。",
+      "score": 5,
+      "type": "true_false",
+      "id": 98
+    },
+    {
+      "answer": "鼓膜 → 听小骨 → 耳蜗",
+      "difficulty": 2,
+      "explanation": "声波使鼓膜振动，听小骨传递振动，随后振动传入内耳的耳蜗。",
+      "knowledge_point": "耳朵功能",
+      "options": [],
+      "question": "请按声音振动在耳内传递的大致顺序排列：耳蜗、鼓膜、听小骨。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 99
+    },
+    {
+      "answer": "听神经把耳蜗产生的神经信号传给大脑。",
+      "difficulty": 2,
+      "explanation": "耳蜗把振动转化为神经信号后，听神经将信号传到大脑，大脑帮助我们形成听觉。",
+      "knowledge_point": "耳朵功能",
+      "options": [],
+      "question": "耳蜗产生的神经信号由什么传给大脑？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 100
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把耳廓、鼓膜和耳蜗的作用混淆。",
+      "认为耳朵只负责听声音；耳朵内部的结构也参与维持身体平衡。",
+      "认为声音直接进入大脑；实际上，声音会经过耳内结构转化和传递。"
+    ],
+    "core_concept": "耳朵帮助我们感受声音，也参与维持身体平衡。外耳收集声音，中耳传递并增强振动，内耳将振动转化为神经信号，再由大脑形成听觉。",
+    "key_formula": "声波 → 耳道 → 鼓膜振动 → 听小骨传递振动 → 耳蜗产生神经信号 → 听神经传给大脑",
+    "point": "耳朵功能",
+    "tips": "记住声音经过耳朵的大致顺序：耳廓、耳道、鼓膜、听小骨、耳蜗、听神经和大脑。保护听力时，应避免长时间处于过强的声音中，不要把尖锐物品伸进耳道。"
+  }
+}

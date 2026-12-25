@@ -1,0 +1,114 @@
+{
+  "id": "english-g3down-54-luke-u4-kp3",
+  "title": "Where’s Danny?",
+  "bookId": "english-g3down-54-luke",
+  "unitNumber": 4,
+  "unitTitle": "Unit 4 Home",
+  "kpIndex": 2,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "Where’s",
+      "difficulty": 1,
+      "explanation": "Where’s是Where is的缩写，用于询问在哪里；其余三项不能表达题干要求。",
+      "knowledge_point": "Where’s Danny?",
+      "options": [
+        "He’s",
+        "It’s",
+        "Where’s",
+        "She’s"
+      ],
+      "question": "要询问“Jenny在哪里？”，应怎样补全问题？______ Jenny?",
+      "type": "choice",
+      "id": 40013,
+      "score": 10
+    },
+    {
+      "answer": "under",
+      "difficulty": 1,
+      "explanation": "under表示在……下面；behind是后面，in是里面，on是上面。",
+      "knowledge_point": "Where’s Danny?",
+      "options": [
+        "on",
+        "behind",
+        "under",
+        "in"
+      ],
+      "question": "一个男孩藏在床下。根据这一位置补全句子：He’s ______ the bed.",
+      "type": "choice",
+      "id": 40014,
+      "score": 10
+    },
+    {
+      "answer": "She",
+      "difficulty": 2,
+      "explanation": "题干明确Jenny是女孩，因此使用She；He不对应女孩，I表示我，We表示我们。",
+      "knowledge_point": "Where’s Danny?",
+      "options": [
+        "We",
+        "I",
+        "He",
+        "She"
+      ],
+      "question": "Jenny是女孩，她在客厅。补全对话：—Where’s Jenny? —______ is in the living room.",
+      "type": "choice",
+      "id": 40015,
+      "score": 10
+    },
+    {
+      "answer": "No, he isn’t.",
+      "difficulty": 2,
+      "explanation": "题干明确男孩不在厨房，所以用No, he isn’t.；肯定回答与事实不符，含she的回答与指代不符。",
+      "knowledge_point": "Where’s Danny?",
+      "options": [
+        "No, he isn’t.",
+        "Yes, she is.",
+        "Yes, he is.",
+        "No, she isn’t."
+      ],
+      "question": "一个男孩在卧室，不在厨房。有人用he指代他并问“Is he in the kitchen?”，应选择哪个回答？",
+      "type": "choice",
+      "id": 40016,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "I don’t know.表示我不知道，可以在确实不知道对方所问位置时使用。",
+      "knowledge_point": "Where’s Danny?",
+      "options": [],
+      "question": "判断正误：朋友问Jenny在哪里，你确实不知道，可以回答“I don’t know.”。",
+      "type": "true_false",
+      "id": 40017,
+      "score": 10
+    },
+    {
+      "answer": "x—y—z",
+      "difficulty": 2,
+      "explanation": "box末尾是x，yellow开头是y，zebra开头是z，依次为x—y—z；其余三项顺序不符。",
+      "knowledge_point": "Where’s Danny?",
+      "options": [
+        "y—x—z",
+        "x—z—y",
+        "x—y—z",
+        "z—y—x"
+      ],
+      "question": "依次找出box的末尾字母、yellow的首字母、zebra的首字母，应选哪一项？",
+      "type": "choice",
+      "id": 40018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "询问位置时漏掉is；Where’s是Where is的缩写。",
+      "混淆in、under、behind：它们分别表示在里面、在下面、在后面。",
+      "回答Is he…?时误换成she；应根据事实回答Yes, he is.或No, he isn’t.。",
+      "误以为本课的x在box开头；x实际在box末尾，yellow和zebra分别以y、z开头。"
+    ],
+    "core_concept": "本课学习寻找人物并说明位置。Where’s Danny?询问Danny在哪里；不知道时可说I don’t know.。Is he in the kitchen?和Is he under the bed?用于猜测位置，回答可用Yes, he is.或No, he isn’t.。He’s behind the door.表示他在门后。谈论女孩Jenny时使用she，如She’s in the living room.。Danny是教材中的动物角色，不应误称为男孩；教材以he指代他。学习认读、书写Xx、Yy、Zz，结合box、yellow、zebra辨认字母。",
+    "key_formula": "",
+    "point": "Where’s Danny?",
+    "tips": "先分清是在问在哪里，还是在猜是不是在某处；再根据实际位置作答。he和she要与所指对象一致。字母练习注意x在box的末尾，不要把字母位置与首字母混为一谈。"
+  }
+}

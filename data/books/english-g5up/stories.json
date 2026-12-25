@@ -1,0 +1,883 @@
+{
+  "bookId": "english-g5up",
+  "subject": "english",
+  "textbook": "英语五年级上册",
+  "stories": [
+    {
+      "id": "english-g5up-s1",
+      "bookId": "english-g5up",
+      "unitNumber": 1,
+      "unitTitle": "What’s he like?",
+      "storyIndex": 1,
+      "title": "A Friendly Competition",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Zhang Peng has a new PE teacher, Mr. Jones."
+        },
+        {
+          "text": "Mr. Jones is very young and tall."
+        },
+        {
+          "text": "What is he like?"
+        },
+        {
+          "text": "He is funny and very kind to the students."
+        },
+        {
+          "text": "Today, they have a basketball game."
+        },
+        {
+          "text": "Zhang Peng is hard-working on the sports field."
+        },
+        {
+          "text": "Is he clever?"
+        },
+        {
+          "text": "Yes, he is a smart player too."
+        },
+        {
+          "text": "But Mr. Jones is very strict in the game."
+        },
+        {
+          "text": "Everyone must follow the rules."
+        },
+        {
+          "text": "They are very happy after class."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "Mr. Jones is an old teacher.",
+          "options": [],
+          "answer": "False",
+          "explanation": "The story says Mr. Jones is very young."
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "What is Mr. Jones like in the basketball game?",
+          "options": [
+            "He is old.",
+            "He is quiet.",
+            "He is strict.",
+            "He is lazy."
+          ],
+          "answer": "He is strict.",
+          "explanation": "The text states 'Mr. Jones is very strict in the game' because everyone must follow the rules."
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "Zhang Peng is _______ on the sports field.",
+          "options": [],
+          "answer": "hard-working",
+          "explanation": "The text explicitly describes Zhang Peng as hard-working."
+        }
+      ]
+    },
+    {
+      "id": "english-g5up-s2",
+      "bookId": "english-g5up",
+      "unitNumber": 1,
+      "unitTitle": "What’s he like?",
+      "storyIndex": 2,
+      "title": "The Quiet Girl and the Sunny Day",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Lily is a new student in our class."
+        },
+        {
+          "text": "She is very quiet and shy."
+        },
+        {
+          "text": "Our Chinese teacher is Ms. Wang."
+        },
+        {
+          "text": "Is she strict?"
+        },
+        {
+          "text": "No, she is very polite and helpful."
+        },
+        {
+          "text": "Ms. Wang asks Lily to help the baby at the school gate."
+        },
+        {
+          "text": "Lily carries the heavy bag for the baby's mother."
+        },
+        {
+          "text": "It is a sunny day."
+        },
+        {
+          "text": "Lily is very helpful and kind."
+        },
+        {
+          "text": "We all like our new friend Lily."
+        },
+        {
+          "text": "She is a clever girl."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "Lily is a quiet and shy girl.",
+          "options": [],
+          "answer": "True",
+          "explanation": "The story says Lily is very quiet and shy."
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "What is the Chinese teacher like?",
+          "options": [
+            "She is very strict.",
+            "She is polite and helpful.",
+            "She is very old.",
+            "She is funny."
+          ],
+          "answer": "She is polite and helpful.",
+          "explanation": "The text says Ms. Wang is not strict, but is polite and helpful."
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "The weather is _______ in the story.",
+          "options": [],
+          "answer": "sunny",
+          "explanation": "The text mentions 'It is a sunny day'."
+        }
+      ]
+    },
+    {
+      "id": "english-g5up-s3",
+      "bookId": "english-g5up",
+      "unitNumber": 2,
+      "unitTitle": "My week",
+      "storyIndex": 1,
+      "title": "Oliver's Busy Monday",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Today is Monday and Oliver is very happy."
+        },
+        {
+          "text": "He has a busy schedule at school."
+        },
+        {
+          "text": "In the morning, he has English and Chinese classes."
+        },
+        {
+          "text": "Oliver likes English because he can read many stories."
+        },
+        {
+          "text": "After lunch, he has a PE class on the playground."
+        },
+        {
+          "text": "On Mondays, he often plays football with his friends."
+        },
+        {
+          "text": "He sees a green tree and some beef in the canteen."
+        },
+        {
+          "text": "After school, he drinks some tea and feels relaxed."
+        },
+        {
+          "text": "The tea is hot but it tastes very good."
+        },
+        {
+          "text": "Oliver loves his school life on Mondays."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "Oliver has a PE class in the morning.",
+          "options": [],
+          "answer": "False",
+          "explanation": "The story says he has PE after lunch, not in the morning."
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "What does Oliver often do on Mondays after school?",
+          "options": [
+            "He plays football.",
+            "He drinks some tea.",
+            "He eats some beef.",
+            "He reads Chinese books."
+          ],
+          "answer": "He drinks some tea.",
+          "explanation": "The story mentions he drinks some tea after school to feel relaxed."
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "Oliver likes English because he can ______ many stories.",
+          "options": [],
+          "answer": "read",
+          "explanation": "The text states: 'Oliver likes English because he can read many stories.'"
+        }
+      ]
+    },
+    {
+      "id": "english-g5up-s4",
+      "bookId": "english-g5up",
+      "unitNumber": 2,
+      "unitTitle": "My week",
+      "storyIndex": 2,
+      "title": "Sarah's Fun Weekend",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "It is Saturday today and the weather is sunny."
+        },
+        {
+          "text": "Sarah does not go to school on the weekend."
+        },
+        {
+          "text": "What does she do on Saturdays?"
+        },
+        {
+          "text": "She often cleans her room in the morning."
+        },
+        {
+          "text": "Then she helps her mother wash the dirty feet."
+        },
+        {
+          "text": "In the afternoon, Sarah and her brother go to the park."
+        },
+        {
+          "text": "They like to sit under the tree and eat bread."
+        },
+        {
+          "text": "Sometimes they read books together on the grass."
+        },
+        {
+          "text": "Sarah is very helpful and hardworking at home."
+        },
+        {
+          "text": "She is tired but she has a great time."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "Sarah goes to school on Saturdays.",
+          "options": [],
+          "answer": "False",
+          "explanation": "The story says she does not go to school on the weekend."
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "What does Sarah often do in the morning?",
+          "options": [
+            "She washes her feet.",
+            "She eats bread in the park.",
+            "She cleans her room.",
+            "She reads books with her brother."
+          ],
+          "answer": "She cleans her room.",
+          "explanation": "The story states: 'She often cleans her room in the morning.'"
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "Where does Sarah eat bread in the afternoon?",
+          "options": [],
+          "answer": "under the tree",
+          "explanation": "The text says 'They like to sit under the tree and eat bread' in the afternoon."
+        }
+      ]
+    },
+    {
+      "id": "english-g5up-s5",
+      "bookId": "english-g5up",
+      "unitNumber": 3,
+      "unitTitle": "What would you like?",
+      "storyIndex": 1,
+      "title": "A Picnic with Little Cow",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Little Cow lives in a small white house in the forest."
+        },
+        {
+          "text": "Today is sunny and the snow is melting on the hill."
+        },
+        {
+          "text": "He wants to have a picnic with his friends."
+        },
+        {
+          "text": "They sit on the green grass under a big tree."
+        },
+        {
+          "text": "His friend Rabbit asks, 'What would you like to eat?'"
+        },
+        {
+          "text": "Little Cow says, 'I would like some sandwiches and salad.'"
+        },
+        {
+          "text": "The salad is very fresh and healthy."
+        },
+        {
+          "text": "Rabbit likes sweet food, so she brings some red apples."
+        },
+        {
+          "text": "They eat and drink under the warm sun."
+        },
+        {
+          "text": "Everything is delicious and they are very happy today."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "Little Cow lives in a small white house.",
+          "options": [],
+          "answer": "True",
+          "explanation": "The first sentence mentions Little Cow lives in a small white house."
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "What would Little Cow like for the picnic?",
+          "options": [
+            "Hot soup and bread",
+            "Sandwiches and salad",
+            "Cakes and ice cream",
+            "Hamburgers and milk"
+          ],
+          "answer": "Sandwiches and salad",
+          "explanation": "The story states Little Cow says, 'I would like some sandwiches and salad.'"
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "Rabbit brings some red apples because she likes ________ food.",
+          "options": [],
+          "answer": "sweet",
+          "explanation": "The story says 'Rabbit likes sweet food, so she brings some red apples.'"
+        }
+      ]
+    },
+    {
+      "id": "english-g5up-s6",
+      "bookId": "english-g5up",
+      "unitNumber": 3,
+      "unitTitle": "What would you like?",
+      "storyIndex": 2,
+      "title": "Dinner at Grandfather's House",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Sarah goes to her grandfather's house for dinner on Friday."
+        },
+        {
+          "text": "Grandfather is a great cook and makes many dishes."
+        },
+        {
+          "text": "He looks at Sarah and asks, 'What's your favourite food?'"
+        },
+        {
+          "text": "Sarah says, 'I love beef and potatoes best.'"
+        },
+        {
+          "text": "Grandfather cooks some beef and many potatoes in a big pot."
+        },
+        {
+          "text": "The beef is a little hot but very delicious."
+        },
+        {
+          "text": "Grandfather also makes some vegetable soup for Sarah."
+        },
+        {
+          "text": "The soup is healthy because it is not too salty."
+        },
+        {
+          "text": "Sarah eats a lot and feels very full."
+        },
+        {
+          "text": "She thanks her grandfather for the wonderful dinner."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "choice",
+          "question": "When does Sarah go to her grandfather's house?",
+          "options": [
+            "On Monday",
+            "On Saturday",
+            "On Friday",
+            "On Sunday"
+          ],
+          "answer": "On Friday",
+          "explanation": "The first sentence says Sarah goes there on Friday."
+        },
+        {
+          "id": 2,
+          "type": "true_false",
+          "question": "The beef is cold and not tasty.",
+          "options": [],
+          "answer": "False",
+          "explanation": "The story says the beef is a little hot but very delicious."
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "The soup is healthy because it is not too ________.",
+          "options": [],
+          "answer": "salty",
+          "explanation": "The story mentions the soup is healthy because it is not too salty."
+        }
+      ]
+    },
+    {
+      "id": "english-g5up-s7",
+      "bookId": "english-g5up",
+      "unitNumber": 4,
+      "unitTitle": "What can you do?",
+      "storyIndex": 1,
+      "title": "The Talent Show Plan",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Today is Monday and the school has a talent show."
+        },
+        {
+          "text": "Zhang Peng can do kung fu very well."
+        },
+        {
+          "text": "Sarah can sing English songs and she likes music."
+        },
+        {
+          "text": "Robin wants to help them for the show."
+        },
+        {
+          "text": "Robin can speak English, but he can't play the pipa."
+        },
+        {
+          "text": "Chen Jie says she can play the pipa."
+        },
+        {
+          "text": "They want to practice in the music room together."
+        },
+        {
+          "text": "They are very busy but they are happy."
+        },
+        {
+          "text": "Zhang Peng can also play basketball after school."
+        },
+        {
+          "text": "He does not play the basketball, he plays basketball."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "Zhang Peng is good at kung fu.",
+          "options": [],
+          "answer": "True",
+          "explanation": "The story says 'Zhang Peng can do kung fu very well'."
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "What can Robin do?",
+          "options": [
+            "He can play the pipa.",
+            "He can do kung fu.",
+            "He can speak English.",
+            "He can play basketball."
+          ],
+          "answer": "He can speak English.",
+          "explanation": "The story mentions 'Robin can speak English, but he can't play the pipa'."
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "Chen Jie can ______ ______ ______.",
+          "options": [],
+          "answer": "play the pipa",
+          "explanation": "The story states: 'Chen Jie says she can play the pipa'."
+        }
+      ]
+    },
+    {
+      "id": "english-g5up-s8",
+      "bookId": "english-g5up",
+      "unitNumber": 4,
+      "unitTitle": "What can you do?",
+      "storyIndex": 2,
+      "title": "A Cool Day in the Library",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "It is a cool afternoon in the park."
+        },
+        {
+          "text": "Wu Binbin looks at a book under a big tree."
+        },
+        {
+          "text": "He can draw pictures, so he draws the lake."
+        },
+        {
+          "text": "His friend Oliver comes and plays football near him."
+        },
+        {
+          "text": "Oliver can play football, but he can't dance."
+        },
+        {
+          "text": "Wu Binbin says, 'I can't play football, but I can cook.'"
+        },
+        {
+          "text": "He can make delicious food for his friends."
+        },
+        {
+          "text": "They see a sign on the grass."
+        },
+        {
+          "text": "The sign says, 'Please keep the park clean.'"
+        },
+        {
+          "text": "They are good students and they go home together."
+        }
+      ],
+      "questions": [
+        {
+          "id": 4,
+          "type": "true_false",
+          "question": "Oliver can dance very well.",
+          "options": [],
+          "answer": "False",
+          "explanation": "The text says 'Oliver can play football, but he can't dance'."
+        },
+        {
+          "id": 5,
+          "type": "choice",
+          "question": "What does Wu Binbin do under the tree?",
+          "options": [
+            "He plays football.",
+            "He draws pictures.",
+            "He cooks food.",
+            "He sings songs."
+          ],
+          "answer": "He draws pictures.",
+          "explanation": "The story says 'He can draw pictures, so he draws the lake'."
+        },
+        {
+          "id": 6,
+          "type": "fill_blank_text",
+          "question": "Wu Binbin can ________ delicious food.",
+          "options": [],
+          "answer": "make",
+          "explanation": "The story states 'He can make delicious food for his friends'."
+        }
+      ]
+    },
+    {
+      "id": "english-g5up-s9",
+      "bookId": "english-g5up",
+      "unitNumber": 5,
+      "unitTitle": "There is a big bed",
+      "storyIndex": 1,
+      "title": "A New Room for Tim",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Tim has a new bedroom and it is very big."
+        },
+        {
+          "text": "There is a big bed near the window."
+        },
+        {
+          "text": "There is a blue clock on the wall."
+        },
+        {
+          "text": "Beside the clock, there is a beautiful photo of his family."
+        },
+        {
+          "text": "There is a wooden desk in front of the bed."
+        },
+        {
+          "text": "A water bottle is on the desk."
+        },
+        {
+          "text": "Tim likes to paint on his desk every Monday."
+        },
+        {
+          "text": "Today it is rainy, but Tim is happy in his room."
+        },
+        {
+          "text": "He can wait for his friends to play games here."
+        },
+        {
+          "text": "There are many plants near the door."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "The clock is on the wall.",
+          "options": [],
+          "answer": "True",
+          "explanation": "The story says 'There is a blue clock on the wall.'"
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "Where is the family photo?",
+          "options": [
+            "Behind the door",
+            "Under the bed",
+            "Beside the clock",
+            "Near the plants"
+          ],
+          "answer": "Beside the clock",
+          "explanation": "The story mentions 'Beside the clock, there is a beautiful photo of his family.'"
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "What is in front of the bed?",
+          "options": [],
+          "answer": "A wooden desk",
+          "explanation": "The text states 'There is a wooden desk in front of the bed.'"
+        }
+      ]
+    },
+    {
+      "id": "english-g5up-s10",
+      "bookId": "english-g5up",
+      "unitNumber": 5,
+      "unitTitle": "There is a big bed",
+      "storyIndex": 2,
+      "title": "Monkey's Forest House",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Little Monkey lives in a small house in the forest."
+        },
+        {
+          "text": "There is a photo of a banana tree on the wall."
+        },
+        {
+          "text": "There are many big trees behind his house."
+        },
+        {
+          "text": "There is a green water bottle on the floor."
+        },
+        {
+          "text": "A small clock is beside the water bottle."
+        },
+        {
+          "text": "Monkey stays at home because it is a rainy day."
+        },
+        {
+          "text": "He wants to eat, but he must wait for his mother."
+        },
+        {
+          "text": "There is a big bed with a soft pillow."
+        },
+        {
+          "text": "Monkey likes his house because it is very clean."
+        },
+        {
+          "text": "It is Monday and he is very happy today."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "Monkey stays at home because it is sunny.",
+          "options": [],
+          "answer": "False",
+          "explanation": "The story says he stays at home because it is a rainy day."
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "What is behind the house?",
+          "options": [
+            "A big bed",
+            "Many big trees",
+            "A banana tree",
+            "A small clock"
+          ],
+          "answer": "Many big trees",
+          "explanation": "The text explicitly states 'There are many big trees behind his house.'"
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "What is beside the water bottle?",
+          "options": [],
+          "answer": "A small clock",
+          "explanation": "The story mentions 'A small clock is beside the water bottle.'"
+        }
+      ]
+    },
+    {
+      "id": "english-g5up-s11",
+      "bookId": "english-g5up",
+      "unitNumber": 6,
+      "unitTitle": "In a nature park",
+      "storyIndex": 1,
+      "title": "A Trip to the Forest",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Today is a sunny day."
+        },
+        {
+          "text": "Zhang Peng and his friends go to a nature park."
+        },
+        {
+          "text": "There is a big forest in the park."
+        },
+        {
+          "text": "Is there a river in the forest?"
+        },
+        {
+          "text": "Yes, there is a long river with many fish."
+        },
+        {
+          "text": "Is there a lake near the forest?"
+        },
+        {
+          "text": "No, there isn't, but there is a small hill."
+        },
+        {
+          "text": "There is a small house on the hill."
+        },
+        {
+          "text": "They hear a loud sound from the house."
+        },
+        {
+          "text": "It is a little mouse looking for food."
+        },
+        {
+          "text": "They are very happy in the nature park."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "There is a big lake in the forest.",
+          "options": [],
+          "answer": "False",
+          "explanation": "The story says 'No, there isn't' when asking about a lake near the forest."
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "What is in the river?",
+          "options": [
+            "many fish",
+            "a small house",
+            "a little mouse",
+            "many trees"
+          ],
+          "answer": "many fish",
+          "explanation": "The text states: 'Yes, there is a long river with many fish.'"
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "Where is the small house?",
+          "options": [],
+          "answer": "on the hill",
+          "explanation": "The story mentions: 'There is a small house on the hill.'"
+        }
+      ]
+    },
+    {
+      "id": "english-g5up-s12",
+      "bookId": "english-g5up",
+      "unitNumber": 6,
+      "unitTitle": "In a nature park",
+      "storyIndex": 2,
+      "title": "The Beautiful Village",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Sarah lives in a small village."
+        },
+        {
+          "text": "The village is in a beautiful nature park."
+        },
+        {
+          "text": "Are there any tall buildings in the village?"
+        },
+        {
+          "text": "No, there aren't."
+        },
+        {
+          "text": "But there are many trees and flowers."
+        },
+        {
+          "text": "Are there any mountains near the village?"
+        },
+        {
+          "text": "Yes, there are some high mountains."
+        },
+        {
+          "text": "The clouds over the mountains are very white."
+        },
+        {
+          "text": "Sarah likes to walk in the mountains."
+        },
+        {
+          "text": "The air is fresh and the birds sing."
+        },
+        {
+          "text": "She loves her quiet village life."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "There are many tall buildings in Sarah's village.",
+          "options": [],
+          "answer": "False",
+          "explanation": "The story says 'No, there aren't' when asking about tall buildings."
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "What can you see over the mountains?",
+          "options": [
+            "a forest",
+            "white clouds",
+            "a big lake",
+            "a small mouse"
+          ],
+          "answer": "white clouds",
+          "explanation": "The text says: 'The clouds over the mountains are very white.'"
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "What are there near the village?",
+          "options": [],
+          "answer": "high mountains",
+          "explanation": "The story states: 'Yes, there are some high mountains' near the village."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "g5down-54-qingdao-u3-exam",
+  "title": "第 3 单元挑战",
+  "bookId": "g5down-54-qingdao",
+  "unitNumber": 3,
+  "unitTitle": "三 欢乐农家游——百分数（二）",
+  "kpIndex": 11,
+  "kpTotal": 11,
+  "questions": [
+    {
+      "answer": "35%",
+      "difficulty": 1,
+      "explanation": "增加量为810－600＝210人，以去年600人为单位“1”，210÷600＝35%。其余三个选项都不等于增加量占去年人数的百分率。",
+      "knowledge_point": "求增加百分之几",
+      "options": [
+        "35%",
+        "25%",
+        "135%",
+        "75%"
+      ],
+      "question": "某农庄去年接待游客600人，今年接待810人。今年比去年增加百分之几？",
+      "type": "choice",
+      "id": 39001,
+      "score": 10
+    },
+    {
+      "answer": "240",
+      "difficulty": 1,
+      "explanation": "把去年的数量看作单位“1”。设去年培育x棵，1.25×x=300，解得x=240；检验：240×125%=300。",
+      "knowledge_point": "已知增减后的量求原量",
+      "options": [],
+      "question": "某苗圃今年培育树苗300棵，比去年增加25%。去年培育多少棵？答案用棵计，写整数。",
+      "type": "calculation",
+      "id": 39002,
+      "score": 10
+    },
+    {
+      "answer": "30",
+      "difficulty": 2,
+      "explanation": "求今年比去年增加百分之几，以去年人数为标准量。增加人数为156－120=36（人），36÷120×100%=30%。",
+      "knowledge_point": "百分数（二）整理与复习",
+      "options": [],
+      "question": "某校篮球社去年有120人，今年有156人。今年人数比去年增加百分之几？答案只写百分号前的数值，写整数。",
+      "type": "calculation",
+      "id": 39003,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "现价比原价降低的百分率为（300－240）÷300＝20%；原价比现价高的百分率为（300－240）÷240＝25%。两种比较的单位“1”不同，百分率不同。",
+      "knowledge_point": "求减少百分之几",
+      "options": [],
+      "question": "一件商品原价300元，现价240元。小林说：“现价比原价降低20%，所以原价也比现价高20%。”这个说法对吗？",
+      "type": "true_false",
+      "id": 39004,
+      "score": 10
+    },
+    {
+      "answer": "450元",
+      "difficulty": 1,
+      "explanation": "九折表示现价是原价的90%，500×90%=450元。500元未打折，50元是节省金额，550元则比原价高，均不符合题意。",
+      "knowledge_point": "折扣与现价",
+      "options": [
+        "450元",
+        "500元",
+        "50元",
+        "550元"
+      ],
+      "question": "一件商品原价500元，按九折出售，现价是多少？",
+      "type": "choice",
+      "id": 39005,
+      "score": 10
+    },
+    {
+      "answer": "60",
+      "difficulty": 2,
+      "explanation": "今年人数是去年人数的1－20%=80%。去年人数为48÷80%=60（人）。检验：60×80%=48（人），符合条件。",
+      "knowledge_point": "百分数（二）整理与复习",
+      "options": [],
+      "question": "某校园艺社今年有48人，比去年减少20%。去年有多少人？答案用人计，写整数。",
+      "type": "calculation",
+      "id": 39006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

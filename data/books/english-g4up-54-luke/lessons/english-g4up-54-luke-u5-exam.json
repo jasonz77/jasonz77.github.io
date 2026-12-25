@@ -1,0 +1,103 @@
+{
+  "id": "english-g4up-54-luke-u5-exam",
+  "title": "第 5 单元挑战",
+  "bookId": "english-g4up-54-luke",
+  "unitNumber": 5,
+  "unitTitle": "Unit 5 Weather",
+  "kpIndex": 5,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "cloudy",
+      "difficulty": 1,
+      "explanation": "cloudy表示多云；sunny表示晴朗，windy表示有风，cold表示冷，后三项均不符合指定意思。",
+      "knowledge_point": "Lesson 1 It’s sunny.",
+      "options": [
+        "sunny",
+        "cloudy",
+        "windy",
+        "cold"
+      ],
+      "question": "天气记录写着“今天多云”。选择对应的英语天气词。",
+      "type": "choice",
+      "id": 59001,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "snowing表示正在下雪，不是正在下雨；正在下雨用raining。",
+      "knowledge_point": "Lesson 2 It’s snowing.",
+      "options": [],
+      "question": "判断：电话里听到“It’s snowing.”，可以把对方所在地的当前天气记录为“正在下雨”。",
+      "type": "true_false",
+      "id": 59002,
+      "score": 10
+    },
+    {
+      "answer": "It will snow tomorrow.",
+      "difficulty": 2,
+      "explanation": "will snow表示将下雪，tomorrow表示明天。其余三项分别表示现在下雪、明天下雨和明天多风。",
+      "knowledge_point": "Lesson 3 It will snow.",
+      "options": [
+        "It’s snowing now.",
+        "It will rain tomorrow.",
+        "It will snow tomorrow.",
+        "It will be windy tomorrow."
+      ],
+      "question": "你要转述预报“明天将下雪”。选择意思准确的句子。",
+      "type": "choice",
+      "id": 59003,
+      "score": 10
+    },
+    {
+      "answer": "It will be cloudy on Monday.",
+      "difficulty": 2,
+      "explanation": "cloudy表示多云，on Monday表示在星期一。其余选项改变了天气或日期。",
+      "knowledge_point": "Lesson 4 Again, please!",
+      "options": [
+        "It will rain on Monday.",
+        "It will be cloudy on Sunday.",
+        "It will be sunny on Monday.",
+        "It will be cloudy on Monday."
+      ],
+      "question": "一份练习用天气预报注明“星期一多云”。选择准确的英语播报。",
+      "type": "choice",
+      "id": 59004,
+      "score": 10
+    },
+    {
+      "answer": "Their sweaters.",
+      "difficulty": 2,
+      "explanation": "给出的原句明确说他们穿着毛衣。coats、shirts和raincoats分别是外套、衬衫和雨衣，均不符合原句。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "Their coats.",
+        "Their sweaters.",
+        "Their shirts.",
+        "Their raincoats."
+      ],
+      "question": "阅读原句：“It is cold in the evening. They are eating grapes and watermelons. They are wearing their sweaters.”其中They指Alim和Hana。问：What are they wearing in the evening?",
+      "type": "choice",
+      "id": 59005,
+      "score": 10
+    },
+    {
+      "answer": "先获取天气信息，再用英语转述。",
+      "difficulty": 2,
+      "explanation": "获取天气信息并用英语谈论天气符合本页学习目标。随意猜测、忽略时间或只背城市名称，都不能完成准确转述。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "忽略今天和明天的区别。",
+        "先获取天气信息，再用英语转述。",
+        "不查信息，随意猜一种天气。",
+        "只背城市名称，不说天气。"
+      ],
+      "question": "要完成“了解天气信息并用英语谈论天气”的学习任务，下面哪种做法符合要求？",
+      "type": "choice",
+      "id": 59006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

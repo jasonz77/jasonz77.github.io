@@ -1,0 +1,92 @@
+{
+  "id": "english-g4down-u4-kp7",
+  "title": "询问数量",
+  "bookId": "english-g4down",
+  "unitNumber": 4,
+  "unitTitle": "At the farm",
+  "kpIndex": 6,
+  "kpTotal": 19,
+  "questions": [
+    {
+      "answer": "many",
+      "difficulty": 1,
+      "explanation": "horses是可数名词复数，询问它的数量用“How many”。",
+      "knowledge_point": "询问数量",
+      "options": [
+        "much",
+        "any",
+        "many",
+        "old"
+      ],
+      "question": "How ________ horses do you have?",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "many",
+      "difficulty": 1,
+      "explanation": "询问可数名词cows的数量用“How many”，所以填many。",
+      "knowledge_point": "询问数量",
+      "options": [],
+      "question": "How ___ cows do you have?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 16
+    },
+    {
+      "answer": "many",
+      "difficulty": 1,
+      "explanation": "apples是可数名词复数，询问苹果的数量用“How many”。",
+      "knowledge_point": "询问数量",
+      "options": [],
+      "question": "How ___ apples are there?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 52
+    },
+    {
+      "answer": "How many",
+      "difficulty": 1,
+      "explanation": "cats是可数名词复数，要问有多少只猫，用“How many”开头。",
+      "knowledge_point": "询问数量",
+      "options": [],
+      "question": "___ cats do you have?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 53
+    },
+    {
+      "answer": "How many books do you have?",
+      "difficulty": 2,
+      "explanation": "询问可数名词books的数量，句型是“How many + 名词复数 + do you have?”",
+      "knowledge_point": "询问数量",
+      "options": [],
+      "question": "根据中文提示写出问句：你有多少本书？（books）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 54
+    },
+    {
+      "answer": "I have four ducks.",
+      "difficulty": 2,
+      "explanation": "问句询问鸭子的数量，回答可用“I have + 数量 + 名词复数”。",
+      "knowledge_point": "询问数量",
+      "options": [],
+      "question": "回答问句：How many ducks do you have?（四只）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 55
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "询问可数名词的数量时误用How much。",
+      "忘记可数名词复数形式，如把How many后面的cows写成cow。"
+    ],
+    "core_concept": "询问可数名词的数量，常用“How many + 可数名词复数 + do you have?”，意思是“你有多少……？”。回答时可说“I have + 数量 + 名词复数.”",
+    "key_formula": "How many + 可数名词复数 + do you have? — I have + 数量 + 可数名词复数.",
+    "point": "询问数量",
+    "tips": "看到how many，注意后面的可数名词通常要用复数；回答数量时，名词也要根据数量使用合适的形式。"
+  }
+}

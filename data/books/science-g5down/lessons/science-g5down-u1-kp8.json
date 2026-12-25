@@ -1,0 +1,98 @@
+{
+  "id": "science-g5down-u1-kp8",
+  "title": "种子发芽的条件",
+  "bookId": "science-g5down",
+  "unitNumber": 1,
+  "unitTitle": "生物与环境",
+  "kpIndex": 7,
+  "kpTotal": 28,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "种子发芽通常需要适量的水分、充足的空气和适宜的温度，不一定需要土壤。",
+      "knowledge_point": "种子发芽的条件",
+      "options": [],
+      "question": "种子发芽必须要有土壤，没有土壤种子绝对不会发芽。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "适量的水分、充足的空气和适宜的温度",
+      "difficulty": 1,
+      "explanation": "这些条件有助于种子开始萌发。不同植物种子适宜的温度可能不同。",
+      "knowledge_point": "种子发芽的条件",
+      "options": [],
+      "question": "填空：种子发芽通常需要________、________和________。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 66
+    },
+    {
+      "answer": "C",
+      "difficulty": 1,
+      "explanation": "水分和适宜的温度是种子发芽通常需要的条件。土壤不是发芽的必要条件。",
+      "knowledge_point": "种子发芽的条件",
+      "options": [
+        "A. 只有土壤",
+        "B. 只有阳光",
+        "C. 适量的水分和适宜的温度",
+        "D. 只有肥料"
+      ],
+      "question": "下列哪一项最符合种子发芽通常需要的条件？",
+      "score": 2,
+      "type": "choice",
+      "id": 67
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "种子发芽需要空气；如果种子一直浸在水中，可能因空气不足而不易发芽。",
+      "knowledge_point": "种子发芽的条件",
+      "options": [],
+      "question": "种子泡在水里越久，得到的水越多，就一定越容易发芽。",
+      "score": 2,
+      "type": "true_false",
+      "id": 68
+    },
+    {
+      "answer": "把几粒相同的种子分别放在湿润的纸巾和干燥的纸巾上，放在相同温度、空气充足的地方，观察并比较发芽情况。",
+      "difficulty": 2,
+      "explanation": "两组种子的主要差别是水分条件，其他条件尽量保持相同，这样便于判断水分是否影响发芽。",
+      "knowledge_point": "种子发芽的条件",
+      "options": [],
+      "question": "小明想探究水分是否影响种子发芽。他可以怎样设计一个简单的比较实验？",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 69
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "种子发芽时主要利用种子自身储存的养分，不一定需要土壤或阳光；但需要适量水分、空气和适宜温度。",
+      "knowledge_point": "种子发芽的条件",
+      "options": [
+        "A. 发芽必须有肥沃的土壤和阳光",
+        "B. 发芽时可以不靠土壤和阳光，但通常需要水分、空气和适宜温度",
+        "C. 发芽只需要水，不需要空气",
+        "D. 只要有土壤，任何种子都能发芽"
+      ],
+      "question": "关于种子发芽，下列说法正确的是哪一项？",
+      "score": 2,
+      "type": "choice",
+      "id": 70
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为种子发芽必须有土壤；其实发芽不一定需要土壤。",
+      "把种子发芽和幼苗生长混为一谈；发芽后，幼苗才需要逐渐获得阳光和养分。",
+      "认为种子只要有水就能发芽；种子还需要充足的空气和适宜的温度。"
+    ],
+    "core_concept": "种子发芽通常需要适量的水分、充足的空气和适宜的温度。土壤不是种子发芽的必要条件，但幼苗生长需要适宜的环境和养分。",
+    "key_formula": "种子发芽的基本条件：适量的水分 + 充足的空气 + 适宜的温度",
+    "point": "种子发芽的条件",
+    "tips": "观察种子发芽时，可以把种子放在湿润的纸巾上，保持空气流通和温度适宜。比较实验中一次只改变一个条件，其他条件尽量保持相同。"
+  }
+}

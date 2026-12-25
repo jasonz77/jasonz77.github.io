@@ -1,0 +1,114 @@
+{
+  "id": "english-g5down-54-luke-u7-kp5",
+  "title": "Review：故事阅读",
+  "bookId": "english-g5down-54-luke",
+  "unitNumber": 7,
+  "unitTitle": "Review",
+  "kpIndex": 4,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "In the lake.",
+      "difficulty": 1,
+      "explanation": "原句明确写着in the lake，即在湖里；其余地点均未被该句说明。",
+      "knowledge_point": "Review：故事阅读",
+      "options": [
+        "In a museum.",
+        "In the lake.",
+        "In a classroom.",
+        "In a house."
+      ],
+      "question": "读句子：“Spring comes. The little tadpoles are swimming in the lake.”小蝌蚪在哪里游泳？",
+      "type": "choice",
+      "id": 70025,
+      "score": 10
+    },
+    {
+      "answer": "A big head.",
+      "difficulty": 1,
+      "explanation": "鸭妈妈的回答是Your mum has a big head，提供的线索是大脑袋。",
+      "knowledge_point": "Review：故事阅读",
+      "options": [
+        "A red dress.",
+        "Two wings.",
+        "A big head.",
+        "A long nose."
+      ],
+      "question": "小蝌蚪向鸭妈妈询问妈妈在哪里。鸭妈妈回答：“I don't know. But your mum has a big head.”她提供了妈妈的哪项外形线索？",
+      "type": "choice",
+      "id": 70026,
+      "score": 10
+    },
+    {
+      "answer": "The fish.",
+      "difficulty": 2,
+      "explanation": "She紧接a fish，指代前句出现的鱼，不是小蝌蚪或其他角色。",
+      "knowledge_point": "Review：故事阅读",
+      "options": [
+        "Mother Duck.",
+        "Mother Frog.",
+        "The fish.",
+        "The tortoise."
+      ],
+      "question": "读句子：“The tadpoles see a fish. She is swimming.”这里的“She”指谁？",
+      "type": "choice",
+      "id": 70027,
+      "score": 10
+    },
+    {
+      "answer": "Sleeping.",
+      "difficulty": 1,
+      "explanation": "She指乌龟，is sleeping表示正在睡觉，其他动作均不符合给出的句子。",
+      "knowledge_point": "Review：故事阅读",
+      "options": [
+        "Sleeping.",
+        "Swimming.",
+        "Jumping.",
+        "Playing football."
+      ],
+      "question": "读句子：“They see a tortoise. She is sleeping.”乌龟正在做什么？",
+      "type": "choice",
+      "id": 70028,
+      "score": 10
+    },
+    {
+      "answer": "A fish → a tortoise → a frog.",
+      "difficulty": 2,
+      "explanation": "给出的三个连续段落先写鱼，再写乌龟，Finally引出青蛙。",
+      "knowledge_point": "Review：故事阅读",
+      "options": [
+        "A tortoise → a frog → a fish.",
+        "A frog → a fish → a tortoise.",
+        "A fish → a tortoise → a frog.",
+        "A fish → a frog → a tortoise."
+      ],
+      "question": "故事的三个连续段落依次写道：“The tadpoles see a fish.”“They see a tortoise.”“Finally, they see a frog.”选择与这些段落一致的相遇顺序。",
+      "type": "choice",
+      "id": 70029,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "is jumping around表示正在跳来跳去，不是正在睡觉。",
+      "knowledge_point": "Review：故事阅读",
+      "options": [],
+      "question": "判断正误：“The frog is jumping around.”表示青蛙正在睡觉。",
+      "type": "true_false",
+      "id": 70030,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把鸭妈妈说的大脑袋、鱼说的四条腿和乌龟说的大眼睛及绿裙子相互混淆。",
+      "She的指代要结合紧邻的角色判断，不能总认为指青蛙妈妈。",
+      "现在进行时不能遗漏be动词，如She is sleeping.。",
+      "故事按段落先后发展，不能按右侧待匹配图片的上下位置复述。"
+    ],
+    "core_concept": "Task 7讲述小蝌蚪寻找妈妈的故事。先读春天小蝌蚪在湖里游泳，再依次理解它们与鸭妈妈、鱼、乌龟和青蛙的相遇。通过角色的外形线索和动作确认情节，注意is swimming、is sleeping、is jumping等现在进行时以及she、they的指代。复述时保留原有顺序和结局，不增加教材以外的情节。",
+    "key_formula": "",
+    "point": "Review：故事阅读",
+    "tips": "可用“角色—动作—提供的线索”整理各段，再按One day和Finally等提示串联。遇到阅读题，先在题目提供的原句中找依据。"
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "id": "english-g4down-u6-kp1",
+  "title": "询问商品价格",
+  "bookId": "english-g4down",
+  "unitNumber": 6,
+  "unitTitle": "Shopping",
+  "kpIndex": 0,
+  "kpTotal": 3,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "询问单数物品或不可数物品的价格，可以用“How much is it/this...?”",
+      "knowledge_point": "询问商品价格",
+      "options": [],
+      "question": "询问一件衣服的价格可以用 How much is it?",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "shoes 是复数名词，因此问价格时用 are，不能用 is。",
+      "knowledge_point": "询问商品价格",
+      "options": [],
+      "question": "How much are these shoes? 这里的 are 不能换成 is。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "are",
+      "difficulty": 1,
+      "explanation": "sunglasses 通常以复数形式使用，因此用 are。",
+      "knowledge_point": "询问商品价格",
+      "options": [
+        "is",
+        "am",
+        "are",
+        "be"
+      ],
+      "question": "How much ________ the sunglasses?",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "much",
+      "difficulty": 1,
+      "explanation": "How much 是询问价格的固定表达。",
+      "knowledge_point": "询问商品价格",
+      "options": [
+        "many",
+        "much",
+        "old",
+        "tall"
+      ],
+      "question": "How ________ is this scarf?",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "Yes. Can I try these on?",
+      "difficulty": 1,
+      "explanation": "店员问“Can I help you?”时，可以回答想试穿商品。",
+      "knowledge_point": "询问商品价格",
+      "options": [
+        "Yes. Can I try these on?",
+        "It's $20.",
+        "They are too small.",
+        "No, it isn't."
+      ],
+      "question": "Can I help you?",
+      "score": 5,
+      "type": "choice",
+      "id": 12
+    },
+    {
+      "answer": "They're",
+      "difficulty": 2,
+      "explanation": "问句使用 are they，答句应使用 They are，缩写为 They're。",
+      "knowledge_point": "询问商品价格",
+      "options": [
+        "It's",
+        "They're",
+        "I'm",
+        "It is"
+      ],
+      "question": "How much are they? — ________ 80 yuan.",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "How much is this hat?",
+      "difficulty": 3,
+      "explanation": "Sarah 想知道帽子的价格，应问“How much is this hat?”",
+      "knowledge_point": "询问商品价格",
+      "options": [
+        "Whose hat is this?",
+        "What color is it?",
+        "How much is this hat?",
+        "Is this your hat?"
+      ],
+      "question": "Sarah wants to buy a hat. She asks at the shop:",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "how",
+      "difficulty": 1,
+      "explanation": "询问价格的固定表达是 How much。",
+      "knowledge_point": "询问商品价格",
+      "options": [],
+      "question": "___ much is this shirt?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 16
+    },
+    {
+      "answer": "are",
+      "difficulty": 2,
+      "explanation": "pants 是复数名词，询问它的价格时用 are。",
+      "knowledge_point": "询问商品价格",
+      "options": [],
+      "question": "How much ___ those pants?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 17
+    },
+    {
+      "answer": "多少钱",
+      "difficulty": 2,
+      "explanation": "“How much”用来询问价格，意思是“多少钱”。",
+      "knowledge_point": "询问商品价格",
+      "options": [
+        "试穿",
+        "多少钱",
+        "正合适",
+        "太大"
+      ],
+      "question": "在购物时，短语“How much”是什么意思？",
+      "score": 5,
+      "type": "choice",
+      "id": 21
+    },
+    {
+      "answer": "How much is this scarf?",
+      "difficulty": 3,
+      "explanation": "询问单数商品价格的语序是“How much + is + 商品名称?”",
+      "knowledge_point": "询问商品价格",
+      "options": [
+        "this",
+        "How",
+        "is",
+        "much",
+        "scarf"
+      ],
+      "question": "连词成句：this,How,is,much,scarf",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "询问价格用 How much，不用 How many。",
+      "单数商品或不可数商品用 is，复数商品用 are。",
+      "回答时注意和问句中的代词保持一致：How much is it? 可用 It’s...；How much are they? 可用 They’re...。"
+    ],
+    "core_concept": "询问商品价格时，常用“How much is this/that + 单数商品名?”或“How much are these/those + 复数商品名?”。回答时可说“It’s + 价格.”或“They’re + 价格.”。购物时还常用 Can I try it/them on?（我可以试穿它/它们吗？）",
+    "key_formula": "How much is + 单数商品名？— It’s + 价格.\nHow much are + 复数商品名？— They’re + 价格.",
+    "point": "询问商品价格",
+    "tips": "先看商品是单数还是复数，再选择 is 或 are；回答时也要注意 It’s 和 They’re 的对应。常见成双成对的衣物或用品，如 shoes、pants、sunglasses，通常用复数形式。"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "g2down-54-qingdao-u2-exam",
+  "title": "第 2 单元挑战",
+  "bookId": "g2down-54-qingdao",
+  "unitNumber": 2,
+  "unitTitle": "二 甜甜的梦——毫米、分米、千米的认识",
+  "kpIndex": 8,
+  "kpTotal": 8,
+  "questions": [
+    {
+      "answer": "1毫米",
+      "difficulty": 1,
+      "explanation": "1厘米平均分成10份，每份长1毫米；其余三项都比1毫米长。",
+      "knowledge_point": "认识毫米",
+      "options": [
+        "1毫米",
+        "1厘米",
+        "1分米",
+        "1米"
+      ],
+      "question": "一把直尺把0厘米到1厘米之间的长度平均分成10小格，每小格长多少？",
+      "type": "choice",
+      "id": 29001,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 1,
+      "explanation": "4000米里有4个1000米，1千米=1000米，所以是4千米，不是40千米。",
+      "knowledge_point": "千米与米的换算和应用",
+      "options": [],
+      "question": "公园环路长4000米，合多少千米？以千米为单位，只写准确的整数。",
+      "type": "calculation",
+      "id": 29002,
+      "score": 10
+    },
+    {
+      "answer": "90",
+      "difficulty": 1,
+      "explanation": "9厘米是9个10毫米，共90毫米。",
+      "knowledge_point": "认识毫米",
+      "options": [],
+      "question": "一根细棒长9厘米，合多少毫米？以毫米为单位，只写准确的整数。",
+      "type": "calculation",
+      "id": 29003,
+      "score": 10
+    },
+    {
+      "answer": "500",
+      "difficulty": 2,
+      "explanation": "1千米=1000米，1000-500=500米。",
+      "knowledge_point": "千米行军与测量实践",
+      "options": [],
+      "question": "老师组织学生沿一条长1千米的安全步道步行，已经走了500米，还要走多少米才能走完全程？以米为单位，只写准确的整数。",
+      "type": "calculation",
+      "id": 29004,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "1米里面有10个1分米，不是100个。",
+      "knowledge_point": "认识分米",
+      "options": [],
+      "question": "判断：1米里面有100个1分米。",
+      "type": "true_false",
+      "id": 29005,
+      "score": 10
+    },
+    {
+      "answer": "12千米",
+      "difficulty": 2,
+      "explanation": "四个选项分别为9000米、12000米、11000米、900米，其中12000米最长。",
+      "knowledge_point": "千米与米的换算和应用",
+      "options": [
+        "9千米",
+        "12千米",
+        "11000米",
+        "900米"
+      ],
+      "question": "四条路线分别长9千米、12千米、11000米和900米，哪条路线最长？",
+      "type": "choice",
+      "id": 29006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

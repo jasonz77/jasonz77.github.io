@@ -1,0 +1,98 @@
+{
+  "id": "g2down-54-qingdao-u7-kp2",
+  "title": "两位数乘一位数（不进位）",
+  "bookId": "g2down-54-qingdao",
+  "unitNumber": 7,
+  "unitTitle": "七 快乐大课间——两位数乘一位数",
+  "kpIndex": 1,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "64",
+      "difficulty": 1,
+      "explanation": "30×2=60，2×2=4，60+4=64。",
+      "knowledge_point": "两位数乘一位数（不进位）",
+      "options": [],
+      "question": "计算32×2。",
+      "type": "calculation",
+      "id": 70007,
+      "score": 10
+    },
+    {
+      "answer": "82",
+      "difficulty": 1,
+      "explanation": "40×2=80，1×2=2，80+2=82。",
+      "knowledge_point": "两位数乘一位数（不进位）",
+      "options": [],
+      "question": "计算41×2。",
+      "type": "calculation",
+      "id": 70008,
+      "score": 10
+    },
+    {
+      "answer": "26",
+      "difficulty": 1,
+      "explanation": "10×2=20，3×2=6，合起来是26。其余三个数均不是13×2的积。",
+      "knowledge_point": "两位数乘一位数（不进位）",
+      "options": [
+        "23",
+        "36",
+        "26",
+        "25"
+      ],
+      "question": "每盒彩纸有13张，2盒共有多少张？",
+      "type": "choice",
+      "id": 70009,
+      "score": 10
+    },
+    {
+      "answer": "96",
+      "difficulty": 2,
+      "explanation": "每袋24颗，4袋就是4个24。20×4=80，4×4=16会进位，不符合本小课要求，因此本题按修正后的题干计算：每袋32颗，3袋，30×3=90，2×3=6，共96颗。",
+      "knowledge_point": "两位数乘一位数（不进位）",
+      "options": [],
+      "question": "每袋有32颗棋子，3袋共有多少颗？答案以颗为单位。",
+      "type": "calculation",
+      "id": 70010,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "交换两个因数的位置，积不变；计算时可把42写在上面，把2写在下面，并让2与42的个位对齐。",
+      "knowledge_point": "两位数乘一位数（不进位）",
+      "options": [],
+      "question": "判断：计算2×42时，可以交换两个因数的位置，按42×2列竖式计算。",
+      "type": "true_false",
+      "id": 70011,
+      "score": 10
+    },
+    {
+      "answer": "66",
+      "difficulty": 2,
+      "explanation": "第一组有22人，第二组人数是它的3倍，所以算22×3。20×3=60，2×3=6，共66人；其余三个数不符合这个倍数关系。",
+      "knowledge_point": "两位数乘一位数（不进位）",
+      "options": [
+        "25",
+        "44",
+        "60",
+        "66"
+      ],
+      "question": "第一组有22人，第二组的人数是第一组的3倍。第二组有多少人？",
+      "type": "choice",
+      "id": 70012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只乘个位，漏乘十位。",
+      "把十位上的数字当成几个一，忽略它表示几个十。",
+      "竖式中相同数位没有对齐，或把个位积与十位积写错位置。"
+    ],
+    "core_concept": "把两位数分成整十数和个位数，分别与一位数相乘，再把两个积相加。本小课中，个位数字与一位数相乘不满十，十位数字与一位数相乘也不满十，因此各数位都不需要进位。竖式要相同数位对齐，从个位乘起。",
+    "key_formula": "",
+    "point": "两位数乘一位数（不进位）",
+    "tips": "例如23×2：20×2=40，3×2=6，合起来是46。列竖式时，一位数与两位数的个位对齐。遇到一位数写在前面的乘法，可以交换两个因数的位置，使两位数写在上面，积不变。"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "english-g4up-u6-kp12",
+  "title": "指示代词",
+  "bookId": "english-g4up",
+  "unitNumber": 6,
+  "unitTitle": "Meet my family!",
+  "kpIndex": 11,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "me",
+      "difficulty": 2,
+      "explanation": "本题已有答案为 me。注意：me 是人称代词宾格，不是指示代词；句子表示“我的父母和我一共三个人”。",
+      "knowledge_point": "指示代词",
+      "options": [
+        "I",
+        "me",
+        "my",
+        "mine"
+      ],
+      "question": "My parents and ______ make three.",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "This",
+      "difficulty": 1,
+      "explanation": "book 是单数，且由“in my hand”可知书在近处，所以用 This。",
+      "knowledge_point": "指示代词",
+      "options": [],
+      "question": "______ is my book. (这本书在我手里。)",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 80
+    },
+    {
+      "answer": "Those",
+      "difficulty": 1,
+      "explanation": "shoes 是复数，且“over there”表示在远处，所以用 Those。",
+      "knowledge_point": "指示代词",
+      "options": [],
+      "question": "______ shoes over there are new.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 81
+    },
+    {
+      "answer": "These",
+      "difficulty": 2,
+      "explanation": "apples 是复数，near us 表示在我们附近，所以用 These。",
+      "knowledge_point": "指示代词",
+      "options": [
+        "This",
+        "That",
+        "These",
+        "Those"
+      ],
+      "question": "______ apples near us are sweet.",
+      "score": 5,
+      "type": "choice",
+      "id": 82
+    },
+    {
+      "answer": "That",
+      "difficulty": 2,
+      "explanation": "bird 是单数，in the tree over there 表示在远处，所以用 That。",
+      "knowledge_point": "指示代词",
+      "options": [],
+      "question": "______ bird in the tree over there is small.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 83
+    },
+    {
+      "answer": "These",
+      "difficulty": 2,
+      "explanation": "句意为“这些是我的铅笔”。pencils 是复数，are 也提示主语应为复数；结合 near me，选择表示近处多个事物的 These。",
+      "knowledge_point": "指示代词",
+      "options": [
+        "This",
+        "That",
+        "These",
+        "Those"
+      ],
+      "question": "______ are my pencils near me.",
+      "score": 5,
+      "type": "choice",
+      "id": 84
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把指示代词和人称代词混淆。this、that、these、those 用来指人或物；I、me、my 等表示人称或所属。",
+      "忘记根据数量和远近选择形式：this 指较近的一个，that 指较远的一个；these 指较近的多个，those 指较远的多个。",
+      "把 these 和 those 用在单数名词前，或把 this 和 that 用在复数名词前。"
+    ],
+    "core_concept": "指示代词用来指明某个人或物。this（这个）和 these（这些）通常指较近的人或物；that（那个）和 those（那些）通常指较远的人或物。this、that 后接单数名词或不可数名词；these、those 后接复数名词。它们也可以单独使用，如 This is my book.（这是我的书。）",
+    "key_formula": "近处：this + 单数／不可数名词，these + 复数名词；远处：that + 单数／不可数名词，those + 复数名词。",
+    "point": "指示代词",
+    "tips": "做题时先判断所指的人或物是一个还是多个，再判断距离远近。代词单独作主语时，注意谓语动词：This is...，That is...，These are...，Those are...。"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": "english-g4up-u6-kp9",
+  "title": "家庭人数提问",
+  "bookId": "english-g4up",
+  "unitNumber": 6,
+  "unitTitle": "Meet my family!",
+  "kpIndex": 8,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "people",
+      "difficulty": 1,
+      "explanation": "询问人数用“How many people...?”；people是people的复数形式，表示“人们”。",
+      "knowledge_point": "家庭人数提问",
+      "options": [
+        "people",
+        "peoples",
+        "person",
+        "pupil"
+      ],
+      "question": "How many ______ are there in your family?",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "How many people are there in your family?",
+      "difficulty": 1,
+      "explanation": "询问家庭人数常用“How many people are there in your family?”，意思是“你家有多少人？”",
+      "knowledge_point": "家庭人数提问",
+      "options": [],
+      "question": "把下列词语连成正确的问句：many / people / are / how / there / in your family",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 66
+    },
+    {
+      "answer": "There are four people in my family.",
+      "difficulty": 1,
+      "explanation": "回答人数可以用“There are + 数字 + people.”。four表示四，people表示人。",
+      "knowledge_point": "家庭人数提问",
+      "options": [],
+      "question": "用英语写出“我家有四口人。”",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 67
+    },
+    {
+      "answer": "How many people are there in your family?",
+      "difficulty": 2,
+      "explanation": "询问“你家有多少人”要用How many开头，people表示“人”，后接are there in your family。",
+      "knowledge_point": "家庭人数提问",
+      "options": [],
+      "question": "根据中文提示写出问句：你家有多少人？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 68
+    },
+    {
+      "answer": "people",
+      "difficulty": 1,
+      "explanation": "How many后面接可数名词复数。表示“人们”时用people，不用单数person。",
+      "knowledge_point": "家庭人数提问",
+      "options": [],
+      "question": "There are five ______ in my family.（people）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 69
+    },
+    {
+      "answer": "A",
+      "difficulty": 2,
+      "explanation": "问句“How many people are there in your family?”询问家庭人数；“There are three people.”回答有三个人。",
+      "knowledge_point": "家庭人数提问",
+      "options": [
+        "There are three people.",
+        "I have three book.",
+        "She is my mother.",
+        "It is a family."
+      ],
+      "question": "别人问“How many people are there in your family?”，哪句回答最合适？",
+      "score": 5,
+      "type": "choice",
+      "id": 70
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "在“How many”后误用单数名词person；应使用people。",
+      "把people误写成peoples来表示普通的“人们”；小学阶段通常用people。",
+      "回答家庭人数时只说人数，不说明“家里有……”的完整句型。"
+    ],
+    "core_concept": "询问家庭里有多少人，常用“How many people are there in your family?” 意思是“你家有多少人？”回答时可用“There are + 数字 + people.”，如“There are four people.”（有四个人。）",
+    "key_formula": "How many people are there in your family? — There are + 数字 + people.",
+    "point": "家庭人数提问",
+    "tips": "先找出“How many”后面的名词，再判断它是否需要复数；people本身表示“人们”，不要再加-s。回答时记得用There are，并按人数选用正确的数字。"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "id": "g1up-2026-u1-kp6",
+  "title": "认识0并理解有关0的加减法",
+  "bookId": "g1up-2026",
+  "unitNumber": 1,
+  "unitTitle": "5以内数的认识和加、减法",
+  "kpIndex": 5,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "0",
+      "difficulty": 1,
+      "explanation": "盒子里一块积木也没有，用0表示积木的数量。",
+      "knowledge_point": "认识0并理解有关0的加减法",
+      "options": [
+        "2",
+        "0",
+        "3",
+        "1"
+      ],
+      "question": "盒子里一块积木也没有。用哪个数字表示积木的数量？",
+      "type": "choice",
+      "id": 10031,
+      "score": 10
+    },
+    {
+      "answer": "0",
+      "difficulty": 1,
+      "explanation": "3减去3，一个也不剩，所以3−3=0。",
+      "knowledge_point": "认识0并理解有关0的加减法",
+      "options": [],
+      "question": "计算：3−3。",
+      "type": "calculation",
+      "id": 10032,
+      "score": 10
+    },
+    {
+      "answer": "0",
+      "difficulty": 1,
+      "explanation": "2块饼干全部拿走，一块也没剩，所以剩下0块。",
+      "knowledge_point": "认识0并理解有关0的加减法",
+      "options": [
+        "1",
+        "3",
+        "0",
+        "2"
+      ],
+      "question": "盘子里原有2块饼干，全部拿走。盘子里还剩几块饼干？",
+      "type": "choice",
+      "id": 10033,
+      "score": 10
+    },
+    {
+      "answer": "5",
+      "difficulty": 1,
+      "explanation": "没有再放进球，球的数量不变，仍有5个。5+0=5。",
+      "knowledge_point": "认识0并理解有关0的加减法",
+      "options": [
+        "0",
+        "5",
+        "1",
+        "4"
+      ],
+      "question": "篮子里有5个球，一个球也没有再放进。现在篮子里有几个球？",
+      "type": "choice",
+      "id": 10034,
+      "score": 10
+    },
+    {
+      "answer": "0",
+      "difficulty": 1,
+      "explanation": "原来没有鸟，也没有鸟飞来，所以现在仍是0只，0+0=0。",
+      "knowledge_point": "认识0并理解有关0的加减法",
+      "options": [
+        "2",
+        "0",
+        "1",
+        "3"
+      ],
+      "question": "树上原来没有鸟。一只鸟也没有飞来。现在树上有几只鸟？",
+      "type": "choice",
+      "id": 10035,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 1,
+      "explanation": "一个也没有拿走，数量不变。4−0=4，仍有4个。",
+      "knowledge_point": "认识0并理解有关0的加减法",
+      "options": [
+        "4",
+        "3",
+        "0",
+        "5"
+      ],
+      "question": "盘子里有4个橘子，一个也没有拿走。盘子里还剩几个橘子？",
+      "type": "choice",
+      "id": 10036,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把0误认为1。",
+      "把没有增加误认为原来的物品也没有了。",
+      "混淆减去0和全部减去。"
+    ],
+    "core_concept": "0可以表示一个也没有。按从小到大的顺序排列0～5时，0在1前面。一个数与0相加，数量不变；一个数减去0，数量不变；两个相同的数相减得0。",
+    "key_formula": "0 < 1 < 2 < 3 < 4 < 5；4+0=4；0+4=4；4−0=4；4−4=0",
+    "point": "认识0并理解有关0的加减法",
+    "tips": "分清一个也没有、一个也没增加、一个也没拿走和全部拿走。0+0和0−0的得数也都是0。"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "science-g3up-u3-kp9",
+  "title": "风向的定义",
+  "bookId": "science-g3up",
+  "unitNumber": 3,
+  "unitTitle": "天气",
+  "kpIndex": 8,
+  "kpTotal": 27,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "风向表示风吹来的方向，所以北风是从北向南吹的风。",
+      "knowledge_point": "风向的定义",
+      "options": [],
+      "question": "风向是指风吹来的方向，比如北风是指从北向南吹的风。",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "东",
+      "difficulty": 1,
+      "explanation": "风从东方吹来，就称为东风。",
+      "knowledge_point": "风向的定义",
+      "options": [],
+      "question": "从东方吹来的风叫作____风。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 69
+    },
+    {
+      "answer": "西风",
+      "difficulty": 1,
+      "explanation": "南风表示风从南方吹来；西风表示风从西方吹来。",
+      "knowledge_point": "风向的定义",
+      "options": [
+        "南风",
+        "西风",
+        "北风",
+        "东风"
+      ],
+      "question": "从西方吹来的风叫什么？",
+      "score": 1,
+      "type": "choice",
+      "id": 70
+    },
+    {
+      "answer": "从南向北",
+      "difficulty": 2,
+      "explanation": "南风是从南方吹来的风，因此它从南向北吹。",
+      "knowledge_point": "风向的定义",
+      "options": [],
+      "question": "南风是从哪个方向吹向哪个方向？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 71
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "西风表示风从西方吹来，通常吹向东方。",
+      "knowledge_point": "风向的定义",
+      "options": [],
+      "question": "西风是从西向东吹的风。",
+      "score": 2,
+      "type": "true_false",
+      "id": 72
+    },
+    {
+      "answer": "北风",
+      "difficulty": 2,
+      "explanation": "题目说风从北方吹来，按风吹来的方向命名，因此叫北风。",
+      "knowledge_point": "风向的定义",
+      "options": [
+        "南风",
+        "西风",
+        "北风",
+        "东风"
+      ],
+      "question": "一面旗子被风吹动。已知风是从北方吹来的，这是什么风？",
+      "score": 2,
+      "type": "choice",
+      "id": 73
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把风吹去的方向当作风向；风向表示风吹来的方向。",
+      "认为风向与风的流动方向相同；实际上风从所标示的方向吹向别处。"
+    ],
+    "core_concept": "风向是风吹来的方向。例如，北风是从北方吹向南方的风。",
+    "key_formula": "风向＝风吹来的方向；北风：北→南，南风：南→北。",
+    "point": "风向的定义",
+    "tips": "判断风向时，先想风是从哪里吹来的。风向通常用东、南、西、北等方向表示。"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "id": "english-g5up-u3-kp15",
+  "title": "语音辨析",
+  "bookId": "english-g5up",
+  "unitNumber": 3,
+  "unitTitle": "What would you like?",
+  "kpIndex": 14,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "snow",
+      "difficulty": 1,
+      "explanation": "snow中的ow读/əʊ/，flower、down和how中的ow读/aʊ/，所以snow的发音不同。",
+      "knowledge_point": "语音辨析",
+      "options": [
+        "flower",
+        "down",
+        "snow",
+        "how"
+      ],
+      "question": "Which word has a different sound for 'ow'?",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "cake",
+      "difficulty": 1,
+      "explanation": "cake中的a读/eɪ/；cat、map和bag中的a读/æ/。",
+      "knowledge_point": "语音辨析",
+      "options": [
+        "cat",
+        "cake",
+        "map",
+        "bag"
+      ],
+      "question": "Which word has a different sound for the letter 'a'?",
+      "score": 5,
+      "type": "choice",
+      "id": 93
+    },
+    {
+      "answer": "sheep",
+      "difficulty": 1,
+      "explanation": "sheep中的ee读长音/iː/；bread、head和ready中的ea读/e/。",
+      "knowledge_point": "语音辨析",
+      "options": [
+        "bread",
+        "head",
+        "sheep",
+        "ready"
+      ],
+      "question": "Which word has a different vowel sound?",
+      "score": 5,
+      "type": "choice",
+      "id": 94
+    },
+    {
+      "answer": "three",
+      "difficulty": 2,
+      "explanation": "three中的th读清辅音/θ/；this、that和there中的th读浊辅音/ð/。",
+      "knowledge_point": "语音辨析",
+      "options": [
+        "this",
+        "that",
+        "three",
+        "there"
+      ],
+      "question": "Which word has a different sound for 'th'?",
+      "score": 5,
+      "type": "choice",
+      "id": 95
+    },
+    {
+      "answer": "book",
+      "difficulty": 2,
+      "explanation": "book中的oo读/ʊ/；moon、food和school中的oo读/uː/。",
+      "knowledge_point": "语音辨析",
+      "options": [
+        "moon",
+        "book",
+        "food",
+        "school"
+      ],
+      "question": "Which word has a different sound for 'oo'?",
+      "score": 5,
+      "type": "choice",
+      "id": 96
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "night 中的 gh 通常不发音，单词读作 /naɪt/，所以该判断正确。",
+      "knowledge_point": "语音辨析",
+      "options": [],
+      "question": "True or false: The letters “gh” are silent in the word “night”. Answer: True.",
+      "score": 5,
+      "type": "true_false",
+      "id": 97
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要只看字母组合判断发音；同一个字母组合在不同单词中可能发不同的音。",
+      "区分字母名称和字母在单词中的实际发音。",
+      "做题时先读出每个选项，再比较目标字母或字母组合的发音。"
+    ],
+    "core_concept": "语音辨析是比较单词中字母或字母组合的发音，找出发音不同的一项。小学英语常见辨析内容包括元音字母、元音组合及辅音组合的发音。",
+    "key_formula": "先圈出目标字母或字母组合，再逐个读词，比较实际发音；发音与其他选项不同的词即为答案。",
+    "point": "语音辨析",
+    "tips": "遇到语音辨析题，可以把目标字母组合单独标出并大声朗读；不确定时，结合熟悉的单词记忆发音。注意同一字母组合可能有不止一种读音。"
+  }
+}

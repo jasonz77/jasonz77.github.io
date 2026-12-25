@@ -1,0 +1,114 @@
+{
+  "id": "english-g5up-54-luke-u2-kp1",
+  "title": "He's excited.",
+  "bookId": "english-g5up-54-luke",
+  "unitNumber": 2,
+  "unitTitle": "Unit 2 Feelings",
+  "kpIndex": 0,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "He's reading.",
+      "difficulty": 1,
+      "explanation": "He's reading.使用is加动词-ing描述正在读书；其余选项的动词形式不符合本句要求。",
+      "knowledge_point": "He's excited.",
+      "options": [
+        "He's reading.",
+        "He reading.",
+        "He's read.",
+        "He's reads."
+      ],
+      "question": "哪句话正确表达“他正在读书”？",
+      "type": "choice",
+      "id": 20001,
+      "score": 10
+    },
+    {
+      "answer": "She's happy.",
+      "difficulty": 1,
+      "explanation": "She's是She is的缩写，后接形容词happy；其他三项分别漏掉be动词、误用副词或主谓搭配错误。",
+      "knowledge_point": "He's excited.",
+      "options": [
+        "She's happy.",
+        "She happy.",
+        "She's happily.",
+        "She are happy."
+      ],
+      "question": "哪句话正确表达“她很高兴”？",
+      "type": "choice",
+      "id": 20002,
+      "score": 10
+    },
+    {
+      "answer": "Don't be sad. I can help you.",
+      "difficulty": 1,
+      "explanation": "第一项既安慰对方不要难过，又表示愿意帮助；其余选项没有同时表达这两层意思。",
+      "knowledge_point": "He's excited.",
+      "options": [
+        "Don't be sad. I can help you.",
+        "I'm happy. Goodbye.",
+        "You're angry. Come here.",
+        "It's raining. I'm dancing."
+      ],
+      "question": "同伴丢了铅笔，很难过。你想说“别难过，我可以帮助你”，应选哪项？",
+      "type": "choice",
+      "id": 20003,
+      "score": 10
+    },
+    {
+      "answer": "watching",
+      "difficulty": 2,
+      "explanation": "now提示正在进行的动作；is后接watching。watch、watches和watched都不能与这里的is构成所需表达。",
+      "knowledge_point": "He's excited.",
+      "options": [
+        "watching",
+        "watches",
+        "watched",
+        "watch"
+      ],
+      "question": "选择合适的词：Tom is _____ a football game now.",
+      "type": "choice",
+      "id": 20004,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "angry表示生气的，描述情绪；句子没有说明他正在做什么动作。",
+      "knowledge_point": "He's excited.",
+      "options": [],
+      "question": "判断：“He is angry.”说明了他正在做什么动作。",
+      "type": "true_false",
+      "id": 20005,
+      "score": 10
+    },
+    {
+      "answer": "am",
+      "difficulty": 1,
+      "explanation": "主语I与am搭配。is、are与这里的I不搭配，be原形不能直接填入。",
+      "knowledge_point": "He's excited.",
+      "options": [
+        "is",
+        "be",
+        "are",
+        "am"
+      ],
+      "question": "选择合适的词：I _____ excited now.",
+      "type": "choice",
+      "id": 20006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "混淆动作和情绪：“He's dancing.”描述动作，“He's excited.”描述情绪。",
+      "描述正在做的动作时漏掉be动词，如把“He is reading.”写成“He reading.”。",
+      "he后误用are；he和单数人物名称通常与is搭配。",
+      "在be动词后用错词形；描述情绪应说“He is sad.”，不说“He is sadly.”。"
+    ],
+    "core_concept": "结合公园情境学习happy、excited、sad、angry。用“What's he doing?”询问正在进行的动作，用“He's + 动词-ing.”回答；用“He's + 情绪形容词.”描述状态。理解“Don't be sad. We can help you.”的安慰与帮助含义。“I've lost my cap.”只结合丢帽子的情境理解，不展开现在完成时语法。",
+    "key_formula": "What's he doing? — He's + 动词-ing.；主语 + am/is/are + 情绪形容词.",
+    "point": "He's excited.",
+    "tips": "先区分要表达的是动作还是心情。例：“He's reading.”说正在读书，“He's happy.”说很高兴。I配am，he/she配is，we/you/they配are。分享自己的活动和感受时可说“I'm watching a game. I'm excited.”。"
+  }
+}

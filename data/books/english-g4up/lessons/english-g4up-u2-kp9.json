@@ -1,0 +1,108 @@
+{
+  "id": "english-g4up-u2-kp9",
+  "title": "指代一致",
+  "bookId": "english-g4up",
+  "unitNumber": 2,
+  "unitTitle": "My schoolbag",
+  "kpIndex": 8,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "It",
+      "difficulty": 1,
+      "explanation": "问句中的 it 指某个物品或事物，回答时也用 It 指代同一个事物。",
+      "knowledge_point": "指代一致",
+      "options": [
+        "I",
+        "It",
+        "He",
+        "She"
+      ],
+      "question": "-What colour is it? -______ is blue.",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "They",
+      "difficulty": 1,
+      "explanation": "问句中的 these 指两个或两个以上的物品，因此回答时用 They 指代这些物品。",
+      "knowledge_point": "指代一致",
+      "options": [
+        "It",
+        "They",
+        "He",
+        "She"
+      ],
+      "question": "-What are these? -______ are apples.",
+      "score": 5,
+      "type": "choice",
+      "id": 64
+    },
+    {
+      "answer": "She",
+      "difficulty": 1,
+      "explanation": "句子中的 my mother 指一位女性，因此用 She 指代她。",
+      "knowledge_point": "指代一致",
+      "options": [
+        "He",
+        "She",
+        "It",
+        "They"
+      ],
+      "question": "My mother is a teacher. ______ is kind.",
+      "score": 5,
+      "type": "choice",
+      "id": 65
+    },
+    {
+      "answer": "They",
+      "difficulty": 2,
+      "explanation": "Tom and Ben 是两个人，属于复数，所以用 They 指代。",
+      "knowledge_point": "指代一致",
+      "options": [
+        "He",
+        "She",
+        "It",
+        "They"
+      ],
+      "question": "Tom and Ben are friends. ______ play together.",
+      "score": 5,
+      "type": "choice",
+      "id": 66
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "The dog is one animal, so it is referred to as “it.” The sentence is correct.",
+      "knowledge_point": "指代一致",
+      "options": [],
+      "question": "判断正误：The dog is small. It has a short tail.",
+      "score": 5,
+      "type": "true_false",
+      "id": 67
+    },
+    {
+      "answer": "they",
+      "difficulty": 2,
+      "explanation": "The boys 是多个男孩，后面的代词应使用 they，而不是 he。",
+      "knowledge_point": "指代一致",
+      "options": [],
+      "question": "The boys are playing football. ______ are happy.（填入合适的代词）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 68
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把人称代词和所指对象弄混，如用 he 或 she 指代物品。",
+      "主语是复数时仍使用 it 或单数动词。",
+      "句子前后指向的人或物不一致。"
+    ],
+    "core_concept": "指代一致，就是代词要和它所指的人或物相对应。使用代词时，要注意人称、单复数以及性别（指人时）。例如，it 指一个物品或动物，they 指两个或两个以上的人或物；he 常指男性，she 常指女性。",
+    "key_formula": "单个人或物：he / she / it；两人或多个物：they。代词和它指代的人或物在人称、单复数等方面保持一致。",
+    "point": "指代一致",
+    "tips": "做题时先找出代词所指的人或物，再判断是一个还是多个；如果指人，还要看句意。最后检查句子里的代词和动词是否搭配正确。"
+  }
+}

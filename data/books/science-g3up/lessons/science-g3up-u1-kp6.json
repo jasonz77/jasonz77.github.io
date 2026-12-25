@@ -1,0 +1,98 @@
+{
+  "id": "science-g3up-u1-kp6",
+  "title": "混合物的分离技术",
+  "bookId": "science-g3up",
+  "unitNumber": 1,
+  "unitTitle": "水",
+  "kpIndex": 5,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "应在有大量固体析出时熄灭酒精灯，利用余热蒸干，防止食盐飞溅。",
+      "knowledge_point": "混合物的分离技术",
+      "options": [],
+      "question": "用蒸发皿加热食盐水时，要等水分完全蒸干后再熄灭酒精灯。",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "溶解",
+      "difficulty": 1,
+      "explanation": "利用食盐易溶于水而沙子不溶的特性，先溶解，再过滤和蒸发。",
+      "knowledge_point": "混合物的分离技术",
+      "options": [
+        "过滤",
+        "蒸发",
+        "溶解",
+        "曝晒"
+      ],
+      "question": "要把混在沙子里的食盐分离出来，第一步通常是（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 11
+    },
+    {
+      "answer": "外焰",
+      "difficulty": 3,
+      "explanation": "外焰与空气接触较充分，燃烧较充分，温度最高。",
+      "knowledge_point": "混合物的分离技术",
+      "options": [
+        "内焰",
+        "外焰",
+        "焰心",
+        "都一样"
+      ],
+      "question": "酒精灯的火焰中，温度最高的是（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "蒸发",
+      "difficulty": 2,
+      "explanation": "加热盐水使水逐渐变成水蒸气，食盐留在蒸发皿中。",
+      "knowledge_point": "混合物的分离技术",
+      "options": [],
+      "question": "在实验室中，我们利用（）的方法将食盐从盐水中分离出来。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "过滤",
+      "difficulty": 1,
+      "explanation": "沙子不溶于水，会留在滤纸上；盐水能通过滤纸。",
+      "knowledge_point": "混合物的分离技术",
+      "options": [],
+      "question": "把沙子和盐水分开，可以用（）的方法。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 35
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "食盐能溶于水，过滤时会随盐水通过滤纸，不能靠过滤直接从盐水中取出食盐。",
+      "knowledge_point": "混合物的分离技术",
+      "options": [],
+      "question": "过滤可以直接把溶解在水里的食盐分离出来。",
+      "score": 2,
+      "type": "true_false",
+      "id": 36
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为过滤可以分离溶解在水中的食盐；过滤只能分离不溶于水的固体和液体。",
+      "加热食盐水时一直烧到完全干燥，可能导致食盐飞溅；看到大量食盐晶体析出时应停止加热，利用余热完成蒸发。",
+      "认为所有混合物都能用同一种方法分离；应根据混合物中各成分的特点选择方法。"
+    ],
+    "core_concept": "混合物由两种或多种物质混合而成。分离时，可以利用成分在溶解性、颗粒大小或挥发性等方面的不同，选择合适的方法。分离沙子和食盐时，先加水使食盐溶解，再过滤除去沙子，最后蒸发水分得到食盐。",
+    "key_formula": "沙子和食盐混合物 → 加水溶解 → 过滤除沙 → 蒸发水分 → 得到食盐",
+    "point": "混合物的分离技术",
+    "tips": "先观察混合物各成分有什么不同，再选择方法：不溶于水的固体可用过滤分离；能溶于水的固体可先溶解，再通过蒸发从水中分离。使用酒精灯时应遵守教师指导，注意火焰和热器皿安全。"
+  }
+}

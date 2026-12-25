@@ -1,0 +1,115 @@
+{
+  "id": "english-g3up-54-luke-u6-kp2",
+  "title": "It's red and yellow.",
+  "bookId": "english-g3up-54-luke",
+  "unitNumber": 6,
+  "unitTitle": "Unit 6 Colours",
+  "kpIndex": 1,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "It's red and yellow.",
+      "difficulty": 1,
+      "explanation": "red and yellow完整对应红色和黄色。It's red.漏掉黄色；green and yellow把红色换成绿色；red and white把黄色换成白色。",
+      "knowledge_point": "It's red and yellow.",
+      "options": [
+        "It's red and yellow.",
+        "It's green and yellow.",
+        "It's red.",
+        "It's red and white."
+      ],
+      "question": "一条彩带只有红色和黄色两种颜色。要完整描述这两种颜色，应选择哪一句？",
+      "type": "choice",
+      "id": 60007,
+      "score": 10
+    },
+    {
+      "answer": "white",
+      "difficulty": 1,
+      "explanation": "white表示白色，符合题意；green是绿色，blue是蓝色，red是红色，均不能补出题目要求的白色。",
+      "knowledge_point": "It's red and yellow.",
+      "options": [
+        "green",
+        "blue",
+        "white",
+        "red"
+      ],
+      "question": "一个纸盒只有红色和白色。请补全对这两种颜色的描述：It's red and ____.",
+      "type": "choice",
+      "id": 60008,
+      "score": 10
+    },
+    {
+      "answer": "and",
+      "difficulty": 2,
+      "explanation": "and表示“和”，用于连接并列颜色。is、do、am都不能在这里连接blue与white。",
+      "knowledge_point": "It's red and yellow.",
+      "options": [
+        "and",
+        "is",
+        "do",
+        "am"
+      ],
+      "question": "要表达“它是红、蓝、白三色的”，请补全：It's red, blue ____ white.",
+      "type": "choice",
+      "id": 60009,
+      "score": 10
+    },
+    {
+      "answer": "It's green and yellow.",
+      "difficulty": 2,
+      "explanation": "green and yellow完整对应绿色和黄色。green and white把黄色换成白色；blue and yellow把绿色换成蓝色；yellow漏掉绿色。",
+      "knowledge_point": "It's red and yellow.",
+      "options": [
+        "It's green and yellow.",
+        "It's blue and yellow.",
+        "It's green and white.",
+        "It's yellow."
+      ],
+      "question": "一个玩具只有绿色和黄色两种颜色。回答“What colour is it?”并完整说出这两种颜色，应选择哪一句？",
+      "type": "choice",
+      "id": 60010,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "这句话表示物品有红色和白色两种颜色，and连接的是并列颜色，不是在说明颜料混合。",
+      "knowledge_point": "It's red and yellow.",
+      "options": [],
+      "question": "描述一个物品时说“It's red and white.”，表示红色和白色颜料混合成了一种新颜色。判断正误。",
+      "type": "true_false",
+      "id": 60011,
+      "score": 10
+    },
+    {
+      "answer": "It's red, blue and white.",
+      "difficulty": 2,
+      "explanation": "正确选项完整列出红、蓝、白三色。red and blue漏掉白色；red, green and white把蓝色换成绿色；blue and white漏掉红色。",
+      "knowledge_point": "It's red and yellow.",
+      "options": [
+        "It's red and blue.",
+        "It's red, blue and white.",
+        "It's red, green and white.",
+        "It's blue and white."
+      ],
+      "question": "一个彩球只有红色、蓝色和白色。要完整描述这三种颜色，应选择哪一句？",
+      "type": "choice",
+      "id": 60012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把red and white理解为两种颜料混合成一种新颜色。",
+      "需要完整描述物品的多种颜色时，只说其中一种。",
+      "把white（白色）与其他颜色词混淆。",
+      "误以为并列颜色只有一种正确排列顺序；颜色相同且表达规范时，次序可以不同。",
+      "回答转盘活动中的颜色问题时，不辨认指针所指位置就列出整个转盘的所有颜色。"
+    ],
+    "core_concept": "用What colour is it?询问物品颜色。物品有两种颜色时，可以用It's ... and ...回答；列举三种颜色时，可以说It's red, blue and white.。and表示“和”，连接并列的颜色，并不表示颜料混色。本课学习white（白色），巩固已学颜色词。歌谣活动还帮助感知black（黑色）以及mouth（嘴）、face（脸）、nose（鼻子）、hair（头发）、body（身体）与所描述颜色的对应；这些对应属于歌谣情境，不表示所有人的这些部位都具有相同颜色。",
+    "key_formula": "",
+    "point": "It's red and yellow.",
+    "tips": "先确定要描述的物品或部分，再完整说出题目给定的颜色。两种颜色用and连接；列举三种颜色时，可用逗号分隔前两项，在最后一项前用and。不要把多色描述当成混色结果。"
+  }
+}

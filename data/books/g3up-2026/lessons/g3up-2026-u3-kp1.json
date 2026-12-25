@@ -1,0 +1,108 @@
+{
+  "id": "g3up-2026-u3-kp1",
+  "title": "毫米和分米的认识与换算",
+  "bookId": "g3up-2026",
+  "unitNumber": 3,
+  "unitTitle": "毫米、分米和千米",
+  "kpIndex": 0,
+  "kpTotal": 3,
+  "questions": [
+    {
+      "answer": "10",
+      "difficulty": 1,
+      "explanation": "1厘米里有10个1毫米，所以1厘米=10毫米。",
+      "knowledge_point": "毫米和分米的认识与换算",
+      "options": [
+        "10",
+        "1000",
+        "100",
+        "1"
+      ],
+      "question": "1厘米等于多少毫米？",
+      "type": "choice",
+      "id": 30001,
+      "score": 10
+    },
+    {
+      "answer": "100",
+      "difficulty": 1,
+      "explanation": "1分米=10厘米，1厘米=10毫米，所以1分米=100毫米。",
+      "knowledge_point": "毫米和分米的认识与换算",
+      "options": [],
+      "question": "1分米=（ ）毫米。",
+      "type": "calculation",
+      "id": 30002,
+      "score": 10
+    },
+    {
+      "answer": "7",
+      "difficulty": 1,
+      "explanation": "10厘米=1分米，70厘米里面有7个10厘米，所以是7分米。",
+      "knowledge_point": "毫米和分米的认识与换算",
+      "options": [],
+      "question": "70厘米=（ ）分米。",
+      "type": "calculation",
+      "id": 30003,
+      "score": 10
+    },
+    {
+      "answer": "8",
+      "difficulty": 1,
+      "explanation": "10毫米=1厘米，80毫米里面有8个10毫米，所以等于8厘米。",
+      "knowledge_point": "毫米和分米的认识与换算",
+      "options": [
+        "800",
+        "18",
+        "80",
+        "8"
+      ],
+      "question": "80毫米等于多少厘米？",
+      "type": "choice",
+      "id": 30004,
+      "score": 10
+    },
+    {
+      "answer": "28",
+      "difficulty": 2,
+      "explanation": "2厘米=20毫米，20+8=28，所以2厘米8毫米等于28毫米。",
+      "knowledge_point": "毫米和分米的认识与换算",
+      "options": [
+        "80",
+        "28",
+        "10",
+        "208"
+      ],
+      "question": "2厘米8毫米等于多少毫米？",
+      "type": "choice",
+      "id": 30005,
+      "score": 10
+    },
+    {
+      "answer": "5分米",
+      "difficulty": 2,
+      "explanation": "2米=20分米，平均分成4段，每段长20÷4=5分米。",
+      "knowledge_point": "毫米和分米的认识与换算",
+      "options": [
+        "5分米",
+        "2分米",
+        "5厘米",
+        "50分米"
+      ],
+      "question": "把一根2米长的木料锯成同样长的4段，不计锯切损耗，每段长多少？",
+      "type": "choice",
+      "id": 30006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "混淆毫米、厘米和分米的大小关系。",
+      "把1厘米=10毫米误写成1厘米=100毫米。",
+      "换算时漏乘或漏除进率。"
+    ],
+    "core_concept": "毫米是比厘米小的长度单位，用mm表示，测量较短的长度或需要较精确地测量时可以使用。分米是比厘米大、比米小的长度单位，用dm表示。",
+    "key_formula": "1厘米=10毫米；1分米=10厘米=100毫米；1米=10分米=100厘米。",
+    "point": "毫米和分米的认识与换算",
+    "tips": "大单位换成小单位，按进率相乘；小单位换成大单位，按进率相除。在有毫米刻度的直尺上，1厘米被平均分成10小格，每小格长1毫米。"
+  }
+}

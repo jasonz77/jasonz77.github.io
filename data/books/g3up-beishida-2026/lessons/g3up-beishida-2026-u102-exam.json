@@ -1,0 +1,109 @@
+{
+  "id": "g3up-beishida-2026-u102-exam",
+  "title": "搭配中的学问挑战",
+  "bookId": "g3up-beishida-2026",
+  "unitNumber": 102,
+  "unitTitle": "搭配中的学问",
+  "unitLabel": "数学好玩",
+  "kpIndex": 1,
+  "kpTotal": 1,
+  "questions": [
+    {
+      "type": "choice",
+      "question": "有4件上衣和3条裤子，每次选一件上衣配一条裤子，有多少种搭配？（挑战）",
+      "options": [
+        "12",
+        "16",
+        "7",
+        "11"
+      ],
+      "answer": "12",
+      "explanation": "4×3=12种。",
+      "knowledge_point": "搭配中的学问",
+      "difficulty": 1,
+      "score": 10,
+      "id": 1029001
+    },
+    {
+      "type": "choice",
+      "question": "有4件上衣和5条裤子，每次选一件上衣配一条裤子，有多少种搭配？（挑战）",
+      "options": [
+        "9",
+        "20",
+        "19",
+        "24"
+      ],
+      "answer": "20",
+      "explanation": "4×5=20种。",
+      "knowledge_point": "搭配中的学问",
+      "difficulty": 1,
+      "score": 10,
+      "id": 1029002
+    },
+    {
+      "type": "choice",
+      "question": "有3件上衣和3条裤子，每次选一件上衣配一条裤子，有多少种搭配？（挑战）",
+      "options": [
+        "9",
+        "6",
+        "12",
+        "8"
+      ],
+      "answer": "9",
+      "explanation": "3×3=9种。",
+      "knowledge_point": "搭配中的学问",
+      "difficulty": 1,
+      "score": 10,
+      "id": 1029003
+    },
+    {
+      "type": "choice",
+      "question": "有2件上衣和4条裤子，每次选一件上衣配一条裤子，有多少种搭配？（挑战）",
+      "options": [
+        "7",
+        "8",
+        "6",
+        "10"
+      ],
+      "answer": "8",
+      "explanation": "2×4=8种。",
+      "knowledge_point": "搭配中的学问",
+      "difficulty": 1,
+      "score": 10,
+      "id": 1029004
+    },
+    {
+      "type": "choice",
+      "question": "有3件上衣和2条裤子，每次选一件上衣配一条裤子，有多少种搭配？（挑战）",
+      "options": [
+        "8",
+        "5",
+        "6",
+        "9"
+      ],
+      "answer": "6",
+      "explanation": "3×2=6种。",
+      "knowledge_point": "搭配中的学问",
+      "difficulty": 1,
+      "score": 10,
+      "id": 1029005
+    },
+    {
+      "type": "choice",
+      "question": "有5件上衣和5条裤子，每次选一件上衣配一条裤子，有多少种搭配？（挑战）",
+      "options": [
+        "24",
+        "30",
+        "25",
+        "10"
+      ],
+      "answer": "25",
+      "explanation": "5×5=25种。",
+      "knowledge_point": "搭配中的学问",
+      "difficulty": 1,
+      "score": 10,
+      "id": 1029006
+    }
+  ],
+  "knowledge": null
+}

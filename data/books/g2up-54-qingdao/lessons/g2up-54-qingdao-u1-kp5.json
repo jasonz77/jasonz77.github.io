@@ -1,0 +1,98 @@
+{
+  "id": "g2up-54-qingdao-u1-kp5",
+  "title": "3的乘法口诀",
+  "bookId": "g2up-54-qingdao",
+  "unitNumber": 1,
+  "unitTitle": "一 看杂技——表内乘法（一）",
+  "kpIndex": 4,
+  "kpTotal": 11,
+  "questions": [
+    {
+      "answer": "9",
+      "difficulty": 1,
+      "explanation": "3个3相加得9，用三三得九，3×3=9。",
+      "knowledge_point": "3的乘法口诀",
+      "options": [],
+      "question": "计算3×3，填整数。",
+      "type": "calculation",
+      "id": 10025,
+      "score": 10
+    },
+    {
+      "answer": "三四十二",
+      "difficulty": 1,
+      "explanation": "4×3=12，用三四十二；其余三句分别对应2个3、3个3、5个3。",
+      "knowledge_point": "3的乘法口诀",
+      "options": [
+        "二三得六",
+        "三三得九",
+        "三四十二",
+        "三五十五"
+      ],
+      "question": "求4个3相加的和，应使用哪句口诀？",
+      "type": "choice",
+      "id": 10026,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "三五十五，5×3=15，不是12；12是4个3的和。",
+      "knowledge_point": "3的乘法口诀",
+      "options": [],
+      "question": "判断：5×3=12。",
+      "type": "true_false",
+      "id": 10027,
+      "score": 10
+    },
+    {
+      "answer": "6",
+      "difficulty": 1,
+      "explanation": "2袋，每袋3个，共2个3，2×3=6。",
+      "knowledge_point": "3的乘法口诀",
+      "options": [],
+      "question": "每袋装3个沙包，2袋共有多少个沙包？以个为单位，填整数。",
+      "type": "calculation",
+      "id": 10028,
+      "score": 10
+    },
+    {
+      "answer": "3×4=12和4×3=12",
+      "difficulty": 2,
+      "explanation": "4组各有3块，共12块，两种因数顺序的乘法都能求总数。其余三项的总数分别为6、9、15，均不符合4组各3块。",
+      "knowledge_point": "3的乘法口诀",
+      "options": [
+        "3×4=12和4×3=12",
+        "3×2=6和2×3=6",
+        "3×3=9和3×3=9",
+        "3×5=15和5×3=15"
+      ],
+      "question": "积木分成4组，每组3块。哪组乘法算式能求出积木总块数？",
+      "type": "choice",
+      "id": 10029,
+      "score": 10
+    },
+    {
+      "answer": "15",
+      "difficulty": 2,
+      "explanation": "5串，每串3个，共5个3，5×3=15。",
+      "knowledge_point": "3的乘法口诀",
+      "options": [],
+      "question": "有5串纸灯笼，每串3个，一共有多少个纸灯笼？以个为单位，填整数。",
+      "type": "calculation",
+      "id": 10030,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把三四十二错记成三四得九。",
+      "数相同加数时漏数或多数一个3。",
+      "把3×5当作3+5，或把其他每组数量误当作3。"
+    ],
+    "core_concept": "每组有3个，1至5组分别有3、6、9、12、15个。对应口诀是一三得三、二三得六、三三得九、三四十二、三五十五。可以从几个3连加的结果编出口诀，再用口诀计算相应乘法，结合每组数量和组数解释总数。",
+    "key_formula": "1×3=3；2×3=6；3×3=9；4×3=12；5×3=15",
+    "point": "3的乘法口诀",
+    "tips": "按3、6、9、12、15的顺序检查得数，每增加一组就增加3；题目若给每组其他数量，不能直接套用3的口诀。"
+  }
+}

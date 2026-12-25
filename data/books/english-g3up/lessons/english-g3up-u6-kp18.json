@@ -1,0 +1,115 @@
+{
+  "id": "english-g3up-u6-kp18",
+  "title": "逻辑理解",
+  "bookId": "english-g3up",
+  "unitNumber": 6,
+  "unitTitle": "Happy birthday!",
+  "kpIndex": 17,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "eight",
+      "difficulty": 3,
+      "explanation": "Three 是 3，five 是 5。这里 and 表示把两部分合在一起，3 + 5 = 8，所以答案是 eight。",
+      "knowledge_point": "逻辑理解",
+      "options": [
+        "six",
+        "seven",
+        "eight",
+        "nine"
+      ],
+      "question": "Three and five is _____.",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "twelve",
+      "difficulty": 2,
+      "explanation": "Ten 是 10，two 是 2。根据 and 表示合在一起，10 + 2 = 12，答案是 twelve。",
+      "knowledge_point": "逻辑理解",
+      "options": [
+        "ten",
+        "eleven",
+        "twelve",
+        "thirteen"
+      ],
+      "question": "Ten and two is _____.",
+      "score": 5,
+      "type": "choice",
+      "id": 112
+    },
+    {
+      "answer": "True",
+      "difficulty": 2,
+      "explanation": "Four 是 4，six 是 6，4 + 6 = 10，所以句子说的是对的。",
+      "knowledge_point": "逻辑理解",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "Four and six make ten. Is this sentence true or false?",
+      "score": 5,
+      "type": "true_false",
+      "id": 113
+    },
+    {
+      "answer": "seven",
+      "difficulty": 3,
+      "explanation": "句子说有 9 个苹果，吃掉 2 个，剩下 9 - 2 = 7 个，所以答案是 seven。",
+      "knowledge_point": "逻辑理解",
+      "options": [
+        "six",
+        "seven",
+        "eight",
+        "nine"
+      ],
+      "question": "Lily has nine apples. She eats two. How many apples are left? _____.",
+      "score": 5,
+      "type": "choice",
+      "id": 114
+    },
+    {
+      "answer": "brush my teeth",
+      "difficulty": 2,
+      "explanation": "“before”表示“在……之前”。句子说我在睡觉前刷牙，所以先做的是 brush my teeth（刷牙）。",
+      "knowledge_point": "逻辑理解",
+      "options": [
+        "go to bed",
+        "brush my teeth",
+        "eat lunch",
+        "play outside"
+      ],
+      "question": "I brush my teeth before I go to bed. What do I do first?",
+      "score": 5,
+      "type": "choice",
+      "id": 115
+    },
+    {
+      "answer": "cold",
+      "difficulty": 3,
+      "explanation": "句子说天气很冷，而且 Ben 戴上了围巾。结合生活常识，可以推断天气 cold（冷）。",
+      "knowledge_point": "逻辑理解",
+      "options": [
+        "hot",
+        "cold",
+        "sunny",
+        "windy"
+      ],
+      "question": "Ben puts on a scarf because the weather is _____.",
+      "score": 5,
+      "type": "choice",
+      "id": 116
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只看见句子中的数字，却没有理解 and 表示把两部分合在一起。",
+      "把 five 和 eight 等数字词混淆。"
+    ],
+    "core_concept": "逻辑理解就是根据句子中的线索，想清楚各部分之间的关系，再选出合乎情理的答案。做题时先读懂关键词，再判断信息是相加、比较、先后还是因果关系。",
+    "key_formula": "Three and five is eight.（3 + 5 = 8）",
+    "point": "逻辑理解",
+    "tips": "先找出句子里的关键数字或提示词；再想一想它们之间是什么关系；最后检查答案是否符合句意。"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "g1up-2026-u6-kp4",
+  "title": "根据数量关系补充算式中的未知数",
+  "bookId": "g1up-2026",
+  "unitNumber": 6,
+  "unitTitle": "复习与关联",
+  "unitLabel": "复习与关联",
+  "kpIndex": 3,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "6",
+      "difficulty": 1,
+      "explanation": "10可以分成4和6，检查：4＋6＝10。",
+      "knowledge_point": "根据数量关系补充算式中的未知数",
+      "options": [],
+      "question": "4＋□＝10，□里填几？",
+      "type": "calculation",
+      "id": 60019,
+      "score": 10
+    },
+    {
+      "answer": "7",
+      "difficulty": 2,
+      "explanation": "5加5是10，再加2是12，一共加了7。检查：7＋5＝12。",
+      "knowledge_point": "根据数量关系补充算式中的未知数",
+      "options": [],
+      "question": "□＋5＝12，□里填几？",
+      "type": "calculation",
+      "id": 60020,
+      "score": 10
+    },
+    {
+      "answer": "5",
+      "difficulty": 1,
+      "explanation": "10可以分成5和5，所以10－5＝5。",
+      "knowledge_point": "根据数量关系补充算式中的未知数",
+      "options": [],
+      "question": "10－□＝5，□里填几？",
+      "type": "calculation",
+      "id": 60021,
+      "score": 10
+    },
+    {
+      "answer": "9",
+      "difficulty": 2,
+      "explanation": "把拿走的4个和剩下的5个合起来，4＋5＝9。检查：9－4＝5。",
+      "knowledge_point": "根据数量关系补充算式中的未知数",
+      "options": [],
+      "question": "盒里原有一些积木，拿走4个后还剩5个。□－4＝5，□里填几？",
+      "type": "calculation",
+      "id": 60022,
+      "score": 10
+    },
+    {
+      "answer": "3",
+      "difficulty": 2,
+      "explanation": "13张中留下10张，送出13－10＝3张。检查：13－3＝10。",
+      "knowledge_point": "根据数量关系补充算式中的未知数",
+      "options": [],
+      "question": "小林有13张贴纸，送出一些后还剩10张。13－□＝10，□表示送出的张数。□里填几？",
+      "type": "calculation",
+      "id": 60023,
+      "score": 10
+    },
+    {
+      "answer": "5",
+      "difficulty": 2,
+      "explanation": "10加5是15，所以第一个方框填5。再检查：15－5＝10，也成立。",
+      "knowledge_point": "根据数量关系补充算式中的未知数",
+      "options": [],
+      "question": "两个□里填同一个数，使10＋□＝15和15－□＝10都成立。这个数是几？",
+      "type": "calculation",
+      "id": 60024,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不看整体与部分的关系，直接把已知数相加。",
+      "把方框表示的数量认错。",
+      "填完后没有代回原算式检查。"
+    ],
+    "core_concept": "借助分与合及加减法的联系，填写算式中缺少的数。可以想已知的加法事实，不必用退位减法求解。",
+    "key_formula": "4＋6＝10；10－4＝6；10－6＝4。",
+    "point": "根据数量关系补充算式中的未知数",
+    "tips": "先说清方框表示什么，再想两个部分怎样合成整体，最后代回检查。"
+  }
+}

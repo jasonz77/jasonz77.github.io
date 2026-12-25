@@ -1,0 +1,113 @@
+{
+  "id": "english-g3up-2026-u6-kp4",
+  "title": "生日邀请与数字信息",
+  "bookId": "english-g3up-2026",
+  "unitNumber": 6,
+  "unitTitle": "Useful numbers",
+  "kpIndex": 3,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "six",
+      "difficulty": 1,
+      "explanation": "“You are 6 today.”表示“你今天六岁了”，6对应six。",
+      "knowledge_point": "生日邀请与数字信息",
+      "options": [
+        "seven",
+        "six",
+        "eight",
+        "five"
+      ],
+      "question": "生日卡写着“Happy birthday! You are 6 today.”。孩子今天几岁？",
+      "type": "choice",
+      "id": 60019,
+      "score": 10
+    },
+    {
+      "answer": "3 p.m.",
+      "difficulty": 1,
+      "explanation": "Time表示时间，邀请卡的时间栏明确写着3 p.m.。",
+      "knowledge_point": "生日邀请与数字信息",
+      "options": [
+        "2 p.m.",
+        "1 p.m.",
+        "4 p.m.",
+        "3 p.m."
+      ],
+      "question": "邀请卡写着“Time: 3 p.m.”。聚会时间是什么？",
+      "type": "choice",
+      "id": 60020,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "日期栏中的5/2包含数字5和2；本题不需要判断月日顺序。",
+      "knowledge_point": "生日邀请与数字信息",
+      "options": [],
+      "question": "邀请卡写着“Date: 5/2.”，日期栏中出现了数字5和2。",
+      "type": "true_false",
+      "id": 60021,
+      "score": 10
+    },
+    {
+      "answer": "four",
+      "difficulty": 1,
+      "explanation": "名单中有Amy、Ben、Cody和Dee，共四名儿童，对应four。",
+      "knowledge_point": "生日邀请与数字信息",
+      "options": [
+        "four",
+        "five",
+        "two",
+        "three"
+      ],
+      "question": "生日邀请名单上只有四名儿童：Amy、Ben、Cody、Dee。名单上的儿童人数用哪个英文单词表示？",
+      "type": "choice",
+      "id": 60022,
+      "score": 10
+    },
+    {
+      "answer": "Date",
+      "difficulty": 1,
+      "explanation": "Date表示日期；Age表示年龄，Time表示时间，Name表示姓名。",
+      "knowledge_point": "生日邀请与数字信息",
+      "options": [
+        "Time",
+        "Name",
+        "Age",
+        "Date"
+      ],
+      "question": "生日邀请卡上，哪个英文栏目名表示“日期”？",
+      "type": "choice",
+      "id": 60023,
+      "score": 10
+    },
+    {
+      "answer": "5 p.m.",
+      "difficulty": 2,
+      "explanation": "聚会时间应读取Time栏，所以选择5 p.m.；7是年龄，8/1是日期，Xinxin是姓名。",
+      "knowledge_point": "生日邀请与数字信息",
+      "options": [
+        "Xinxin",
+        "7",
+        "8/1",
+        "5 p.m."
+      ],
+      "question": "邀请卡写着“Name: Xinxin. Age: 7. Date: 8/1. Time: 5 p.m.”。哪一项是聚会时间？",
+      "type": "choice",
+      "id": 60024,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把日期、时间和年龄中的数字混为一谈。",
+      "看漏p.m.，误把下午的时间理解为上午。",
+      "把将来生日时的年龄直接当成当前年龄。"
+    ],
+    "core_concept": "从明确展示的简单生日卡和邀请信息中提取年龄、日期、时间及人数信息。",
+    "key_formula": "Age对应年龄；Date对应日期；Time对应时间；p.m.表示中午12点至午夜前的时段。",
+    "point": "生日邀请与数字信息",
+    "tips": "先找栏目名，再读对应内容；有today时注意题目问的是今天的年龄。日期只按题面读取，不擅自推断月日顺序。"
+  }
+}

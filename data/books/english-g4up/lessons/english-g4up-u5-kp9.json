@@ -1,0 +1,105 @@
+{
+  "id": "english-g4up-u5-kp9",
+  "title": "点餐句式",
+  "bookId": "english-g4up",
+  "unitNumber": 5,
+  "unitTitle": "Dinner's ready",
+  "kpIndex": 8,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "I'd like",
+      "difficulty": 1,
+      "explanation": "回答“What would you like?”表示点餐时想要什么，常用“I’d like …, please.”，所以选“I’d like”。",
+      "knowledge_point": "点餐句式",
+      "options": [
+        "I",
+        "I'd like",
+        "I like",
+        "I'm"
+      ],
+      "question": "—What would you like? —___ some beef, please.",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "I'd like",
+      "difficulty": 1,
+      "explanation": "点餐时用“I’d like …, please.”礼貌地表达想要什么。",
+      "knowledge_point": "点餐句式",
+      "options": [
+        "I'd like",
+        "I like",
+        "I am",
+        "I do"
+      ],
+      "question": "—What would you like? —___ some rice, please.",
+      "score": 5,
+      "type": "choice",
+      "id": 66
+    },
+    {
+      "answer": "What would you like?",
+      "difficulty": 1,
+      "explanation": "“What would you like?”意为“你想要什么？”，可用于点餐时询问对方。",
+      "knowledge_point": "点餐句式",
+      "options": [
+        "What would you like?",
+        "How are you?",
+        "What is this?",
+        "Where are you?"
+      ],
+      "question": "点餐时，想询问“你想要什么？”，应该说：",
+      "score": 5,
+      "type": "choice",
+      "id": 67
+    },
+    {
+      "answer": "False",
+      "difficulty": 1,
+      "explanation": "“I like beef.”表示“我喜欢牛肉”，说的是平时的喜好；点餐表达“我想要牛肉”通常说“I’d like some beef, please.”",
+      "knowledge_point": "点餐句式",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "“I like some beef, please.”是点餐时表达“我想要一些牛肉”的常用句式。",
+      "score": 5,
+      "type": "true_false",
+      "id": 68
+    },
+    {
+      "answer": "I'd like some juice, please.",
+      "difficulty": 2,
+      "explanation": "点餐时先用“I’d like”表达想要，再说食物或饮料，句末加“please”更礼貌。",
+      "knowledge_point": "点餐句式",
+      "options": [],
+      "question": "用“I’d like”补全句子：我想要一些果汁。___ some juice, please.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 69
+    },
+    {
+      "answer": "What would you like?",
+      "difficulty": 2,
+      "explanation": "“What would you like?”是询问对方想要什么的点餐句式。",
+      "knowledge_point": "点餐句式",
+      "options": [],
+      "question": "根据答句补全问句：—___ —I’d like some bread, please.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 70
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "回答“What would you like?”时，常用“I’d like …, please.”，不要只说“I like …”。“I like …”表示平时喜欢某种食物，不是正在点餐。",
+      "食物名称前是否加“some”要根据食物表达习惯；例如可以说“some beef”或“some juice”。"
+    ],
+    "core_concept": "点餐时，可以用“What would you like?”询问对方想要什么，用“I’d like …, please.”礼貌地表达自己想点的食物或饮料。",
+    "key_formula": "What would you like? — I’d like + 食物或饮料, please.",
+    "point": "点餐句式",
+    "tips": "“I’d like”是“I would like”的缩写，意为“我想要”。例如：What would you like? — I’d like some soup, please."
+  }
+}

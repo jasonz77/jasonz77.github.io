@@ -1,0 +1,114 @@
+{
+  "id": "english-g3up-2026-u5-kp2",
+  "title": "表达颜色喜好与用途",
+  "bookId": "english-g3up-2026",
+  "unitNumber": 5,
+  "unitTitle": "The colourful world",
+  "kpIndex": 1,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "I like blue.",
+      "difficulty": 1,
+      "explanation": "“I like blue.”词序正确，表示“我喜欢蓝色”。",
+      "knowledge_point": "表达颜色喜好与用途",
+      "options": [
+        "I blue like.",
+        "I like blue.",
+        "I am blue like.",
+        "Like I blue."
+      ],
+      "question": "选择能正确回答“What colour do you like?”的句子。",
+      "type": "choice",
+      "id": 50007,
+      "score": 10
+    },
+    {
+      "answer": "red and pink",
+      "difficulty": 1,
+      "explanation": "绘画安排明确说要画red and pink flowers，即红色和粉色的花。",
+      "knowledge_point": "表达颜色喜好与用途",
+      "options": [
+        "blue and white",
+        "green and yellow",
+        "red and pink",
+        "black and brown"
+      ],
+      "question": "Read: “Let's draw some red and pink flowers.” 根据这项绘画安排，应给花使用哪两种颜色？",
+      "type": "choice",
+      "id": 50008,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "“I like red and pink.”语法正确，表示“我喜欢红色和粉色”。",
+      "knowledge_point": "表达颜色喜好与用途",
+      "options": [],
+      "question": "判断：“I like red and pink.”可以表达对颜色的喜好。",
+      "type": "true_false",
+      "id": 50009,
+      "score": 10
+    },
+    {
+      "answer": "Birds are brown.",
+      "difficulty": 2,
+      "explanation": "Birds是复数主语，应使用are；brown放在are后描述颜色。",
+      "knowledge_point": "表达颜色喜好与用途",
+      "options": [
+        "Birds brown are.",
+        "Birds is brown.",
+        "Bird are brown.",
+        "Birds are brown."
+      ],
+      "question": "选择语法正确、表示“鸟是棕色的”的句子。",
+      "type": "choice",
+      "id": 50010,
+      "score": 10
+    },
+    {
+      "answer": "What colours do you like?",
+      "difficulty": 2,
+      "explanation": "回答用“I like...”表达喜欢的颜色，因此应询问“What colours do you like?”。",
+      "knowledge_point": "表达颜色喜好与用途",
+      "options": [
+        "What colours do you like?",
+        "How are you?",
+        "What is your name?",
+        "What colour is it?"
+      ],
+      "question": "选择最适合下面回答的问题： “I like green and yellow.”",
+      "type": "choice",
+      "id": 50011,
+      "score": 10
+    },
+    {
+      "answer": "坐下",
+      "difficulty": 1,
+      "explanation": "指令中的sit down表示“坐下”。",
+      "knowledge_point": "表达颜色喜好与用途",
+      "options": [
+        "转身",
+        "坐下",
+        "上下跳",
+        "触摸地面"
+      ],
+      "question": "颜色游戏中的指令是“Black, black, sit down.”，听到这条指令应做什么？",
+      "type": "choice",
+      "id": 50012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把“I like...”的词序写错。",
+      "混淆询问颜色与询问颜色喜好的句子。",
+      "描述复数物品时误用is。",
+      "没有根据颜色指令做对应动作。"
+    ],
+    "core_concept": "用“What colours do you like?”和“I like...”询问与表达颜色喜好，用简单句描述物品颜色，并理解颜色活动中的指令。",
+    "key_formula": "What colours do you like? — I like + 颜色。单数物品 + is + 颜色；复数物品 + are + 颜色。Black, black, sit down.",
+    "point": "表达颜色喜好与用途",
+    "tips": "表达喜欢用“I like...”；复数主语与are搭配；指令题要根据题干给出的动作作答。"
+  }
+}

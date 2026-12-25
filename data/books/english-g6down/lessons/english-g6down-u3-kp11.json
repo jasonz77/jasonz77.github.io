@@ -1,0 +1,106 @@
+{
+  "id": "english-g6down-u3-kp11",
+  "title": "词义理解",
+  "bookId": "english-g6down",
+  "unitNumber": 3,
+  "unitTitle": "Unit 3 Where did you go?",
+  "kpIndex": 10,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "mule",
+      "difficulty": 1,
+      "explanation": "mule意为“骡子”，是一种动物；apple、grape和banana都是水果。",
+      "knowledge_point": "词义理解",
+      "options": [
+        "apple",
+        "grape",
+        "mule",
+        "banana"
+      ],
+      "question": "Which one is NOT a fruit?",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "冷",
+      "difficulty": 1,
+      "explanation": "句子说玛丽穿上外套，因此可推断天气很冷。cold意为“冷的”。",
+      "knowledge_point": "词义理解",
+      "options": [],
+      "question": "根据上下文，填出画线词的意思：Mary put on her coat because it was very cold. cold意为“______”。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 76
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "句子提到Tom没有带伞，结果被雨淋湿了。wet在这里意为“湿的”。",
+      "knowledge_point": "词义理解",
+      "options": [
+        "干燥的",
+        "湿的",
+        "温暖的",
+        "整洁的"
+      ],
+      "question": "Tom had no umbrella, so he got wet in the rain. wet最可能是什么意思？",
+      "score": 5,
+      "type": "choice",
+      "id": 77
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "句子说明Lily在生日会上很开心，所以happy表示“开心的”。",
+      "knowledge_point": "词义理解",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "Lily smiled and laughed at her birthday party. She was happy. 句中的happy意为“开心的”。",
+      "score": 5,
+      "type": "true_false",
+      "id": 78
+    },
+    {
+      "answer": "图书馆",
+      "difficulty": 2,
+      "explanation": "句子提到安静地读书和借书，这些活动通常发生在图书馆，所以library意为“图书馆”。",
+      "knowledge_point": "词义理解",
+      "options": [],
+      "question": "根据上下文，library意为“______”：We read books quietly and borrow books from the library.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 79
+    },
+    {
+      "answer": "C",
+      "difficulty": 2,
+      "explanation": "句子说明Ben帮助了生病的朋友，朋友因此感谢他。kind在这里表示“友善的、体贴的”。",
+      "knowledge_point": "词义理解",
+      "options": [
+        "吵闹的",
+        "饥饿的",
+        "友善的",
+        "迟到的"
+      ],
+      "question": "Ben helped his sick friend carry the books. He was very kind. kind最可能是什么意思？",
+      "score": 5,
+      "type": "choice",
+      "id": 80
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只根据单词的字母或发音猜意思，不结合句子判断。",
+      "忽略词语在不同语境中的不同含义。",
+      "看到不熟悉的词就停下来，没有利用上下文线索。"
+    ],
+    "core_concept": "理解英语词义时，可以先看单词本身，再结合句子和上下文判断。注意词性、常见搭配以及句子中的提示信息；同一个词在不同句子里可能有不同意思。",
+    "key_formula": "猜词义 = 单词线索 + 上下文线索 + 常见搭配",
+    "point": "词义理解",
+    "tips": "遇到不认识的词，先读完整句话；找出前后文中的提示词；再把猜出的意思代入原句，检查是否通顺合理。"
+  }
+}

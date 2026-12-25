@@ -1,0 +1,96 @@
+{
+  "id": "science-g5down-u1-kp25",
+  "title": "实验周期",
+  "bookId": "science-g5down",
+  "unitNumber": 1,
+  "unitTitle": "生物与环境",
+  "kpIndex": 24,
+  "kpTotal": 28,
+  "questions": [
+    {
+      "answer": "3",
+      "difficulty": 2,
+      "explanation": "温度适宜、水分充足时，绿豆种子通常在播种后约3天开始萌发；具体时间可能因条件而不同。",
+      "knowledge_point": "实验周期",
+      "options": [],
+      "question": "播种绿豆种子后，如果条件适宜，通常在（ ）天左右种子会开始萌发。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 20
+    },
+    {
+      "answer": "从实验开始到实验结束所经历的时间跨度。",
+      "difficulty": 1,
+      "explanation": "实验周期描述的是整个实验持续的时间，不是某一次观察所用的时间。",
+      "knowledge_point": "实验周期",
+      "options": [],
+      "question": "什么是实验周期？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 149
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "每天在固定时间观察，能让记录间隔更一致，便于比较种子的变化。",
+      "knowledge_point": "实验周期",
+      "options": [
+        "A. 想起来时观察一次",
+        "B. 每天在固定时间观察并记录",
+        "C. 只在实验开始时观察",
+        "D. 每次观察都更换种子"
+      ],
+      "question": "为了了解绿豆种子的萌发过程，怎样观察和记录比较合适？",
+      "score": 5,
+      "type": "choice",
+      "id": 150
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "实验周期应根据研究问题和预定的结束条件来确定，不同实验的周期可以不同。",
+      "knowledge_point": "实验周期",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "所有观察植物生长的实验都必须持续相同的天数。",
+      "score": 5,
+      "type": "true_false",
+      "id": 151
+    },
+    {
+      "answer": "6",
+      "difficulty": 2,
+      "explanation": "从第1天到第7天相隔6天，因此这段实验周期为6天。",
+      "knowledge_point": "实验周期",
+      "options": [],
+      "question": "小明在第1天开始实验，第7天结束实验。从开始到结束经过了（ ）天。",
+      "score": 5,
+      "type": "calculation",
+      "id": 152
+    },
+    {
+      "answer": "温度和水分",
+      "difficulty": 2,
+      "explanation": "种子萌发会受到环境条件影响。比较实验结果时，应尽量保持温度和水分等条件一致。",
+      "knowledge_point": "实验周期",
+      "options": [],
+      "question": "比较两组种子的萌发时间时，应尽量保持（ ）和（ ）等环境条件相同。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 153
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把播种后种子开始萌发的时间，当成植物完成整个生长周期的时间。",
+      "认为所有植物都在相同的天数内萌发或长大；实际时间会受植物种类和环境条件影响。",
+      "没有按固定时间观察和记录，导致难以比较植物的变化。"
+    ],
+    "core_concept": "实验周期是从开始实验到结束实验所经历的时间。观察植物生长时，实验周期要根据要研究的问题确定，并按计划定期观察、记录；种子萌发只是植物生长过程中的一个阶段。",
+    "key_formula": "实验周期＝实验结束时间－实验开始时间",
+    "point": "实验周期",
+    "tips": "开始前写清实验开始时间、观察频率和结束条件；观察时使用相同的时间间隔并记录日期。比较不同种子时，尽量保持温度、水分等条件相同。"
+  }
+}

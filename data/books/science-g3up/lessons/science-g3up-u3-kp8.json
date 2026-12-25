@@ -1,0 +1,92 @@
+{
+  "id": "science-g3up-u3-kp8",
+  "title": "降水量的测量",
+  "bookId": "science-g3up",
+  "unitNumber": 3,
+  "unitTitle": "天气",
+  "kpIndex": 7,
+  "kpTotal": 27,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "降水量表示降水形成的水层深度，通常用毫米（mm）作单位。",
+      "knowledge_point": "降水量的测量",
+      "options": [],
+      "question": "降水量通常用毫米（mm）作单位来计量。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "空旷",
+      "difficulty": 2,
+      "explanation": "空旷、无遮挡的地方能减少屋檐或树木等对降水收集的影响，使测量更有代表性。",
+      "knowledge_point": "降水量的测量",
+      "options": [],
+      "question": "测量降水量时，应把雨量器放在（ ___ ）的地方。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "A",
+      "difficulty": 1,
+      "explanation": "雨量器用于收集降水并测量形成的水层高度。",
+      "knowledge_point": "降水量的测量",
+      "options": [
+        "A. 雨量器",
+        "B. 温度计",
+        "C. 风向标"
+      ],
+      "question": "测量降水量通常要使用哪种工具？",
+      "score": 2,
+      "type": "choice",
+      "id": 65
+    },
+    {
+      "answer": "毫米（mm）",
+      "difficulty": 1,
+      "explanation": "降水量表示水层的深度，常用毫米作为计量单位。",
+      "knowledge_point": "降水量的测量",
+      "options": [],
+      "question": "降水量常用（ ___ ）作单位。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 66
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "如果雨量器被屋檐或树枝遮挡，收集到的降水会减少，读数可能偏小。",
+      "knowledge_point": "降水量的测量",
+      "options": [],
+      "question": "把雨量器放在屋檐下测量，可能会使测得的降水量不准确。",
+      "score": 3,
+      "type": "true_false",
+      "id": 67
+    },
+    {
+      "answer": "12毫米",
+      "difficulty": 2,
+      "explanation": "雨量器中的水层高度是12毫米，所以测得的降水量为12毫米。",
+      "knowledge_point": "降水量的测量",
+      "options": [],
+      "question": "雨后，雨量器中的水层高度是12毫米，这次测得的降水量是多少？",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 68
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把降水量和雨水的深度混淆；降水量指一定时间内降落在地面上的水层深度。",
+      "雨量器放在屋檐下、树下等有遮挡的地方，读数会不准确。",
+      "读数时没有让雨量器保持平稳，或没有按刻度读取。"
+    ],
+    "core_concept": "降水量是一定时间内降落在地面上的雨、雪等降水形成的水层深度，通常用雨量器测量，单位是毫米（mm）。测量时要把雨量器放在空旷、无遮挡的地方，降水后平稳地读取刻度。",
+    "key_formula": "降水量＝雨量器中水层的高度；单位：毫米（mm）。",
+    "point": "降水量的测量",
+    "tips": "测量前检查雨量器是否完好，并放在四周无遮挡的空旷处；降水后平稳读取刻度。测量雪等固态降水时，需按规范收集并融化后再测量。"
+  }
+}

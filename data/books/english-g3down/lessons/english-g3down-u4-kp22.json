@@ -1,0 +1,112 @@
+{
+  "id": "english-g3down-u4-kp22",
+  "title": "英汉配对",
+  "bookId": "english-g3down",
+  "unitNumber": 4,
+  "unitTitle": "Where is my car?",
+  "kpIndex": 21,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "地图",
+      "difficulty": 1,
+      "explanation": "“地图”的英语是 map。辨认单词意思后，再核对中文选项即可。",
+      "knowledge_point": "英汉配对",
+      "options": [
+        "玩具",
+        "盒子",
+        "地图",
+        "书桌"
+      ],
+      "question": "单词 map 的中文意思是什么？",
+      "score": 5,
+      "type": "choice",
+      "id": 20
+    },
+    {
+      "answer": "玩具",
+      "difficulty": 1,
+      "explanation": "Toy 的意思是“玩具”，所以应选 B。",
+      "knowledge_point": "英汉配对",
+      "options": [
+        "地图",
+        "玩具",
+        "盒子",
+        "书桌"
+      ],
+      "question": "英语单词 toy 的意思是什么？",
+      "score": 5,
+      "type": "choice",
+      "id": 131
+    },
+    {
+      "answer": "红色",
+      "difficulty": 1,
+      "explanation": "red 的意思是“红色”，所以应选“红色”。",
+      "knowledge_point": "英汉配对",
+      "options": [
+        "蓝色",
+        "红色",
+        "绿色",
+        "黄色"
+      ],
+      "question": "单词 red 的中文意思是什么？",
+      "score": 5,
+      "type": "choice",
+      "id": 132
+    },
+    {
+      "answer": "妈妈",
+      "difficulty": 2,
+      "explanation": "mother 的意思是“妈妈”。读清单词含义，再从选项中选择对应的中文意思。",
+      "knowledge_point": "英汉配对",
+      "options": [
+        "妈妈",
+        "爸爸",
+        "姐妹",
+        "兄弟"
+      ],
+      "question": "单词 mother 的中文意思是什么？",
+      "score": 5,
+      "type": "choice",
+      "id": 133
+    },
+    {
+      "answer": "1. school；2. fish；3. chair；4. milk",
+      "difficulty": 1,
+      "explanation": "学校对应 school，鱼对应 fish，椅子对应 chair，牛奶对应 milk。",
+      "knowledge_point": "英汉配对",
+      "options": [],
+      "question": "根据中文写出对应的英语单词：1. 学校：____；2. 鱼：____；3. 椅子：____；4. 牛奶：____。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 134
+    },
+    {
+      "answer": "星星",
+      "difficulty": 2,
+      "explanation": "star 的意思是“星星”。",
+      "knowledge_point": "英汉配对",
+      "options": [
+        "太阳",
+        "月亮",
+        "星星",
+        "树"
+      ],
+      "question": "单词 star 的意思是什么？",
+      "score": 5,
+      "type": "choice",
+      "id": 135
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把拼写相近或熟悉的单词误认为同一个意思。",
+      "配对时只看中文选项的位置，没有核对单词含义。"
+    ],
+    "core_concept": "英汉配对就是根据英语单词的意思，找到对应的中文词语。做题时先读清英语单词，再回忆或辨认它的中文意思，最后检查每个选项是否匹配。",
+    "key_formula": "英语单词 ↔ 对应的中文意思",
+    "point": "英汉配对",
+    "tips": "先读英语单词并说出意思，再从中文选项中寻找对应词语。遇到不确定的单词，可以结合熟悉的生活物品来记忆。"
+  }
+}

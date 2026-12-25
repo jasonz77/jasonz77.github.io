@@ -1,0 +1,108 @@
+{
+  "id": "science-g4up-u3-kp16",
+  "title": "测力计读数",
+  "bookId": "science-g4up",
+  "unitNumber": 3,
+  "unitTitle": "运动和力",
+  "kpIndex": 15,
+  "kpTotal": 29,
+  "questions": [
+    {
+      "answer": "平视",
+      "difficulty": 1,
+      "explanation": "视线与指针齐平，可以减少因俯视或仰视造成的读数误差。",
+      "knowledge_point": "测力计读数",
+      "options": [
+        "俯视",
+        "仰视",
+        "平视",
+        "无所谓"
+      ],
+      "question": "读数时，视线应与弹簧测力计内指针相（___）。",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "测量力的大小",
+      "difficulty": 1,
+      "explanation": "弹簧测力计可以测量力的大小，读数通常用牛顿表示。",
+      "knowledge_point": "测力计读数",
+      "options": [
+        "测量长度",
+        "测量力的大小",
+        "测量温度",
+        "测量质量"
+      ],
+      "question": "弹簧测力计主要用来（___）。",
+      "score": 5,
+      "type": "choice",
+      "id": 105
+    },
+    {
+      "answer": "牛顿（N）",
+      "difficulty": 1,
+      "explanation": "力的常用单位是牛顿，符号是 N。读测力计时，读出数值后也要写上单位。",
+      "knowledge_point": "测力计读数",
+      "options": [
+        "厘米（cm）",
+        "克（g）",
+        "牛顿（N）",
+        "摄氏度（℃）"
+      ],
+      "question": "用弹簧测力计测量力，读数时常用的单位是（___）。",
+      "score": 5,
+      "type": "choice",
+      "id": 106
+    },
+    {
+      "answer": "量程",
+      "difficulty": 1,
+      "explanation": "量程表示测力计能够测量的最大力。使用前查看量程，避免测量超过它所能承受的力。",
+      "knowledge_point": "测力计读数",
+      "options": [
+        "量程",
+        "颜色",
+        "长度",
+        "形状"
+      ],
+      "question": "使用测力计前，应先查看它能测量的最大力，也就是它的（___）。",
+      "score": 5,
+      "type": "choice",
+      "id": 107
+    },
+    {
+      "answer": "相等",
+      "difficulty": 1,
+      "explanation": "弹簧测力计的每个小格代表一定的力值；相邻数字间分成几格，就用两数字的差除以格数，求出每小格的值。",
+      "knowledge_point": "测力计读数",
+      "options": [],
+      "question": "一把测力计的刻度上，0 N到1 N之间分成10个相等的小格，每小格表示（___）N。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 108
+    },
+    {
+      "answer": "1.5 N",
+      "difficulty": 2,
+      "explanation": "0 N到2 N之间分成4个相等的小格，每格是2÷4＝0.5 N。指针从0 N起经过3格，因此读数是3×0.5＝1.5 N。",
+      "knowledge_point": "测力计读数",
+      "options": [],
+      "question": "一把测力计的0 N到2 N之间分成4个相等的小格。指针从0 N刻度起向右移动了3格，读数是多少？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 109
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "读数时从斜上方或斜下方看指针，造成视线误差。",
+      "忽略测力计的单位，或把刻度间隔看错。",
+      "读数前没有让指针稳定下来，或测力计没有竖直悬挂。"
+    ],
+    "core_concept": "弹簧测力计是测量力大小的工具，读数时要先看清量程和最小刻度，再让指针稳定，并使视线与指针齐平，读出指针所指的数值及单位。",
+    "key_formula": "测得的力＝指针所指的刻度值；读数时注意单位（通常为牛顿，符号 N）。",
+    "point": "测力计读数",
+    "tips": "读数口诀：先看量程和单位，再数小格算每格；指针稳定后平视，读出数值带单位。"
+  }
+}

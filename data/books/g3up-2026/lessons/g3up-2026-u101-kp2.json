@@ -1,0 +1,99 @@
+{
+  "id": "g3up-2026-u101-kp2",
+  "title": "克、千克、吨的认识与换算",
+  "bookId": "g3up-2026",
+  "unitNumber": 101,
+  "unitTitle": "曹冲称象的故事",
+  "unitLabel": "综合与实践",
+  "kpIndex": 1,
+  "kpTotal": 3,
+  "questions": [
+    {
+      "answer": "克",
+      "difficulty": 1,
+      "explanation": "一粒糖果比较轻，通常用克作质量单位。",
+      "knowledge_point": "克、千克、吨的认识与换算",
+      "options": [
+        "千克",
+        "米",
+        "克",
+        "吨"
+      ],
+      "question": "计量一粒糖果的质量，通常选用哪个单位？",
+      "type": "choice",
+      "id": 1010007,
+      "score": 10
+    },
+    {
+      "answer": "3000",
+      "difficulty": 1,
+      "explanation": "1千克=1000克，3千克=3000克。",
+      "knowledge_point": "克、千克、吨的认识与换算",
+      "options": [],
+      "question": "3千克等于多少克？",
+      "type": "calculation",
+      "id": 1010008,
+      "score": 10
+    },
+    {
+      "answer": "吨",
+      "difficulty": 1,
+      "explanation": "卡车的质量很大，通常用吨作单位更合适。",
+      "knowledge_point": "克、千克、吨的认识与换算",
+      "options": [
+        "千克",
+        "吨",
+        "克",
+        "厘米"
+      ],
+      "question": "计量一辆卡车的质量，下面哪个单位通常更合适？",
+      "type": "choice",
+      "id": 1010009,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "吨与千克之间的关系是1吨=1000千克。",
+      "knowledge_point": "克、千克、吨的认识与换算",
+      "options": [],
+      "question": "1吨等于1000千克。",
+      "type": "true_false",
+      "id": 1010010,
+      "score": 10
+    },
+    {
+      "answer": "2500",
+      "difficulty": 2,
+      "explanation": "2千克=2000克，2000+500=2500克。",
+      "knowledge_point": "克、千克、吨的认识与换算",
+      "options": [],
+      "question": "2千克500克一共是多少克？",
+      "type": "calculation",
+      "id": 1010011,
+      "score": 10
+    },
+    {
+      "answer": "3",
+      "difficulty": 1,
+      "explanation": "1000千克是1吨，3000千克是3吨。",
+      "knowledge_point": "克、千克、吨的认识与换算",
+      "options": [],
+      "question": "3000千克等于多少吨？",
+      "type": "calculation",
+      "id": 1010012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把克、千克和吨的大小关系弄反。",
+      "把1千克误写成100克，或把1吨误写成100千克。",
+      "没有看清换算涉及哪些单位，就直接乘或除以1000。"
+    ],
+    "core_concept": "克常用于计量较轻物品，千克常用于计量较重物品，吨常用于计量很重或大宗物品。",
+    "key_formula": "1千克=1000克；1吨=1000千克。",
+    "point": "克、千克、吨的认识与换算",
+    "tips": "吨与千克之间、千克与克之间，大单位换成小单位，数值乘1000；小单位换成大单位，数值除以1000。"
+  }
+}

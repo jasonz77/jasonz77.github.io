@@ -1,0 +1,92 @@
+{
+  "id": "english-g6down-u1-kp5",
+  "title": "度量衡单位",
+  "bookId": "english-g6down",
+  "unitNumber": 1,
+  "unitTitle": "Unit 1 How tall are you?",
+  "kpIndex": 4,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "kilogram 是质量单位，中文是千克，也常说公斤。",
+      "knowledge_point": "度量衡单位",
+      "options": [],
+      "question": "'kilogram' 翻译成中文是“千克/公斤”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "centimetre",
+      "difficulty": 1,
+      "explanation": "centimetre 表示厘米，是常用的长度单位。",
+      "knowledge_point": "度量衡单位",
+      "options": [],
+      "question": "“厘米”的英文是 ______。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 46
+    },
+    {
+      "answer": "A",
+      "difficulty": 1,
+      "explanation": "litre 表示升，是容量单位；gram 是质量单位，metre 是长度单位。",
+      "knowledge_point": "度量衡单位",
+      "options": [
+        "A. litre",
+        "B. gram",
+        "C. metre"
+      ],
+      "question": "哪个英文单位表示“升”？",
+      "score": 2,
+      "type": "choice",
+      "id": 47
+    },
+    {
+      "answer": "1,000",
+      "difficulty": 2,
+      "explanation": "1 kilogram 等于 1,000 grams。",
+      "knowledge_point": "度量衡单位",
+      "options": [],
+      "question": "1 kilogram = ______ grams。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 48
+    },
+    {
+      "answer": "6 kilometres",
+      "difficulty": 2,
+      "explanation": "1 kilometre = 1,000 metres，因此 6,000 metres = 6 kilometres。",
+      "knowledge_point": "度量衡单位",
+      "options": [],
+      "question": "一条路长 6,000 metres，等于多少 kilometres？",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 49
+    },
+    {
+      "answer": "millilitre",
+      "difficulty": 1,
+      "explanation": "millilitre 表示毫升，是容量单位，常用于表示少量液体。",
+      "knowledge_point": "度量衡单位",
+      "options": [],
+      "question": "“毫升”的英文是 ______。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 50
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把质量单位和长度、容量单位混淆。",
+      "注意单位的英文拼写及缩写，如 kilogram（kg）、centimetre（cm）、litre（L）。",
+      "同一种量可以用不同单位表示，比较或计算前要先确认单位是否一致。"
+    ],
+    "core_concept": "度量衡单位用来表示长度、质量和容量等。常见英文单位包括 metre（米）、centimetre（厘米）、kilometre（千米）、gram（克）、kilogram（千克）、litre（升）和 millilitre（毫升）。",
+    "key_formula": "1 kilometre = 1,000 metres；1 metre = 100 centimetres；1 kilogram = 1,000 grams；1 litre = 1,000 millilitres。",
+    "point": "度量衡单位",
+    "tips": "先判断测量的是长度、质量还是容量，再选择合适的单位；读题时留意英文单位词及其缩写。"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "english-g3up-u6-kp17",
+  "title": "冠词用法",
+  "bookId": "english-g3up",
+  "unitNumber": 6,
+  "unitTitle": "Happy birthday!",
+  "kpIndex": 16,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "an",
+      "difficulty": 2,
+      "explanation": "elephant开头发元音音素，所以单数名词前用an。",
+      "knowledge_point": "冠词用法",
+      "options": [
+        "a",
+        "an",
+        "/",
+        "two"
+      ],
+      "question": "This is _____ elephant.",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "a",
+      "difficulty": 1,
+      "explanation": "book开头发辅音音素，单数可数名词book前用a。",
+      "knowledge_point": "冠词用法",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "/"
+      ],
+      "question": "I have _____ book.",
+      "score": 5,
+      "type": "choice",
+      "id": 107
+    },
+    {
+      "answer": "an",
+      "difficulty": 2,
+      "explanation": "apple开头发元音音素，前面用an。",
+      "knowledge_point": "冠词用法",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "two"
+      ],
+      "question": "She eats _____ apple.",
+      "score": 5,
+      "type": "choice",
+      "id": 108
+    },
+    {
+      "answer": "the",
+      "difficulty": 2,
+      "explanation": "前一句已经提到一只猫，第二句再次说这只特定的猫，用the。",
+      "knowledge_point": "冠词用法",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "/"
+      ],
+      "question": "I see a cat. _____ cat is black.",
+      "score": 5,
+      "type": "choice",
+      "id": 109
+    },
+    {
+      "answer": "an",
+      "difficulty": 2,
+      "explanation": "egg开头发元音音素，单数可数名词egg前用an。",
+      "knowledge_point": "冠词用法",
+      "options": [],
+      "question": "There is _____ egg on the table.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 110
+    },
+    {
+      "answer": "cats",
+      "difficulty": 2,
+      "explanation": "泛指喜欢猫这一类动物时，可以用复数名词cats，前面不加冠词。",
+      "knowledge_point": "冠词用法",
+      "options": [],
+      "question": "I like _____ .（猫，泛指）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 111
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "误以为只看单词的首字母拼写；应根据开头的发音选择a或an。",
+      "把a或an用于复数名词；它们通常用于单数可数名词。",
+      "误以为所有名词前都要加冠词；表示泛指的复数名词或不可数名词前有时不用冠词。"
+    ],
+    "core_concept": "冠词常放在名词前。a和an表示“一个”，用于单数可数名词：名词开头发辅音音素时用a，发元音音素时用an。the表示特指的人或物，也可用于前面已经提到过的人或物。有些泛指的复数名词或不可数名词前不用冠词。",
+    "key_formula": "单数可数名词：a + 辅音音素开头的词；an + 元音音素开头的词。特指时常用the。",
+    "point": "冠词用法",
+    "tips": "记住：a、an都表示“一个”，通常搭配单数可数名词；看发音选a或an。第一次提到某物常用a或an，再次提到时可用the。"
+  }
+}

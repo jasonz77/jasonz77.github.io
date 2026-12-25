@@ -1,0 +1,102 @@
+{
+  "id": "g1up-2026-u5-kp3",
+  "title": "运用交换加数的方法计算有关进位加法",
+  "bookId": "g1up-2026",
+  "unitNumber": 5,
+  "unitTitle": "20以内的进位加法",
+  "kpIndex": 2,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "13",
+      "difficulty": 1,
+      "explanation": "交换加数的位置，想8+5。把5分成2和3，先凑成10，再加3得13。",
+      "knowledge_point": "运用交换加数的方法计算有关进位加法",
+      "options": [
+        "14",
+        "12",
+        "13",
+        "11"
+      ],
+      "question": "5+8=",
+      "type": "choice",
+      "id": 50013,
+      "score": 10
+    },
+    {
+      "answer": "11",
+      "difficulty": 1,
+      "explanation": "交换加数的位置，想7+4。把4分成3和1，先凑成10，再加1得11。",
+      "knowledge_point": "运用交换加数的方法计算有关进位加法",
+      "options": [],
+      "question": "4+7=",
+      "type": "calculation",
+      "id": 50014,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "交换两个加数的位置，和不变。2+9和9+2都得11。",
+      "knowledge_point": "运用交换加数的方法计算有关进位加法",
+      "options": [],
+      "question": "2+9和9+2的得数相同。",
+      "type": "true_false",
+      "id": 50015,
+      "score": 10
+    },
+    {
+      "answer": "8+6",
+      "difficulty": 2,
+      "explanation": "交换6和8的位置，得到8+6。两个加数都没有改变。",
+      "knowledge_point": "运用交换加数的方法计算有关进位加法",
+      "options": [
+        "8+7",
+        "8+9",
+        "8+6",
+        "8+5"
+      ],
+      "question": "把6+8交换加数的位置，得到哪个算式？",
+      "type": "choice",
+      "id": 50016,
+      "score": 10
+    },
+    {
+      "answer": "13",
+      "difficulty": 2,
+      "explanation": "交换两个加数的位置，和不变。9+4=13，所以4+9=13。",
+      "knowledge_point": "运用交换加数的方法计算有关进位加法",
+      "options": [],
+      "question": "小明算出9+4=13。不重新逐个数，利用交换加数的方法，4+9的得数是多少？",
+      "type": "calculation",
+      "id": 50017,
+      "score": 10
+    },
+    {
+      "answer": "11",
+      "difficulty": 2,
+      "explanation": "求总数，算3+8。交换位置想8+3，先算8+2=10，再加1得11。",
+      "knowledge_point": "运用交换加数的方法计算有关进位加法",
+      "options": [
+        "12",
+        "11",
+        "10",
+        "13"
+      ],
+      "question": "桌上有3本故事书，又放上8本。可以交换加数的位置，想8+3。一共有多少本故事书？",
+      "type": "choice",
+      "id": 50018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "交换加数的位置时，误以为和也会改变。",
+      "交换位置时，漏写或改错一个加数。"
+    ],
+    "core_concept": "交换两个加数的位置，和不变。较小的数加较大的数时，可以交换位置，想熟悉的较大的数加较小的数。",
+    "key_formula": "5+8=8+5=13。",
+    "point": "运用交换加数的方法计算有关进位加法",
+    "tips": "只交换位置，不改变两个加数。"
+  }
+}

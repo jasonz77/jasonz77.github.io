@@ -1,0 +1,109 @@
+{
+  "id": "english-g6up-u1-kp3",
+  "title": "询问地点与路线的句型",
+  "bookId": "english-g6up",
+  "unitNumber": 1,
+  "unitTitle": "How can I get there?",
+  "kpIndex": 2,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "Where is the ...? 是询问某个地点在哪里的常用句型。",
+      "knowledge_point": "询问地点与路线的句型",
+      "options": [],
+      "question": "询问“书店在哪？”可以说“Where is the bookstore?”",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "Where",
+      "difficulty": 2,
+      "explanation": "询问地点位置用 Where，句子意为“科学博物馆在哪里？”。",
+      "knowledge_point": "询问地点与路线的句型",
+      "options": [
+        "What",
+        "Where",
+        "Who",
+        "When"
+      ],
+      "question": "______ is the science museum?",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "can",
+      "difficulty": 2,
+      "explanation": "How can I get to ...? 用来询问“我怎样才能到……？”，can 后接动词原形 get。",
+      "knowledge_point": "询问地点与路线的句型",
+      "options": [
+        "am",
+        "does",
+        "do",
+        "can"
+      ],
+      "question": "How ______ I get to the museum?",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "there is",
+      "difficulty": 2,
+      "explanation": "Is there ...? 的肯定回答是 Yes, there is.，用 there is 呼应问句。",
+      "knowledge_point": "询问地点与路线的句型",
+      "options": [
+        "there is",
+        "it is",
+        "this is",
+        "there are"
+      ],
+      "question": "Is there a cinema near here? Yes, ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "Where,is,the,museum",
+      "difficulty": 2,
+      "explanation": "疑问句语序为疑问词 Where + be 动词 is + 地点 the museum。",
+      "knowledge_point": "询问地点与路线的句型",
+      "options": [
+        "is",
+        "Where",
+        "museum",
+        "the"
+      ],
+      "question": "Arrange the words to make a sentence.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "Turn left at the hospital.",
+      "difficulty": 2,
+      "explanation": "指路时可以用“Turn left at ...”表示“在……处左转”。",
+      "knowledge_point": "询问地点与路线的句型",
+      "options": [],
+      "question": "把“在医院处左转。”翻译成英语。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 26
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "用 Where 询问地点，不要与询问人物的 Who、询问时间的 When 混淆。",
+      "询问路线常用“How can I get to ...?”，其中 can 后面接动词原形。",
+      "There be 句型回答时要保持一致：Is there...? 用 Yes, there is. 或 No, there isn't.",
+      "指路时常用祈使句，如 Go straight.、Turn left.、Turn right."
+    ],
+    "core_concept": "询问地点时常用“Where is/are ...?”；询问附近是否有某处可用“Is there a/an ... near here?”；询问如何到达某地可用“How can I get to ...?”。回答路线时可以用 Go straight.（直走）、Turn left/right.（左转/右转）、You can ...（你可以……）等表达。",
+    "key_formula": "询问地点：Where is/are + 地点？；询问路线：How can I get to + 地点？；询问附近是否有某处：Is there a/an + 地点 + near here？；回答路线：Go straight. / Turn left. / Turn right.",
+    "point": "询问地点与路线的句型",
+    "tips": "询问单数地点通常说“Where is the ...?”，询问复数地点说“Where are the ...?”。回答“Is there ...?”时，肯定回答用“Yes, there is.”，否定回答用“No, there isn't.”。问路时注意 can 后接动词原形 get。"
+  }
+}

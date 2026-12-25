@@ -1,0 +1,96 @@
+{
+  "id": "science-g3down-u2-kp4",
+  "title": "动物的繁殖方式（卵生与胎生）",
+  "bookId": "science-g3down",
+  "unitNumber": 2,
+  "unitTitle": "动物的一生",
+  "kpIndex": 3,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "A",
+      "difficulty": 1,
+      "explanation": "鸡妈妈产下卵，小鸡在卵内发育，最后孵化出来，因此鸡是卵生动物。",
+      "knowledge_point": "动物的繁殖方式（卵生与胎生）",
+      "options": [
+        "卵生",
+        "胎生",
+        "植物繁殖"
+      ],
+      "question": "小鸡是怎样出生的？",
+      "score": 1,
+      "type": "choice",
+      "id": 34
+    },
+    {
+      "answer": "A",
+      "difficulty": 1,
+      "explanation": "猫的幼体在母体内发育，出生时是小猫，不是从卵中孵化出来的，所以猫是胎生动物。",
+      "knowledge_point": "动物的繁殖方式（卵生与胎生）",
+      "options": [
+        "胎生",
+        "卵生",
+        "由种子发芽"
+      ],
+      "question": "猫通常属于哪种繁殖方式？",
+      "score": 1,
+      "type": "choice",
+      "id": 35
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "青蛙由卵孵化出蝌蚪，蝌蚪再逐渐长成青蛙，因此青蛙是卵生动物。",
+      "knowledge_point": "动物的繁殖方式（卵生与胎生）",
+      "options": [],
+      "question": "青蛙是卵生动物。",
+      "score": 1,
+      "type": "true_false",
+      "id": 36
+    },
+    {
+      "answer": "卵",
+      "difficulty": 1,
+      "explanation": "卵生动物由母体产下卵，幼体在卵内发育，之后孵化出来。",
+      "knowledge_point": "动物的繁殖方式（卵生与胎生）",
+      "options": [],
+      "question": "卵生动物由母体产下什么，幼体在其中发育后孵化出来？",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 37
+    },
+    {
+      "answer": "胎生",
+      "difficulty": 2,
+      "explanation": "狗宝宝在母体内发育，出生时是小狗，所以狗属于胎生动物。",
+      "knowledge_point": "动物的繁殖方式（卵生与胎生）",
+      "options": [],
+      "question": "狗宝宝在母体内发育，出生时是小狗。狗的繁殖方式是____。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 38
+    },
+    {
+      "answer": "鱼不一定都是卵生，鲨鱼等少数鱼类是胎生的。",
+      "difficulty": 2,
+      "explanation": "不能只根据动物生活在水里就判断繁殖方式。多数鱼类产卵，但鲨鱼等少数鱼类的幼体会在母体内发育并出生。",
+      "knowledge_point": "动物的繁殖方式（卵生与胎生）",
+      "options": [],
+      "question": "有人说：“鱼都生活在水里，所以鱼都是卵生的。”这句话对吗？请简要说明。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 39
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为所有会飞的动物都是卵生，或所有生活在水里的动物都是卵生。",
+      "把卵生和胎生理解成动物生活在哪里，而不是幼体怎样发育。",
+      "认为胎生动物也会产卵，或认为所有卵生动物的卵都有坚硬的壳。"
+    ],
+    "core_concept": "动物繁殖后代的方式主要有卵生和胎生。卵生动物由母体产下卵，幼体在卵内发育后孵化出来，例如鸡、青蛙和大多数鱼。胎生动物的幼体在母体内发育，出生时通常已经是幼体，例如猫、狗和人。判断时要看幼体怎样发育和出生，不要只看动物生活在哪里或会不会飞。",
+    "key_formula": "卵生：母体产卵，幼体在卵内发育并孵化；胎生：幼体在母体内发育，直接出生。",
+    "point": "动物的繁殖方式（卵生与胎生）",
+    "tips": "可以用“卵里孵出”记住卵生，用“母体内发育、出生为幼体”记住胎生。观察动物时，要关注它的繁殖和幼体出生方式；同一类生活环境中的动物，繁殖方式也可能不同。"
+  }
+}

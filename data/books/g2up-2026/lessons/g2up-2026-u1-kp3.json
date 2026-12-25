@@ -1,0 +1,96 @@
+{
+  "id": "g2up-2026-u1-kp3",
+  "title": "记录和比较分类结果",
+  "bookId": "g2up-2026",
+  "unitNumber": 1,
+  "unitTitle": "分类与整理",
+  "kpIndex": 2,
+  "kpTotal": 3,
+  "questions": [
+    {
+      "id": 13,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "记录和比较分类结果",
+      "question": "图书角有故事书6本、科普书4本、诗歌书3本。故事书比科普书多几本？",
+      "options": [],
+      "answer": "2",
+      "explanation": "6-4=2。"
+    },
+    {
+      "id": 14,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "记录和比较分类结果",
+      "question": "故事书6本、科普书4本、诗歌书3本，哪类最多？",
+      "options": [
+        "故事书",
+        "科普书",
+        "诗歌书",
+        "三类一样多"
+      ],
+      "answer": "故事书",
+      "explanation": "6大于4和3。"
+    },
+    {
+      "id": 15,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "记录和比较分类结果",
+      "question": "故事书6本、科普书4本、诗歌书3本，一共多少本？",
+      "options": [],
+      "answer": "13",
+      "explanation": "6+4+3=13。"
+    },
+    {
+      "id": 16,
+      "type": "true_false",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "记录和比较分类结果",
+      "question": "统计时同一本书在同一张分类表中应该数两次。",
+      "options": [],
+      "answer": "错",
+      "explanation": "重复记录会使统计数量偏大。"
+    },
+    {
+      "id": 17,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "记录和比较分类结果",
+      "question": "红花5朵、黄花2朵、白花4朵，哪类最少？",
+      "options": [
+        "红花",
+        "黄花",
+        "白花",
+        "一样多"
+      ],
+      "answer": "黄花",
+      "explanation": "2是三个数量中最小的。"
+    },
+    {
+      "id": 18,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "记录和比较分类结果",
+      "question": "每个圆点表示1人，某类下面画了7个圆点，这一类有几人？",
+      "options": [],
+      "answer": "7",
+      "explanation": "一个圆点对应一个人，7个圆点就是7人。"
+    }
+  ],
+  "knowledge": {
+    "point": "记录和比较分类结果",
+    "core_concept": "分类后用数、符号或简单表格记录每类数量，再比较多少。",
+    "key_formula": "总数=各类数量相加。",
+    "common_mistakes": [
+      "每件物品只记录一次，不重复也不遗漏。"
+    ],
+    "tips": "边数边做记号，最后用总数检查。"
+  }
+}

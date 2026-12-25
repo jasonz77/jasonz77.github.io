@@ -1,0 +1,99 @@
+{
+  "id": "g4up-54-qingdao-u104-kp2",
+  "title": "小数加减法复习",
+  "bookId": "g4up-54-qingdao",
+  "unitNumber": 104,
+  "unitTitle": "回顾整理——总复习",
+  "unitLabel": "总复习",
+  "kpIndex": 1,
+  "kpTotal": 18,
+  "questions": [
+    {
+      "answer": "1.9",
+      "difficulty": 1,
+      "explanation": "相同数位对齐，0.7＋1.2＝1.9。其余三个选项均不等于两数的和。",
+      "knowledge_point": "小数加减法复习",
+      "options": [
+        "1.9",
+        "1.12",
+        "1.7",
+        "2.1"
+      ],
+      "question": "计算0.7＋1.2，结果是多少？",
+      "type": "choice",
+      "id": 1040007,
+      "score": 10
+    },
+    {
+      "answer": "2.75",
+      "difficulty": 1,
+      "explanation": "4.5＝4.50，按相同数位对齐计算，4.50－1.75＝2.75。",
+      "knowledge_point": "小数加减法复习",
+      "options": [],
+      "question": "计算4.5－1.75，写出准确结果。",
+      "type": "calculation",
+      "id": 1040008,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "6＝6.00，改写后数的大小没有变化，便于把相同数位对齐计算。",
+      "knowledge_point": "小数加减法复习",
+      "options": [],
+      "question": "判断：6－2.38可以写成6.00－2.38进行计算。",
+      "type": "true_false",
+      "id": 1040009,
+      "score": 10
+    },
+    {
+      "answer": "4.06",
+      "difficulty": 2,
+      "explanation": "0.8＝0.80，3.26＋0.80＝4.06。3.34、4.6和4.86均不是正确的和。",
+      "knowledge_point": "小数加减法复习",
+      "options": [
+        "3.34",
+        "4.06",
+        "4.86",
+        "4.6"
+      ],
+      "question": "计算3.26＋0.8，结果是多少？",
+      "type": "choice",
+      "id": 1040010,
+      "score": 10
+    },
+    {
+      "answer": "1.45",
+      "difficulty": 2,
+      "explanation": "小数点对齐，按退位减法计算，5.02－3.57＝1.45；用3.57＋1.45＝5.02验算。",
+      "knowledge_point": "小数加减法复习",
+      "options": [],
+      "question": "计算5.02－3.57，写出准确结果。",
+      "type": "calculation",
+      "id": 1040011,
+      "score": 10
+    },
+    {
+      "answer": "3.45",
+      "difficulty": 2,
+      "explanation": "先算2.7＋1.35＝4.05，再算4.05－0.6＝3.45。",
+      "knowledge_point": "小数加减法复习",
+      "options": [],
+      "question": "计算2.7＋1.35－0.6，写出准确结果。",
+      "type": "calculation",
+      "id": 1040012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只把数字的末尾对齐，没有把小数点对齐。",
+      "整数与小数相减时，没有正确确定整数的小数点位置和补0位置。",
+      "连续退位或进位时漏算，或忘记在得数中点上小数点。"
+    ],
+    "core_concept": "小数加减法与整数加减法都要把相同数位对齐。竖式计算时先把小数点对齐，再从低位算起；相加满十向前一位进1，相减不够减时向前一位退1当10。最后在得数中对齐小数点的位置点上小数点。小数位数不同时，可以在小数末尾添0后再计算。",
+    "key_formula": "",
+    "point": "小数加减法复习",
+    "tips": "整数可以写成小数形式，例如6＝6.00。补0只是在小数末尾添0，不改变数的大小。计算后用加减法的互逆关系或估算检查结果。"
+  }
+}

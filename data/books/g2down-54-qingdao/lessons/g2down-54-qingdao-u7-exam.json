@@ -1,0 +1,83 @@
+{
+  "id": "g2down-54-qingdao-u7-exam",
+  "title": "第 7 单元挑战",
+  "bookId": "g2down-54-qingdao",
+  "unitNumber": 7,
+  "unitTitle": "七 快乐大课间——两位数乘一位数",
+  "kpIndex": 7,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "360",
+      "difficulty": 1,
+      "explanation": "60是6个十，6个十乘6得36个十，也就是360。",
+      "knowledge_point": "整十数乘一位数",
+      "options": [],
+      "question": "计算60×6。",
+      "type": "calculation",
+      "id": 79001,
+      "score": 10
+    },
+    {
+      "answer": "32",
+      "difficulty": 1,
+      "explanation": "先求第一个小队人数的3倍：13×3=39，再减去7人：39−7=32。",
+      "knowledge_point": "求比一个数的几倍少几的数",
+      "options": [],
+      "question": "一个小队有13人，另一个小队的人数比这个小队的3倍少7人。另一个小队有多少人？答案以人为单位，只写数值。",
+      "type": "calculation",
+      "id": 79002,
+      "score": 10
+    },
+    {
+      "answer": "86",
+      "difficulty": 1,
+      "explanation": "40×2=80，3×2=6，80+6=86；各数位相乘都不需要进位。",
+      "knowledge_point": "两位数乘一位数（不进位）",
+      "options": [],
+      "question": "每盒有43支粉笔，2盒共有多少支？答案以支为单位。",
+      "type": "calculation",
+      "id": 79003,
+      "score": 10
+    },
+    {
+      "answer": "47",
+      "difficulty": 2,
+      "explanation": "先求14的4倍：14×4=56，再减去9：56−9=47。",
+      "knowledge_point": "求比一个数的几倍少几的数",
+      "options": [],
+      "question": "甲仓库有14个箱子，乙仓库的箱子数比甲仓库的4倍少9个。乙仓库有多少个箱子？答案以个为单位，只写数值。",
+      "type": "calculation",
+      "id": 79004,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "7×4=28，个位写8，向十位进2；1×4+2=6，所以17×4=68，不是48。",
+      "knowledge_point": "两位数乘一位数（一次进位）",
+      "options": [],
+      "question": "判断：17×4=48。",
+      "type": "true_false",
+      "id": 79005,
+      "score": 10
+    },
+    {
+      "answer": "少去的6",
+      "difficulty": 2,
+      "explanation": "3份相等的线段合起来表示这个数的3倍，从右端截去的一小段表示少去的6，不是原来的一份、3倍的总量或增加的数量。",
+      "knowledge_point": "求比一个数的几倍少几的数",
+      "options": [
+        "这个数的3倍",
+        "增加的6",
+        "少去的6",
+        "原来这个数"
+      ],
+      "question": "用线段图表示“比一个数的3倍少6的数”：把3段同样长的线段首尾相接，表示这个数的3倍，再从总线段的右端截去表示6的一小段。被截去的小段表示什么？",
+      "type": "choice",
+      "id": 79006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

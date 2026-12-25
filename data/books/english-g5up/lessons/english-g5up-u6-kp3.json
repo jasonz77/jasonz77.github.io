@@ -1,0 +1,98 @@
+{
+  "id": "english-g5up-u6-kp3",
+  "title": "限定词any在疑问句中的用法",
+  "bookId": "english-g5up",
+  "unitNumber": 6,
+  "unitTitle": "In a nature park",
+  "kpIndex": 2,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "lake 是单数可数名词，普通询问时用 a，不能用 any 替换：Is there a lake?",
+      "knowledge_point": "限定词any在疑问句中的用法",
+      "options": [],
+      "question": "在单数疑问句 Is there a lake? 中可以使用 any 替换 a。",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "any",
+      "difficulty": 3,
+      "explanation": "buildings 是复数可数名词，在一般疑问句中询问是否有高楼，通常用 any。",
+      "knowledge_point": "限定词any在疑问句中的用法",
+      "options": [
+        "some",
+        "a",
+        "any",
+        "the"
+      ],
+      "question": "Are there _____ tall buildings in the village?",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "any",
+      "difficulty": 3,
+      "explanation": "monkeys 是复数可数名词，普通疑问句中通常在它前面用 any。",
+      "knowledge_point": "限定词any在疑问句中的用法",
+      "options": [],
+      "question": "Are there ___ monkeys in the mountains?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 17
+    },
+    {
+      "answer": "any",
+      "difficulty": 2,
+      "explanation": "apples 是复数可数名词，询问是否有苹果时通常用 any。",
+      "knowledge_point": "限定词any在疑问句中的用法",
+      "options": [],
+      "question": "Are there ___ apples in the basket?",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 24
+    },
+    {
+      "answer": "any",
+      "difficulty": 2,
+      "explanation": "water 是不可数名词，在一般疑问句中询问是否有水，通常用 any。",
+      "knowledge_point": "限定词any在疑问句中的用法",
+      "options": [],
+      "question": "Is there ___ water in the bottle?",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 25
+    },
+    {
+      "answer": "a",
+      "difficulty": 3,
+      "explanation": "dog 是单数可数名词，普通疑问句中通常用 a，而不是 any。",
+      "knowledge_point": "限定词any在疑问句中的用法",
+      "options": [
+        "a",
+        "any",
+        "some",
+        "the"
+      ],
+      "question": "Is there ___ dog in the garden?",
+      "score": 5,
+      "type": "choice",
+      "id": 26
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "误以为疑问句中的名词前都要用 any；单数可数名词通常用 a/an。",
+      "看到疑问句就一律用 any；表示邀请、请求或期待肯定回答时，常用 some。",
+      "忘记可数名词复数和不可数名词的用法不同。"
+    ],
+    "core_concept": "在一般疑问句中，any 常放在名词前，表示“任何一些”或“有……吗”，常用于询问是否存在复数可数名词或不可数名词。单数可数名词通常用 a/an。表示邀请、请求或期待对方回答“有”时，疑问句中也常用 some。",
+    "key_formula": "一般疑问句：Is/Are there + any + 复数可数名词/不可数名词？；单数可数名词通常用 a/an。",
+    "point": "限定词any在疑问句中的用法",
+    "tips": "先看 any 后面的名词：可数名词用复数形式或不可数名词时，普通询问常用 any；单数可数名词通常用 a/an。例如：Are there any books?（有书吗？）Is there any milk?（有牛奶吗？）Is there a lake?（有湖吗？）"
+  }
+}

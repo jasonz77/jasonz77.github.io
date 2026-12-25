@@ -1,0 +1,113 @@
+{
+  "id": "english-g5up-54-luke-u3-kp3",
+  "title": "She had a birthday party.",
+  "bookId": "english-g5up-54-luke",
+  "unitNumber": 3,
+  "unitTitle": "Unit 3 Birthday",
+  "kpIndex": 2,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "had",
+      "difficulty": 1,
+      "explanation": "yesterday提示过去，have的过去式是had；have、has、having均不符合本句。",
+      "knowledge_point": "She had a birthday party.",
+      "options": [
+        "have",
+        "had",
+        "having",
+        "has"
+      ],
+      "question": "选择正确的词：Lily ____ a birthday party yesterday.（Lily昨天举行了生日聚会。）",
+      "type": "choice",
+      "id": 30013,
+      "score": 10
+    },
+    {
+      "answer": "sang",
+      "difficulty": 1,
+      "explanation": "sing的过去式是sang；另外三项不能在本句中表示昨天唱了歌。",
+      "knowledge_point": "She had a birthday party.",
+      "options": [
+        "sing",
+        "sings",
+        "sang",
+        "singing"
+      ],
+      "question": "选择正确的词：The children ____ a song yesterday.（孩子们昨天唱了一首歌。）",
+      "type": "choice",
+      "id": 30014,
+      "score": 10
+    },
+    {
+      "answer": "ate",
+      "difficulty": 1,
+      "explanation": "eat的过去式是ate，与yesterday相符；其余三项不符合本句所需形式。",
+      "knowledge_point": "She had a birthday party.",
+      "options": [
+        "eat",
+        "eats",
+        "eating",
+        "ate"
+      ],
+      "question": "选择正确的词：We ____ a cake yesterday.（我们昨天吃了一个蛋糕。）",
+      "type": "choice",
+      "id": 30015,
+      "score": 10
+    },
+    {
+      "answer": "do",
+      "difficulty": 2,
+      "explanation": "问句中已有did，后面的动作动词用原形do，不能再用did或其他形式。",
+      "knowledge_point": "She had a birthday party.",
+      "options": [
+        "does",
+        "doing",
+        "do",
+        "did"
+      ],
+      "question": "选择正确的词：What did Ben ____ at the party yesterday?（Ben昨天在聚会上做了什么？）",
+      "type": "choice",
+      "id": 30016,
+      "score": 10
+    },
+    {
+      "answer": "played",
+      "difficulty": 1,
+      "explanation": "play的过去式是played；yesterday说明动作发生在过去。",
+      "knowledge_point": "She had a birthday party.",
+      "options": [
+        "playing",
+        "played",
+        "play",
+        "plays"
+      ],
+      "question": "选择正确的词：The children ____ games yesterday.（孩子们昨天玩了游戏。）",
+      "type": "choice",
+      "id": 30017,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "题干给出的句子明确写着It was her birthday，说明昨天是她的生日，支持这一原因判断。",
+      "knowledge_point": "She had a birthday party.",
+      "options": [],
+      "question": "阅读：“Eva was happy yesterday. It was her birthday. She had a party.”判断正误：Eva昨天开心的原因之一是昨天是她的生日。",
+      "type": "true_false",
+      "id": 30018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "叙述昨天已经发生的事时仍使用have、sing、eat等原形。",
+      "把不规则过去式一律加-ed；have、sing、make、eat的过去式分别是had、sang、made、ate。",
+      "在What did ... do?中把do再改成过去式；did已表示过去，后面的动作动词用原形。"
+    ],
+    "core_concept": "阅读王红昨天的生日聚会，理解她开心的原因，并按顺序提取唱生日歌、许愿、吃蛋糕以及唱歌、跳舞、玩游戏等活动。用过去式表达已经发生的事及当时的感受：was表示过去的状态，had、sang、made、ate分别用于举行聚会、唱歌、许愿和吃东西等语境；danced、played、loved是阅读中出现的规则过去式。What did the children do at the party?询问孩子们在聚会上做了什么，回答时使用相应过去式。",
+    "key_formula": "",
+    "point": "She had a birthday party.",
+    "tips": "先找yesterday等过去时间提示，再联系人物和动作理解过去式。复述时使用Then连接后续活动。回答原因时应说明发生了什么，回答活动时应说清谁做了什么，不只罗列孤立单词。"
+  }
+}

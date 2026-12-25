@@ -1,0 +1,104 @@
+{
+  "id": "g3up-54-qingdao-u4-kp7",
+  "title": "时间单位换算与比较",
+  "bookId": "g3up-54-qingdao",
+  "unitNumber": 4,
+  "unitTitle": "四 庆元旦——时、分、秒的认识",
+  "kpIndex": 6,
+  "kpTotal": 9,
+  "questions": [
+    {
+      "answer": "240秒",
+      "difficulty": 1,
+      "explanation": "1分=60秒，4×60=240，所以4分=240秒；其余三个数都不等于240。",
+      "knowledge_point": "时间单位换算与比较",
+      "options": [
+        "40秒",
+        "64秒",
+        "400秒",
+        "240秒"
+      ],
+      "question": "4分等于多长时间？",
+      "type": "choice",
+      "id": 40037,
+      "score": 10
+    },
+    {
+      "answer": "5",
+      "difficulty": 2,
+      "explanation": "每60秒是1分，300÷60=5，所以300秒=5分。",
+      "knowledge_point": "时间单位换算与比较",
+      "options": [],
+      "question": "300秒等于多少分？以分为单位，只写整数。",
+      "type": "calculation",
+      "id": 40038,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "3时=180分，170分小于180分，所以170分比3时短。",
+      "knowledge_point": "时间单位换算与比较",
+      "options": [],
+      "question": "判断：170分比3时长。",
+      "type": "true_false",
+      "id": 40039,
+      "score": 10
+    },
+    {
+      "answer": "分",
+      "difficulty": 1,
+      "explanation": "吃一顿午饭约用18分钟符合通常的生活经验；18秒过短，18时过长，米不是时间单位。",
+      "knowledge_point": "时间单位换算与比较",
+      "options": [
+        "分",
+        "秒",
+        "米",
+        "时"
+      ],
+      "question": "小学生正常吃一顿午饭约用18（　）。括号里填哪个单位最合适？",
+      "type": "choice",
+      "id": 40040,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 2,
+      "explanation": "每60分是1时，240÷60=4，所以240分=4时。",
+      "knowledge_point": "时间单位换算与比较",
+      "options": [],
+      "question": "240分等于多少时？以时为单位，只写整数。",
+      "type": "calculation",
+      "id": 40041,
+      "score": 10
+    },
+    {
+      "answer": "100秒",
+      "difficulty": 2,
+      "explanation": "2分=120秒。四项统一为秒后分别是120秒、110秒、100秒、130秒，最短的是100秒。",
+      "knowledge_point": "时间单位换算与比较",
+      "options": [
+        "2分",
+        "110秒",
+        "100秒",
+        "130秒"
+      ],
+      "question": "下面四段时间中，哪一段最短？",
+      "type": "choice",
+      "id": 40042,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把1时=60分或1分=60秒误记为进率100。",
+      "比较不同单位的时间时，只比较数值，不先统一单位。",
+      "混淆换算方向，把较小单位换成较大单位时仍乘60。",
+      "选时间单位时不考虑活动实际长短，或误选长度单位。"
+    ],
+    "core_concept": "时、分、秒是常用时间单位，1时=60分，1分=60秒。本课进行相邻时间单位的简单整数量换算：时与分互换，分与秒互换。比较时间长短时先统一单位，再比较数值；选择单位时要结合活动实际持续的时间。",
+    "key_formula": "1时=60分；1分=60秒",
+    "point": "时间单位换算与比较",
+    "tips": "先看原来的单位和要换成的单位。相邻单位中，大单位换成小单位乘60；小单位换成大单位且结果为整数时除以60。比较后再检查大小关系是否合理。"
+  }
+}

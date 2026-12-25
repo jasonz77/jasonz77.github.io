@@ -1,0 +1,98 @@
+{
+  "id": "chinese-g2down-u5-kp4",
+  "title": "生字读音",
+  "bookId": "chinese-g2down",
+  "unitNumber": 5,
+  "unitTitle": "办法与道理",
+  "kpIndex": 3,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "“揠苗助长”中的“揠”读yà，声调是第四声。题干说“揠”读作yà，与正确读音一致，所以判断为对。",
+      "knowledge_point": "生字读音",
+      "options": [],
+      "question": "“揠苗助长”中的“揠”读作yà。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "yà",
+      "difficulty": 1,
+      "explanation": "“揠”读yà，带第四声调号。其余选项的声调不同，因此正确拼音是yà。",
+      "knowledge_point": "生字读音",
+      "options": [
+        "yǎ",
+        "yà",
+        "yá",
+        "yā"
+      ],
+      "question": "“揠苗助长”中的“揠”读哪个音？",
+      "score": 2,
+      "type": "choice",
+      "id": 42
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "“揠”读yà，是第四声；yǎ是第三声。题干说“揠”读yǎ，与正确读音不符，所以判断为错。",
+      "knowledge_point": "生字读音",
+      "options": [],
+      "question": "“揠”读yǎ。判断：对还是错？",
+      "score": 2,
+      "type": "true_false",
+      "id": 43
+    },
+    {
+      "answer": "yà",
+      "difficulty": 2,
+      "explanation": "题目要求填写带声调的拼音。“揠”的拼音是yà，调号表示第四声，所以应写yà。",
+      "knowledge_point": "生字读音",
+      "options": [],
+      "question": "写出“揠苗助长”中“揠”的带声调拼音，只写拼音：____",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 44
+    },
+    {
+      "answer": "第四声",
+      "difficulty": 2,
+      "explanation": "“揠”读yà，拼音上的调号表示第四声。因此“揠”应读第四声。",
+      "knowledge_point": "生字读音",
+      "options": [
+        "第一声",
+        "第二声",
+        "第三声",
+        "第四声"
+      ],
+      "question": "“揠”读yà，拼音yà表示第几声？",
+      "score": 2,
+      "type": "choice",
+      "id": 45
+    },
+    {
+      "answer": "错",
+      "difficulty": 3,
+      "explanation": "正确读音是yà，第四声；yǎ是第三声。小宁把“揠”读成yǎ，声调与正确读音不同，因此“小宁读得正确”这一说法是错的。",
+      "knowledge_point": "生字读音",
+      "options": [],
+      "question": "小宁读“揠苗助长”时，把“揠”读成yǎ。判断：小宁读得正确。对还是错？",
+      "score": 2,
+      "type": "true_false",
+      "id": 46
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把“揠”读成yǎ；正确读音是yà，第四声。",
+      "读对声母和韵母，却忽略声调；yà和yǎ声调不同。",
+      "只看字形或只凭词义猜读音，没有核对“揠”与yà的对应关系。"
+    ],
+    "core_concept": "本课已知的生字“揠”读作yà，声调是第四声。认读时把字形、拼音和声调对应起来，再放回“揠苗助长”中读。",
+    "key_formula": "认读步骤：看字形“揠”——核对拼音yà——确认第四声——放回词语中读。",
+    "point": "生字读音",
+    "tips": "读生字时先看清拼音调号，再读出声调。遇到不同读法，可以逐项核对拼音和声调；不要只凭猜测判断。"
+  }
+}

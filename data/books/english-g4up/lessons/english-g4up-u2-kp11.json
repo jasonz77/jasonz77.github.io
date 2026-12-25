@@ -1,0 +1,113 @@
+{
+  "id": "english-g4up-u2-kp11",
+  "title": "不定代词",
+  "bookId": "english-g4up",
+  "unitNumber": 2,
+  "unitTitle": "My schoolbag",
+  "kpIndex": 10,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "on",
+      "difficulty": 2,
+      "explanation": "把书放在头上，表示“在……上面”要用介词 on。注意，on 不是不定代词。",
+      "knowledge_point": "不定代词",
+      "options": [
+        "at",
+        "on",
+        "under",
+        "near"
+      ],
+      "question": "- Put your book ______ your head. - OK.",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "something",
+      "difficulty": 1,
+      "explanation": "肯定句中表示“某样东西”，常用 something。句意：我想吃点东西。",
+      "knowledge_point": "不定代词",
+      "options": [
+        "something",
+        "anything",
+        "nothing",
+        "everything"
+      ],
+      "question": "I am hungry. I want to eat ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 74
+    },
+    {
+      "answer": "any",
+      "difficulty": 2,
+      "explanation": "这是一般疑问句，询问是否有苹果，通常用 any。句意：你有苹果吗？",
+      "knowledge_point": "不定代词",
+      "options": [
+        "some",
+        "any",
+        "every",
+        "no"
+      ],
+      "question": "Do you have ______ apples?",
+      "score": 5,
+      "type": "choice",
+      "id": 75
+    },
+    {
+      "answer": "Everyone",
+      "difficulty": 2,
+      "explanation": "Everyone 表示“每个人”，常看作单数；主语为第三人称单数，因此用 likes。句意：班上的每个人都喜欢这只小猫。",
+      "knowledge_point": "不定代词",
+      "options": [
+        "Everyone",
+        "Anything",
+        "Nothing",
+        "Some"
+      ],
+      "question": "______ in our class likes the little cat.",
+      "score": 5,
+      "type": "choice",
+      "id": 76
+    },
+    {
+      "answer": "anything",
+      "difficulty": 2,
+      "explanation": "否定句中常用 anything 表示“任何东西”。句意：盒子里没有任何东西。",
+      "knowledge_point": "不定代词",
+      "options": [
+        "something",
+        "anything",
+        "everything",
+        "someone"
+      ],
+      "question": "There isn't ______ in the box.",
+      "score": 5,
+      "type": "choice",
+      "id": 77
+    },
+    {
+      "answer": "nothing",
+      "difficulty": 1,
+      "explanation": "Nothing 表示“没有东西”。句意：桌上什么也没有。",
+      "knowledge_point": "不定代词",
+      "options": [],
+      "question": "There is ______ on the desk.（桌上什么也没有。）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 78
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把不定代词和表示方位的介词混淆。本课原有题目中的 on 是介词，表示“在……上面”，不是不定代词。",
+      "some 和 any 都可表示“一些”，但常见用法不同：some 多用于肯定句，any 多用于否定句和一般疑问句。",
+      "把 everyone、everybody 当作复数使用。它们通常作单数，后面的动词用单数形式。"
+    ],
+    "core_concept": "不定代词是表示不确定的人或事物的代词，如 someone（某人）、anything（任何东西）、everyone（每个人）、nothing（没有东西）。它们不具体说明是谁或是什么。",
+    "key_formula": "some + 可数名词复数或不可数名词；any + 可数名词复数或不可数名词。复合不定代词（如 someone、anything、nothing）通常看作单数，作主语时动词用单数形式。",
+    "point": "不定代词",
+    "tips": "四年级常见不定代词包括 some、any、no、every 及其构成的 someone、anything、nothing、everyone 等。注意：some 常用于肯定句；any 常用于否定句和一般疑问句；但在表示邀请或希望得到肯定答复的疑问句中，也常用 some。"
+  }
+}

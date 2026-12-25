@@ -1,0 +1,104 @@
+{
+  "id": "english-g6up-u1-kp2",
+  "title": "特定地点的方位描述",
+  "bookId": "english-g6up",
+  "unitNumber": 1,
+  "unitTitle": "How can I get there?",
+  "kpIndex": 1,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "next to 表示紧邻、在……旁边；behind 才表示在……后面。",
+      "knowledge_point": "特定地点的方位描述",
+      "options": [],
+      "question": "'next to' 表示在……后面。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "next to",
+      "difficulty": 1,
+      "explanation": "side by side 表示并排、相邻，因此用 next to。",
+      "knowledge_point": "特定地点的方位描述",
+      "options": [
+        "next to",
+        "on",
+        "at",
+        "in"
+      ],
+      "question": "The post office is ______ the cinema. They are side by side.",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "next",
+      "difficulty": 2,
+      "explanation": "固定搭配是 next to，句子中 to 已经给出，因此空格填 next。",
+      "knowledge_point": "特定地点的方位描述",
+      "options": [
+        "near",
+        "next",
+        "behind",
+        "front"
+      ],
+      "question": "The park is ______ to the library.",
+      "score": 5,
+      "type": "choice",
+      "id": 12
+    },
+    {
+      "answer": "behind",
+      "difficulty": 2,
+      "explanation": "behind 表示“在……后面”，符合括号中的提示。",
+      "knowledge_point": "特定地点的方位描述",
+      "options": [],
+      "question": "The hospital is ______ the bookstore. (在……后面)",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 18
+    },
+    {
+      "answer": "in front of",
+      "difficulty": 1,
+      "explanation": "in front of 表示“在……前面”，用于描述学校在公园前方。",
+      "knowledge_point": "特定地点的方位描述",
+      "options": [],
+      "question": "The school is ______ ______ ______ the park. (在……前面)",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 24
+    },
+    {
+      "answer": "near",
+      "difficulty": 2,
+      "explanation": "near 表示“在……附近”。句子说明图书馆离公园不远，但没有说两者紧挨着，因此用 near。",
+      "knowledge_point": "特定地点的方位描述",
+      "options": [
+        "behind",
+        "near",
+        "in front of",
+        "next"
+      ],
+      "question": "The library is ______ the park. It is not far away, but they are not side by side.",
+      "score": 5,
+      "type": "choice",
+      "id": 25
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "混淆 next to（紧挨着）和 behind（在后面）。",
+      "next to 是固定搭配，不能只用 next 表示“紧挨着”。",
+      "near 表示“在……附近”，不一定紧挨着；in front of 表示“在……前面”。",
+      "描述地点位置时，方位词后通常接地点名称，如 behind the library。"
+    ],
+    "core_concept": "描述一个地点相对于另一个地点的位置，常用 next to（紧挨着）、near（在附近）、behind（在后面）和 in front of（在前面）。常见句型是“The + 地点 + is + 方位表达 + the + 地点.”",
+    "key_formula": "The + 地点A + is + 方位表达 + the + 地点B.",
+    "point": "特定地点的方位描述",
+    "tips": "先判断题目描述的是相邻、附近、前面还是后面，再选择对应表达。注意 next to 必须搭配使用；in front of 后面接地点名称。"
+  }
+}

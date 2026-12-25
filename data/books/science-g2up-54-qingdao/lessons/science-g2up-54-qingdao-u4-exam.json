@@ -1,0 +1,93 @@
+{
+  "id": "science-g2up-54-qingdao-u4-exam",
+  "title": "第 4 单元挑战",
+  "bookId": "science-g2up-54-qingdao",
+  "unitNumber": 4,
+  "unitTitle": "第四单元 生活中的动植物资源",
+  "kpIndex": 4,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "牛奶",
+      "difficulty": 1,
+      "explanation": "牛奶来自牛，属于动物提供的食物；黄瓜、小米和小麦都来自植物。",
+      "knowledge_point": "我们的食物",
+      "options": [
+        "小麦",
+        "牛奶",
+        "黄瓜",
+        "小米"
+      ],
+      "question": "下面哪一种食物与其他三种不同，来自动物？",
+      "type": "choice",
+      "id": 49001,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "小麦是植物，鸡蛋来自动物，两者不能都归为动物提供的食物。",
+      "knowledge_point": "我们的食物",
+      "options": [],
+      "question": "小麦和鸡蛋都属于动物提供的食物。对还是错？",
+      "type": "true_false",
+      "id": 49002,
+      "score": 10
+    },
+    {
+      "answer": "先纺线，再织布",
+      "difficulty": 2,
+      "explanation": "棉花成为棉布的基本加工顺序是先纺线，再织布，其他三项的顺序或过程不正确。",
+      "knowledge_point": "我们的衣服",
+      "options": [
+        "先织布，再纺线",
+        "先纺线，再织布",
+        "只把棉花洗净，不再加工",
+        "先把棉布变成棉花，再纺线"
+      ],
+      "question": "把收获的棉花加工成棉布，下面哪一种过程正确？",
+      "type": "choice",
+      "id": 49003,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "旧衣物不能继续穿，并不表示材料完全没有用途，还可以在成人帮助下改做其他物品。",
+      "knowledge_point": "我们的衣服",
+      "options": [],
+      "question": "一件干净的旧棉衣已经不能穿了，它的布料就一定不能再利用。对还是错？",
+      "type": "true_false",
+      "id": 49004,
+      "score": 10
+    },
+    {
+      "answer": "铅笔的木制笔杆",
+      "difficulty": 2,
+      "explanation": "题干明确了各部分的材料。木材来自树木；羊毛和蚕丝来自动物，金属不属于动植物资源。",
+      "knowledge_point": "身边的动植物资源",
+      "options": [
+        "毛笔的羊毛笔头",
+        "笔袋的蚕丝面料",
+        "铅笔的木制笔杆",
+        "书包的金属拉链"
+      ],
+      "question": "已确认四件学习用品的部分材料如下，哪一部分使用了植物资源？",
+      "type": "choice",
+      "id": 49005,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "能够分类和能够说明用途是不同的学习表现。已经会分类，仍可以继续练习说明资源与生活的联系。",
+      "knowledge_point": "单元复习与评价",
+      "options": [],
+      "question": "小宁能把牛和黄瓜按动物资源、植物资源分开，但还说不清它们的用途。他还可以继续练习说明资源怎样帮助人们生活。对还是错？",
+      "type": "true_false",
+      "id": 49006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

@@ -1,0 +1,78 @@
+{
+  "id": "g4up-54-qingdao-u7-exam",
+  "title": "第 7 单元挑战",
+  "bookId": "g4up-54-qingdao",
+  "unitNumber": 7,
+  "unitTitle": "七 奇异的克隆牛——小数加减法",
+  "kpIndex": 7,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "5.2",
+      "difficulty": 1,
+      "explanation": "相同数位对齐，百分位相加满十向十分位进一：2.68＋2.52＝5.20＝5.2。",
+      "knowledge_point": "小数加减法的算理与计算",
+      "options": [],
+      "question": "计算2.68＋2.52，结果省略小数部分末尾的0。",
+      "type": "calculation",
+      "id": 79001,
+      "score": 10
+    },
+    {
+      "answer": "8.05",
+      "difficulty": 2,
+      "explanation": "价格上涨后是8.26＋0.37＝8.63（元），随后下降到8.63－0.58＝8.05（元）。上涨用加法，下降用减法。",
+      "knowledge_point": "小数加减综合应用与活动",
+      "options": [],
+      "question": "某商品原价每千克8.26元，第一次每千克涨价0.37元，第二次每千克降价0.58元。两次调价后每千克多少元？以元为单位，结果写成两位小数。",
+      "type": "calculation",
+      "id": 79002,
+      "score": 10
+    },
+    {
+      "answer": "5.93",
+      "difficulty": 2,
+      "explanation": "把8写成8.00，退位计算：8.00－2.07＝5.93。",
+      "knowledge_point": "位数不同的小数加减法",
+      "options": [],
+      "question": "计算8－2.07，结果写成两位小数。",
+      "type": "calculation",
+      "id": 79003,
+      "score": 10
+    },
+    {
+      "answer": "2.40",
+      "difficulty": 3,
+      "explanation": "先求陆地面积：6.40－4.40＝2.00（平方千米）；再比较水域与陆地面积：4.40－2.00＝2.40（平方千米）。不能直接把总面积与水域面积的差当作所求结果。",
+      "knowledge_point": "小数加减综合应用与活动",
+      "options": [],
+      "question": "某湿地公园总面积为6.40平方千米，由水域和陆地两部分组成。水域面积为4.40平方千米。水域面积比陆地面积多多少平方千米？以平方千米为单位，结果写成两位小数。",
+      "type": "calculation",
+      "id": 79004,
+      "score": 10
+    },
+    {
+      "answer": "1.32",
+      "difficulty": 2,
+      "explanation": "小宇比小林跳得高，应相加：1.24＋0.08＝1.32米。",
+      "knowledge_point": "小数加减法的实际应用",
+      "options": [],
+      "question": "跳高比赛中，小林跳了1.24米，比小宇低0.08米。小宇跳了多少米？以米为单位，结果写成两位小数。",
+      "type": "calculation",
+      "id": 79005,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "商品总价为24.60＋3.80＝28.40（元），发票合计正确；应找零50.00－28.40＝21.60（元），不是22.60元，所以记录并非全部正确。",
+      "knowledge_point": "小数加减综合应用与活动",
+      "options": [],
+      "question": "购买一个24.60元的水杯和一条3.80元的毛巾，各买一件。发票记录合计28.40元、付款50.00元、找零22.60元。判断：这张发票的合计和找零记录全部正确。",
+      "type": "true_false",
+      "id": 79006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

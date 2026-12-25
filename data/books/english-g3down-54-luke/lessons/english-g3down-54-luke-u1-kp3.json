@@ -1,0 +1,114 @@
+{
+  "id": "english-g3down-54-luke-u1-kp3",
+  "title": "I’d like some apple juice.",
+  "bookId": "english-g3down-54-luke",
+  "unitNumber": 1,
+  "unitTitle": "Unit 1 Food and Drinks",
+  "kpIndex": 2,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "apple juice",
+      "difficulty": 1,
+      "explanation": "apple juice表示苹果汁；orange juice、milk、coffee分别表示橙汁、牛奶和咖啡。",
+      "knowledge_point": "I’d like some apple juice.",
+      "options": [
+        "orange juice",
+        "milk",
+        "apple juice",
+        "coffee"
+      ],
+      "question": "“苹果汁”对应哪个英语词组？",
+      "type": "choice",
+      "id": 10013,
+      "score": 10
+    },
+    {
+      "answer": "你想喝点饮料吗？",
+      "difficulty": 1,
+      "explanation": "Would you like a drink?礼貌询问是否想喝点饮料，不是陈述喜好，也不是询问午餐内容。",
+      "knowledge_point": "I’d like some apple juice.",
+      "options": [
+        "你喜欢鱼吗？",
+        "你想喝点饮料吗？",
+        "午餐吃什么？",
+        "我喜欢牛奶。"
+      ],
+      "question": "服务员说：“Would you like a drink?”这句话的意思是什么？",
+      "type": "choice",
+      "id": 10014,
+      "score": 10
+    },
+    {
+      "answer": "I’d like some coffee.",
+      "difficulty": 2,
+      "explanation": "I’d like some ...表达想要，coffee表示咖啡；其余选项分别表达喜欢、不喜欢和询问喜好。",
+      "knowledge_point": "I’d like some apple juice.",
+      "options": [
+        "I like coffee.",
+        "I don’t like coffee.",
+        "Do you like coffee?",
+        "I’d like some coffee."
+      ],
+      "question": "一位成年客人在点饮料时，想表达“我想要一些咖啡”，应选择哪一句？",
+      "type": "choice",
+      "id": 10015,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "hungry表示饿；I’m hungry.表示“我饿了”，不是“我喜欢牛奶”。",
+      "knowledge_point": "I’d like some apple juice.",
+      "options": [],
+      "question": "判断正误：“I’m hungry.”的意思是“我喜欢牛奶”。",
+      "type": "true_false",
+      "id": 10016,
+      "score": 10
+    },
+    {
+      "answer": "晚餐",
+      "difficulty": 1,
+      "explanation": "dinner在本课就餐情境中表示晚餐，不是早餐、午餐或饮料。",
+      "knowledge_point": "I’d like some apple juice.",
+      "options": [
+        "饮料",
+        "早餐",
+        "午餐",
+        "晚餐"
+      ],
+      "question": "句子“Let’s have dinner.”中的dinner在本课情境中表示什么？",
+      "type": "choice",
+      "id": 10017,
+      "score": 10
+    },
+    {
+      "answer": "Ee—egg，Ff—fish，Gg—girl",
+      "difficulty": 2,
+      "explanation": "egg、fish、girl的首字母依次是e、f、g，因此分别对应Ee、Ff、Gg；其他选项都存在错配。",
+      "knowledge_point": "I’d like some apple juice.",
+      "options": [
+        "Ee—fish，Ff—egg，Gg—girl",
+        "Ee—egg，Ff—fish，Gg—girl",
+        "Ee—girl，Ff—fish，Gg—egg",
+        "Ee—egg，Ff—girl，Gg—fish"
+      ],
+      "question": "按单词首字母配对，哪一组把Ee、Ff、Gg与egg、fish、girl全部配对正确？",
+      "type": "choice",
+      "id": 10018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把I’d like ...与I like ...混淆，忽略想要与喜欢的区别。",
+      "询问是否想喝饮料时，把本课问句Would you like a drink?误换成询问一般喜好的句子。",
+      "混淆apple juice与orange juice，或漏写juice。",
+      "混淆Ee、Ff、Gg的大小写对应关系。"
+    ],
+    "core_concept": "本课在就餐和提供饮料的情境中学习I’m hungry, mum.（妈妈，我饿了）、Let’s have dinner.（我们吃晚餐吧）和Would you like a drink?（你想喝点饮料吗）。表达想要某种饮料可说I’d like some ...，也可在回应中说Yes. Apple juice, please.。辨认apple juice、orange juice、milk、coffee，区分一般喜好与当前需求。字母学习范围是Ee、Ff、Gg，示例词为egg、fish、girl。",
+    "key_formula": "Would you like a drink?\nI’d like some + 饮料名称.",
+    "point": "I’d like some apple juice.",
+    "tips": "想表达平时喜欢，用I like ...；想表达现在想要，用I’d like some ...。注意I’d中的撇号。跟随教材范例认读和书写Ee、Ff、Gg，不把字母名称与示例单词混为一谈。"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "id": "english-g5down-u1-kp6",
+  "title": "询问并回答作息时间",
+  "bookId": "english-g5down",
+  "unitNumber": 1,
+  "unitTitle": "My day",
+  "kpIndex": 5,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "表示具体的钟点时，时间前通常用介词 at，例如 at 7:00。",
+      "knowledge_point": "询问并回答作息时间",
+      "options": [],
+      "question": "在描述时间点前，通常使用介词 'at'。",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "do",
+      "difficulty": 1,
+      "explanation": "主语是 you，询问日常活动时用助动词 do，句子结构为“When do you get up?”",
+      "knowledge_point": "询问并回答作息时间",
+      "options": [
+        "does",
+        "am",
+        "do",
+        "are"
+      ],
+      "question": "When _____ you get up?",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "At",
+      "difficulty": 3,
+      "explanation": "回答具体的钟点时，时间前用 at，因此说“At 7:00 p.m.”",
+      "knowledge_point": "询问并回答作息时间",
+      "options": [
+        "In",
+        "On",
+        "At",
+        "For"
+      ],
+      "question": "—When do you eat dinner? —_____ 7:00 p.m.",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "When",
+      "difficulty": 2,
+      "explanation": "When 用于询问时间。句子完整形式为“When do you finish class in Spain?”",
+      "knowledge_point": "询问并回答作息时间",
+      "options": [],
+      "question": "_____ do you finish class in Spain?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 18
+    },
+    {
+      "answer": "When do you get up?",
+      "difficulty": 2,
+      "explanation": "特殊疑问句的语序是：疑问词 When + 助动词 do + 主语 you + 动词原形 get + 其他 up。",
+      "knowledge_point": "询问并回答作息时间",
+      "options": [
+        "do",
+        "get",
+        "When",
+        "you",
+        "up",
+        "?"
+      ],
+      "question": "连词成句：do, get, When, you, up, ?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "主语是 she，疑问句用 does，主要动词 get 保持原形，故选“When does she get up?”",
+      "knowledge_point": "询问并回答作息时间",
+      "options": [
+        "A. When do she get up?",
+        "B. When does she get up?",
+        "C. When does she gets up?",
+        "D. When is she get up?"
+      ],
+      "question": "选择正确的句子来询问“她几点起床？”",
+      "score": 5,
+      "type": "choice",
+      "id": 44
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "询问日常作息时间时，常用句型是“When do you + 动词原形 ...?”，不要漏掉助动词 do。",
+      "主语是 he、she 或单数人名时，通常用 does 提问，句中的动词用原形。",
+      "回答具体的钟点时，时间前通常用 at，例如“At 7:00.”"
+    ],
+    "core_concept": "询问作息时间可以用“When do you ...?”，回答时可以说“At + 具体时间.”，也可以用完整句说明日常活动的时间。",
+    "key_formula": "When do + you/we/they + 动词原形 + ...? — At + 具体时间.；When does + he/she + 动词原形 + ...? — He/She + 动词加-s/-es + ... at + 具体时间.",
+    "point": "询问并回答作息时间",
+    "tips": "先找到句中的主语，再选择 do 或 does；问句中的主要动词用原形。回答具体钟点时，记得在时间前加 at。"
+  }
+}

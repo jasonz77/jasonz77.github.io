@@ -1,0 +1,103 @@
+{
+  "id": "g1up-2026-u1-exam",
+  "title": "第 1 单元挑战",
+  "bookId": "g1up-2026",
+  "unitNumber": 1,
+  "unitTitle": "5以内数的认识和加、减法",
+  "kpIndex": 7,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "4",
+      "difficulty": 2,
+      "explanation": "每条小船需要1面旗，4条小船需要4面旗。",
+      "knowledge_point": "认识1～5并用点子图、实物和数字表示数量",
+      "options": [
+        "4",
+        "2",
+        "5",
+        "3"
+      ],
+      "question": "有4条玩具小船，每条插1面旗。需要几面旗？",
+      "type": "choice",
+      "id": 19001,
+      "score": 10
+    },
+    {
+      "answer": "2 < 4",
+      "difficulty": 1,
+      "explanation": "篮子里有2个梨，盘子里有4个梨。2比4小，所以2 < 4。",
+      "knowledge_point": "比较5以内数量的多少与大小",
+      "options": [
+        "2 = 3",
+        "2 < 4",
+        "2 = 4",
+        "2 > 4"
+      ],
+      "question": "篮子里有2个梨，盘子里有4个梨。哪个式子正确表示这两个数量的大小关系？",
+      "type": "choice",
+      "id": 19002,
+      "score": 10
+    },
+    {
+      "answer": "第4个",
+      "difficulty": 2,
+      "explanation": "从左往右依次是红、黄、蓝、白、绿，白珠排第4。这里问的是位置，不是珠子的总数。",
+      "knowledge_point": "认识第几，区分几个与第几个",
+      "options": [
+        "第5个",
+        "第2个",
+        "第3个",
+        "第4个"
+      ],
+      "question": "5颗珠子从左往右依次是红、黄、蓝、白、绿。从左边数，白珠是第几个？",
+      "type": "choice",
+      "id": 19003,
+      "score": 10
+    },
+    {
+      "answer": "2",
+      "difficulty": 2,
+      "explanation": "4可以分成2和2，所以另一束有2朵。",
+      "knowledge_point": "理解5以内数的组成与分解",
+      "options": [
+        "1",
+        "4",
+        "2",
+        "3"
+      ],
+      "question": "4朵花分成两束，一束有2朵。另一束有几朵？",
+      "type": "choice",
+      "id": 19004,
+      "score": 10
+    },
+    {
+      "answer": "0+0，1+0，2+0",
+      "difficulty": 3,
+      "explanation": "这一组第二个数都是0，第一个数依次是0、1、2，得数也依次是0、1、2，符合两个要求。",
+      "knowledge_point": "理解加法和减法的含义并列式计算",
+      "options": [
+        "0+0，0+1，0+2",
+        "0+0，2+0，1+0",
+        "1+0，2+0，3+0",
+        "0+0，1+0，2+0"
+      ],
+      "question": "整理加法卡片：第二个数都是0，得数按0、1、2的顺序排列。哪组符合要求？",
+      "type": "choice",
+      "id": 19005,
+      "score": 10
+    },
+    {
+      "answer": "2",
+      "difficulty": 2,
+      "explanation": "3辆再添2辆是5辆，所以还要放2辆。",
+      "knowledge_point": "解决5以内的简单加减问题",
+      "options": [],
+      "question": "停车位上有3辆玩具车。要放满5辆，还要放几辆？",
+      "type": "calculation",
+      "id": 19006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

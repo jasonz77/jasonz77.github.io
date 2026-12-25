@@ -1,0 +1,96 @@
+{
+  "id": "english-g5up-u3-kp7",
+  "title": "饮食意愿表达",
+  "bookId": "english-g5up",
+  "unitNumber": 3,
+  "unitTitle": "What would you like?",
+  "kpIndex": 6,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "eat 是“吃”，drink 是“喝”。What would you like to eat? 是询问对方想吃什么。",
+      "knowledge_point": "饮食意愿表达",
+      "options": [],
+      "question": "What would you like to eat? 是询问别人想喝什么。",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "What would you like to drink? 意为“你想喝什么？”，答语可用 I'd like some milk.",
+      "knowledge_point": "饮食意愿表达",
+      "options": [
+        "A. I'd like some rice.",
+        "B. I'd like some milk.",
+        "C. I like to read."
+      ],
+      "question": "别人问你“What would you like to drink?”，你可以怎样回答？",
+      "score": 2,
+      "type": "choice",
+      "id": 55
+    },
+    {
+      "answer": "I'd like some apples.",
+      "difficulty": 1,
+      "explanation": "I'd like 是 I would like 的缩写，表示“我想要”；apples 是“苹果”。",
+      "knowledge_point": "饮食意愿表达",
+      "options": [],
+      "question": "补全句子：What would you like to eat? — ______",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 56
+    },
+    {
+      "answer": "A",
+      "difficulty": 2,
+      "explanation": "问句询问想吃什么，I'd like some noodles. 表示“我想吃一些面条”，回答恰当。",
+      "knowledge_point": "饮食意愿表达",
+      "options": [
+        "A. I'd like some noodles.",
+        "B. I'd like some juice.",
+        "C. I can swim."
+      ],
+      "question": "选择合适的句子完成对话：— What would you like to eat? — ______",
+      "score": 2,
+      "type": "choice",
+      "id": 57
+    },
+    {
+      "answer": "drink",
+      "difficulty": 2,
+      "explanation": "juice 是果汁，是饮料；询问想喝什么要用 What would you like to drink?",
+      "knowledge_point": "饮食意愿表达",
+      "options": [],
+      "question": "填空：What would you like to ______? — I'd like some juice.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 58
+    },
+    {
+      "answer": "What would you like to eat?",
+      "difficulty": 2,
+      "explanation": "“你想吃什么？”可以表达为 What would you like to eat?。",
+      "knowledge_point": "饮食意愿表达",
+      "options": [],
+      "question": "用英语写出“你想吃什么？”。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 59
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 eat（吃）和 drink（喝）混淆。",
+      "回答 What would you like...? 时，只说食物名称，忘记使用 I'd like...。",
+      "把 would like 误解为询问过去的意愿。"
+    ],
+    "core_concept": "用 What would you like to eat/drink? 询问别人想吃或想喝什么；可以用 I'd like... 或 I would like... 表达自己的意愿。",
+    "key_formula": "What would you like to eat/drink? — I'd like + 食物/饮料. 其中 I'd 是 I would 的缩写。",
+    "point": "饮食意愿表达",
+    "tips": "eat 表示“吃”，常接米饭、水果等食物；drink 表示“喝”，常接水、牛奶等饮料。礼貌地询问或回答时可以使用 would like。"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": "english-g5down-u4-kp14",
+  "title": "基数词与序数词",
+  "bookId": "english-g5down",
+  "unitNumber": 4,
+  "unitTitle": "When is the art show?",
+  "kpIndex": 13,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "three; third",
+      "difficulty": 2,
+      "explanation": "第一空表示数量，用基数词 three；第二空表示顺序，用序数词 third。",
+      "knowledge_point": "基数词与序数词",
+      "options": [
+        "three; three",
+        "third; third",
+        "three; third",
+        "third; three"
+      ],
+      "question": "I have ______ pens. The ______ one is blue.",
+      "score": 5,
+      "type": "choice",
+      "id": 11
+    },
+    {
+      "answer": "four",
+      "difficulty": 1,
+      "explanation": "句子询问苹果的数量“How many”，应使用基数词 four。",
+      "knowledge_point": "基数词与序数词",
+      "options": [
+        "four",
+        "fourth",
+        "the four",
+        "the fourth"
+      ],
+      "question": "How many apples are there? There are ______ apples.",
+      "score": 5,
+      "type": "choice",
+      "id": 92
+    },
+    {
+      "answer": "second",
+      "difficulty": 2,
+      "explanation": "表示排在第二位，用序数词 second；序数词前通常加 the。",
+      "knowledge_point": "基数词与序数词",
+      "options": [
+        "two",
+        "second",
+        "twoth",
+        "the two"
+      ],
+      "question": "Amy is the ______ girl in the line.",
+      "score": 5,
+      "type": "choice",
+      "id": 93
+    },
+    {
+      "answer": "fifth",
+      "difficulty": 2,
+      "explanation": "five 的序数词是 fifth，表示第五层。",
+      "knowledge_point": "基数词与序数词",
+      "options": [
+        "five",
+        "fiveth",
+        "fifth",
+        "fifteen"
+      ],
+      "question": "Our classroom is on the ______ floor.",
+      "score": 5,
+      "type": "choice",
+      "id": 94
+    },
+    {
+      "answer": "True",
+      "difficulty": 1,
+      "explanation": "seven 表示数量，是基数词；seventh 表示顺序，是序数词。",
+      "knowledge_point": "基数词与序数词",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "“Seven”表示数量，“seventh”表示顺序。",
+      "score": 5,
+      "type": "true_false",
+      "id": 95
+    },
+    {
+      "answer": "first",
+      "difficulty": 2,
+      "explanation": "one 的序数词是不规则变化 first，表示第一名。",
+      "knowledge_point": "基数词与序数词",
+      "options": [],
+      "question": "Tom won the race and came in ______ place.（用 one 的序数词填空）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 96
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "表示数量时误用序数词，如说 three books，而不是 third books。",
+      "表示顺序或名次时误用基数词，如说 the three book，而不是 the third book。",
+      "序数词前常漏掉定冠词 the。",
+      "容易拼错常见序数词，如 first、second、third、fifth、ninth、twelfth。"
+    ],
+    "core_concept": "基数词表示数量，回答“How many?”；序数词表示顺序或名次，回答“Which one?”。序数词常放在名词前，前面通常加 the。",
+    "key_formula": "基数词 + 可数名词复数，表示数量；the + 序数词 + 名词，表示顺序或名次。",
+    "point": "基数词与序数词",
+    "tips": "记住常见变化：one—first，two—second，three—third；大多数序数词在基数词后加 -th，如 four—fourth、six—sixth；five—fifth、eight—eighth、nine—ninth、twelve—twelfth 有拼写变化。表示日期、楼层或比赛名次时，常用序数词。"
+  }
+}

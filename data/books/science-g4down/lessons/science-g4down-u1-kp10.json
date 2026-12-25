@@ -1,0 +1,98 @@
+{
+  "id": "science-g4down-u1-kp10",
+  "title": "种子的传播",
+  "bookId": "science-g4down",
+  "unitNumber": 1,
+  "unitTitle": "植物的生长变化",
+  "kpIndex": 9,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "凤仙花的果实成熟后会裂开，把种子弹出去，这属于自体弹射传播。",
+      "knowledge_point": "种子的传播",
+      "options": [],
+      "question": "凤仙花的果实成熟后会自动爆裂，将种子弹射出去。",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "A",
+      "difficulty": 1,
+      "explanation": "蒲公英的种子轻小，带有像小伞一样的冠毛，容易随风飘散。",
+      "knowledge_point": "种子的传播",
+      "options": [
+        "A. 风力传播",
+        "B. 水力传播",
+        "C. 动物传播",
+        "D. 自体弹射传播"
+      ],
+      "question": "蒲公英的种子常借助什么传播到远处？",
+      "score": 2,
+      "type": "choice",
+      "id": 72
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "莲的果实和种子能够在水中漂浮，随水流到其他地方，这属于水力传播。",
+      "knowledge_point": "种子的传播",
+      "options": [],
+      "question": "莲的果实可以借助水流传播。",
+      "score": 2,
+      "type": "true_false",
+      "id": 73
+    },
+    {
+      "answer": "钩刺",
+      "difficulty": 2,
+      "explanation": "苍耳果实表面有钩刺，容易挂在动物的皮毛或人的衣物上，被带到别处。",
+      "knowledge_point": "种子的传播",
+      "options": [],
+      "question": "苍耳的果实容易挂在动物的皮毛上，主要是因为它表面有许多______。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 74
+    },
+    {
+      "answer": "C",
+      "difficulty": 2,
+      "explanation": "许多植物的果实被动物吃下后，种子可能随动物移动，并在别处排出；也有种子会粘在动物身上，从而传播。",
+      "knowledge_point": "种子的传播",
+      "options": [
+        "A. 种子都能自己走到远处",
+        "B. 所有种子都靠风传播",
+        "C. 动物可以帮助一些种子传播",
+        "D. 种子离开母株后一定能发芽"
+      ],
+      "question": "下面关于种子传播的说法，正确的是哪一项？",
+      "score": 2,
+      "type": "choice",
+      "id": 75
+    },
+    {
+      "answer": "水力传播",
+      "difficulty": 3,
+      "explanation": "莲蓬和莲子能够漂浮在水面上，随水流移动，因此莲的种子可以借水传播。",
+      "knowledge_point": "种子的传播",
+      "options": [],
+      "question": "莲的果实和种子能漂浮在水面上，随水流移动。这种传播方式叫什么？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 76
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为所有种子都靠风传播；其实种子还可以靠水、动物或果实自身弹射传播。",
+      "把果实的传播方式和种子的传播方式分开记；很多时候是果实带着种子一起传播。",
+      "认为种子只要离开母株就一定能发芽；种子还需要适宜的水分、温度和空气等条件。"
+    ],
+    "core_concept": "植物不能像动物那样主动移动，种子和果实需要借助外力离开母株，传播到其他地方。常见方式有风力传播、水力传播、动物传播，以及果实成熟后自行弹射传播。",
+    "key_formula": "种子传播方式＝风力传播、水力传播、动物传播、自体弹射传播",
+    "point": "种子的传播",
+    "tips": "观察种子或果实的外形，思考它适合怎样移动：轻小、有绒毛或翅的常借风传播；能漂浮的可能借水传播；有钩刺、黏液或肉质果实的常与动物有关；成熟后会裂开或卷曲的可能自行弹射。"
+  }
+}

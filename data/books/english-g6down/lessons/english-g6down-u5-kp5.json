@@ -1,0 +1,93 @@
+{
+  "id": "english-g6down-u5-kp5",
+  "title": "冠词搭配",
+  "bookId": "english-g6down",
+  "unitNumber": 5,
+  "unitTitle": "Recycle & Review",
+  "kpIndex": 4,
+  "kpTotal": 15,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "eraser 开头发元音音素，表示“一个橡皮”时用 an eraser。",
+      "knowledge_point": "冠词搭配",
+      "options": [],
+      "question": "在单词 'eraser' 前面表示 '一个' 时，应该用 'a'。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "an; some",
+      "difficulty": 1,
+      "explanation": "apple 开头发元音音素，用 an；milk 是不可数名词，表示一些牛奶时用 some。",
+      "knowledge_point": "冠词搭配",
+      "options": [
+        "a; some",
+        "an; some",
+        "an; a",
+        "a; a"
+      ],
+      "question": "I would like ____ apple and ____ milk.",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "an",
+      "difficulty": 1,
+      "explanation": "orange 开头发元音音素，前面用 an。",
+      "knowledge_point": "冠词搭配",
+      "options": [],
+      "question": "There is ____ orange on the table.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 18
+    },
+    {
+      "answer": "a",
+      "difficulty": 1,
+      "explanation": "book 开头发辅音音素，表示“一个”时用 a。",
+      "knowledge_point": "冠词搭配",
+      "options": [],
+      "question": "I have ____ book.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 47
+    },
+    {
+      "answer": "some",
+      "difficulty": 1,
+      "explanation": "water 是不可数名词，表示一些水时用 some。",
+      "knowledge_point": "冠词搭配",
+      "options": [],
+      "question": "There is ____ water in the glass.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 48
+    },
+    {
+      "answer": "an",
+      "difficulty": 2,
+      "explanation": "hour 的 h 不发音，单词开头发元音音素，因此用 an。",
+      "knowledge_point": "冠词搭配",
+      "options": [],
+      "question": "We waited for ____ hour.",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 49
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "误以为 a 或 an 只由单词的首字母决定；应根据单词开头的发音来选择。",
+      "在不可数名词前误用 a 或 an；如表示一些牛奶，应说 some milk。",
+      "忘记首次提到的单数可数名词通常需要冠词或其他限定词。"
+    ],
+    "core_concept": "冠词常用于名词前。a 和 an 都表示“一个”，用于单数可数名词前：后接辅音音素开头的词通常用 a，后接元音音素开头的词通常用 an。some 可用于表示“一些”，常放在可数名词复数或不可数名词前。",
+    "key_formula": "a + 辅音音素开头的单数可数名词；an + 元音音素开头的单数可数名词；some + 可数名词复数或不可数名词",
+    "point": "冠词搭配",
+    "tips": "判断用 a 还是 an 时，重点听单词开头的音，而不是只看首字母。例如，eraser 和 apple 开头发元音音素，用 an；book 开头发辅音音素，用 a。milk 是不可数名词，表示一些牛奶时用 some。"
+  }
+}

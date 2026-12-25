@@ -1,0 +1,182 @@
+{
+  "id": "english-g5up-u2-kp1",
+  "title": "星期与课程安排词汇",
+  "bookId": "english-g5up",
+  "unitNumber": 2,
+  "unitTitle": "My week",
+  "kpIndex": 0,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "Monday 是星期一。",
+      "knowledge_point": "星期与课程安排词汇",
+      "options": [],
+      "question": "'Monday' 的中文意思是“星期一”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "Thursday 是星期四，Friday 是星期五，因此 Thursday 在 Friday 之前。",
+      "knowledge_point": "星期与课程安排词汇",
+      "options": [],
+      "question": "'Thursday' 在 'Friday' 之后。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "Weekend 意为周末，通常指 Saturday 和 Sunday。",
+      "knowledge_point": "星期与课程安排词汇",
+      "options": [],
+      "question": "'Weekend' 的意思是“周末”，包含周六和周日。",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "Wednesday",
+      "difficulty": 1,
+      "explanation": "星期顺序是 Tuesday、Wednesday、Thursday，所以周二和周四之间是周三。",
+      "knowledge_point": "星期与课程安排词汇",
+      "options": [
+        "Monday",
+        "Wednesday",
+        "Friday",
+        "Saturday"
+      ],
+      "question": "Which day is between Tuesday and Thursday?",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "to",
+      "difficulty": 1,
+      "explanation": "句型 It's time to + 动词原形，表示“到做某事的时间了”。",
+      "knowledge_point": "星期与课程安排词汇",
+      "options": [
+        "on",
+        "to",
+        "for",
+        "at"
+      ],
+      "question": "It's 7:00 a.m. It's time ______ get up.",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "on",
+      "difficulty": 1,
+      "explanation": "表示在具体某一天做某事，星期前通常用介词 on。",
+      "knowledge_point": "星期与课程安排词汇",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "to"
+      ],
+      "question": "I have PE and music ______ Wednesdays.",
+      "score": 5,
+      "type": "choice",
+      "id": 12
+    },
+    {
+      "answer": "weekend",
+      "difficulty": 2,
+      "explanation": "Saturday and Sunday 合称 the weekend，意为周末。",
+      "knowledge_point": "星期与课程安排词汇",
+      "options": [
+        "week",
+        "days",
+        "weekend",
+        "weekends"
+      ],
+      "question": "Saturday and Sunday are the ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "Monday",
+      "difficulty": 1,
+      "explanation": "一周的顺序中，Sunday（星期日）之后是 Monday（星期一）。星期名称首字母要大写。",
+      "knowledge_point": "星期与课程安排词汇",
+      "options": [],
+      "question": "The day after Sunday is ______.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 16
+    },
+    {
+      "answer": "art",
+      "difficulty": 1,
+      "explanation": "Drawing（画画）与 art class（美术课）相关。",
+      "knowledge_point": "星期与课程安排词汇",
+      "options": [],
+      "question": "I have an ______ class today. I like drawing.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 17
+    },
+    {
+      "answer": "A-3,B-1,C-4,D-2",
+      "difficulty": 1,
+      "explanation": "Tuesday—星期二，Friday—星期五，Saturday—星期六，Sunday—星期日。",
+      "knowledge_point": "星期与课程安排词汇",
+      "options": [
+        "Tuesday",
+        "Friday",
+        "Saturday",
+        "Sunday",
+        "星期五",
+        "星期日",
+        "星期二",
+        "星期六"
+      ],
+      "question": "将下列英文单词与对应的中文意思连线。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 20
+    },
+    {
+      "answer": "A-3,B-1,C-4,D-2",
+      "difficulty": 2,
+      "explanation": "wash my clothes—洗我的衣服，watch TV—看电视，do homework—做作业，play football—踢足球。",
+      "knowledge_point": "星期与课程安排词汇",
+      "options": [
+        "wash my clothes",
+        "watch TV",
+        "do homework",
+        "play football",
+        "看电视",
+        "踢足球",
+        "洗我的衣服",
+        "做作业"
+      ],
+      "question": "将下列短语与对应的中文意思连线。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 21
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "容易混淆 Thursday（星期四）和 Tuesday（星期二）的拼写与顺序。",
+      "星期名称首字母要大写，如 Monday、Wednesday。",
+      "具体星期前通常用 on，如 on Fridays；表示“到做某事的时间了”可用 It's time to do something。",
+      "课程名称中 art 表示美术，PE 表示体育，music 表示音乐。"
+    ],
+    "core_concept": "学习星期名称、周末、常见课程名称和课程安排表达，并能在简单句子中使用。",
+    "key_formula": "星期名称：Monday、Tuesday、Wednesday、Thursday、Friday、Saturday、Sunday；周末：the weekend；具体星期前常用 on；It's time to + 动词原形。",
+    "point": "星期与课程安排词汇",
+    "tips": "按顺序记忆星期名称，并结合课程表练习句型：I have English on Monday.（我星期一有英语课。）"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "english-g4up-u5-kp12",
+  "title": "餐具用法搭配",
+  "bookId": "english-g4up",
+  "unitNumber": 5,
+  "unitTitle": "Dinner's ready",
+  "kpIndex": 11,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "knife",
+      "difficulty": 2,
+      "explanation": "cut 意为“切”，切牛肉要用 knife（刀）。",
+      "knowledge_point": "餐具用法搭配",
+      "options": [
+        "spoon",
+        "bowl",
+        "fork",
+        "knife"
+      ],
+      "question": "Use the ___ to cut the beef.",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "spoon",
+      "difficulty": 1,
+      "explanation": "eat soup 意为“喝汤”，通常用 spoon（勺子）。",
+      "knowledge_point": "餐具用法搭配",
+      "options": [
+        "spoon",
+        "knife",
+        "fork",
+        "bowl"
+      ],
+      "question": "I eat soup with a ___.",
+      "score": 5,
+      "type": "choice",
+      "id": 81
+    },
+    {
+      "answer": "fork",
+      "difficulty": 1,
+      "explanation": "叉子用来叉取食物，所以吃意大利面可以用 fork。",
+      "knowledge_point": "餐具用法搭配",
+      "options": [
+        "bowl",
+        "fork",
+        "spoon",
+        "knife"
+      ],
+      "question": "Use a ___ to pick up the noodles.",
+      "score": 5,
+      "type": "choice",
+      "id": 82
+    },
+    {
+      "answer": "bowl",
+      "difficulty": 1,
+      "explanation": "bowl 是“碗”，可以用来盛汤。",
+      "knowledge_point": "餐具用法搭配",
+      "options": [
+        "fork",
+        "knife",
+        "bowl",
+        "spoon"
+      ],
+      "question": "Put the soup in a ___.",
+      "score": 5,
+      "type": "choice",
+      "id": 83
+    },
+    {
+      "answer": "true",
+      "difficulty": 1,
+      "explanation": "spoon 意为“勺子”，可以用来吃冰淇淋。",
+      "knowledge_point": "餐具用法搭配",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "We can use a spoon to eat ice cream.",
+      "score": 5,
+      "type": "true_false",
+      "id": 84
+    },
+    {
+      "answer": "fork",
+      "difficulty": 2,
+      "explanation": "fork 是“叉子”，用来叉取食物；句中需要填写餐具名称。",
+      "knowledge_point": "餐具用法搭配",
+      "options": [],
+      "question": "Use a ___ to eat a piece of cake.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 85
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 fork（叉子）和 knife（刀）混淆：叉子用来叉取食物，刀用来切食物。",
+      "把 spoon（勺子）和 bowl（碗）混淆：勺子用来舀或喝，碗用来盛食物。",
+      "忽略句子中的动作词，如 cut（切）、eat（吃）、drink（喝）和 serve（盛、分）。"
+    ],
+    "core_concept": "根据用餐时的动作和食物，选择合适的餐具。knife 用来切食物，fork 用来叉取食物，spoon 用来舀汤或吃较软的食物，bowl 用来盛汤或其他食物。",
+    "key_formula": "动作或用途 + 合适的餐具：cut → knife；pick up food → fork；eat soup → spoon；hold soup/food → bowl。",
+    "point": "餐具用法搭配",
+    "tips": "先找句子里的动作词，再判断需要哪种餐具。例如，cut 提示用 knife；eat soup 提示用 spoon；如果句子说盛放汤或食物，通常选择 bowl。"
+  }
+}

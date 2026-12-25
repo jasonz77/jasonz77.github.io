@@ -1,0 +1,94 @@
+{
+  "id": "g2up-54-qingdao-u10-kp2",
+  "title": "表内乘除法",
+  "bookId": "g2up-54-qingdao",
+  "unitNumber": 10,
+  "unitTitle": "十 过年——总复习",
+  "kpIndex": 1,
+  "kpTotal": 12,
+  "questions": [
+    {
+      "answer": "63",
+      "difficulty": 1,
+      "explanation": "根据口诀七九六十三，7×9=63。",
+      "knowledge_point": "表内乘除法",
+      "options": [],
+      "question": "计算7×9。",
+      "type": "calculation",
+      "id": 100007,
+      "score": 10
+    },
+    {
+      "answer": "7",
+      "difficulty": 1,
+      "explanation": "根据口诀六七四十二，42÷6=7。",
+      "knowledge_point": "表内乘除法",
+      "options": [],
+      "question": "计算42÷6。",
+      "type": "calculation",
+      "id": 100008,
+      "score": 10
+    },
+    {
+      "answer": "0",
+      "difficulty": 1,
+      "explanation": "0乘7得0。",
+      "knowledge_point": "表内乘除法",
+      "options": [],
+      "question": "计算0×7。",
+      "type": "calculation",
+      "id": 100009,
+      "score": 10
+    },
+    {
+      "answer": "0",
+      "difficulty": 1,
+      "explanation": "除数6不是0，0÷6=0。",
+      "knowledge_point": "表内乘除法",
+      "options": [],
+      "question": "计算0÷6。",
+      "type": "calculation",
+      "id": 100010,
+      "score": 10
+    },
+    {
+      "answer": "7",
+      "difficulty": 1,
+      "explanation": "一个数除以1仍得这个数，所以7÷1=7。",
+      "knowledge_point": "表内乘除法",
+      "options": [],
+      "question": "计算7÷1。",
+      "type": "calculation",
+      "id": 100011,
+      "score": 10
+    },
+    {
+      "answer": "6×4",
+      "difficulty": 2,
+      "explanation": "6+6+6+6是4个6相加，表示为6×4。6+4是两个数相加，6×3只有3个6，4×4是4个4，均不符合。",
+      "knowledge_point": "表内乘除法",
+      "options": [
+        "6×4",
+        "4×4",
+        "6+4",
+        "6×3"
+      ],
+      "question": "下面哪个算式能表示6+6+6+6？",
+      "type": "choice",
+      "id": 100012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "记错口诀，导致积或商错误。",
+      "把乘法中的两个因数相加来求积。",
+      "求商时，没有想除数乘几等于被除数。",
+      "混淆0与1在乘除法中的计算结果。"
+    ],
+    "core_concept": "乘法可以表示几个相同加数的和，表内乘法用乘法口诀求积。表内除法可以想相应的乘法口诀求商。例如3×7=21，可以得到21÷3=7和21÷7=3。0乘一个数得0，0除以非0数得0；一个数乘1或除以1，结果仍是这个数。除数不能是0。",
+    "key_formula": "每份数×份数=总数；总数÷份数=每份数；总数÷每份数=份数。",
+    "point": "表内乘除法",
+    "tips": "计算乘法先想口诀，计算除法想“除数乘几等于被除数”。遇到0或1时，先辨认运算符号，再计算。"
+  }
+}

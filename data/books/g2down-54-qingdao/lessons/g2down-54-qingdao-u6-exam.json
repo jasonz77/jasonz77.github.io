@@ -1,0 +1,88 @@
+{
+  "id": "g2down-54-qingdao-u6-exam",
+  "title": "第 6 单元挑战",
+  "bookId": "g2down-54-qingdao",
+  "unitNumber": 6,
+  "unitTitle": "六 动物趣闻——克、千克、吨的认识",
+  "kpIndex": 10,
+  "kpTotal": 10,
+  "questions": [
+    {
+      "answer": "8克",
+      "difficulty": 1,
+      "explanation": "g表示克，所以8g读作8克；其余三项的单位或数值均不符合标识。",
+      "knowledge_point": "克的认识",
+      "options": [
+        "8克",
+        "8千克",
+        "8吨",
+        "80克"
+      ],
+      "question": "一个小物品的质量标签写着“8g”，它的质量是多少？",
+      "type": "choice",
+      "id": 69001,
+      "score": 10
+    },
+    {
+      "answer": "2800",
+      "difficulty": 2,
+      "explanation": "两箱货物重800×2=1600千克，另外三箱重400×3=1200千克，合计1600+1200=2800千克。",
+      "knowledge_point": "质量计算与实际问题",
+      "options": [],
+      "question": "一批货物中，2箱每箱重800千克，另外3箱每箱重400千克。这批货物一共重多少千克？答案以千克为单位，只写整数。",
+      "type": "calculation",
+      "id": 69002,
+      "score": 10
+    },
+    {
+      "answer": "3千克",
+      "difficulty": 1,
+      "explanation": "kg是千克的符号，显示3kg表示质量为3千克。",
+      "knowledge_point": "千克的认识",
+      "options": [
+        "3千克",
+        "3克",
+        "30千克",
+        "3吨"
+      ],
+      "question": "电子秤已清零，放上一袋土豆后显示“3kg”。这袋土豆重多少？",
+      "type": "choice",
+      "id": 69003,
+      "score": 10
+    },
+    {
+      "answer": "27",
+      "difficulty": 2,
+      "explanation": "特价部分需4×2=8元，普通价部分需7×2=14元，再加配送费5元，共8+14+5=27元。",
+      "knowledge_point": "按质量购物",
+      "options": [],
+      "question": "某店大米普通价每千克7元，特价每千克4元，每人最多买2千克特价米，其余按普通价购买。小方买4千克，买满特价限额，另付配送费5元，一共支付多少元？答案以元为单位，只写整数。",
+      "type": "calculation",
+      "id": 69004,
+      "score": 10
+    },
+    {
+      "answer": "5",
+      "difficulty": 2,
+      "explanation": "1吨=1000千克。200×5=1000，所以需要5箱。",
+      "knowledge_point": "吨的认识",
+      "options": [],
+      "question": "每箱货物重200千克，多少箱这样的货物合起来正好重1吨？答案以箱为单位，只写整数。",
+      "type": "calculation",
+      "id": 69005,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "猜测后说“猜得重了一点”，只能说明实际质量比猜测值小一些，不能确定恰好少1千克。",
+      "knowledge_point": "称量实践与猜体重",
+      "options": [],
+      "question": "猜一袋物品的质量时，小华猜8千克，得到的反馈是“你猜得重了一点”。因此可以确定这袋物品恰好重7千克。",
+      "type": "true_false",
+      "id": 69006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

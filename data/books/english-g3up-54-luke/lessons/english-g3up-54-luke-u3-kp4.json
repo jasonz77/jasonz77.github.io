@@ -1,0 +1,109 @@
+{
+  "id": "english-g3up-54-luke-u3-kp4",
+  "title": "Again, please!",
+  "bookId": "english-g3up-54-luke",
+  "unitNumber": 3,
+  "unitTitle": "Unit 3 Family",
+  "kpIndex": 3,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "This is my father. He’s a doctor.",
+      "difficulty": 2,
+      "explanation": "father表示父亲，He’s用于男性，doctor表示医生；其他选项分别把代词、职业或亲属称谓改错了。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "This is my father. She’s a doctor.",
+        "This is my father. He’s a doctor.",
+        "This is my father. He’s a teacher.",
+        "This is my brother. He’s a doctor."
+      ],
+      "question": "小林的爸爸是一位医生。小林要介绍“这是我的爸爸。他是一位医生”，应说哪一组句子？",
+      "type": "choice",
+      "id": 30019,
+      "score": 10
+    },
+    {
+      "answer": "This is my grandma. She’s a teacher.",
+      "difficulty": 2,
+      "explanation": "grandma对应奶奶，She’s用于女性，teacher对应教师；其余选项分别改变了人物、性别指代或职业。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "This is my grandpa. He’s a teacher.",
+        "This is my grandma. He’s a teacher.",
+        "This is my grandma. She’s a farmer.",
+        "This is my grandma. She’s a teacher."
+      ],
+      "question": "小宁的奶奶是一位教师。小宁要用两句话介绍奶奶及其职业，哪一组完全符合这些信息？",
+      "type": "choice",
+      "id": 30020,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "第一句介绍弟弟，第二句中的He指这位弟弟，doctor表示医生，两句衔接正确。",
+      "knowledge_point": "Again, please!",
+      "options": [],
+      "question": "判断：“This is my brother. He’s a doctor.”可以表示“这是我的弟弟。他是一位医生”。",
+      "type": "true_false",
+      "id": 30021,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "第一句介绍姐姐，是女性；第二句应使用She’s，而不是He’s。",
+      "knowledge_point": "Again, please!",
+      "options": [],
+      "question": "判断：介绍“这是我的姐姐。她是一位教师”，可以说“This is my sister. He’s a teacher.”。",
+      "type": "true_false",
+      "id": 30022,
+      "score": 10
+    },
+    {
+      "answer": "family",
+      "difficulty": 1,
+      "explanation": "family表示家庭，符合介绍整个家庭的意思；father、mother、grandpa分别只表示一位家庭成员。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "father",
+        "mother",
+        "family",
+        "grandpa"
+      ],
+      "question": "小安要表达“这是我的家庭”，在“This is my ____.”中应填哪个词？",
+      "type": "choice",
+      "id": 30023,
+      "score": 10
+    },
+    {
+      "answer": "爸爸妈妈，我爱你们！",
+      "difficulty": 2,
+      "explanation": "Father and mother指爸爸妈妈，I love you表示“我爱你们”；其他选项改变了人物或意思。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "爸爸妈妈，我爱你们！",
+        "这是我的爷爷奶奶。",
+        "我的爸爸是一位教师。",
+        "我的妈妈是一位医生。"
+      ],
+      "question": "认读句子“Father and mother, I love you!”时，哪一项准确表达了它的意思？",
+      "type": "choice",
+      "id": 30024,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只介绍亲属关系，遗漏题目要求介绍的职业。",
+      "介绍妈妈或奶奶时误用He’s，介绍爸爸或爷爷时误用She’s。",
+      "把teacher、doctor、farmer混淆，或在本单元职业句中漏掉a。",
+      "把family理解为某一个家庭成员，而不是家庭。"
+    ],
+    "core_concept": "本课综合复习家庭成员及职业介绍，不另设新语法。先用“This is my …”说明亲属关系，再用“He’s a …”或“She’s a …”说明这位家人的职业。复习mother、father、sister、brother、grandpa、grandma以及teacher、doctor、farmer。用“This is my family.”介绍自己的家庭。Fun time通过“Father and mother, I love you!”中有关词语的首字母联系family，理解关爱家人的主题。",
+    "key_formula": "This is my + 家庭成员称谓. He’s a + 职业名词. She’s a + 职业名词.",
+    "point": "Again, please!",
+    "tips": "连续介绍时，两句话要指向同一位家人。例如“This is my grandma. She’s a teacher.”先说关系，再说职业。职业应根据已提供的信息表达，不能仅凭亲属称谓猜测。Fun time是认读活动，不必把字母联系当作新语法背诵。"
+  }
+}

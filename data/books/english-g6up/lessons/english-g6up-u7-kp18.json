@@ -1,0 +1,106 @@
+{
+  "id": "english-g6up-u7-kp18",
+  "title": "语音与停顿",
+  "bookId": "english-g6up",
+  "unitNumber": 7,
+  "unitTitle": "Recycle & Summary",
+  "kpIndex": 17,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "First, V go to the bookstore.",
+      "difficulty": 3,
+      "explanation": "First 是句首的顺序词，后面逗号提示稍作停顿，因此这里的停顿较自然。",
+      "knowledge_point": "语音与停顿",
+      "options": [
+        "Wait V for the V green light.",
+        "I want V to go V to the V cinema.",
+        "First, V go to the bookstore.",
+        "Turn V left V at the V light."
+      ],
+      "question": "Which sentence has a natural pause (V)?",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "Then,",
+      "difficulty": 1,
+      "explanation": "Then 表示接下来的步骤，放在句首时常在逗号处稍作停顿。",
+      "knowledge_point": "语音与停顿",
+      "options": [],
+      "question": "Fill in the blank: ______, we wash our hands before lunch.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 112
+    },
+    {
+      "answer": "True",
+      "difficulty": 1,
+      "explanation": "逗号处通常稍作停顿，帮助听者分清句子的层次。",
+      "knowledge_point": "语音与停顿",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "True or False: When reading aloud, we usually pause briefly at a comma.",
+      "score": 5,
+      "type": "true_false",
+      "id": 113
+    },
+    {
+      "answer": "I want to read a book.",
+      "difficulty": 2,
+      "explanation": "“want to read a book”是意思紧密相连的部分，不应在“want”和“to”之间随意停顿。选项A没有在紧密相连的词组中间标出停顿；其他选项分别在不自然的位置标出了停顿。",
+      "knowledge_point": "语音与停顿",
+      "options": [
+        "I want to read a book.",
+        "I want / to read a book.",
+        "I want to read / a book.",
+        "I want to / read a book."
+      ],
+      "question": "朗读句子“I want to read a book.”时，哪种停顿方式最自然？符号“/”表示稍作停顿。",
+      "score": 5,
+      "type": "choice",
+      "id": 114
+    },
+    {
+      "answer": "First, / we go to school. / Then, / we have class.",
+      "difficulty": 2,
+      "explanation": "First 和 Then 后的逗号可以提示轻微停顿；两个完整的小句之间也可以稍作停顿。",
+      "knowledge_point": "语音与停顿",
+      "options": [],
+      "question": "Add slashes (/) to show natural pauses: First, we go to school. Then, we have class.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 115
+    },
+    {
+      "answer": "Turn left at the light.",
+      "difficulty": 2,
+      "explanation": "Turn left 和 at the light 都是紧密相连的词组，通常不在词组内部停顿。",
+      "knowledge_point": "语音与停顿",
+      "options": [
+        "Turn V left at the light.",
+        "Turn left V at the light.",
+        "Turn left at V the light.",
+        "Turn left at the light."
+      ],
+      "question": "Which option reads the instruction most naturally, with no unnecessary pause (V)?",
+      "score": 5,
+      "type": "choice",
+      "id": 116
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把句子中的每个单词都读成彼此分开的；",
+      "忽略逗号、句首连接词或意群边界处的停顿；",
+      "在不该停顿的短语中间停顿，使意思不连贯。"
+    ],
+    "core_concept": "朗读英语时，要根据标点、意群和句子结构安排停顿。逗号处通常稍作停顿；句首的连接词或顺序词（如 First、Then）后常可稍作停顿；意义紧密相连的词组中间通常不停顿。停顿要自然，不宜过长。",
+    "key_formula": "自然停顿 ≈ 标点提示 + 意群边界；紧密相连的短语内部通常不停顿。",
+    "point": "语音与停顿",
+    "tips": "朗读前先找逗号和表示顺序的词，再按意思把句子分成小组。读一遍并听听是否把紧密相连的词拆开了。"
+  }
+}

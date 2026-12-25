@@ -1,0 +1,98 @@
+{
+  "id": "g3up-2026-u4-kp3",
+  "title": "乘数中间或末尾有0的乘法",
+  "bookId": "g3up-2026",
+  "unitNumber": 4,
+  "unitTitle": "多位数乘一位数",
+  "kpIndex": 2,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "0和任何数相乘都得0，所以0×6＝0。",
+      "knowledge_point": "乘数中间或末尾有0的乘法",
+      "options": [],
+      "question": "判断：0×6＝0。",
+      "type": "true_false",
+      "id": 40013,
+      "score": 10
+    },
+    {
+      "answer": "1008",
+      "difficulty": 2,
+      "explanation": "个位：4×2＝8；十位：0×2＝0；百位：5×2＝10，所以积是1008。中间的0不能漏写。",
+      "knowledge_point": "乘数中间或末尾有0的乘法",
+      "options": [],
+      "question": "计算：504×2＝？",
+      "type": "calculation",
+      "id": 40014,
+      "score": 10
+    },
+    {
+      "answer": "530",
+      "difficulty": 2,
+      "explanation": "个位：6×5＝30，写0进3；十位：0×5＋3＝3；百位：1×5＝5，所以积是530。",
+      "knowledge_point": "乘数中间或末尾有0的乘法",
+      "options": [],
+      "question": "计算：106×5＝？",
+      "type": "calculation",
+      "id": 40015,
+      "score": 10
+    },
+    {
+      "answer": "832",
+      "difficulty": 2,
+      "explanation": "个位：8×4＝32，写2进3；十位：0×4＋3＝3；百位：2×4＝8，所以积是832。",
+      "knowledge_point": "乘数中间或末尾有0的乘法",
+      "options": [
+        "820",
+        "802",
+        "832",
+        "812"
+      ],
+      "question": "竖式计算208×4，积是多少？",
+      "type": "choice",
+      "id": 40016,
+      "score": 10
+    },
+    {
+      "answer": "840",
+      "difficulty": 1,
+      "explanation": "280是28个十，28×3＝84，84个十就是840。",
+      "knowledge_point": "乘数中间或末尾有0的乘法",
+      "options": [],
+      "question": "计算：280×3＝？",
+      "type": "calculation",
+      "id": 40017,
+      "score": 10
+    },
+    {
+      "answer": "不对，积是360",
+      "difficulty": 2,
+      "explanation": "120是12个十，12×3＝36，36个十是360。小明漏掉了积末尾的0。",
+      "knowledge_point": "乘数中间或末尾有0的乘法",
+      "options": [
+        "不对，积是120",
+        "不对，积是360",
+        "不对，积是1200",
+        "对，积是36"
+      ],
+      "question": "小明说120×3＝36。这个结果对吗？如果不对，正确的积是多少？",
+      "type": "choice",
+      "id": 40018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "乘数中间有0时漏算该数位，或漏加前一位进来的数。",
+      "乘数末尾有0时，计算后忘记在积的末尾添上相应个数的0。",
+      "误以为多位数中只要含有0，乘积就一定是0。"
+    ],
+    "core_concept": "0和任何数相乘都得0。多位数中间有0时，仍要逐位计算并处理进位；末尾有0时，可以先算末尾0前面的数与一位数的积，再在所得数的末尾添上相应个数的0。",
+    "key_formula": "604×8＝4832；280×3＝28×3×10＝840",
+    "point": "乘数中间或末尾有0的乘法",
+    "tips": "中间的0不能漏算，还要加上前一位进来的数。末尾有0时，先算末尾0前面的数，再添上原来末尾相应个数的0。"
+  }
+}

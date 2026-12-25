@@ -1,0 +1,105 @@
+{
+  "id": "english-g3down-u4-kp17",
+  "title": "物品名称",
+  "bookId": "english-g3down",
+  "unitNumber": 4,
+  "unitTitle": "Where is my car?",
+  "kpIndex": 16,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "car",
+      "difficulty": 2,
+      "explanation": "car是“小汽车”。cap是“帽子”，cat是“猫”，can是“罐头；能”。",
+      "knowledge_point": "物品名称",
+      "options": [
+        "cap",
+        "cat",
+        "car",
+        "can"
+      ],
+      "question": "I have a new ___.（小汽车）",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "book",
+      "difficulty": 1,
+      "explanation": "book表示“书”，句意是“这是一本书”。",
+      "knowledge_point": "物品名称",
+      "options": [
+        "book",
+        "desk",
+        "bag",
+        "pen"
+      ],
+      "question": "This is a ___.（书）",
+      "score": 5,
+      "type": "choice",
+      "id": 106
+    },
+    {
+      "answer": "apple",
+      "difficulty": 1,
+      "explanation": "apple表示“苹果”。",
+      "knowledge_point": "物品名称",
+      "options": [
+        "ruler",
+        "apple",
+        "chair",
+        "ball"
+      ],
+      "question": "Which word means “苹果”?",
+      "score": 5,
+      "type": "choice",
+      "id": 107
+    },
+    {
+      "answer": "T",
+      "difficulty": 1,
+      "explanation": "pen是“钢笔；笔”，所以句子“我有一支笔”表达正确。",
+      "knowledge_point": "物品名称",
+      "options": [
+        "T",
+        "F"
+      ],
+      "question": "“I have a pen.”的意思是“我有一支笔”。",
+      "score": 5,
+      "type": "true_false",
+      "id": 108
+    },
+    {
+      "answer": "bag",
+      "difficulty": 2,
+      "explanation": "bag表示“包”，句意是“我的包是蓝色的”。",
+      "knowledge_point": "物品名称",
+      "options": [],
+      "question": "My ___ is blue.（包）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 109
+    },
+    {
+      "answer": "desk",
+      "difficulty": 2,
+      "explanation": "desk表示“书桌”，句意是“书桌上有一本书”。",
+      "knowledge_point": "物品名称",
+      "options": [],
+      "question": "There is a book on the ___.（书桌）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 110
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 car（小汽车）和 cap（帽子）混淆；读词时注意末尾字母。",
+      "物品名称前常用 a 或 an：如 a book、an apple。"
+    ],
+    "core_concept": "学习常见物品的英文名称，并能根据图片或中文提示认读、选择合适的单词。",
+    "key_formula": "a/an + 物品名称；如 a bag（一只包）、an egg（一个鸡蛋）。",
+    "point": "物品名称",
+    "tips": "先看清中文提示，再辨认单词的拼写和首字母；朗读时注意听音辨词。"
+  }
+}

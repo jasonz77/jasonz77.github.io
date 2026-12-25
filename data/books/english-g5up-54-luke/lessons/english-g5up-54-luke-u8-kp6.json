@@ -1,0 +1,114 @@
+{
+  "id": "english-g5up-54-luke-u8-kp6",
+  "title": "Task 6：My School Life",
+  "bookId": "english-g5up-54-luke",
+  "unitNumber": 8,
+  "unitTitle": "Review",
+  "kpIndex": 5,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "cooking room",
+      "difficulty": 1,
+      "explanation": "there指向前句中的cooking room，因此做蛋糕的地点是烹饪教室。",
+      "knowledge_point": "Task 6：My School Life",
+      "options": [
+        "basketball club",
+        "cooking room",
+        "gym",
+        "museum"
+      ],
+      "question": "杰克介绍：“There is a cooking room in my school. We can make cakes there.”这里there指哪个地点？",
+      "type": "choice",
+      "id": 80031,
+      "score": 10
+    },
+    {
+      "answer": "做运动",
+      "difficulty": 1,
+      "explanation": "do sports表示做运动；另外三项不符合给出的句子。",
+      "knowledge_point": "Task 6：My School Life",
+      "options": [
+        "做运动",
+        "做蛋糕",
+        "洗碗",
+        "买食物"
+      ],
+      "question": "杰克介绍：“There is a gym, too. We do sports in it.”学生在体育馆里做什么？",
+      "type": "choice",
+      "id": 80032,
+      "score": 10
+    },
+    {
+      "answer": "basketball",
+      "difficulty": 1,
+      "explanation": "原句明确说明最喜爱的运动是basketball；art是美术，另外两项是其他运动。",
+      "knowledge_point": "Task 6：My School Life",
+      "options": [
+        "basketball",
+        "football",
+        "swimming",
+        "art"
+      ],
+      "question": "杰克说：“My favourite sport is basketball.”他最喜爱的运动是什么？",
+      "type": "choice",
+      "id": 80033,
+      "score": 10
+    },
+    {
+      "answer": "art",
+      "difficulty": 1,
+      "explanation": "原句明确说明最喜爱的学科是art；不是英语、音乐或科学。",
+      "knowledge_point": "Task 6：My School Life",
+      "options": [
+        "English",
+        "science",
+        "music",
+        "art"
+      ],
+      "question": "杰克说：“My favourite subject is art. I like drawing pictures.”他最喜爱的学科是什么？",
+      "type": "choice",
+      "id": 80034,
+      "score": 10
+    },
+    {
+      "answer": "is; are",
+      "difficulty": 2,
+      "explanation": "a gym是单数名词短语，用is；two cooking rooms是复数名词短语，用are。",
+      "knowledge_point": "Task 6：My School Life",
+      "options": [
+        "is; are",
+        "are; is",
+        "is; is",
+        "are; are"
+      ],
+      "question": "依次选择正确的词：There ___ a gym in my school. There ___ two cooking rooms.",
+      "type": "choice",
+      "id": 80035,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "Sometimes表示有时，不表示每天。",
+      "knowledge_point": "Task 6：My School Life",
+      "options": [],
+      "question": "杰克说：“Sometimes we visit the museum.”判断正误：这句话说明他们每天都参观博物馆。",
+      "type": "true_false",
+      "id": 80036,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "There is与复数设施搭配，或There are与a gym搭配。",
+      "混淆favourite sport与favourite subject，把运动当成学科。",
+      "没有根据前句确认there或it指代的地点。",
+      "照抄杰克的情况，误把范文内容当作自己学校的真实情况。"
+    ],
+    "core_concept": "本任务阅读杰克的校园生活介绍，并学习按设施及用途、运动、学科、参观活动和总体感受组织短文。There is后可接a cooking room、a gym等单数名词短语，There are后接复数名词。My favourite sport is ...介绍最喜爱的运动，My favourite subject is ...介绍最喜爱的学科；I like drawing pictures.表达喜欢画画。",
+    "key_formula": "",
+    "point": "Task 6：My School Life",
+    "tips": "阅读时把设施和用途配对，分清运动与学科。写作时先列真实信息，再组织句子；无需提供真实姓名或学校地址。每道阅读事实题都应附上作答所需的原句。"
+  }
+}

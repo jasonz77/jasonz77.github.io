@@ -1,0 +1,109 @@
+{
+  "id": "english-g3up-54-luke-u4-kp1",
+  "title": "This is my head.",
+  "bookId": "english-g3up-54-luke",
+  "unitNumber": 4,
+  "unitTitle": "Unit 4 Body",
+  "kpIndex": 0,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "This is my arm.",
+      "difficulty": 1,
+      "explanation": "arm表示胳膊；其他三项分别介绍腿、脚和头。",
+      "knowledge_point": "This is my head.",
+      "options": [
+        "This is my arm.",
+        "This is my leg.",
+        "This is my foot.",
+        "This is my head."
+      ],
+      "question": "要介绍自己的胳膊，哪句话正确？",
+      "type": "choice",
+      "id": 40001,
+      "score": 10
+    },
+    {
+      "answer": "This is your head.",
+      "difficulty": 1,
+      "explanation": "your表示你的，head表示头；其他选项改变了所属人或身体部位。",
+      "knowledge_point": "This is my head.",
+      "options": [
+        "This is your head.",
+        "This is my head.",
+        "This is your foot.",
+        "This is your arm."
+      ],
+      "question": "你指着同伴的头，想说“这是你的头”，哪句话正确？",
+      "type": "choice",
+      "id": 40002,
+      "score": 10
+    },
+    {
+      "answer": "Yes.",
+      "difficulty": 2,
+      "explanation": "Yes.明确表示肯定。No. This is my leg.是否定并纠正，Me, too!表示我也一样，Oh!表示感叹，均不是明确肯定这次指认。",
+      "knowledge_point": "This is my head.",
+      "options": [
+        "No. This is my leg.",
+        "Me, too!",
+        "Oh!",
+        "Yes."
+      ],
+      "question": "同伴正确指着你的头说“This is your head.”。你要用一个词明确表示“是的”，应选哪一项？",
+      "type": "choice",
+      "id": 40003,
+      "score": 10
+    },
+    {
+      "answer": "Cc",
+      "difficulty": 1,
+      "explanation": "大写C对应小写c；其余三项也各为字母的大小写组合，但不是字母C。",
+      "knowledge_point": "This is my head.",
+      "options": [
+        "Aa",
+        "Bb",
+        "Cc",
+        "Dd"
+      ],
+      "question": "哪一项是字母C的大写和小写形式组成的一组？",
+      "type": "choice",
+      "id": 40004,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "your表示你的，不是我的；我的用my。",
+      "knowledge_point": "This is my head.",
+      "options": [],
+      "question": "判断：“This is your head.”表示“这是我的头”。",
+      "type": "true_false",
+      "id": 40005,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "foot表示脚，This is my foot.表示这是我的脚。",
+      "knowledge_point": "This is my head.",
+      "options": [],
+      "question": "判断：指着自己的脚说“This is my foot.”，表达的是“这是我的脚”。",
+      "type": "true_false",
+      "id": 40006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "混淆my（我的）和your（你的）。",
+      "介绍自己的部位时漏说This is或my。",
+      "混淆head（头）、arm（胳膊）、leg（腿）和foot（脚）。",
+      "把Aa、Bb、Cc、Dd的大小写形式配错。"
+    ],
+    "core_concept": "结合Body导入认识身体主题，学习head、arm、leg、foot。用This is my ...介绍自己的身体部位，用This is your ...指认对方的身体部位。指认正确时可回答Yes.；指认错误时可先说No.，再说明正确部位，例如No. This is my leg.。认读Aa、Bb、Cc、Dd及其大小写形式。导入出现的其他身体表达随主题感知，在后课学习。",
+    "key_formula": "This is my/your + 单数身体部位词.",
+    "point": "This is my head.",
+    "tips": "先确认部位属于谁，再选择my或your；接着确认是头、胳膊、腿还是脚。纠错时说清真正的部位，不是所有错误都用leg纠正。"
+  }
+}

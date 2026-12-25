@@ -1,0 +1,95 @@
+{
+  "id": "chinese-g4down-u7-kp4",
+  "title": "字音字形鉴别",
+  "bookId": "chinese-g4down",
+  "unitNumber": 7,
+  "unitTitle": "为人处世",
+  "kpIndex": 3,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "“芙蓉楼送辛渐”中的“渐”读 jiàn；“辛渐”是诗中友人的名字。",
+      "knowledge_point": "字音字形鉴别",
+      "options": [],
+      "question": "“芙蓉楼送辛渐”中的“渐”字读音是 jiàn。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "C",
+      "difficulty": 1,
+      "explanation": "“边塞”的“塞”读 sài，指边疆地区；“堵塞”读 sè，“塞住”读 sāi。",
+      "knowledge_point": "字音字形鉴别",
+      "options": [
+        "A. sāi",
+        "B. sè",
+        "C. sài"
+      ],
+      "question": "“边塞”的“塞”应读哪一个音？",
+      "score": 2,
+      "type": "choice",
+      "id": 42
+    },
+    {
+      "answer": "辨",
+      "difficulty": 1,
+      "explanation": "“辨别”表示分辨、区别，所以应写“辨”，中间是“刀”字旁；“辩”常用于辩论。",
+      "knowledge_point": "字音字形鉴别",
+      "options": [],
+      "question": "请在横线上填入正确的字：我们要学会辨别是非，不要把“辩别”写错。正确写法是“____别”。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 43
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "“一叶扁舟”形容小船，“扁”读 piān；“扁平”中的“扁”读 biǎn。",
+      "knowledge_point": "字音字形鉴别",
+      "options": [
+        "A. biǎn",
+        "B. piān"
+      ],
+      "question": "“一叶扁舟”中的“扁”读什么？",
+      "score": 2,
+      "type": "choice",
+      "id": 44
+    },
+    {
+      "answer": "瓣",
+      "difficulty": 2,
+      "explanation": "花瓣是花的一部分，应写“瓣”；“辩”表示辩论，“辨”表示辨别。",
+      "knowledge_point": "字音字形鉴别",
+      "options": [],
+      "question": "请填入正确的字：花____随风飘落。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 45
+    },
+    {
+      "answer": "dūn",
+      "difficulty": 2,
+      "explanation": "“蹲下”的“蹲”读 dūn，左边是“足”字旁，表示与腿脚动作有关。",
+      "knowledge_point": "字音字形鉴别",
+      "options": [],
+      "question": "“蹲下”的“蹲”读音是____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 46
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把形近字当成同一个字，忽略偏旁和笔画差别。",
+      "只凭字形猜读音，忽略多音字在词语中的具体读音。",
+      "写字时漏写、添写笔画，或把容易混淆的部件写错。"
+    ],
+    "core_concept": "字音字形鉴别，就是根据具体词语和语境辨认汉字的读音与字形。学习时要留意多音字在词语中的读音，也要比较形近字的偏旁、笔画和意义。",
+    "key_formula": "辨字音：把字放回词语和句子中，联系语境判断读音；辨字形：比较偏旁、笔画和部件，再联系字义辨认。",
+    "point": "字音字形鉴别",
+    "tips": "遇到多音字，先读完整词语，再根据词义判断；遇到形近字，可以把易错部件圈出来，并用组词的方法检查。例如，“渐渐”的“渐”读 jiàn；“辩论、辨别、花瓣”中的“辩、辨、瓣”形近，但偏旁不同、意思也不同。"
+  }
+}

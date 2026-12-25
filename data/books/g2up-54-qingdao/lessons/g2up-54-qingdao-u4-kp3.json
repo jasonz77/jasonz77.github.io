@@ -1,0 +1,98 @@
+{
+  "id": "g2up-54-qingdao-u4-kp3",
+  "title": "按每份数量平均分",
+  "bookId": "g2up-54-qingdao",
+  "unitNumber": 4,
+  "unitTitle": "四 森林里的故事——除法的初步认识",
+  "kpIndex": 2,
+  "kpTotal": 10,
+  "questions": [
+    {
+      "answer": "5",
+      "difficulty": 1,
+      "explanation": "每3朵一束，分成3、3、3、3、3，共5束。",
+      "knowledge_point": "按每份数量平均分",
+      "options": [],
+      "question": "15朵纸花，每3朵扎成一束，全部扎完可以扎几束？以束为单位，只填整数。",
+      "type": "calculation",
+      "id": 40013,
+      "score": 10
+    },
+    {
+      "answer": "3",
+      "difficulty": 1,
+      "explanation": "每4个装一盒，分成4、4、4，共3盒。",
+      "knowledge_point": "按每份数量平均分",
+      "options": [],
+      "question": "12个彩球，每4个装一盒，全部装完可以装几盒？以盒为单位，只填整数。",
+      "type": "calculation",
+      "id": 40014,
+      "score": 10
+    },
+    {
+      "answer": "每个圈中有5枚",
+      "difficulty": 1,
+      "explanation": "每5枚一份，就应在每个圈中圈5枚。圈2枚、3枚或10枚都改变了规定的每份数量。",
+      "knowledge_point": "按每份数量平均分",
+      "options": [
+        "每个圈中有5枚",
+        "每个圈中有2枚",
+        "每个圈中有10枚",
+        "每个圈中有3枚"
+      ],
+      "question": "把10枚棋子按每5枚一份圈起来，每枚棋子只圈一次并且全部圈完。每个圈应满足哪项要求？",
+      "type": "choice",
+      "id": 40015,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "每袋6颗，装成6、6、6、6，正好24颗，共4袋。",
+      "knowledge_point": "按每份数量平均分",
+      "options": [],
+      "question": "判断：24颗糖，每6颗装一袋，全部装完正好装4袋。",
+      "type": "true_false",
+      "id": 40016,
+      "score": 10
+    },
+    {
+      "answer": "数一共摆成了几堆",
+      "difficulty": 2,
+      "explanation": "每堆就是一份，求份数应数堆数。只数一堆的数量或重新数总数，都不是在直接数份数；也不能把每堆4个直接当作4份。",
+      "knowledge_point": "按每份数量平均分",
+      "options": [
+        "数一共摆成了几堆",
+        "只把所有积木重新数一遍",
+        "只数第一堆有几个",
+        "直接把每堆4个当作4份"
+      ],
+      "question": "20个积木已经按每4个一堆全部摆好。要直接数出分成了几份，应该怎样做？",
+      "type": "choice",
+      "id": 40017,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "每份3张，分成3、3、3、3、3、3，共6份。3是每份数量，不是份数。",
+      "knowledge_point": "按每份数量平均分",
+      "options": [],
+      "question": "判断：18张书签，每3张一份，全部分完能分成3份。",
+      "type": "true_false",
+      "id": 40018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把每份规定的数量当成分成的份数。",
+      "每次圈出的数量不同，不能形成相同大小的各份。",
+      "把物品总数当作份数，或漏数已经分好的一份。"
+    ],
+    "core_concept": "按每份数量平均分，是已知物品总数和每份有多少，求能分成几份。每次取出规定数量作为一份，继续这样分，全部分完后数一数共有几份。本课只讨论能够正好分完的情形，主要用拿取、圈画和口头表达，不要求列除法算式。",
+    "key_formula": "",
+    "point": "按每份数量平均分",
+    "tips": "先找清“每几个一份”，每次圈或拿的数量都要符合要求。全部分完后数份数，不要把每份的物品个数再当作答案。"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "id": "english-g4up-u5-kp16",
+  "title": "情景交际",
+  "bookId": "english-g4up",
+  "unitNumber": 5,
+  "unitTitle": "Dinner's ready",
+  "kpIndex": 15,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "No, thanks",
+      "difficulty": 3,
+      "explanation": "后面说“I'm full”（我饱了），所以应礼貌拒绝对方提供的汤，选“No, thanks.”",
+      "knowledge_point": "情景交际",
+      "options": [
+        "No, thanks",
+        "Yes, please",
+        "Thanks",
+        "Sure"
+      ],
+      "question": "Would you like some soup? —___, I'm full.",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "对方说“Thank you.”（谢谢），合适的回应是“You're welcome.”（不客气）。",
+      "knowledge_point": "情景交际",
+      "options": [
+        "Good morning.",
+        "You're welcome.",
+        "I'm sorry.",
+        "Goodbye."
+      ],
+      "question": "“Thank you very much.” —“___”",
+      "score": 5,
+      "type": "choice",
+      "id": 101
+    },
+    {
+      "answer": "Yes, please",
+      "difficulty": 2,
+      "explanation": "对方询问是否需要帮助，应礼貌接受并说“Yes, please.”。",
+      "knowledge_point": "情景交际",
+      "options": [
+        "Yes, please",
+        "No, I'm not",
+        "Good night",
+        "You're welcome"
+      ],
+      "question": "Can I help you? —___",
+      "score": 5,
+      "type": "choice",
+      "id": 102
+    },
+    {
+      "answer": "That's OK",
+      "difficulty": 2,
+      "explanation": "对方为迟到道歉，可用“That's OK.”表示没关系。",
+      "knowledge_point": "情景交际",
+      "options": [
+        "That's OK",
+        "Here you are",
+        "See you",
+        "Good job"
+      ],
+      "question": "“I'm sorry I'm late.” —“___”",
+      "score": 5,
+      "type": "choice",
+      "id": 103
+    },
+    {
+      "answer": "Good evening",
+      "difficulty": 2,
+      "explanation": "晚上见面时可以说“Good evening.”；“Good night”通常用于晚上告别或睡前道晚安。",
+      "knowledge_point": "情景交际",
+      "options": [
+        "Good morning",
+        "Good afternoon",
+        "Good evening",
+        "Good night"
+      ],
+      "question": "你晚上遇见老师，应该说：",
+      "score": 5,
+      "type": "choice",
+      "id": 104
+    },
+    {
+      "answer": "See you",
+      "difficulty": 1,
+      "explanation": "“See you.”是常见的告别用语，意思是“再见”。",
+      "knowledge_point": "情景交际",
+      "options": [
+        "See you",
+        "Thank you",
+        "I'm fine",
+        "Excuse me"
+      ],
+      "question": "同学要回家了，你可以对他说：“___”",
+      "score": 5,
+      "type": "choice",
+      "id": 105
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把礼貌拒绝说成生硬的“No”。",
+      "只看问句，不结合前后对话判断合适的回答。",
+      "回答问候或道别时，忽略对方说话的时间和场合。"
+    ],
+    "core_concept": "情景交际要根据对话场合、说话人的意图和上下文，选择礼貌、自然的表达。常见情景包括问候、感谢、道歉、邀请、请求、提供帮助和告别。",
+    "key_formula": "先判断情景和对方意图，再结合上下文选择合适的礼貌表达；接受或拒绝时，要回应清楚。",
+    "point": "情景交际",
+    "tips": "看到问句中的关键词，如Would you like...?、Can I help you?、Thank you、I'm sorry，先判断对方是在提供、请求、感谢还是道歉，再选符合场景的回答。拒绝时可说“No, thanks.”；接受时可说“Yes, please.”；对感谢可说“You're welcome.”；对道歉可说“That's OK.”"
+  }
+}

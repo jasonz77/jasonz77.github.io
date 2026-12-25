@@ -1,0 +1,94 @@
+{
+  "id": "g1down-2026-u7-kp5",
+  "title": "结合购物情境解决简单的人民币计算问题",
+  "bookId": "g1down-2026",
+  "unitNumber": 7,
+  "unitTitle": "复习与关联",
+  "unitLabel": "复习与关联",
+  "kpIndex": 4,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "10",
+      "difficulty": 2,
+      "explanation": "商品总价是12＋8＝20元，应找回30－20＝10元。",
+      "knowledge_point": "结合购物情境解决简单的人民币计算问题",
+      "options": [],
+      "question": "一支笔12元，一个本子8元。买一支笔和一个本子，用30元付款，应找回多少元？",
+      "type": "calculation",
+      "id": 70025,
+      "score": 10
+    },
+    {
+      "answer": "25",
+      "difficulty": 1,
+      "explanation": "买这两样东西一共要18＋7＝25元。",
+      "knowledge_point": "结合购物情境解决简单的人民币计算问题",
+      "options": [],
+      "question": "一本故事书18元，一支笔7元。买这两样东西一共要多少元？",
+      "type": "calculation",
+      "id": 70026,
+      "score": 10
+    },
+    {
+      "answer": "14",
+      "difficulty": 2,
+      "explanation": "商品总价是26＋19＝45元，应找回59－45＝14元。",
+      "knowledge_point": "结合购物情境解决简单的人民币计算问题",
+      "options": [],
+      "question": "一盒积木26元，一个球19元。小安用59元买这两样东西，应找回多少元？",
+      "type": "calculation",
+      "id": 70027,
+      "score": 10
+    },
+    {
+      "answer": "50元",
+      "difficulty": 2,
+      "explanation": "帽子和围巾的总价是29＋21＝50元。",
+      "knowledge_point": "结合购物情境解决简单的人民币计算问题",
+      "options": [
+        "52元",
+        "55元",
+        "48元",
+        "50元"
+      ],
+      "question": "一顶帽子29元，一条围巾21元。买这两样东西一共要花多少元？",
+      "type": "choice",
+      "id": 70028,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "28＋25＝53，53大于50，达到满50元的条件，能减10元。",
+      "knowledge_point": "结合购物情境解决简单的人民币计算问题",
+      "options": [],
+      "question": "商店规定：一次购物总价满50元减10元。小华买一件28元的商品和一件25元的商品。他说：“这次购物能减10元。”这个说法对吗？",
+      "type": "true_false",
+      "id": 70029,
+      "score": 10
+    },
+    {
+      "answer": "60",
+      "difficulty": 3,
+      "explanation": "商品总价是42＋28＝70元，达到优惠条件，只减一次10元，应付70－10＝60元。",
+      "knowledge_point": "结合购物情境解决简单的人民币计算问题",
+      "options": [],
+      "question": "商店规定：一次购物总价满50元减10元，只减一次。小宁买一件42元的外套和一条28元的围巾，实际应付多少元？",
+      "type": "calculation",
+      "id": 70030,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "看错价格或漏算商品。",
+      "把应付的钱和找回的钱混淆。",
+      "没有先判断总价是否达到优惠条件。"
+    ],
+    "core_concept": "把所买商品的价格相加，可以求总价。用付款金额减应付金额，可以求找回的钱。有优惠时，先判断是否符合条件，再按题目规则计算。",
+    "key_formula": "商品总价＝各商品价格相加；找回的钱＝付款金额－应付金额。",
+    "point": "结合购物情境解决简单的人民币计算问题",
+    "tips": "“满50元”包括正好50元。看清减多少、减几次，不能自己添加优惠条件。"
+  }
+}

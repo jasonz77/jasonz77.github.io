@@ -1,0 +1,98 @@
+{
+  "id": "science-g6up-u3-kp2",
+  "title": "斜面的省力作用与应用",
+  "bookId": "science-g6up",
+  "unitNumber": 3,
+  "unitTitle": "工具与技术",
+  "kpIndex": 1,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "在提升高度相同的情况下，斜面越平缓，通常越省力，但需要移动更长的距离。",
+      "knowledge_point": "斜面的省力作用与应用",
+      "options": [],
+      "question": "斜面的坡度越小，向上提升重物时就越省力。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "螺钉",
+      "difficulty": 1,
+      "explanation": "螺钉上的螺纹可以看作绕在圆柱上的斜面，因此螺钉利用了斜面原理。",
+      "knowledge_point": "斜面的省力作用与应用",
+      "options": [
+        "天平",
+        "螺钉",
+        "跷跷板",
+        "方向盘"
+      ],
+      "question": "下列工具中，利用了斜面原理的是（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "降低行驶坡度省力",
+      "difficulty": 3,
+      "explanation": "盘山公路通过增加路程、减小坡度，让车辆沿较平缓的斜面爬升，通常可以减小行驶时所需的力。",
+      "knowledge_point": "斜面的省力作用与应用",
+      "options": [
+        "缩短行驶距离",
+        "增加车辆美观",
+        "降低行驶坡度省力",
+        "防止山坡塌方"
+      ],
+      "question": "盘山公路转弯多且平缓，主要是为了（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 16
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "斜面能让物体沿较长的路径逐渐升高，通常比直接竖直提升省力。",
+      "knowledge_point": "斜面的省力作用与应用",
+      "options": [],
+      "question": "把重物沿斜面推到一定高度，通常比直接竖直提升重物省力。",
+      "score": 2,
+      "type": "true_false",
+      "id": 26
+    },
+    {
+      "answer": "变形",
+      "difficulty": 2,
+      "explanation": "螺钉的螺纹可以看作绕在圆柱上的斜面，是斜面的变形应用。",
+      "knowledge_point": "斜面的省力作用与应用",
+      "options": [],
+      "question": "螺钉上的螺纹可以看作斜面的（　　）应用。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 27
+    },
+    {
+      "answer": "增加",
+      "difficulty": 2,
+      "explanation": "斜面越平缓通常越省力，但物体沿斜面移动的路程会更长。",
+      "knowledge_point": "斜面的省力作用与应用",
+      "options": [],
+      "question": "把斜面做得更平缓，提升同样高度的重物通常会更省力，但移动距离会（　　）。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 28
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为斜面省力就一定省功；实际上，省力通常需要移动更长的距离。",
+      "认为坡度越大越省力；斜面越平缓，通常越省力。",
+      "只把直直的坡道看作斜面，忽略螺钉螺纹、盘山公路等变形斜面的应用。"
+    ],
+    "core_concept": "斜面是一种简单机械。把重物沿斜面移动到一定高度，通常比直接竖直提升所用的力小；斜面越平缓，通常越省力，但移动的距离也越长。螺钉的螺纹和盘山公路都可以看作斜面的变形或应用。",
+    "key_formula": "无",
+    "point": "斜面的省力作用与应用",
+    "tips": "判断生活中的斜面应用时，可以观察它是否把较陡的上升过程变成较平缓、较长的路径。比较斜面是否省力时，要注意在提升高度相同的情况下，坡度越小通常越省力，所需移动距离越长。"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "g1down-2026-u101-kp4",
+  "title": "根据价格计算购物花费与选择商品",
+  "bookId": "g1down-2026",
+  "unitNumber": 101,
+  "unitTitle": "欢乐购物街",
+  "unitLabel": "综合与实践",
+  "kpIndex": 3,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "8",
+      "difficulty": 1,
+      "explanation": "每支4元，买2支要付4＋4＝8元。",
+      "knowledge_point": "根据价格计算购物花费与选择商品",
+      "options": [],
+      "question": "一支彩笔4元。买2支，要付多少元？",
+      "type": "calculation",
+      "id": 1010019,
+      "score": 10
+    },
+    {
+      "answer": "11",
+      "difficulty": 1,
+      "explanation": "书和画册的价格相加：5＋6＝11元。",
+      "knowledge_point": "根据价格计算购物花费与选择商品",
+      "options": [],
+      "question": "一本书5元，一本画册6元。各买一本，一共要付多少元？",
+      "type": "calculation",
+      "id": 1010020,
+      "score": 10
+    },
+    {
+      "answer": "12",
+      "difficulty": 2,
+      "explanation": "买2辆玩具汽车要付6＋6＝12元。",
+      "knowledge_point": "根据价格计算购物花费与选择商品",
+      "options": [],
+      "question": "一辆玩具汽车6元。小乐买2辆，一共要付多少元？",
+      "type": "calculation",
+      "id": 1010021,
+      "score": 10
+    },
+    {
+      "answer": "贴纸和笔袋",
+      "difficulty": 2,
+      "explanation": "四组选法分别花7元、10元、9元、12元。只有贴纸和笔袋正好花10元。",
+      "knowledge_point": "根据价格计算购物花费与选择商品",
+      "options": [
+        "贴纸和本子",
+        "贴纸和笔袋",
+        "笔袋和尺子",
+        "本子和尺子"
+      ],
+      "question": "贴纸3元，本子4元，笔袋7元，尺子5元。小月想买两件不同的物品，正好花10元。下面哪种选法符合要求？",
+      "type": "choice",
+      "id": 1010022,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "每件2元，3件共2＋2＋2＝6元。",
+      "knowledge_point": "根据价格计算购物花费与选择商品",
+      "options": [],
+      "question": "文具摊上的商品每件都是2元。买3件，一共要付6元。",
+      "type": "true_false",
+      "id": 1010023,
+      "score": 10
+    },
+    {
+      "answer": "大风车和贴纸",
+      "difficulty": 2,
+      "explanation": "大风车和贴纸共14＋6＝20元，正好够付。其余三组分别要22元、23元、21元，都超过20元。",
+      "knowledge_point": "根据价格计算购物花费与选择商品",
+      "options": [
+        "大风车和画册",
+        "大风车和小鼓",
+        "大风车和贴纸",
+        "小鼓、画册和积木"
+      ],
+      "question": "大风车14元，贴纸6元，小鼓8元，画册9元，积木4元。小南有20元，下面哪组可以买下？",
+      "type": "choice",
+      "id": 1010024,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "漏算一件商品的价格。",
+      "把统一标价误当成减价规则。",
+      "没有检查所选商品的件数和总价。"
+    ],
+    "core_concept": "根据每件商品的价格，把所购物品的价钱相加。按给定的钱数选购时，要同时检查件数、总价和是否够付。",
+    "key_formula": "总价＝各件商品价格相加",
+    "point": "根据价格计算购物花费与选择商品",
+    "tips": "可以逐组试一试，再算一算。题目没有减价说明时，不自行少算钱。"
+  }
+}

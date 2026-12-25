@@ -1,0 +1,98 @@
+{
+  "id": "chinese-g3down-u7-kp4",
+  "title": "生字识记",
+  "bookId": "chinese-g3down",
+  "unitNumber": 7,
+  "unitTitle": "奇妙世界",
+  "kpIndex": 3,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "“呈”读 chéng，部首是“口”。题干中的读音和部首说法都正确，因此答案是“对”。",
+      "knowledge_point": "生字识记",
+      "options": [],
+      "question": "“呈”字读 chéng，部首是“口”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "“普”字上部不是“并”字的一半，下面是“日”。题干对“普”的上部说法不正确，因此答案是“错”。",
+      "knowledge_point": "生字识记",
+      "options": [],
+      "question": "“普”字上面是“并”字的一半。",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "呈现",
+      "difficulty": 2,
+      "explanation": "“呈”读 chéng，“呈现”表示显出、显露出来。题目要求从给定词语中选出含“呈”的词，因此答案是“呈现”。",
+      "knowledge_point": "生字识记",
+      "options": [
+        "普通",
+        "呈现",
+        "海底",
+        "比较"
+      ],
+      "question": "从下面的词语中，选出含有“呈”字的一个。",
+      "score": 2,
+      "type": "choice",
+      "id": 37
+    },
+    {
+      "answer": "口",
+      "difficulty": 2,
+      "explanation": "“呈”的部首是“口”。题目要求填写一个字，所以答案是“口”。",
+      "knowledge_point": "生字识记",
+      "options": [],
+      "question": "“呈”字的部首是____。（填一个字）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 38
+    },
+    {
+      "answer": "普通",
+      "difficulty": 2,
+      "explanation": "“普”读 pǔ，“普通”是含有“普”的常见词语；“海底”“呈现”“观察”都不含“普”。因此答案是“普通”。",
+      "knowledge_point": "生字识记",
+      "options": [
+        "海底",
+        "呈现",
+        "普通",
+        "观察"
+      ],
+      "question": "下面哪个词语含有“普”字？",
+      "score": 2,
+      "type": "choice",
+      "id": 39
+    },
+    {
+      "answer": "日",
+      "difficulty": 2,
+      "explanation": "“普”字下方是“日”。题目明确要求填写一个字，因此答案是“日”。",
+      "knowledge_point": "生字识记",
+      "options": [],
+      "question": "“普”字下方的部件是____。（填一个字）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 40
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "“呈”读 chéng，声母是翘舌音；不要误读成 chénɡ以外的音。",
+      "“呈”的部首是口，不要把整个字误拆成“口”字旁。",
+      "“普”的上部不是“并”字的一半；书写时注意上部结构和下方的“日”。"
+    ],
+    "core_concept": "生字识记要把读音、字形和部首分开辨认，并结合熟悉的词语记忆。本课旧题涉及“呈”和“普”。例如，“呈现”的“呈”读 chéng，“普通”的“普”读 pǔ。",
+    "key_formula": "记生字：读准音，认清形，辨部首，再放进词语中核对。",
+    "point": "生字识记",
+    "tips": "先把生字放进熟悉的词语中读一读，再观察部件和部首。辨认字形时，逐部分核对，不凭印象猜结构。"
+  }
+}

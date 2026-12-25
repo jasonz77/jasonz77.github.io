@@ -1,0 +1,114 @@
+{
+  "id": "english-g4down-54-luke-u2-kp1",
+  "title": "Can you clean the windows?",
+  "bookId": "english-g4down-54-luke",
+  "unitNumber": 2,
+  "unitTitle": "Unit 2 Housework",
+  "kpIndex": 0,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "No, I can’t.",
+      "difficulty": 1,
+      "explanation": "题目明确不会擦窗户，应用can的否定简答。Yes, I can.与事实相反；另外两项分别使用am和do，不能作此能力问句的规范简答。",
+      "knowledge_point": "Can you clean the windows?",
+      "options": [
+        "Yes, I can.",
+        "No, I’m not.",
+        "No, I can’t.",
+        "No, I don’t."
+      ],
+      "question": "你不会擦窗户。朋友问“Can you clean the windows?”，哪一项是正确的否定简答？",
+      "type": "choice",
+      "id": 20001,
+      "score": 10
+    },
+    {
+      "answer": "Ben can clean his shoes.",
+      "difficulty": 2,
+      "explanation": "题目要求陈述Ben会擦自己的鞋。第一项表达能力；第二项表达正在擦；第三项表示不会；第四项是问句。",
+      "knowledge_point": "Can you clean the windows?",
+      "options": [
+        "Ben can clean his shoes.",
+        "Ben is cleaning his shoes.",
+        "Ben can’t clean his shoes.",
+        "Can Ben clean his shoes?"
+      ],
+      "question": "Ben会擦自己的鞋。哪一句是对这一能力的肯定陈述，而不是描述当前动作或提出问题？",
+      "type": "choice",
+      "id": 20002,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "can后使用动词原形，不因主语是he而改成cleans。",
+      "knowledge_point": "Can you clean the windows?",
+      "options": [],
+      "question": "判断对错：表达“他会清洁地板”时，应说“He can clean the floor.”，不能说“He can cleans the floor.”。",
+      "type": "true_false",
+      "id": 20003,
+      "score": 10
+    },
+    {
+      "answer": "不能把这件事做好。",
+      "difficulty": 1,
+      "explanation": "can’t do it well表示不能做好。它不等于能做好，也不是不愿做，更没有要求别人停止。",
+      "knowledge_point": "Can you clean the windows?",
+      "options": [
+        "要求别人停止做家务。",
+        "不能把这件事做好。",
+        "能把这件事做好。",
+        "不愿意做任何家务。"
+      ],
+      "question": "做家务时，小林说“I can’t do it well.”。这句话准确表达了什么意思？",
+      "type": "choice",
+      "id": 20004,
+      "score": 10
+    },
+    {
+      "answer": "Let’s do housework.",
+      "difficulty": 1,
+      "explanation": "Let’s do housework.是提议一起做家务。其他选项分别询问位置、描述浇花和表示午饭准备好了。",
+      "knowledge_point": "Can you clean the windows?",
+      "options": [
+        "Where’s dad?",
+        "I’m watering the flowers.",
+        "Lunch is ready.",
+        "Let’s do housework."
+      ],
+      "question": "你想提议“让我们一起做家务吧”，应选哪句话？",
+      "type": "choice",
+      "id": 20005,
+      "score": 10
+    },
+    {
+      "answer": "Amy can clean the floor. She can’t clean the windows.",
+      "difficulty": 2,
+      "explanation": "已知Amy会清洁地板、不会擦窗户，只有第三项同时符合这两条信息。其余三项至少有一条能力信息与题干相反。",
+      "knowledge_point": "Can you clean the windows?",
+      "options": [
+        "Amy can clean the floor. She can clean the windows.",
+        "Amy can’t clean the floor. She can clean the windows.",
+        "Amy can clean the floor. She can’t clean the windows.",
+        "Amy can’t clean the floor. She can’t clean the windows."
+      ],
+      "question": "一次家务能力调查记录：Amy会清洁地板，不会擦窗户。哪组报告与记录完全相符？",
+      "type": "choice",
+      "id": 20006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把Can you…?误认为询问现在正在做什么；它在本课询问家务能力。",
+      "在can后使用cleaning或cleans；can后应接动词原形。",
+      "回答Can you…?时误用Yes, I am.或No, I don’t.。",
+      "把I can’t do it well.理解为完全不会做；well说明做得好不好，整句表示不能做好。"
+    ],
+    "core_concept": "围绕do housework、wash the dishes、clean your shoes、clean the floor和clean the windows，学习用Can you + 动词原形…?询问家务能力，用Yes, I can.或No, I can’t.回答。用I can/can’t…描述自己，用人物名或He/She can/can’t…报告他人的能力。理解Let’s do housework.是在提议一起做家务，I can’t do it well.表示不能把事情做好。",
+    "key_formula": "Can you + 动词原形…? — Yes, I can./No, I can’t.；主语 + can/can’t + 动词原形…",
+    "point": "Can you clean the windows?",
+    "tips": "听到can先想“会不会”。报告他人能力时，can不随主语变化；例如Amy can clean the floor.。注意can’t是否定形式，well表示做得好。"
+  }
+}

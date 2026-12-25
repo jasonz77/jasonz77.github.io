@@ -1,0 +1,94 @@
+{
+  "id": "english-g6down-u3-kp6",
+  "title": "语法时态一致性",
+  "bookId": "english-g6down",
+  "unitNumber": 3,
+  "unitTitle": "Unit 3 Where did you go?",
+  "kpIndex": 5,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "一般过去时疑问句用 Did + 主语 + 动词原形。did 后应使用 go，因此应说 Did you go there?",
+      "knowledge_point": "语法时态一致性",
+      "options": [],
+      "question": "在句子“Did you went there?”中，动词使用是正确的。",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "yesterday 表示过去，句子应使用一般过去时。go 的过去式是 went。",
+      "knowledge_point": "语法时态一致性",
+      "options": [
+        "A. go",
+        "B. went",
+        "C. goes",
+        "D. going"
+      ],
+      "question": "Yesterday, we _____ to the park.",
+      "score": 2,
+      "type": "choice",
+      "id": 51
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "主语 She 是第三人称单数，一般现在时中动词 walk 要加 -s，应为 She walks to school every day.",
+      "knowledge_point": "语法时态一致性",
+      "options": [],
+      "question": "句子“She walk to school every day.”的时态和动词形式正确。",
+      "score": 2,
+      "type": "true_false",
+      "id": 52
+    },
+    {
+      "answer": "Does",
+      "difficulty": 2,
+      "explanation": "主语 your brother 是第三人称单数，一般现在时的一般疑问句用 Does 开头，后面的动词用原形 like。",
+      "knowledge_point": "语法时态一致性",
+      "options": [],
+      "question": "_____ your brother like apples?（填入适当的助动词）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 53
+    },
+    {
+      "answer": "They played football yesterday.",
+      "difficulty": 2,
+      "explanation": "yesterday 表示过去，play 应改为过去式 played。",
+      "knowledge_point": "语法时态一致性",
+      "options": [],
+      "question": "改正句子中的错误：They play football yesterday.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 54
+    },
+    {
+      "answer": "ate",
+      "difficulty": 2,
+      "explanation": "句中的时间状语 last night 表示过去，eat 的过去式是 ate，因此应填 ate。",
+      "knowledge_point": "语法时态一致性",
+      "options": [],
+      "question": "Last night, Amy _____ (eat) dinner with her family.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 55
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "在 did、does、do 等助动词后误用动词过去式或第三人称单数形式。",
+      "时间状语与动词时态不一致，如用 yesterday 搭配一般现在时。",
+      "主语是第三人称单数时，一般现在时的谓语动词忘记加 -s 或 -es。",
+      "讲述过去发生的事情时，误用一般现在时。"
+    ],
+    "core_concept": "句子中的动词时态要与时间状语和句子所表达的时间一致；同一句中如果叙述时间没有改变，相关动词的时态通常也应保持一致。还要注意助动词和主语对动词形式的影响：did 后接动词原形；一般现在时中，第三人称单数作主语时，实义动词通常加 -s 或 -es。",
+    "key_formula": "一般过去时：主语 + 动词过去式；一般现在时：I/you/we/they + 动词原形，he/she/it + 动词-s/-es；Did + 主语 + 动词原形？",
+    "point": "语法时态一致性",
+    "tips": "做题时先圈出时间状语，再判断事情发生的时间；接着找主语，检查一般现在时的动词形式；最后检查 did 后是否使用动词原形。"
+  }
+}

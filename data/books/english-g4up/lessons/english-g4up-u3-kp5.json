@@ -1,0 +1,96 @@
+{
+  "id": "english-g4up-u3-kp5",
+  "title": "人物外貌描绘",
+  "bookId": "english-g4up",
+  "unitNumber": 3,
+  "unitTitle": "My friends",
+  "kpIndex": 4,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "strong是“强壮的”，thin是“瘦的”。要表达“他是强壮的”，应说“He is strong.”",
+      "knowledge_point": "人物外貌描绘",
+      "options": [],
+      "question": "当你想表达他是强壮的时候，可以说：He is thin.",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "A",
+      "difficulty": 1,
+      "explanation": "tall表示“高的”，用来描述人的身高。句子可说“She is tall.”",
+      "knowledge_point": "人物外貌描绘",
+      "options": [
+        "A. tall",
+        "B. long",
+        "C. big"
+      ],
+      "question": "想表达“她很高”，应选择哪个单词？",
+      "score": 2,
+      "type": "choice",
+      "id": 47
+    },
+    {
+      "answer": "short",
+      "difficulty": 1,
+      "explanation": "short可以表示“矮的”，描述人的身高。完整句子是“He is short.”",
+      "knowledge_point": "人物外貌描绘",
+      "options": [],
+      "question": "补全句子：He is ______.（他很矮。）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 48
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "描述拥有的头发时用has，long hair表示“长头发”，所以说“She has long hair.”",
+      "knowledge_point": "人物外貌描绘",
+      "options": [
+        "A. She is long hair.",
+        "B. She has long hair.",
+        "C. She have long hair."
+      ],
+      "question": "下面哪句话表示“她有长头发”？",
+      "score": 2,
+      "type": "choice",
+      "id": 49
+    },
+    {
+      "answer": "He has big eyes.",
+      "difficulty": 2,
+      "explanation": "描述眼睛等外貌特征时使用has；big eyes表示“大眼睛”。",
+      "knowledge_point": "人物外貌描绘",
+      "options": [],
+      "question": "用英语写一句话：他有一双大眼睛。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 50
+    },
+    {
+      "answer": "She is short and thin.",
+      "difficulty": 2,
+      "explanation": "short表示“矮的”，thin表示“瘦的”，可以用and连接两个形容词，描述她的身高和体形。",
+      "knowledge_point": "人物外貌描绘",
+      "options": [],
+      "question": "根据提示写句子：她又矮又瘦。（short；thin）",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 51
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把描述身高的 tall、short 和描述体形的 thin、strong 混淆。",
+      "描述一个人的外貌时，常用“He/She is + 形容词”或“He/She has + 名词短语”。",
+      "说头发、眼睛等特征时，用“He/She has...”，不要说“He/She is...”。"
+    ],
+    "core_concept": "描绘人物外貌时，可以介绍身高、体形、头发和眼睛等特征。描述整体特征常用“He/She is...”，描述拥有的外貌特征常用“He/She has...”。",
+    "key_formula": "He/She is + 身高或体形形容词；He/She has + 外貌特征。例如：He is tall and strong. She has long hair.",
+    "point": "人物外貌描绘",
+    "tips": "先想清楚要描述的是“整体特征”还是“拥有的特征”：高、矮、强壮、瘦等用is；长发、短发、大眼睛等用has。可以用and连接多个特征，如“She is short and thin.”"
+  }
+}

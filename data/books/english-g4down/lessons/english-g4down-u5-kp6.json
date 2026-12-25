@@ -1,0 +1,88 @@
+{
+  "id": "english-g4down-u5-kp6",
+  "title": "名词所有格",
+  "bookId": "english-g4down",
+  "unitNumber": 5,
+  "unitTitle": "My clothes",
+  "kpIndex": 5,
+  "kpTotal": 21,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "在 Amy 后加 's，Amy's 表示“艾米的”，用来说明所属关系。",
+      "knowledge_point": "名词所有格",
+      "options": [],
+      "question": "'Amy's' 意思是“艾米的”，表示所属关系。",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "Mike's",
+      "difficulty": 2,
+      "explanation": "人名 Mike 表示所属关系时，在词尾加 's，且人名首字母要大写。",
+      "knowledge_point": "名词所有格",
+      "options": [],
+      "question": "Whose hat is this? It's ______ (迈克的).",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 18
+    },
+    {
+      "answer": "Tom's",
+      "difficulty": 1,
+      "explanation": "单数人名 Tom 表示所属关系时，在词尾加 's。",
+      "knowledge_point": "名词所有格",
+      "options": [],
+      "question": "This is ______ book. (汤姆的)",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 49
+    },
+    {
+      "answer": "the girl's",
+      "difficulty": 2,
+      "explanation": "单数名词 girl 表示所属关系时，在词尾加 's，the girl's 表示“这个女孩的”。",
+      "knowledge_point": "名词所有格",
+      "options": [],
+      "question": "The ______ bag is red. (这个女孩的)",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 50
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "在单数名词 dog 后加 's，the dog's 表示“这只狗的”。",
+      "knowledge_point": "名词所有格",
+      "options": [],
+      "question": "'The dog's tail' 表示“这只狗的尾巴”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 51
+    },
+    {
+      "answer": "Lucy",
+      "difficulty": 2,
+      "explanation": "问“这是谁的铅笔？”可以回答 It's Lucy's（是露西的）。",
+      "knowledge_point": "名词所有格",
+      "options": [],
+      "question": "Whose pencil is this? It's ______'s. (露西)",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 52
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "忘记在表示所属关系的名词后加撇号和 s。",
+      "把名词所有格中的撇号写成逗号。",
+      "专有名词的首字母忘记大写，如 Mike's。"
+    ],
+    "core_concept": "名词所有格用来表示“某人的”或“某物的”。单数名词和人名通常在词尾加 's，例如 Amy's（艾米的）、the boy's（男孩的）。",
+    "key_formula": "单数名词或人名 + 's = ……的；Whose + 名词 + is this? 用来询问“这是谁的……？”",
+    "point": "名词所有格",
+    "tips": "人名首字母要大写，'s 中的撇号要写在 s 前面。例如：Mike's book（迈克的书）。"
+  }
+}

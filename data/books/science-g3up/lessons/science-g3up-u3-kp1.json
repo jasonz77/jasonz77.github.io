@@ -1,0 +1,97 @@
+{
+  "id": "science-g3up-u3-kp1",
+  "title": "气温计的读数与测量",
+  "bookId": "science-g3up",
+  "unitNumber": 3,
+  "unitTitle": "天气",
+  "kpIndex": 0,
+  "kpTotal": 27,
+  "questions": [
+    {
+      "answer": "摄氏度；℃",
+      "difficulty": 1,
+      "explanation": "气温计常用摄氏度表示温度，摄氏度的符号是℃。",
+      "knowledge_point": "气温计的读数与测量",
+      "options": [],
+      "question": "气温通常用什么单位表示？它的符号是什么？",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 24
+    },
+    {
+      "answer": "先让气温计液柱稳定，再让视线与液柱顶端保持水平，读出对应刻度，并写上℃。",
+      "difficulty": 1,
+      "explanation": "视线水平可以减少观察角度造成的读数误差；读数还要记录正确单位。",
+      "knowledge_point": "气温计的读数与测量",
+      "options": [],
+      "question": "使用气温计读数时，应该怎样观察和记录？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 25
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "气温计应放在通风且避免阳光直射的地方，等液柱稳定后再读数。",
+      "knowledge_point": "气温计的读数与测量",
+      "options": [
+        "A. 放在阳光直射的窗台上，立刻读数",
+        "B. 放在通风、避免阳光直射的地方，等液柱稳定后读数",
+        "C. 用手紧握玻璃泡，再读数",
+        "D. 放在暖气旁边读数"
+      ],
+      "question": "怎样测量气温比较合适？",
+      "score": 1,
+      "type": "choice",
+      "id": 26
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "读数时让视线与液柱顶端保持水平，有助于准确判断液柱对应的刻度。",
+      "knowledge_point": "气温计的读数与测量",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "读气温计时，视线应与液柱顶端保持水平。",
+      "score": 1,
+      "type": "true_false",
+      "id": 27
+    },
+    {
+      "answer": "19℃",
+      "difficulty": 2,
+      "explanation": "液柱顶端在18℃和20℃之间的中间刻度，对应19℃。读数时要看液柱顶端对应的刻度。",
+      "knowledge_point": "气温计的读数与测量",
+      "options": [],
+      "question": "一支气温计的刻度每小格表示1℃。液柱顶端正好对着18℃与20℃之间的中间刻度，气温是多少？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 28
+    },
+    {
+      "answer": "下降",
+      "difficulty": 1,
+      "explanation": "气温降低时，温度计内液柱通常会下降；气温升高时，液柱通常会上升。",
+      "knowledge_point": "气温计的读数与测量",
+      "options": [],
+      "question": "气温降低时，气温计的液柱通常会升高还是下降？",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 29
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "读数时没有让视线与液柱顶端保持水平，容易看错刻度。",
+      "把温度计的液柱高度直接当作温度，忽略了刻度数字和单位。",
+      "测量时用手握住温度计的玻璃泡，可能影响读数。",
+      "读数时忘记写“℃”。"
+    ],
+    "core_concept": "气温计是测量空气温度的工具，常用单位是摄氏度，符号是℃。测量时把气温计放在通风、避免阳光直射的地方，等液柱稳定后，让视线与液柱顶端保持水平，再读出刻度和单位。",
+    "key_formula": "气温读数＝气温计上液柱顶端对应的刻度，单位为℃。",
+    "point": "气温计的读数与测量",
+    "tips": "读数前先找准刻度数字和每小格代表的温度；液柱上升表示温度升高，液柱下降表示温度降低。测量气温时不要用手握住玻璃泡，也不要把气温计放在阳光直射或靠近热源的地方。"
+  }
+}

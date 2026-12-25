@@ -1,0 +1,93 @@
+{
+  "id": "science-g4down-u1-kp6",
+  "title": "种子的结构",
+  "bookId": "science-g4down",
+  "unitNumber": 1,
+  "unitTitle": "植物的生长变化",
+  "kpIndex": 5,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "胚芽发育形成茎和叶，胚根发育形成根。",
+      "knowledge_point": "种子的结构",
+      "options": [],
+      "question": "蚕豆种子的胚芽发育后形成了植物的根。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "种皮",
+      "difficulty": 1,
+      "explanation": "种皮包在种子外面，能够保护种子内部的结构。",
+      "knowledge_point": "种子的结构",
+      "options": [],
+      "question": "种子外面具有保护作用的部分叫作______。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 54
+    },
+    {
+      "answer": "子叶",
+      "difficulty": 1,
+      "explanation": "蚕豆种子的子叶储存营养，种子萌发时能为幼苗提供养分。",
+      "knowledge_point": "种子的结构",
+      "options": [],
+      "question": "蚕豆种子中储存营养的部分是______。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 55
+    },
+    {
+      "answer": "A",
+      "difficulty": 2,
+      "explanation": "胚由胚芽、胚轴、胚根和子叶组成；种皮是胚外面的保护结构，不属于胚。",
+      "knowledge_point": "种子的结构",
+      "options": [
+        "A. 胚芽、胚轴、胚根和子叶",
+        "B. 种皮、胚芽和胚乳",
+        "C. 种皮、胚轴和胚根",
+        "D. 种皮、子叶和胚乳"
+      ],
+      "question": "蚕豆种子的胚包括哪些部分？",
+      "score": 2,
+      "type": "choice",
+      "id": 56
+    },
+    {
+      "answer": "胚根",
+      "difficulty": 2,
+      "explanation": "胚根是胚中将来发育成根的部分。",
+      "knowledge_point": "种子的结构",
+      "options": [],
+      "question": "种子萌发时，胚中将来发育成根的部分是______。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 57
+    },
+    {
+      "answer": "种皮保护种子；胚芽将来发育成茎和叶；胚根将来发育成根；子叶储存并提供萌发所需的营养。",
+      "difficulty": 2,
+      "explanation": "种子的不同结构各有作用：种皮负责保护，胚的部分参与形成幼苗，子叶为萌发提供营养。",
+      "knowledge_point": "种子的结构",
+      "options": [],
+      "question": "写出蚕豆种子中种皮、胚芽、胚根和子叶的作用。",
+      "score": 4,
+      "type": "fill_blank_text",
+      "id": 58
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把胚芽和胚根的作用弄反：胚芽发育成茎和叶，胚根发育成根。",
+      "认为子叶只是种子外壳的一部分；蚕豆种子的子叶能储存营养。",
+      "把种皮当作胚的一部分；种皮主要起保护作用。"
+    ],
+    "core_concept": "种子一般由种皮和胚组成，有些种子还有胚乳。蚕豆种子由种皮和胚构成，胚包括胚芽、胚轴、胚根和子叶。种皮保护种子；胚芽将来发育成茎和叶，胚根发育成根，胚轴连接胚芽和胚根，子叶储存营养并为种子萌发提供养分。",
+    "key_formula": "蚕豆种子的结构：种皮＋胚（胚芽、胚轴、胚根、子叶）",
+    "point": "种子的结构",
+    "tips": "观察蚕豆种子时，可先观察外部的种皮，再剥开种皮，找到两片子叶和夹在其中的胚。结合植物的生长方向记忆：胚根向下发育成根，胚芽向上发育成茎和叶。"
+  }
+}

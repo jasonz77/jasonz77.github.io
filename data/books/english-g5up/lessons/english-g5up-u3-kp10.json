@@ -1,0 +1,96 @@
+{
+  "id": "english-g5up-u3-kp10",
+  "title": "语法：would like",
+  "bookId": "english-g5up",
+  "unitNumber": 3,
+  "unitTitle": "What would you like?",
+  "kpIndex": 9,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "would",
+      "difficulty": 2,
+      "explanation": "询问“你想喝什么？”常用句型 What would you like to drink?",
+      "knowledge_point": "语法：would like",
+      "options": [
+        "do",
+        "are",
+        "would",
+        "is"
+      ],
+      "question": "What _____ you like to drink?",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "to",
+      "difficulty": 1,
+      "explanation": "表示“想做某事”时，would like 后接 to + 动词原形，因此填 to。",
+      "knowledge_point": "语法：would like",
+      "options": [],
+      "question": "I would like _____ play football after school.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 68
+    },
+    {
+      "answer": "some apples",
+      "difficulty": 1,
+      "explanation": "would like 后可以直接接名词。some apples 表示“一些苹果”，符合句意。",
+      "knowledge_point": "语法：would like",
+      "options": [],
+      "question": "I’m hungry. I’d like _____ (一些苹果).",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 69
+    },
+    {
+      "answer": "Would you like some milk?",
+      "difficulty": 2,
+      "explanation": "“你想要一些牛奶吗？”用 Would you like + 名词?；some milk 表示“一些牛奶”。",
+      "knowledge_point": "语法：would like",
+      "options": [],
+      "question": "连词成句：like / you / some milk / would / ?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 70
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "would like 表示“想要”，后接名词时不需要加 to。",
+      "knowledge_point": "语法：would like",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "判断正误：I would like some juice. 可以表示“我想要一些果汁。”",
+      "score": 5,
+      "type": "true_false",
+      "id": 71
+    },
+    {
+      "answer": "She would like to read a book.",
+      "difficulty": 2,
+      "explanation": "“想做某事”用 would like to + 动词原形；主语是 She 时，would 不变，read 用原形。",
+      "knowledge_point": "语法：would like",
+      "options": [],
+      "question": "用 would like 改写句子：She wants to read a book.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 72
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把 would like 与 like 混淆：would like 表示“想要”，语气更礼貌；like 表示“喜欢”。",
+      "would like 后接名词；表示“想做某事”时，后接 to + 动词原形。",
+      "提问时注意语序：What would you like...?；回答时可说 I’d like...。"
+    ],
+    "core_concept": "would like 表示“想要”，常用于礼貌地表达愿望或提出请求。would 不随主语变化。",
+    "key_formula": "肯定句：主语 + would like + 名词 / to + 动词原形。疑问句：What would + 主语 + like...?；Would you like + 名词 / to + 动词原形...? 否定句：主语 + wouldn’t like + 名词 / to + 动词原形。",
+    "point": "语法：would like",
+    "tips": "记住：would like 后接“东西”时直接加名词；后接“动作”时要加 to，再接动词原形。would like 常缩写为 ’d like，例如 I’d like = I would like。"
+  }
+}

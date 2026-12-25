@@ -1,0 +1,94 @@
+{
+  "id": "g1down-2026-u7-kp4",
+  "title": "根据数量关系解决求相差数和求未知数问题",
+  "bookId": "g1down-2026",
+  "unitNumber": 7,
+  "unitTitle": "复习与关联",
+  "unitLabel": "复习与关联",
+  "kpIndex": 3,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "8",
+      "difficulty": 1,
+      "explanation": "求白鸭比黑鸭多几只，用17－9＝8。",
+      "knowledge_point": "根据数量关系解决求相差数和求未知数问题",
+      "options": [],
+      "question": "池塘里有17只白鸭和9只黑鸭。白鸭比黑鸭多几只？",
+      "type": "calculation",
+      "id": 70019,
+      "score": 10
+    },
+    {
+      "answer": "24",
+      "difficulty": 2,
+      "explanation": "橙子比苹果多8个，所以橙子有16＋8＝24个。",
+      "knowledge_point": "根据数量关系解决求相差数和求未知数问题",
+      "options": [],
+      "question": "篮子里有16个苹果，橙子比苹果多8个。橙子有多少个？",
+      "type": "calculation",
+      "id": 70020,
+      "score": 10
+    },
+    {
+      "answer": "13",
+      "difficulty": 2,
+      "explanation": "玩具小车的数量比积木少7，用20－7＝13。",
+      "knowledge_point": "根据数量关系解决求相差数和求未知数问题",
+      "options": [],
+      "question": "桌上有20块积木，玩具小车的数量比积木少7。桌上有多少辆玩具小车？",
+      "type": "calculation",
+      "id": 70021,
+      "score": 10
+    },
+    {
+      "answer": "11",
+      "difficulty": 1,
+      "explanation": "求两盒珠子的数量相差多少，用35－24＝11。",
+      "knowledge_point": "根据数量关系解决求相差数和求未知数问题",
+      "options": [
+        "10",
+        "9",
+        "11",
+        "12"
+      ],
+      "question": "一盒有35颗珠子，另一盒有24颗。两盒珠子的数量相差多少颗？",
+      "type": "choice",
+      "id": 70022,
+      "score": 10
+    },
+    {
+      "answer": "15",
+      "difficulty": 2,
+      "explanation": "用去的数量等于原来的数量减剩下的数量：42－27＝15。",
+      "knowledge_point": "根据数量关系解决求相差数和求未知数问题",
+      "options": [],
+      "question": "美工组有42张彩纸。做贺卡用去一些后，还剩27张。做贺卡用去多少张彩纸？",
+      "type": "calculation",
+      "id": 70023,
+      "score": 10
+    },
+    {
+      "answer": "20",
+      "difficulty": 3,
+      "explanation": "蓝队又得5分后有43＋5＝48分，比红队多48－28＝20分。",
+      "knowledge_point": "根据数量关系解决求相差数和求未知数问题",
+      "options": [],
+      "question": "红队得28分，蓝队得43分。接着蓝队又得5分，红队分数不变。这时蓝队比红队多多少分？",
+      "type": "calculation",
+      "id": 70024,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "看到“多”就加，看到“少”就减。",
+      "求相差数时把两个数量相加。",
+      "没有分清原来、增加、用去和剩下的数量。"
+    ],
+    "core_concept": "加减法可以解决一共有多少、还剩多少和比多少的问题。比较两个数量时，先分清较大数、较小数和相差数。求未知数量时，先理清各数量之间的关系。",
+    "key_formula": "总数＝两部分数量相加；相差数＝较大数－较小数；较大数＝较小数＋相差数；较小数＝较大数－相差数；用去的数量＝原来的数量－剩下的数量。",
+    "point": "根据数量关系解决求相差数和求未知数问题",
+    "tips": "先说清知道什么、求什么，再列式。可以用简单的图或自己的话说明数量关系。"
+  }
+}

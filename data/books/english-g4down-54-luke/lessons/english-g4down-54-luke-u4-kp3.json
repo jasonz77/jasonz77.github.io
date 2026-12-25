@@ -1,0 +1,114 @@
+{
+  "id": "english-g4down-54-luke-u4-kp3",
+  "title": "Does he often play the violin?",
+  "bookId": "english-g4down-54-luke",
+  "unitNumber": 4,
+  "unitTitle": "Unit 4 Weekend",
+  "kpIndex": 2,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "Does Ben often play computer games?",
+      "difficulty": 1,
+      "explanation": "Ben是第三人称单数，使用Does，后接play。其他选项分别误用Do、误用plays或误用playing。",
+      "knowledge_point": "Does he often play the violin?",
+      "options": [
+        "Does Ben often play computer games?",
+        "Do Ben often play computer games?",
+        "Does Ben often plays computer games?",
+        "Does Ben often playing computer games?"
+      ],
+      "question": "想询问Ben是否经常玩电脑游戏，哪个问句正确？",
+      "type": "choice",
+      "id": 40013,
+      "score": 10
+    },
+    {
+      "answer": "No, he doesn’t.",
+      "difficulty": 1,
+      "explanation": "Does开头、询问男孩的问题用No, he doesn’t.作否定简短回答。don’t助动词形式错误，isn’t不匹配，No, he does.肯否搭配错误。",
+      "knowledge_point": "Does he often play the violin?",
+      "options": [
+        "No, he isn’t.",
+        "No, he does.",
+        "No, he don’t.",
+        "No, he doesn’t."
+      ],
+      "question": "Ben是男孩。对“Does Ben often write emails?”作否定简短回答，选哪一句？",
+      "type": "choice",
+      "id": 40014,
+      "score": 10
+    },
+    {
+      "answer": "Yes, she does.",
+      "difficulty": 1,
+      "explanation": "Lily用she指代，Does问句用does作肯定简短回答。do和is不匹配，Yes, she doesn’t.肯否搭配错误。",
+      "knowledge_point": "Does he often play the violin?",
+      "options": [
+        "Yes, she doesn’t.",
+        "Yes, she does.",
+        "Yes, she is.",
+        "Yes, she do."
+      ],
+      "question": "Lily是女孩，经常拉小提琴。对“Does Lily often play the violin?”作肯定简短回答，选哪一句？",
+      "type": "choice",
+      "id": 40015,
+      "score": 10
+    },
+    {
+      "answer": "listens to music",
+      "difficulty": 2,
+      "explanation": "sometimes后的活动是听音乐；弹钢琴是often对应的活动，另两项没有出现在提供的句子中。",
+      "knowledge_point": "Does he often play the violin?",
+      "options": [
+        "plays the piano",
+        "writes emails",
+        "listens to music",
+        "washes clothes"
+      ],
+      "question": "阅读：“Leo often plays the piano. Sometimes he listens to music.” 完成意思对应的句子：Leo sometimes ____.",
+      "type": "choice",
+      "id": 40016,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "No, he doesn’t.否定了经常洗衣服这一说法，不能据此说他经常洗衣服。",
+      "knowledge_point": "Does he often play the violin?",
+      "options": [],
+      "question": "阅读：A: Does Jack often wash clothes at the weekend? B: No, he doesn’t. 判断：Jack经常在周末洗衣服。",
+      "type": "true_false",
+      "id": 40017,
+      "score": 10
+    },
+    {
+      "answer": "the",
+      "difficulty": 1,
+      "explanation": "本课“弹钢琴”的表达是play the piano，用the；a、an和to都不构成该表达。",
+      "knowledge_point": "Does he often play the violin?",
+      "options": [
+        "a",
+        "an",
+        "to",
+        "the"
+      ],
+      "question": "按本单元“弹钢琴”的表达填词：Does your sister often play ____ piano?",
+      "type": "choice",
+      "id": 40018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "误写Does he plays…?；Does后应为play。",
+      "询问单个人名所指的人是否常做某事时误用Do，应使用Does。",
+      "对Does开头的问句误答Yes, he do.或No, he don’t.",
+      "混淆play the violin与play the piano；前者是拉小提琴，后者是弹钢琴。"
+    ],
+    "core_concept": "用Does he/she…?询问他人是否经常做某事，作肯定或否定简短回答。也用What does…do at the weekend?询问具体活动。本课活动包括take pictures、write emails、play the violin、play the piano、listen to music和wash clothes。“He plays it very well.”表示他演奏得很好，其中it在对话中指小提琴。",
+    "key_formula": "Does + he/she/单个人名 + often + 动词原形…? — Yes, he/she does. / No, he/she doesn’t.",
+    "point": "Does he often play the violin?",
+    "tips": "先区分Do you…?和Does he/she…?，再检查主要动词是否为原形。listen to music中的to不能漏；本课演奏乐器用play the violin和play the piano。规范抄写时注意句首大写、问号和doesn’t中的撇号。"
+  }
+}

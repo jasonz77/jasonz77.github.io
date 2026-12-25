@@ -1,0 +1,119 @@
+{
+  "id": "english-g5down-u4-kp13",
+  "title": "限定词用法",
+  "bookId": "english-g5down",
+  "unitNumber": 4,
+  "unitTitle": "When is the art show?",
+  "kpIndex": 12,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "some",
+      "difficulty": 1,
+      "explanation": "肯定句中修饰可数名词复数，用 some。",
+      "knowledge_point": "限定词用法",
+      "options": [
+        "a",
+        "some",
+        "any",
+        "the"
+      ],
+      "question": "There are ______ special days in May.",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "an",
+      "difficulty": 1,
+      "explanation": "hour 的 h 不发音，开头是元音音素，因此用 an。",
+      "knowledge_point": "限定词用法",
+      "options": [
+        "a",
+        "an",
+        "some",
+        "any"
+      ],
+      "question": "I have ______ English lesson today.",
+      "score": 5,
+      "type": "choice",
+      "id": 87
+    },
+    {
+      "answer": "many",
+      "difficulty": 1,
+      "explanation": "Books 是可数名词复数，询问数量用 many。",
+      "knowledge_point": "限定词用法",
+      "options": [
+        "much",
+        "many",
+        "any",
+        "a"
+      ],
+      "question": "How ______ books are there on the shelf?",
+      "score": 5,
+      "type": "choice",
+      "id": 88
+    },
+    {
+      "answer": "any",
+      "difficulty": 2,
+      "explanation": "否定句中常用 any 修饰可数名词复数 apples。",
+      "knowledge_point": "限定词用法",
+      "options": [
+        "some",
+        "any",
+        "a",
+        "many"
+      ],
+      "question": "There aren't ______ apples in the basket.",
+      "score": 5,
+      "type": "choice",
+      "id": 89
+    },
+    {
+      "answer": "much",
+      "difficulty": 2,
+      "explanation": "Water 是不可数名词，询问数量用 much。",
+      "knowledge_point": "限定词用法",
+      "options": [
+        "many",
+        "much",
+        "a",
+        "these"
+      ],
+      "question": "How ______ water do you drink every day?",
+      "score": 5,
+      "type": "choice",
+      "id": 90
+    },
+    {
+      "answer": "my",
+      "difficulty": 1,
+      "explanation": "my 表示“我的”，放在名词 bag 前说明所属关系。",
+      "knowledge_point": "限定词用法",
+      "options": [
+        "I",
+        "me",
+        "my",
+        "mine"
+      ],
+      "question": "This is ______ school bag.",
+      "score": 5,
+      "type": "choice",
+      "id": 91
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "可数名词单数前通常需要限定词，如 a book、the book。",
+      "some 常用于肯定句，any 常用于疑问句和否定句；但在表示邀请或期待肯定回答的疑问句中也可用 some。",
+      "a 用于辅音音素开头的单词前，an 用于元音音素开头的单词前。",
+      "不要把修饰可数名词复数的 many 和修饰不可数名词的 much 混用。"
+    ],
+    "core_concept": "限定词放在名词前，用来说明名词所指的人或物的数量、范围或归属。常见限定词有 a、an、the、some、any、many、much、this、that、my 等。",
+    "key_formula": "a/an + 可数名词单数；some/any + 可数名词复数或不可数名词；many + 可数名词复数；much + 不可数名词。",
+    "point": "限定词用法",
+    "tips": "做题时先找限定词后面的名词，判断它是单数、复数还是不可数名词；再看句子是肯定句、否定句还是疑问句，最后选择合适的限定词。"
+  }
+}

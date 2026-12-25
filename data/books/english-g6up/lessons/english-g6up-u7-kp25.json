@@ -1,0 +1,104 @@
+{
+  "id": "english-g6up-u7-kp25",
+  "title": "交通建议",
+  "bookId": "english-g6up",
+  "unitNumber": 7,
+  "unitTitle": "Recycle & Summary",
+  "kpIndex": 24,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "Wait at the light.",
+      "difficulty": 1,
+      "explanation": "祈使句以动词原形 Wait 开头，at the light 表示“在信号灯处”。",
+      "knowledge_point": "交通建议",
+      "options": [
+        "Wait",
+        "the",
+        "at",
+        "light"
+      ],
+      "question": "请将下列单词连成一句话：",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "红灯时应停下等待，所以应选 Wait（等待）。",
+      "knowledge_point": "交通建议",
+      "options": [
+        "A. Run at the red light.",
+        "B. Wait at the red light.",
+        "C. Play at the red light.",
+        "D. Sleep at the red light."
+      ],
+      "question": "红灯亮时，我们应该怎么做？",
+      "score": 5,
+      "type": "choice",
+      "id": 147
+    },
+    {
+      "answer": "You should wear a helmet.",
+      "difficulty": 2,
+      "explanation": "You should 后接动词原形 wear，表示“你应该戴头盔”。",
+      "knowledge_point": "交通建议",
+      "options": [],
+      "question": "用 should 完成句子：骑自行车时，你应该戴头盔。You ______ wear a helmet when you ride a bike.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 148
+    },
+    {
+      "answer": "Don’t run in the street.",
+      "difficulty": 2,
+      "explanation": "Don’t 后接动词原形 run，用来提醒对方不要在马路上跑。",
+      "knowledge_point": "交通建议",
+      "options": [],
+      "question": "将句子补充完整：Don’t ______ in the street.（不要在马路上跑。）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 149
+    },
+    {
+      "answer": "A",
+      "difficulty": 2,
+      "explanation": "过马路前左右看是安全建议；before crossing 意为“过马路之前”。",
+      "knowledge_point": "交通建议",
+      "options": [
+        "A. Look left and right before crossing.",
+        "B. Close your eyes before crossing.",
+        "C. Run across the street.",
+        "D. Play on the street."
+      ],
+      "question": "Which is a safe way to cross the street?",
+      "score": 5,
+      "type": "choice",
+      "id": 150
+    },
+    {
+      "answer": "Please cross at the crosswalk.",
+      "difficulty": 2,
+      "explanation": "Please 加在祈使句前可以使建议更礼貌；cross at the crosswalk 表示“在斑马线上过马路”。",
+      "knowledge_point": "交通建议",
+      "options": [],
+      "question": "把单词连成一句礼貌的交通建议：Please / cross / at / the / crosswalk",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 151
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把祈使句的动词误用成第三人称单数形式。",
+      "忘记在祈使句中使用 please 来表达礼貌。",
+      "混淆 traffic lights（交通信号灯）与 traffic light（单个交通信号灯）。",
+      "过马路时只看一个方向；应先看左、再看右，并遵守交通信号。"
+    ],
+    "core_concept": "本课学习用简单英语提出交通安全建议。常见表达有：Wait at the red light.（红灯时等待。）Cross the street at the crosswalk.（在斑马线上过马路。）Look left and right before crossing.（过马路前左右看。）Don’t run in the street.（不要在马路上跑。）You should wear a helmet.（你应该戴头盔。）",
+    "key_formula": "肯定建议：动词原形开头的祈使句，或 You should + 动词原形。否定建议：Don’t + 动词原形。礼貌表达：Please + 祈使句。",
+    "point": "交通建议",
+    "tips": "交通建议中的动词通常用原形。记住常见搭配：wait at the light、cross at the crosswalk、look both ways、wear a helmet。"
+  }
+}

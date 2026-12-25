@@ -1,0 +1,114 @@
+{
+  "id": "english-g5down-54-luke-u7-kp1",
+  "title": "Review：语音与听力",
+  "bookId": "english-g5down-54-luke",
+  "unitNumber": 7,
+  "unitTitle": "Review",
+  "kpIndex": 0,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "picture",
+      "difficulty": 1,
+      "explanation": "picture的主要重音在第一音节；today、enjoy和behind都重读第二音节。",
+      "knowledge_point": "Review：语音与听力",
+      "options": [
+        "today",
+        "picture",
+        "enjoy",
+        "behind"
+      ],
+      "question": "下面哪个单词的主要重音在第一音节？",
+      "type": "choice",
+      "id": 70001,
+      "score": 10
+    },
+    {
+      "answer": "computer",
+      "difficulty": 2,
+      "explanation": "computer的主要重音在第二音节；photo、tiger、also都重读第一音节。",
+      "knowledge_point": "Review：语音与听力",
+      "options": [
+        "photo",
+        "tiger",
+        "computer",
+        "also"
+      ],
+      "question": "下面哪个单词的主要重音在第二音节？",
+      "type": "choice",
+      "id": 70002,
+      "score": 10
+    },
+    {
+      "answer": "potato",
+      "difficulty": 2,
+      "explanation": "potato通常有三个音节，重音在第二音节；其余三词均通常为两个音节且重读第一音节。",
+      "knowledge_point": "Review：语音与听力",
+      "options": [
+        "picture",
+        "photo",
+        "tiger",
+        "potato"
+      ],
+      "question": "按这些单词的通常读音，哪个词有三个音节且主要重音在第二音节？",
+      "type": "choice",
+      "id": 70003,
+      "score": 10
+    },
+    {
+      "answer": "拜访祖父母",
+      "difficulty": 1,
+      "explanation": "visited my grandparents表示拜访祖父母；其他选项的动作没有出现在给定话语中。",
+      "knowledge_point": "Review：语音与听力",
+      "options": [
+        "踢足球",
+        "拜访祖父母",
+        "给花浇水",
+        "参加绘画课"
+      ],
+      "question": "模拟听力信息识别（本题提供话语文字，并非教材录音）：“I visited my grandparents yesterday.”说话者昨天做了什么？",
+      "type": "choice",
+      "id": 70004,
+      "score": 10
+    },
+    {
+      "answer": "正在给花浇水。",
+      "difficulty": 1,
+      "explanation": "watering the flowers表示给花浇水；话语还明确说明不是在踢足球。",
+      "knowledge_point": "Review：语音与听力",
+      "options": [
+        "正在给花浇水。",
+        "正在滑冰。",
+        "正在踢足球。",
+        "正在睡觉。"
+      ],
+      "question": "模拟听力信息识别（本题提供话语文字，并非教材录音）：“Danny is watering the flowers. He isn't playing football.”Danny正在做什么？",
+      "type": "choice",
+      "id": 70005,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "没有录音或真实听力文字，不能仅凭选项图片确定听到的内容及正确答案。",
+      "knowledge_point": "Review：语音与听力",
+      "options": [],
+      "question": "判断正误：做一道只给出选项图片的听力题时，即使没有听到录音，也一定能仅凭图片确定正确选项。",
+      "type": "true_false",
+      "id": 70006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不能根据字母数量判断音节数量或重音位置。",
+      "tomorrow和potato都重读第二音节，不能把它们放进只有一个第二音节重读答案的同一组选项。",
+      "family和interesting的音节数可能受语速及读音变体影响，不宜设计不限定读音的唯一音节数题。",
+      "图片不等于录音，不能根据静态图猜教材Task 2的听力原文或答案。"
+    ],
+    "core_concept": "Task 1复习词语读音、音节和重音，通过朗读进行匹配，例如picture、photo通常重读第一音节，today、enjoy通常重读第二音节。听力练习应先了解选项的差别，再抓住人物、动作、地点等关键信息。",
+    "key_formula": "",
+    "point": "Review：语音与听力",
+    "tips": "先正确读词，再比较重读部分。配套模拟题中的文字只是新编训练材料，不是教材录音；实际听力训练需听录音，不能用阅读代替听音。"
+  }
+}

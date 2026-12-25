@@ -1,0 +1,99 @@
+{
+  "id": "g1down-2026-u101-exam",
+  "title": "欢乐购物街挑战",
+  "bookId": "g1down-2026",
+  "unitNumber": 101,
+  "unitTitle": "欢乐购物街",
+  "unitLabel": "综合与实践",
+  "kpIndex": 5,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "4",
+      "difficulty": 2,
+      "explanation": "1元是10角，拿出6角，还剩10－6＝4角。",
+      "knowledge_point": "认识人民币的单位元、角、分及其关系",
+      "options": [],
+      "question": "小禾有1元钱，拿出6角后，还剩多少角？",
+      "type": "calculation",
+      "id": 1019001,
+      "score": 10
+    },
+    {
+      "answer": "20元、10元、5元、1元",
+      "difficulty": 2,
+      "explanation": "单位都是元，按20、10、5、1从大到小排列。",
+      "knowledge_point": "辨认常见人民币并比较面值",
+      "options": [
+        "1元、5元、10元、20元",
+        "10元、20元、5元、1元",
+        "20元、5元、10元、1元",
+        "20元、10元、5元、1元"
+      ],
+      "question": "把1元、5元、10元、20元按面值从大到小排列，正确的是哪一项？",
+      "type": "choice",
+      "id": 1019002,
+      "score": 10
+    },
+    {
+      "answer": "0",
+      "difficulty": 1,
+      "explanation": "3张1元合起来是3元，正好付清，找零为0元。",
+      "knowledge_point": "用人民币进行简单购物和找钱",
+      "options": [],
+      "question": "一本故事书3元。小明付3张1元，售货员应找回多少元？",
+      "type": "calculation",
+      "id": 1019003,
+      "score": 10
+    },
+    {
+      "answer": "笔袋和尺子",
+      "difficulty": 2,
+      "explanation": "四种选法分别花12元、11元、9元、14元。只有笔袋和尺子合起来正好是11元。",
+      "knowledge_point": "根据价格计算购物花费与选择商品",
+      "options": [
+        "笔袋和水杯",
+        "笔袋和本子",
+        "笔袋和尺子",
+        "本子和尺子"
+      ],
+      "question": "笔袋7元，本子5元，尺子4元，水杯也卖7元。小川要买两件不同的物品，正好花11元。应选哪一组？",
+      "type": "choice",
+      "id": 1019004,
+      "score": 10
+    },
+    {
+      "answer": "说清买了什么、花了多少钱，再说自己的收获",
+      "difficulty": 2,
+      "explanation": "分享购物经历时，要说明买卖情况，也要交流收获和体验。",
+      "knowledge_point": "用人民币进行简单购物和找钱",
+      "options": [
+        "只展示空白记录单",
+        "说清买了什么、花了多少钱，再说自己的收获",
+        "只说别人买得慢",
+        "只报自己的名字"
+      ],
+      "question": "购物街活动结束了。小芸要向同学分享购物经历，哪种做法最合适？",
+      "type": "choice",
+      "id": 1019005,
+      "score": 10
+    },
+    {
+      "answer": "先查清资料，再修改介绍",
+      "difficulty": 2,
+      "explanation": "发现资料说法不同，应先查证，不能随便选一个，也不能把猜想当成事实。",
+      "knowledge_point": "人民币小讲堂：自主探究与分享",
+      "options": [
+        "把自己的猜想当成答案",
+        "随便选一个说法",
+        "先查清资料，再修改介绍",
+        "只选字数最多的说法"
+      ],
+      "question": "小宇准备介绍人民币的变化，发现两份资料说法不同。他下一步怎样做更合适？",
+      "type": "choice",
+      "id": 1019006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

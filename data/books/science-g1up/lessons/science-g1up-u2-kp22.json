@@ -1,0 +1,91 @@
+{
+  "id": "science-g1up-u2-kp22",
+  "title": "植物的生长阶段",
+  "bookId": "science-g1up",
+  "unitNumber": 2,
+  "unitTitle": "校园里的植物",
+  "kpIndex": 21,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "4",
+      "difficulty": 2,
+      "explanation": "题目把向日葵的主要阶段概括为种子、幼苗、开花和结果，共四个阶段。",
+      "knowledge_point": "植物的生长阶段",
+      "options": [],
+      "question": "一棵完整的向日葵一生会经历（___）个主要阶段（种子、幼苗、开花、结果）。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 20
+    },
+    {
+      "answer": "种子",
+      "difficulty": 1,
+      "explanation": "许多植物从种子开始生长，种子在合适的条件下会发芽。",
+      "knowledge_point": "植物的生长阶段",
+      "options": [],
+      "question": "许多植物的生长过程从（___）开始。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 130
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "种子先发芽，长成幼苗；植物继续长大后开花，之后一些植物会结果。",
+      "knowledge_point": "植物的生长阶段",
+      "options": [
+        "A. 开花 → 种子 → 幼苗 → 结果",
+        "B. 种子 → 发芽 → 幼苗 → 开花",
+        "C. 幼苗 → 结果 → 发芽 → 种子"
+      ],
+      "question": "下面哪一个顺序比较符合许多植物的生长过程？",
+      "score": 5,
+      "type": "choice",
+      "id": 131
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "许多植物开花后会结果，果实里常有种子；不过不同植物的生长情况会有差异。",
+      "knowledge_point": "植物的生长阶段",
+      "options": [],
+      "question": "许多植物开花后还会继续生长，并可能结出果实。",
+      "score": 5,
+      "type": "true_false",
+      "id": 132
+    },
+    {
+      "answer": "幼苗",
+      "difficulty": 2,
+      "explanation": "种子发芽后，长出的幼小植物叫幼苗。",
+      "knowledge_point": "植物的生长阶段",
+      "options": [],
+      "question": "种子发芽后，长出的幼小植物叫（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 133
+    },
+    {
+      "answer": "果实里常有种子，种子在合适的条件下可以长成新的植物。",
+      "difficulty": 2,
+      "explanation": "结果后，许多植物的果实中会形成种子。种子落到合适的地方并得到适宜条件，就可能发芽生长。",
+      "knowledge_point": "植物的生长阶段",
+      "options": [],
+      "question": "植物结果后，果实里的种子可能会怎样？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 134
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把植物的生长阶段当成每种植物都完全相同；不同植物的生长过程和时间会有差异。",
+      "认为开花后植物就结束生长；许多植物开花后还会结果，并产生新的种子。"
+    ],
+    "core_concept": "许多植物从种子开始生长，经历发芽、幼苗、长大、开花和结果等阶段。果实里常有种子，种子可以长成新的植物。",
+    "key_formula": "种子 → 发芽 → 幼苗 → 长大 → 开花 → 结果（形成种子）",
+    "point": "植物的生长阶段",
+    "tips": "观察植物时，可以按时间记录它的变化，例如种子是否发芽、幼苗是否长高、是否开花或结果。并非所有植物都有明显的花或果实，植物的生长过程也会因种类不同而有所差异。"
+  }
+}

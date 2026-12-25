@@ -1,0 +1,114 @@
+{
+  "id": "english-g5down-54-luke-u3-kp2",
+  "title": "How are you feeling today?",
+  "bookId": "english-g5down-54-luke",
+  "unitNumber": 3,
+  "unitTitle": "Unit 3 Health",
+  "kpIndex": 1,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "How are you feeling today?",
+      "difficulty": 1,
+      "explanation": "该句询问今天感觉怎么样；其他三句分别询问年龄、食物和时间。",
+      "knowledge_point": "How are you feeling today?",
+      "options": [
+        "How are you feeling today?",
+        "How old are you?",
+        "What should we eat?",
+        "What time is it?"
+      ],
+      "question": "你想询问生病的朋友“你今天感觉怎么样？”，应该说哪句话？",
+      "type": "choice",
+      "id": 30007,
+      "score": 10
+    },
+    {
+      "answer": "Much better.",
+      "difficulty": 1,
+      "explanation": "Much better表示好多了；其他选项分别表示担忧、发烧和觉得冷。",
+      "knowledge_point": "How are you feeling today?",
+      "options": [
+        "Much better.",
+        "I’m worried.",
+        "I have a fever.",
+        "I feel cold."
+      ],
+      "question": "朋友问你身体恢复得怎么样，你要明确表达“好多了”，选择相应回答。",
+      "type": "choice",
+      "id": 30008,
+      "score": 10
+    },
+    {
+      "answer": "按时服药",
+      "difficulty": 1,
+      "explanation": "take the medicine表示服药，on time表示按时；句中没有喝水、吃水果或休息的意思。",
+      "knowledge_point": "How are you feeling today?",
+      "options": [
+        "喝一些水",
+        "好好休息",
+        "按时服药",
+        "吃一些水果"
+      ],
+      "question": "在英语课的角色对话中，“Take the medicine on time.”表达什么意思？",
+      "type": "choice",
+      "id": 30009,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "Take a good rest表示好好休息，可以作为慰问卡中的关心用语。",
+      "knowledge_point": "How are you feeling today?",
+      "options": [],
+      "question": "判断：慰问卡上写“Take a good rest.”，是在建议对方好好休息。",
+      "type": "true_false",
+      "id": 30010,
+      "score": 10
+    },
+    {
+      "answer": "Don’t worry. We’ll help you.",
+      "difficulty": 2,
+      "explanation": "该句表示别担心，我们会帮助你；其他选项分别询问症状、提供苹果和描述咳嗽，不符合指定意思。",
+      "knowledge_point": "How are you feeling today?",
+      "options": [
+        "Don’t worry. We’ll help you.",
+        "What’s wrong with you?",
+        "Here’s an apple for you.",
+        "I cough and feel cold."
+      ],
+      "question": "同学担心病假期间落下功课。你想说“别担心，我们会帮助你”，选择对应表达。",
+      "type": "choice",
+      "id": 30011,
+      "score": 10
+    },
+    {
+      "answer": "Drink some water. Have some fruit.",
+      "difficulty": 2,
+      "explanation": "该选项完整表达喝一些水、吃一些水果；其他选项分别写成服药、运动或休息，均不符合要求。",
+      "knowledge_point": "How are you feeling today?",
+      "options": [
+        "Drink some water. Have some fruit.",
+        "Take some medicine. Have some fruit.",
+        "Drink some water. Do sports.",
+        "Take a good rest. Have some fruit."
+      ],
+      "question": "制作英语慰问卡，要写“喝一些水，吃一些水果”。选择意思完全相符的两句话。",
+      "type": "choice",
+      "id": 30012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把Much better理解为已经完全康复；它只表示好多了。",
+      "把on time理解为有空；它表示按时。",
+      "把I’m worried about my lessons中的worried理解为高兴。",
+      "把苹果谚语当作不会生病的保证。"
+    ],
+    "core_concept": "用“How are you feeling today?”或“How are you feeling now?”询问身体感受、恢复情况，用“Much better.”表达好转。理解“Take the medicine on time and drink some water.”、“Take a good rest.”和“Have some fruit.”等课堂关怀表达。用“Don’t worry. We’ll help you.”安慰担心功课的同学，用“You’ll get well soon.”表达鼓励，并通过慰问卡传递关心。教材谚语强调良好饮食习惯，不是医疗保证。",
+    "key_formula": "",
+    "point": "How are you feeling today?",
+    "tips": "先分清询问、回答、建议和安慰四种交际作用。收到关心后可说“Thank you.”。服药相关句子只作教材语言学习，不据此决定真实用药。"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "g3up-54-qingdao-u104-kp3",
+  "title": "两三位数除以一位数",
+  "bookId": "g3up-54-qingdao",
+  "unitNumber": 104,
+  "unitTitle": "回顾整理——总复习",
+  "unitLabel": "总复习",
+  "kpIndex": 2,
+  "kpTotal": 19,
+  "questions": [
+    {
+      "answer": "80",
+      "difficulty": 1,
+      "explanation": "560是56个十，56个十÷7=8个十，也就是80。",
+      "knowledge_point": "两三位数除以一位数",
+      "options": [],
+      "question": "计算560÷7。",
+      "type": "calculation",
+      "id": 1040013,
+      "score": 10
+    },
+    {
+      "answer": "103",
+      "difficulty": 2,
+      "explanation": "先算4个百÷4=1个百；十位上的1不够商1，商的十位写0；把1个十和2个一合成12，12÷4=3，所以商是103。",
+      "knowledge_point": "两三位数除以一位数",
+      "options": [],
+      "question": "计算412÷4。",
+      "type": "calculation",
+      "id": 1040014,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "商的最高位确定后，后面某一位不够商1，需要写0占位，否则会改变商的数值。",
+      "knowledge_point": "两三位数除以一位数",
+      "options": [],
+      "question": "判断：笔算除法时，商的最高位确定后，后面某一位不够商1，要在商的相应数位写0。",
+      "type": "true_false",
+      "id": 1040015,
+      "score": 10
+    },
+    {
+      "answer": "29",
+      "difficulty": 2,
+      "explanation": "7×29=203，所以203÷7=29。28余7的余数不小于除数；29余3和30余1也都不能验算得到203。",
+      "knowledge_point": "两三位数除以一位数",
+      "options": [
+        "28余7",
+        "29余3",
+        "29",
+        "30余1"
+      ],
+      "question": "203÷7的正确结果是哪一个？",
+      "type": "choice",
+      "id": 1040016,
+      "score": 10
+    },
+    {
+      "answer": "51余1",
+      "difficulty": 2,
+      "explanation": "10÷2=5，商的5写在十位；3÷2=1余1，所以103÷2=51余1。2×51+1=103，且1<2。",
+      "knowledge_point": "两三位数除以一位数",
+      "options": [
+        "52",
+        "50余3",
+        "51",
+        "51余1"
+      ],
+      "question": "103÷2的正确结果是哪一个？",
+      "type": "choice",
+      "id": 1040017,
+      "score": 10
+    },
+    {
+      "answer": "3",
+      "difficulty": 2,
+      "explanation": "4×41=164，167−164=3，且3<4，因此余数是3。",
+      "knowledge_point": "两三位数除以一位数",
+      "options": [],
+      "question": "167÷4的商是41，余数是多少？",
+      "type": "calculation",
+      "id": 1040018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "最高位不够商1时，仍在最高位写商0，误判商的位数。",
+      "确定商的最高位后，后面某一位不够商1时漏写0。",
+      "每次相除后漏减，或漏落下一位上的数。",
+      "余数等于或大于除数。",
+      "把0除以非零数的结果误写成除数。"
+    ],
+    "core_concept": "计算两、三位数除以一位数，从被除数的高位除起；最高位不够商1，就看前两位，除到哪一位，商就写在那一位上。确定商的最高位后，后面某一位不够商1，要在商的相应数位写0。每次求得的余数都要小于除数。0除以非零数得0。",
+    "key_formula": "被除数=除数×商+余数；0≤余数<除数（除数不为0）",
+    "point": "两三位数除以一位数",
+    "tips": "先判断商是几位数，再按试商、相乘、相减、落下一位的步骤计算。用除数×商+余数验算，结果应等于被除数。"
+  }
+}

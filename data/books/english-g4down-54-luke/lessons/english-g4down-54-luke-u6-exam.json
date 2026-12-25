@@ -1,0 +1,98 @@
+{
+  "id": "english-g4down-54-luke-u6-exam",
+  "title": "第 6 单元挑战",
+  "bookId": "english-g4down-54-luke",
+  "unitNumber": 6,
+  "unitTitle": "Unit 6 Travel",
+  "kpIndex": 5,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "I'm going to Hainan.",
+      "difficulty": 1,
+      "explanation": "题目要求表达目的地海南，只有该句符合。其余分别表达交通方式、活动和祝愿。",
+      "knowledge_point": "I'm going to Mount Taishan.",
+      "options": [
+        "I'm going to Hainan.",
+        "By ship.",
+        "I'm going to learn kung fu.",
+        "Have a good time!"
+      ],
+      "question": "你今年夏天计划去海南。要用完整英语句子告诉同学目的地，应选哪一句？",
+      "type": "choice",
+      "id": 69001,
+      "score": 10
+    },
+    {
+      "answer": "By train.",
+      "difficulty": 1,
+      "explanation": "train表示火车。plane、ship、bike分别表示飞机、船和自行车，均不符合指定计划。",
+      "knowledge_point": "How are you going there?",
+      "options": [
+        "By plane.",
+        "By ship.",
+        "By train.",
+        "By bike."
+      ],
+      "question": "小华计划乘火车去上海。朋友问“How are you going there?”，哪项符合小华的计划？",
+      "type": "choice",
+      "id": 69002,
+      "score": 10
+    },
+    {
+      "answer": "I'm going to swim in the sea.",
+      "difficulty": 2,
+      "explanation": "问题询问计划开展的活动。该句表达在海里游泳；其余分别表达目的地、交通方式和祝愿。",
+      "knowledge_point": "What are you going to do there?",
+      "options": [
+        "I'm going to Dalian.",
+        "I'm going there by plane.",
+        "I'm going to swim in the sea.",
+        "Have a good time!"
+      ],
+      "question": "你计划去大连，在海里游泳。朋友问“What are you going to do there?”，哪句准确回答活动安排？",
+      "type": "choice",
+      "id": 69003,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "“Have a good time!”表达祝愿，“Thank you!”表示感谢，这样回应合适。",
+      "knowledge_point": "Again, please!",
+      "options": [],
+      "question": "出发旅行前，朋友说“Have a good time!”，你回答“Thank you!”。这样的回应合适。",
+      "type": "true_false",
+      "id": 69004,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "题干明确说明目的地在南方而人向北走。马跑得快不能改变方向不对这一事实。",
+      "knowledge_point": "Try yourself.",
+      "options": [],
+      "question": "一个人要去的Kingdom Chu在南方，他却一直向北走。他说自己的马跑得快。因此，可以判断他走的方向是正确的。",
+      "type": "true_false",
+      "id": 69005,
+      "score": 10
+    },
+    {
+      "answer": "June—July—August",
+      "difficulty": 2,
+      "explanation": "June、July、August依次表示六月、七月、八月，其余选项的月份顺序不符合题意。",
+      "knowledge_point": "I'm going to Mount Taishan.",
+      "options": [
+        "June—July—August",
+        "July—June—August",
+        "August—July—June",
+        "June—August—July"
+      ],
+      "question": "按“六月、七月、八月”的顺序排列英语月份，哪一项正确？",
+      "type": "choice",
+      "id": 69006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

@@ -1,0 +1,98 @@
+{
+  "id": "science-g2down-54-qingdao-u5-exam",
+  "title": "第 5 单元挑战",
+  "bookId": "science-g2down-54-qingdao",
+  "unitNumber": 5,
+  "unitTitle": "第五单元 科技产品",
+  "kpIndex": 2,
+  "kpTotal": 2,
+  "questions": [
+    {
+      "answer": "笔芯",
+      "difficulty": 1,
+      "explanation": "笔芯装有书写用的油墨，前端有笔尖；笔杆便于握持，弹簧不储存油墨，小纸盒不是圆珠笔的组成部分。",
+      "knowledge_point": "圆珠笔的秘密",
+      "options": [
+        "弹簧",
+        "笔杆",
+        "小纸盒",
+        "笔芯"
+      ],
+      "question": "小宁拆开一支圆珠笔，找到一根装有油墨、前端带有笔尖的细长部件。这个部件叫什么？",
+      "type": "choice",
+      "id": 59001,
+      "score": 10
+    },
+    {
+      "answer": "笔尖的滚珠可能不能正常滚动",
+      "difficulty": 2,
+      "explanation": "滚珠滚动有助于带出油墨，不能正常滚动可能影响书写。其他三项不能解释这一现象。这里提出的是可能原因，还需要检查。",
+      "knowledge_point": "圆珠笔的秘密",
+      "options": [
+        "笔杆颜色不够鲜艳",
+        "笔尖的滚珠可能不能正常滚动",
+        "桌上没有直尺",
+        "使用的纸张没有画方格"
+      ],
+      "question": "一支圆珠笔的笔芯里还有油墨，却写不出字。以下哪项是值得进一步检查的可能原因？",
+      "type": "choice",
+      "id": 59002,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "模拟活动说明滚动的球可以把液体带到接触面上，不表示圆珠笔内装的就是洗手液。模型与实际物品并非每一处都相同。",
+      "knowledge_point": "圆珠笔的秘密",
+      "options": [],
+      "question": "小宁用乒乓球和洗手液模拟滚珠带出液体后，认为圆珠笔的笔芯里装的也一定是洗手液。这个结论正确吗？",
+      "type": "true_false",
+      "id": 59003,
+      "score": 10
+    },
+    {
+      "answer": "直尺和铅笔",
+      "difficulty": 1,
+      "explanation": "直尺用于测量，铅笔用于画出标记。其他组合不能同时完成测量和画线这两项任务。",
+      "knowledge_point": "制作磁悬浮笔架",
+      "options": [
+        "直尺和铅笔",
+        "磁铁和双面胶",
+        "小纸盒和磁铁",
+        "塑料条和双面胶"
+      ],
+      "question": "制作磁悬浮笔架前，小宁要在小纸盒上量出位置并画线标记。最适合使用哪组工具？",
+      "type": "choice",
+      "id": 59004,
+      "score": 10
+    },
+    {
+      "answer": "先记录想法，再动手测试并比较",
+      "difficulty": 2,
+      "explanation": "底座增加磁铁后的效果需要实际测试，不能事先断定一定更好、一定更差或完全不变。",
+      "knowledge_point": "制作磁悬浮笔架",
+      "options": [
+        "先记录想法，再动手测试并比较",
+        "不测试就宣布一定更好",
+        "不测试就宣布效果完全不变",
+        "不测试就宣布一定不能悬浮"
+      ],
+      "question": "小宁想知道在磁悬浮笔架的底座上增加几块磁铁后，悬浮效果会怎样。他应该怎样研究？",
+      "type": "choice",
+      "id": 59005,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "笔架既要考虑外观，也要测试能否实现悬浮。颜色漂亮不能代替功能测试。",
+      "knowledge_point": "制作磁悬浮笔架",
+      "options": [],
+      "question": "评价磁悬浮笔架时，只要颜色漂亮，就可以不测试笔筒能否悬浮。",
+      "type": "true_false",
+      "id": 59006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

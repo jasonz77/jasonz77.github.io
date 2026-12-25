@@ -1,0 +1,94 @@
+{
+  "id": "g1down-54-qingdao-u2-kp7",
+  "title": "整十数加减整十数",
+  "bookId": "g1down-54-qingdao",
+  "unitNumber": 2,
+  "unitTitle": "二 丰收了——100以内数的认识",
+  "kpIndex": 6,
+  "kpTotal": 9,
+  "questions": [
+    {
+      "answer": "50",
+      "difficulty": 1,
+      "explanation": "1个十加4个十是5个十，也就是50。",
+      "knowledge_point": "整十数加减整十数",
+      "options": [],
+      "question": "计算：10＋40的结果是多少？填整数。",
+      "type": "calculation",
+      "id": 20037,
+      "score": 10
+    },
+    {
+      "answer": "40",
+      "difficulty": 1,
+      "explanation": "7个十去掉3个十，剩4个十，即40。",
+      "knowledge_point": "整十数加减整十数",
+      "options": [],
+      "question": "计算：70－30的结果是多少？填整数。",
+      "type": "calculation",
+      "id": 20038,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "2个十加6个十是8个十，即80，不是8。",
+      "knowledge_point": "整十数加减整十数",
+      "options": [],
+      "question": "判断：20＋60＝8。",
+      "type": "true_false",
+      "id": 20039,
+      "score": 10
+    },
+    {
+      "answer": "30",
+      "difficulty": 2,
+      "explanation": "原有80个，卖出50个，剩下80－50＝30个。",
+      "knowledge_point": "整十数加减整十数",
+      "options": [],
+      "question": "商店原有80个馒头，卖出50个，还剩多少个馒头？以个为单位，填整数。",
+      "type": "calculation",
+      "id": 20040,
+      "score": 10
+    },
+    {
+      "answer": "90",
+      "difficulty": 2,
+      "explanation": "7捆和2捆合起来是9捆，每捆10根，共90根。",
+      "knowledge_point": "整十数加减整十数",
+      "options": [
+        "100",
+        "90",
+        "70",
+        "9"
+      ],
+      "question": "桌上有两堆小棒，第一堆7捆，第二堆2捆，每捆都是10根，没有散根。两堆合起来有多少根小棒？",
+      "type": "choice",
+      "id": 20041,
+      "score": 10
+    },
+    {
+      "answer": "40",
+      "difficulty": 2,
+      "explanation": "100是10个十，去掉6个十，剩4个十，即40。",
+      "knowledge_point": "整十数加减整十数",
+      "options": [],
+      "question": "计算：100－60的结果是多少？填整数。",
+      "type": "calculation",
+      "id": 20042,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "算出几个十后，误把几个十写成几个一。",
+      "求两部分的总数时误用减法。",
+      "求剩余时误把原有数量和卖出数量相加。",
+      "没有分清表格中的原有、卖出、还剩三种数量。"
+    ],
+    "core_concept": "100以内整十数相加，就是把几个十合并；整十数相减，就是从几个十中去掉几个十。可以借助成捆小棒、十个十个地数或数的组成说明算理。结合数量信息，用加法求总数，用减法求剩余。",
+    "key_formula": "例如：20＋40＝60；60－40＝20。",
+    "point": "整十数加减整十数",
+    "tips": "先想每个数是几个十，再计算几个十的合并或去掉，最后写出结果。结果仍按原题的单位表示。遇到表格先看栏目，再找对应数量。"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "english-g6up-u5-kp20",
+  "title": "动词形式",
+  "bookId": "english-g6up",
+  "unitNumber": 5,
+  "unitTitle": "What does he do?",
+  "kpIndex": 19,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "studies",
+      "difficulty": 2,
+      "explanation": "主语Sarah是第三人称单数，句子表示一般现在时。study以辅音字母+y结尾，变y为i再加-es，写作studies。",
+      "knowledge_point": "动词形式",
+      "options": [],
+      "question": "Sarah ______ (study) very hard.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 17
+    },
+    {
+      "answer": "plays",
+      "difficulty": 1,
+      "explanation": "主语Tom是第三人称单数，表示一般现在时，play后加-s。",
+      "knowledge_point": "动词形式",
+      "options": [],
+      "question": "Tom ______ (play) basketball after school every day.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 121
+    },
+    {
+      "answer": "are watching",
+      "difficulty": 2,
+      "explanation": "now表示动作正在发生；主语They后用are，watch加-ing，构成现在进行时。",
+      "knowledge_point": "动词形式",
+      "options": [],
+      "question": "They ______ (watch) TV now.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 122
+    },
+    {
+      "answer": "went",
+      "difficulty": 2,
+      "explanation": "yesterday表示过去，go是不规则动词，其过去式是went。",
+      "knowledge_point": "动词形式",
+      "options": [],
+      "question": "We ______ (go) to the park yesterday.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 123
+    },
+    {
+      "answer": "eat",
+      "difficulty": 1,
+      "explanation": "情态动词can后接动词原形，因此使用eat，不加-s或其他词尾。",
+      "knowledge_point": "动词形式",
+      "options": [],
+      "question": "My little sister can ______ (eat) by herself.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 124
+    },
+    {
+      "answer": "are",
+      "difficulty": 2,
+      "explanation": "The subject “The boys and their teacher” refers to more than one person, so the correct be verb is “are.” “Now” shows the sentence describes the present situation.",
+      "knowledge_point": "动词形式",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "question": "Choose the correct answer: The boys and their teacher ______ in the classroom now.",
+      "score": 5,
+      "type": "choice",
+      "id": 125
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "第三人称单数一般现在时中，动词常需加-s或-es；辅音字母+y结尾时，通常把y改为i再加-es。",
+      "be动词和助动词后要根据句子结构使用合适的动词形式，如情态动词后用动词原形，have/has后常接过去分词。",
+      "动词形式要结合主语、时态和句子结构判断，不能只看动词本身。"
+    ],
+    "core_concept": "英语动词会根据主语、时态和句子结构发生变化。常见形式包括动词原形、第三人称单数形式、现在分词、过去式和过去分词。做题时先找主语和时间线索，再判断需要哪种动词形式。",
+    "key_formula": "一般现在时：I/you/we/they + 动词原形；he/she/it + 动词-s/-es。辅音字母+y结尾，变y为i加-es；现在进行时：am/is/are + 动词-ing；一般过去时：动词过去式；情态动词 + 动词原形。",
+    "point": "动词形式",
+    "tips": "先圈出主语，再找时间词（如 every day、now、yesterday），最后检查句子中是否有be动词、助动词或情态动词。注意study的第三人称单数是studies，但现在分词是studying。"
+  }
+}

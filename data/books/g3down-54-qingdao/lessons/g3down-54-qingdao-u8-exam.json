@@ -1,0 +1,78 @@
+{
+  "id": "g3down-54-qingdao-u8-exam",
+  "title": "第 8 单元挑战",
+  "bookId": "g3down-54-qingdao",
+  "unitNumber": 8,
+  "unitTitle": "八 收获的季节——除数是两位数的除法",
+  "kpIndex": 14,
+  "kpTotal": 14,
+  "questions": [
+    {
+      "answer": "8",
+      "difficulty": 2,
+      "explanation": "把48看作50试商，商先试8；48×8=384，所以能装满8包。",
+      "knowledge_point": "用四舍五入法试商",
+      "options": [],
+      "question": "384张卡片，每48张装一包，能装满多少包？答案以包为单位。",
+      "type": "calculation",
+      "id": 89001,
+      "score": 10
+    },
+    {
+      "answer": "9",
+      "difficulty": 2,
+      "explanation": "28×8=224，259−224=35，35大于28，试商8偏小。28×9=252，259−252=7，7小于28，所以整数商是9。",
+      "knowledge_point": "试商偏小的调商",
+      "options": [],
+      "question": "计算259÷28，先试商8。调整后，整数商是多少？只填整数商。",
+      "type": "calculation",
+      "id": 89002,
+      "score": 10
+    },
+    {
+      "answer": "18",
+      "difficulty": 1,
+      "explanation": "把总数平均分成24份，用除法计算。432÷24＝18，验算24×18＝432。",
+      "knowledge_point": "除法单元回顾整理",
+      "options": [],
+      "question": "432本故事书平均分给24个班，每班分得多少本？以本为单位，填整数。",
+      "type": "calculation",
+      "id": 89003,
+      "score": 10
+    },
+    {
+      "answer": "16",
+      "difficulty": 2,
+      "explanation": "先算被除数前两位64除以40，商1写在十位上；减后余24，落下0得到240，再商6。40×16=640。",
+      "knowledge_point": "除数是整十数的笔算",
+      "options": [],
+      "question": "用竖式计算640÷40。",
+      "type": "calculation",
+      "id": 89004,
+      "score": 10
+    },
+    {
+      "answer": "7",
+      "difficulty": 2,
+      "explanation": "43×8=344，大于327，试商8偏大；43×7=301，327−301=26，小于43，正确的整数商是7。",
+      "knowledge_point": "试商偏大的调商",
+      "options": [],
+      "question": "计算327÷43，先试商8。调整后，整数商是多少？只填整数商。",
+      "type": "calculation",
+      "id": 89005,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "虽然26×8＋31＝239，但31大于26，余数还能再分出一个26。因此整数商应为9，余数为5。",
+      "knowledge_point": "除法单元回顾整理",
+      "options": [],
+      "question": "判断：因为26×8＋31＝239，所以239÷26的整数商是8、余数是31。",
+      "type": "true_false",
+      "id": 89006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

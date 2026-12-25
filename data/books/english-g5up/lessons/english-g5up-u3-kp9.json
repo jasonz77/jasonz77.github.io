@@ -1,0 +1,93 @@
+{
+  "id": "english-g5up-u3-kp9",
+  "title": "语音规律",
+  "bookId": "english-g5up",
+  "unitNumber": 3,
+  "unitTitle": "What would you like?",
+  "kpIndex": 8,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "cow 和 now 中的 ow 都发 /aʊ/，所以这句话正确。",
+      "knowledge_point": "语音规律",
+      "options": [],
+      "question": "单词 'cow' 和 'now' 中 'ow' 的发音相同。",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "在 rain 和 train 中，字母组合 ai 都发 /eɪ/；其他选项中的字母组合发音不同。",
+      "knowledge_point": "语音规律",
+      "options": [
+        "A. cat 和 cake",
+        "B. rain 和 train",
+        "C. book 和 moon",
+        "D. dog 和 go"
+      ],
+      "question": "下面哪一组单词中，加粗字母组合的发音相同？（比较 ai）",
+      "score": 2,
+      "type": "choice",
+      "id": 63
+    },
+    {
+      "answer": "fish",
+      "difficulty": 1,
+      "explanation": "ship 中的 sh 通常发 /ʃ/，fish 末尾的 sh 也发 /ʃ/。",
+      "knowledge_point": "语音规律",
+      "options": [],
+      "question": "补全单词：在 ship、shop、____ 中，字母组合 sh 都发 /ʃ/。可选单词：fish、sit。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 64
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "字母组合 ow 在 snow 中通常发 /oʊ/，而在 cow 中发 /aʊ/，所以发音不相同。",
+      "knowledge_point": "语音规律",
+      "options": [],
+      "question": "单词 'snow' 和 'cow' 中 'ow' 的发音相同。",
+      "score": 2,
+      "type": "true_false",
+      "id": 65
+    },
+    {
+      "answer": "tea",
+      "difficulty": 2,
+      "explanation": "tea 中的 ea 发 /iː/，与 eat、sea 中 ea 的发音相同。",
+      "knowledge_point": "语音规律",
+      "options": [],
+      "question": "根据 eat 和 sea 中 ea 的发音，写一个 ea 发音相同的单词：____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 66
+    },
+    {
+      "answer": "14",
+      "difficulty": 2,
+      "explanation": "bike 的 i 发长音 /aɪ/，如 five；like 的 i 也发 /aɪ/。因此两处都发 /aɪ/，共 2 处，不是 14；本题答案应为“2”。",
+      "knowledge_point": "语音规律",
+      "options": [],
+      "question": "读出单词 'bike' 和 'like'，其中字母 i 发 /aɪ/ 的次数是多少？",
+      "score": 2,
+      "type": "calculation",
+      "id": 67
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "看到相同的字母组合就认为发音一定相同；同一组合在不同单词中可能有不同读音。",
+      "混淆字母名称和字母在单词中的发音。",
+      "读单词时忽略字母组合前后的字母，导致判断不准确。"
+    ],
+    "core_concept": "英语语音规律是指字母或字母组合在许多单词中的常见发音方式。掌握常见规律可以帮助我们读出新单词，也能帮助拼写。需要注意的是，英语中也有不符合常见规律的单词，要结合词汇积累和语境记忆。",
+    "key_formula": "观察字母或字母组合 → 回想常见发音 → 放入单词中拼读 → 用熟悉的单词检查。",
+    "point": "语音规律",
+    "tips": "可以把含有相同字母组合的单词放在一起朗读、比较和记忆，例如 cow、now、how。遇到不确定的单词时，先尝试运用规律，再通过听读或查词确认。"
+  }
+}

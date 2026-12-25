@@ -1,0 +1,103 @@
+{
+  "id": "english-g4down-u4-kp18",
+  "title": "提问物主",
+  "bookId": "english-g4down",
+  "unitNumber": 4,
+  "unitTitle": "At the farm",
+  "kpIndex": 17,
+  "kpTotal": 19,
+  "questions": [
+    {
+      "answer": "Are these carrots?",
+      "difficulty": 2,
+      "explanation": "正确语序是 Are + 主语 these carrots。原题选项组成一般疑问句，句首的 Are 要大写。",
+      "knowledge_point": "提问物主",
+      "options": [
+        "these",
+        "Are",
+        "carrots",
+        "?"
+      ],
+      "question": "将下列单词连成句子：",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "Whose",
+      "difficulty": 1,
+      "explanation": "whose 意思是“谁的”，用来询问物品属于谁。",
+      "knowledge_point": "提问物主",
+      "options": [],
+      "question": "“______ pencil is this?”（这是谁的铅笔？）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 105
+    },
+    {
+      "answer": "Whose is this bag?",
+      "difficulty": 2,
+      "explanation": "询问“这个包是谁的”可以说 Whose is this bag? 注意疑问词 whose 放在句首。",
+      "knowledge_point": "提问物主",
+      "options": [
+        "bag",
+        "Whose",
+        "this",
+        "is",
+        "?"
+      ],
+      "question": "将下列单词连成句子：",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 106
+    },
+    {
+      "answer": "They’re Tom’s.",
+      "difficulty": 2,
+      "explanation": "题目问复数的 shoes（鞋子），回答用 They’re；Tom’s 表示“汤姆的”。",
+      "knowledge_point": "提问物主",
+      "options": [
+        "It’s Tom’s.",
+        "They’re Tom’s.",
+        "He’s Tom."
+      ],
+      "question": "选择合适的回答：Whose shoes are these?",
+      "score": 5,
+      "type": "choice",
+      "id": 107
+    },
+    {
+      "answer": "Lucy’s",
+      "difficulty": 1,
+      "explanation": "在人名 Lucy 后加 ’s，表示“露西的”。",
+      "knowledge_point": "提问物主",
+      "options": [],
+      "question": "根据提示补全回答：Whose book is this? It’s ______.（Lucy）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 108
+    },
+    {
+      "answer": "Whose crayons are these? — They’re Ben’s.",
+      "difficulty": 3,
+      "explanation": "crayons 是复数，因此疑问句用 are，回答用 They’re；Ben’s 表示“本的”。",
+      "knowledge_point": "提问物主",
+      "options": [],
+      "question": "用 whose 提问并根据提示回答：这些蜡笔是谁的？（Ben）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 109
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把 whose 和 who’s 混淆：whose 表示“谁的”，who’s 是 who is 或 who has 的缩写。",
+      "whose 后面可以直接接名词，如 Whose book is this?；也可以单独使用，如 Whose is this book?",
+      "询问物品属于谁时，回答可以用 It’s + 名词所有格，或用名词所有格单独回答。"
+    ],
+    "core_concept": "“提问物主”就是询问某件物品属于谁，常用疑问词 whose，意思是“谁的”。",
+    "key_formula": "Whose + 名词 + is this/that? — It’s + 人名’s.；Whose + 名词 + are these/those? — They’re + 人名’s.",
+    "point": "提问物主",
+    "tips": "先看物品是单数还是复数，再选择 is 或 are；whose 后面直接接名词时，名词放在 whose 后面。"
+  }
+}

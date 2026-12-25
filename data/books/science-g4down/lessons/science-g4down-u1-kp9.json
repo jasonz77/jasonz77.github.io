@@ -1,0 +1,93 @@
+{
+  "id": "science-g4down-u1-kp9",
+  "title": "植物的根",
+  "bookId": "science-g4down",
+  "unitNumber": 1,
+  "unitTitle": "植物的生长变化",
+  "kpIndex": 8,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "根既能把植物固定在土壤中，也能吸收土壤中的水分和矿物质。",
+      "knowledge_point": "植物的根",
+      "options": [],
+      "question": "植物的根只有固定植株的作用，不能吸收水分。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "凤仙花",
+      "difficulty": 1,
+      "explanation": "凤仙花有明显的主根和侧根，属于直根系；葱、水稻和玉米的根由许多粗细相近的根组成，属于须根系。",
+      "knowledge_point": "植物的根",
+      "options": [
+        "葱",
+        "凤仙花",
+        "水稻",
+        "玉米"
+      ],
+      "question": "下列植物中，拥有直根系的是（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "水分和矿物质",
+      "difficulty": 1,
+      "explanation": "植物的根能从土壤中吸收水分和矿物质，供植物生长需要。",
+      "knowledge_point": "植物的根",
+      "options": [],
+      "question": "植物的根能从土壤中吸收______和矿物质。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 68
+    },
+    {
+      "answer": "主根和侧根",
+      "difficulty": 2,
+      "explanation": "直根系有一条明显的主根，主根上长出许多侧根。",
+      "knowledge_point": "植物的根",
+      "options": [],
+      "question": "直根系有明显的______和______。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 69
+    },
+    {
+      "answer": "须根系",
+      "difficulty": 1,
+      "explanation": "须根系通常由许多粗细相近的根组成，没有明显的主根。",
+      "knowledge_point": "植物的根",
+      "options": [],
+      "question": "葱的根由许多粗细相近的根组成，这种根系叫作______。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 70
+    },
+    {
+      "answer": "固定植物",
+      "difficulty": 1,
+      "explanation": "根扎在土壤中，能帮助植物稳固地生长，不容易倒伏。",
+      "knowledge_point": "植物的根",
+      "options": [],
+      "question": "根扎在土壤里，能帮助植物稳固地生长，这说明根有______的作用。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 71
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为根只能固定植物，不能吸收水分和矿物质。",
+      "把根和茎混淆：根通常向土壤中生长，茎通常支撑叶、花和果实。",
+      "认为所有植物的根长得都一样；不同植物的根在形态和作用上有差异。"
+    ],
+    "core_concept": "根是植物的重要组成部分。常见的根系有直根系和须根系：直根系有明显的主根和侧根，须根系由许多粗细相近的根组成。根能固定植物，吸收土壤中的水分和矿物质；有些植物的根还能储存营养物质。",
+    "key_formula": "植物的根的主要作用：固定植物、吸收水分和矿物质；有些根还能储存营养。",
+    "point": "植物的根",
+    "tips": "观察植物时，可以比较根的粗细、长短和分枝情况。拔取植物可能损伤植株，观察根系时可选用已经拔出的植物，或在不伤害植物的前提下观察。"
+  }
+}

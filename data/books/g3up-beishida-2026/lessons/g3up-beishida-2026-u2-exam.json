@@ -1,0 +1,108 @@
+{
+  "id": "g3up-beishida-2026-u2-exam",
+  "title": "第 2 单元挑战",
+  "bookId": "g3up-beishida-2026",
+  "unitNumber": 2,
+  "unitTitle": "测量（二）",
+  "kpIndex": 3,
+  "kpTotal": 3,
+  "questions": [
+    {
+      "type": "choice",
+      "question": "1分米等于多少厘米？（挑战）",
+      "options": [
+        "1000",
+        "1",
+        "10",
+        "100"
+      ],
+      "answer": "10",
+      "explanation": "1分米=10厘米。",
+      "knowledge_point": "铅笔有多长",
+      "difficulty": 1,
+      "score": 10,
+      "id": 29001
+    },
+    {
+      "type": "choice",
+      "question": "2千米等于多少米？（挑战）",
+      "options": [
+        "2000",
+        "20000",
+        "200",
+        "20"
+      ],
+      "answer": "2000",
+      "explanation": "2×1000=2000米。",
+      "knowledge_point": "1千米有多长",
+      "difficulty": 1,
+      "score": 10,
+      "id": 29002
+    },
+    {
+      "type": "choice",
+      "question": "估测大树高度时，可以先量什么作参照？（挑战）",
+      "options": [
+        "鞋子的颜色",
+        "自己的身高",
+        "铅笔的粗细",
+        "书包的重量"
+      ],
+      "answer": "自己的身高",
+      "explanation": "用已知高度作参照来估测。",
+      "knowledge_point": "旗杆有多高",
+      "difficulty": 1,
+      "score": 10,
+      "id": 29003
+    },
+    {
+      "type": "choice",
+      "question": "50毫米等于多少厘米？（挑战）",
+      "options": [
+        "50",
+        "5",
+        "15",
+        "500"
+      ],
+      "answer": "5",
+      "explanation": "50÷10=5厘米。",
+      "knowledge_point": "铅笔有多长",
+      "difficulty": 1,
+      "score": 10,
+      "id": 29004
+    },
+    {
+      "type": "choice",
+      "question": "5千米比4000米长多少米？（挑战）",
+      "options": [
+        "500",
+        "1000",
+        "9000",
+        "100"
+      ],
+      "answer": "1000",
+      "explanation": "5千米=5000米，5000-4000=1000米。",
+      "knowledge_point": "1千米有多长",
+      "difficulty": 1,
+      "score": 10,
+      "id": 29005
+    },
+    {
+      "type": "choice",
+      "question": "小明身高1米30厘米，他站在旗杆旁，旗杆约是他身高的8倍，旗杆约高多少米？（挑战）",
+      "options": [
+        "约80米",
+        "约8米",
+        "约10米",
+        "约1米"
+      ],
+      "answer": "约10米",
+      "explanation": "1米多×8，约10米。",
+      "knowledge_point": "旗杆有多高",
+      "difficulty": 1,
+      "score": 10,
+      "id": 29006
+    }
+  ],
+  "knowledge": null
+}

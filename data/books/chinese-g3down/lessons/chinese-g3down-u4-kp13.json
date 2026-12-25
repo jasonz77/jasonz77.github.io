@@ -1,0 +1,104 @@
+{
+  "id": "chinese-g3down-u4-kp13",
+  "title": "词语拼音配对",
+  "bookId": "chinese-g3down",
+  "unitNumber": 4,
+  "unitTitle": "观察与发现",
+  "kpIndex": 12,
+  "kpTotal": 16,
+  "questions": [
+    {
+      "answer": "灼—zhuó，吻—wěn，隙—xì，缸—gāng",
+      "difficulty": 2,
+      "explanation": "答案是“灼—zhuó，吻—wěn，隙—xì，缸—gāng”。“灼”读zhuó，“吻”读wěn，“隙”读xì，“缸”读gāng。四个字都要按声母、韵母和声调逐一核对。",
+      "knowledge_point": "词语拼音配对",
+      "options": [
+        "灼—zhuó，吻—wěn，隙—xì，缸—gāng",
+        "灼—zhuó，吻—wěn，隙—xí，缸—gāng",
+        "灼—zhuó，吻—wèn，隙—xì，缸—gāng",
+        "灼—zhuó，吻—wěn，隙—xì，缸—gǎng"
+      ],
+      "question": "选择四组生字与拼音都配对正确的一项。",
+      "score": 5,
+      "type": "choice",
+      "id": 20
+    },
+    {
+      "answer": "mì fēng",
+      "difficulty": 2,
+      "explanation": "答案是“mì fēng”。“蜜”读mì，第四声；“蜂”读fēng，第一声。按“蜜、蜂”的字序检查，两个字的声调都要正确。",
+      "knowledge_point": "词语拼音配对",
+      "options": [
+        "mì fēng",
+        "mì féng",
+        "mǐ fēng",
+        "mì fěng"
+      ],
+      "question": "“蜜蜂”的正确拼音是：",
+      "score": 2,
+      "type": "choice",
+      "id": 77
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "答案是“对”。“观察”中“观”读guān，第一声；“察”读chá，第二声。拼音guān chá的字序和声调都与词语相符。",
+      "knowledge_point": "词语拼音配对",
+      "options": [],
+      "question": "判断：“观察”的拼音是guān chá。",
+      "score": 2,
+      "type": "true_false",
+      "id": 78
+    },
+    {
+      "answer": "fèng",
+      "difficulty": 3,
+      "explanation": "答案是“fèng”。“门缝”指门留下的空隙，“缝”在这里读第四声fèng。辨读多音字时要结合词义，不能因为“缝衣服”中的“缝”读féng，就把这个读音用在“门缝”里。",
+      "knowledge_point": "词语拼音配对",
+      "options": [],
+      "question": "只填写“门缝”中“缝”字的拼音，用带声调的字母填写。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 79
+    },
+    {
+      "answer": "水缸",
+      "difficulty": 2,
+      "explanation": "答案是“水缸”。“水”读shuǐ，“缸”读gāng，按词语顺序合起来是shuǐ gāng。“水港”中的“港”读gǎng，“水钢”中的“钢”虽读gāng，但“水钢”不是这里要找的规范词语；“水江”不是与拼音相配的常用规范词语。",
+      "knowledge_point": "词语拼音配对",
+      "options": [
+        "水缸",
+        "水港",
+        "水江",
+        "水面"
+      ],
+      "question": "拼音是shuǐ gāng。请选择与它相配的常用规范词语。",
+      "score": 2,
+      "type": "choice",
+      "id": 80
+    },
+    {
+      "answer": "féng",
+      "difficulty": 3,
+      "explanation": "答案是“féng”。“缝衣服”表示用针线把衣物连起来，“缝”读féng，第二声。它与表示空隙的“门缝”中的fèng读音不同，说明辨读多音字要联系词语意思。",
+      "knowledge_point": "词语拼音配对",
+      "options": [],
+      "question": "只填写“缝衣服”中“缝”字的拼音，用带声调的字母填写。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 81
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只核对声母和韵母，漏看声调；如“蜜蜂”中“蜂”读fēng，不读féng。",
+      "只核对词语中的一个字，漏看另一个字，或把拼音顺序写反。",
+      "遇到多音字不结合词语意思辨读；“缝衣服”中“缝”读féng，“门缝”中读fèng。",
+      "把拼音相近误当成读音相同；声母、韵母或声调不同，读音就可能不同。"
+    ],
+    "core_concept": "词语拼音配对，就是把词语和表示它读音的拼音准确对应。要按词语中汉字的顺序，逐字核对声母、韵母和声调；每个字都正确，整组拼音才正确。多音字要结合它在词语中的意思判断读音。",
+    "key_formula": "方法：按字序逐字核对声母、韵母和声调；遇到多音字，结合词语意思辨读后，再检查整组拼音。例子：“水面—shuǐ miàn”；“门缝”表示门留下的空隙，“缝”读fèng。",
+    "point": "词语拼音配对",
+    "tips": "先把词语分成一个个字，按顺序读并核对拼音。检查时依次看声母、韵母和声调。遇到多音字，先想它在这个词语里的意思，再判断读音；不要把它在另一个词语中的读音直接套用。"
+  }
+}

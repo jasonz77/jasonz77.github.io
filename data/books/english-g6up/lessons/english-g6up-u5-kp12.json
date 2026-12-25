@@ -1,0 +1,110 @@
+{
+  "id": "english-g6up-u5-kp12",
+  "title": "短语理解",
+  "bookId": "english-g6up",
+  "unitNumber": 5,
+  "unitTitle": "What does he do?",
+  "kpIndex": 11,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "doctor",
+      "difficulty": 1,
+      "explanation": "医生（doctor）帮助生病的人。",
+      "knowledge_point": "短语理解",
+      "options": [
+        "scientist",
+        "doctor",
+        "pilot",
+        "police officer"
+      ],
+      "question": "A ______ helps sick people.",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "get up",
+      "difficulty": 1,
+      "explanation": "get up 意为“起床”。句子表示我每天早上七点起床。",
+      "knowledge_point": "短语理解",
+      "options": [
+        "get up",
+        "go to bed",
+        "look at",
+        "come from"
+      ],
+      "question": "I ______ at seven o’clock every morning.",
+      "score": 5,
+      "type": "choice",
+      "id": 81
+    },
+    {
+      "answer": "看起来像",
+      "difficulty": 1,
+      "explanation": "look like 意为“看起来像”。",
+      "knowledge_point": "短语理解",
+      "options": [],
+      "question": "“look like” 的意思是 ______。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 82
+    },
+    {
+      "answer": "T",
+      "difficulty": 1,
+      "explanation": "play football 意为“踢足球”，符合句意。",
+      "knowledge_point": "短语理解",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "“They play football after school.” 意思是“他们放学后踢足球。”",
+      "score": 5,
+      "type": "true_false",
+      "id": 83
+    },
+    {
+      "answer": "put on",
+      "difficulty": 2,
+      "explanation": "天气冷时需要穿上外套。put on 意为“穿上”，强调穿衣的动作。",
+      "knowledge_point": "短语理解",
+      "options": [
+        "put on",
+        "take off",
+        "turn on",
+        "look for"
+      ],
+      "question": "It is cold outside. Please ______ your coat.",
+      "score": 5,
+      "type": "choice",
+      "id": 84
+    },
+    {
+      "answer": "look after",
+      "difficulty": 2,
+      "explanation": "look after 意为“照顾”。句意是“莉莉每天照顾她的弟弟”。",
+      "knowledge_point": "短语理解",
+      "options": [
+        "look at",
+        "look for",
+        "look after",
+        "look up"
+      ],
+      "question": "Lily ______ her little brother every day.",
+      "score": 5,
+      "type": "choice",
+      "id": 85
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要只看单个单词的意思，要结合短语中各个词的搭配来理解整体意思。",
+      "遇到不熟悉的短语，可以联系句子情境判断，不要逐词生硬翻译。"
+    ],
+    "core_concept": "短语是由两个或多个词组成、表达一定意思的词语组合。理解英语短语时，要关注词语搭配和上下文。",
+    "key_formula": "结合短语搭配与句子情境，判断短语的整体意思。",
+    "point": "短语理解",
+    "tips": "先读完整句子，找出人物、动作或场景等线索；再判断短语整体表达的意思。注意有些短语不能按每个单词的字面意思直接翻译。"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "g4up-54-qingdao-u4-exam",
+  "title": "第 4 单元挑战",
+  "bookId": "g4up-54-qingdao",
+  "unitNumber": 4,
+  "unitTitle": "四 巧手小工匠——认识多边形",
+  "kpIndex": 12,
+  "kpTotal": 12,
+  "questions": [
+    {
+      "answer": "利用三角形不易变形的特点",
+      "difficulty": 1,
+      "explanation": "三角形支撑能帮助框架保持形状，不是为了减少边数、使支架转动或改变颜色。",
+      "knowledge_point": "三角形的稳定性",
+      "options": [
+        "使支架更容易转动",
+        "利用三角形不易变形的特点",
+        "把所有边变成曲线",
+        "使支架颜色更鲜艳"
+      ],
+      "question": "一个置物架在侧面加装斜撑，使原来的四边形框架分成两个三角形。这样做主要利用了什么？",
+      "type": "choice",
+      "id": 49001,
+      "score": 10
+    },
+    {
+      "answer": "74",
+      "difficulty": 2,
+      "explanation": "等腰三角形的两个底角相等。一个底角是（180°−32°）÷2=74°。",
+      "knowledge_point": "三角形的内角和",
+      "options": [],
+      "question": "一个等腰三角形的顶角是32°，一个底角是多少度？答案只写数字。",
+      "type": "calculation",
+      "id": 49002,
+      "score": 10
+    },
+    {
+      "answer": "21",
+      "difficulty": 2,
+      "explanation": "第一个三角形用3根，此后增加9个三角形，每个增加2根，共需3＋9×2＝21根。",
+      "knowledge_point": "摆三角形找规律",
+      "options": [],
+      "question": "用同样长的火柴棒摆一排小三角形，每条边用1根。第一个用3根，以后每个新三角形只与已有图形共用1条边，另添2根，不发生其他重合。摆10个这样的小三角形共需多少根火柴棒？答案只写整数。",
+      "type": "calculation",
+      "id": 49003,
+      "score": 10
+    },
+    {
+      "answer": "从顶点C向边AB作垂线",
+      "difficulty": 2,
+      "explanation": "以AB为底，对面的顶点是C，应从C向AB作垂线；从A或B出发以及作平行线都不符合要求。",
+      "knowledge_point": "三角形的认识与高",
+      "options": [
+        "从顶点C作一条与AB平行的直线",
+        "从顶点C向边AB作垂线",
+        "从顶点B向边AC作垂线",
+        "从顶点A向边BC作垂线"
+      ],
+      "question": "锐角三角形ABC中，指定AB为底。画这条底边上的高，正确的做法是哪一种？",
+      "type": "choice",
+      "id": 49004,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "沿正方形的一条对角线剪开，得到两个完全一样的等腰直角三角形，每块都有一个直角，不是锐角三角形。",
+      "knowledge_point": "三角形的剪拼与辨认",
+      "options": [],
+      "question": "把一张正方形纸沿一条对角线剪成两块，得到的两块都是锐角三角形。",
+      "type": "true_false",
+      "id": 49005,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "从7个增加到10个，是增加3个三角形，需要增加3×2＝6根，而不是3根。",
+      "knowledge_point": "摆三角形找规律",
+      "options": [],
+      "question": "用火柴棒摆一排小三角形，第一个用3根，以后每增加1个只添2根。判断：从摆7个增加到摆10个，只需要再添3根火柴棒。",
+      "type": "true_false",
+      "id": 49006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

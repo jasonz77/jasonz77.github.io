@@ -1,0 +1,114 @@
+{
+  "id": "english-g3up-54-luke-u6-kp1",
+  "title": "It's red.",
+  "bookId": "english-g3up-54-luke",
+  "unitNumber": 6,
+  "unitTitle": "Unit 6 Colours",
+  "kpIndex": 0,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "It's red.",
+      "difficulty": 1,
+      "explanation": "red是红色，符合题意；green、yellow、blue分别是绿色、黄色、蓝色，均不符合橡皮的颜色。",
+      "knowledge_point": "It's red.",
+      "options": [
+        "It's red.",
+        "It's green.",
+        "It's yellow.",
+        "It's blue."
+      ],
+      "question": "一块橡皮只有红色。回答“What colour is it?”，应选择哪一句？",
+      "type": "choice",
+      "id": 60001,
+      "score": 10
+    },
+    {
+      "answer": "What colour is the pen?",
+      "difficulty": 1,
+      "explanation": "pen表示钢笔，正确选项询问钢笔颜色。含pencil的选项询问铅笔颜色，含do you like的选项询问喜好，It's blue.是回答颜色，都不符合。",
+      "knowledge_point": "It's red.",
+      "options": [
+        "What colour is the pencil?",
+        "What colour is the pen?",
+        "What colour do you like?",
+        "It's blue."
+      ],
+      "question": "你想问一支钢笔是什么颜色，应选择哪一句？",
+      "type": "choice",
+      "id": 60002,
+      "score": 10
+    },
+    {
+      "answer": "green",
+      "difficulty": 1,
+      "explanation": "green表示绿色，符合题意；red、yellow、blue分别表示红色、黄色、蓝色。",
+      "knowledge_point": "It's red.",
+      "options": [
+        "red",
+        "yellow",
+        "green",
+        "blue"
+      ],
+      "question": "一个风车只有绿色。请补全对它的描述：It's ____.",
+      "type": "choice",
+      "id": 60003,
+      "score": 10
+    },
+    {
+      "answer": "What colour is the pencil?",
+      "difficulty": 1,
+      "explanation": "pencil表示铅笔，正确选项询问铅笔颜色。It's red.描述颜色，含pen的问句询问钢笔颜色，含do you like的问句询问喜好，均不符合。",
+      "knowledge_point": "It's red.",
+      "options": [
+        "It's red.",
+        "What colour is the pen?",
+        "What colour do you like?",
+        "What colour is the pencil?"
+      ],
+      "question": "你想问一支铅笔是什么颜色，应选择哪一句？",
+      "type": "choice",
+      "id": 60004,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "I like yellow.表示“我喜欢黄色”；It's yellow.表示“它是黄色的”。两句意思不同。",
+      "knowledge_point": "It's red.",
+      "options": [],
+      "question": "“I like yellow.”与“It's yellow.”的意思完全相同，都表示“它是黄色的”。判断正误。",
+      "type": "true_false",
+      "id": 60005,
+      "score": 10
+    },
+    {
+      "answer": "Qq",
+      "difficulty": 1,
+      "explanation": "Q与q是同一个字母的大小写形式。Op、Pq、Qo都把不同字母配在了一起。",
+      "knowledge_point": "It's red.",
+      "options": [
+        "Op",
+        "Qo",
+        "Pq",
+        "Qq"
+      ],
+      "question": "下面哪一组是同一个字母正确的大写、小写配对？",
+      "type": "choice",
+      "id": 60006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "混淆red（红色）、green（绿色）、yellow（黄色）、blue（蓝色）。",
+      "用I like ...代替It's ...描述物品颜色；前者表达喜好，后者说明物品颜色。",
+      "混淆pen（钢笔）与pencil（铅笔），没有问到指定物品。",
+      "把Oo、Pp、Qq中不同字母的大小写配在一起。"
+    ],
+    "core_concept": "本课学习询问和回答物品颜色。What colour is it?表示“它是什么颜色的？”。询问具体物品时，可以说What colour is the pen?或What colour is the pencil?。回答用It's ...加颜色词，例如It's blue.。本课认读和运用red（红色）、green（绿色）、yellow（黄色）、blue（蓝色），并认读Oo、Pp、Qq：O对应o，P对应p，Q对应q。导入页的I like yellow.表示“我喜欢黄色”，只作喜好表达的情境感知，不等同于描述物品颜色。",
+    "key_formula": "",
+    "point": "It's red.",
+    "tips": "先弄清问的是哪个物品，再根据给定颜色作答。注意pen与pencil的区别。字母练习要核对大写和小写是否属于同一个字母。"
+  }
+}

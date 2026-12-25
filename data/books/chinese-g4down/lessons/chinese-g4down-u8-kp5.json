@@ -1,0 +1,98 @@
+{
+  "id": "chinese-g4down-u8-kp5",
+  "title": "文学常识",
+  "bookId": "chinese-g4down",
+  "unitNumber": 8,
+  "unitTitle": "童话世界",
+  "kpIndex": 4,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "张天翼是中国著名作家，创作了《宝葫芦的秘密》和《大林和小林》等作品。",
+      "knowledge_point": "文学常识",
+      "options": [],
+      "question": "《宝葫芦的秘密》作者是著名作家张天翼。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "《海的女儿》是丹麦作家安徒生创作的童话，也是他的经典作品之一。",
+      "knowledge_point": "文学常识",
+      "options": [],
+      "question": "《海的女儿》是安徒生童话中的经典名篇。",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "安徒生是丹麦著名童话作家，《丑小鸭》《海的女儿》等都是他的代表作品。",
+      "knowledge_point": "文学常识",
+      "options": [
+        "A. 张天翼",
+        "B. 安徒生",
+        "C. 叶圣陶",
+        "D. 冰心"
+      ],
+      "question": "《丑小鸭》的作者是谁？",
+      "score": 2,
+      "type": "choice",
+      "id": 45
+    },
+    {
+      "answer": "张天翼",
+      "difficulty": 1,
+      "explanation": "《大林和小林》是中国作家张天翼创作的作品。",
+      "knowledge_point": "文学常识",
+      "options": [],
+      "question": "《大林和小林》的作者是________。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 46
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "安徒生是丹麦作家，不能把他的国籍误认为中国。",
+      "knowledge_point": "文学常识",
+      "options": [],
+      "question": "安徒生是丹麦著名童话作家。",
+      "score": 2,
+      "type": "true_false",
+      "id": 47
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "《宝葫芦的秘密》是张天翼的作品；安徒生是《海的女儿》等童话的作者。",
+      "knowledge_point": "文学常识",
+      "options": [
+        "A.《宝葫芦的秘密》——安徒生",
+        "B.《宝葫芦的秘密》——张天翼",
+        "C.《海的女儿》——张天翼",
+        "D.《大林和小林》——安徒生"
+      ],
+      "question": "下面哪一组作品与作者对应正确？",
+      "score": 2,
+      "type": "choice",
+      "id": 48
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把作品的作者和主人公混淆。",
+      "注意区分中国作家与外国作家，以及他们的国籍。",
+      "记住作品名称与作者的对应关系，避免张冠李戴。"
+    ],
+    "core_concept": "文学常识包括作家、作品、国籍、体裁及作品内容等基础知识。学习时可以把作家和代表作品联系起来记忆，并结合故事内容加深印象。",
+    "key_formula": "作家—代表作品—国籍（或作品体裁）",
+    "point": "文学常识",
+    "tips": "可以制作“作家—作品”卡片：一面写作家，一面写代表作品；阅读作品时留意作者信息，并用一句话概括作品内容。"
+  }
+}

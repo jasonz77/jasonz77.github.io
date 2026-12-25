@@ -1,0 +1,99 @@
+{
+  "id": "chinese-g4down-u3-kp13",
+  "title": "作者与作品配对",
+  "bookId": "chinese-g4down",
+  "unitNumber": 3,
+  "unitTitle": "现代诗歌",
+  "kpIndex": 12,
+  "kpTotal": 17,
+  "questions": [
+    {
+      "answer": "A-1，B-2，C-3，D-4",
+      "difficulty": 1,
+      "explanation": "《繁星》的作者是冰心，《绿》的作者是艾青，《白桦》的作者是叶赛宁，《天晴了》对应戴望舒。",
+      "knowledge_point": "作者与作品配对",
+      "options": [
+        "《繁星》",
+        "《绿》",
+        "《白桦》",
+        "《天晴了》",
+        "冰心",
+        "艾青",
+        "叶赛宁",
+        "戴望舒"
+      ],
+      "question": "请将下列诗篇与其对应的作者连接起来。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 19
+    },
+    {
+      "answer": "冰心",
+      "difficulty": 1,
+      "explanation": "《繁星》是冰心的作品。",
+      "knowledge_point": "作者与作品配对",
+      "options": [],
+      "question": "《繁星》的作者是____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 78
+    },
+    {
+      "answer": "艾青",
+      "difficulty": 1,
+      "explanation": "《绿》是诗人艾青的作品。",
+      "knowledge_point": "作者与作品配对",
+      "options": [],
+      "question": "诗歌《绿》的作者是____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 79
+    },
+    {
+      "answer": "叶赛宁",
+      "difficulty": 1,
+      "explanation": "《白桦》是俄罗斯诗人叶赛宁的作品。",
+      "knowledge_point": "作者与作品配对",
+      "options": [],
+      "question": "《白桦》的作者是____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 80
+    },
+    {
+      "answer": "戴望舒",
+      "difficulty": 1,
+      "explanation": "《在天晴了的时候》是戴望舒创作的诗歌，常简称《天晴了》。",
+      "knowledge_point": "作者与作品配对",
+      "options": [],
+      "question": "《在天晴了的时候》（常简称《天晴了》）的作者是____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 81
+    },
+    {
+      "answer": "错误",
+      "difficulty": 1,
+      "explanation": "《白桦》的作者是叶赛宁；艾青的作品是《绿》。",
+      "knowledge_point": "作者与作品配对",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "判断：诗歌《白桦》的作者是艾青。",
+      "score": 2,
+      "type": "true_false",
+      "id": 82
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要只凭作品题目猜作者；可以结合作者的国籍、时代和写作风格记忆。",
+      "注意《天晴了》的作者是戴望舒，不要与其他现代诗作者混淆。"
+    ],
+    "core_concept": "作者与作品配对，就是根据作品的署名和文学常识，判断作品出自哪位作者。",
+    "key_formula": "作品 ↔ 作者：记住每篇作品对应的作者，不要把作品名与作者名混淆。",
+    "point": "作者与作品配对",
+    "tips": "可以把作品和作者编成口诀记忆：繁星冰心，绿是艾青，白桦叶赛宁，天晴戴望舒。"
+  }
+}

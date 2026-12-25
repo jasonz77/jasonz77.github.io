@@ -1,0 +1,103 @@
+{
+  "id": "g3down-2026-u2-exam",
+  "title": "第 2 单元挑战",
+  "bookId": "g3down-2026",
+  "unitNumber": 2,
+  "unitTitle": "除数是一位数的除法",
+  "kpIndex": 6,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "100",
+      "difficulty": 1,
+      "explanation": "800是8个百，平均分成8份，每份是1个百，所以800÷8=100。",
+      "knowledge_point": "口算除法与估算",
+      "options": [
+        "80",
+        "10",
+        "100",
+        "800"
+      ],
+      "question": "口算：800÷8等于多少？",
+      "type": "choice",
+      "id": 29001,
+      "score": 10
+    },
+    {
+      "answer": "19",
+      "difficulty": 2,
+      "explanation": "57÷3=19。十位分后余2个十，与7个一合成27个一，27÷3=9。",
+      "knowledge_point": "两位数除以一位数的笔算",
+      "options": [
+        "17",
+        "16",
+        "29",
+        "19"
+      ],
+      "question": "57张卡片平均分给3个小组，每组分到多少张？",
+      "type": "choice",
+      "id": 29002,
+      "score": 10
+    },
+    {
+      "answer": "216",
+      "difficulty": 2,
+      "explanation": "百位商2；十位商1，余1个十；18个一除以3得6个一，所以648÷3=216。",
+      "knowledge_point": "三位数除以一位数的笔算",
+      "options": [
+        "216",
+        "206",
+        "261",
+        "184"
+      ],
+      "question": "计算648÷3，商是多少？",
+      "type": "choice",
+      "id": 29003,
+      "score": 10
+    },
+    {
+      "answer": "202",
+      "difficulty": 2,
+      "explanation": "8个百除以4得2个百，十位商0，8个一除以4得2个一，所以商是202。",
+      "knowledge_point": "商中间或末尾有0的除法",
+      "options": [
+        "200",
+        "202",
+        "22",
+        "220"
+      ],
+      "question": "808÷4的商是多少？",
+      "type": "choice",
+      "id": 29004,
+      "score": 10
+    },
+    {
+      "answer": "商×除数=被除数",
+      "difficulty": 1,
+      "explanation": "没有余数时，用商与除数相乘，检查乘积是否等于被除数。",
+      "knowledge_point": "用乘法验算除法",
+      "options": [
+        "商−除数=被除数",
+        "商+除数=被除数",
+        "商×除数=被除数",
+        "被除数×除数=商"
+      ],
+      "question": "没有余数的除法可以用哪个等式验算？",
+      "type": "choice",
+      "id": 29005,
+      "score": 10
+    },
+    {
+      "answer": "240",
+      "difficulty": 2,
+      "explanation": "先求每天接待的人次：4×6=24（人次）。再求10天接待的总人次：24×10=240（人次）。综合算式是4×6×10。也可先算10天共有多少场：4×10=40（场），再算6×40=240（人次）。",
+      "knowledge_point": "用乘法和除法解决实际问题",
+      "options": [],
+      "question": "科技馆每天安排4场体验活动，每场接待6人。连续10天都按这样安排，一共接待多少人次？",
+      "type": "calculation",
+      "id": 29006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

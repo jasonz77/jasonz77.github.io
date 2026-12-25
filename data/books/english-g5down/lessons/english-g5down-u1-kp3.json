@@ -1,0 +1,101 @@
+{
+  "id": "english-g5down-u1-kp3",
+  "title": "询问并回答作息时间 (When句型)",
+  "bookId": "english-g5down",
+  "unitNumber": 1,
+  "unitTitle": "My day",
+  "kpIndex": 2,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "B. I get up at 6:30.",
+      "difficulty": 1,
+      "explanation": "When do you get up? 意为“你什么时候起床？”回答具体时间时用 at；选项 B 的句子结构正确。",
+      "knowledge_point": "询问并回答作息时间 (When句型)",
+      "options": [
+        "A. I get up in 6:30.",
+        "B. I get up at 6:30.",
+        "C. I gets up at 6:30.",
+        "D. I get up 6:30."
+      ],
+      "question": "选择合适的答句：When do you get up?",
+      "score": 1,
+      "type": "choice",
+      "id": 32
+    },
+    {
+      "answer": "A. does; go",
+      "difficulty": 1,
+      "explanation": "主语 Tom 是第三人称单数，问句用 does；does 后的实义动词要用原形 go。",
+      "knowledge_point": "询问并回答作息时间 (When句型)",
+      "options": [
+        "A. does; go",
+        "B. do; goes",
+        "C. does; goes",
+        "D. do; go"
+      ],
+      "question": "选择正确的词填空：When ___ Tom ___ to bed?",
+      "score": 1,
+      "type": "choice",
+      "id": 33
+    },
+    {
+      "answer": "False",
+      "difficulty": 1,
+      "explanation": "主语 Lily 是第三人称单数，问句应使用 does；正确句子是“When does Lily have breakfast?”",
+      "knowledge_point": "询问并回答作息时间 (When句型)",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "判断正误：When do Lily have breakfast?",
+      "score": 1,
+      "type": "true_false",
+      "id": 34
+    },
+    {
+      "answer": "When does your brother go to school?",
+      "difficulty": 2,
+      "explanation": "your brother 是第三人称单数，因此用 does；does 后接动词原形 go。询问“什么时候”时句首用 When。",
+      "knowledge_point": "询问并回答作息时间 (When句型)",
+      "options": [],
+      "question": "连词成句：does / when / your brother / go to school",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 35
+    },
+    {
+      "answer": "at",
+      "difficulty": 1,
+      "explanation": "回答具体时刻时，时间前通常用 at：I go to bed at 9:00.。",
+      "knowledge_point": "询问并回答作息时间 (When句型)",
+      "options": [],
+      "question": "填入一个合适的介词：I go to bed ___ 9:00.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 36
+    },
+    {
+      "answer": "She gets up at 7:00.",
+      "difficulty": 2,
+      "explanation": "she 是第三人称单数，回答中的 get 要变成 gets；具体时间 7:00 前用 at。",
+      "knowledge_point": "询问并回答作息时间 (When句型)",
+      "options": [],
+      "question": "根据提示完成答句：When does Lucy get up? (7:00)",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 37
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "询问具体时间时，When 后面要接助动词 do 或 does，再接主语和动词原形。",
+      "回答时通常用 at 加具体时刻，如 at 7:00；不要漏掉 at。",
+      "主语是 he、she 或单数人名时，问句用 does，回答中的实义动词通常加 -s 或 -es。"
+    ],
+    "core_concept": "用 When do/does ...? 询问某人何时做某事；用主语 + 动词短语 + at + 时间回答。",
+    "key_formula": "问句：When + do/does + 主语 + 动词原形（+ 其他）？回答：主语 + 动词短语（注意第三人称单数形式）+ at + 时间。",
+    "point": "询问并回答作息时间 (When句型)",
+    "tips": "先看问句中的主语来选择 do 或 does；does 已经表示第三人称单数，所以问句中的动词用原形。回答时再根据主语把动词变为第三人称单数形式。具体时刻前通常用 at。"
+  }
+}

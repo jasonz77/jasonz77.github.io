@@ -1,0 +1,96 @@
+{
+  "id": "science-g5down-u1-kp10",
+  "title": "动物对环境的选择性",
+  "bookId": "science-g5down",
+  "unitNumber": 1,
+  "unitTitle": "生物与环境",
+  "kpIndex": 9,
+  "kpTotal": 28,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "蚯蚓通常喜欢阴暗、潮湿的环境，不喜欢干燥、明亮的地方。",
+      "knowledge_point": "动物对环境的选择性",
+      "options": [],
+      "question": "蚯蚓喜欢生活在干燥、明亮的环境中。",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "在其他条件相近时，蚯蚓通常会更多地出现在阴暗、潮湿的一侧。",
+      "knowledge_point": "动物对环境的选择性",
+      "options": [
+        "A. 干燥、明亮的一侧",
+        "B. 潮湿、阴暗的一侧",
+        "C. 两侧都完全相同，且永远不会移动"
+      ],
+      "question": "把蚯蚓放在一边干燥明亮、另一边潮湿阴暗的盒子中，过一段时间后，蚯蚓通常更可能集中在哪一侧？",
+      "score": 2,
+      "type": "choice",
+      "id": 76
+    },
+    {
+      "answer": "潮湿",
+      "difficulty": 1,
+      "explanation": "潮湿的环境不容易使蜗牛身体失水，因此蜗牛通常更喜欢潮湿的地方。",
+      "knowledge_point": "动物对环境的选择性",
+      "options": [],
+      "question": "蜗牛通常更喜欢干燥还是________的环境？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 77
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "只改变光照、其他条件保持相同，才能较清楚地判断观察到的差异是否与光照有关。",
+      "knowledge_point": "动物对环境的选择性",
+      "options": [
+        "A. 一边干燥且明亮，另一边潮湿且阴暗",
+        "B. 两边湿度相同，只让一边明亮、另一边阴暗",
+        "C. 一边有食物，另一边没有食物"
+      ],
+      "question": "要探究蚯蚓是否喜欢阴暗的环境，下面哪种实验设计比较合适？",
+      "score": 3,
+      "type": "choice",
+      "id": 78
+    },
+    {
+      "answer": "潮湿、阴暗",
+      "difficulty": 2,
+      "explanation": "蚯蚓通常会趋向潮湿、阴暗的一侧；在实验中应记录观察结果，而不是只凭猜测下结论。",
+      "knowledge_point": "动物对环境的选择性",
+      "options": [],
+      "question": "在其他条件相同的情况下，蚯蚓通常更倾向于待在________、________的地方。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 79
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "观察结果可以说明动物在这次实验条件下更倾向某一侧，但还需要控制条件、重复观察，才能让结论更可靠。",
+      "knowledge_point": "动物对环境的选择性",
+      "options": [],
+      "question": "只观察一次，就能证明一种动物在任何时候都只喜欢一种环境。",
+      "score": 3,
+      "type": "true_false",
+      "id": 80
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把动物对环境的选择性理解为动物能有意识地选择环境。",
+      "只关注光照或湿度等单一条件，忽略温度、食物和栖息地等因素。",
+      "根据一次观察就断定某种动物在所有情况下都喜欢同一种环境。"
+    ],
+    "core_concept": "动物对环境有一定的选择性：在有选择的情况下，动物通常会趋向适合自己生存的环境，例如适宜的光照、湿度和温度。这种选择与动物的生活习性和生存需要有关。",
+    "key_formula": "比较动物在不同环境中的分布或数量，判断它更倾向于哪种环境。",
+    "point": "动物对环境的选择性",
+    "tips": "做探究时，每次尽量只改变一个条件，其他条件保持相同；观察一段时间后记录不同区域的动物数量，并重复实验。实验中要温和对待动物，观察后将它们放回适宜的环境。"
+  }
+}

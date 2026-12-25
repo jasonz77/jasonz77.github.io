@@ -1,0 +1,98 @@
+{
+  "id": "g1down-2026-u6-exam",
+  "title": "第 6 单元挑战",
+  "bookId": "g1down-2026",
+  "unitNumber": 6,
+  "unitTitle": "数量间的加减关系",
+  "kpIndex": 3,
+  "kpTotal": 3,
+  "questions": [
+    {
+      "answer": "8",
+      "difficulty": 1,
+      "explanation": "从原有的10块中拿出2块，还剩10−2＝8（块）。",
+      "knowledge_point": "从总量和部分量的关系中求未知部分",
+      "options": [
+        "6",
+        "8",
+        "12",
+        "10"
+      ],
+      "question": "盒子里原有10块积木，拿出2块后，还剩几块？",
+      "type": "choice",
+      "id": 69001,
+      "score": 10
+    },
+    {
+      "answer": "16",
+      "difficulty": 2,
+      "explanation": "小林比小安少4本，小安的书较多，有12＋4＝16（本）。",
+      "knowledge_point": "根据两量相差关系求较多量或较少量",
+      "options": [
+        "12",
+        "20",
+        "16",
+        "8"
+      ],
+      "question": "小林有12本书，比小安少4本。小安有多少本书？",
+      "type": "choice",
+      "id": 69002,
+      "score": 10
+    },
+    {
+      "answer": "4＋3＝7",
+      "difficulty": 1,
+      "explanation": "红球和蓝球是两部分。求总数，用4＋3＝7（个）。",
+      "knowledge_point": "用图示表达数量关系并选择加法或减法解决问题",
+      "options": [
+        "4−3＝1",
+        "3＋3＝6",
+        "4＋4＝8",
+        "4＋3＝7"
+      ],
+      "question": "每个○表示1个球。红球：○○○○；蓝球：○○○。求红球和蓝球一共有几个，下面哪个算式正确？",
+      "type": "choice",
+      "id": 69003,
+      "score": 10
+    },
+    {
+      "answer": "7",
+      "difficulty": 2,
+      "explanation": "只比较折纸船的数量，折纸飞机的数量不用。小禾比小川多折18−11＝7（只）纸船。",
+      "knowledge_point": "用图示表达数量关系并选择加法或减法解决问题",
+      "options": [],
+      "question": "手工课上，小禾折了18只纸船。小川折了11只纸船，还折了4架纸飞机。小禾比小川多折了几只纸船？",
+      "type": "calculation",
+      "id": 69004,
+      "score": 10
+    },
+    {
+      "answer": "14",
+      "difficulty": 1,
+      "explanation": "梨树比桃树多5棵，梨树有9＋5＝14（棵）。",
+      "knowledge_point": "根据两量相差关系求较多量或较少量",
+      "options": [],
+      "question": "果园里有9棵桃树，梨树比桃树多5棵。梨树有多少棵？",
+      "type": "calculation",
+      "id": 69005,
+      "score": 10
+    },
+    {
+      "answer": "44",
+      "difficulty": 3,
+      "explanation": "先求下午做的灯笼数：24−4＝20（个）。知道下午做了20个，才能求全天的总数：24＋20＝44（个）。",
+      "knowledge_point": "用图示表达数量关系并选择加法或减法解决问题",
+      "options": [
+        "44",
+        "48",
+        "28",
+        "20"
+      ],
+      "question": "手工小组上午做了24个灯笼，下午比上午少做4个。上午和下午一共做了多少个灯笼？",
+      "type": "choice",
+      "id": 69006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

@@ -1,0 +1,113 @@
+{
+  "id": "english-g3up-2026-u3-kp2",
+  "title": "野生动物与this、that问答",
+  "bookId": "english-g3up-2026",
+  "unitNumber": 3,
+  "unitTitle": "Our animal friends",
+  "kpIndex": 1,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "It's a panda.",
+      "difficulty": 1,
+      "explanation": "panda表示熊猫，以辅音音素开头，前面用a；完整回答为“It's a panda.”。",
+      "knowledge_point": "野生动物与this、that问答",
+      "options": [
+        "It's panda.",
+        "It's an panda.",
+        "This a panda.",
+        "It's a panda."
+      ],
+      "question": "看到近处一只熊猫，有人问“What's this?”。选择正确回答。",
+      "type": "choice",
+      "id": 30007,
+      "score": 10
+    },
+    {
+      "answer": "What's that?",
+      "difficulty": 1,
+      "explanation": "询问较远处的一只动物是什么，用“What's that?”。this用于近处。",
+      "knowledge_point": "野生动物与this、that问答",
+      "options": [
+        "Where is that?",
+        "Who is that?",
+        "What's this?",
+        "What's that?"
+      ],
+      "question": "你想询问较远处的一只动物是什么，应说哪句话？",
+      "type": "choice",
+      "id": 30008,
+      "score": 10
+    },
+    {
+      "answer": "It's an elephant.",
+      "difficulty": 2,
+      "explanation": "elephant表示大象，以元音音素开头，前面用an。",
+      "knowledge_point": "野生动物与this、that问答",
+      "options": [
+        "It's elephant.",
+        "It an elephant.",
+        "It's an elephant.",
+        "It's a elephant."
+      ],
+      "question": "看到近处一头大象，有人问“What's this?”。选择正确回答。",
+      "type": "choice",
+      "id": 30009,
+      "score": 10
+    },
+    {
+      "answer": "this",
+      "difficulty": 1,
+      "explanation": "题目说明老虎在近处，指一只动物时用this；that表示较远处，these和those指复数。",
+      "knowledge_point": "野生动物与this、that问答",
+      "options": [
+        "those",
+        "that",
+        "these",
+        "this"
+      ],
+      "question": "你指着近处的一只老虎，想问它是什么。补全句子：“What's ___?”",
+      "type": "choice",
+      "id": 30010,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "this用于近处。询问较远处的狐狸，应说“What's that?”。",
+      "knowledge_point": "野生动物与this、that问答",
+      "options": [],
+      "question": "判断：你指着较远处的一只狐狸，询问它是什么时，应使用“What's this?”。",
+      "type": "true_false",
+      "id": 30011,
+      "score": 10
+    },
+    {
+      "answer": "It's a monkey.",
+      "difficulty": 1,
+      "explanation": "monkey表示猴子，以辅音音素开头，前面用a；完整回答为“It's a monkey.”。",
+      "knowledge_point": "野生动物与this、that问答",
+      "options": [
+        "This a monkey.",
+        "It's a monkey.",
+        "It's an monkey.",
+        "It monkey."
+      ],
+      "question": "看到近处一只猴子，别人问“What's this?”，选择正确回答。",
+      "type": "choice",
+      "id": 30012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把表示近处的this和表示较远处的that混用。",
+      "回答时漏掉is或单数可数动物名称前的冠词。",
+      "仅看字母而不看发音选择a或an，例如把an elephant误写成a elephant。"
+    ],
+    "core_concept": "用“What's this?”询问近处的一只动物，用“What's that?”询问较远处的一只动物；可用“It's a/an + 动物名称.”回答。",
+    "key_formula": "近处：What's this? 较远处：What's that? 回答：It's a fox. / It's an elephant.",
+    "point": "野生动物与this、that问答",
+    "tips": "先判断远近，再选择this或that；elephant以元音音素开头，前面用an，fox、panda、monkey前用a。"
+  }
+}

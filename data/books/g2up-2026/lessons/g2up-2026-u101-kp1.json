@@ -1,0 +1,112 @@
+{
+  "id": "g2up-2026-u101-kp1",
+  "title": "认识东、南、西、北",
+  "bookId": "g2up-2026",
+  "unitNumber": 101,
+  "unitTitle": "校园小导游",
+  "unitLabel": "综合与实践",
+  "kpIndex": 0,
+  "kpTotal": 2,
+  "questions": [
+    {
+      "id": 1,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "认识东、南、西、北",
+      "question": "东的相对方向是什么？",
+      "options": [
+        "西",
+        "北",
+        "南",
+        "东"
+      ],
+      "answer": "西",
+      "explanation": "东与西相对。"
+    },
+    {
+      "id": 2,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "认识东、南、西、北",
+      "question": "面向北时，右手边是什么方向？",
+      "options": [
+        "东",
+        "西",
+        "南",
+        "北"
+      ],
+      "answer": "东",
+      "explanation": "面向北，左西右东。"
+    },
+    {
+      "id": 3,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "认识东、南、西、北",
+      "question": "面向东时，身后是什么方向？",
+      "options": [
+        "西",
+        "东",
+        "南",
+        "北"
+      ],
+      "answer": "西",
+      "explanation": "东和西是相对的方向。"
+    },
+    {
+      "id": 4,
+      "type": "true_false",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "认识东、南、西、北",
+      "question": "南与北是相对的两个方向。",
+      "options": [],
+      "answer": "对",
+      "explanation": "四个基本方向中，南北相对、东西相对。"
+    },
+    {
+      "id": 5,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "认识东、南、西、北",
+      "question": "太阳从东方升起。早晨面向升起的太阳，面向什么方向？",
+      "options": [
+        "东",
+        "南",
+        "西",
+        "北"
+      ],
+      "answer": "东",
+      "explanation": "题目说明太阳在东方。"
+    },
+    {
+      "id": 6,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "认识东、南、西、北",
+      "question": "面向南时，左手边是什么方向？",
+      "options": [
+        "东",
+        "西",
+        "南",
+        "北"
+      ],
+      "answer": "东",
+      "explanation": "面向南，左边是东，右边是西。"
+    }
+  ],
+  "knowledge": {
+    "point": "认识东、南、西、北",
+    "core_concept": "东与西相对，南与北相对。确定一个方向后，可以推断其他方向。",
+    "key_formula": "面向北：前北、后南、左西、右东。",
+    "common_mistakes": [
+      "说左右要先确定面向的方向。"
+    ],
+    "tips": "先找到一个已知方向，再依次确定其余三个方向。"
+  }
+}

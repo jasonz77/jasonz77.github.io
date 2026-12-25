@@ -1,0 +1,93 @@
+{
+  "id": "english-g4down-u4-kp2",
+  "title": "these与those指代辨析",
+  "bookId": "english-g4down",
+  "unitNumber": 4,
+  "unitTitle": "At the farm",
+  "kpIndex": 1,
+  "kpTotal": 19,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "these 表示近处的多个物体；those 才表示远处的多个物体。",
+      "knowledge_point": "these与those指代辨析",
+      "options": [],
+      "question": "'These' 指代较远处的复数物体。",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "these",
+      "difficulty": 1,
+      "explanation": "书在说话人附近，而且是多个，所以用 these。",
+      "knowledge_point": "these与those指代辨析",
+      "options": [],
+      "question": "Look at _____ pencils here.（看这里的这些铅笔。）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 27
+    },
+    {
+      "answer": "those",
+      "difficulty": 1,
+      "explanation": "鸟在远处，而且是多只，所以用 those。",
+      "knowledge_point": "these与those指代辨析",
+      "options": [],
+      "question": "_____ birds over there are beautiful.（那边的那些鸟很漂亮。）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 28
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "照片在远处，且不止一张，因此用 those；those photos 表示“那些照片”。",
+      "knowledge_point": "these与those指代辨析",
+      "options": [
+        "A. These photos over there are old.",
+        "B. Those photos over there are old.",
+        "C. This photos over there are old.",
+        "D. That photos over there are old."
+      ],
+      "question": "照片放在离我们较远的桌子上。哪句话表达正确？",
+      "score": 2,
+      "type": "choice",
+      "id": 29
+    },
+    {
+      "answer": "These are my toys.",
+      "difficulty": 2,
+      "explanation": "these 指近处的多个物体；这里的玩具在附近，所以用 These。它可以单独指代这些玩具。",
+      "knowledge_point": "these与those指代辨析",
+      "options": [],
+      "question": "用 these 或 those 填空：玩具就在我身边。_____ are my toys.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 30
+    },
+    {
+      "answer": "Those are my shoes.",
+      "difficulty": 3,
+      "explanation": "鞋在远处，且有多只，因此用 those。Those are my shoes. 意为“那些是我的鞋”。",
+      "knowledge_point": "these与those指代辨析",
+      "options": [],
+      "question": "用 these 或 those 填空：鞋在房间另一边，离我较远。_____ are my shoes.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 31
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 these 和 those 都理解为近指，或把它们的意思弄反。",
+      "忘记 these 和 those 都指多个物体，不能用来指单数物体。",
+      "只看物体数量，不根据物体的远近选择 these 或 those。"
+    ],
+    "core_concept": "These 和 those 都是指示代词，用来指多个物体。These 指较近的物体，意思是“这些”；those 指较远的物体，意思是“那些”。",
+    "key_formula": "较近的多个物体：these；较远的多个物体：those。",
+    "point": "these与those指代辨析",
+    "tips": "记忆口诀：these 近，those 远；两者都指多个。"
+  }
+}

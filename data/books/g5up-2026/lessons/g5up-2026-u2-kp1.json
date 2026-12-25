@@ -1,0 +1,103 @@
+{
+  "id": "g5up-2026-u2-kp1",
+  "title": "小数乘整数的意义与计算",
+  "bookId": "g5up-2026",
+  "unitNumber": 2,
+  "unitTitle": "小数乘法",
+  "kpIndex": 0,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "4",
+      "difficulty": 1,
+      "explanation": "总质量为0.5×8＝4千克。",
+      "knowledge_point": "小数乘整数的意义与计算",
+      "options": [
+        "0.4",
+        "8.5",
+        "40",
+        "4"
+      ],
+      "question": "每个纸盒装0.5千克米，8个这样的纸盒一共装多少千克米？",
+      "type": "choice",
+      "id": 20001,
+      "score": 10
+    },
+    {
+      "answer": "26.4",
+      "difficulty": 1,
+      "explanation": "8.8元是88角，88×3＝264角，合26.4元。",
+      "knowledge_point": "小数乘整数的意义与计算",
+      "options": [],
+      "question": "每本练习册8.8元，买3本要付多少元？",
+      "type": "calculation",
+      "id": 20002,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "1.5×4＝1.5＋1.5＋1.5＋1.5＝6。",
+      "knowledge_point": "小数乘整数的意义与计算",
+      "options": [],
+      "question": "判断：1.5×4可以表示4个1.5相加。",
+      "type": "true_false",
+      "id": 20003,
+      "score": 10
+    },
+    {
+      "answer": "10.8",
+      "difficulty": 1,
+      "explanation": "18×6＝108，1.8有一位小数，所以1.8×6＝10.8。",
+      "knowledge_point": "小数乘整数的意义与计算",
+      "options": [
+        "10.8",
+        "108",
+        "0.108",
+        "1.08"
+      ],
+      "question": "每条绳子长1.8米，6条同样长的绳子合起来长多少米？",
+      "type": "choice",
+      "id": 20004,
+      "score": 10
+    },
+    {
+      "answer": "38.4",
+      "difficulty": 2,
+      "explanation": "64×60＝3840。0.64有两位小数，定位得到38.40，去掉末尾的0是38.4。",
+      "knowledge_point": "小数乘整数的意义与计算",
+      "options": [],
+      "question": "计算：0.64×60。",
+      "type": "calculation",
+      "id": 20005,
+      "score": 10
+    },
+    {
+      "answer": "24.5",
+      "difficulty": 1,
+      "explanation": "总质量为3.5×7。35×7＝245，定位后得24.5千克。",
+      "knowledge_point": "小数乘整数的意义与计算",
+      "options": [
+        "2.45",
+        "24.5",
+        "17.5",
+        "245"
+      ],
+      "question": "每袋谷物重3.5千克，7袋这样的谷物重多少千克？",
+      "type": "choice",
+      "id": 20006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只计算整数积，忘记定位小数点。",
+      "不能把小数乘正整数与相同加数连加联系起来。",
+      "乘数末尾有0时漏算或多算0。"
+    ],
+    "core_concept": "小数乘正整数可以表示几个相同小数相加。计算时先按整数乘法算出积，再按小数乘数的小数位数定位小数点；任何数乘0都得0。",
+    "key_formula": "小数×正整数＝若干个相同小数的和；小数×0＝0。",
+    "point": "小数乘整数的意义与计算",
+    "tips": "可以先把元化成角来理解。将小数乘数扩大到原来的10倍或100倍计算后，要把所得积相应缩小到原来的十分之一或百分之一。"
+  }
+}

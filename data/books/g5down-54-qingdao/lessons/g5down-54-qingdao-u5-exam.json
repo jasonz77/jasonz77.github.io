@@ -1,0 +1,88 @@
+{
+  "id": "g5down-54-qingdao-u5-exam",
+  "title": "第 5 单元挑战",
+  "bookId": "g5down-54-qingdao",
+  "unitNumber": 5,
+  "unitTitle": "五 啤酒生产中的数学——比例",
+  "kpIndex": 10,
+  "kpTotal": 10,
+  "questions": [
+    {
+      "answer": "27:3=45:5",
+      "difficulty": 1,
+      "explanation": "27÷3=9，45÷5=9，两个比相等。其余三项两边的比值分别为9与5、3与15、9与1/9，均不相等。",
+      "knowledge_point": "比例的意义",
+      "options": [
+        "27:3=45:5",
+        "27:3=45:9",
+        "27:9=45:3",
+        "27:3=5:45"
+      ],
+      "question": "一辆货车第一次运输27吨货物用了3次，第二次运输45吨货物用了5次。哪个等式正确表示这两次运输的运输量与运输次数的比相等？",
+      "type": "choice",
+      "id": 59001,
+      "score": 10
+    },
+    {
+      "answer": "18",
+      "difficulty": 1,
+      "explanation": "作品总数为48×15=720件。每人完成40件，需要720÷40=18人。",
+      "knowledge_point": "用反比例解决问题",
+      "options": [],
+      "question": "一批作品由15人分工制作，每人完成48件正好做完。如果改为每人完成40件，需要多少人？填写准确人数，单位为人。",
+      "type": "calculation",
+      "id": 59002,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "外项积为7×20=140，内项积为10×14=140；但外项和为27，内项和为24。比例的基本性质说的是积相等，不是和相等。",
+      "knowledge_point": "比例的基本性质",
+      "options": [],
+      "question": "在比例7:10=14:20中，两个外项的和一定等于两个内项的和。",
+      "type": "true_false",
+      "id": 59003,
+      "score": 10
+    },
+    {
+      "answer": "反比例",
+      "difficulty": 1,
+      "explanation": "水的总体积固定，每分钟注水量×注满所需时间=水的总体积，所以成反比例。",
+      "knowledge_point": "反比例的意义与判断",
+      "options": [
+        "反比例",
+        "正比例",
+        "既成正比例又成反比例",
+        "不成比例"
+      ],
+      "question": "向一个空水池注水，每次都注入相同体积的水，注水过程中流量恒定且不漏水。改变每分钟注水量时，每分钟注水量与注满所需时间成什么关系？",
+      "type": "choice",
+      "id": 59004,
+      "score": 10
+    },
+    {
+      "answer": "7.5",
+      "difficulty": 2,
+      "explanation": "由外项积等于内项积，得1.2×x=3×3=9，所以x=9÷1.2=7.5。代回可得两边比值都是0.4。",
+      "knowledge_point": "解比例",
+      "options": [],
+      "question": "解比例1.2:3=3:x。填写x的准确数值。",
+      "type": "calculation",
+      "id": 59005,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "同时增加不能保证比值一定。例如正方形边长从1厘米增至2厘米，面积从1平方厘米增至4平方厘米，面积与边长的比值改变。",
+      "knowledge_point": "正反比例的比较",
+      "options": [],
+      "question": "判断：两种相关联的量只要同时增加，就一定成正比例。",
+      "type": "true_false",
+      "id": 59006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

@@ -1,0 +1,141 @@
+{
+  "id": "english-g4down-u3-kp4",
+  "title": "Weather vocabulary",
+  "bookId": "english-g4down",
+  "unitNumber": 3,
+  "unitTitle": "Weather",
+  "kpIndex": 3,
+  "kpTotal": 16,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "sunny 意为“晴朗的”，常用来描述阳光明媚的天气。",
+      "knowledge_point": "Weather vocabulary",
+      "options": [],
+      "question": "'sunny' 的意思是“晴朗的”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "rainy 意为“下雨的”；snowy 才表示“下雪的”。",
+      "knowledge_point": "Weather vocabulary",
+      "options": [],
+      "question": "'rainy' 的意思是“下雪的”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "cloud 是“云”，cloudy 是“多云的”。",
+      "knowledge_point": "Weather vocabulary",
+      "options": [],
+      "question": "'cloudy' 对应的天气现象是“多云”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "cold",
+      "difficulty": 1,
+      "explanation": "“穿上外套”提示天气很冷，cold 意为“寒冷的”。",
+      "knowledge_point": "Weather vocabulary",
+      "options": [
+        "hot",
+        "cold",
+        "warm",
+        "sunny"
+      ],
+      "question": "It's very ____. Put on your coat.",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "rainy",
+      "difficulty": 1,
+      "explanation": "括号里的“下雨的”对应 rainy。",
+      "knowledge_point": "Weather vocabulary",
+      "options": [
+        "rainy",
+        "windy",
+        "cloudy",
+        "sunny"
+      ],
+      "question": "Can I go outside? No, it's ____.（下雨的）",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "snowy",
+      "difficulty": 1,
+      "explanation": "snowy 意为“下雪的”，下雪时可以堆雪人。",
+      "knowledge_point": "Weather vocabulary",
+      "options": [
+        "snowy",
+        "rainy",
+        "warm",
+        "cool"
+      ],
+      "question": "Look! It's ____. Let's make a snowman.",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "sunny",
+      "difficulty": 1,
+      "explanation": "太阳出来了，天气通常是晴朗的；sunny 意为“晴朗的”。",
+      "knowledge_point": "Weather vocabulary",
+      "options": [
+        "sunny",
+        "windy",
+        "rainy",
+        "cloudy"
+      ],
+      "question": "The sun is out. It's ____ today.",
+      "score": 5,
+      "type": "choice",
+      "id": 11
+    },
+    {
+      "answer": "hot",
+      "difficulty": 1,
+      "explanation": "hot 意为“炎热的”。",
+      "knowledge_point": "Weather vocabulary",
+      "options": [],
+      "question": "It is very ____（炎热的）. I want some water.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 16
+    },
+    {
+      "answer": "cool",
+      "difficulty": 1,
+      "explanation": "cool 意为“凉爽的”，可用来描述秋天舒适偏凉的天气。",
+      "knowledge_point": "Weather vocabulary",
+      "options": [],
+      "question": "It's ____（凉爽的）in autumn.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 18
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把 rainy（下雨的）和 snowy（下雪的）混淆。",
+      "cold 表示冷，cool 表示凉爽；hot 表示炎热，warm 表示温暖。",
+      "表示天气时，常用句型是“It’s + 天气词”，如“It’s sunny.”"
+    ],
+    "core_concept": "学习描述天气的常见英语词汇，并能根据天气线索理解或表达天气情况。",
+    "key_formula": "It’s + 天气词.（天气是……。）",
+    "point": "Weather vocabulary",
+    "tips": "可以把天气词和生活情境联系起来记忆：看到太阳想到 sunny，堆雪人想到 snowy，穿上外套可能是 cold。"
+  }
+}

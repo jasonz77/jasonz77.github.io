@@ -1,0 +1,103 @@
+{
+  "id": "english-g3down-u6-kp3",
+  "title": "五个元音字母短音综合辨析",
+  "bookId": "english-g3down",
+  "unitNumber": 6,
+  "unitTitle": "How many?",
+  "kpIndex": 2,
+  "kpTotal": 3,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "box 和 dog 中的 o 都发短音，常见读音可记作 /ɒ/（不同英语口音的音值可能略有差别）。",
+      "knowledge_point": "五个元音字母短音综合辨析",
+      "options": [],
+      "question": "单词“box”中字母 o 的发音与“dog”相同。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "blue",
+      "difficulty": 2,
+      "explanation": "duck、fun、under 中的 u 发短音 /ʌ/；blue 中的字母组合 ue 发长音 /uː/，所以 blue 与其他三个不同。",
+      "knowledge_point": "五个元音字母短音综合辨析",
+      "options": [
+        "duck",
+        "fun",
+        "under",
+        "blue"
+      ],
+      "question": "下列哪个单词中 u 的发音与其他三个不同？",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "she",
+      "difficulty": 2,
+      "explanation": "help、bed、pen 中的 e 发短音 /e/；she 末尾的 e 不发音，前面的 e 发长音 /iː/。",
+      "knowledge_point": "五个元音字母短音综合辨析",
+      "options": [
+        "help",
+        "bed",
+        "pen",
+        "she"
+      ],
+      "question": "找出划线部分发音不同的单词：h__e__lp、b__e__d、p__e__n、sh__e__。",
+      "score": 5,
+      "type": "choice",
+      "id": 12
+    },
+    {
+      "answer": "dog",
+      "difficulty": 3,
+      "explanation": "dog 的字母 o 发短音，且 dog 表示“小狗”，所以填 dog。",
+      "knowledge_point": "五个元音字母短音综合辨析",
+      "options": [],
+      "question": "The ___ is on the box.（小狗）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 19
+    },
+    {
+      "answer": "sit",
+      "difficulty": 1,
+      "explanation": "sit 中的 i 发短音 /ɪ/，符合句意“我坐在椅子上”。",
+      "knowledge_point": "五个元音字母短音综合辨析",
+      "options": [],
+      "question": "I ___ on the chair.（坐；提示：i 发短音）",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 25
+    },
+    {
+      "answer": "cat",
+      "difficulty": 2,
+      "explanation": "cat 中的 a 发短音 /æ/，与帽子 hat 中的 a 发音相同。",
+      "knowledge_point": "五个元音字母短音综合辨析",
+      "options": [
+        "cat",
+        "cake",
+        "name",
+        "game"
+      ],
+      "question": "下列哪个单词中 a 发短音？",
+      "score": 5,
+      "type": "choice",
+      "id": 26
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把字母名称音和字母在单词中的短音混淆。",
+      "认为同一个元音字母在所有单词中都发相同的音；应结合单词和字母组合辨认。",
+      "忽略字母 e 在单词末尾时常不发音，并可能使前面的元音发长音，如 she。"
+    ],
+    "core_concept": "英语元音字母 a、e、i、o、u 在一些常见单音节词中会发短音。辨认时要听元音在具体单词中的读音，而不是只看字母。常见例子：a—cat，e—bed，i—sit，o—dog，u—cup。不同口音会使部分元音的实际音值有所差别。",
+    "key_formula": "短元音辨认：听单词中元音的读音，并与例词比较。常见对应：a—cat，e—bed，i—sit，o—dog，u—cup。",
+    "point": "五个元音字母短音综合辨析",
+    "tips": "按元音字母分组朗读例词，再比较同一组词的元音读音。做选择题时，先找出题目关注的元音字母，再逐个读词；不要仅凭单词拼写或中文意思判断。"
+  }
+}

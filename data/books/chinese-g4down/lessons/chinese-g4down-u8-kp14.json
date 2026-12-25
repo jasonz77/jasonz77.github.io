@@ -1,0 +1,101 @@
+{
+  "id": "chinese-g4down-u8-kp14",
+  "title": "阅读理解",
+  "bookId": "chinese-g4down",
+  "unitNumber": 8,
+  "unitTitle": "童话世界",
+  "kpIndex": 13,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "快乐应当与大家分享",
+      "difficulty": 2,
+      "explanation": "当巨人拆开围墙让孩子进来，花园才恢复了春天。",
+      "knowledge_point": "阅读理解",
+      "options": [
+        "花园如果不围墙，花儿就会谢",
+        "只有北风才喜欢寒冷",
+        "孤独的人永远长不大",
+        "快乐应当与大家分享"
+      ],
+      "question": "《巨人的花园》告诉了我们什么道理？",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "春天",
+      "difficulty": 1,
+      "explanation": "文中提到，巨人拆开围墙让孩子们进入花园后，花园恢复了春天。",
+      "knowledge_point": "阅读理解",
+      "options": [
+        "夏天",
+        "春天",
+        "秋天",
+        "冬天"
+      ],
+      "question": "巨人拆开围墙让孩子们进入花园后，花园恢复了哪个季节？",
+      "score": 5,
+      "type": "choice",
+      "id": 89
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "巨人原来把孩子们挡在花园外，后来拆开围墙让孩子们进来。",
+      "knowledge_point": "阅读理解",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "巨人一开始就欢迎孩子们进入花园。",
+      "score": 5,
+      "type": "true_false",
+      "id": 90
+    },
+    {
+      "answer": "联系上下文",
+      "difficulty": 2,
+      "explanation": "有些词语的意思不能只看词语本身，需要结合它前后句子和文章内容来理解。",
+      "knowledge_point": "阅读理解",
+      "options": [],
+      "question": "遇到不懂的词语时，可以结合词语所在句子和文章内容，也就是______来猜一猜它的意思。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 91
+    },
+    {
+      "answer": "先读题目，找出题目要求；再回到文章中寻找相关线索；最后联系上下文整理答案。",
+      "difficulty": 2,
+      "explanation": "阅读理解要以文章内容为依据。先弄清问题，再定位线索并结合上下文思考，能够帮助我们准确作答。",
+      "knowledge_point": "阅读理解",
+      "options": [],
+      "question": "简要写出回答阅读理解题的一种方法。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 92
+    },
+    {
+      "answer": "因为他感到孤独，后来明白了快乐应当与大家分享。",
+      "difficulty": 3,
+      "explanation": "联系故事前后变化可以看出，巨人发现独自占有花园并不快乐；孩子们回来后，花园有了春天，巨人也感受到快乐。",
+      "knowledge_point": "阅读理解",
+      "options": [],
+      "question": "结合《巨人的花园》的故事，说说巨人为什么改变了自己的做法。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 93
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只看文章中的个别词句就作答，没有联系上下文。",
+      "遇到没有直接写出的答案时，只凭个人想象，不根据线索推断。",
+      "回答时遗漏题目要求的关键信息，或没有用完整、清楚的句子表达。"
+    ],
+    "core_concept": "阅读理解是通过阅读文章，提取信息、理解内容、分析人物与事件，并根据文中的线索进行合理推断。",
+    "key_formula": "读题明确要求 → 回文定位线索 → 联系上下文理解 → 整理信息作答",
+    "point": "阅读理解",
+    "tips": "可以在题目中圈出关键词，再在文章中标出对应线索。回答“为什么”时，写出原因；回答“告诉我们什么道理”时，联系故事结尾和人物变化，用简洁的话概括。"
+  }
+}

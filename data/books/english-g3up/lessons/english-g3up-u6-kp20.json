@@ -1,0 +1,87 @@
+{
+  "id": "english-g3up-u6-kp20",
+  "title": "数字拼写",
+  "bookId": "english-g3up",
+  "unitNumber": 6,
+  "unitTitle": "Happy birthday!",
+  "kpIndex": 19,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "five",
+      "difficulty": 1,
+      "explanation": "1、2、3、4之后是5，英文是 five。",
+      "knowledge_point": "数字拼写",
+      "options": [],
+      "question": "One, two, three, four, ___.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 17
+    },
+    {
+      "answer": "seven",
+      "difficulty": 1,
+      "explanation": "数字7的英文拼写是 seven。",
+      "knowledge_point": "数字拼写",
+      "options": [],
+      "question": "How do you spell the number 7? ___.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 122
+    },
+    {
+      "answer": "ten",
+      "difficulty": 1,
+      "explanation": "数字10的英文拼写是 ten。",
+      "knowledge_point": "数字拼写",
+      "options": [],
+      "question": "The number after nine is ___.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 123
+    },
+    {
+      "answer": "twelve",
+      "difficulty": 2,
+      "explanation": "数字12的英文拼写是 twelve，注意中间是 v。",
+      "knowledge_point": "数字拼写",
+      "options": [],
+      "question": "How do you spell the number 12? ___.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 124
+    },
+    {
+      "answer": "eighteen",
+      "difficulty": 2,
+      "explanation": "数字18的英文拼写是 eighteen，开头是 eigh。",
+      "knowledge_point": "数字拼写",
+      "options": [],
+      "question": "The number after seventeen is ___.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 125
+    },
+    {
+      "answer": "twenty",
+      "difficulty": 2,
+      "explanation": "数字20的英文拼写是 twenty。",
+      "knowledge_point": "数字拼写",
+      "options": [],
+      "question": "How do you spell the number 20? ___.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 126
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "注意数字单词的拼写，如 three、eight、twelve。",
+      "不要把数字顺序弄混，也要区分 thirteen 和 thirty 等相似单词。"
+    ],
+    "core_concept": "学习常见数字的英文拼写，并能根据数字或顺序写出对应的英文单词。",
+    "key_formula": "数字 → 对应的英文单词；按顺序数数时，写出下一个数字的英文单词。",
+    "point": "数字拼写",
+    "tips": "先熟记 one 到 twenty 的拼写，再通过看数字写单词、按顺序数数等方式练习。"
+  }
+}

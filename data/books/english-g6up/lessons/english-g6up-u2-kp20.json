@@ -1,0 +1,117 @@
+{
+  "id": "english-g6up-u2-kp20",
+  "title": "英汉配对",
+  "bookId": "english-g6up",
+  "unitNumber": 2,
+  "unitTitle": "Ways to go to school",
+  "kpIndex": 19,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "出租车",
+      "difficulty": 1,
+      "explanation": "taxi 的意思是“出租车”；sled 是“雪橇”，ferry 是“轮渡”，subway 是“地铁”。",
+      "knowledge_point": "英汉配对",
+      "options": [
+        "出租车",
+        "雪橇",
+        "轮渡",
+        "地铁"
+      ],
+      "question": "单词 taxi 的中文意思是什么？",
+      "score": 5,
+      "type": "choice",
+      "id": 20
+    },
+    {
+      "answer": "苹果",
+      "difficulty": 1,
+      "explanation": "Apple 的意思是“苹果”。",
+      "knowledge_point": "英汉配对",
+      "options": [
+        "香蕉",
+        "苹果",
+        "橙子",
+        "葡萄"
+      ],
+      "question": "“apple”是什么意思？",
+      "score": 5,
+      "type": "choice",
+      "id": 119
+    },
+    {
+      "answer": "星期一",
+      "difficulty": 1,
+      "explanation": "Monday 的意思是“星期一”。",
+      "knowledge_point": "英汉配对",
+      "options": [
+        "星期五",
+        "星期一",
+        "星期日",
+        "星期二"
+      ],
+      "question": "单词 Monday 的中文意思是什么？",
+      "score": 5,
+      "type": "choice",
+      "id": 120
+    },
+    {
+      "answer": "老师",
+      "difficulty": 1,
+      "explanation": "teacher 的意思是“老师”；doctor 是“医生”，farmer 是“农民”，nurse 是“护士”。",
+      "knowledge_point": "英汉配对",
+      "options": [
+        "老师",
+        "医生",
+        "农民",
+        "护士"
+      ],
+      "question": "teacher 的中文意思是什么？",
+      "score": 5,
+      "type": "choice",
+      "id": 121
+    },
+    {
+      "answer": "图书馆",
+      "difficulty": 2,
+      "explanation": "library 的意思是“图书馆”。",
+      "knowledge_point": "英汉配对",
+      "options": [
+        "医院",
+        "图书馆",
+        "博物馆",
+        "电影院"
+      ],
+      "question": "“library”是什么意思？",
+      "score": 5,
+      "type": "choice",
+      "id": 122
+    },
+    {
+      "answer": "多云的",
+      "difficulty": 2,
+      "explanation": "cloudy 的意思是“多云的”。",
+      "knowledge_point": "英汉配对",
+      "options": [
+        "晴朗的",
+        "多云的",
+        "有风的",
+        "下雨的"
+      ],
+      "question": "“cloudy”是什么意思？",
+      "score": 5,
+      "type": "choice",
+      "id": 123
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只记住单词的读音，不留意它的中文意思。",
+      "配对时忽略选项顺序，导致字母与编号对应错误。"
+    ],
+    "core_concept": "英汉配对就是根据英语单词的意思，找到对应的中文词语。可以结合熟悉的生活场景和单词记忆来判断。",
+    "key_formula": "英语单词 → 理解词义 → 配对中文意思",
+    "point": "英汉配对",
+    "tips": "先读懂每个英语单词，再逐一排除不符合的中文选项；配对完成后检查每个选项是否只使用一次。"
+  }
+}

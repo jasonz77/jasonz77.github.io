@@ -1,0 +1,96 @@
+{
+  "id": "science-g5down-u4-kp20",
+  "title": "导热性分类",
+  "bookId": "science-g5down",
+  "unitNumber": 4,
+  "unitTitle": "热",
+  "kpIndex": 19,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "良导体",
+      "difficulty": 2,
+      "explanation": "容易传热的物体称为热的良导体。",
+      "knowledge_point": "导热性分类",
+      "options": [],
+      "question": "容易传热的物体被称作热的（）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    },
+    {
+      "answer": "热的不良导体",
+      "difficulty": 2,
+      "explanation": "不容易传热的材料称为热的不良导体，例如木头、塑料和橡胶。",
+      "knowledge_point": "导热性分类",
+      "options": [],
+      "question": "不容易传热的材料称为热的（）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 116
+    },
+    {
+      "answer": "A",
+      "difficulty": 2,
+      "explanation": "金属通常容易传热，因此属于热的良导体。",
+      "knowledge_point": "导热性分类",
+      "options": [
+        "A. 铁勺",
+        "B. 木筷",
+        "C. 塑料尺",
+        "D. 橡胶手套"
+      ],
+      "question": "下面哪种物品的材料通常是热的良导体？",
+      "score": 5,
+      "type": "choice",
+      "id": 117
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "木头通常不容易传热，所以属于热的不良导体。",
+      "knowledge_point": "导热性分类",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "木头通常是热的不良导体。",
+      "score": 5,
+      "type": "true_false",
+      "id": 118
+    },
+    {
+      "answer": "木头（或塑料）",
+      "difficulty": 2,
+      "explanation": "锅柄常使用木头或塑料等不容易传热的材料，能减少热量传到手上。",
+      "knowledge_point": "导热性分类",
+      "options": [],
+      "question": "为了减少热锅把手传来的热量，锅柄常用（）等不容易传热的材料制作。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 119
+    },
+    {
+      "answer": "铜",
+      "difficulty": 3,
+      "explanation": "铜属于金属，通常容易传热，是热的良导体。锅身使用铜等金属有助于热量传递到食物。",
+      "knowledge_point": "导热性分类",
+      "options": [],
+      "question": "小明想制作一个容易把热量传给食物的锅身，应选择木头、塑料还是铜？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 120
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把“容易传热”和“容易保存热量”混为一谈；导热性描述的是传热能力。",
+      "认为金属一定比所有其他材料导热都强；不同金属的导热能力也有差异。",
+      "把木头、塑料等称为完全不导热；更准确地说，它们通常是热的不良导体。"
+    ],
+    "core_concept": "材料传递热量的能力叫导热性。容易传热的材料是热的良导体，如铜、铁等金属；不容易传热的材料是热的不良导体，如木头、塑料、橡胶和空气等。导热性分类是相对的，表示材料传热能力强弱，并不代表材料能否传热。",
+    "key_formula": "导热性强弱：热的良导体（容易传热）与热的不良导体（不容易传热）。",
+    "point": "导热性分类",
+    "tips": "判断时关注材料是否容易传热，而不是它看起来是否“热”或“冷”。可以用相同条件进行比较实验：将不同材料的一端放在温水附近，观察另一端升温快慢；注意安全，不触碰过热物体。"
+  }
+}

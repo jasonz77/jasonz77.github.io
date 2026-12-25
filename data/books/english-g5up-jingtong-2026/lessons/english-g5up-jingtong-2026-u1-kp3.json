@@ -1,0 +1,116 @@
+{
+  "id": "english-g5up-jingtong-2026-u1-kp3",
+  "title": "介绍来自哪里",
+  "bookId": "english-g5up-jingtong-2026",
+  "unitNumber": 1,
+  "unitTitle": "Around the world",
+  "kpIndex": 2,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "id": 10018,
+      "type": "choice",
+      "question": "想问新同学来自哪个国家，应该说什么？",
+      "options": [
+        "Where are you from?",
+        "What is your job?",
+        "Whose pen is this?",
+        "Where do you work?"
+      ],
+      "answer": "Where are you from?",
+      "explanation": "Where are you from? 用来询问来自哪里。",
+      "knowledge_point": "介绍来自哪里",
+      "difficulty": 1,
+      "score": 10
+    },
+    {
+      "id": 10019,
+      "type": "choice",
+      "question": "你来自法国，哪句话正确？",
+      "options": [
+        "I from am France.",
+        "I am France.",
+        "I am from France.",
+        "I am from farmer."
+      ],
+      "answer": "I am from France.",
+      "explanation": "来自法国用 am from France，from 后面接国家名。",
+      "knowledge_point": "介绍来自哪里",
+      "difficulty": 1,
+      "score": 10
+    },
+    {
+      "id": 10020,
+      "type": "choice",
+      "question": "补全对话：Where are you from? — I am from ____.（英国）",
+      "options": [
+        "UK the",
+        "a UK",
+        "the France",
+        "the UK"
+      ],
+      "answer": "the UK",
+      "explanation": "英国写作 the UK，注意定冠词 the 和大写字母 UK。",
+      "knowledge_point": "介绍来自哪里",
+      "difficulty": 1,
+      "score": 10
+    },
+    {
+      "id": 10021,
+      "type": "choice",
+      "question": "Mia 来自巴西，应选哪句介绍？",
+      "options": [
+        "Mia is Brazil from.",
+        "Mia are from Brazil.",
+        "Mia is from Brazil.",
+        "Mia is from a nurse."
+      ],
+      "answer": "Mia is from Brazil.",
+      "explanation": "Mia 是一个人，使用 is from Brazil。",
+      "knowledge_point": "介绍来自哪里",
+      "difficulty": 1,
+      "score": 10
+    },
+    {
+      "id": 10022,
+      "type": "choice",
+      "question": "听到 I am from Australia.，你知道对方来自哪里？",
+      "options": [
+        "澳大利亚",
+        "埃及",
+        "法国",
+        "奥地利"
+      ],
+      "answer": "澳大利亚",
+      "explanation": "Australia 是澳大利亚，不能和奥地利混淆。",
+      "knowledge_point": "介绍来自哪里",
+      "difficulty": 1,
+      "score": 10
+    },
+    {
+      "id": 10023,
+      "type": "choice",
+      "question": "哪个词组可以接在 I am from 后面表示国家？",
+      "options": [
+        "doctor",
+        "a job",
+        "my pencil",
+        "Egypt"
+      ],
+      "answer": "Egypt",
+      "explanation": "Egypt 是国家名，表示埃及。",
+      "knowledge_point": "介绍来自哪里",
+      "difficulty": 1,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "point": "介绍来自哪里",
+    "core_concept": "用 Where are you from? 询问来自哪里，用 I am from ... 回答；国家名称首字母大写。",
+    "key_formula": "",
+    "tips": "the UK 前有 the；from 后面接国家或地点，不接职业。",
+    "common_mistakes": [
+      "the UK 前有 the；from 后面接国家或地点，不接职业。"
+    ]
+  }
+}

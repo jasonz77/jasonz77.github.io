@@ -1,0 +1,98 @@
+{
+  "id": "chinese-g4up-u2-kp6",
+  "title": "标点符号选择",
+  "bookId": "chinese-g4up",
+  "unitNumber": 2,
+  "unitTitle": "提问策略",
+  "kpIndex": 5,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "， 。",
+      "difficulty": 1,
+      "explanation": "答案是“， 。”。“机灵”和“温柔”是并列描述，中间用逗号；整句话是在陈述，句末用句号。",
+      "knowledge_point": "标点符号选择",
+      "options": [
+        "， 。",
+        "。 。",
+        "！ ！",
+        "， ？"
+      ],
+      "question": "“它是那么机灵（  ）又是那么温柔（  ）”括号里应填入：",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "？",
+      "difficulty": 1,
+      "explanation": "答案是问号。句子在询问小明去了哪里，属于疑问句，所以句末用问号。",
+      "knowledge_point": "标点符号选择",
+      "options": [],
+      "question": "在句末填一个标点：你知道小明去了哪里（ ）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 34
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "答案是对。句子“你最喜欢哪本书？”是在询问对方最喜欢哪一本，句末使用问号正确。",
+      "knowledge_point": "标点符号选择",
+      "options": [],
+      "question": "判断：句子“你最喜欢哪本书？”句末的问号使用正确。",
+      "score": 2,
+      "type": "true_false",
+      "id": 35
+    },
+    {
+      "answer": "，",
+      "difficulty": 2,
+      "explanation": "答案是逗号。“清早”后是句中停顿，后面的内容继续说明小鸟开始唱歌，因此这里用逗号。",
+      "knowledge_point": "标点符号选择",
+      "options": [],
+      "question": "在“清早（ ）小鸟开始唱歌”中，括号里应填一个标点。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 36
+    },
+    {
+      "answer": "这本书真有趣！",
+      "difficulty": 3,
+      "explanation": "答案是“这本书真有趣！”。题目说明小林要表达强烈的赞叹，“真有趣”带有感叹语气，句末用感叹号。",
+      "knowledge_point": "标点符号选择",
+      "options": [
+        "这本书真有趣。",
+        "这本书真有趣？",
+        "这本书真有趣！",
+        "这本书，真有趣？"
+      ],
+      "question": "小林读完一本书后，想表达强烈的赞叹。下面哪句话的标点最合适？",
+      "score": 4,
+      "type": "choice",
+      "id": 37
+    },
+    {
+      "answer": "。",
+      "difficulty": 3,
+      "explanation": "答案是句号。题目中的句子是在说明姐姐从图书馆带回了三本书，没有提出问题，也没有表达强烈感叹，所以句末用句号。",
+      "knowledge_point": "标点符号选择",
+      "options": [],
+      "question": "根据句意，在句末填一个标点：姐姐从图书馆带回了三本书（ ）",
+      "score": 4,
+      "type": "fill_blank_text",
+      "id": 38
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "逗号用于句中停顿，不能代替句末标点。",
+      "句中出现“谁”“什么”等词，不一定就是疑问句；要看整句话是否真的在提问。",
+      "感叹号用于表达感叹或号召语气，不是所有陈述句都适用。"
+    ],
+    "core_concept": "标点符号要依据句子的意思、语气和停顿来选择。句号常用于陈述句末尾，问号用于疑问句末尾，感叹号用于感叹或号召语气的句子；逗号常用于句子中间的停顿。",
+    "key_formula": "先判断句意和语气，再看标点位置：句中停顿常用逗号；陈述、疑问、感叹句末分别常用句号、问号、感叹号。例：花园里开着许多花。你最喜欢哪一种？这朵花真漂亮！",
+    "point": "标点符号选择",
+    "tips": "先读完整句话，弄清它是在陈述、提问还是表达强烈感情；再看要填标点的位置是在句中还是句末。不要只凭某一个词判断标点。"
+  }
+}

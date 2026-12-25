@@ -1,0 +1,113 @@
+{
+  "id": "english-g3up-2026-u3-kp1",
+  "title": "宠物和喜好表达",
+  "bookId": "english-g3up-2026",
+  "unitNumber": 3,
+  "unitTitle": "Our animal friends",
+  "kpIndex": 0,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "I like cats.",
+      "difficulty": 1,
+      "explanation": "主语I后用like，cats表示猫这一类动物，因此应选“I like cats.”。",
+      "knowledge_point": "宠物和喜好表达",
+      "options": [
+        "I am like cats.",
+        "I like cats.",
+        "I like cat.",
+        "I likes cats."
+      ],
+      "question": "选出表达“我喜欢猫”的正确句子。",
+      "type": "choice",
+      "id": 30001,
+      "score": 10
+    },
+    {
+      "answer": "No, I don't.",
+      "difficulty": 1,
+      "explanation": "用Do提问，简短否定回答用“No, I don't.”。",
+      "knowledge_point": "宠物和喜好表达",
+      "options": [
+        "No, I doesn't.",
+        "No, I am not.",
+        "No, I haven't.",
+        "No, I don't."
+      ],
+      "question": "问“Do you have a pet?”，选择正确的简短否定回答。",
+      "type": "choice",
+      "id": 30002,
+      "score": 10
+    },
+    {
+      "answer": "Yes, I do. I have a dog.",
+      "difficulty": 2,
+      "explanation": "有宠物应先肯定回答“Yes, I do.”，再用“I have a dog.”说明养了一只狗。",
+      "knowledge_point": "宠物和喜好表达",
+      "options": [
+        "Yes, I do. I have a dog.",
+        "Yes, I am. I have a dog.",
+        "Yes, I don't. I have a dog.",
+        "Yes, I do. I has a dog."
+      ],
+      "question": "你养了一只宠物狗。选出回答“Do you have a pet?”的正确句子。",
+      "type": "choice",
+      "id": 30003,
+      "score": 10
+    },
+    {
+      "answer": "fish",
+      "difficulty": 1,
+      "explanation": "调查记录中Guo Wei对应fish，所以他养的宠物是鱼。",
+      "knowledge_point": "宠物和喜好表达",
+      "options": [
+        "dog",
+        "fish",
+        "cat",
+        "rabbit"
+      ],
+      "question": "宠物调查记录：Sarah—dog；Binbin—没有宠物；Guo Wei—fish。Guo Wei养什么宠物？",
+      "type": "choice",
+      "id": 30004,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "like表示喜欢，birds表示鸟这一类动物；该句可以表达“我喜欢鸟”。",
+      "knowledge_point": "宠物和喜好表达",
+      "options": [],
+      "question": "判断：“I like birds.”可以表达“我喜欢鸟”。",
+      "type": "true_false",
+      "id": 30005,
+      "score": 10
+    },
+    {
+      "answer": "I like my dog.",
+      "difficulty": 2,
+      "explanation": "like表示喜欢，my dog表示我的狗；合起来是“I like my dog.”。have表示有，不表示喜欢。",
+      "knowledge_point": "宠物和喜好表达",
+      "options": [
+        "I like my dog.",
+        "I am my dog.",
+        "I likes my dog.",
+        "I have a dog."
+      ],
+      "question": "你想说“我喜欢我的狗”，应选择哪句话？",
+      "type": "choice",
+      "id": 30006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "表达喜欢某一类动物时，把可数名词单数直接放在like后面，如误写“I like cat.”。",
+      "把“Do you have...?”误写成“Are you have...?”。",
+      "回答“Do you...?”时误用“I am”，或把like与have的意思混淆。"
+    ],
+    "core_concept": "用“I like...”表达喜好；用“Do you have a pet?”询问是否有宠物，并用“Yes, I do.”或“No, I don't.”回答。have表示有，like表示喜欢。",
+    "key_formula": "喜好：I like cats. / I like fish. / I like my dog. 询问：Do you have a pet? 回答：Yes, I do. / No, I don't.",
+    "point": "宠物和喜好表达",
+    "tips": "泛指喜欢某一类可数动物时常用复数，如cats；fish表示多条鱼时通常仍写作fish。表达喜欢自己的某只宠物可说“I like my dog.”。"
+  }
+}

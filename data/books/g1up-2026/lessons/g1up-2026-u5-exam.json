@@ -1,0 +1,93 @@
+{
+  "id": "g1up-2026-u5-exam",
+  "title": "第 5 单元挑战",
+  "bookId": "g1up-2026",
+  "unitNumber": 5,
+  "unitTitle": "20以内的进位加法",
+  "kpIndex": 6,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "10+3=13",
+      "difficulty": 1,
+      "explanation": "4分成1和3。1已和9凑成10，接着加剩下的3，得13。",
+      "knowledge_point": "理解凑十的思路并计算9加几",
+      "options": [
+        "10+3=13",
+        "9+1=10",
+        "10+4=14",
+        "10+2=12"
+      ],
+      "question": "计算9+4时，把4分成1和3，先算9+1=10。接下来应怎样算？",
+      "type": "choice",
+      "id": 59001,
+      "score": 10
+    },
+    {
+      "answer": "13",
+      "difficulty": 2,
+      "explanation": "把6分成3和3，先算7+3=10，再算10+3=13。",
+      "knowledge_point": "掌握8、7、6加几的计算思路",
+      "options": [
+        "14",
+        "11",
+        "12",
+        "13"
+      ],
+      "question": "小篮子里有7个苹果，又放进6个。现在有多少个苹果？",
+      "type": "choice",
+      "id": 59002,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "交换两个加数的位置，和不变。8+4和4+8都得12。",
+      "knowledge_point": "运用交换加数的方法计算有关进位加法",
+      "options": [],
+      "question": "小青已经算出8+4=12。她交换两个加数的位置，就能知道4+8也得12。",
+      "type": "true_false",
+      "id": 59003,
+      "score": 10
+    },
+    {
+      "answer": "2",
+      "difficulty": 2,
+      "explanation": "从9中分出7，与加数3凑成10，9还剩2。接着算10+2=12。",
+      "knowledge_point": "掌握5、4、3、2加几的计算思路",
+      "options": [],
+      "question": "计算3+9时，从9中分出7，与加数3凑成10。9还剩几？",
+      "type": "calculation",
+      "id": 59004,
+      "score": 10
+    },
+    {
+      "answer": "16",
+      "difficulty": 2,
+      "explanation": "第一个加数都是8，第二个加数依次增加1，和也依次增加1。8+8=16。",
+      "knowledge_point": "熟练计算20以内的进位加法",
+      "options": [],
+      "question": "按顺序算：8+5=13，8+6=14，8+7=15。接着算8+8，得多少？",
+      "type": "calculation",
+      "id": 59005,
+      "score": 10
+    },
+    {
+      "answer": "两种算法都对，算的是同一批杯子",
+      "difficulty": 2,
+      "explanation": "按颜色分，6+8=14；按摆放位置分，9+5=14。两种分法都把同一批杯子分成不重复、不遗漏的两部分。",
+      "knowledge_point": "用进位加法解决简单实际问题",
+      "options": [
+        "两种算法都对，算的是同一批杯子",
+        "只有按摆放位置算才对",
+        "两种算法都不对，应该用减法",
+        "只有按颜色算才对"
+      ],
+      "question": "一批杯子按颜色分，有6个白杯和8个蓝杯；按位置分，桌上有9个，架上有5个。求这批杯子的总数，下面哪种说法对？",
+      "type": "choice",
+      "id": 59006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

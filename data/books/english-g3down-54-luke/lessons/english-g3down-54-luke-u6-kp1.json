@@ -1,0 +1,114 @@
+{
+  "id": "english-g3down-54-luke-u6-kp1",
+  "title": "Lesson 1 It's seven o’clock.",
+  "bookId": "english-g3down-54-luke",
+  "unitNumber": 6,
+  "unitTitle": "Unit 6 Time",
+  "kpIndex": 0,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "What time is it?",
+      "difficulty": 1,
+      "explanation": "What time 用来询问时间。其余选项分别询问年龄、地点和姓名，不能表达“现在几点”。",
+      "knowledge_point": "Lesson 1 It's seven o’clock.",
+      "options": [
+        "How old are you?",
+        "What time is it?",
+        "Where is it?",
+        "What's your name?"
+      ],
+      "question": "小文想知道现在几点，应该用哪个英语问句？",
+      "type": "choice",
+      "id": 60001,
+      "score": 10
+    },
+    {
+      "answer": "It's six o'clock.",
+      "difficulty": 1,
+      "explanation": "six o'clock 表示六点整；其余选项分别表示六点二十分、七点整和六点三十分。",
+      "knowledge_point": "Lesson 1 It's seven o’clock.",
+      "options": [
+        "It's six twenty.",
+        "It's seven o'clock.",
+        "It's six o'clock.",
+        "It's six thirty."
+      ],
+      "question": "现在是六点整。选择与这个时间相符的英语句子。",
+      "type": "choice",
+      "id": 60002,
+      "score": 10
+    },
+    {
+      "answer": "Get up!",
+      "difficulty": 1,
+      "explanation": "Get up 表示起床。其余选项分别是告别、表示准备好了和道晚安，不能表达起床提醒。",
+      "knowledge_point": "Lesson 1 It's seven o’clock.",
+      "options": [
+        "Goodbye!",
+        "I'm ready.",
+        "Good night!",
+        "Get up!"
+      ],
+      "question": "早晨，你想提醒还在床上的玩偶角色“起床！”，应选哪一句？",
+      "type": "choice",
+      "id": 60003,
+      "score": 10
+    },
+    {
+      "answer": "It's seven twenty.",
+      "difficulty": 2,
+      "explanation": "seven twenty 表示七点二十分；其余选项分别是七点三十分、七点整和八点二十分。",
+      "knowledge_point": "Lesson 1 It's seven o’clock.",
+      "options": [
+        "It's seven thirty.",
+        "It's seven twenty.",
+        "It's seven o'clock.",
+        "It's eight twenty."
+      ],
+      "question": "小宁看到的时间是7:20。他应该怎样报时？",
+      "type": "choice",
+      "id": 60004,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "“Have a nice day!”表示祝愿对方度过愉快的一天，可用于白天告别。",
+      "knowledge_point": "Lesson 1 It's seven o’clock.",
+      "options": [],
+      "question": "判断：白天告别时，说“Have a nice day!”是在祝对方度过愉快的一天。",
+      "type": "true_false",
+      "id": 60005,
+      "score": 10
+    },
+    {
+      "answer": "I'm ready, mum.",
+      "difficulty": 1,
+      "explanation": "ready 表示准备好的。其余选项分别表示饿了、询问时间和告别，不能表达题目要求。",
+      "knowledge_point": "Lesson 1 It's seven o’clock.",
+      "options": [
+        "I'm hungry.",
+        "What time is it?",
+        "I'm ready, mum.",
+        "Goodbye, mum!"
+      ],
+      "question": "小安收拾好书包，想告诉妈妈“妈妈，我准备好了”。应说哪一句？",
+      "type": "choice",
+      "id": 60006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "询问时间用“What time is it?”，不要漏掉 time 或 is。",
+      "整点可以说“It's seven o'clock.”；有分钟数时不要再加 o'clock，如“It's seven twenty.”。",
+      "几点几分先说小时，再说分钟，不要颠倒顺序。",
+      "“I'm ready, mum.”是告诉妈妈自己准备好了；“Have a nice day!”是祝愿，不是报时。"
+    ],
+    "core_concept": "学习用“What time is it?”询问时间，用“It's...”表达整点及教材出现的几点几分，如 seven twenty、seven thirty、five twenty。结合早餐、起床和出门情境，理解“Get up!”、“I'm ready.”以及告别和祝愿用语。城市钟面用于读时交流，不进行时区计算。",
+    "key_formula": "What time is it? — It's + 小时数 + o'clock. / It's + 小时数 + 分钟数.",
+    "point": "Lesson 1 It's seven o’clock.",
+    "tips": "把问句和答句配对练习。整点可用 o'clock，也可像“It's eight now.”一样直接说小时数；不要认为整点必须带 o'clock。听到起床提醒可表示应答；出门时可用“Goodbye!”或“Bye!”告别，用“Have a nice day!”祝愿对方。"
+  }
+}

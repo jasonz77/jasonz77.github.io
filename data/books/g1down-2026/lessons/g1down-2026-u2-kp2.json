@@ -1,0 +1,102 @@
+{
+  "id": "g1down-2026-u2-kp2",
+  "title": "用破十法计算十几减几",
+  "bookId": "g1down-2026",
+  "unitNumber": 2,
+  "unitTitle": "20以内的退位减法",
+  "kpIndex": 1,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "6",
+      "difficulty": 1,
+      "explanation": "14分成10和4。10－8＝2，2＋4＝6。",
+      "knowledge_point": "用破十法计算十几减几",
+      "options": [],
+      "question": "用破十法计算：14－8＝？",
+      "type": "calculation",
+      "id": 20007,
+      "score": 10
+    },
+    {
+      "answer": "先算10－9，再加5",
+      "difficulty": 1,
+      "explanation": "15分成10和5。10－9＝1，1＋5＝6。",
+      "knowledge_point": "用破十法计算十几减几",
+      "options": [
+        "先算10－9，再加5",
+        "先算10－5，再加9",
+        "先算15－5，再减9",
+        "先算9－5，再加10"
+      ],
+      "question": "用破十法计算15－9，正确的步骤是什么？",
+      "type": "choice",
+      "id": 20008,
+      "score": 10
+    },
+    {
+      "answer": "5",
+      "difficulty": 1,
+      "explanation": "13分成10和3。10－8＝2，2＋3＝5，还剩5张。",
+      "knowledge_point": "用破十法计算十几减几",
+      "options": [],
+      "question": "小丽有13张贴纸，送出8张。用破十法计算，她还剩几张贴纸？",
+      "type": "calculation",
+      "id": 20009,
+      "score": 10
+    },
+    {
+      "answer": "3",
+      "difficulty": 2,
+      "explanation": "13分成10和3。10－5＝5，还要加3，得到8。",
+      "knowledge_point": "用破十法计算十几减几",
+      "options": [
+        "2",
+        "5",
+        "3",
+        "8"
+      ],
+      "question": "用破十法算13－5：先算10－5＝5，再算5＋□＝8。□里填几？",
+      "type": "choice",
+      "id": 20010,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "10－8＝2，再加6，应得8，不是6。",
+      "knowledge_point": "用破十法计算十几减几",
+      "options": [],
+      "question": "判断：计算16－8时，先算10－8＝2，再加6，结果是6。",
+      "type": "true_false",
+      "id": 20011,
+      "score": 10
+    },
+    {
+      "answer": "7",
+      "difficulty": 2,
+      "explanation": "15分成10和5。先算10－8＝2，再算2＋5＝7，还剩7条。",
+      "knowledge_point": "用破十法计算十几减几",
+      "options": [
+        "8",
+        "6",
+        "9",
+        "7"
+      ],
+      "question": "水池里有15条小鱼，捞出8条。把15分成10和5，用破十法算还剩几条小鱼。",
+      "type": "choice",
+      "id": 20012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只算10减几，忘记加上被减数个位上的数。",
+      "把最后应做的加法误算成减法。"
+    ],
+    "core_concept": "把被减数分成10和个位上的数，先用10减去减数，再加上个位上的数。这种方法也适用于十几减5、4、3、2中的退位减法。",
+    "key_formula": "14－8＝10－8＋4＝2＋4＝6",
+    "point": "用破十法计算十几减几",
+    "tips": "先分被减数，再算10减几，最后把没有减的那部分加上。"
+  }
+}

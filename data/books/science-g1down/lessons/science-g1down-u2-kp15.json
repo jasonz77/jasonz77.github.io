@@ -1,0 +1,103 @@
+{
+  "id": "science-g1down-u2-kp15",
+  "title": "动物的生存需求",
+  "bookId": "science-g1down",
+  "unitNumber": 2,
+  "unitTitle": "动物",
+  "kpIndex": 14,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "厚厚的冰块",
+      "difficulty": 1,
+      "explanation": "蜗牛喜欢阴暗潮湿的环境，冰块会冻伤蜗牛。",
+      "knowledge_point": "动物的生存需求",
+      "options": [
+        "潮湿的土",
+        "透气的孔",
+        "新鲜的菜叶",
+        "厚厚的冰块"
+      ],
+      "question": "给蜗牛建一个“家”，不需要准备的是：",
+      "score": 5,
+      "type": "choice",
+      "id": 12
+    },
+    {
+      "answer": "食物、水、空气和适宜的生活环境",
+      "difficulty": 1,
+      "explanation": "动物要生存，需要获得食物和水、呼吸空气，还需要适合自己生活的环境。",
+      "knowledge_point": "动物的生存需求",
+      "options": [],
+      "question": "动物生存通常需要哪些东西？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 93
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "兔子需要吃适合它的食物，也需要清洁的饮水、空气和适宜的生活环境。",
+      "knowledge_point": "动物的生存需求",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "兔子要健康生活，除了食物，还需要水和空气。",
+      "score": 5,
+      "type": "true_false",
+      "id": 94
+    },
+    {
+      "answer": "清水",
+      "difficulty": 1,
+      "explanation": "动物也需要水。给小鸟提供清水，可以帮助它满足饮水需要。",
+      "knowledge_point": "动物的生存需求",
+      "options": [],
+      "question": "给小鸟准备饮水时，应提供干净的______。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 95
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "金鱼生活在水中，需要清洁、适宜的水环境。把金鱼放在没有水的盒子里，它无法正常生活。",
+      "knowledge_point": "动物的生存需求",
+      "options": [
+        "把金鱼放在没有水的盒子里",
+        "给金鱼提供清洁、适宜的水",
+        "给金鱼喂适合它的食物"
+      ],
+      "question": "怎样做更有利于金鱼生存？",
+      "score": 5,
+      "type": "choice",
+      "id": 96
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "不同动物的食物和生活环境不同。比如金鱼生活在水中，兔子住在陆地上，它们需要的环境并不完全一样。",
+      "knowledge_point": "动物的生存需求",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "所有动物都吃一样的食物，也住在一样的地方。",
+      "score": 5,
+      "type": "true_false",
+      "id": 97
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把人类喜欢的食物或环境当成所有动物都需要的。",
+      "以为动物只要有食物就能生存，忽略水、空气和合适的生活环境。",
+      "认为动物需要的住所和环境完全相同。"
+    ],
+    "core_concept": "动物生存需要食物、水、空气和适宜的生活环境。不同动物需要的食物、住所和环境各不相同。",
+    "key_formula": "动物生存的基本需要：食物＋水＋空气＋适宜的生活环境。",
+    "point": "动物的生存需求",
+    "tips": "观察动物时，可以想一想：它吃什么、在哪里生活、怎样获得水和空气。照顾动物要提供适合它的食物和环境，不要随意喂食，也不要破坏它的住所。"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "science-g4up-u3-kp18",
+  "title": "增大摩擦力",
+  "bookId": "science-g4up",
+  "unitNumber": 3,
+  "unitTitle": "运动和力",
+  "kpIndex": 17,
+  "kpTotal": 29,
+  "questions": [
+    {
+      "answer": "增大接触面粗糙程度来增大摩擦",
+      "difficulty": 2,
+      "explanation": "防滑链表面比较粗糙，可以增大轮胎与雪地之间的摩擦力，减少打滑。",
+      "knowledge_point": "增大摩擦力",
+      "options": [
+        "减小摩擦力",
+        "保护轮胎",
+        "增大接触面粗糙程度来增大摩擦",
+        "好看"
+      ],
+      "question": "下雪天在轮胎上缠绕防滑链是为了（___）。",
+      "score": 5,
+      "type": "choice",
+      "id": 12
+    },
+    {
+      "answer": "增大摩擦力",
+      "difficulty": 1,
+      "explanation": "鞋底的花纹使接触面更粗糙，因此能增大鞋底与地面之间的摩擦力，减少滑倒。",
+      "knowledge_point": "增大摩擦力",
+      "options": [],
+      "question": "鞋底常做出凹凸不平的花纹，主要是为了（填“增大”或“减小”）摩擦力。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 115
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "在其他条件相同时，接触面越粗糙，通常摩擦力越大。",
+      "knowledge_point": "增大摩擦力",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "在其他条件相同时，把接触面变得更粗糙，通常可以增大摩擦力。",
+      "score": 5,
+      "type": "true_false",
+      "id": 116
+    },
+    {
+      "answer": "压力",
+      "difficulty": 2,
+      "explanation": "手握物体时，用力越大，手与物体之间的压力通常越大，摩擦力也会增大，物体就不容易滑落。",
+      "knowledge_point": "增大摩擦力",
+      "options": [],
+      "question": "用手握紧一支笔时，握得越紧，手与笔之间的（___）越大，摩擦力通常也越大。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 117
+    },
+    {
+      "answer": "在鞋底或轮胎上增加花纹，使接触面更粗糙，从而增大摩擦力。",
+      "difficulty": 2,
+      "explanation": "花纹能增加接触面的粗糙程度，因此鞋底或轮胎与地面之间的摩擦力通常会增大，有助于防滑。",
+      "knowledge_point": "增大摩擦力",
+      "options": [],
+      "question": "请举一个生活中通过增加接触面粗糙程度来增大摩擦力的例子，并说明作用。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 118
+    },
+    {
+      "answer": "增加重物",
+      "difficulty": 2,
+      "explanation": "在其他条件相同时，增加物体对桌面的压力，通常会增大物体与桌面之间的摩擦力，使物体更不容易被推动。",
+      "knowledge_point": "增大摩擦力",
+      "options": [],
+      "question": "一个箱子放在水平地面上。若不改变接触面的材料和粗糙程度，想让箱子更不容易被推动，可以在箱子里（填一种做法）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 119
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为接触面越光滑，摩擦力越大。",
+      "认为只有增加接触面粗糙程度才能增大摩擦力，忽略增加压力也能增大摩擦力。"
+    ],
+    "core_concept": "摩擦力是两个物体相互接触并发生相对运动或有相对运动趋势时产生的力。在其他条件相同时，增大接触面的粗糙程度，或增大物体间的压力，通常可以增大摩擦力。",
+    "key_formula": "小学阶段不要求用公式计算；可记为：接触面更粗糙、压力更大，通常摩擦力更大。",
+    "point": "增大摩擦力",
+    "tips": "生活中需要防滑或让物体不易移动时，可以让接触面更粗糙，或增加压力。例如轮胎上的防滑纹、鞋底的花纹能增大摩擦；用力握紧物体也能增大摩擦。"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "g3down-2026-u2-kp4",
+  "title": "商中间或末尾有0的除法",
+  "bookId": "g3down-2026",
+  "unitNumber": 2,
+  "unitTitle": "除数是一位数的除法",
+  "kpIndex": 3,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "304",
+      "difficulty": 1,
+      "explanation": "9个百除以3得3个百，十位上的1不够除以3，商的十位写0。12个一除以3得4个一，所以商是304。",
+      "knowledge_point": "商中间或末尾有0的除法",
+      "options": [
+        "34",
+        "314",
+        "340",
+        "304"
+      ],
+      "question": "计算912÷3，商是多少？",
+      "type": "choice",
+      "id": 20019,
+      "score": 10
+    },
+    {
+      "answer": "0",
+      "difficulty": 1,
+      "explanation": "0除以任何不是0的数都得0，所以0÷7=0。",
+      "knowledge_point": "商中间或末尾有0的除法",
+      "options": [],
+      "question": "计算0÷7。",
+      "type": "calculation",
+      "id": 20020,
+      "score": 10
+    },
+    {
+      "answer": "105",
+      "difficulty": 2,
+      "explanation": "630÷6=105。百位商1后，十位上的3不够除以6，商的十位写0；再用30除以6得5。",
+      "knowledge_point": "商中间或末尾有0的除法",
+      "options": [
+        "150",
+        "105",
+        "15",
+        "1005"
+      ],
+      "question": "630张照片平均放入6本相册，每本放多少张？",
+      "type": "choice",
+      "id": 20021,
+      "score": 10
+    },
+    {
+      "answer": "40张，剩3元",
+      "difficulty": 2,
+      "explanation": "283÷7=40……3。28个十除以7得4个十；个位的3不够除以7，商的个位写0，余3元。",
+      "knowledge_point": "商中间或末尾有0的除法",
+      "options": [
+        "40张，剩3元",
+        "41张，剩3元",
+        "4张，剩3元",
+        "40张，剩7元"
+      ],
+      "question": "一张手工材料纸7元。用283元最多可以买多少张，还剩多少元？",
+      "type": "choice",
+      "id": 20022,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "0不能作除数。0除以非0数得0，不表示可以用0作除数。",
+      "knowledge_point": "商中间或末尾有0的除法",
+      "options": [],
+      "question": "0可以作除数。",
+      "type": "true_false",
+      "id": 20023,
+      "score": 10
+    },
+    {
+      "answer": "180",
+      "difficulty": 2,
+      "explanation": "百位商1后余3个百，与2个十合成32个十，十位商8；个位商0，所以720÷4=180。",
+      "knowledge_point": "商中间或末尾有0的除法",
+      "options": [],
+      "question": "计算720÷4。",
+      "type": "calculation",
+      "id": 20024,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "商的中间或末尾需要写0时漏写。",
+      "认为被除数末尾有0，商末尾就一定有0。",
+      "把0除以非0数与用0作除数混淆。"
+    ],
+    "core_concept": "0除以任何不是0的数都得0，0不能作除数。确定商的最高位后，除到某一位不够商1，就在商的对应数位写0占位；个位不够除时，也要商0，并保留余数。",
+    "key_formula": "0÷非0数=0；0不能作除数。",
+    "point": "商中间或末尾有0的除法",
+    "tips": "商0不是跳过数位。遇到中间或末尾的0，检查商的位数，并用乘法验算。"
+  }
+}

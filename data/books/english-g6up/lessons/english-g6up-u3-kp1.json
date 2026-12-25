@@ -1,0 +1,92 @@
+{
+  "id": "english-g6up-u3-kp1",
+  "title": "be going to 结构表示计划",
+  "bookId": "english-g6up",
+  "unitNumber": 3,
+  "unitTitle": "My weekend plan",
+  "kpIndex": 0,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "am",
+      "difficulty": 1,
+      "explanation": "主语是 I，be 动词用 am。完整句子是：I am going to read a book tonight.",
+      "knowledge_point": "be going to 结构表示计划",
+      "options": [],
+      "question": "填空：I ___ going to read a book tonight.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 24
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "主语 he 是第三人称单数，使用 is；be going to 后接动词原形 play。",
+      "knowledge_point": "be going to 结构表示计划",
+      "options": [
+        "A. He are going to play football.",
+        "B. He is going to play football.",
+        "C. He is going to plays football."
+      ],
+      "question": "选择正确的句子。",
+      "score": 1,
+      "type": "choice",
+      "id": 25
+    },
+    {
+      "answer": "They are going to visit the zoo tomorrow.",
+      "difficulty": 2,
+      "explanation": "主语 They 对应 are；be going to 后使用动词原形 visit。",
+      "knowledge_point": "be going to 结构表示计划",
+      "options": [],
+      "question": "连词成句：tomorrow / going / the zoo / visit / are / They / to",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 26
+    },
+    {
+      "answer": "She isn't going to watch TV this evening.",
+      "difficulty": 2,
+      "explanation": "否定句在 is 后加 not，缩写为 isn't；going to 后的 watch 保持动词原形。",
+      "knowledge_point": "be going to 结构表示计划",
+      "options": [],
+      "question": "将句子改为否定句：She is going to watch TV this evening.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 27
+    },
+    {
+      "answer": "Are you going to clean your room?",
+      "difficulty": 2,
+      "explanation": "一般疑问句把 are 提到主语 you 前面，其他部分保持不变。",
+      "knowledge_point": "be going to 结构表示计划",
+      "options": [],
+      "question": "将句子改为一般疑问句：You are going to clean your room.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 28
+    },
+    {
+      "answer": "is going to",
+      "difficulty": 2,
+      "explanation": "主语 My brother 是第三人称单数，用 is；be going to 后接动词原形 help。",
+      "knowledge_point": "be going to 结构表示计划",
+      "options": [],
+      "question": "填空：My brother ___ ___ ___ help our dad on Saturday.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 29
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "be going to 中的 be 要随主语变化：I am，he/she/it is，you/we/they are。",
+      "be going to 后面接动词原形，不能加 -s 或改成过去式。",
+      "否定句要在 be 后加 not；一般疑问句把 be 提到主语前。"
+    ],
+    "core_concept": "be going to + 动词原形，常用来表示计划或打算做某事。",
+    "key_formula": "肯定句：主语 + am/is/are + going to + 动词原形；否定句：主语 + am/is/are + not + going to + 动词原形；一般疑问句：Am/Is/Are + 主语 + going to + 动词原形？",
+    "point": "be going to 结构表示计划",
+    "tips": "先根据主语选 am、is 或 are，再接 going to 和动词原形。例：I am going to visit my grandma.（我打算去看望奶奶。）"
+  }
+}

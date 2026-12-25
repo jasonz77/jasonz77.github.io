@@ -1,0 +1,98 @@
+{
+  "id": "science-g4down-54-qingdao-u1-exam",
+  "title": "第 1 单元挑战",
+  "bookId": "science-g4down-54-qingdao",
+  "unitNumber": 1,
+  "unitTitle": "第一单元 光",
+  "kpIndex": 5,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "正在发光的萤火虫",
+      "difficulty": 1,
+      "explanation": "正在发光的萤火虫能自身发光；月球、镜子和被照亮的纸都不是自身发光。",
+      "knowledge_point": "认识光",
+      "options": [
+        "月球",
+        "被灯照亮的纸",
+        "正在发光的萤火虫",
+        "反射阳光的镜子"
+      ],
+      "question": "下列物体中，哪个属于光源？",
+      "type": "choice",
+      "id": 19001,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "孔的位置错开后，没有供光直线通过的通路；光不会为了通过纸板而自行绕弯。",
+      "knowledge_point": "认识光",
+      "options": [],
+      "question": "在光的传播实验中，三张不透光纸板各有一个小孔。如果这些小孔完全错开，没有供光直线通过的通路，手电筒的光仍会自行绕弯，依次穿过三个孔。",
+      "type": "true_false",
+      "id": 19002,
+      "score": 10
+    },
+    {
+      "answer": "灯光→玩具→眼睛",
+      "difficulty": 2,
+      "explanation": "玩具自身不发光。灯光照到玩具后，玩具反射的光进入眼睛，人才能看见它。",
+      "knowledge_point": "光的反射",
+      "options": [
+        "眼睛→玩具→灯",
+        "灯光→玩具→眼睛",
+        "玩具→灯→眼睛",
+        "眼睛→灯→玩具"
+      ],
+      "question": "一只自身不发光的玩具被台灯照亮。用箭头表示光的传播方向，哪条路线能说明人为什么看见玩具？",
+      "type": "choice",
+      "id": 19003,
+      "score": 10
+    },
+    {
+      "answer": "上方物体→上镜片→下镜片→眼睛",
+      "difficulty": 2,
+      "explanation": "物体反射的光先到上镜片，再经下镜片反射进入眼睛；不是眼睛向外发光。",
+      "knowledge_point": "潜望镜的秘密",
+      "options": [
+        "眼睛→下镜片→上镜片→上方物体",
+        "下镜片→眼睛→上镜片→上方物体",
+        "上方物体→上镜片→下镜片→眼睛",
+        "上镜片→上方物体→眼睛→下镜片"
+      ],
+      "question": "一个简易潜望镜上下各装一面镜片，调整后能从下方观察孔看见被阳光照亮的上方物体。光先到上镜片，再到下镜片。哪条光路正确？",
+      "type": "choice",
+      "id": 19004,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "三棱镜把太阳光中不同颜色的光分散开，并不是给太阳光添加颜料。",
+      "knowledge_point": "彩虹的秘密",
+      "options": [],
+      "question": "三棱镜使太阳光形成彩色光带，是因为三棱镜给太阳光添加了彩色颜料。",
+      "type": "true_false",
+      "id": 19005,
+      "score": 10
+    },
+    {
+      "answer": "先提出问题，再设计实验并如实记录结果",
+      "difficulty": 2,
+      "explanation": "灯光通过三棱镜后的现象应通过探究确认，不能把猜想预先当作实验结果。",
+      "knowledge_point": "光的复习与评价",
+      "options": [
+        "先提出问题，再设计实验并如实记录结果",
+        "只记录符合自己猜想的现象",
+        "不做实验就写下一定出现七种颜色",
+        "直接把太阳光实验记录改成灯光实验记录"
+      ],
+      "question": "小组想研究某一盏灯的光通过三棱镜后会出现什么现象。哪种做法符合科学探究要求？",
+      "type": "choice",
+      "id": 19006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

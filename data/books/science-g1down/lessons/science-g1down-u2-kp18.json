@@ -1,0 +1,101 @@
+{
+  "id": "science-g1down-u2-kp18",
+  "title": "动物特征",
+  "bookId": "science-g1down",
+  "unitNumber": 2,
+  "unitTitle": "动物",
+  "kpIndex": 17,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "都会叫喊",
+      "difficulty": 1,
+      "explanation": "动物并非都会发出叫声，如鱼、蜗牛等通常不发出声音。",
+      "knowledge_point": "动物特征",
+      "options": [
+        "都会运动",
+        "都会叫喊",
+        "都要吃东西",
+        "都会排泄"
+      ],
+      "question": "以下不是动物共同点的是：",
+      "score": 5,
+      "type": "choice",
+      "id": 16
+    },
+    {
+      "answer": "鱼",
+      "difficulty": 1,
+      "explanation": "鱼生活在水中，主要用鳍游动；兔子、猫和狗通常用腿行走或奔跑。",
+      "knowledge_point": "动物特征",
+      "options": [
+        "兔子",
+        "鱼",
+        "猫",
+        "狗"
+      ],
+      "question": "下面哪种动物主要用鳍在水里游动？",
+      "score": 5,
+      "type": "choice",
+      "id": 108
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "鸟有翅膀，许多鸟能飞翔；但并不是所有鸟都会飞，例如鸵鸟。",
+      "knowledge_point": "动物特征",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "许多鸟可以用翅膀飞翔。",
+      "score": 5,
+      "type": "true_false",
+      "id": 109
+    },
+    {
+      "answer": "蜗牛",
+      "difficulty": 1,
+      "explanation": "蜗牛没有腿，常用腹部缓慢爬行；它也不会像狗一样汪汪叫。",
+      "knowledge_point": "动物特征",
+      "options": [],
+      "question": "没有腿，常用腹部缓慢爬行的动物是____。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 110
+    },
+    {
+      "answer": "鱼用鳍游，鸟用翅膀飞",
+      "difficulty": 2,
+      "explanation": "鱼和鸟的身体特征不同，运动方式也不同：鱼主要用鳍游动，许多鸟用翅膀飞翔。",
+      "knowledge_point": "动物特征",
+      "options": [],
+      "question": "鱼和鸟各用什么身体部位运动？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 111
+    },
+    {
+      "answer": "需要食物",
+      "difficulty": 1,
+      "explanation": "动物都需要食物来维持生命和生长，但不同动物吃的食物可能不同。",
+      "knowledge_point": "动物特征",
+      "options": [],
+      "question": "动物需要____才能生活和生长。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 112
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把某一种动物的特征当成所有动物都有的特征，例如认为所有动物都会叫。",
+      "只看动物生活的地方或外形，忽略它们都会生长、需要食物等共同特点。",
+      "误以为动物只能用腿运动；鱼会游，鸟会飞，蛇会爬。"
+    ],
+    "core_concept": "动物的外形、运动方式和生活习性各不相同。动物都需要食物，能够生长和运动，也会排出体内不需要的东西；但不是所有动物都会叫、都会走路或生活在同一种环境中。",
+    "key_formula": "观察动物时，可以从外形、运动方式、食物和生活环境等方面比较；不同动物有不同特征，也有一些共同点。",
+    "point": "动物特征",
+    "tips": "观察动物时要看清具体事实，不要把一种动物的特点说成所有动物都有。可以比较它们的身体样子、怎样运动、吃什么、住在哪里。"
+  }
+}

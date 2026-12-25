@@ -1,0 +1,119 @@
+{
+  "id": "english-g6up-u1-kp4",
+  "title": "指路指令与方位短语",
+  "bookId": "english-g6up",
+  "unitNumber": 1,
+  "unitTitle": "How can I get there?",
+  "kpIndex": 3,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "turn left 是固定短语，表示“左转”。",
+      "knowledge_point": "指路指令与方位短语",
+      "options": [],
+      "question": "'turn left' 是左转的意思。",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "Go straight 表示“直行”；“向右转”是 turn right。",
+      "knowledge_point": "指路指令与方位短语",
+      "options": [],
+      "question": "'Go straight' 意为向右转。",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "at",
+      "difficulty": 1,
+      "explanation": "表示在某个地点转弯时，常用 turn left/right at + 地点。",
+      "knowledge_point": "指路指令与方位短语",
+      "options": [
+        "on",
+        "in",
+        "at",
+        "to"
+      ],
+      "question": "Turn left ______ the bookstore.",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "crossing",
+      "difficulty": 3,
+      "explanation": "crossing 是“十字路口、交叉口”；at the first crossing 表示“在第一个十字路口”。",
+      "knowledge_point": "指路指令与方位短语",
+      "options": [
+        "cross",
+        "crossing",
+        "crossed",
+        "crosses"
+      ],
+      "question": "Turn right at the first ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "straight",
+      "difficulty": 1,
+      "explanation": "go straight 是“直行”的意思。",
+      "knowledge_point": "指路指令与方位短语",
+      "options": [],
+      "question": "Go ______ and you can find it.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 17
+    },
+    {
+      "answer": "在……旁边",
+      "difficulty": 2,
+      "explanation": "“next to”表示“在……旁边”，用来说明两个地点紧挨着。",
+      "knowledge_point": "指路指令与方位短语",
+      "options": [
+        "离……远",
+        "直行",
+        "在……旁边",
+        "左转"
+      ],
+      "question": "What does “next to” mean?",
+      "score": 5,
+      "type": "choice",
+      "id": 21
+    },
+    {
+      "answer": "Turn left at the bookstore.",
+      "difficulty": 3,
+      "explanation": "祈使句以动词原形开头。Turn left at the bookstore. 意为“在书店左转”。",
+      "knowledge_point": "指路指令与方位短语",
+      "options": [
+        "Turn left at the bookstore.",
+        "Go straight at the bookstore.",
+        "Turn right next to the bookstore.",
+        "The bookstore is far from here."
+      ],
+      "question": "Which sentence means “在书店左转”？",
+      "score": 5,
+      "type": "choice",
+      "id": 23
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 go straight（直行）和 turn right（右转）混淆。",
+      "turn left 或 turn right 后接具体地点时，常用 at，如 Turn left at the bookstore.",
+      "next to 表示“紧挨着、在……旁边”；far from 表示“离……远”。"
+    ],
+    "core_concept": "指路时可以用祈使句给出行动指令，如 Go straight.（直行。）和 Turn left.（左转。）方位短语可以说明地点之间的关系，如 next to（在……旁边）和 far from（离……远）。",
+    "key_formula": "Go straight. / Turn left or right (at + 地点). / 地点 + is + 方位短语 + 地点。",
+    "point": "指路指令与方位短语",
+    "tips": "指路指令通常以动词原形开头。描述转弯地点时可说 turn left/right at + 地点；描述两个地点的位置关系时，可使用 next to、far from 等短语。"
+  }
+}

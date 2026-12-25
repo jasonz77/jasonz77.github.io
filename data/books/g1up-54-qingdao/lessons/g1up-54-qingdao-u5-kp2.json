@@ -1,0 +1,114 @@
+{
+  "id": "g1up-54-qingdao-u5-kp2",
+  "title": "个位、十位与读写数",
+  "bookId": "g1up-54-qingdao",
+  "unitNumber": 5,
+  "unitTitle": "五 海鸥回来了——11—20各数的认识",
+  "kpIndex": 1,
+  "kpTotal": 9,
+  "questions": [
+    {
+      "answer": "16",
+      "difficulty": 1,
+      "explanation": "十位是1、个位是6，表示1个十和6个一，写作16。",
+      "knowledge_point": "个位、十位与读写数",
+      "options": [
+        "16",
+        "10",
+        "19",
+        "6"
+      ],
+      "question": "一个两位数的十位上是1，个位上是6。这个数是多少？",
+      "type": "choice",
+      "id": 50007,
+      "score": 10
+    },
+    {
+      "answer": "十位",
+      "difficulty": 1,
+      "explanation": "从右边起第一位是个位，第二位是十位。",
+      "knowledge_point": "个位、十位与读写数",
+      "options": [
+        "个位",
+        "十位",
+        "左边第一位一定是个位",
+        "右边第一位一定是十位"
+      ],
+      "question": "数18中，数字1所在的数位叫什么？",
+      "type": "choice",
+      "id": 50008,
+      "score": 10
+    },
+    {
+      "answer": "0",
+      "difficulty": 1,
+      "explanation": "20由2个十组成，个位上是0。",
+      "knowledge_point": "个位、十位与读写数",
+      "options": [
+        "1",
+        "9",
+        "0",
+        "2"
+      ],
+      "question": "20的个位上是哪个数字？",
+      "type": "choice",
+      "id": 50009,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "16的个位上是6，十位上是1，题目把它们说反了。",
+      "knowledge_point": "个位、十位与读写数",
+      "options": [],
+      "question": "16的个位上是1，十位上是6。",
+      "type": "true_false",
+      "id": 50010,
+      "score": 10
+    },
+    {
+      "answer": "十八",
+      "difficulty": 2,
+      "explanation": "十位1颗珠表示1个十，个位8颗珠表示8个一，表示18，读作十八。",
+      "knowledge_point": "个位、十位与读写数",
+      "options": [
+        "十二",
+        "十八",
+        "十一",
+        "十九"
+      ],
+      "question": "计数器的十位上有1颗珠，个位上有8颗珠。它表示的数读作什么？",
+      "type": "choice",
+      "id": 50011,
+      "score": 10
+    },
+    {
+      "answer": "14",
+      "difficulty": 1,
+      "explanation": "十四表示1个十和4个一，十位写1、个位写4，写作14。",
+      "knowledge_point": "个位、十位与读写数",
+      "options": [
+        "10",
+        "4",
+        "15",
+        "14"
+      ],
+      "question": "“十四”写成数字是哪一个？",
+      "type": "choice",
+      "id": 50012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把个位、十位的左右位置记反。",
+      "把十位上的1理解成1个一，而不是1个十。",
+      "写20时漏掉个位上的0，把20写成2。",
+      "读十几时把两个数字分别读出，没有按数的组成读数。"
+    ],
+    "core_concept": "从右边起，第一位是个位，第二位是十位。十位上的数字表示几个十，个位上的数字表示几个一。例如16的十位上是1，个位上是6，读作十六。11到19读作十一到十九；20读作二十。20的个位写0，表示没有剩余的几个一，不能把这个0省略。计数器十位上的1颗珠表示1个十，个位上的1颗珠表示1个一。",
+    "key_formula": "",
+    "point": "个位、十位与读写数",
+    "tips": "先辨认数位，再数各数位上的珠子。写数时十位写在左边，个位写在右边；读十几时先读“十”，再读个位上的数。"
+  }
+}

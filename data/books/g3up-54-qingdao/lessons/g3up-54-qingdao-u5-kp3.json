@@ -1,0 +1,94 @@
+{
+  "id": "g3up-54-qingdao-u5-kp3",
+  "title": "长方形的周长",
+  "bookId": "g3up-54-qingdao",
+  "unitNumber": 5,
+  "unitTitle": "五 美化校园——图形的周长",
+  "kpIndex": 2,
+  "kpTotal": 8,
+  "questions": [
+    {
+      "answer": "26",
+      "difficulty": 1,
+      "explanation": "长方形周长为（8+5）×2=26米。",
+      "knowledge_point": "长方形的周长",
+      "options": [],
+      "question": "一块长方形花圃长8米、宽5米，它的周长是多少米？只写数值。",
+      "type": "calculation",
+      "id": 50013,
+      "score": 10
+    },
+    {
+      "answer": "18",
+      "difficulty": 1,
+      "explanation": "长方形周长为（6+3）×2=18厘米。",
+      "knowledge_point": "长方形的周长",
+      "options": [],
+      "question": "一张长方形卡纸长6厘米、宽3厘米，它的周长是多少厘米？只写数值。",
+      "type": "calculation",
+      "id": 50014,
+      "score": 10
+    },
+    {
+      "answer": "200",
+      "difficulty": 2,
+      "explanation": "周长为（12+8）×2=40米，总费用为40×5=200元。",
+      "knowledge_point": "长方形的周长",
+      "options": [],
+      "question": "长方形菜地长12米、宽8米，护栏每米5元。沿四边围一圈，不留门口且不计其他费用，共需多少元？只写数值。",
+      "type": "calculation",
+      "id": 50015,
+      "score": 10
+    },
+    {
+      "answer": "（长+宽）×2",
+      "difficulty": 1,
+      "explanation": "长与宽的和乘2包含两个长和两个宽。长+宽只算两条边，长×宽不是周长的算法，长×2漏掉两条宽。",
+      "knowledge_point": "长方形的周长",
+      "options": [
+        "（长+宽）×2",
+        "长×宽",
+        "长×2",
+        "长+宽"
+      ],
+      "question": "已知一个长方形的长和宽，下面哪种算式能求出它的周长？",
+      "type": "choice",
+      "id": 50016,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "周长为（7+4）×2=22厘米，因此说法正确。",
+      "knowledge_point": "长方形的周长",
+      "options": [],
+      "question": "一个长方形长7厘米、宽4厘米，它的周长是22厘米。判断对错。",
+      "type": "true_false",
+      "id": 50017,
+      "score": 10
+    },
+    {
+      "answer": "90",
+      "difficulty": 2,
+      "explanation": "3分米=30厘米，周长为（30+15）×2=90厘米。",
+      "knowledge_point": "长方形的周长",
+      "options": [],
+      "question": "一张长方形封面长3分米、宽15厘米，它的周长是多少厘米？只写数值。",
+      "type": "calculation",
+      "id": 50018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把长与宽相加后忘记乘2。",
+      "只计算两条边，遗漏另外两条边。",
+      "用长×宽计算周长。",
+      "求围栏费用时忘记用周长乘每米价格，或混淆长度单位和费用单位。"
+    ],
+    "core_concept": "长方形的两组对边分别相等。它的周长是两个长与两个宽的长度之和，可以把四条边依次相加，也可以计算长×2+宽×2，或先求长与宽的和再乘2。解决围栏费用问题时，先确定需要围哪些边；四边围一圈且不留缺口时，护栏总长等于周长，再乘每米价格得到费用。",
+    "key_formula": "长方形的周长=长×2+宽×2=（长+宽）×2",
+    "point": "长方形的周长",
+    "tips": "先辨认长与宽，统一长度单位，再计算。场地周长通常用米，较小纸片的周长可用厘米。检查算式是否包含两个长和两个宽；计算费用时还要检查是否乘了单价。"
+  }
+}

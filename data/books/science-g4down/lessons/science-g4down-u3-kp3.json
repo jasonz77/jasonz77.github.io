@@ -1,0 +1,98 @@
+{
+  "id": "science-g4down-u3-kp3",
+  "title": "土壤的成分与分层现象",
+  "bookId": "science-g4down",
+  "unitNumber": 3,
+  "unitTitle": "岩石与土壤",
+  "kpIndex": 2,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "土壤中有矿物颗粒、空气和水，动植物残体腐烂后还会形成腐殖质。",
+      "knowledge_point": "土壤的成分与分层现象",
+      "options": [],
+      "question": "土壤里除了沙和黏土，还有空气、水和腐殖质。",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "空气",
+      "difficulty": 1,
+      "explanation": "土壤颗粒之间有空隙，空隙中含有空气。土壤放入水中时，空气从空隙中逸出，形成气泡。",
+      "knowledge_point": "土壤的成分与分层现象",
+      "options": [
+        "水分",
+        "腐殖质",
+        "空气",
+        "黏土"
+      ],
+      "question": "把土壤放入水中，发现有气泡冒出，这说明土壤中含有（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "沙砾",
+      "difficulty": 3,
+      "explanation": "静置后，较大、较重的颗粒通常先沉到杯底；较小的颗粒沉得较慢，因此沙砾常出现在最下层。",
+      "knowledge_point": "土壤的成分与分层现象",
+      "options": [
+        "黏土",
+        "粉沙",
+        "沙砾",
+        "腐殖质"
+      ],
+      "question": "搅拌土壤水悬浮液并静置后，沉淀在最下层的颗粒通常是（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 16
+    },
+    {
+      "answer": "腐殖质",
+      "difficulty": 1,
+      "explanation": "动植物残体经过长期分解、腐烂，会形成腐殖质。它通常颜色较深，能增加土壤肥力。",
+      "knowledge_point": "土壤的成分与分层现象",
+      "options": [],
+      "question": "土壤中动植物残体腐烂后形成的有机物质叫作（）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 21
+    },
+    {
+      "answer": "黏土",
+      "difficulty": 2,
+      "explanation": "较细小的黏土颗粒沉降较慢，静置后通常出现在较粗颗粒的上方。",
+      "knowledge_point": "土壤的成分与分层现象",
+      "options": [],
+      "question": "将土壤放入水中搅拌后静置，较细小的颗粒沉降较慢，常出现在较粗颗粒的（）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 26
+    },
+    {
+      "answer": "水分",
+      "difficulty": 1,
+      "explanation": "土壤中的水分可以通过晾晒、加热等方式逐渐蒸发。蒸发后减少的是土壤中的水分。",
+      "knowledge_point": "土壤的成分与分层现象",
+      "options": [],
+      "question": "土壤中的（）受热后会逐渐蒸发。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 27
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把土壤误认为只有沙和黏土，忽略空气、水和腐殖质等成分。",
+      "认为搅拌后静置时，最细小的颗粒先沉淀；实际上较大、较重的颗粒通常先沉到下层。",
+      "把土壤中的腐殖质和未腐烂的动植物残体混为一谈。"
+    ],
+    "core_concept": "土壤由大小不同的矿物颗粒、腐殖质、水和空气等组成。把土壤放入水中搅拌并静置，颗粒会因大小和轻重不同逐渐沉降，较大的颗粒通常在下层，较细小的颗粒在上层，较轻的腐殖质可能漂浮在水面附近。",
+    "key_formula": "土壤的主要成分：矿物颗粒（如沙、粉沙和黏土）＋腐殖质＋水＋空气。",
+    "point": "土壤的成分与分层现象",
+    "tips": "观察土壤成分时，可以先看颜色、颗粒和杂物；把土壤放入水中，看到气泡可说明土壤中有空气。搅拌后静置，观察颗粒沉淀和漂浮物的位置。分层是观察到的现象，实际结果会受到颗粒大小、土壤种类和静置时间影响。"
+  }
+}

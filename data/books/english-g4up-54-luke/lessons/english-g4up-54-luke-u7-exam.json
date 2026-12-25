@@ -1,0 +1,103 @@
+{
+  "id": "english-g4up-54-luke-u7-exam",
+  "title": "第 7 单元挑战",
+  "bookId": "english-g4up-54-luke",
+  "unitNumber": 7,
+  "unitTitle": "Unit 7 Communications",
+  "kpIndex": 5,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "This is Lucy speaking.",
+      "difficulty": 1,
+      "explanation": "电话中自报身份可用“This is … speaking.”；其余三项分别表示找人、稍候和询问活动，不能说明自己是Lucy。",
+      "knowledge_point": "This is Jenny speaking.",
+      "options": [
+        "May I speak to Lucy?",
+        "Hold on, please.",
+        "This is Lucy speaking.",
+        "What are you doing?"
+      ],
+      "question": "Lucy打电话时想先说明“我是Lucy”。她应该说什么？",
+      "type": "choice",
+      "id": 79001,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "Hold on表示稍候；为运动员加油可用Come on，二者不能混淆。",
+      "knowledge_point": "This is Jenny speaking.",
+      "options": [],
+      "question": "判断正误：电话用语“Hold on, please.”的意思是“请加油”。",
+      "type": "true_false",
+      "id": 79002,
+      "score": 10
+    },
+    {
+      "answer": "I’m dancing.",
+      "difficulty": 1,
+      "explanation": "dancing表示正在跳舞；其余选项分别表示唱歌、打篮球和写邮件。",
+      "knowledge_point": "I’m writing an email.",
+      "options": [
+        "I’m singing.",
+        "I’m playing basketball.",
+        "I’m writing an email.",
+        "I’m dancing."
+      ],
+      "question": "朋友问你正在做什么。你正在跳舞，应该怎样回答？",
+      "type": "choice",
+      "id": 79003,
+      "score": 10
+    },
+    {
+      "answer": "He’s doing the high jump.",
+      "difficulty": 2,
+      "explanation": "男孩用He’s，跳高用doing the high jump；跳远是doing the long jump。",
+      "knowledge_point": "Guo Yang is running.",
+      "options": [
+        "She’s doing the long jump.",
+        "He’s doing the long jump.",
+        "She’s doing the high jump.",
+        "He’s doing the high jump."
+      ],
+      "question": "一名男孩正在参加跳高比赛。哪句话准确描述他的活动？",
+      "type": "choice",
+      "id": 79004,
+      "score": 10
+    },
+    {
+      "answer": "milk",
+      "difficulty": 2,
+      "explanation": "milk中的m与room中的m都发/m/；其余三个单词没有这个辅音。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "ten",
+        "milk",
+        "six",
+        "nose"
+      ],
+      "question": "room中的字母m发/m/。下面哪个单词也含有这个辅音？",
+      "type": "choice",
+      "id": 79005,
+      "score": 10
+    },
+    {
+      "answer": "森林没有倒下。",
+      "difficulty": 2,
+      "explanation": "not表示否定；树枝掉落不等于森林倒下，句中也没有动物获胜或写邮件的信息。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "森林已经倒下。",
+        "森林没有倒下。",
+        "动物赢得了比赛。",
+        "动物正在写邮件。"
+      ],
+      "question": "故事结尾说：“It’s just a branch. The forest is not falling.” 其中第二句说明什么？",
+      "type": "choice",
+      "id": 79006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

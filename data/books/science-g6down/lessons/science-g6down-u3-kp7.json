@@ -1,0 +1,97 @@
+{
+  "id": "science-g6down-u3-kp7",
+  "title": "日食的成因",
+  "bookId": "science-g6down",
+  "unitNumber": 3,
+  "unitTitle": "宇宙",
+  "kpIndex": 6,
+  "kpTotal": 9,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "日食发生时，月球运行到太阳和地球之间，挡住了部分或全部太阳光。",
+      "knowledge_point": "日食的成因",
+      "options": [],
+      "question": "日食发生时，月球运行到了地球和太阳的中间。",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "初一",
+      "difficulty": 2,
+      "explanation": "日食可能发生在农历初一前后，因为这时月球位于太阳和地球之间。不过并非每个农历初一都会发生日食。",
+      "knowledge_point": "日食的成因",
+      "options": [
+        "初一",
+        "初七",
+        "十五",
+        "二十二"
+      ],
+      "question": "日食一般发生在农历的什么时候？",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "影子",
+      "difficulty": 1,
+      "explanation": "月球挡住太阳光后，月球的影子落到地球表面，影子范围内的人可能看到日食。",
+      "knowledge_point": "日食的成因",
+      "options": [],
+      "question": "日食发生时，月球的（___）投影在地球表面。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 21
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "日食发生时，月球在太阳和地球之间，挡住太阳光。",
+      "knowledge_point": "日食的成因",
+      "options": [
+        "太阳—月球—地球",
+        "太阳—地球—月球",
+        "地球—太阳—月球",
+        "月球—地球—太阳"
+      ],
+      "question": "日食发生时，太阳、月球和地球大致排成怎样的顺序？",
+      "score": 3,
+      "type": "choice",
+      "id": 46
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "日食通常发生在农历初一前后，但月球轨道与地球绕太阳公转的轨道面有倾角，因此并不是每个农历初一都会发生日食。",
+      "knowledge_point": "日食的成因",
+      "options": [],
+      "question": "每逢农历初一，地球上都会发生日食。",
+      "score": 3,
+      "type": "true_false",
+      "id": 47
+    },
+    {
+      "answer": "月球",
+      "difficulty": 2,
+      "explanation": "日食是月球挡住太阳光造成的；月食则是地球挡住太阳光，地球的影子落到月球上。",
+      "knowledge_point": "日食的成因",
+      "options": [],
+      "question": "日食时，挡住太阳光并使影子落到地球上的天体是（___）。",
+      "score": 4,
+      "type": "fill_blank_text",
+      "id": 48
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "误以为每逢农历初一都会发生日食；月球轨道与地球公转轨道有倾角，只有太阳、月球和地球接近一条直线时才会发生日食。",
+      "把日食和月食的成因弄混：日食时月球在太阳和地球之间；月食时地球在太阳和月球之间。"
+    ],
+    "core_concept": "日食发生时，月球运行到太阳和地球之间，月球挡住了部分或全部太阳光，月球的影子落到地球表面，处于影子范围内的人就会看到日食。",
+    "key_formula": "日食时的位置关系：太阳—月球—地球；月球影子落在地球上。",
+    "point": "日食的成因",
+    "tips": "可以用手电筒、大小不同的球和屏幕模拟日食：手电筒代表太阳，小球代表月球，屏幕代表地球。观察小球挡光后，影子落在屏幕上的现象。"
+  }
+}

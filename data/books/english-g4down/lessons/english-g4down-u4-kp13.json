@@ -1,0 +1,107 @@
+{
+  "id": "english-g4down-u4-kp13",
+  "title": "动物词汇",
+  "bookId": "english-g4down",
+  "unitNumber": 4,
+  "unitTitle": "At the farm",
+  "kpIndex": 12,
+  "kpTotal": 19,
+  "questions": [
+    {
+      "answer": "cows",
+      "difficulty": 1,
+      "explanation": "奶牛提供牛奶，cow 的复数形式是 cows。",
+      "knowledge_point": "动物词汇",
+      "options": [
+        "hens",
+        "ducks",
+        "cows",
+        "horses"
+      ],
+      "question": "They are ________. They provide milk.",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "cow",
+      "difficulty": 2,
+      "explanation": "黑白相间的动物通常指奶牛，英文是 cow。",
+      "knowledge_point": "动物词汇",
+      "options": [],
+      "question": "I like the black and white animal. It's a ___.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 18
+    },
+    {
+      "answer": "hen",
+      "difficulty": 1,
+      "explanation": "母鸡的英文是 hen；hens 是复数形式。",
+      "knowledge_point": "动物词汇",
+      "options": [
+        "hen",
+        "duck",
+        "horse",
+        "sheep"
+      ],
+      "question": "Which animal is a female chicken?",
+      "score": 5,
+      "type": "choice",
+      "id": 81
+    },
+    {
+      "answer": "ducks",
+      "difficulty": 1,
+      "explanation": "鸭子的英文是 duck，复数形式是 ducks。",
+      "knowledge_point": "动物词汇",
+      "options": [
+        "horses",
+        "ducks",
+        "cows",
+        "hens"
+      ],
+      "question": "The ________ can swim in the pond.",
+      "score": 5,
+      "type": "choice",
+      "id": 82
+    },
+    {
+      "answer": "horse",
+      "difficulty": 1,
+      "explanation": "马的英文是 horse。",
+      "knowledge_point": "动物词汇",
+      "options": [],
+      "question": "A large farm animal that people can ride is a ____.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 83
+    },
+    {
+      "answer": "sheep",
+      "difficulty": 2,
+      "explanation": "绵羊的英文是 sheep，它的单数和复数形式相同。",
+      "knowledge_point": "动物词汇",
+      "options": [
+        "sheep",
+        "hens",
+        "ducks",
+        "cows"
+      ],
+      "question": "Which animal has wool?",
+      "score": 5,
+      "type": "choice",
+      "id": 84
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把相似动物名称混淆，如 hen（母鸡）和 duck（鸭子）。",
+      "注意动物名称的单数和复数形式，如 cow/cows、horse/horses。"
+    ],
+    "core_concept": "学习常见动物的英文名称，并结合外形、叫声或用途辨认动物。",
+    "key_formula": "单数：a/an + 动物名称；复数：动物名称 + s（如 a cow → cows）。",
+    "point": "动物词汇",
+    "tips": "看到动物图片或描述时，先找关键词：provide milk（提供牛奶）常对应 cow；lay eggs（下蛋）常对应 hen；black and white（黑白相间）可能对应 cow。"
+  }
+}

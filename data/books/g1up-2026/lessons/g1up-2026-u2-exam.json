@@ -1,0 +1,103 @@
+{
+  "id": "g1up-2026-u2-exam",
+  "title": "第 2 单元挑战",
+  "bookId": "g1up-2026",
+  "unitNumber": 2,
+  "unitTitle": "6～10的认识和加、减法",
+  "kpIndex": 6,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "10",
+      "difficulty": 1,
+      "explanation": "6后面接着数4个数：7、8、9、10，最后数到10。",
+      "knowledge_point": "掌握有关数的顺序和大小比较",
+      "options": [
+        "9",
+        "7",
+        "10",
+        "8"
+      ],
+      "question": "先说6，再接着往后数4个数。最后数到几？",
+      "type": "choice",
+      "id": 29001,
+      "score": 10
+    },
+    {
+      "answer": "7",
+      "difficulty": 1,
+      "explanation": "3和4合起来是7。",
+      "knowledge_point": "理解6～10各数的组成与分解",
+      "options": [
+        "9",
+        "8",
+        "6",
+        "7"
+      ],
+      "question": "3和4合起来是几？",
+      "type": "choice",
+      "id": 29002,
+      "score": 10
+    },
+    {
+      "answer": "8",
+      "difficulty": 1,
+      "explanation": "求两部分合起来有多少，用加法：5＋3＝8。",
+      "knowledge_point": "理解加法、减法及相关数量关系",
+      "options": [
+        "7",
+        "9",
+        "6",
+        "8"
+      ],
+      "question": "桌上只有左边的5个苹果和右边的3个苹果。桌上一共有几个苹果？",
+      "type": "choice",
+      "id": 29003,
+      "score": 10
+    },
+    {
+      "answer": "2",
+      "difficulty": 1,
+      "explanation": "9可以分成7和2，所以9－7＝2。",
+      "knowledge_point": "进行10以内加减法计算",
+      "options": [],
+      "question": "9－7＝？",
+      "type": "calculation",
+      "id": 29004,
+      "score": 10
+    },
+    {
+      "answer": "6",
+      "difficulty": 1,
+      "explanation": "送出2张后，剩下8－2＝6张。",
+      "knowledge_point": "用10以内加减法解决简单实际问题",
+      "options": [
+        "7",
+        "5",
+        "6",
+        "8"
+      ],
+      "question": "小林有8张贴纸，送给朋友2张。小林还剩几张贴纸？",
+      "type": "choice",
+      "id": 29005,
+      "score": 10
+    },
+    {
+      "answer": "●●●●● ●●●●",
+      "difficulty": 1,
+      "explanation": "5个点和4个点合起来是9个点，表示数量9。",
+      "knowledge_point": "认识6～10并用多种方式表示数量",
+      "options": [
+        "●●●●● ●",
+        "●●●●● ●●",
+        "●●●●● ●●●●",
+        "●●●●● ●●●"
+      ],
+      "question": "下面哪一组点表示数量9？",
+      "type": "choice",
+      "id": 29006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

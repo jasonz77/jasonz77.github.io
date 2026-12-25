@@ -1,0 +1,106 @@
+{
+  "id": "english-g6down-u5-kp10",
+  "title": "职业词汇",
+  "bookId": "english-g6down",
+  "unitNumber": 5,
+  "unitTitle": "Recycle & Review",
+  "kpIndex": 9,
+  "kpTotal": 15,
+  "questions": [
+    {
+      "answer": "astronaut",
+      "difficulty": 1,
+      "explanation": "喜欢星星并想探索太空的人可能想成为宇航员，英文是 astronaut。astronaut 的发音以元音音素开头，所以前面用 an。",
+      "knowledge_point": "职业词汇",
+      "options": [
+        "postman",
+        "astronaut",
+        "worker",
+        "doctor"
+      ],
+      "question": "Mike likes stars. He wants to be an ____.",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "doctor",
+      "difficulty": 1,
+      "explanation": "医生给病人看病。句中说 Lily 想帮助生病的人，因此应选 doctor。",
+      "knowledge_point": "职业词汇",
+      "options": [
+        "doctor",
+        "farmer",
+        "pilot",
+        "postman"
+      ],
+      "question": "Lily wants to help sick people. She wants to be a ____.",
+      "score": 5,
+      "type": "choice",
+      "id": 61
+    },
+    {
+      "answer": "farmer",
+      "difficulty": 1,
+      "explanation": "农民从事种植或养殖工作。句中提到 Tom 在田里种蔬菜，因此他是一名 farmer。",
+      "knowledge_point": "职业词汇",
+      "options": [
+        "teacher",
+        "farmer",
+        "worker",
+        "astronaut"
+      ],
+      "question": "Tom grows vegetables in the field. He is a ____.",
+      "score": 5,
+      "type": "choice",
+      "id": 62
+    },
+    {
+      "answer": "True",
+      "difficulty": 1,
+      "explanation": "teacher 的意思是“教师”，所以这句话正确。",
+      "knowledge_point": "职业词汇",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "A teacher teaches students.（教师教学生。）",
+      "score": 5,
+      "type": "true_false",
+      "id": 63
+    },
+    {
+      "answer": "pilot",
+      "difficulty": 2,
+      "explanation": "驾驶飞机的人是飞行员，英文是 pilot。句中使用 a pilot，冠词用法正确。",
+      "knowledge_point": "职业词汇",
+      "options": [],
+      "question": "A person who flies a plane is a ____.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 64
+    },
+    {
+      "answer": "postman",
+      "difficulty": 2,
+      "explanation": "邮递员负责投递信件和邮件，英文是 postman。注意拼写是 postman。",
+      "knowledge_point": "职业词汇",
+      "options": [],
+      "question": "A ____ brings letters to people's homes.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 65
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把职业词汇的中文意思和英文单词混淆，或记错拼写。",
+      "只看职业名称，不结合句意判断职业是否合适。",
+      "使用 a 或 an 时忽略单词的发音，例如 astronaut 前用 an。"
+    ],
+    "core_concept": "学习常见职业名称及其含义，并根据人物的兴趣、工作内容或句子线索选择合适的职业词汇。",
+    "key_formula": "职业词汇选择：理解句意和线索 → 判断对应职业 → 检查拼写及冠词。发音以元音音素开头的单数可数名词前通常用 an，如 an astronaut；其他情况通常用 a，如 a doctor。",
+    "point": "职业词汇",
+    "tips": "可以把职业与典型工作或线索配对记忆：doctor—看病，teacher—教书，farmer—种植或养殖，pilot—驾驶飞机，astronaut—太空探索。遇到填空题时，先读懂整句话，再选择最符合语境的职业。"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": "english-g5down-u2-kp2",
+  "title": "询问并表达最喜欢的季节及原因",
+  "bookId": "english-g5down",
+  "unitNumber": 2,
+  "unitTitle": "My favourite season",
+  "kpIndex": 1,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "玩雪通常是在冬天（winter），而不是夏天（summer）。",
+      "knowledge_point": "询问并表达最喜欢的季节及原因",
+      "options": [],
+      "question": "因为喜欢玩雪，所以喜欢夏天的表达是正确的。",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "because",
+      "difficulty": 2,
+      "explanation": "because表示“因为”，用来说明喜欢夏天的原因。",
+      "knowledge_point": "询问并表达最喜欢的季节及原因",
+      "options": [
+        "but",
+        "and",
+        "because",
+        "so"
+      ],
+      "question": "I like summer ________ I can go swimming.",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "like",
+      "difficulty": 2,
+      "explanation": "一般现在时的特殊疑问句中，does后面的动词用原形。",
+      "knowledge_point": "询问并表达最喜欢的季节及原因",
+      "options": [
+        "likes",
+        "like",
+        "liked",
+        "liking"
+      ],
+      "question": "Which season does she ________ best?",
+      "score": 5,
+      "type": "choice",
+      "id": 11
+    },
+    {
+      "answer": "Me too",
+      "difficulty": 3,
+      "explanation": "对方说“I like winter best.”，用“Me too.”表示“我也最喜欢冬天”。",
+      "knowledge_point": "询问并表达最喜欢的季节及原因",
+      "options": [
+        "Me too",
+        "Me neither",
+        "Yes",
+        "No"
+      ],
+      "question": "— I like winter best.\n— ________.",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "because",
+      "difficulty": 2,
+      "explanation": "because引出喜欢春天的原因，意为“因为天气很好看”。",
+      "knowledge_point": "询问并表达最喜欢的季节及原因",
+      "options": [],
+      "question": "I like spring ________ the weather is pretty.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 18
+    },
+    {
+      "answer": "Which season do you like best?",
+      "difficulty": 2,
+      "explanation": "询问对方最喜欢哪个季节，句型是“Which season do you like best?”；一般现在时疑问句中需要用助动词do。",
+      "knowledge_point": "询问并表达最喜欢的季节及原因",
+      "options": [
+        "Which",
+        "season",
+        "do",
+        "you",
+        "like",
+        "best",
+        "？"
+      ],
+      "question": "连词成句：[Which, season, do, you, like, best, ?]",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "询问最喜欢哪个季节时，常用句型是“Which season do you like best?”，不要漏掉season或best。",
+      "does后面的动词用原形，如“Which season does she like best?”。",
+      "说明原因时用because连接原因，如“I like spring because the weather is warm.”。",
+      "Me too表示“我也一样”，用于赞同肯定的说法。"
+    ],
+    "core_concept": "学习询问和表达最喜欢的季节，并用because说明喜欢的原因。",
+    "key_formula": "询问：Which season do you like best? / Which season does he or she like best? 回答：I like + 季节 + best because + 原因。",
+    "point": "询问并表达最喜欢的季节及原因",
+    "tips": "回答时可以先说最喜欢的季节，再补充具体原因，例如天气、活动或节日。表达“我也喜欢”时可以说“Me too.”。"
+  }
+}

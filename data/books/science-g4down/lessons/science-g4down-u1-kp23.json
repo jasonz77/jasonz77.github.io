@@ -1,0 +1,93 @@
+{
+  "id": "science-g4down-u1-kp23",
+  "title": "雄蕊的结构",
+  "bookId": "science-g4down",
+  "unitNumber": 1,
+  "unitTitle": "植物的生长变化",
+  "kpIndex": 22,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "5",
+      "difficulty": 3,
+      "explanation": "凤仙花通常有5枚雄蕊。不同植物的雄蕊数量可能不同。",
+      "knowledge_point": "雄蕊的结构",
+      "options": [],
+      "question": "凤仙花的一朵花中，通常有（）枚雄蕊。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 20
+    },
+    {
+      "answer": "花药和花丝",
+      "difficulty": 1,
+      "explanation": "雄蕊通常由花药和花丝两部分组成。",
+      "knowledge_point": "雄蕊的结构",
+      "options": [],
+      "question": "雄蕊通常由（）和（）组成。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 136
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "花药位于花丝顶端，里面有花粉；花丝主要起支撑花药的作用。",
+      "knowledge_point": "雄蕊的结构",
+      "options": [
+        "A. 花丝",
+        "B. 花药",
+        "C. 花瓣",
+        "D. 萼片"
+      ],
+      "question": "雄蕊中，通常含有花粉的部分是（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 137
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "花丝通常细长，能够支撑顶端的花药。",
+      "knowledge_point": "雄蕊的结构",
+      "options": [],
+      "question": "花丝的作用之一是支撑花药。",
+      "score": 5,
+      "type": "true_false",
+      "id": 138
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "花药是雄蕊的一部分，通常位于花丝顶端；花瓣不是雄蕊的组成部分。",
+      "knowledge_point": "雄蕊的结构",
+      "options": [],
+      "question": "花瓣和花药都是雄蕊的组成部分。",
+      "score": 5,
+      "type": "true_false",
+      "id": 139
+    },
+    {
+      "answer": "花粉",
+      "difficulty": 2,
+      "explanation": "花药里有花粉，花粉是植物繁殖过程中重要的结构。",
+      "knowledge_point": "雄蕊的结构",
+      "options": [],
+      "question": "花药里通常有（）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 140
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把花丝和花药的作用弄反。",
+      "认为雄蕊只有一个部分；雄蕊通常由花药和花丝组成。",
+      "把雄蕊误认为雌蕊。"
+    ],
+    "core_concept": "雄蕊是花的雄性生殖结构，通常由花药和花丝组成。花丝支撑花药，花药里有花粉。不同植物的雄蕊数量可能不同。",
+    "key_formula": "雄蕊 = 花药 + 花丝",
+    "point": "雄蕊的结构",
+    "tips": "观察花时，可以先找细长的花丝，再看花丝顶端的花药。花药常能看到或摸到花粉；观察后要洗手，不要随意品尝植物。"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "id": "chinese-g4down-u2-kp14",
+  "title": "科学常识",
+  "bookId": "chinese-g4down",
+  "unitNumber": 2,
+  "unitTitle": "自然奥秘与科技奇观",
+  "kpIndex": 13,
+  "kpTotal": 15,
+  "questions": [
+    {
+      "answer": "A-3，B-1，C-2，D-4",
+      "difficulty": 2,
+      "explanation": "琥珀是由古代树脂形成的化石；纳米是长度单位；恐龙是曾生活在地球上的动物；月球是地球的天然卫星。",
+      "knowledge_point": "科学常识",
+      "options": [
+        "琥珀",
+        "纳米",
+        "恐龙",
+        "月球",
+        "极小的长度单位",
+        "古代动物",
+        "由古代树脂形成的化石",
+        "地球的天然卫星"
+      ],
+      "question": "请将下列科学概念与对应特征相连：A.琥珀，B.纳米，C.恐龙，D.月球；1.极小的长度单位，2.古代动物，3.由古代树脂形成的化石，4.地球的天然卫星。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 21
+    },
+    {
+      "answer": "长度",
+      "difficulty": 1,
+      "explanation": "纳米是长度单位，1纳米等于十亿分之一米。",
+      "knowledge_point": "科学常识",
+      "options": [],
+      "question": "纳米是表示________的单位。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 81
+    },
+    {
+      "answer": "地球的天然卫星",
+      "difficulty": 1,
+      "explanation": "月球绕着地球运行，是地球的天然卫星。",
+      "knowledge_point": "科学常识",
+      "options": [],
+      "question": "月球是________。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 82
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "琥珀常由古代树脂经过漫长时间形成，属于化石的一种。",
+      "knowledge_point": "科学常识",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "琥珀可以由古代树脂经过漫长时间形成。",
+      "score": 2,
+      "type": "true_false",
+      "id": 83
+    },
+    {
+      "answer": "古代动物",
+      "difficulty": 1,
+      "explanation": "恐龙是曾生活在地球上的动物，不是长度单位或天体。",
+      "knowledge_point": "科学常识",
+      "options": [],
+      "question": "恐龙属于曾经生活在地球上的________。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 84
+    },
+    {
+      "answer": "C",
+      "difficulty": 2,
+      "explanation": "纳米是长度单位，不是物质；月球是天体，恐龙是动物。琥珀则是由古代树脂形成的化石。",
+      "knowledge_point": "科学常识",
+      "options": [
+        "琥珀",
+        "纳米",
+        "恐龙",
+        "月球"
+      ],
+      "question": "下面哪一项是长度单位？A.琥珀　B.恐龙　C.纳米　D.月球",
+      "score": 2,
+      "type": "choice",
+      "id": 85
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把琥珀说成普通的透明石头，忽略它是由古代树脂形成的化石。",
+      "误以为纳米是一种物质；纳米是表示长度的单位。",
+      "把月球说成行星；月球是地球的天然卫星。"
+    ],
+    "core_concept": "科学常识帮助我们认识自然现象、生命和科技概念。了解一些基本概念，能帮助我们准确地观察和描述周围的世界。",
+    "key_formula": "1纳米 = 十亿分之一米。",
+    "point": "科学常识",
+    "tips": "记忆时可以抓住关键词：琥珀—树脂化石，纳米—长度单位，恐龙—古代动物，月球—地球的卫星。"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "english-g3up-u6-kp22",
+  "title": "指示代词",
+  "bookId": "english-g3up",
+  "unitNumber": 6,
+  "unitTitle": "Happy birthday!",
+  "kpIndex": 21,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "this",
+      "difficulty": 2,
+      "explanation": "cake 是单数，且句中 here 表示蛋糕在近处，所以用 this。句子意为“我们吃这个蛋糕吧”。",
+      "knowledge_point": "指示代词",
+      "options": [],
+      "question": "Let's eat ___ cake here.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 19
+    },
+    {
+      "answer": "Those",
+      "difficulty": 2,
+      "explanation": "birds 是复数，且 far away 表示鸟在远处，所以用 those。句子意为“那些鸟飞得很高”。",
+      "knowledge_point": "指示代词",
+      "options": [],
+      "question": "___ birds far away can fly high.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 132
+    },
+    {
+      "answer": "These",
+      "difficulty": 2,
+      "explanation": "apples 是复数，且 in my bag 表示苹果在身边，所以用 these。句子意为“这些苹果在我的包里”。",
+      "knowledge_point": "指示代词",
+      "options": [],
+      "question": "___ apples in my bag are red.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 133
+    },
+    {
+      "answer": "That",
+      "difficulty": 1,
+      "explanation": "desk 是单数，且 over there 表示桌子在远处，所以用 that。句子意为“那张桌子是新的”。",
+      "knowledge_point": "指示代词",
+      "options": [],
+      "question": "___ desk over there is new.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 134
+    },
+    {
+      "answer": "This",
+      "difficulty": 1,
+      "explanation": "this 指近处的一个人或物。句子意为“这是我的铅笔”。",
+      "knowledge_point": "指示代词",
+      "options": [],
+      "question": "___ is my pencil.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 135
+    },
+    {
+      "answer": "these",
+      "difficulty": 2,
+      "explanation": "句中的 books 是复数，而且就在说话人旁边，所以应把单数 this 改为复数近指代词 these。",
+      "knowledge_point": "指示代词",
+      "options": [],
+      "question": "改正句子中的错误：This books are mine.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 136
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 this 和 that 混淆：this 指较近的人或物，that 指较远的人或物。",
+      "把 these 和 those 混淆：these 指较近的多个，those 指较远的多个。",
+      "指示代词后面有名词时，忘记让代词与名词的单复数一致。"
+    ],
+    "core_concept": "指示代词用来指明人或物。this（这个）和 that（那个）指一个人或物；these（这些）和 those（那些）指多个。通常，this 和 these 指较近的人或物，that 和 those 指较远的人或物。",
+    "key_formula": "近处：this + 单数名词；these + 复数名词。远处：that + 单数名词；those + 复数名词。",
+    "point": "指示代词",
+    "tips": "先判断所指的人或物是近还是远，再判断是一个还是多个。指示代词也可以单独使用，例如：This is my book.（这是我的书。）"
+  }
+}

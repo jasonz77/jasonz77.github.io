@@ -1,0 +1,113 @@
+{
+  "id": "english-g3up-2026-u4-kp1",
+  "title": "水果喜好与一般疑问句",
+  "bookId": "english-g3up-2026",
+  "unitNumber": 4,
+  "unitTitle": "Plants around us",
+  "kpIndex": 0,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "Yes, I do.",
+      "difficulty": 1,
+      "explanation": "题干明确要求肯定回答；以Do开头的喜好问句用“Yes, I do.”作肯定回答。",
+      "knowledge_point": "水果喜好与一般疑问句",
+      "options": [
+        "No, I am not.",
+        "Yes, I do.",
+        "Yes, I am.",
+        "No, I don't."
+      ],
+      "question": "你喜欢苹果。补全对话：A: Do you like apples? B: ____",
+      "type": "choice",
+      "id": 40001,
+      "score": 10
+    },
+    {
+      "answer": "No, I don't.",
+      "difficulty": 1,
+      "explanation": "题干明确说你不喜欢橙子，因此应作否定回答“No, I don't.”；喜欢葡萄本身不能证明不喜欢橙子。",
+      "knowledge_point": "水果喜好与一般疑问句",
+      "options": [
+        "Yes, I do.",
+        "No, I don't.",
+        "No, I am not.",
+        "Yes, I am."
+      ],
+      "question": "你不喜欢橙子，但喜欢葡萄。补全对话：A: Do you like oranges? B: ____ I like grapes.",
+      "type": "choice",
+      "id": 40002,
+      "score": 10
+    },
+    {
+      "answer": "Do you like bananas?",
+      "difficulty": 1,
+      "explanation": "标准的一般疑问句用“Do you like ...?”；Do后面的like用原形，不加s。",
+      "knowledge_point": "水果喜好与一般疑问句",
+      "options": [
+        "Are you like bananas?",
+        "Does you like bananas?",
+        "Do you likes bananas?",
+        "Do you like bananas?"
+      ],
+      "question": "哪一句是询问“你喜欢香蕉吗？”的正确一般疑问句？",
+      "type": "choice",
+      "id": 40003,
+      "score": 10
+    },
+    {
+      "answer": "grapes",
+      "difficulty": 1,
+      "explanation": "B明确说“I like grapes.”，意思是“我喜欢葡萄”。",
+      "knowledge_point": "水果喜好与一般疑问句",
+      "options": [
+        "oranges",
+        "apples",
+        "bananas",
+        "grapes"
+      ],
+      "question": "阅读对话：A: Do you like apples? B: No, I don't. I like grapes. B明确说自己喜欢哪一种水果？",
+      "type": "choice",
+      "id": 40004,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "以Do开头的喜好问句可以用“Yes, I do.”作肯定回答。",
+      "knowledge_point": "水果喜好与一般疑问句",
+      "options": [],
+      "question": "“Do you like bananas?”可以用“Yes, I do.”作肯定回答。对还是错？",
+      "type": "true_false",
+      "id": 40005,
+      "score": 10
+    },
+    {
+      "answer": "Do you like oranges? No, I don't. I like apples.",
+      "difficulty": 2,
+      "explanation": "正确对话先用Do提问，再用“No, I don't.”表示不喜欢橙子，最后用“I like apples.”说明喜欢苹果。",
+      "knowledge_point": "水果喜好与一般疑问句",
+      "options": [
+        "Do you likes oranges? No, I don't. I like apples.",
+        "Are you like oranges? No, I am not. I like apples.",
+        "Do you like oranges? No, I don't. I like apples.",
+        "Do you like oranges? Yes, I do. I like apples."
+      ],
+      "question": "哪组对话语法正确，并表达“询问是否喜欢橙子；回答不喜欢橙子，但喜欢苹果”？每项依次为问句和回答。",
+      "type": "choice",
+      "id": 40006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "用“Yes, I am.”回答以Do开头的喜好问句。",
+      "把否定回答写成“No, I do.”或“Yes, I don't.”。",
+      "仅凭某人喜欢一种水果，就推断此人不喜欢另一种水果。"
+    ],
+    "core_concept": "用“Do you like ...?”询问对方是否喜欢某种水果。肯定回答用“Yes, I do.”，否定回答用“No, I don't.”，还可以补充自己喜欢的水果。",
+    "key_formula": "Do you like apples? Yes, I do. / No, I don't. I like bananas.",
+    "point": "水果喜好与一般疑问句",
+    "tips": "问句用Do，简短回答用do或don't。谈论一般的水果喜好时，可使用apples、bananas、grapes、oranges等复数形式。"
+  }
+}

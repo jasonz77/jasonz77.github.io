@@ -1,0 +1,96 @@
+{
+  "id": "science-g5up-u2-kp21",
+  "title": "岩层断裂",
+  "bookId": "science-g5up",
+  "unitNumber": 2,
+  "unitTitle": "地球表面的变化",
+  "kpIndex": 20,
+  "kpTotal": 27,
+  "questions": [
+    {
+      "answer": "高山",
+      "difficulty": 1,
+      "explanation": "板块相互挤压会使地表岩层隆起，形成山地。岩层受力后也可能弯曲或断裂，具体结果与岩层和受力情况有关。",
+      "knowledge_point": "岩层断裂",
+      "options": [
+        "大海",
+        "大峡谷",
+        "高山",
+        "裂谷"
+      ],
+      "question": "两个板块相互挤压，可能使地表形成的突出地形是（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 17
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "当岩层受力超过其承受能力时可能发生破裂；断裂面两侧岩层若有相对移动，就形成断层。",
+      "knowledge_point": "岩层断裂",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "岩层受到很大的力时可能发生断裂。",
+      "score": 5,
+      "type": "true_false",
+      "id": 128
+    },
+    {
+      "answer": "断层",
+      "difficulty": 2,
+      "explanation": "断裂面两侧的岩层发生相对移动，这种构造叫作断层。",
+      "knowledge_point": "岩层断裂",
+      "options": [],
+      "question": "岩层断裂后，断裂面两侧的岩层发生相对移动，形成了______。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 129
+    },
+    {
+      "answer": "破裂",
+      "difficulty": 1,
+      "explanation": "岩层断裂的关键是岩层发生破裂；岩层弯曲但没有破裂，不属于断裂。",
+      "knowledge_point": "岩层断裂",
+      "options": [],
+      "question": "岩层断裂是指岩层发生______。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 130
+    },
+    {
+      "answer": "岩层断裂后，断裂面两侧岩层发生了相对移动",
+      "difficulty": 2,
+      "explanation": "断层的判定要看断裂面两侧的岩层是否发生相对移动，而不只是看到岩层有裂缝。",
+      "knowledge_point": "岩层断裂",
+      "options": [],
+      "question": "什么情况下，岩层断裂会形成断层？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 131
+    },
+    {
+      "answer": "岩层受力发生破裂，断裂面两侧岩层相对移动",
+      "difficulty": 3,
+      "explanation": "地壳运动使岩层受到挤压、拉伸或剪切；岩层破裂后，如果断裂面两侧发生相对移动，就形成断层。",
+      "knowledge_point": "岩层断裂",
+      "options": [],
+      "question": "简要说明断层是怎样形成的。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 132
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把岩层断裂和岩层弯曲混为一谈：断裂是岩层发生破裂，弯曲则是岩层连续变形。",
+      "认为岩层断裂一定会形成深谷；断层两侧岩层相对运动，可能形成断崖、山地或谷地等地形。",
+      "把板块挤压形成高山与岩层断裂的成因混为一谈；挤压既可能使岩层褶皱隆起，也可能使岩层断裂并错动。"
+    ],
+    "core_concept": "地壳运动会使岩层受到挤压、拉伸或剪切。当作用力超过岩层承受能力时，岩层会破裂；破裂面两侧的岩层若发生相对移动，就形成断层。断层运动可能造成地表的高低变化，也可能引发地震。",
+    "key_formula": "岩层受力超过承受能力 → 发生断裂；断裂两侧岩层相对移动 → 形成断层",
+    "point": "岩层断裂",
+    "tips": "可以用叠放的纸板或软垫模拟岩层：慢慢推挤时观察弯曲，继续施力时观察破裂和错动。模型只能帮助理解现象，不能完全代表真实的地壳运动。"
+  }
+}

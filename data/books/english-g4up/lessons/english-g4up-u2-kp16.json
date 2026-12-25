@@ -1,0 +1,107 @@
+{
+  "id": "english-g4up-u2-kp16",
+  "title": "数词词义",
+  "bookId": "english-g4up",
+  "unitNumber": 2,
+  "unitTitle": "My schoolbag",
+  "kpIndex": 15,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "four",
+      "difficulty": 1,
+      "explanation": "数字顺序是 one（一）、two（二）、three（三）、four（四）、five（五），所以空格填 four。",
+      "knowledge_point": "数词词义",
+      "options": [
+        "five",
+        "four",
+        "six",
+        "ten"
+      ],
+      "question": "one, two, three, ______ , five.",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "three",
+      "difficulty": 1,
+      "explanation": "Three 表示数字3，two 表示数字2。",
+      "knowledge_point": "数词词义",
+      "options": [
+        "three",
+        "four",
+        "five",
+        "six"
+      ],
+      "question": "Which word means 数字3?",
+      "score": 5,
+      "type": "choice",
+      "id": 99
+    },
+    {
+      "answer": "eight",
+      "difficulty": 1,
+      "explanation": "seven（七）之后是 eight（八），再之后是 nine（九）。",
+      "knowledge_point": "数词词义",
+      "options": [
+        "six",
+        "seven",
+        "eight",
+        "nine"
+      ],
+      "question": "seven, ______, nine.",
+      "score": 5,
+      "type": "choice",
+      "id": 100
+    },
+    {
+      "answer": "two",
+      "difficulty": 1,
+      "explanation": "Two 表示数字2。图中有两只猫，所以应填 two。",
+      "knowledge_point": "数词词义",
+      "options": [],
+      "question": "There are ______ cats: 🐈 🐈",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 101
+    },
+    {
+      "answer": "five",
+      "difficulty": 1,
+      "explanation": "Four 表示4，five 表示5，因此数字4的英文是 five。",
+      "knowledge_point": "数词词义",
+      "options": [],
+      "question": "数字5用英语怎么说？______",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 102
+    },
+    {
+      "answer": "ten",
+      "difficulty": 2,
+      "explanation": "从1数到10，最后一个数词是 ten，表示数字10。",
+      "knowledge_point": "数词词义",
+      "options": [
+        "eight",
+        "nine",
+        "ten",
+        "seven"
+      ],
+      "question": "Which word means 数字10?",
+      "score": 5,
+      "type": "choice",
+      "id": 103
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把数字的英文单词拼写混淆，例如把 four 写成 five。",
+      "只记数字顺序，却不理解数词表示的数量。"
+    ],
+    "core_concept": "数词表示数量或顺序。本课重点认识并正确拼写常见基数词，如 one（一）、two（二）、three（三）、four（四）、five（五）、six（六）、seven（七）、eight（八）、nine（九）、ten（十）。",
+    "key_formula": "基数词表示“多少”：one book（一册书）；按顺序数数时，常见顺序为 one, two, three, four, five, six, seven, eight, nine, ten。",
+    "point": "数词词义",
+    "tips": "用实物或手指边数边说，帮助记住数词的含义和顺序；注意 four、five、eight 等单词的拼写。"
+  }
+}

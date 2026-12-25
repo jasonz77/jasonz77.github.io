@@ -1,0 +1,117 @@
+{
+  "id": "english-g4up-u6-kp10",
+  "title": "职业词汇辨析",
+  "bookId": "english-g4up",
+  "unitNumber": 6,
+  "unitTitle": "Meet my family!",
+  "kpIndex": 9,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "farmer",
+      "difficulty": 1,
+      "explanation": "在农场（farm）工作的人是农民（farmer）。",
+      "knowledge_point": "职业词汇辨析",
+      "options": [
+        "driver",
+        "nurse",
+        "farmer",
+        "doctor"
+      ],
+      "question": "He works on a farm. He is a ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "nurse",
+      "difficulty": 1,
+      "explanation": "句子说她在医院工作；选项中 nurse（护士）符合这一线索。",
+      "knowledge_point": "职业词汇辨析",
+      "options": [
+        "farmer",
+        "cook",
+        "nurse",
+        "driver"
+      ],
+      "question": "She works in a hospital. She is a ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 12
+    },
+    {
+      "answer": "driver",
+      "difficulty": 1,
+      "explanation": "开车工作的人是司机，英语是 driver。",
+      "knowledge_point": "职业词汇辨析",
+      "options": [
+        "driver",
+        "farmer",
+        "nurse",
+        "cook"
+      ],
+      "question": "He drives a bus every day. He is a ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 71
+    },
+    {
+      "answer": "cook",
+      "difficulty": 1,
+      "explanation": "在餐馆做饭的人是厨师，英语是 cook。",
+      "knowledge_point": "职业词汇辨析",
+      "options": [
+        "doctor",
+        "cook",
+        "farmer",
+        "driver"
+      ],
+      "question": "She makes food in a restaurant. She is a ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 72
+    },
+    {
+      "answer": "doctor",
+      "difficulty": 1,
+      "explanation": "医生帮助病人看病，英语是 doctor。",
+      "knowledge_point": "职业词汇辨析",
+      "options": [
+        "nurse",
+        "driver",
+        "doctor",
+        "farmer"
+      ],
+      "question": "A ______ helps sick people feel better.",
+      "score": 5,
+      "type": "choice",
+      "id": 73
+    },
+    {
+      "answer": "teacher",
+      "difficulty": 1,
+      "explanation": "在学校教学生的人是教师，英语是 teacher。",
+      "knowledge_point": "职业词汇辨析",
+      "options": [
+        "teacher",
+        "cook",
+        "doctor",
+        "driver"
+      ],
+      "question": "He teaches children at school. He is a ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 74
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把工作地点和职业弄混，例如认为在医院工作的每个人都是医生；还要结合题目给出的线索判断。",
+      "混淆拼写或意思相近的职业词，如 farmer（农民）、driver（司机）、nurse（护士）和 cook（厨师）。"
+    ],
+    "core_concept": "根据人物的工作内容或工作地点，辨认相应的职业英语词汇。",
+    "key_formula": "He/She works in/on/at + 地点. He/She is a/an + 职业.",
+    "point": "职业词汇辨析",
+    "tips": "先找句子中的工作地点或工作内容，再从选项中找对应职业。注意 a 和 an 的用法：辅音音素开头的职业前通常用 a，元音音素开头的职业前通常用 an。"
+  }
+}

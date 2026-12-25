@@ -1,0 +1,98 @@
+{
+  "id": "science-g3up-2026-u1-exam",
+  "title": "第 1 单元挑战",
+  "bookId": "science-g3up-2026",
+  "unitNumber": 1,
+  "unitTitle": "天气",
+  "kpIndex": 8,
+  "kpTotal": 8,
+  "questions": [
+    {
+      "answer": "先下雨，后来转晴",
+      "difficulty": 1,
+      "explanation": "“雨过天晴”表示先有降雨，随后天气转晴。",
+      "knowledge_point": "我们关心天气",
+      "options": [
+        "一直晴朗",
+        "一直下雨",
+        "先下雨，后来转晴",
+        "先晴天，后来下雪"
+      ],
+      "question": "“雨过天晴”描述了怎样的天气变化？",
+      "type": "choice",
+      "id": 19001,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "不同的人对冷热的感受可能不同，测量气温应使用气温计，不能只凭个人感觉。",
+      "knowledge_point": "认识气温计",
+      "options": [],
+      "question": "两个人都觉得天气很冷，就能确定当时的气温一定是0℃。",
+      "type": "true_false",
+      "id": 19002,
+      "score": 10
+    },
+    {
+      "answer": "5",
+      "difficulty": 2,
+      "explanation": "降温值为21－16＝5，所以下降了5℃。",
+      "knowledge_point": "测量气温",
+      "options": [],
+      "question": "同一地点14点气温为21℃，18点为16℃。18点比14点下降了多少摄氏度？只写数值。",
+      "type": "calculation",
+      "id": 19003,
+      "score": 10
+    },
+    {
+      "answer": "无风",
+      "difficulty": 1,
+      "explanation": "根据题干给出的对应关系，风旗不动记录为无风。",
+      "knowledge_point": "观测风",
+      "options": [
+        "微风",
+        "大风",
+        "无法按所给标准记录",
+        "无风"
+      ],
+      "question": "一次课堂观测规定：风旗不动记为无风，微动记为微风，展开飘动记为大风。小明观察的2分钟内风旗始终不动，应记录为什么？",
+      "type": "choice",
+      "id": 19004,
+      "score": 10
+    },
+    {
+      "answer": "阴",
+      "difficulty": 1,
+      "explanation": "题干说明云多而密，并且是云遮住了太阳，符合本课对阴天的描述。",
+      "knowledge_point": "观察云",
+      "options": [
+        "晴",
+        "阴",
+        "多云",
+        "暴雪"
+      ],
+      "question": "白天观察天空，发现云多而密，太阳被云遮住。按本课的云量描述，应记录为哪种天气？",
+      "type": "choice",
+      "id": 19005,
+      "score": 10
+    },
+    {
+      "answer": "乙：最低气温9℃，最高气温18℃",
+      "difficulty": 2,
+      "explanation": "甲只提供一个时刻的气温，乙明确给出了预报中的最低、最高气温。",
+      "knowledge_point": "天气预报",
+      "options": [
+        "乙：最低气温9℃，最高气温18℃",
+        "丁：下午风旗微动",
+        "甲：10点实测气温15℃",
+        "丙：上午观察到乌云"
+      ],
+      "question": "哪条记录明确提供了某地一天预报的气温范围？",
+      "type": "choice",
+      "id": 19006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

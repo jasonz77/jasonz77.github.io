@@ -1,0 +1,93 @@
+{
+  "id": "g6up-2026-u5-exam",
+  "title": "第 5 单元挑战",
+  "bookId": "g6up-2026",
+  "unitNumber": 5,
+  "unitTitle": "百分数",
+  "kpIndex": 6,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "百分之一百一十二",
+      "difficulty": 1,
+      "explanation": "先读“百分之”，再读百分号前面的数。112%读作“百分之一百一十二”。",
+      "knowledge_point": "百分数的意义与读写",
+      "options": [
+        "百分之十一点二",
+        "百分之一百一十二",
+        "百分之一点一二",
+        "一百一十二百分之"
+      ],
+      "question": "实际产量是计划产量的112%。其中112%读作什么？",
+      "type": "choice",
+      "id": 59001,
+      "score": 10
+    },
+    {
+      "answer": "0.375",
+      "difficulty": 2,
+      "explanation": "分数化成小数，用分子除以分母：3÷8＝0.375。",
+      "knowledge_point": "百分数、小数和分数的互化",
+      "options": [],
+      "question": "把分数八分之三化成小数。",
+      "type": "calculation",
+      "id": 59002,
+      "score": 10
+    },
+    {
+      "answer": "30%",
+      "difficulty": 1,
+      "explanation": "用参加合唱的人数除以社团总人数：12÷40＝0.3＝30%。",
+      "knowledge_point": "求一个数是另一个数的百分之几",
+      "options": [
+        "30%",
+        "40%",
+        "70%",
+        "120%"
+      ],
+      "question": "一个社团有40名学生，其中12名参加合唱。参加合唱的学生人数是社团总人数的百分之几？",
+      "type": "choice",
+      "id": 59003,
+      "score": 10
+    },
+    {
+      "answer": "8",
+      "difficulty": 1,
+      "explanation": "32×25%＝32×0.25＝8。",
+      "knowledge_point": "求一个数的百分之几是多少",
+      "options": [],
+      "question": "计算：32×25%。",
+      "type": "calculation",
+      "id": 59004,
+      "score": 10
+    },
+    {
+      "answer": "300",
+      "difficulty": 2,
+      "explanation": "总长度×60%＝180，所以总长度＝180÷60%＝300米。",
+      "knowledge_point": "已知一个数的百分之几求这个数",
+      "options": [],
+      "question": "一条步道已修180米，占全长的60%。这条步道全长多少米？",
+      "type": "calculation",
+      "id": 59005,
+      "score": 10
+    },
+    {
+      "answer": "56",
+      "difficulty": 2,
+      "explanation": "打八折表示现价是原价的80%，少付原价的20%。280×20%＝56元。",
+      "knowledge_point": "百分数在生活中的应用",
+      "options": [
+        "64",
+        "56",
+        "260",
+        "224"
+      ],
+      "question": "一件商品原价280元，打八折出售。比原价少付多少元？",
+      "type": "choice",
+      "id": 59006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

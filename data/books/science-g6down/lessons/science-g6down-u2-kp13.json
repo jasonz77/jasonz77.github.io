@@ -1,0 +1,97 @@
+{
+  "id": "science-g6down-u2-kp13",
+  "title": "人体的遗传",
+  "bookId": "science-g6down",
+  "unitNumber": 2,
+  "unitTitle": "生物的多样性",
+  "kpIndex": 12,
+  "kpTotal": 18,
+  "questions": [
+    {
+      "answer": "单眼皮",
+      "difficulty": 1,
+      "explanation": "单双眼皮属于可通过生殖细胞传递给后代的形态特征。",
+      "knowledge_point": "人体的遗传",
+      "options": [
+        "单眼皮",
+        "后天的伤疤",
+        "学习的知识",
+        "喜欢的颜色"
+      ],
+      "question": "下列属于人体遗传特征的是（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "√",
+      "difficulty": 1,
+      "explanation": "子女可能在外貌或其他特征上与父母相似，这是遗传现象的一种表现。",
+      "knowledge_point": "人体的遗传",
+      "options": [],
+      "question": "孩子的一些特征可能与父母相似。",
+      "score": 5,
+      "type": "true_false",
+      "id": 80
+    },
+    {
+      "answer": "伤疤",
+      "difficulty": 1,
+      "explanation": "伤疤通常是受伤后形成的，是后天经历造成的，不会通过生殖细胞遗传给子女。",
+      "knowledge_point": "人体的遗传",
+      "options": [],
+      "question": "人受伤后留下的____通常属于后天形成的特征。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 81
+    },
+    {
+      "answer": "子女可能与父母相似，但不会在所有特征上完全相同。",
+      "difficulty": 2,
+      "explanation": "遗传会使亲代和子代之间出现相似之处，但每个人的特征组合也有差异，因此子女不一定与父母完全一样。",
+      "knowledge_point": "人体的遗传",
+      "options": [],
+      "question": "判断：子女的所有特征都与父母完全相同。请写出判断并简要说明。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 82
+    },
+    {
+      "answer": "血型",
+      "difficulty": 2,
+      "explanation": "血型受遗传影响，可以作为人体遗传特征的例子；会骑自行车是后天通过练习学会的。",
+      "knowledge_point": "人体的遗传",
+      "options": [
+        "会骑自行车",
+        "血型",
+        "手上的伤疤",
+        "喜欢吃甜食"
+      ],
+      "question": "下列哪项是受遗传影响的人体特征？（ ）",
+      "score": 5,
+      "type": "choice",
+      "id": 83
+    },
+    {
+      "answer": "不一定。遗传使孩子可能与父母有相似特征，但孩子的特征组合不一定与父母完全相同；有些特征也会受到环境和生活经历影响。",
+      "difficulty": 3,
+      "explanation": "遗传不是让子女成为父母的完全复制。亲子之间可以既有相似处，也有差异，观察特征时还要考虑后天环境和经历。",
+      "knowledge_point": "人体的遗传",
+      "options": [],
+      "question": "小明发现自己和爸爸都有酒窝，就说自己所有特征都一定和爸爸相同。你同意吗？请说明理由。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 84
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把后天形成的伤疤、学会的知识或个人喜好误认为遗传特征。",
+      "认为遗传特征一定会在父母和孩子身上完全相同。"
+    ],
+    "core_concept": "遗传是生物亲代与子代之间相似特征传递的现象。人类的许多特征，如血型、肤色和部分面部形态，受遗传影响；伤疤、知识和个人喜好等通常不是通过遗传传递的。孩子会与父母有相似之处，也会有自己的不同特征。",
+    "key_formula": "亲代的遗传信息通过生殖细胞传递给子代；子代特征通常既有与亲代相似之处，也有不同之处。",
+    "point": "人体的遗传",
+    "tips": "比较自己和父母、兄弟姐妹的特征时，可以观察单双眼皮、发际线或耳垂等，并注意有些特征还会受到环境和生活经历影响。不要仅凭一个特征就判断亲缘关系。"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "science-g1up-u2-kp2",
+  "title": "植物的共性总结",
+  "bookId": "science-g1up",
+  "unitNumber": 2,
+  "unitTitle": "校园里的植物",
+  "kpIndex": 1,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "需要阳光、水和空气，并且能够生长。",
+      "difficulty": 1,
+      "explanation": "这些是许多植物共有的特点。植物种类很多，样子不一定相同。",
+      "knowledge_point": "植物的共性总结",
+      "options": [],
+      "question": "说出植物常常需要的三样东西。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 30
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "许多植物有根、茎、叶，但不同植物的外形不完全相同。",
+      "knowledge_point": "植物的共性总结",
+      "options": [
+        "A. 所有植物的样子都一样",
+        "B. 许多植物有根、茎、叶",
+        "C. 所有植物都会开花"
+      ],
+      "question": "下面哪句话更符合植物的特点？",
+      "score": 2,
+      "type": "choice",
+      "id": 31
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "有些植物不开花，或我们观察时看不到花，因此不能说所有植物都会开花。",
+      "knowledge_point": "植物的共性总结",
+      "options": [],
+      "question": "所有植物都会开花。",
+      "score": 2,
+      "type": "true_false",
+      "id": 32
+    },
+    {
+      "answer": "阳光",
+      "difficulty": 1,
+      "explanation": "阳光、水和空气是许多植物生长所需要的条件。",
+      "knowledge_point": "植物的共性总结",
+      "options": [],
+      "question": "植物生长常常需要水、空气和（　）。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 33
+    },
+    {
+      "answer": "根、茎、叶",
+      "difficulty": 2,
+      "explanation": "许多常见植物都有根、茎、叶，但不同植物的这些部分可能不容易观察或形态不同。",
+      "knowledge_point": "植物的共性总结",
+      "options": [],
+      "question": "许多植物有根、茎和（　）。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 34
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "植物种类很多，形状各异；有些植物有花，有些植物不开花或暂时没有花。",
+      "knowledge_point": "植物的共性总结",
+      "options": [
+        "A. 植物一定都有花",
+        "B. 植物种类很多，外形可能不同",
+        "C. 植物都长在土里"
+      ],
+      "question": "观察不同植物时，下面哪种说法正确？",
+      "score": 2,
+      "type": "choice",
+      "id": 35
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为所有植物都有花、果实或明显的根、茎、叶。",
+      "把植物需要阳光、水和空气误解为它们会像动物一样主动寻找食物。"
+    ],
+    "core_concept": "植物种类很多，外形也不相同，但大多数植物都需要阳光、水和空气，能生长。许多植物有根、茎、叶，有些植物还会开花、结果、产生种子。",
+    "key_formula": "植物的共同特点：需要阳光、水和空气；能够生长；许多植物有根、茎、叶。",
+    "point": "植物的共性总结",
+    "tips": "观察植物时，可以看看它的外形和生长变化。不要只凭有没有花来判断是不是植物，也要记得不同植物的形态和生活环境可能不同。"
+  }
+}

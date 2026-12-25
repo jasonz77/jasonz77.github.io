@@ -1,0 +1,104 @@
+{
+  "id": "chinese-g6up-u2-kp7",
+  "title": "字音辨析",
+  "bookId": "chinese-g6up",
+  "unitNumber": 2,
+  "unitTitle": "重温革命岁月",
+  "kpIndex": 6,
+  "kpTotal": 19,
+  "questions": [
+    {
+      "answer": "磅礴（páng） 渲染（xuàn）",
+      "difficulty": 1,
+      "explanation": "答案是“磅礴（páng） 渲染（xuàn）”。“磅礴”的“磅”读páng，“渲染”的“渲”读xuàn，两处注音都正确。“逶迤”的“逶”读wēi，不读wěi；“全神贯注”的“贯”读guàn，不读kuàn；“围歼”的“歼”读jiān，不读qiān，所以其余各组至少有一处注音错误。",
+      "knowledge_point": "字音辨析",
+      "options": [
+        "磅礴（páng） 渲染（xuàn）",
+        "逶迤（wěi） 瞻仰（zhān）",
+        "诞生（dàn） 全神贯注（kuàn）",
+        "围歼（qiān） 擎着（qíng）"
+      ],
+      "question": "下列词语中，注音全部正确的一组是：",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "wéi jiān",
+      "difficulty": 1,
+      "explanation": "答案是“wéi jiān”。“围歼”中“围”读wéi，“歼”读jiān；拼读时要把两个字的声母、韵母和声调分别核对。",
+      "knowledge_point": "字音辨析",
+      "options": [],
+      "question": "“围歼”一词的拼音是什么？只填拼音，两个音节之间空一格。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 52
+    },
+    {
+      "answer": "瞻仰（zhān yǎng）",
+      "difficulty": 2,
+      "explanation": "答案是“瞻仰（zhān yǎng）”。“瞻”读zhān，“仰”读yǎng，声母、韵母和声调都正确。“瞻仰”常用于表示恭敬地看或怀着敬意瞻望。",
+      "knowledge_point": "字音辨析",
+      "options": [
+        "瞻仰（zhān yǎng）",
+        "瞻仰（zhān yánɡ）",
+        "瞻仰（zān yǎng）",
+        "瞻仰（zhǎn yǎng）"
+      ],
+      "question": "纪念活动中，人们向革命烈士纪念碑敬意地看。下列“瞻仰”的注音正确的一项是：",
+      "score": 3,
+      "type": "choice",
+      "id": 53
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "答案是“错”。“全神贯注”的“贯”读guàn；“灌水”的“灌”也读guàn，因此这两个字同音，不是读音不同。",
+      "knowledge_point": "字音辨析",
+      "options": [],
+      "question": "判断：“全神贯注”的“贯”和“灌水”的“灌”读音不同。",
+      "score": 2,
+      "type": "true_false",
+      "id": 54
+    },
+    {
+      "answer": "一",
+      "difficulty": 3,
+      "explanation": "答案是“一”。“逶迤”中的“逶”读wēi，第一声；“仰望”中的“仰”读yǎng，第三声；“瞻仰”中的“瞻”读zhān，第一声。三个词中，只有“仰望”的第一个字不是第一声。",
+      "knowledge_point": "字音辨析",
+      "options": [],
+      "question": "“逶迤、仰望、瞻仰”三个词中，按列出顺序数，哪个词的第一个字读第三声？只填“一、二、三”中的一个字。",
+      "score": 4,
+      "type": "fill_blank_text",
+      "id": 55
+    },
+    {
+      "answer": "围歼（wéi jiān）",
+      "difficulty": 2,
+      "explanation": "答案是“围歼（wéi jiān）”。“围”读wéi，“歼”读jiān。其余三项分别把“歼”误注为qiān、把“围”误注为wēi，或把“歼”的韵母写成iang；逐字核对后只有第一项正确。",
+      "knowledge_point": "字音辨析",
+      "options": [
+        "围歼（wéi jiān）",
+        "围歼（wéi qiān）",
+        "围歼（wēi jiān）",
+        "围歼（wéi jiang）"
+      ],
+      "question": "战斗叙述中出现“围歼”一词。下列注音正确的一项是：",
+      "score": 3,
+      "type": "choice",
+      "id": 56
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "“磅礴”的“磅”读páng，不读bàng；“渲染”的“渲”读xuàn。",
+      "“逶迤”的“逶”读wēi，“迤”读yí；不能把“逶”误读为wěi。",
+      "“围歼”的“歼”读jiān，不读qiān；“全神贯注”的“贯”读guàn。",
+      "辨音时不要只看熟悉的字形，也不要只核对一个字就判断整组注音正确。"
+    ],
+    "core_concept": "字音辨析要结合词语核对每个字的规范读音，包括声母、韵母和声调。单个字在不同词语中的读音可能不同；判断一组注音是否全对，必须逐字检查。",
+    "key_formula": "辨音方法：圈出易错字，按词语逐字核对声母、韵母和声调，再连读检查。例：磅礴（páng bó）、逶迤（wēi yí）、瞻仰（zhān yǎng）、围歼（wéi jiān）。",
+    "point": "字音辨析",
+    "tips": "先看清题目要求核对的是哪个字或哪些词，再逐字读准声母、韵母和声调；最后检查整组注音是否都正确。遇到多项条件时，把每个条件逐一对照，避免遗漏。"
+  }
+}

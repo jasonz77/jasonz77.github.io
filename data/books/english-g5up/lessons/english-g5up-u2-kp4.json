@@ -1,0 +1,97 @@
+{
+  "id": "english-g5up-u2-kp4",
+  "title": "语音：字母组合ee和ea的发音",
+  "bookId": "english-g5up",
+  "unitNumber": 2,
+  "unitTitle": "My week",
+  "kpIndex": 3,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "beef 中的 ee 和 tea 中的 ea 都发长元音 /iː/。",
+      "knowledge_point": "语音：字母组合ee和ea的发音",
+      "options": [],
+      "question": "单词 'beef' 和 'tea' 中划线部分发音相同。",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "bread",
+      "difficulty": 2,
+      "explanation": "bread 中的 ea 发 /e/；feet、meet 和 tea 中划线部分都发 /iː/。",
+      "knowledge_point": "语音：字母组合ee和ea的发音",
+      "options": [
+        "feet",
+        "meet",
+        "bread",
+        "tea"
+      ],
+      "question": "Which word has a different sound?",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "see",
+      "difficulty": 1,
+      "explanation": "see 中的 ee 通常发长元音 /iː/。",
+      "knowledge_point": "语音：字母组合ee和ea的发音",
+      "options": [],
+      "question": "填入一个含有字母组合 ee，且 ee 发 /iː/ 的单词：I can ___ you.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 27
+    },
+    {
+      "answer": "tea",
+      "difficulty": 1,
+      "explanation": "tea 中的 ea 发长元音 /iː/。",
+      "knowledge_point": "语音：字母组合ee和ea的发音",
+      "options": [],
+      "question": "填入单词 tea：I like a cup of ___.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 28
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "bread 中的 ea 发 /e/，而不是 /iː/。",
+      "knowledge_point": "语音：字母组合ee和ea的发音",
+      "options": [],
+      "question": "单词 'bread' 中的 ea 发 /iː/。",
+      "score": 3,
+      "type": "true_false",
+      "id": 29
+    },
+    {
+      "answer": "green",
+      "difficulty": 2,
+      "explanation": "green 中的 ee 发 /iː/，与 eat 中的 ea 发音相同。",
+      "knowledge_point": "语音：字母组合ee和ea的发音",
+      "options": [
+        "green",
+        "head",
+        "bread",
+        "ready"
+      ],
+      "question": "Which word has the same vowel sound as 'eat'?",
+      "score": 4,
+      "type": "choice",
+      "id": 30
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要认为字母组合 ee 和 ea 在所有单词中都发相同的音。",
+      "ea 有时发 /e/，如 bread、head；判断时要结合具体单词。"
+    ],
+    "core_concept": "字母组合 ee 通常发长元音 /iː/，如 see、green；ea 通常也发 /iː/，如 eat、tea，但有些单词中 ea 发 /e/，如 bread、head。",
+    "key_formula": "ee → 通常发 /iː/；ea → 常发 /iː/，有时发 /e/。",
+    "point": "语音：字母组合ee和ea的发音",
+    "tips": "先听读或辨认单词中的元音音素，再比较发音；遇到 ea 时特别留意 bread、head 这类发 /e/ 的常见例词。"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "g2up-2026-u6-kp5",
+  "title": "应用提升",
+  "bookId": "g2up-2026",
+  "unitNumber": 6,
+  "unitTitle": "复习与关联",
+  "kpIndex": 4,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "id": 25,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "应用提升",
+      "question": "24本书平均放在4层书架上，每层放几本？",
+      "options": [],
+      "answer": "6",
+      "explanation": "24÷4=6。"
+    },
+    {
+      "id": 26,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "应用提升",
+      "question": "每排8个座位，5排一共有几个座位？",
+      "options": [],
+      "answer": "40",
+      "explanation": "8×5=40。"
+    },
+    {
+      "id": 27,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "应用提升",
+      "question": "一根绳子长1米，剪下20厘米后又剪下30厘米，还剩几厘米？",
+      "options": [],
+      "answer": "50",
+      "explanation": "100-20-30=50。"
+    },
+    {
+      "id": 28,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "应用提升",
+      "question": "校园图标明上方是北，食堂在操场右方。食堂在操场什么方向？",
+      "options": [
+        "东",
+        "西",
+        "南",
+        "北"
+      ],
+      "answer": "东",
+      "explanation": "图上右方对应东。"
+    },
+    {
+      "id": 29,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "应用提升",
+      "question": "同学们分成6组，每组3人，一共有几人？",
+      "options": [],
+      "answer": "18",
+      "explanation": "3×6=18。"
+    },
+    {
+      "id": 30,
+      "type": "true_false",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "应用提升",
+      "question": "估测后发现结果不合理，可以重新检查参照长度和计算。",
+      "options": [],
+      "answer": "对",
+      "explanation": "检查和调整是解决问题的一部分。"
+    }
+  ],
+  "knowledge": {
+    "point": "应用提升",
+    "core_concept": "综合使用分类、乘除法、方向与测量解决生活中的简单问题。",
+    "key_formula": "先弄清问题，再选择表示方法和运算。",
+    "common_mistakes": [
+      "答案需要符合情境；算完还要检查单位和意思。"
+    ],
+    "tips": "画一画、分一分、量一量，都可以帮助理解。"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "english-g4up-u6-kp2",
+  "title": "询问家庭人数与职业",
+  "bookId": "english-g4up",
+  "unitNumber": 6,
+  "unitTitle": "Meet my family!",
+  "kpIndex": 1,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "“How many people”用来询问人数；“are there”是该句型中的正确语序。",
+      "knowledge_point": "询问家庭人数与职业",
+      "options": [
+        "How much people are there in your family?",
+        "How many people are there in your family?",
+        "How many people is there in your family?",
+        "What people are there in your family?"
+      ],
+      "question": "想问“你家有几口人？”，应该说：",
+      "score": 1,
+      "type": "choice",
+      "id": 30
+    },
+    {
+      "answer": "There are four people in my family.",
+      "difficulty": 1,
+      "explanation": "询问人数后用“There are ... people in my family.”回答；four表示四。",
+      "knowledge_point": "询问家庭人数与职业",
+      "options": [],
+      "question": "补全对话：—How many people are there in your family? —__________（我家有四口人。）",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 31
+    },
+    {
+      "answer": "What does your father do?",
+      "difficulty": 2,
+      "explanation": "询问某人的职业可以说“What does ... do?”；your father是第三人称单数，因此用does。",
+      "knowledge_point": "询问家庭人数与职业",
+      "options": [],
+      "question": "根据答句补全问句：—__________? —He is a doctor.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 32
+    },
+    {
+      "answer": "an",
+      "difficulty": 2,
+      "explanation": "artist以元音音素开头，单数职业名词前用an。",
+      "knowledge_point": "询问家庭人数与职业",
+      "options": [],
+      "question": "填入适当的冠词：My mother is ______ artist.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 33
+    },
+    {
+      "answer": "A",
+      "difficulty": 2,
+      "explanation": "问句中的“your sister”是女性，回答时用She；单数职业teacher前用a。",
+      "knowledge_point": "询问家庭人数与职业",
+      "options": [
+        "She is a teacher.",
+        "He is a teacher.",
+        "She is an teacher.",
+        "She are a teacher."
+      ],
+      "question": "—What does your sister do? —__________",
+      "score": 1,
+      "type": "choice",
+      "id": 34
+    },
+    {
+      "answer": "How many people are there in your family? There are five people in my family. My father is a farmer.",
+      "difficulty": 3,
+      "explanation": "先用“How many people are there in your family?”询问人数，再用“There are ... people in my family.”回答；询问职业也可以直接介绍：“My father is a farmer.”",
+      "knowledge_point": "询问家庭人数与职业",
+      "options": [],
+      "question": "根据提示写三句话：询问“你家有几口人？”，回答“我家有五口人”，并说“我爸爸是一名农民”。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 35
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "询问家庭有几口人时，通常用“How many people are there in your family?”，不要说“How many people your family?”",
+      "回答人数时用“There are ... people in my family.”，不要遗漏are。",
+      "询问职业可以用“What does your ... do?”，回答时用“He/She is a/an ...”，注意职业前冠词的使用。",
+      "“How many”用于询问数量；“What”用于询问职业或具体信息。"
+    ],
+    "core_concept": "学习询问家庭人数和家人的职业，并能用简单句回答。",
+    "key_formula": "询问人数：How many people are there in your family? — There are ... people in my family.；询问职业：What does your ... do? — He/She is a/an ...。",
+    "point": "询问家庭人数与职业",
+    "tips": "回答家庭人数时，先说“There are...”，再说人数和people。询问某位家人的职业时，用“What does your father/mother/... do?”；回答时根据人物选择He或She，并在职业单数名词前加a或an，例如“He is a teacher.”、“She is an artist.”"
+  }
+}

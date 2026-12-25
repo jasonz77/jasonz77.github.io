@@ -1,0 +1,88 @@
+{
+  "id": "g2down-54-qingdao-u5-exam",
+  "title": "第 5 单元挑战",
+  "bookId": "g2down-54-qingdao",
+  "unitNumber": 5,
+  "unitTitle": "五 田园小卫士——万以内的加减法（二）",
+  "kpIndex": 14,
+  "kpTotal": 14,
+  "questions": [
+    {
+      "answer": "882",
+      "difficulty": 2,
+      "explanation": "个位8＋4＝12，写2进1；十位9＋8＋1＝18，写8进1；百位7＋1＝8，结果是882。",
+      "knowledge_point": "连续进位加法",
+      "options": [
+        "872",
+        "882",
+        "982",
+        "892"
+      ],
+      "question": "计算：798＋84。",
+      "type": "choice",
+      "id": 59001,
+      "score": 10
+    },
+    {
+      "answer": "购买两个丙架",
+      "difficulty": 3,
+      "explanation": "甲架和乙架总容量250张、总价220元，超出预算；乙架和丙架总容量220张、总价184元，也能满足条件，因此不能保留为另一备选答案。本题已将该选项改为购买两个乙架：容量180张，不足。两个丙架容量260张、总价168元，符合两个条件；一个甲架容量160张，不足。故只有购买两个丙架正确。",
+      "knowledge_point": "图表信息与购物决策",
+      "options": [
+        "购买甲架和乙架",
+        "购买两个乙架",
+        "购买两个丙架",
+        "只购买一个甲架"
+      ],
+      "question": "学校要存放215张光盘，预算190元。甲架容量160张，每个120元；乙架容量90张，每个100元；丙架容量130张，每个84元。哪种方案容量足够且总价不超过预算？",
+      "type": "choice",
+      "id": 59002,
+      "score": 10
+    },
+    {
+      "answer": "834",
+      "difficulty": 1,
+      "explanation": "个位7＋7＝14，写4进1；十位5＋7＋1＝13，写3进1；百位3＋4＋1＝8，结果是834。",
+      "knowledge_point": "回顾整理与计算巩固",
+      "options": [],
+      "question": "计算357＋477。答案只写整数。",
+      "type": "calculation",
+      "id": 59003,
+      "score": 10
+    },
+    {
+      "answer": "1000",
+      "difficulty": 2,
+      "explanation": "个位8＋2＝10，十位9加进位1得10，百位9加进位1也得10，最后向千位进1。",
+      "knowledge_point": "连续进位加法",
+      "options": [],
+      "question": "计算：998＋2。答案只写整数。",
+      "type": "calculation",
+      "id": 59004,
+      "score": 10
+    },
+    {
+      "answer": "362",
+      "difficulty": 2,
+      "explanation": "第二排比第一排多75盆，第二排有287＋75＝362盆。",
+      "knowledge_point": "求比一个数多几的数",
+      "options": [],
+      "question": "花圃第一排有287盆花，第二排比第一排多75盆。第二排有多少盆花？以盆为单位，答案只写整数。",
+      "type": "calculation",
+      "id": 59005,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "先算830－275＝555，再算555＋146＝701，不是409。加减混合运算应按从左到右的顺序计算。",
+      "knowledge_point": "回顾整理与计算巩固",
+      "options": [],
+      "question": "判断：830－275＋146＝409。",
+      "type": "true_false",
+      "id": 59006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

@@ -1,0 +1,91 @@
+{
+  "id": "science-g4up-u1-kp22",
+  "title": "耳结构数量",
+  "bookId": "science-g4up",
+  "unitNumber": 1,
+  "unitTitle": "声音",
+  "kpIndex": 21,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "3",
+      "difficulty": 3,
+      "explanation": "人耳可以分为外耳、中耳和内耳，共3个部分。",
+      "knowledge_point": "耳结构数量",
+      "options": [],
+      "question": "人的耳朵可以分为外耳、中耳和内耳（___）个部分。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 20
+    },
+    {
+      "answer": "外耳、中耳、内耳",
+      "difficulty": 2,
+      "explanation": "人耳的三大部分按由外到内的顺序是外耳、中耳和内耳。",
+      "knowledge_point": "耳结构数量",
+      "options": [],
+      "question": "请按由外到内的顺序写出耳的三个部分：___、___、___。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 131
+    },
+    {
+      "answer": "正确",
+      "difficulty": 2,
+      "explanation": "人的耳朵分为外耳、中耳和内耳三部分。",
+      "knowledge_point": "耳结构数量",
+      "options": [],
+      "question": "人的耳朵可以分为外耳、中耳和内耳三部分。",
+      "score": 5,
+      "type": "true_false",
+      "id": 132
+    },
+    {
+      "answer": "C",
+      "difficulty": 2,
+      "explanation": "耳的三大部分是外耳、中耳和内耳，共三部分。",
+      "knowledge_point": "耳结构数量",
+      "options": [
+        "A. 两部分",
+        "B. 四部分",
+        "C. 三部分"
+      ],
+      "question": "耳通常分为几个部分？",
+      "score": 5,
+      "type": "choice",
+      "id": 133
+    },
+    {
+      "answer": "3",
+      "difficulty": 3,
+      "explanation": "题目列出的外耳、中耳和内耳是耳的三个部分。",
+      "knowledge_point": "耳结构数量",
+      "options": [],
+      "question": "小明把耳分成外耳、中耳、内耳三部分。他一共分出了___个部分。",
+      "score": 5,
+      "type": "calculation",
+      "id": 134
+    },
+    {
+      "answer": "中耳",
+      "difficulty": 3,
+      "explanation": "外耳、中耳和内耳是耳的三大部分；鼓膜和听小骨等结构属于中耳。",
+      "knowledge_point": "耳结构数量",
+      "options": [],
+      "question": "外耳、___、内耳合起来是耳的三个部分。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 135
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把耳朵的三大部分与各部分包含的结构混为一谈。",
+      "认为耳廓、耳道、鼓膜、听小骨、耳蜗和听神经都是并列的三大部分。"
+    ],
+    "core_concept": "人的耳朵分为外耳、中耳和内耳三部分。外耳包括耳廓和外耳道；中耳包括鼓膜和听小骨等结构；内耳包括耳蜗和与听觉有关的神经结构。",
+    "key_formula": "人耳三部分：外耳＋中耳＋内耳＝3部分",
+    "point": "耳结构数量",
+    "tips": "记住“外、中、内”三个名称即可回答耳结构数量问题；看到耳廓、耳道、鼓膜、听小骨、耳蜗等名称时，要注意它们是具体结构，不是三大部分的名称。"
+  }
+}

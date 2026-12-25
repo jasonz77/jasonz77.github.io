@@ -1,0 +1,114 @@
+{
+  "id": "english-g4up-54-luke-u2-kp2",
+  "title": "She likes dancing.",
+  "bookId": "english-g4up-54-luke",
+  "unitNumber": 2,
+  "unitTitle": "Unit 2 Hobbies",
+  "kpIndex": 1,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "He likes dancing.",
+      "difficulty": 1,
+      "explanation": "Leo是男孩，用He；介绍一个人的喜好用likes，跳舞用dancing。其余选项分别误用like、She或dance。",
+      "knowledge_point": "She likes dancing.",
+      "options": [
+        "He like dancing.",
+        "She likes dancing.",
+        "He likes dancing.",
+        "He likes dance."
+      ],
+      "question": "Leo是男孩，喜欢跳舞。哪一句正确介绍了他的爱好？",
+      "type": "choice",
+      "id": 20007,
+      "score": 10
+    },
+    {
+      "answer": "She likes playing the piano.",
+      "difficulty": 1,
+      "explanation": "Lily是女孩，用She likes；弹钢琴用playing the piano。其余选项的主语、动词或活动形式不正确。",
+      "knowledge_point": "She likes dancing.",
+      "options": [
+        "She likes playing the piano.",
+        "She like playing the piano.",
+        "He likes playing the piano.",
+        "She likes play the piano."
+      ],
+      "question": "Lily是女孩，喜欢弹钢琴。应怎样介绍她的爱好？",
+      "type": "choice",
+      "id": 20008,
+      "score": 10
+    },
+    {
+      "answer": "Sam likes playing the erhu.",
+      "difficulty": 2,
+      "explanation": "Sam是一个人的姓名，后面用likes；拉二胡用playing the erhu。其余选项分别误用like、play或多加is。",
+      "knowledge_point": "She likes dancing.",
+      "options": [
+        "Sam like playing the erhu.",
+        "Sam likes play the erhu.",
+        "Sam is likes playing the erhu.",
+        "Sam likes playing the erhu."
+      ],
+      "question": "Sam喜欢拉二胡。请选择正确的英文介绍。",
+      "type": "choice",
+      "id": 20009,
+      "score": 10
+    },
+    {
+      "answer": "她演奏得好",
+      "difficulty": 1,
+      "explanation": "在演奏情境中，She plays well.表示她演奏得好；没有表达跑步、喜欢打鼓或不喜欢唱歌。",
+      "knowledge_point": "She likes dancing.",
+      "options": [
+        "她演奏得好",
+        "她不喜欢唱歌",
+        "她跑得快",
+        "她喜欢打鼓"
+      ],
+      "question": "一位女孩弹完钢琴后，同伴评价：“She plays well.”这句话是什么意思？",
+      "type": "choice",
+      "id": 20010,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "主语She后应使用likes。正确表达是She likes singing.",
+      "knowledge_point": "She likes dancing.",
+      "options": [],
+      "question": "判断正误：“She like singing.”可以正确表达“她喜欢唱歌”。",
+      "type": "true_false",
+      "id": 20011,
+      "score": 10
+    },
+    {
+      "answer": "May",
+      "difficulty": 2,
+      "explanation": "线索She likes singing.指向喜欢唱歌的人，即May；Rose喜欢跳舞、Anna喜欢拉二胡、Lucy喜欢打鼓，都不符合。",
+      "knowledge_point": "She likes dancing.",
+      "options": [
+        "Lucy",
+        "Anna",
+        "Rose",
+        "May"
+      ],
+      "question": "四位女孩的爱好分别是：Rose喜欢跳舞，Anna喜欢拉二胡，May喜欢唱歌，Lucy喜欢打鼓。猜人物的线索是“She likes singing.”，说的是谁？",
+      "type": "choice",
+      "id": 20012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "介绍一个人的喜好时，He、She或一个人的姓名后用likes，不用like。",
+      "介绍男性用He，介绍女性用She，不把代词混用。",
+      "本课说playing the piano、playing the erhu和playing the drums，不漏掉这些乐器表达中的the。",
+      "He plays well.中的plays表示演奏，well表示好；不要把这句话误解为他喜欢演奏。"
+    ],
+    "core_concept": "本课学习介绍他人的爱好，可用He likes...、She likes...或一个人的姓名加likes。活动包括弹钢琴、拉二胡、打鼓、唱歌和跳舞，分别用playing the piano、playing the erhu、playing the drums、singing、dancing表达。He plays well.用于评价他演奏得好。猜人物活动要把已知爱好与人物对应起来，不凭性别或外貌猜测爱好。",
+    "key_formula": "He/She/一个人的姓名 + likes + 活动表达.",
+    "point": "She likes dancing.",
+    "tips": "将I like...转为介绍他人的话时，既要换主语，也要把like改成likes。先确认题目中的人物信息，再选择He、She或姓名；不要扩大为本课未涉及的系统语法练习。"
+  }
+}

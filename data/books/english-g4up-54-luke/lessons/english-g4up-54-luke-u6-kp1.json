@@ -1,0 +1,105 @@
+{
+  "id": "english-g4up-54-luke-u6-kp1",
+  "title": "My father has short hair.",
+  "bookId": "english-g4up-54-luke",
+  "unitNumber": 6,
+  "unitTitle": "Unit 6 Family",
+  "kpIndex": 0,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "Is that your mother?",
+      "difficulty": 1,
+      "explanation": "Is that your mother? 是正确问法。第二项误用 Does，第三项把 your 写成 you，第四项误用 Are。",
+      "knowledge_point": "My father has short hair.",
+      "options": [
+        "Is that your mother?",
+        "Does that your mother?",
+        "Is that you mother?",
+        "Are that your mother?"
+      ],
+      "question": "选择正确的英语问句，询问“那是你妈妈吗？”。",
+      "type": "choice",
+      "id": 60001,
+      "score": 10
+    },
+    {
+      "answer": "My father is tall and strong.",
+      "difficulty": 1,
+      "explanation": "描述父亲个子高而且强壮用 is tall and strong。第二项误用 has，第三项误用 are，第四项不是正确的头发表达。",
+      "knowledge_point": "My father has short hair.",
+      "options": [
+        "My father has tall and strong.",
+        "My father is tall and strong.",
+        "My father are tall and strong.",
+        "My father is short hair."
+      ],
+      "question": "选择正确的句子，表示“我爸爸个子高而且强壮”。",
+      "type": "choice",
+      "id": 60002,
+      "score": 10
+    },
+    {
+      "answer": "He has big eyes.",
+      "difficulty": 2,
+      "explanation": "He 后用 has，一双大眼睛用 big eyes。其余选项分别误用 have、误用 is 或把 eyes 写成单数。",
+      "knowledge_point": "My father has short hair.",
+      "options": [
+        "He have big eyes.",
+        "He is big eyes.",
+        "He has big eyes.",
+        "He has big eye."
+      ],
+      "question": "选择正确的句子，表示“他有一双大眼睛”。",
+      "type": "choice",
+      "id": 60003,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "He’s 是 He is 的缩写，tall 表示个子高。",
+      "knowledge_point": "My father has short hair.",
+      "options": [],
+      "question": "判断：“He’s tall.”可以表示“他个子高”。",
+      "type": "true_false",
+      "id": 60004,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "描述她留着长头发应说 She has long hair.，这里不能用 is 直接连接 long hair。",
+      "knowledge_point": "My father has short hair.",
+      "options": [],
+      "question": "判断：“She is long hair.”是表达“她留着长头发”的正确句子。",
+      "type": "true_false",
+      "id": 60005,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "parents 指父母双亲，不只是父亲。",
+      "knowledge_point": "My father has short hair.",
+      "options": [],
+      "question": "判断：“My parents are coming.”中的 parents 只指爸爸一个人。",
+      "type": "true_false",
+      "id": 60006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "描述身高、体格时用 is，如 He is tall and strong.；不能说 He has tall and strong.",
+      "描述头发、眼睛时用 has，如 He has short hair.、She has big eyes.",
+      "he、she 或单个人物作主语时，这类肯定句用 has，不用 have。",
+      "本课描述整体头发时用 hair，不写成 hairs；一双大眼睛用 big eyes。",
+      "Is that your father? 是辨认人物，不是询问职业。"
+    ],
+    "core_concept": "认识 father、mother、parents、sister、brother 等家庭称谓，理解 tall、strong、short、long、hair 和 big eyes。用 Is that your father/mother? 辨认人物，用 This is my ... 介绍家人；用 is 描述身高和体格，用 has 描述头发和眼睛。parents 指父母双亲。猜人活动可综合外貌和喜好线索，但不能把活动中不同学生的猜测当作已经证实的唯一身份。",
+    "key_formula": "Is that your father/mother? — Yes. / No.；My father is tall and strong.；My father has short hair.；This is my sister/brother.",
+    "point": "My father has short hair.",
+    "tips": "先判断要表达的是“个子高、强壮”，还是“有怎样的头发、眼睛”，再选择 is 或 has。介绍头发时可对比 short hair 和 long hair；回答辨认人物的问题时要与已给信息一致。"
+  }
+}

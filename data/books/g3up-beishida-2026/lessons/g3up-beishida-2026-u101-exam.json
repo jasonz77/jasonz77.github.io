@@ -1,0 +1,109 @@
+{
+  "id": "g3up-beishida-2026-u101-exam",
+  "title": "记录我们的校园挑战",
+  "bookId": "g3up-beishida-2026",
+  "unitNumber": 101,
+  "unitTitle": "记录我们的校园",
+  "unitLabel": "综合实践",
+  "kpIndex": 4,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "type": "choice",
+      "question": "记录校园时，先做什么最合适？（挑战）",
+      "options": [
+        "只写自己的名字",
+        "先随便涂颜色",
+        "先观察并画出主要建筑的位置",
+        "把校园搬回家"
+      ],
+      "answer": "先观察并画出主要建筑的位置",
+      "explanation": "先观察位置再记录。",
+      "knowledge_point": "美丽的校园",
+      "difficulty": 1,
+      "score": 10,
+      "id": 1019001
+    },
+    {
+      "type": "choice",
+      "question": "西和北之间的方向是？（挑战）",
+      "options": [
+        "西南",
+        "东南",
+        "东北",
+        "西北"
+      ],
+      "answer": "西北",
+      "explanation": "西与北之间是西北。",
+      "knowledge_point": "校园里的八个方向",
+      "difficulty": 1,
+      "score": 10,
+      "id": 1019002
+    },
+    {
+      "type": "choice",
+      "question": "右手边正侧方是几点钟方向？（挑战）",
+      "options": [
+        "12点钟方向",
+        "6点钟方向",
+        "9点钟方向",
+        "3点钟方向"
+      ],
+      "answer": "3点钟方向",
+      "explanation": "右侧是3点钟。",
+      "knowledge_point": "有趣的“几点钟方向”",
+      "difficulty": 1,
+      "score": 10,
+      "id": 1019003
+    },
+    {
+      "type": "choice",
+      "question": "介绍校园的平面图，图上没标名称会怎样？（挑战）",
+      "options": [
+        "更好看",
+        "别人看不懂是哪里",
+        "更准确",
+        "没影响"
+      ],
+      "answer": "别人看不懂是哪里",
+      "explanation": "要标名称。",
+      "knowledge_point": "介绍美丽的校园",
+      "difficulty": 1,
+      "score": 10,
+      "id": 1019004
+    },
+    {
+      "type": "choice",
+      "question": "记录校园可以用哪种方式？（挑战）",
+      "options": [
+        "闭着眼睛猜",
+        "只数台阶",
+        "量体重",
+        "画平面图"
+      ],
+      "answer": "画平面图",
+      "explanation": "画平面图能记录位置。",
+      "knowledge_point": "美丽的校园",
+      "difficulty": 1,
+      "score": 10,
+      "id": 1019005
+    },
+    {
+      "type": "choice",
+      "question": "八个方向中，除了东、南、西、北，还有？（挑战）",
+      "options": [
+        "东北、东南、西南、西北",
+        "前、后、里、外",
+        "上、下、左、右",
+        "春、夏、秋、冬"
+      ],
+      "answer": "东北、东南、西南、西北",
+      "explanation": "四个斜方向。",
+      "knowledge_point": "校园里的八个方向",
+      "difficulty": 1,
+      "score": 10,
+      "id": 1019006
+    }
+  ],
+  "knowledge": null
+}

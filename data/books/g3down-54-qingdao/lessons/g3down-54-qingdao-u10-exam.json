@@ -1,0 +1,83 @@
+{
+  "id": "g3down-54-qingdao-u10-exam",
+  "title": "第 10 单元挑战",
+  "bookId": "g3down-54-qingdao",
+  "unitNumber": 10,
+  "unitTitle": "十 小小志愿者——混合运算",
+  "kpIndex": 7,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "288",
+      "difficulty": 1,
+      "explanation": "总价=单价×数量，24×12=288元。",
+      "knowledge_point": "单价、数量和总价",
+      "options": [],
+      "question": "每盒彩泥24元，购买12盒，一共需要多少元？答案以元为单位。",
+      "type": "calculation",
+      "id": 109001,
+      "score": 10
+    },
+    {
+      "answer": "360-（28×6+28×3）",
+      "difficulty": 2,
+      "explanation": "原有6组和新增3组共搬28×6+28×3=252箱，剩下360-252=108箱。第一项正确；第二项把新增组搬的箱数加回；第三项把总箱数与每组箱数相减后再乘组数；第四项把组数与箱数相加，均不符合数量关系。",
+      "knowledge_point": "含括号的混合运算应用",
+      "options": [
+        "360-（28×6+28×3）",
+        "360-28×6+28×3",
+        "（360-28）×（6+3）",
+        "360-（28+6）×（28+3）"
+      ],
+      "question": "需要搬运360箱物品。原有6组志愿者，又增加3组，每组各搬28箱。搬完这些后，还剩多少箱未搬？选择正确的综合算式。",
+      "type": "choice",
+      "id": 109002,
+      "score": 10
+    },
+    {
+      "answer": "128",
+      "difficulty": 2,
+      "explanation": "先算乘除：36×4=144，96÷6=16；再算减法：144-16=128。",
+      "knowledge_point": "不含括号的混合运算",
+      "options": [],
+      "question": "计算36×4-96÷6。",
+      "type": "calculation",
+      "id": 109003,
+      "score": 10
+    },
+    {
+      "answer": "63",
+      "difficulty": 2,
+      "explanation": "先求原有鸡蛋：9×72=648个；再扣除破损：648-18=630个；最后分装：630÷10=63盒。综合算式为（9×72-18）÷10。",
+      "knowledge_point": "含括号的混合运算应用",
+      "options": [],
+      "question": "仓库有9箱鸡蛋，每箱72个。运输中破损18个，剩下的每10个装一盒，恰好装满多少盒？答案以盒为单位，只写整数。",
+      "type": "calculation",
+      "id": 109004,
+      "score": 10
+    },
+    {
+      "answer": "44",
+      "difficulty": 2,
+      "explanation": "甲队有5×28=140人，乙队有3×32=96人；甲队比乙队多140-96=44人。",
+      "knowledge_point": "不含括号的混合运算应用",
+      "options": [],
+      "question": "甲志愿队分成5组，每组28人；乙志愿队分成3组，每组32人。甲队比乙队多多少人？答案以人为单位。",
+      "type": "calculation",
+      "id": 109005,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 2,
+      "explanation": "每盒彩色卡片的价格为（7+11）×3=54元，可买216÷54=4盒。综合算式为216÷［（7+11）×3］。",
+      "knowledge_point": "含括号的混合运算应用",
+      "options": [],
+      "question": "练习本每本7元，图画本每本11元。一盒彩色卡片的价格是这两种本子单价和的3倍。216元恰好可以买多少盒彩色卡片？答案以盒为单位，只写整数。",
+      "type": "calculation",
+      "id": 109006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

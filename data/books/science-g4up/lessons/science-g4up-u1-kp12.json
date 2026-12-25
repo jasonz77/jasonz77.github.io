@@ -1,0 +1,93 @@
+{
+  "id": "science-g4up-u1-kp12",
+  "title": "音高规律",
+  "bookId": "science-g4up",
+  "unitNumber": 1,
+  "unitTitle": "声音",
+  "kpIndex": 11,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "越低",
+      "difficulty": 2,
+      "explanation": "伸出部分越长，振动部分越长，振动越慢，因此音高越低。",
+      "knowledge_point": "音高规律",
+      "options": [
+        "越高",
+        "越低",
+        "越强",
+        "越弱"
+      ],
+      "question": "拨动伸出桌面长度不同的钢尺，钢尺伸出越长，声音：",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "振动越快",
+      "difficulty": 1,
+      "explanation": "物体振动得越快，发出的声音音高越高。",
+      "knowledge_point": "音高规律",
+      "options": [],
+      "question": "物体振动得越快，声音的音高就越（填“高”或“低”）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 81
+    },
+    {
+      "answer": "低",
+      "difficulty": 2,
+      "explanation": "伸出桌面的钢尺越短，振动越快，声音越高；伸出越长，振动越慢，声音越低。",
+      "knowledge_point": "音高规律",
+      "options": [],
+      "question": "同一把钢尺，用相近的力度拨动时，伸出桌面部分越长，发出的声音越（填“高”或“低”）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 82
+    },
+    {
+      "answer": "错误",
+      "difficulty": 2,
+      "explanation": "用力大小主要影响声音的强弱，不等同于音高。音高与物体振动的快慢有关。",
+      "knowledge_point": "音高规律",
+      "options": [],
+      "question": "拨动物体越用力，声音的音高一定越高。（判断正误）",
+      "score": 5,
+      "type": "true_false",
+      "id": 83
+    },
+    {
+      "answer": "短",
+      "difficulty": 2,
+      "explanation": "钢尺伸出桌面的部分越短，振动越快，发出的声音音高越高。",
+      "knowledge_point": "音高规律",
+      "options": [],
+      "question": "想让钢尺发出更高的声音，拨动时应使它伸出桌面的部分更（填“长”或“短”）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 84
+    },
+    {
+      "answer": "越快",
+      "difficulty": 3,
+      "explanation": "声音甲的音高较高，说明发声物体振动得更快；振动速度较慢时，音高较低。",
+      "knowledge_point": "音高规律",
+      "options": [],
+      "question": "两种声音相比，声音甲的音高比声音乙高。发出声音甲的物体振动得比发出声音乙的物体（填“越快”或“越慢”）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 85
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把音高和声音强弱混为一谈：音高描述声音尖或低，强弱描述声音响或轻。",
+      "认为拨动得越用力，音高就越高；用力主要影响声音的强弱。",
+      "忽略振动物体的长短、粗细等条件也会影响音高。"
+    ],
+    "core_concept": "音高是声音的高低。物体振动越快，音高越高；振动越慢，音高越低。拨动伸出桌面的钢尺时，伸出部分越长，振动越慢，声音越低；伸出部分越短，振动越快，声音越高。",
+    "key_formula": "振动越快，音高越高；振动越慢，音高越低。",
+    "point": "音高规律",
+    "tips": "探究时要用同一把钢尺，改变伸出桌面的长度；每次用相近的力度拨动，并仔细听声音的高低。不要把声音响不响当作音高变化。"
+  }
+}

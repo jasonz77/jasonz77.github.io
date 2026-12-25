@@ -1,0 +1,114 @@
+{
+  "id": "english-g4up-54-luke-u2-kp3",
+  "title": "What’s your hobby?",
+  "bookId": "english-g4up-54-luke",
+  "unitNumber": 2,
+  "unitTitle": "Unit 2 Hobbies",
+  "kpIndex": 2,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "your",
+      "difficulty": 1,
+      "explanation": "询问对方的爱好用your hobby；you不是这里所需的形式，my表示我的，his表示他的。",
+      "knowledge_point": "What’s your hobby?",
+      "options": [
+        "his",
+        "your",
+        "my",
+        "you"
+      ],
+      "question": "你想问面前的同伴“你的爱好是什么？”。补全句子：“What’s ____ hobby?”",
+      "type": "choice",
+      "id": 20013,
+      "score": 10
+    },
+    {
+      "answer": "My hobby is singing.",
+      "difficulty": 1,
+      "explanation": "表达我的爱好是唱歌，用My hobby is singing.；其余选项分别漏掉is、误用I或误用复数hobbies与is搭配。",
+      "knowledge_point": "What’s your hobby?",
+      "options": [
+        "My hobby singing.",
+        "My hobby is singing.",
+        "I hobby is singing.",
+        "My hobbies is singing."
+      ],
+      "question": "你想用My hobby开头表达“我的爱好是唱歌”。哪一句正确？",
+      "type": "choice",
+      "id": 20014,
+      "score": 10
+    },
+    {
+      "answer": "reading",
+      "difficulty": 1,
+      "explanation": "reading表示阅读；cooking是烹饪，paper cutting是剪纸，doing taijiquan是打太极拳。",
+      "knowledge_point": "What’s your hobby?",
+      "options": [
+        "doing taijiquan",
+        "reading",
+        "paper cutting",
+        "cooking"
+      ],
+      "question": "你要表达“我的爱好是阅读”。请选择合适的活动表达补全“My hobby is ____.”。",
+      "type": "choice",
+      "id": 20015,
+      "score": 10
+    },
+    {
+      "answer": "漂亮",
+      "difficulty": 1,
+      "explanation": "How beautiful!表达对事物漂亮的赞美；其余选项不是这句话的意思。",
+      "knowledge_point": "What’s your hobby?",
+      "options": [
+        "漂亮",
+        "很饿",
+        "很累",
+        "很冷"
+      ],
+      "question": "同伴展示一件剪纸作品，你赞叹“How beautiful!”。你是在称赞这件作品怎样？",
+      "type": "choice",
+      "id": 20016,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "doing taijiquan表示打太极拳，可以放在My hobby is后介绍爱好。",
+      "knowledge_point": "What’s your hobby?",
+      "options": [],
+      "question": "判断正误：在句子“My hobby is doing taijiquan.”中，doing taijiquan指打太极拳。",
+      "type": "true_false",
+      "id": 20017,
+      "score": 10
+    },
+    {
+      "answer": "cook",
+      "difficulty": 1,
+      "explanation": "表示烹饪的原形词是cook；cooking、cooks和cooked都不是题目要求的原形。",
+      "knowledge_point": "What’s your hobby?",
+      "options": [
+        "cooking",
+        "cook",
+        "cooks",
+        "cooked"
+      ],
+      "question": "制作活动词卡时，需要写表示“烹饪”的英语动词原形。应选哪一个词？",
+      "type": "choice",
+      "id": 20018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "询问对方的爱好用What’s your hobby?，your不能写成you。",
+      "My hobby is...中的is不能漏掉；使用I like...时则不要再加is。",
+      "活动表达要保持完整，如doing taijiquan、paper cutting、reading、cooking。",
+      "抄写run、sing、cook、dance时按原形写，不把题目要求的原形擅自改成running或dancing。"
+    ],
+    "core_concept": "本课学习用What’s your hobby?询问爱好，并用My hobby is...或I like...回答。结合导入页与家庭成员对话，理解playing the erhu、doing taijiquan、paper cutting、reading、cooking等爱好表达；同伴问答还使用dancing。How beautiful!用于赞美漂亮的作品等事物。抄写活动要求规范书写run、sing、cook、dance四个词。",
+    "key_formula": "What’s your hobby? — My hobby is + 活动表达. / I like + 活动表达.",
+    "point": "What’s your hobby?",
+    "tips": "回答爱好时选用一种完整句型，不把My hobby is和I like混在一起。认读活动表达时将整组词一起记忆；抄写时注意dance末尾的e和cook中两个o。"
+  }
+}

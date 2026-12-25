@@ -1,0 +1,90 @@
+{
+  "id": "g3up-54-qingdao-u104-kp8",
+  "title": "同分母分数加减法",
+  "bookId": "g3up-54-qingdao",
+  "unitNumber": 104,
+  "unitTitle": "回顾整理——总复习",
+  "unitLabel": "总复习",
+  "kpIndex": 7,
+  "kpTotal": 19,
+  "questions": [
+    {
+      "answer": "5/9",
+      "difficulty": 1,
+      "explanation": "两部分不重叠，合计为2/9+3/9=5/9，分母9不变。",
+      "knowledge_point": "同分母分数加减法",
+      "options": [],
+      "question": "一块布平均分成9份，取其中2份做布袋，另取3份做桌垫。两种用途合计用了原来这块布的几分之几？用a/b表示。",
+      "type": "calculation",
+      "id": 1040043,
+      "score": 10
+    },
+    {
+      "answer": "3/7",
+      "difficulty": 1,
+      "explanation": "保留部分占原纸的4/7−1/7=3/7。",
+      "knowledge_point": "同分母分数加减法",
+      "options": [],
+      "question": "先取出一张纸的4/7，再从取出的部分中剪掉原来整张纸的1/7。取出部分中尚未剪掉的纸占原来整张纸的几分之几？用a/b表示。",
+      "type": "calculation",
+      "id": 1040044,
+      "score": 10
+    },
+    {
+      "answer": "4/7",
+      "difficulty": 1,
+      "explanation": "两次都以原来整桶水为整体，所以1/7+3/7=4/7。",
+      "knowledge_point": "同分母分数加减法",
+      "options": [],
+      "question": "一桶水，上午用去原来整桶水的1/7，下午用去原来整桶水的3/7。两次合计用去原来整桶水的几分之几？用a/b表示。",
+      "type": "calculation",
+      "id": 1040045,
+      "score": 10
+    },
+    {
+      "answer": "5/8",
+      "difficulty": 2,
+      "explanation": "原来两条彩带等长，每个1/8一样长。用去部分相差7/8−2/8=5/8。",
+      "knowledge_point": "同分母分数加减法",
+      "options": [],
+      "question": "红、蓝两条彩带原来等长。红彩带用去它的7/8，蓝彩带用去它的2/8。红彩带比蓝彩带多用的长度占原来一条彩带长度的几分之几？用a/b表示。",
+      "type": "calculation",
+      "id": 1040046,
+      "score": 10
+    },
+    {
+      "answer": "2/6",
+      "difficulty": 1,
+      "explanation": "其他人吃掉的部分是3/6−1/6=2/6。按题目要求保留分母6，不要求约分。",
+      "knowledge_point": "同分母分数加减法",
+      "options": [],
+      "question": "一块披萨一共被吃掉原来整块的3/6，其中哥哥吃掉原来整块的1/6，其余由其他人吃掉。其他人吃掉原来整块披萨的几分之几？用a/b表示，分母保留为6。",
+      "type": "calculation",
+      "id": 1040047,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "分母相同，只把分子相加：2/5+1/5=3/5。",
+      "knowledge_point": "同分母分数加减法",
+      "options": [],
+      "question": "判断：同一个整体中互不重叠的2/5和1/5，合起来占这个整体的3/5。",
+      "type": "true_false",
+      "id": 1040048,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把分子和分母同时相加或同时相减。",
+      "把第二次用去的剩余部分的分数，误当作原来整体的分数。",
+      "合并部分时没有确认这些部分是否重叠。",
+      "求相差多少时，颠倒被减数与减数。"
+    ],
+    "core_concept": "同分母分数表示的分数单位相同，相加减时分母不变，只把分子相加减。解决实际问题时，要确认分数以哪个整体为标准：求不重叠部分的合计用加法，求两部分的差用减法。",
+    "key_formula": "同分母分数相加减：分母不变，分子相加减。",
+    "point": "同分母分数加减法",
+    "tips": "先说清每个分数表示哪个整体的几份，再判断求合计还是求相差。可把整体想成若干个同样大的小份，计算后数一数结果应有几份。"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "science-g4up-u3-kp7",
+  "title": "重力的定义",
+  "bookId": "science-g4up",
+  "unitNumber": 3,
+  "unitTitle": "运动和力",
+  "kpIndex": 6,
+  "kpTotal": 29,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "地球附近的物体会受到地球的吸引，这种力叫重力；在地球表面附近，重力方向大致向下，指向地球中心。",
+      "knowledge_point": "重力的定义",
+      "options": [],
+      "question": "地球表面的物体都会受到一个向下的拉力，这个力就是重力。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "重力",
+      "difficulty": 1,
+      "explanation": "地球对附近物体的吸引作用，使物体受到的力叫重力。",
+      "knowledge_point": "重力的定义",
+      "options": [],
+      "question": "地球对附近物体的吸引作用，使物体受到的力叫作____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 60
+    },
+    {
+      "answer": "地球",
+      "difficulty": 1,
+      "explanation": "重力来自地球对物体的吸引。",
+      "knowledge_point": "重力的定义",
+      "options": [],
+      "question": "苹果从树上落下，是因为____对苹果有吸引作用。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 61
+    },
+    {
+      "answer": "大致指向地球中心",
+      "difficulty": 2,
+      "explanation": "在地球表面附近，重力方向大致指向地球中心，所以我们通常说重力方向向下。",
+      "knowledge_point": "重力的定义",
+      "options": [],
+      "question": "在地球表面附近，重力的方向大致是怎样的？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 62
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "静止在桌面上的书也受到重力。桌面对书的支持力抵消了重力的作用效果，使书保持静止。",
+      "knowledge_point": "重力的定义",
+      "options": [],
+      "question": "一本书静止在桌面上，所以它没有受到重力。",
+      "score": 2,
+      "type": "true_false",
+      "id": 63
+    },
+    {
+      "answer": "A",
+      "difficulty": 2,
+      "explanation": "地球附近的物体通常都会受到重力，物体是否运动不决定它是否受到重力。",
+      "knowledge_point": "重力的定义",
+      "options": [
+        "A. 静止在地面上的球",
+        "B. 正在下落的球",
+        "C. A和B都会"
+      ],
+      "question": "下面哪些物体会受到重力？",
+      "score": 2,
+      "type": "choice",
+      "id": 64
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把重力和磁力混为一谈；重力是地球对物体的吸引作用。",
+      "认为只有正在下落的物体才受重力；静止或被支撑的物体也受到重力。",
+      "把重力方向说成指向地面某一边；重力的方向大致指向地球中心。"
+    ],
+    "core_concept": "重力是由于地球的吸引而使物体受到的力。地球附近的物体，无论静止还是运动，通常都会受到重力。",
+    "key_formula": "本课主要认识重力的定义和方向，不涉及计算公式。",
+    "point": "重力的定义",
+    "tips": "可以用苹果落地、松手的橡皮掉下等现象来观察重力。物体被桌面托住时，仍然受到向下的重力，只是桌面给它向上的支持力，使它没有落下。"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "english-g6down-u4-kp10",
+  "title": "个人爱好对比",
+  "bookId": "english-g6down",
+  "unitNumber": 4,
+  "unitTitle": "Unit 4 Then and now",
+  "kpIndex": 9,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "like",
+      "difficulty": 1,
+      "explanation": "didn't 后面接动词原形，所以用 like。",
+      "knowledge_point": "个人爱好对比",
+      "options": [
+        "liked",
+        "like",
+        "likes",
+        "liking"
+      ],
+      "question": "I didn't _____ like eggs before.",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "likes",
+      "difficulty": 1,
+      "explanation": "句子描述现在的喜好，主语是第三人称单数 Amy，所以 like 要加 -s。",
+      "knowledge_point": "个人爱好对比",
+      "options": [
+        "like",
+        "likes",
+        "liked",
+        "liking"
+      ],
+      "question": "Amy _____ playing badminton now, but she didn't like it before.",
+      "score": 5,
+      "type": "choice",
+      "id": 70
+    },
+    {
+      "answer": "didn't use to",
+      "difficulty": 2,
+      "explanation": "didn't 后接动词原形。didn't use to 表示过去没有某种习惯或喜好。",
+      "knowledge_point": "个人爱好对比",
+      "options": [
+        "doesn't used to",
+        "didn't use to",
+        "didn't used to",
+        "don't use to"
+      ],
+      "question": "Tom _____ like drawing, but now he draws every day.",
+      "score": 5,
+      "type": "choice",
+      "id": 71
+    },
+    {
+      "answer": "swimming",
+      "difficulty": 1,
+      "explanation": "like 后面可以接动词-ing形式，因此填 swimming。",
+      "knowledge_point": "个人爱好对比",
+      "options": [],
+      "question": "I like _____ (swim) now, but I didn't like it before.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 72
+    },
+    {
+      "answer": "but",
+      "difficulty": 1,
+      "explanation": "前后两部分表示过去和现在的不同，用 but（但是）连接。",
+      "knowledge_point": "个人爱好对比",
+      "options": [],
+      "question": "I didn't like milk before, _____ I like it now.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 73
+    },
+    {
+      "answer": "She likes reading now, but she didn't like it before.",
+      "difficulty": 2,
+      "explanation": "She 是第三人称单数，描述现在的喜好时用 likes；描述过去的否定喜好时用 didn't like，didn't 后用动词原形。",
+      "knowledge_point": "个人爱好对比",
+      "options": [],
+      "question": "根据提示写句子：she / like reading now / but / not like it before",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 74
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "didn't 后面要接动词原形，不能接过去式或第三人称单数形式。",
+      "比较过去和现在的爱好时，要注意句子中的时间词，如 before、now。",
+      "like 后接名词或动词-ing形式，如 like music、like swimming。"
+    ],
+    "core_concept": "谈论个人爱好变化时，可以用过去时描述以前的喜好，用一般现在时描述现在的喜好。例如：I didn't like eggs before, but I like them now.（我以前不喜欢鸡蛋，但现在喜欢了。）",
+    "key_formula": "过去：主语 + didn't + 动词原形；现在：主语 + like/likes + 名词或动词-ing形式。对比时常用 before、now 和 but。",
+    "point": "个人爱好对比",
+    "tips": "先看句子是在说过去还是现在，再选择合适的动词形式。didn't 后始终用动词原形；主语是 he、she 或单数人名时，现在时的 like 通常加 -s。"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": "science-g4down-u1-kp13",
+  "title": "茎的运输作用",
+  "bookId": "science-g4down",
+  "unitNumber": 1,
+  "unitTitle": "植物的生长变化",
+  "kpIndex": 12,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "运输水分",
+      "difficulty": 1,
+      "explanation": "茎内的导管负责将水和无机盐由下向上运输到植物各部分。有色水进入茎后留下红色线条，说明茎能运输水分。",
+      "knowledge_point": "茎的运输作用",
+      "options": [
+        "固定植物",
+        "吸收水分",
+        "运输水分",
+        "制造养料"
+      ],
+      "question": "我们将植物的茎放入红色水中，纵切发现有红色线条，这说明茎有（）的作用。",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "水分和无机盐",
+      "difficulty": 1,
+      "explanation": "根吸收水分和无机盐后，它们主要通过茎内的导管输送到植物各部分。",
+      "knowledge_point": "茎的运输作用",
+      "options": [],
+      "question": "根吸收的水分和无机盐，主要由茎中的导管运输到植物各部分。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 86
+    },
+    {
+      "answer": "筛管",
+      "difficulty": 2,
+      "explanation": "筛管主要运输叶制造的养料，导管主要运输水分和无机盐。",
+      "knowledge_point": "茎的运输作用",
+      "options": [],
+      "question": "叶制造的养料主要通过茎中的______运输到植物需要的地方。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 87
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "导管的主要作用是运输水分和无机盐；筛管主要运输叶制造的养料。",
+      "knowledge_point": "茎的运输作用",
+      "options": [
+        "运输叶制造的养料",
+        "运输水分和无机盐",
+        "吸收阳光",
+        "固定植物"
+      ],
+      "question": "茎中的导管主要有什么作用？",
+      "score": 5,
+      "type": "choice",
+      "id": 88
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "吸收水分和无机盐的主要器官是根；茎主要负责运输。",
+      "knowledge_point": "茎的运输作用",
+      "options": [],
+      "question": "判断：植物的茎主要负责从土壤中吸收水分和无机盐。",
+      "score": 5,
+      "type": "true_false",
+      "id": 89
+    },
+    {
+      "answer": "水和无机盐",
+      "difficulty": 2,
+      "explanation": "植物的根吸收水分和无机盐，茎中的导管再将它们运输到植物各部分。",
+      "knowledge_point": "茎的运输作用",
+      "options": [],
+      "question": "小明把植物的茎插入有色水中，过一段时间后茎内出现了有色线条。这些线条能说明茎运输了什么？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 90
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把茎的运输作用误认为吸收作用：根主要吸收水分和无机盐，茎负责运输。",
+      "认为茎只运输水分；茎还运输无机盐和叶制造的养料。",
+      "把导管和筛管的作用混淆：导管主要运输水分和无机盐，筛管主要运输叶制造的养料。"
+    ],
+    "core_concept": "茎连接植物的根、叶等部分，内部有运输组织。导管把根吸收的水分和无机盐输送到植物各部分；筛管把叶制造的养料输送到植物需要的地方。将茎插入有色水中一段时间后纵切，看到茎内出现有色线条，可以说明茎能运输水分。",
+    "key_formula": "根吸收水分和无机盐 → 茎中的导管运输 → 植物各部分；叶制造的养料 → 茎中的筛管运输 → 植物各部分",
+    "point": "茎的运输作用",
+    "tips": "观察茎的运输作用时，可将新鲜植物的茎插入有色水中，等待一段时间后再纵切观察。看到颜色沿茎内的线状部分分布，说明水通过茎内的运输组织移动。实验中要注意比较插入有色水前后的变化。"
+  }
+}

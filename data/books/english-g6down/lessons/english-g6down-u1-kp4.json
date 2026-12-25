@@ -1,0 +1,94 @@
+{
+  "id": "english-g6down-u1-kp4",
+  "title": "形容词比较级构成规则",
+  "bookId": "english-g6down",
+  "unitNumber": 1,
+  "unitTitle": "Unit 1 How tall are you?",
+  "kpIndex": 3,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "tall 是短形容词，一般在词尾加 -er，构成 taller。",
+      "knowledge_point": "形容词比较级构成规则",
+      "options": [],
+      "question": "形容词 tall 的比较级形式是 taller。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "heavy 以辅音字母加 y 结尾，要把 y 变成 i 再加 -er，正确形式是 heavier。",
+      "knowledge_point": "形容词比较级构成规则",
+      "options": [],
+      "question": "heavy 的比较级是 heavyer。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "nicer",
+      "difficulty": 1,
+      "explanation": "nice 以不发音的 e 结尾，构成比较级时直接加 -r。",
+      "knowledge_point": "形容词比较级构成规则",
+      "options": [],
+      "question": "写出 nice 的比较级：______。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 42
+    },
+    {
+      "answer": "bigger",
+      "difficulty": 2,
+      "explanation": "big 以短元音加一个辅音字母结尾，构成比较级时双写末尾的 g，再加 -er。",
+      "knowledge_point": "形容词比较级构成规则",
+      "options": [],
+      "question": "写出 big 的比较级：______。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 43
+    },
+    {
+      "answer": "more beautiful",
+      "difficulty": 2,
+      "explanation": "beautiful 是较长的形容词，通常在前面加 more 构成比较级，因此正确形式是 more beautiful。",
+      "knowledge_point": "形容词比较级构成规则",
+      "options": [
+        "more beautiful",
+        "beautifuler",
+        "beautifuller",
+        "most beautiful"
+      ],
+      "question": "选择 beautiful 的正确比较级形式。",
+      "score": 2,
+      "type": "choice",
+      "id": 44
+    },
+    {
+      "answer": "better",
+      "difficulty": 2,
+      "explanation": "good 的比较级是不规则变化 better，不能按一般规则写成 gooder。",
+      "knowledge_point": "形容词比较级构成规则",
+      "options": [],
+      "question": "写出 good 的比较级：______。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 45
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "以辅音字母加 y 结尾时，误在词尾直接加 -er，如把 heavy 写成 heavyer。",
+      "以不发音的 e 结尾时，误重复添加 e，如把 nice 写成 niceer。",
+      "短元音加一个辅音字母结尾时，容易忘记双写末尾辅音字母，如把 big 写成 biger。",
+      "较长的形容词通常用 more 构成比较级，不要一律加 -er。"
+    ],
+    "core_concept": "比较两个事物或人的特征时，常用形容词比较级。多数短形容词在词尾加 -er；拼写变化取决于形容词的词尾。较长的形容词通常在前面加 more。常见不规则变化需要单独记忆。",
+    "key_formula": "A + be + 形容词比较级 + than + B.（A 比 B 更……）",
+    "point": "形容词比较级构成规则",
+    "tips": "先观察形容词的长度和词尾，再选择构成方法。比较两者时通常用 than；注意 heavy 的变化是 heavier，而不是 heavyer。"
+  }
+}

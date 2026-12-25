@@ -1,0 +1,161 @@
+{
+  "id": "english-g3down-u2-kp1",
+  "title": "家庭成员称谓认读",
+  "bookId": "english-g3down",
+  "unitNumber": 2,
+  "unitTitle": "My family",
+  "kpIndex": 0,
+  "kpTotal": 3,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "father 是父亲，母亲是 mother。",
+      "knowledge_point": "家庭成员称谓认读",
+      "options": [],
+      "question": "'father' 对应的是母亲。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "grandma 是 grandmother 的常见口语说法，都表示祖母。",
+      "knowledge_point": "家庭成员称谓认读",
+      "options": [],
+      "question": "'grandmother' 和 'grandma' 意思相同。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "Sarah 是女孩，可以称为 sister；brother 指兄弟。",
+      "knowledge_point": "家庭成员称谓认读",
+      "options": [],
+      "question": "Sarah是女孩，她可以是别人的 'brother'。",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "grandfather",
+      "difficulty": 1,
+      "explanation": "爸爸的爸爸是祖父，英文是 grandfather，也可以说 grandpa。",
+      "knowledge_point": "家庭成员称谓认读",
+      "options": [
+        "grandfather",
+        "grandmother",
+        "mother",
+        "father"
+      ],
+      "question": "My father's father is my ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "这是我的姐姐/妹妹。",
+      "difficulty": 1,
+      "explanation": "sister 表示姐妹，可指姐姐或妹妹。",
+      "knowledge_point": "家庭成员称谓认读",
+      "options": [
+        "这是我的哥哥。",
+        "这是我的弟弟。",
+        "这是我的姐姐/妹妹。",
+        "这是我的父亲。"
+      ],
+      "question": "'This is my sister.' 的中文意思是：",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "grandma",
+      "difficulty": 1,
+      "explanation": "爸爸的妈妈是祖母，英文可以说 grandma 或 grandmother。",
+      "knowledge_point": "家庭成员称谓认读",
+      "options": [
+        "grandpa",
+        "dad",
+        "grandma",
+        "brother"
+      ],
+      "question": "My father's mother is my ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 11
+    },
+    {
+      "answer": "mother",
+      "difficulty": 2,
+      "explanation": "“妈妈”可以用 mother 表示，也可以说 mom。",
+      "knowledge_point": "家庭成员称谓认读",
+      "options": [
+        "dad",
+        "mother",
+        "father",
+        "brother"
+      ],
+      "question": "This is my ______ (妈妈).",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "father",
+      "difficulty": 1,
+      "explanation": "father 表示父亲；句子中的 He 指男性。",
+      "knowledge_point": "家庭成员称谓认读",
+      "options": [],
+      "question": "—Who's that man? —He is my ___ (父亲).",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 16
+    },
+    {
+      "answer": "sister",
+      "difficulty": 1,
+      "explanation": "姐姐或妹妹都可以用 sister 表示。",
+      "knowledge_point": "家庭成员称谓认读",
+      "options": [],
+      "question": "This is my ___ (姐姐).",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 17
+    },
+    {
+      "answer": "A-3,B-4,C-2,D-1",
+      "difficulty": 1,
+      "explanation": "mother-母亲，brother-兄弟，grandpa-祖父，dad-爸爸。",
+      "knowledge_point": "家庭成员称谓认读",
+      "options": [
+        "mother",
+        "brother",
+        "grandpa",
+        "dad",
+        "爸爸",
+        "祖父",
+        "母亲",
+        "兄弟"
+      ],
+      "question": "给下列单词选择正确的中文意思。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 20
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 father（父亲）和 mother（母亲）混淆。",
+      "把 brother（兄弟）和 sister（姐妹）混淆。",
+      "忘记 grandpa/grandfather 表示祖父，grandma/grandmother 表示祖母。"
+    ],
+    "core_concept": "认读常见家庭成员称谓，并理解这些词所表示的家庭关系。",
+    "key_formula": "father/dad = 父亲；mother/mom = 母亲；brother = 兄弟；sister = 姐妹；grandfather/grandpa = 祖父；grandmother/grandma = 祖母。",
+    "point": "家庭成员称谓认读",
+    "tips": "记忆时可按关系分类：父母是 father/dad 和 mother/mom；兄弟姐妹是 brother 和 sister；祖父母是 grandfather/grandpa 和 grandmother/grandma。"
+  }
+}

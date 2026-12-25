@@ -1,0 +1,111 @@
+{
+  "id": "english-g4up-u5-kp15",
+  "title": "句意理解",
+  "bookId": "english-g4up",
+  "unitNumber": 5,
+  "unitTitle": "Dinner's ready",
+  "kpIndex": 14,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "bread",
+      "difficulty": 2,
+      "explanation": "hungry 表示“饿了”，饿了通常想吃食物。bread 是“面包”，符合句意。",
+      "knowledge_point": "句意理解",
+      "options": [
+        "water",
+        "milk",
+        "juice",
+        "bread"
+      ],
+      "question": "I am hungry. I'd like some ___.",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "thirsty 表示“渴了”，渴了可以喝水，所以这句话的意思是“我渴了。我想喝点水。”",
+      "knowledge_point": "句意理解",
+      "options": [
+        "A. 我饿了。我想吃点水。",
+        "B. 我渴了。我想喝点水。",
+        "C. 我累了。我想喝点水。",
+        "D. 我冷了。我想吃点水。"
+      ],
+      "question": "“I am thirsty. I'd like some water.”是什么意思？",
+      "score": 5,
+      "type": "choice",
+      "id": 96
+    },
+    {
+      "answer": "C",
+      "difficulty": 1,
+      "explanation": "句子说“今天是星期一”，所以问“今天是星期几？”应回答“星期一”。",
+      "knowledge_point": "句意理解",
+      "options": [
+        "A. It is sunny.",
+        "B. It is June.",
+        "C. It is Monday.",
+        "D. It is seven."
+      ],
+      "question": "Today is Monday. What day is it today?",
+      "score": 5,
+      "type": "choice",
+      "id": 97
+    },
+    {
+      "answer": "T",
+      "difficulty": 1,
+      "explanation": "句子表示“猫在桌子下面”，与题目陈述的意思相同，因此判断为正确。",
+      "knowledge_point": "句意理解",
+      "options": [
+        "T",
+        "F"
+      ],
+      "question": "“The cat is under the table.” 的意思是“猫在桌子下面”。",
+      "score": 5,
+      "type": "true_false",
+      "id": 98
+    },
+    {
+      "answer": "is",
+      "difficulty": 2,
+      "explanation": "句意是“她的生日在五月”。表示月份时用介词 in；主语 Her birthday 是单数，因此用 is。",
+      "knowledge_point": "句意理解",
+      "options": [],
+      "question": "Her birthday ___ in May.（她的生日在五月。）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 99
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "Mike 周末去了公园，并且在那里踢了足球，所以他说“我在公园踢了足球”符合短文内容。",
+      "knowledge_point": "句意理解",
+      "options": [
+        "A. Mike stayed at home.",
+        "B. Mike played football in the park.",
+        "C. Mike went to school on Sunday.",
+        "D. Mike played basketball at school."
+      ],
+      "question": "Mike went to the park on Sunday. He played football with his friends. What did Mike do on Sunday?",
+      "score": 5,
+      "type": "choice",
+      "id": 100
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只看句子中的单个词，忽略整句话的意思。",
+      "遇到生词就猜答案，没有结合上下文。",
+      "混淆表达相近需求的词语，如 hungry（饿）和 thirsty（渴）。"
+    ],
+    "core_concept": "句意理解就是读懂句子表达的整体意思，再根据句中线索选择合适的信息或回答。可以先找出人物、动作、时间、地点和感受等关键词，再结合上下文判断。",
+    "key_formula": "读句子 → 找关键词 → 联系上下文 → 判断句意 → 选择合适答案",
+    "point": "句意理解",
+    "tips": "做题时可以先把句子大意说出来，再排除与句意不相符的选项。注意 hungry（饿）、thirsty（渴）、tired（累）等描述感受的词，以及表示时间、地点和动作的词。"
+  }
+}

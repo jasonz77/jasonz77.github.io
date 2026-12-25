@@ -1,0 +1,88 @@
+{
+  "id": "science-g5down-u1-kp24",
+  "title": "食物网计算",
+  "bookId": "science-g5down",
+  "unitNumber": 1,
+  "unitTitle": "生物与环境",
+  "kpIndex": 23,
+  "kpTotal": 28,
+  "questions": [
+    {
+      "answer": "2",
+      "difficulty": 1,
+      "explanation": "从草到鹰有两条不同的完整路径：草→兔→鹰、草→鼠→鹰，因此共有2条食物链。",
+      "knowledge_point": "食物网计算",
+      "options": [],
+      "question": "如果一个食物网由“草→兔→鹰”和“草→鼠→鹰”构成，此网中共有（ ）条食物链。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 19
+    },
+    {
+      "answer": "3",
+      "difficulty": 1,
+      "explanation": "草到蛇的路径分别是草→鼠→蛇、草→鼠→鹰→蛇、草→兔→鹰→蛇，共3条。",
+      "knowledge_point": "食物网计算",
+      "options": [],
+      "question": "食物网中有“草→鼠”“草→兔”“鼠→蛇”“鼠→鹰”“兔→鹰”“鹰→蛇”这些关系。从草到蛇共有（ ）条不同的食物链。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 144
+    },
+    {
+      "answer": "3",
+      "difficulty": 1,
+      "explanation": "从草出发分别可以沿草→兔、草→鼠、草→蝗虫到达三种不同的初级消费者，共有3条以草开头的一步路径。",
+      "knowledge_point": "食物网计算",
+      "options": [],
+      "question": "某食物网中有“草→兔”“草→鼠”“草→蝗虫”“兔→鹰”“鼠→鹰”“蝗虫→青蛙”。从草出发，第一步共有（ ）种不同走法。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 145
+    },
+    {
+      "answer": "3",
+      "difficulty": 2,
+      "explanation": "从草到鹰有三条完整路径：草→兔→鹰、草→鼠→鹰、草→蝗虫→青蛙→鹰。",
+      "knowledge_point": "食物网计算",
+      "options": [],
+      "question": "食物网中有“草→兔”“草→鼠”“草→蝗虫”“兔→鹰”“鼠→鹰”“蝗虫→青蛙”“青蛙→鹰”。从草到鹰共有（ ）条食物链。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 146
+    },
+    {
+      "answer": "错误",
+      "difficulty": 2,
+      "explanation": "箭头表示食物中的能量流向捕食者，因此“草→兔”表示兔吃草，不表示草吃兔。",
+      "knowledge_point": "食物网计算",
+      "options": [],
+      "question": "判断：在“草→兔→鹰”中，箭头表示能量由草流向兔，再由兔流向鹰。（ ）",
+      "score": 5,
+      "type": "true_false",
+      "id": 147
+    },
+    {
+      "answer": "4",
+      "difficulty": 2,
+      "explanation": "从草到鹰的路径有草→兔→鹰、草→鼠→鹰、草→蝗虫→青蛙→鹰；此外草→蝗虫→鸟→鹰也是一条路径，共4条。",
+      "knowledge_point": "食物网计算",
+      "options": [],
+      "question": "一个食物网中有“草→兔”“草→鼠”“草→蝗虫”“兔→鹰”“鼠→鹰”“蝗虫→青蛙”“青蛙→鹰”“蝗虫→鸟”“鸟→鹰”。从草到鹰共有（ ）条不同的食物链。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 148
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把箭头方向看反；箭头表示食物中的能量流向捕食者。",
+      "把食物网中的每一种生物或每一条箭头都当成一条食物链。",
+      "重复计算相同路径，或遗漏从起点到终点的路径。"
+    ],
+    "core_concept": "食物网是多条食物链交织形成的关系网。计算食物链时，沿箭头方向，从同一个起点出发，逐条找出到终点的完整路径；每条不同的完整路径算一条食物链。",
+    "key_formula": "食物链条数＝从起点到终点的不同完整路径数。",
+    "point": "食物网计算",
+    "tips": "先找题目指定的起点和终点，再沿箭头逐条追踪。可以把每条完整路径写下来并编号，最后检查是否有重复或遗漏。"
+  }
+}

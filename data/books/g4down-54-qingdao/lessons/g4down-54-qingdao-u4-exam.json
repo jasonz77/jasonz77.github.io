@@ -1,0 +1,93 @@
+{
+  "id": "g4down-54-qingdao-u4-exam",
+  "title": "第 4 单元挑战",
+  "bookId": "g4down-54-qingdao",
+  "unitNumber": 4,
+  "unitTitle": "四 中国的热极——认识负数",
+  "kpIndex": 6,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "0℃",
+      "difficulty": 1,
+      "explanation": "0℃是零上温度与零下温度的分界，不表示没有温度。其余三个温度均不符合题意。",
+      "knowledge_point": "认识正数和负数",
+      "options": [
+        "+1℃",
+        "0℃",
+        "+10℃",
+        "-1℃"
+      ],
+      "question": "哪个温度是零上温度与零下温度的分界？",
+      "type": "choice",
+      "id": 49001,
+      "score": 10
+    },
+    {
+      "answer": "-9",
+      "difficulty": 1,
+      "explanation": "约定上车记正、下车记负，下车9人记为-9。",
+      "knowledge_point": "用正负数表示相反意义的量",
+      "options": [],
+      "question": "公交车用正数记录上车人数，用负数记录下车人数。在一个站点下车9人，应记录为多少人？只写数值。",
+      "type": "calculation",
+      "id": 49002,
+      "score": 10
+    },
+    {
+      "answer": "起点以西2米",
+      "difficulty": 2,
+      "explanation": "向东走的3米抵消了向西走的3米，还剩向西2米。不是向东2米，也不是距起点8米。",
+      "knowledge_point": "在直线上表示正负数",
+      "options": [
+        "起点以东2米",
+        "起点以西2米",
+        "起点以东8米",
+        "起点以西8米"
+      ],
+      "question": "在一条东西向直线上，小安从起点先向西走5米，再向东走3米。小安最后在哪里？",
+      "type": "choice",
+      "id": 49003,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "500±10克表示允许的质量范围是490克到510克，包含两个端点；既允许偏多，也允许偏少。",
+      "knowledge_point": "认识正负偏差",
+      "options": [],
+      "question": "商品标注“500±10克”，表示实际质量允许在490克到510克之间，包含490克和510克。",
+      "type": "true_false",
+      "id": 49004,
+      "score": 10
+    },
+    {
+      "answer": "低于参考体重0.5千克",
+      "difficulty": 2,
+      "explanation": "按实际体重与参考体重的差记录，负号表示低于参考值，0.5表示相差0.5千克。不能由此推断实际体重或健康状况。",
+      "knowledge_point": "课外实践：记录体重差",
+      "options": [
+        "实际体重是0.5千克",
+        "低于参考体重0.5千克",
+        "高于参考体重0.5千克",
+        "一定不健康"
+      ],
+      "question": "一份虚构的体重记录约定：高于参考体重记正，低于参考体重记负。一人的体重差记为-0.5千克。这表示什么？",
+      "type": "choice",
+      "id": 49005,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "这是一笔存入记录，只说明本次存入80元。没有原有余额等信息，不能确定交易后的余额。",
+      "knowledge_point": "我学会了吗：认识负数复习",
+      "options": [],
+      "question": "某账户规定存入记正、支出记负。仅知道其中一笔交易记录为+80元，就能断定这笔交易后账户余额是80元。",
+      "type": "true_false",
+      "id": 49006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

@@ -1,0 +1,98 @@
+{
+  "id": "chinese-g1down-u3-kp3",
+  "title": "ABB式词语积累",
+  "bookId": "chinese-g1down",
+  "unitNumber": 3,
+  "unitTitle": "伙伴",
+  "kpIndex": 2,
+  "kpTotal": 15,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "“安安静静”由“安、安、静、静”组成，前两个字相同，后两个字也相同，是AABB式，不是ABB式。ABB式如“静悄悄”，由一个“静”和两个相同的“悄”组成。",
+      "knowledge_point": "ABB式词语积累",
+      "options": [],
+      "question": "“安安静静”是ABB式词语吗？",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "“叽叽喳喳”中前两个字是“叽叽”，后两个字是“喳喳”，共四个字，属于AABB式，不是ABB式。后两个字相同还不够，ABB式还要符合“第一个字加后两个相同的字”的结构。",
+      "knowledge_point": "ABB式词语积累",
+      "options": [],
+      "question": "“叽叽喳喳”是ABB式词语，因为它的后两个字相同。",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "静悄悄",
+      "difficulty": 1,
+      "explanation": "题目说明教室里没有人，也没有声音，适合用“静悄悄”描写安静的状态。“笑嘻嘻”描写笑的样子，“胖乎乎”描写样子，“红润润”常描写颜色或气色。",
+      "knowledge_point": "ABB式词语积累",
+      "options": [
+        "笑嘻嘻",
+        "静悄悄",
+        "胖乎乎",
+        "红润润"
+      ],
+      "question": "天黑了，教室里没有人，也没有声音。下面哪个词语最适合形容教室？",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "红彤彤、绿油油、黄灿灿、白茫茫",
+      "difficulty": 1,
+      "explanation": "按“红、绿、黄、白”的顺序配对，得到“红彤彤、绿油油、黄灿灿、白茫茫”。每个词都是一个颜色字加上两个相同的字，符合ABB式。",
+      "knowledge_point": "ABB式词语积累",
+      "options": [],
+      "question": "请把颜色和词语配成四组：红、绿、黄、白；彤彤、油油、灿灿、茫茫。每种颜色和每组叠字各用一次，按“红、绿、黄、白”的顺序写出四个完整词语。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 19
+    },
+    {
+      "answer": "后两个字",
+      "difficulty": 1,
+      "explanation": "ABB式词语由第一个字和后两个相同的字组成，所以重复的是“后两个字”。例如“胖乎乎”中，后两个字都是“乎”。",
+      "knowledge_point": "ABB式词语积累",
+      "options": [],
+      "question": "ABB式词语中，重复的是“前两个字”还是“后两个字”？请只填写“前两个字”或“后两个字”。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 30
+    },
+    {
+      "answer": "胖乎乎",
+      "difficulty": 2,
+      "explanation": "“胖乎乎”由“胖”和两个相同的“乎”组成，是ABB式，也适合描写小猫胖胖的样子。“安安静静”“高高兴兴”和“叽叽喳喳”都是AABB式，不符合题目要求。",
+      "knowledge_point": "ABB式词语积累",
+      "options": [
+        "胖乎乎",
+        "安安静静",
+        "高高兴兴",
+        "叽叽喳喳"
+      ],
+      "question": "小猫身体圆圆的，看起来胖胖的。下面哪个三字词语是ABB式，又适合描写小猫的样子？",
+      "score": 5,
+      "type": "choice",
+      "id": 31
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把“安安静静”误认为ABB式；它是AABB式。",
+      "只看后两个字相同就判断是ABB式，还要检查第一个字是否与后两个字不同。",
+      "把“绿油油”误写成“绿悠悠”。"
+    ],
+    "core_concept": "ABB式词语由第一个字和后两个相同的字组成，如“静悄悄”“绿油油”“胖乎乎”。它可以描写安静的状态、颜色或样子。“安安静静”和“叽叽喳喳”都是AABB式，不是ABB式。",
+    "key_formula": "ABB式：第一个字 + 后两个相同的字。例：“静”+“悄悄”，“胖”+“乎乎”。",
+    "point": "ABB式词语积累",
+    "tips": "先看词语有几个字，再检查后两个字是否相同；如果三个字的结构是“一个字 + 两个相同的字”，就是ABB式。还可以联系意思，想想词语描写的是声音、颜色、样子还是状态。"
+  }
+}

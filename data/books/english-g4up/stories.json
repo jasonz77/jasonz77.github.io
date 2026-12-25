@@ -1,0 +1,814 @@
+{
+  "bookId": "english-g4up",
+  "subject": "english",
+  "textbook": "英语四年级上册",
+  "stories": [
+    {
+      "id": "english-g4up-s1",
+      "bookId": "english-g4up",
+      "unitNumber": 1,
+      "unitTitle": "My classroom",
+      "storyIndex": 1,
+      "title": "A New Classroom",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "We have a new classroom."
+        },
+        {
+          "text": "It is very big and clean."
+        },
+        {
+          "text": "Look! This is my new desk."
+        },
+        {
+          "text": "Where is my schoolbag?"
+        },
+        {
+          "text": "It is under the desk."
+        },
+        {
+          "text": "A picture is on the wall."
+        },
+        {
+          "text": "The window is near the computer."
+        },
+        {
+          "text": "Let's clean the classroom together."
+        },
+        {
+          "text": "I clean the blackboard."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "The new classroom is small and dirty.",
+          "options": [],
+          "answer": "False",
+          "explanation": "The story says the classroom is big and clean."
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "Where is the schoolbag?",
+          "options": [
+            "On the desk",
+            "Under the desk",
+            "Near the window",
+            "On the wall"
+          ],
+          "answer": "Under the desk",
+          "explanation": "The text states 'It is under the desk' referring to the schoolbag."
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "What is on the wall?",
+          "options": [],
+          "answer": "A picture",
+          "explanation": "The story mentions 'A picture is on the wall.'"
+        }
+      ]
+    },
+    {
+      "id": "english-g4up-s2",
+      "bookId": "english-g4up",
+      "unitNumber": 1,
+      "unitTitle": "My classroom",
+      "storyIndex": 2,
+      "title": "Clean the Classroom",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Today is Monday."
+        },
+        {
+          "text": "Zhang Peng and Mike clean the classroom."
+        },
+        {
+          "text": "Open the door, please."
+        },
+        {
+          "text": "Turn on the light."
+        },
+        {
+          "text": "The classroom is bright now."
+        },
+        {
+          "text": "Mike, please clean the windows."
+        },
+        {
+          "text": "Look at the kite on the wall."
+        },
+        {
+          "text": "It has a big face and a long tail."
+        },
+        {
+          "text": "We like our classroom very much."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "Mike and Zhang Peng clean the classroom on Monday.",
+          "options": [],
+          "answer": "True",
+          "explanation": "The story starts by saying it's Monday and they are cleaning."
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "What does Zhang Peng want Mike to do?",
+          "options": [
+            "Open the door",
+            "Turn on the light",
+            "Clean the windows",
+            "Clean the blackboard"
+          ],
+          "answer": "Clean the windows",
+          "explanation": "The text says 'Mike, please clean the windows.'"
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "What is on the wall?",
+          "options": [],
+          "answer": "the kite",
+          "explanation": "The story says 'Look at the kite on the wall.'"
+        }
+      ]
+    },
+    {
+      "id": "english-g4up-s3",
+      "bookId": "english-g4up",
+      "unitNumber": 2,
+      "unitTitle": "My schoolbag",
+      "storyIndex": 1,
+      "title": "Mike’s Heavy Schoolbag",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Mike has a new blue schoolbag."
+        },
+        {
+          "text": "It is very heavy today."
+        },
+        {
+          "text": "What is in his schoolbag?"
+        },
+        {
+          "text": "He has an English book and a maths book."
+        },
+        {
+          "text": "He has three storybooks and a candy."
+        },
+        {
+          "text": "Oh, look! There is a cute toy panda too."
+        },
+        {
+          "text": "Mike likes the panda very much."
+        },
+        {
+          "text": "The panda makes his bag heavy but fun."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "Mike has a new green schoolbag.",
+          "options": [],
+          "answer": "False",
+          "explanation": "The story says Mike has a new blue schoolbag, not green."
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "How many books are in Mike's schoolbag in total?",
+          "options": [
+            "Two books",
+            "Three books",
+            "Four books",
+            "Five books"
+          ],
+          "answer": "Five books",
+          "explanation": "He has one English book, one maths book, and three storybooks (1+1+3=5)."
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "There is a cute _____ _____ in his bag.",
+          "options": [],
+          "answer": "toy panda",
+          "explanation": "The text mentions there is a cute toy panda in the bag."
+        }
+      ]
+    },
+    {
+      "id": "english-g4up-s4",
+      "bookId": "english-g4up",
+      "unitNumber": 2,
+      "unitTitle": "My schoolbag",
+      "storyIndex": 2,
+      "title": "A Surprise in the Bag",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Chen Jie likes her big schoolbag."
+        },
+        {
+          "text": "She puts a Chinese book in it."
+        },
+        {
+          "text": "She has a white kite in the bag."
+        },
+        {
+          "text": "Wait! Something is moving in the bag."
+        },
+        {
+          "text": "It is her little cat, Mimi."
+        },
+        {
+          "text": "Mimi is thin and likes the bag."
+        },
+        {
+          "text": "Chen Jie takes Mimi out quickly."
+        },
+        {
+          "text": "The schoolbag is for books, not for cats!"
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "Chen Jie finds a cat in her schoolbag.",
+          "options": [],
+          "answer": "True",
+          "explanation": "The story says Mimi, her little cat, is in the bag."
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "Which word in the story has the same 'i' sound as 'like' (long i)?",
+          "options": [
+            "kite",
+            "big",
+            "thin",
+            "is"
+          ],
+          "answer": "kite",
+          "explanation": "'Kite' and 'like' both have the long /aɪ/ sound, while the others have the short /ɪ/ sound."
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "What kind of book does Chen Jie put in her bag?",
+          "options": [],
+          "answer": "Chinese book",
+          "explanation": "The second sentence says she puts a Chinese book in it."
+        }
+      ]
+    },
+    {
+      "id": "english-g4up-s5",
+      "bookId": "english-g4up",
+      "unitNumber": 3,
+      "unitTitle": "My friends",
+      "storyIndex": 1,
+      "title": "A New Friend",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "I have a new friend in my class."
+        },
+        {
+          "text": "He is tall and strong."
+        },
+        {
+          "text": "He has short hair and big eyes."
+        },
+        {
+          "text": "He has blue glasses on his nose."
+        },
+        {
+          "text": "Is he friendly? Yes, he is."
+        },
+        {
+          "text": "Who's he? He is my friend, Zhang Peng."
+        },
+        {
+          "text": "We like to play together after school."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "The new friend has long hair.",
+          "options": [],
+          "answer": "False",
+          "explanation": "The story says 'He has short hair'."
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "What is on Zhang Peng's nose?",
+          "options": [
+            "blue glasses",
+            "a small hat",
+            "a red note",
+            "blue eyes"
+          ],
+          "answer": "blue glasses",
+          "explanation": "The text states 'He has blue glasses on his nose.'"
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "Zhang Peng is ______ and strong.",
+          "options": [],
+          "answer": "tall",
+          "explanation": "The story describes him as 'tall and strong'."
+        }
+      ]
+    },
+    {
+      "id": "english-g4up-s6",
+      "bookId": "english-g4up",
+      "unitNumber": 3,
+      "unitTitle": "My friends",
+      "storyIndex": 2,
+      "title": "My Quiet Friend",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Look at this girl in the picture."
+        },
+        {
+          "text": "She is my good friend, Chen Jie."
+        },
+        {
+          "text": "She is thin and quiet."
+        },
+        {
+          "text": "She has long hair and a small nose."
+        },
+        {
+          "text": "She has a cute hat on her head."
+        },
+        {
+          "text": "She likes to write a note in her book."
+        },
+        {
+          "text": "I like my friend very much."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "choice",
+          "question": "What is Chen Jie like?",
+          "options": [
+            "She is strong and tall.",
+            "She is thin and quiet.",
+            "She has short hair.",
+            "She is very loud."
+          ],
+          "answer": "She is thin and quiet.",
+          "explanation": "The story says 'She is thin and quiet.'"
+        },
+        {
+          "id": 2,
+          "type": "true_false",
+          "question": "Chen Jie likes to write a note in her book.",
+          "options": [],
+          "answer": "True",
+          "explanation": "The text says 'She likes to write a note in her book.'"
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "Chen Jie has a ______ on her head.",
+          "options": [],
+          "answer": "cute hat",
+          "explanation": "The text states 'She has a cute hat on her head.'"
+        }
+      ]
+    },
+    {
+      "id": "english-g4up-s7",
+      "bookId": "english-g4up",
+      "unitNumber": 4,
+      "unitTitle": "My home",
+      "storyIndex": 1,
+      "title": "Where is Mimi?",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Zhang Peng has a new cat named Mimi."
+        },
+        {
+          "text": "Mimi is very cute."
+        },
+        {
+          "text": "But Mimi is missing now."
+        },
+        {
+          "text": "Is she in the living room?"
+        },
+        {
+          "text": "No, she isn't."
+        },
+        {
+          "text": "Is she in the kitchen?"
+        },
+        {
+          "text": "No, she isn't."
+        },
+        {
+          "text": "Look! The cat is in the bedroom."
+        },
+        {
+          "text": "Mimi is on the big bed."
+        },
+        {
+          "text": "She is sleeping now."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "Mimi is in the kitchen.",
+          "options": [],
+          "answer": "False",
+          "explanation": "The story says 'No, she isn't' when asking if she is in the kitchen. She is in the bedroom."
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "Where is the cat at the end of the story?",
+          "options": [
+            "In the living room",
+            "In the bathroom",
+            "In the study",
+            "In the bedroom"
+          ],
+          "answer": "In the bedroom",
+          "explanation": "The text says 'Look! The cat is in the bedroom.'"
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "Mimi is on the big ____.",
+          "options": [],
+          "answer": "bed",
+          "explanation": "The sentence in the story is 'Mimi is on the big bed.'"
+        }
+      ]
+    },
+    {
+      "id": "english-g4up-s8",
+      "bookId": "english-g4up",
+      "unitNumber": 4,
+      "unitTitle": "My home",
+      "storyIndex": 2,
+      "title": "A Cute Dog",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Look at this room."
+        },
+        {
+          "text": "It is a study."
+        },
+        {
+          "text": "My dog is often here."
+        },
+        {
+          "text": "Can you use the computer?"
+        },
+        {
+          "text": "The dog can use the computer too!"
+        },
+        {
+          "text": "Is he under the desk?"
+        },
+        {
+          "text": "No, he is on the chair."
+        },
+        {
+          "text": "I have a phone for him."
+        },
+        {
+          "text": "He is a cute dog."
+        },
+        {
+          "text": "I love my home and my dog."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "The dog is in the study.",
+          "options": [],
+          "answer": "True",
+          "explanation": "The story mentions the room is a study and the dog is often there."
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "Which word in the story has the same 'u-e' sound as 'tube'?",
+          "options": [
+            "duck",
+            "use",
+            "under",
+            "but"
+          ],
+          "answer": "use",
+          "explanation": "'Use' and 'tube' both follow the u-e pattern and make the /juː/ sound."
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "The dog is on the ____.",
+          "options": [],
+          "answer": "chair",
+          "explanation": "The story says 'No, he is on the chair.'"
+        }
+      ]
+    },
+    {
+      "id": "english-g4up-s9",
+      "bookId": "english-g4up",
+      "unitNumber": 5,
+      "unitTitle": "Dinner's ready",
+      "storyIndex": 1,
+      "title": "A Hungry Panda",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "It is 6 o'clock and the panda family is home."
+        },
+        {
+          "text": "Mom says, \"Dinner's ready!\""
+        },
+        {
+          "text": "The little panda asks, \"What's for dinner?\""
+        },
+        {
+          "text": "Mom has some beef, vegetables and delicious soup."
+        },
+        {
+          "text": "The little panda says, \"I'd like some beef, please.\""
+        },
+        {
+          "text": "Dad says, \"Help yourself. Pass me a bowl and chopsticks.\""
+        },
+        {
+          "text": "The little panda can use chopsticks well."
+        },
+        {
+          "text": "The family is very happy now."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "The panda family is having dinner at 6 o'clock.",
+          "options": [],
+          "answer": "True",
+          "explanation": "The story starts by saying it is 6 o'clock and the family is home for dinner."
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "What would the little panda like for dinner?",
+          "options": [
+            "He would like some beef.",
+            "He would like some bread.",
+            "He would like some milk.",
+            "He would like some chicken."
+          ],
+          "answer": "He would like some beef.",
+          "explanation": "The little panda explicitly says, 'I'd like some beef, please.'"
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "Dad wants a _______ and chopsticks.",
+          "options": [],
+          "answer": "bowl",
+          "explanation": "The text says: 'Pass me a bowl and chopsticks.'"
+        }
+      ]
+    },
+    {
+      "id": "english-g4up-s10",
+      "bookId": "english-g4up",
+      "unitNumber": 5,
+      "unitTitle": "Dinner's ready",
+      "storyIndex": 2,
+      "title": "Mike's School Lunch",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Today is Monday and Mike is at school."
+        },
+        {
+          "text": "He is at the canteen for lunch."
+        },
+        {
+          "text": "Ms. White asks, \"What would you like, Mike?\""
+        },
+        {
+          "text": "He says, \"I'd like some soup and vegetables.\""
+        },
+        {
+          "text": "Ms. White asks him, \"Would you like a knife and fork?\""
+        },
+        {
+          "text": "Mike says, \"No, thank you. I can use chopsticks.\""
+        },
+        {
+          "text": "He is a good boy."
+        },
+        {
+          "text": "He eats all his vegetables."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "Mike uses a knife and fork to eat his lunch.",
+          "options": [],
+          "answer": "False",
+          "explanation": "Mike says 'No, thank you' to the knife and fork because he can use chopsticks."
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "Where is Mike having his lunch?",
+          "options": [
+            "At home",
+            "At the park",
+            "At the canteen",
+            "At the zoo"
+          ],
+          "answer": "At the canteen",
+          "explanation": "The story mentions Mike is at the canteen for lunch."
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "Mike would like some soup and _______.",
+          "options": [],
+          "answer": "vegetables",
+          "explanation": "Mike says, 'I'd like some soup and vegetables.'"
+        }
+      ]
+    },
+    {
+      "id": "english-g4up-s11",
+      "bookId": "english-g4up",
+      "unitNumber": 6,
+      "unitTitle": "Meet my family!",
+      "storyIndex": 1,
+      "title": "Mike's Big Family",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Welcome to my home."
+        },
+        {
+          "text": "How many people are there in my family?"
+        },
+        {
+          "text": "There are five people."
+        },
+        {
+          "text": "My parents are both teachers."
+        },
+        {
+          "text": "This is my uncle."
+        },
+        {
+          "text": "What's his job?"
+        },
+        {
+          "text": "He is a tall driver."
+        },
+        {
+          "text": "I have no sister."
+        },
+        {
+          "text": "But I have a cute little puppy."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "true_false",
+          "question": "There are six people in Mike's family.",
+          "options": [],
+          "answer": "False",
+          "explanation": "The story says there are five people in the family."
+        },
+        {
+          "id": 2,
+          "type": "choice",
+          "question": "What is Mike's uncle's job?",
+          "options": [
+            "He is a teacher.",
+            "He is a driver.",
+            "He is a doctor.",
+            "He is a nurse."
+          ],
+          "answer": "He is a driver.",
+          "explanation": "The text states 'He is a tall driver.'"
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "Mike's father and mother are both ________.",
+          "options": [],
+          "answer": "teachers",
+          "explanation": "The story says 'My parents are both teachers.'"
+        }
+      ]
+    },
+    {
+      "id": "english-g4up-s12",
+      "bookId": "english-g4up",
+      "unitNumber": 6,
+      "unitTitle": "Meet my family!",
+      "storyIndex": 2,
+      "title": "The Happy Farm",
+      "language": "English",
+      "sentences": [
+        {
+          "text": "Look! My aunt is on the farm."
+        },
+        {
+          "text": "She is a busy farmer."
+        },
+        {
+          "text": "My uncle is there too."
+        },
+        {
+          "text": "What's her job?"
+        },
+        {
+          "text": "She is a helpful nurse."
+        },
+        {
+          "text": "No, she is not a nurse today."
+        },
+        {
+          "text": "She is helping my uncle."
+        },
+        {
+          "text": "My family is very happy on the farm."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "type": "choice",
+          "question": "Where is the aunt?",
+          "options": [
+            "In a school",
+            "In a hospital",
+            "On the farm",
+            "In a car"
+          ],
+          "answer": "On the farm",
+          "explanation": "The first sentence says 'My aunt is on the farm.'"
+        },
+        {
+          "id": 2,
+          "type": "true_false",
+          "question": "The aunt is a farmer and she is busy.",
+          "options": [],
+          "answer": "True",
+          "explanation": "The story says 'She is a busy farmer.'"
+        },
+        {
+          "id": 3,
+          "type": "fill_blank_text",
+          "question": "The aunt's usual job is a ________.",
+          "options": [],
+          "answer": "nurse",
+          "explanation": "The story asks what her job is and says 'She is a helpful nurse.'"
+        }
+      ]
+    }
+  ]
+}

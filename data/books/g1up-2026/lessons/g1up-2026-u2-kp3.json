@@ -1,0 +1,107 @@
+{
+  "id": "g1up-2026-u2-kp3",
+  "title": "掌握有关数的顺序和大小比较",
+  "bookId": "g1up-2026",
+  "unitNumber": 2,
+  "unitTitle": "6～10的认识和加、减法",
+  "kpIndex": 2,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "8",
+      "difficulty": 1,
+      "explanation": "6后面接着数两个数是7、8，最后数到8。",
+      "knowledge_point": "掌握有关数的顺序和大小比较",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "7"
+      ],
+      "question": "先说6，再接着往后数两个数。最后数到几？",
+      "type": "choice",
+      "id": 20013,
+      "score": 10
+    },
+    {
+      "answer": "9＞7",
+      "difficulty": 1,
+      "explanation": "9比7大，所以9＞7正确。其余三项都不正确。",
+      "knowledge_point": "掌握有关数的顺序和大小比较",
+      "options": [
+        "8＜6",
+        "9＜7",
+        "9＝7",
+        "9＞7"
+      ],
+      "question": "下面哪个比较式正确？",
+      "type": "choice",
+      "id": 20014,
+      "score": 10
+    },
+    {
+      "answer": "7",
+      "difficulty": 1,
+      "explanation": "按顺序数是6、7、8，中间应填7。",
+      "knowledge_point": "掌握有关数的顺序和大小比较",
+      "options": [],
+      "question": "按顺序填数：6、□、8。方框里填几？",
+      "type": "calculation",
+      "id": 20015,
+      "score": 10
+    },
+    {
+      "answer": "2",
+      "difficulty": 2,
+      "explanation": "从左数第9个杯子右边只有1个杯子，所以它从右数是第2个。",
+      "knowledge_point": "掌握有关数的顺序和大小比较",
+      "options": [
+        "1",
+        "8",
+        "2",
+        "9"
+      ],
+      "question": "10个杯子排成一排，只有一个蓝杯子。蓝杯子从左数是第9个，从右数是第几个？",
+      "type": "choice",
+      "id": 20016,
+      "score": 10
+    },
+    {
+      "answer": "6、7",
+      "difficulty": 2,
+      "explanation": "比较6、7、8、9与8的大小，只有6和7比8小。",
+      "knowledge_point": "掌握有关数的顺序和大小比较",
+      "options": [
+        "6、7",
+        "6、7、8",
+        "8、9",
+        "7、8"
+      ],
+      "question": "四个盒子里分别有6、7、8、9支笔。哪些盒子里的笔比8支少？选出所有符合条件的数量。",
+      "type": "choice",
+      "id": 20017,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "第6个表示一个位置，只取这个位置上的1辆车，不是取6辆车。",
+      "knowledge_point": "掌握有关数的顺序和大小比较",
+      "options": [],
+      "question": "8辆玩具车排成一排。判断：只取出从左数第6辆车，就是取出6辆车。",
+      "type": "true_false",
+      "id": 20018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把接着数时的起始数也算作新数的数。",
+      "把第几个和一共有几个混淆，或忽略数的方向。"
+    ],
+    "core_concept": "按0到10的顺序数，后面的数比前面的数大，相邻两个数相差1。第几个表示位置，几个表示数量。说位置时，要说明从哪边数。",
+    "key_formula": "6＜7＜8＜9＜10。",
+    "point": "掌握有关数的顺序和大小比较",
+    "tips": "比较大小先想数的顺序；找位置先看从哪边数，不把位置当成数量。"
+  }
+}

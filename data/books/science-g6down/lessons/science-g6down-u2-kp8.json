@@ -1,0 +1,93 @@
+{
+  "id": "science-g6down-u2-kp8",
+  "title": "动物的遗传与变异",
+  "bookId": "science-g6down",
+  "unitNumber": 2,
+  "unitTitle": "生物的多样性",
+  "kpIndex": 7,
+  "kpTotal": 18,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "遗传和变异都是生物界普遍存在的生命现象，不是只有某些特定物种才有。",
+      "knowledge_point": "动物的遗传与变异",
+      "options": [],
+      "question": "变异在生物界是普遍存在的，而遗传只发生在特定物种中。",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "金鱼形态各异是人工选择和变异的结果",
+      "difficulty": 2,
+      "explanation": "金鱼个体会出现不同特征，人们经过长期人工选育，培育出许多形态各异的品种。",
+      "knowledge_point": "动物的遗传与变异",
+      "options": [
+        "金鱼是天生的野生品种",
+        "金鱼形态各异是人工选择和变异的结果",
+        "所有金鱼都没有相似之处",
+        "金鱼不会产生变异"
+      ],
+      "question": "下列关于金鱼的说法正确的是（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "遗传",
+      "difficulty": 1,
+      "explanation": "后代与亲代在某些特征上相似，这种现象叫遗传。",
+      "knowledge_point": "动物的遗传与变异",
+      "options": [],
+      "question": "小狗的毛色和亲代相似，这种现象叫作______。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 63
+    },
+    {
+      "answer": "变异",
+      "difficulty": 1,
+      "explanation": "同种动物的个体之间存在差异，属于变异现象。",
+      "knowledge_point": "动物的遗传与变异",
+      "options": [],
+      "question": "同一窝小猫的毛色或体形并不完全相同，这说明动物存在______现象。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 64
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "同种动物的亲代和后代往往有许多相似之处，但不一定完全相同。",
+      "knowledge_point": "动物的遗传与变异",
+      "options": [],
+      "question": "同种动物的后代通常会与亲代有相似的特征，但也可能存在差异。",
+      "score": 2,
+      "type": "true_false",
+      "id": 65
+    },
+    {
+      "answer": "小羊和亲代毛色相似体现遗传；同一群小羊的毛色深浅不同体现变异。",
+      "difficulty": 2,
+      "explanation": "亲代与后代具有相似特征是遗传现象；同种动物的不同个体之间存在差异是变异现象。",
+      "knowledge_point": "动物的遗传与变异",
+      "options": [],
+      "question": "一群小羊中，小羊的毛色与亲代相似，但同一群小羊的毛色深浅不完全相同。请分别说出这两种现象体现了什么。",
+      "score": 4,
+      "type": "fill_blank_text",
+      "id": 66
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为遗传只发生在某些特定物种中；遗传是生物的普遍特征。",
+      "认为同一种动物的个体完全相同；同种动物的个体之间也可能存在差异。",
+      "把所有差异都归因于遗传；动物的外形和生活状况也可能受到环境影响。"
+    ],
+    "core_concept": "动物的后代与亲代在许多特征上相似，这种现象叫遗传；同种动物的不同个体或后代与亲代之间存在差异，这种现象叫变异。遗传和变异是生物界普遍存在的现象。",
+    "key_formula": "遗传：后代与亲代相似；变异：个体之间或亲代与后代之间存在差异。",
+    "point": "动物的遗传与变异",
+    "tips": "观察动物时，可以比较体形、毛色、耳朵形状等特征。既要找出亲代和后代相似的地方，也要注意同种动物个体之间的不同。金鱼品种丰富，是人们利用变异进行长期人工选育的结果。"
+  }
+}

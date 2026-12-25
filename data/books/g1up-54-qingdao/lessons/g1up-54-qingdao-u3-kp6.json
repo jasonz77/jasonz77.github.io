@@ -1,0 +1,103 @@
+{
+  "id": "g1up-54-qingdao-u3-kp6",
+  "title": "6、7的减法",
+  "bookId": "g1up-54-qingdao",
+  "unitNumber": 3,
+  "unitTitle": "三 走进花果山——10以内的加减法",
+  "kpIndex": 5,
+  "kpTotal": 19,
+  "questions": [
+    {
+      "answer": "4",
+      "difficulty": 1,
+      "explanation": "6可以分成2和4，所以拿走2个后剩4个，只有4正确。",
+      "knowledge_point": "6、7的减法",
+      "options": [
+        "4",
+        "3",
+        "6",
+        "5"
+      ],
+      "question": "6个小方块拿走2个，还剩几个小方块？",
+      "type": "choice",
+      "id": 30031,
+      "score": 10
+    },
+    {
+      "answer": "3",
+      "difficulty": 1,
+      "explanation": "6可以分成3和3，取走3枚后剩3枚。",
+      "knowledge_point": "6、7的减法",
+      "options": [],
+      "question": "袋里有6枚游戏币，取走3枚，还剩多少枚？以枚为单位，只填写整数。",
+      "type": "calculation",
+      "id": 30032,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "6减去0仍是6，不是0。",
+      "knowledge_point": "6、7的减法",
+      "options": [],
+      "question": "判断：6-0=0。",
+      "type": "true_false",
+      "id": 30033,
+      "score": 10
+    },
+    {
+      "answer": "5",
+      "difficulty": 2,
+      "explanation": "从7向左退1格到6，再退1格到5，所以落在5上，其他选项均不对。",
+      "knowledge_point": "6、7的减法",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "question": "数线从左到右依次标着0至7，相邻两个整数之间是一格。从7开始向左跳2格，落在哪个数上？",
+      "type": "choice",
+      "id": 30034,
+      "score": 10
+    },
+    {
+      "answer": "0",
+      "difficulty": 1,
+      "explanation": "全部拿走就是拿走7颗，7-7=0。",
+      "knowledge_point": "6、7的减法",
+      "options": [],
+      "question": "桌上原有7颗棋子，把它们全部拿走后，还剩多少颗？以颗为单位，只填写整数。",
+      "type": "calculation",
+      "id": 30035,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 2,
+      "explanation": "3+4=7，所以7-3=4，只有4正确。",
+      "knowledge_point": "6、7的减法",
+      "options": [
+        "5",
+        "4",
+        "2",
+        "3"
+      ],
+      "question": "7只小鸟飞走3只，还剩几只小鸟？",
+      "type": "choice",
+      "id": 30036,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把拿走的数量当成剩下的数量。",
+      "倒着数时把起点算成退的一步，造成多退或少退。",
+      "把减去0和全部减去混淆。"
+    ],
+    "core_concept": "从6或7中去掉一部分，求剩下多少，用减法。可以倒着数，可以根据6、7的组成计算，也可以想加法算减法。整体分成两部分，知道整体和其中一部分，就能求另一部分。",
+    "key_formula": "如：3+4=7，7-3=4，7-4=3；6-0=6，7-7=0。",
+    "point": "6、7的减法",
+    "tips": "数线上从左到右的数依次增大，减几就从起点向左退几格，不把起点算作一步。算完把剩下的数量与拿走的数量相加，检查是否等于原来的数量。"
+  }
+}

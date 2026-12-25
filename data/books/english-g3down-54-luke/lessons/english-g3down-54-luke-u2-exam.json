@@ -1,0 +1,98 @@
+{
+  "id": "english-g3down-54-luke-u2-exam",
+  "title": "第 2 单元挑战",
+  "bookId": "english-g3down-54-luke",
+  "unitNumber": 2,
+  "unitTitle": "Unit 2 Clothes",
+  "kpIndex": 4,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "You have a new cap.",
+      "difficulty": 2,
+      "explanation": "You have表示“你有”，a new cap表示“一顶新帽子”。其余选项分别改变了人物、衣物或新旧信息。",
+      "knowledge_point": "I have a new sweater.",
+      "options": [
+        "I have a new cap.",
+        "You have a new cap.",
+        "You have a new sweater.",
+        "You have a blue cap."
+      ],
+      "question": "选择准确表达“你有一顶新帽子”的句子。",
+      "type": "choice",
+      "id": 29001,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "too small表示“太小”，不是“很可爱”。lovely才表示“可爱的”。",
+      "knowledge_point": "I have a new sweater.",
+      "options": [],
+      "question": "判断正误：“My sweater is too small.”表示“我的毛衣很可爱”。",
+      "type": "true_false",
+      "id": 29002,
+      "score": 10
+    },
+    {
+      "answer": "isn’t",
+      "difficulty": 2,
+      "explanation": "题目明确帽子不是自己的，因此用否定回答“No, it isn’t.”。is构成肯定表达，do和have不能放在这里。",
+      "knowledge_point": "Is this your cap?",
+      "options": [
+        "is",
+        "isn’t",
+        "do",
+        "have"
+      ],
+      "question": "这顶帽子不是你的。补全回答：—Is this your cap? —No, it ____.",
+      "type": "choice",
+      "id": 29003,
+      "score": 10
+    },
+    {
+      "answer": "你的",
+      "difficulty": 1,
+      "explanation": "your表示“你的”，这里是在询问这件毛衣是不是对方的。",
+      "knowledge_point": "Is this your cap?",
+      "options": [
+        "我的",
+        "新的",
+        "谁的",
+        "你的"
+      ],
+      "question": "句子“Is this your sweater?”中的your是什么意思？",
+      "type": "choice",
+      "id": 29004,
+      "score": 10
+    },
+    {
+      "answer": "那是谁的衬衫？",
+      "difficulty": 2,
+      "explanation": "Whose询问主人，shirt是衬衫，that表示“那”。",
+      "knowledge_point": "Whose coat is this?",
+      "options": [
+        "这是你的衬衫吗？",
+        "这是我的毛衣。",
+        "那是谁的衬衫？",
+        "那是谁的外套？"
+      ],
+      "question": "选择“Whose shirt is that?”的准确中文意思。",
+      "type": "choice",
+      "id": 29005,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "前句否认衬衫属于自己，后句说明它属于Peter，两句意思衔接正确。",
+      "knowledge_point": "Again, please!",
+      "options": [],
+      "question": "判断正误：一件衬衫属于Peter，不属于你。别人问你“Is this your shirt?”，你可以回答“No, it isn’t. It’s Peter’s.”。",
+      "type": "true_false",
+      "id": 29006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

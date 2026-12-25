@@ -1,0 +1,88 @@
+{
+  "id": "g2up-54-qingdao-u10-exam",
+  "title": "第 10 单元挑战",
+  "bookId": "g2up-54-qingdao",
+  "unitNumber": 10,
+  "unitTitle": "十 过年——总复习",
+  "kpIndex": 12,
+  "kpTotal": 12,
+  "questions": [
+    {
+      "answer": "每盘放6块点心，4盘共有多少块",
+      "difficulty": 1,
+      "explanation": "已知每盘块数和盘数，可以求总块数；其余问题分别缺少人数、价格或原有数量。",
+      "knowledge_point": "过年情境与知识整理",
+      "options": [
+        "每盘放6块点心，4盘共有多少块",
+        "这些点心平均分给客人，每人几块",
+        "买这些点心共花多少元",
+        "吃掉一些后还剩多少块"
+      ],
+      "question": "春节摆点心，每盘放6块，共摆4盘。只根据这两个信息，下面哪个问题能够求出答案？",
+      "type": "choice",
+      "id": 109001,
+      "score": 10
+    },
+    {
+      "answer": "装满6袋，还剩2个",
+      "difficulty": 1,
+      "explanation": "26÷4=6……2，4×6+2=26，且2小于4。其余选项中，余数为4或6不符合要求；装满7袋还剩2个则需要30个苹果。",
+      "knowledge_point": "有余数的除法",
+      "options": [
+        "装满6袋，还剩2个",
+        "装满6袋，还剩4个",
+        "装满7袋，还剩2个",
+        "装满5袋，还剩6个"
+      ],
+      "question": "把26个苹果每4个装一袋，最多装满几袋，还剩几个？",
+      "type": "choice",
+      "id": 109002,
+      "score": 10
+    },
+    {
+      "answer": "35",
+      "difficulty": 1,
+      "explanation": "每盒7块，5盒共有7×5=35块。",
+      "knowledge_point": "我都学会了吗",
+      "options": [],
+      "question": "每盒积木有7块，5盒这样的积木共有多少块？以块为单位，只填数值。",
+      "type": "calculation",
+      "id": 109003,
+      "score": 10
+    },
+    {
+      "answer": "7",
+      "difficulty": 1,
+      "explanation": "根据口诀七八五十六，56÷8=7。",
+      "knowledge_point": "表内乘除法",
+      "options": [],
+      "question": "计算56÷8。",
+      "type": "calculation",
+      "id": 109004,
+      "score": 10
+    },
+    {
+      "answer": "10",
+      "difficulty": 2,
+      "explanation": "先求已经安排的人数：6×4=24（名）；再求没有安排上车的人数：34－24=10（名）。",
+      "knowledge_point": "分步解决两步问题",
+      "options": [],
+      "question": "有34名同学去活动，已经安排其中一部分同学坐满6辆小车，每辆坐4名同学。还有多少名同学没有安排上车？以名为单位，只填数值。",
+      "type": "calculation",
+      "id": 109005,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "红珠数量是蓝珠的4倍，求蓝珠数量应计算28÷4=7，不能用28×4。",
+      "knowledge_point": "我都学会了吗",
+      "options": [],
+      "question": "红珠有28颗，红珠的数量是蓝珠的4倍。求蓝珠有多少颗，应计算28×4。这个说法对吗？",
+      "type": "true_false",
+      "id": 109006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

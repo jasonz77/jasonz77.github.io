@@ -1,0 +1,100 @@
+{
+  "id": "chinese-g4down-u3-kp11",
+  "title": "文学常识",
+  "bookId": "chinese-g4down",
+  "unitNumber": 3,
+  "unitTitle": "现代诗歌",
+  "kpIndex": 10,
+  "kpTotal": 17,
+  "questions": [
+    {
+      "answer": "现代诗一定要像古诗一样对仗工整。",
+      "difficulty": 3,
+      "explanation": "现代诗形式自由，不强制要求工整对仗。",
+      "knowledge_point": "文学常识",
+      "options": [
+        "现代诗一定要像古诗一样对仗工整。",
+        "现代诗常具有丰富的想象力。",
+        "现代诗的节奏感往往来自于押韵或情感起伏。",
+        "现代诗也可以表达对家乡和母亲的怀念。"
+      ],
+      "question": "关于现代诗，下列说法不正确的一项是：",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "泰戈尔",
+      "difficulty": 1,
+      "explanation": "冰心的《繁星》受到印度诗人泰戈尔《飞鸟集》的启发。",
+      "knowledge_point": "文学常识",
+      "options": [],
+      "question": "冰心的《繁星》是作者在印度诗人（___）的《飞鸟集》启发下创作的。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 17
+    },
+    {
+      "answer": "形式自由",
+      "difficulty": 1,
+      "explanation": "现代诗不像格律诗那样有固定的字数、句数和对仗要求，形式比较自由。",
+      "knowledge_point": "文学常识",
+      "options": [],
+      "question": "现代诗的形式比较（___），不一定要押韵或对仗。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 69
+    },
+    {
+      "answer": "泰戈尔",
+      "difficulty": 2,
+      "explanation": "《飞鸟集》的作者是印度诗人泰戈尔。",
+      "knowledge_point": "文学常识",
+      "options": [
+        "泰戈尔",
+        "冰心",
+        "李白",
+        "杜甫"
+      ],
+      "question": "《飞鸟集》的作者是哪一位？",
+      "score": 5,
+      "type": "choice",
+      "id": 70
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "现代诗可以通过具体形象和想象表达对亲人、家乡等事物的感情。",
+      "knowledge_point": "文学常识",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "现代诗可以表达对家乡和亲人的怀念。（判断对错）",
+      "score": 5,
+      "type": "true_false",
+      "id": 71
+    },
+    {
+      "answer": "节奏感",
+      "difficulty": 2,
+      "explanation": "现代诗的节奏感可以来自押韵，也可以来自语句的停顿、重复或情感起伏。",
+      "knowledge_point": "文学常识",
+      "options": [],
+      "question": "现代诗常借助押韵、停顿或情感起伏表现诗歌的（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 72
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为现代诗必须像古诗一样押韵、对仗。",
+      "混淆诗人、作品名称和作品体裁。"
+    ],
+    "core_concept": "文学常识包括作家、作品、体裁及其基本特点。学习时可以结合课文内容，记住重要作家与作品，并了解不同文学体裁的特点。",
+    "key_formula": "作家—作品—体裁—特点",
+    "point": "文学常识",
+    "tips": "记文学常识时，可把作家、作品和特点放在一起记；判断诗歌特点时，注意“常常”“可以”等词，不要把常见特点误当成必须遵守的规则。"
+  }
+}

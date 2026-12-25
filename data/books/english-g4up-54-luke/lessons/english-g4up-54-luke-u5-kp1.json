@@ -1,0 +1,114 @@
+{
+  "id": "english-g4up-54-luke-u5-kp1",
+  "title": "Lesson 1 It’s sunny.",
+  "bookId": "english-g4up-54-luke",
+  "unitNumber": 5,
+  "unitTitle": "Unit 5 Weather",
+  "kpIndex": 0,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "sunny",
+      "difficulty": 1,
+      "explanation": "sunny表示晴朗；cloudy表示多云，windy表示有风，cool表示凉爽，均不符合“晴朗”。",
+      "knowledge_point": "Lesson 1 It’s sunny.",
+      "options": [
+        "cloudy",
+        "sunny",
+        "windy",
+        "cool"
+      ],
+      "question": "给英语天气卡选择“晴朗”的对应词。",
+      "type": "choice",
+      "id": 50001,
+      "score": 10
+    },
+    {
+      "answer": "凉爽",
+      "difficulty": 1,
+      "explanation": "cool在天气表达中表示凉爽，不表示寒冷、下雨或多云。",
+      "knowledge_point": "Lesson 1 It’s sunny.",
+      "options": [
+        "寒冷",
+        "凉爽",
+        "正在下雨",
+        "多云"
+      ],
+      "question": "听到天气描述“It’s cool.”，其中cool表示什么？",
+      "type": "choice",
+      "id": 50002,
+      "score": 10
+    },
+    {
+      "answer": "is",
+      "difficulty": 1,
+      "explanation": "主语It搭配is，完整句为It is windy today.；am、are不与It这样搭配，be不能直接用于此处。",
+      "knowledge_point": "Lesson 1 It’s sunny.",
+      "options": [
+        "am",
+        "is",
+        "be",
+        "are"
+      ],
+      "question": "表示“今天有风”，选择合适的词填空：It ____ windy today.",
+      "type": "choice",
+      "id": 50003,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "cloudy表示多云；有风应使用windy。",
+      "knowledge_point": "Lesson 1 It’s sunny.",
+      "options": [],
+      "question": "判断：把“It’s cloudy.”翻译为“天气有风”是正确的。",
+      "type": "true_false",
+      "id": 50004,
+      "score": 10
+    },
+    {
+      "answer": "go",
+      "difficulty": 2,
+      "explanation": "Let’s后接动词原形go；goes、going、went都不是此处需要的动词原形。",
+      "knowledge_point": "Lesson 1 It’s sunny.",
+      "options": [
+        "went",
+        "going",
+        "goes",
+        "go"
+      ],
+      "question": "两位朋友商量去公园。选择合适的词填空：Let’s ____ to the park today.",
+      "type": "choice",
+      "id": 50005,
+      "score": 10
+    },
+    {
+      "answer": "Put on",
+      "difficulty": 2,
+      "explanation": "Put on表示穿上，与your jacket搭配构成穿衣提醒；其余选项分别涉及观看、攀爬或询问天气，不能完成句意。",
+      "knowledge_point": "Lesson 1 It’s sunny.",
+      "options": [
+        "Watch",
+        "Put on",
+        "Climb",
+        "How’s"
+      ],
+      "question": "你要提醒朋友“穿上你的夹克”，选择合适的表达：____ your jacket.",
+      "type": "choice",
+      "id": 50006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "sunny是晴朗，cloudy是多云，windy是有风，不要混淆。",
+      "描述当前天气时不要漏掉It’s中的is，如不能写成“It sunny.”。",
+      "cold表示冷，cool表示凉爽，二者不能不看意思就互换。",
+      "Let’s后接动词原形；go to the park与go and climb the hill的结构不同，不能概括成所有活动前都加go to。"
+    ],
+    "core_concept": "本课连同单元导入，学习询问和描述当前天气，认识不同城市的天气可以不同。主要表达为How’s the weather in Beijing?以及It’s sunny/cloudy/windy.；用cold、cool描述冷暖。根据已知天气提出活动建议或提醒添衣，如Let’s go to the park.、Let’s go and climb the hill.、Put on your jacket.，也可用I can climb the hill.说明可以进行的活动。",
+    "key_formula": "当前天气：It’s + 天气形容词.；询问某地天气：How’s the weather in + 城市名?；建议：Let’s + 动词原形及其他内容.；提醒穿衣：Put on your + 衣物.",
+    "point": "Lesson 1 It’s sunny.",
+    "tips": "先辨认天气和冷暖，再选择表达；有风不一定冷，做题应依据题目给出的信息。It’s是It is的缩写。说活动时分别记住go to the park和climb the hill，不要套用同一个地点结构。"
+  }
+}

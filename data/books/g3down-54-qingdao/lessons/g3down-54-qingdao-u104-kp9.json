@@ -1,0 +1,90 @@
+{
+  "id": "g3down-54-qingdao-u104-kp9",
+  "title": "单价数量与总价",
+  "bookId": "g3down-54-qingdao",
+  "unitNumber": 104,
+  "unitTitle": "回顾整理——总复习",
+  "unitLabel": "总复习",
+  "kpIndex": 8,
+  "kpTotal": 18,
+  "questions": [
+    {
+      "answer": "72",
+      "difficulty": 1,
+      "explanation": "总价＝单价×数量，9×8＝72元。",
+      "knowledge_point": "单价数量与总价",
+      "options": [],
+      "question": "每盒彩笔9元，买8盒一共多少元？答案以元为单位，填写整数。",
+      "type": "calculation",
+      "id": 1040049,
+      "score": 10
+    },
+    {
+      "answer": "6",
+      "difficulty": 1,
+      "explanation": "单价＝总价÷数量，54÷9＝6元。",
+      "knowledge_point": "单价数量与总价",
+      "options": [],
+      "question": "9本同价练习册一共54元。每本练习册多少元？答案以元为单位，填写整数。",
+      "type": "calculation",
+      "id": 1040050,
+      "score": 10
+    },
+    {
+      "answer": "7",
+      "difficulty": 1,
+      "explanation": "数量＝总价÷单价，56÷8＝7支。",
+      "knowledge_point": "单价数量与总价",
+      "options": [],
+      "question": "钢笔每支8元，用56元全部购买这种钢笔，可以买几支？答案填写整数支数。",
+      "type": "calculation",
+      "id": 1040051,
+      "score": 10
+    },
+    {
+      "answer": "43",
+      "difficulty": 2,
+      "explanation": "合计费用减去书包的价格，就是文具盒的价格：78－35＝43元。",
+      "knowledge_point": "单价数量与总价",
+      "options": [],
+      "question": "一个书包35元，买一个书包和一个文具盒共花78元。文具盒多少元？答案以元为单位，填写整数。",
+      "type": "calculation",
+      "id": 1040052,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "总价＝单价×数量，3×5＝15元。",
+      "knowledge_point": "单价数量与总价",
+      "options": [],
+      "question": "判断：每个气球3元，买5个要付3×5元。",
+      "type": "true_false",
+      "id": 1040053,
+      "score": 10
+    },
+    {
+      "answer": "6",
+      "difficulty": 3,
+      "explanation": "实际支出100－16＝84元；饼干共花3×10＝30元；糖果共花84－30＝54元；每盒糖果54÷9＝6元。",
+      "knowledge_point": "单价数量与总价",
+      "options": [],
+      "question": "买10包饼干，每包3元；还买9盒同价糖果。付款100元，找回16元。每盒糖果多少元？答案以元为单位，填写整数。",
+      "type": "calculation",
+      "id": 1040054,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "混淆单价、数量和总价，求单价时误用总价×数量。",
+      "购买多种商品时，没有先从合计总价中减去已知商品的总价。",
+      "把交给售货员的钱当作实际支出，忽略找零。",
+      "求出结果后，没有用单价×数量检查相应商品的总价。"
+    ],
+    "core_concept": "单价是一件商品的价格，数量是购买的件数，总价是这些商品的合计费用。对同一种同价商品，知道其中两个量，就能求第三个量。购买多种商品时，可以列表整理每种商品的单价、数量和总价，先求已知部分，再求未知部分。有找零时，实际支出等于付款金额减去找零。组合购买的提高题可以分步计算，不要求列方程。",
+    "key_formula": "总价＝单价×数量；单价＝总价÷数量；数量＝总价÷单价；实际支出＝付款金额－找零。",
+    "point": "单价数量与总价",
+    "tips": "先确定每个价格对应哪一种商品，再找出已知的单价、数量和总价。遇到合计付款或找零，先求实际支出；遇到两种商品合计，先扣除已知商品的总价。最后把各部分费用相加检查。"
+  }
+}

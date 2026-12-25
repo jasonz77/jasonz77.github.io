@@ -1,0 +1,126 @@
+{
+  "id": "english-g5down-u3-kp5",
+  "title": "询问活动举办的时间",
+  "bookId": "english-g5down",
+  "unitNumber": 3,
+  "unitTitle": "My school calendar",
+  "kpIndex": 4,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "When is...? 用来询问某项活动或事件在什么时候举行。",
+      "knowledge_point": "询问活动举办的时间",
+      "options": [],
+      "question": "当你想询问派对在什么时候，可以说“When is the party?”",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "It's",
+      "difficulty": 2,
+      "explanation": "问活动在什么时候举行，可用“It’s in + 月份”回答。It’s是It is的缩写。",
+      "knowledge_point": "询问活动举办的时间",
+      "options": [
+        "They are",
+        "It's",
+        "Is it",
+        "Its"
+      ],
+      "question": "— When is the English party? — ________ in May.",
+      "score": 5,
+      "type": "choice",
+      "id": 11
+    },
+    {
+      "answer": "September",
+      "difficulty": 2,
+      "explanation": "September是月份名称，可以用来回答生日在什么时候；月份首字母要大写。",
+      "knowledge_point": "询问活动举办的时间",
+      "options": [
+        "monday",
+        "blue",
+        "September",
+        "China"
+      ],
+      "question": "— When is your birthday? — It's in ________.",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "No, it isn't",
+      "difficulty": 3,
+      "explanation": "后一句说明运动会在四月，因此它不在五月。对“Is the sports meet...?”作否定回答：No, it isn’t.",
+      "knowledge_point": "询问活动举办的时间",
+      "options": [
+        "Yes, it is",
+        "No, it isn't",
+        "Yes, they are",
+        "No, they aren't"
+      ],
+      "question": "— Is the sports meet in May? — ________. It's in April.",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "When",
+      "difficulty": 2,
+      "explanation": "When用来询问时间，句型为“When is + 活动或事件?”",
+      "knowledge_point": "询问活动举办的时间",
+      "options": [],
+      "question": "— ________ is the school trip? — It's in May.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 18
+    },
+    {
+      "answer": "When,is,the,party,?",
+      "difficulty": 1,
+      "explanation": "特殊疑问句语序为“疑问词 + be动词 + 主语”，所以组成“When is the party?”",
+      "knowledge_point": "询问活动举办的时间",
+      "options": [
+        "the",
+        "When",
+        "is",
+        "party",
+        "?"
+      ],
+      "question": "连词成句：the, When, is, party, ?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 22
+    },
+    {
+      "answer": "It,is,in,May,.",
+      "difficulty": 1,
+      "explanation": "回答活动时间可以说“It is in + 月份.”，缩写形式是“It’s in + 月份.”",
+      "knowledge_point": "询问活动举办的时间",
+      "options": [
+        "It",
+        "in",
+        "is",
+        "May",
+        "."
+      ],
+      "question": "连词成句：It, in, is, May, .",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "询问时间用When，不要与询问地点的Where混淆。",
+      "回答活动举办时间时，可用“It’s in + 月份”。月份首字母要大写。",
+      "问句中使用is时，简短回答要用“it”，如“Yes, it is.”或“No, it isn’t.”"
+    ],
+    "core_concept": "询问活动举办的时间，可以用“When is + 活动名称或事件？”回答时常用“It’s in + 月份.”；也可以用“Is + 活动名称或事件 + in + 月份?”询问某活动是否在某月举行，并用“Yes, it is.”或“No, it isn’t.”回答。",
+    "key_formula": "When is + 活动或事件？— It’s in + 月份.；Is + 活动或事件 + in + 月份？— Yes, it is. / No, it isn’t.",
+    "point": "询问活动举办的时间",
+    "tips": "When用于询问“什么时候”。记住月份名称首字母要大写，如April、May、September。回答具体月份时，通常在月份前加in。"
+  }
+}

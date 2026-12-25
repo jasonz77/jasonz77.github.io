@@ -1,0 +1,115 @@
+{
+  "id": "english-g4up-54-luke-u8-kp1",
+  "title": "词语认读与语音归类",
+  "bookId": "english-g4up-54-luke",
+  "unitNumber": 8,
+  "unitTitle": "Review",
+  "kpIndex": 0,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "windy",
+      "difficulty": 1,
+      "explanation": "windy 表示有风的；park、paper、piano 分别表示公园、纸和钢琴。",
+      "knowledge_point": "词语认读与语音归类",
+      "options": [
+        "windy",
+        "park",
+        "paper",
+        "piano"
+      ],
+      "question": "下面哪一个单词表示“有风的”？",
+      "type": "choice",
+      "id": 80001,
+      "score": 10
+    },
+    {
+      "answer": "hospital",
+      "difficulty": 1,
+      "explanation": "hospital 表示医院；policeman、picture、paper 分别表示警察、图画和纸。",
+      "knowledge_point": "词语认读与语音归类",
+      "options": [
+        "policeman",
+        "hospital",
+        "picture",
+        "paper"
+      ],
+      "question": "下面哪一个单词表示“医院”？",
+      "type": "choice",
+      "id": 80002,
+      "score": 10
+    },
+    {
+      "answer": "will",
+      "difficulty": 2,
+      "explanation": "will 和 hill 中的 i 都发 /ɪ/；run、drum、jump 中的 u 都发 /ʌ/。",
+      "knowledge_point": "词语认读与语音归类",
+      "options": [
+        "run",
+        "jump",
+        "will",
+        "drum"
+      ],
+      "question": "比较指定元音字母的读音：哪一个词中的元音字母与 hill 中的 i 发音相同？",
+      "type": "choice",
+      "id": 80003,
+      "score": 10
+    },
+    {
+      "answer": "jump",
+      "difficulty": 2,
+      "explanation": "jump 和 sunny 中的 u 都发 /ʌ/；skip、hill、will 中的 i 都发 /ɪ/。",
+      "knowledge_point": "词语认读与语音归类",
+      "options": [
+        "skip",
+        "hill",
+        "jump",
+        "will"
+      ],
+      "question": "比较指定元音字母的读音：哪一个词中的元音字母与 sunny 中的 u 发音相同？",
+      "type": "choice",
+      "id": 80004,
+      "score": 10
+    },
+    {
+      "answer": "piano",
+      "difficulty": 2,
+      "explanation": "paper、park、policeman 中的 p 发 /p/；piano 开头的 p 也发 /p/，其他三个选项没有字母 p。",
+      "knowledge_point": "词语认读与语音归类",
+      "options": [
+        "piano",
+        "hill",
+        "winter",
+        "sunny"
+      ],
+      "question": "paper、park、policeman 中的字母 p 都发 /p/。哪个选项也含有发 /p/ 的字母 p？",
+      "type": "choice",
+      "id": 80005,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "paper 中的 a 发 /eɪ/，piano 中的 a 发 /æ/；相同字母在不同单词中不一定同音。",
+      "knowledge_point": "词语认读与语音归类",
+      "options": [],
+      "question": "判断正误：paper 和 piano 都有字母 a，所以这两个词中的 a 发音相同。",
+      "type": "true_false",
+      "id": 80006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只看整个词的拼写是否相似，不比较题目指定字母的读音。",
+      "将 piano 和 paper 中的字母 a 都读成相同的音。",
+      "漏认 jump 和 drum，或把这两个词读错。",
+      "把单纯辨认词尾字母当成语音归类；拼写观察不能代替辨音。",
+      "把 hill、will 中的 i 与 run、jump 中的 u 混为同一个元音。"
+    ],
+    "core_concept": "Task 1要求认读并按语音匹配。本页可确认的词有 hill、run、park、jump、skip、picture、windy、piano、paper、hospital、drum、winter、will、hurry、policeman、sunny。练习应比较指定字母或字母组合的实际读音，例如 hill 与 will 中的 i 同音，run、jump、drum 中的 u 同音；不要只比较词义或外形。",
+    "key_formula": "",
+    "point": "词语认读与语音归类",
+    "tips": "先认清单词，再读出目标部分，最后归类。结合读音提示，练习本课单词的语音归类。"
+  }
+}

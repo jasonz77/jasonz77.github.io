@@ -1,0 +1,97 @@
+{
+  "id": "english-g5down-u3-kp4",
+  "title": "字母组合ch和sh的发音规律",
+  "bookId": "english-g5down",
+  "unitNumber": 3,
+  "unitTitle": "My school calendar",
+  "kpIndex": 3,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "fish 和 sheep 中的 sh 都发 /ʃ/。",
+      "knowledge_point": "字母组合ch和sh的发音规律",
+      "options": [],
+      "question": "在单词 'fish' 和 'sheep' 中，'sh' 的发音是相同的。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "school",
+      "difficulty": 2,
+      "explanation": "school 中的 ch 发 /k/；teacher、chicken 和 lunch 中的 ch 发 /tʃ/。",
+      "knowledge_point": "字母组合ch和sh的发音规律",
+      "options": [
+        "teacher",
+        "chicken",
+        "school",
+        "lunch"
+      ],
+      "question": "Which word has a different sound for 'ch'?",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "/ʃ/",
+      "difficulty": 1,
+      "explanation": "she 中的 sh 通常发 /ʃ/。",
+      "knowledge_point": "字母组合ch和sh的发音规律",
+      "options": [],
+      "question": "单词 'she' 中的字母组合 'sh' 通常发什么音？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 31
+    },
+    {
+      "answer": "chair",
+      "difficulty": 2,
+      "explanation": "chair 中的 ch 发 /tʃ/；fish、shop 和 brush 中的 sh 发 /ʃ/。",
+      "knowledge_point": "字母组合ch和sh的发音规律",
+      "options": [
+        "fish",
+        "shop",
+        "chair",
+        "brush"
+      ],
+      "question": "Which word has the /tʃ/ sound?",
+      "score": 3,
+      "type": "choice",
+      "id": 32
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "ch 在 school 中发 /k/，不是通常的 /tʃ/。",
+      "knowledge_point": "字母组合ch和sh的发音规律",
+      "options": [],
+      "question": "在单词 'school' 中，'ch' 发 /k/ 音。",
+      "score": 2,
+      "type": "true_false",
+      "id": 33
+    },
+    {
+      "answer": "sh",
+      "difficulty": 1,
+      "explanation": "fish 的拼写中包含 sh，这个组合通常发 /ʃ/。",
+      "knowledge_point": "字母组合ch和sh的发音规律",
+      "options": [],
+      "question": "在单词 'fish' 中，通常发 /ʃ/ 音的字母组合是 ____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 34
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把字母组合 ch 和 sh 看成两个字母分别发音。",
+      "认为 ch 在所有单词中都发相同的音；例如 school 中的 ch 发 /k/，而 chicken 中的 ch 发 /tʃ/。"
+    ],
+    "core_concept": "ch 和 sh 都是常见的字母组合。sh 通常发 /ʃ/，如 fish、sheep；ch 通常发 /tʃ/，如 chicken、lunch，但在 school 中发 /k/。",
+    "key_formula": "sh → /ʃ/；ch 通常 → /tʃ/，少数常见词中 → /k/（如 school）。",
+    "point": "字母组合ch和sh的发音规律",
+    "tips": "记单词时把发音和例词一起记：sh—fish、sheep；ch—chicken、lunch；ch 发 /k/—school。读音不确定时，多听、多跟读。"
+  }
+}

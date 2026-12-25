@@ -1,0 +1,92 @@
+{
+  "id": "science-g1up-u2-kp8",
+  "title": "植物的生命特征",
+  "bookId": "science-g1up",
+  "unitNumber": 2,
+  "unitTitle": "校园里的植物",
+  "kpIndex": 7,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 3,
+      "explanation": "塑料花不是生物，不会生长，也不需要浇水。",
+      "knowledge_point": "植物的生命特征",
+      "options": [],
+      "question": "塑料花不需要浇水也能长大。",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "植物会慢慢长高，也可能长出新叶、花或果实。",
+      "knowledge_point": "植物的生命特征",
+      "options": [],
+      "question": "小树苗会慢慢长大。",
+      "score": 2,
+      "type": "true_false",
+      "id": 62
+    },
+    {
+      "answer": "水",
+      "difficulty": 1,
+      "explanation": "植物需要水才能生长。长时间不浇水，植物可能会枯萎。",
+      "knowledge_point": "植物的生命特征",
+      "options": [],
+      "question": "植物生长需要____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 63
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "植物能发芽、长叶、开花，也能结出种子繁殖后代；石头不会这样生长和繁殖。",
+      "knowledge_point": "植物的生命特征",
+      "options": [
+        "A. 石头",
+        "B. 豆苗",
+        "C. 塑料玩具"
+      ],
+      "question": "下面哪一个是有生命的植物？",
+      "score": 2,
+      "type": "choice",
+      "id": 64
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "植物通常不能像动物一样自由走动，但它们会生长，也会向着阳光生长。",
+      "knowledge_point": "植物的生命特征",
+      "options": [],
+      "question": "植物不能像小猫一样到处走动，所以植物没有生命。",
+      "score": 2,
+      "type": "true_false",
+      "id": 65
+    },
+    {
+      "answer": "水和空气",
+      "difficulty": 2,
+      "explanation": "植物生长需要水和空气。给植物适量浇水，并让它能接触到空气，有助于它健康生长。",
+      "knowledge_point": "植物的生命特征",
+      "options": [],
+      "question": "植物生长需要____和____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 66
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把植物只当作不会动的东西，忽略它会生长。",
+      "认为所有看起来像植物的东西都是活的，例如塑料花。",
+      "认为植物和动物的生命特征完全相同。"
+    ],
+    "core_concept": "植物是有生命的。它们会生长，需要水、空气和适宜的阳光，还能繁殖后代。植物通常不能像动物那样自由移动，但会向着阳光生长。",
+    "key_formula": "植物的生命特征：会生长、需要水和空气、能繁殖；多数植物还需要适宜的阳光。",
+    "point": "植物的生命特征",
+    "tips": "观察一株植物一段时间，看看它有没有长高、长出新叶；也可以观察植物在有水和缺水时有什么不同。记住：植物不一定会走动，但它仍然是有生命的。"
+  }
+}

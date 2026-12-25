@@ -1,0 +1,95 @@
+{
+  "id": "english-g5down-u4-kp26",
+  "title": "日期陈述",
+  "bookId": "english-g5down",
+  "unitNumber": 4,
+  "unitTitle": "When is the art show?",
+  "kpIndex": 25,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "It,is,on,May,5th,.",
+      "difficulty": 2,
+      "explanation": "句意为“日期是5月5日”。按给出的单词排列为“It is on May 5th.”其中 May 是月份，5th 是序数词。",
+      "knowledge_point": "日期陈述",
+      "options": [
+        "is",
+        "May",
+        "It",
+        "on",
+        "5th",
+        "."
+      ],
+      "question": "连词成句：is, May, It, on, 5th, .",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    },
+    {
+      "answer": "on",
+      "difficulty": 1,
+      "explanation": "表示具体的某月某日时，日期前通常用介词 on。",
+      "knowledge_point": "日期陈述",
+      "options": [],
+      "question": "填空：It is ___ June 2nd.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 152
+    },
+    {
+      "answer": "March",
+      "difficulty": 1,
+      "explanation": "月份名称首字母要大写，因此“3月”写作 March。",
+      "knowledge_point": "日期陈述",
+      "options": [],
+      "question": "填空：It is on ___ 8th.（3月）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 153
+    },
+    {
+      "answer": "It is on October 1st.",
+      "difficulty": 2,
+      "explanation": "日期陈述可用“It is on + 月份 + 序数词.”表示；10月1日写作 October 1st。",
+      "knowledge_point": "日期陈述",
+      "options": [],
+      "question": "用英语写出：日期是10月1日。",
+      "score": 4,
+      "type": "fill_blank_text",
+      "id": 154
+    },
+    {
+      "answer": "1st",
+      "difficulty": 2,
+      "explanation": "日期中的“1日”要用序数词 first 的缩写形式 1st。",
+      "knowledge_point": "日期陈述",
+      "options": [],
+      "question": "填空：It is on April ___.（4月1日）",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 155
+    },
+    {
+      "answer": "It is on July 12th.",
+      "difficulty": 2,
+      "explanation": "月份 July 首字母大写；12日写作 12th。按日期陈述句式写为“It is on July 12th.”",
+      "knowledge_point": "日期陈述",
+      "options": [],
+      "question": "根据提示完成句子：It is ___ ___.（7月12日）",
+      "score": 4,
+      "type": "fill_blank_text",
+      "id": 156
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "日期中的日要用序数词，如 5th，而不是基数词 5。",
+      "表示“在某月某日”时，日期前通常用 on，如 on May 5th。",
+      "日期陈述中，月份首字母要大写。"
+    ],
+    "core_concept": "表达日期时，可以用“It is + on + 月份 + 序数词.”表示“日期是……”。例如：It is on May 5th.（日期是5月5日。）询问日期常用“When is it?”",
+    "key_formula": "It is on + 月份 + 序数词. / When is it?",
+    "point": "日期陈述",
+    "tips": "先写主语 It，再写 is；表示具体日期时用 on，接月份和序数词。常见日期序数词：1st、2nd、3rd、4th、5th。"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "english-g6up-u2-kp7",
+  "title": "地点词汇",
+  "bookId": "english-g6up",
+  "unitNumber": 2,
+  "unitTitle": "Ways to go to school",
+  "kpIndex": 6,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "hospital是医院，library才是图书馆。",
+      "knowledge_point": "地点词汇",
+      "options": [],
+      "question": "'hospital' 的中文含义是'图书馆'。",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "bookstore",
+      "difficulty": 2,
+      "explanation": "买书的地方是书店，英文是bookstore。",
+      "knowledge_point": "地点词汇",
+      "options": [],
+      "question": "I want to buy some books in the ___.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 19
+    },
+    {
+      "answer": "library",
+      "difficulty": 2,
+      "explanation": "图书馆是读书和借书的地方，英文是library。",
+      "knowledge_point": "地点词汇",
+      "options": [],
+      "question": "We can read and borrow books in the ___.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 56
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "zoo的意思是动物园，人们可以在那里观看动物。",
+      "knowledge_point": "地点词汇",
+      "options": [],
+      "question": "'zoo' 的中文含义是'动物园'。",
+      "score": 2,
+      "type": "true_false",
+      "id": 57
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "生病时可以去医院看医生，医院的英文是hospital。",
+      "knowledge_point": "地点词汇",
+      "options": [
+        "A. park",
+        "B. hospital",
+        "C. bookstore",
+        "D. school"
+      ],
+      "question": "If you are ill, where can you go to see a doctor?",
+      "score": 3,
+      "type": "choice",
+      "id": 58
+    },
+    {
+      "answer": "park",
+      "difficulty": 2,
+      "explanation": "公园是散步、玩耍的地方，英文是park。",
+      "knowledge_point": "地点词汇",
+      "options": [],
+      "question": "We can walk and play in the ___.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 59
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 hospital（医院）和 library（图书馆）混淆。",
+      "拼写地点词汇时遗漏字母，例如把 bookstore 拼错。"
+    ],
+    "core_concept": "地点词汇用来表示人们学习、购物、就医、休闲等活动发生的场所。学习常见英文地点名称及其含义，并根据句意选择合适的词。",
+    "key_formula": "地点名称 = 英文单词；结合句中人物活动或提示词判断地点。",
+    "point": "地点词汇",
+    "tips": "记忆地点词汇时，可以把地点和常见活动联系起来：在图书馆读书、在书店买书、在医院看病、在公园散步。注意区分意思相近或容易混淆的单词。"
+  }
+}

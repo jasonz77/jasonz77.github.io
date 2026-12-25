@@ -1,0 +1,103 @@
+{
+  "id": "chinese-g2up-u8-kp12",
+  "title": "多音字",
+  "bookId": "chinese-g2up",
+  "unitNumber": 8,
+  "unitTitle": "相处",
+  "kpIndex": 11,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "旋转",
+      "difficulty": 1,
+      "explanation": "答案是“旋转”。“旋转”表示绕着中心活动，其中的“转”读 zhuàn；“转身”“转学”“转弯”中的“转”表示改变方向、位置或状态，读 zhuǎn。因此，只有“旋转”中的“转”读 zhuàn。",
+      "knowledge_point": "多音字",
+      "options": [
+        "转身",
+        "转学",
+        "转弯",
+        "旋转"
+      ],
+      "question": "下列词语中，只有一个词的“转”读 zhuàn。这个词是哪一个？",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "zhuǎn",
+      "difficulty": 1,
+      "explanation": "答案是 zhuǎn。“转身”表示改变身体方向，其中的“转”读 zhuǎn，不读 zhuàn。",
+      "knowledge_point": "多音字",
+      "options": [],
+      "question": "“转身”中的“转”读 zhuǎn 还是 zhuàn？请填写其中一个拼音。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 82
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "答案是对。“转弯”表示改变前进方向，其中的“转”读 zhuǎn；“转动”表示绕着中心活动，其中的“转”读 zhuàn。题干中的读音判断正确。",
+      "knowledge_point": "多音字",
+      "options": [],
+      "question": "“转弯”中的“转”读 zhuǎn，“转动”中的“转”读 zhuàn。这句话正确吗？请填“对”或“错”。",
+      "score": 5,
+      "type": "true_false",
+      "id": 83
+    },
+    {
+      "answer": "转学",
+      "difficulty": 2,
+      "explanation": "答案是“转学”。“转学”表示改到另一所学校就读，其中的“转”读 zhuǎn；“转动”“旋转”和“转圈”中的“转”读 zhuàn。因此，只有“转学”中的“转”读 zhuǎn。",
+      "knowledge_point": "多音字",
+      "options": [
+        "转动",
+        "转学",
+        "旋转",
+        "转圈"
+      ],
+      "question": "下列词语中，“转”读 zhuǎn 的是哪一个？",
+      "score": 5,
+      "type": "choice",
+      "id": 84
+    },
+    {
+      "answer": "转圈",
+      "difficulty": 2,
+      "explanation": "答案是“转圈”。题目说明玩具绕着自身中心轴转动，描述的是绕着中心活动，可以说玩具在“转圈”；“转圈”中的“转”读 zhuàn。其他选项分别表示改变身体方向、换学校或改变行进方向，不符合题干所说的动作。",
+      "knowledge_point": "多音字",
+      "options": [
+        "转身",
+        "转圈",
+        "转学",
+        "转弯"
+      ],
+      "question": "玩具固定在桌面上，绕着自身中心轴一圈一圈地转动。下列哪个词能描述这个动作？",
+      "score": 5,
+      "type": "choice",
+      "id": 85
+    },
+    {
+      "answer": "zhuàn",
+      "difficulty": 2,
+      "explanation": "答案是 zhuàn。风车叶片绕着中心活动，可以说叶片在“转动”；“转动”中的“转”读 zhuàn，不读 zhuǎn。",
+      "knowledge_point": "多音字",
+      "options": [],
+      "question": "风车叶片绕着中心活动，可以说叶片在“转动”。“转动”中的“转”读 zhuǎn 还是 zhuàn？请填写其中一个拼音。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 86
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只看“转”字、不看完整词语就判断读音。",
+      "把表示改变方向或位置的“转弯、转身”读成 zhuàn；这两个词中的“转”读 zhuǎn。",
+      "把表示绕着中心活动的“转动、旋转”读成 zhuǎn；这两个词中的“转”读 zhuàn。"
+    ],
+    "core_concept": "同一个字在不同词语里可能有不同读音，这样的字叫多音字。“转弯、转身、转学”中的“转”读 zhuǎn，常表示改变方向、位置或状态；“转动、旋转、转圈”中的“转”读 zhuàn，表示绕着中心活动。例如，“转弯”读 zhuǎn，“转动”读 zhuàn。",
+    "key_formula": "先读完整词语，再结合词义判断：“转弯、转身、转学”读 zhuǎn；“转动、旋转、转圈”读 zhuàn。",
+    "point": "多音字",
+    "tips": "读词时先把整个词语读出来，再想“转”表示什么：改变方向或位置，常读 zhuǎn；绕着中心活动，读 zhuàn。易错点：1. “转”字不能脱离词语单独判断读音。2. “转圈”中的“转”读 zhuàn，不要因为人改变了所在位置就误读为 zhuǎn。"
+  }
+}

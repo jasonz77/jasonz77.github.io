@@ -1,0 +1,92 @@
+{
+  "id": "english-g4up-u2-kp8",
+  "title": "方位介词",
+  "bookId": "english-g4up",
+  "unitNumber": 2,
+  "unitTitle": "My schoolbag",
+  "kpIndex": 7,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "under 表示“在……下面”；“在课桌里面”应说 in the desk。",
+      "knowledge_point": "方位介词",
+      "options": [],
+      "question": "'under the desk' 表示在课桌里面。",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "on 表示“在……上面”，所以“球在椅子上”是 The ball is on the chair.",
+      "knowledge_point": "方位介词",
+      "options": [
+        "A. The ball is in the chair.",
+        "B. The ball is on the chair.",
+        "C. The ball is under the chair."
+      ],
+      "question": "“球在椅子上。”用英语怎么说？",
+      "score": 2,
+      "type": "choice",
+      "id": 59
+    },
+    {
+      "answer": "under",
+      "difficulty": 1,
+      "explanation": "under 表示“在……下面”。句意是猫在桌子下面。",
+      "knowledge_point": "方位介词",
+      "options": [],
+      "question": "The cat is ____ the table.（猫在桌子下面。）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 60
+    },
+    {
+      "answer": "in",
+      "difficulty": 2,
+      "explanation": "in 表示“在……里面”，表示球在盒子内部。",
+      "knowledge_point": "方位介词",
+      "options": [],
+      "question": "The ball is ____ the box.（球在盒子里。）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 61
+    },
+    {
+      "answer": "The dog is behind the door.",
+      "difficulty": 2,
+      "explanation": "behind 表示“在……后面”，句型为“主语 + is + 方位介词短语”。",
+      "knowledge_point": "方位介词",
+      "options": [],
+      "question": "把句子中的词语连成句子：the dog / behind the door / is",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 62
+    },
+    {
+      "answer": "next to",
+      "difficulty": 2,
+      "explanation": "next to 表示“在……旁边”。整句意思是“我的书包在椅子旁边”。",
+      "knowledge_point": "方位介词",
+      "options": [],
+      "question": "My schoolbag is ____ the chair.（我的书包在椅子旁边。）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 63
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 under（在……下面）和 in（在……里面）混淆。",
+      "混淆 in front of（在……前面）和 behind（在……后面）。",
+      "忘记方位介词常放在 be 动词后，说明人或物的位置。"
+    ],
+    "core_concept": "方位介词用来说明人或物的位置。常见的有：in（在……里面）、on（在……上面）、under（在……下面）、behind（在……后面）、in front of（在……前面）、next to（在……旁边）。",
+    "key_formula": "人或物 + be 动词（am/is/are）+ 方位介词短语。例：The cat is under the chair.",
+    "point": "方位介词",
+    "tips": "记忆时可以把物品和位置联系起来：东西被包围时常用 in；东西在表面上用 on；东西低于另一物用 under。描述单数通常用 is，描述复数通常用 are。"
+  }
+}

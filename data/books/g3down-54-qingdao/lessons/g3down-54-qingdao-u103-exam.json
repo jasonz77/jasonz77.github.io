@@ -1,0 +1,89 @@
+{
+  "id": "g3down-54-qingdao-u103-exam",
+  "title": "智慧广场挑战",
+  "bookId": "g3down-54-qingdao",
+  "unitNumber": 103,
+  "unitTitle": "智慧广场",
+  "unitLabel": "智慧广场",
+  "kpIndex": 6,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "13",
+      "difficulty": 1,
+      "explanation": "24÷2=12，先求出12个间隔。两端都栽，棵数比间隔数多1，所以12+1=13棵。",
+      "knowledge_point": "两端都栽的植树问题",
+      "options": [],
+      "question": "一条直路长24米，在一侧每隔2米栽一棵树，路的两端都栽。需要栽多少棵树？以棵为单位填写整数。",
+      "type": "calculation",
+      "id": 1039001,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "35÷5=7个间隔。一端栽、另一端不栽，棵数等于间隔数，应栽7棵，不是8棵。",
+      "knowledge_point": "一端不栽的植树问题",
+      "options": [],
+      "question": "一条直路长35米，在一侧按5米的间距栽树，起点栽、终点不栽。判断：需要栽8棵树。",
+      "type": "true_false",
+      "id": 1039002,
+      "score": 10
+    },
+    {
+      "answer": "5",
+      "difficulty": 1,
+      "explanation": "18÷3=6个间隔。两端都不栽，棵数比间隔数少1，所以6−1=5棵。四个选项中只有5正确。",
+      "knowledge_point": "两端都不栽的植树问题",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "question": "一条直路长18米，在一侧按3米的间距栽树，起点和终点都不栽，第一棵距起点3米，最后一棵距终点3米。需要栽多少棵树？",
+      "type": "choice",
+      "id": 1039003,
+      "score": 10
+    },
+    {
+      "answer": "24",
+      "difficulty": 2,
+      "explanation": "锯成7段要锯7−1=6次，总时间为6×4=24分钟。",
+      "knowledge_point": "锯木的段数与次数",
+      "options": [],
+      "question": "把一根木头逐次锯成7段，每次只锯断其中一段，不叠放，每锯断一次需要4分钟。不计其他时间，锯完需要多少分钟？以分钟为单位填写整数。",
+      "type": "calculation",
+      "id": 1039004,
+      "score": 10
+    },
+    {
+      "answer": "8",
+      "difficulty": 1,
+      "explanation": "封闭路线首尾相接，桩数等于间隔数。24÷3=8，因此需要8个桩。7和9分别是误减1、误加1的结果，12也不符合给定间距。",
+      "knowledge_point": "封闭路线上的间隔问题",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "12"
+      ],
+      "question": "一个圆形步道沿一圈长24米，沿步道每隔3米打一个桩，包括回到起点前的最后一段，起点只计一次。需要打多少个桩？",
+      "type": "choice",
+      "id": 1039005,
+      "score": 10
+    },
+    {
+      "answer": "108",
+      "difficulty": 2,
+      "explanation": "第一把和最后一把椅子分别在两个端点，19把椅子之间有19−1=18个间隔。路长为18×6=108米。",
+      "knowledge_point": "由数量求总长与综合巩固",
+      "options": [],
+      "question": "一条直路一侧依次排着19把椅子，相邻椅子相距6米。第一把和最后一把椅子分别在路的起点和终点。路长多少米？以米为单位填写整数。",
+      "type": "calculation",
+      "id": 1039006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

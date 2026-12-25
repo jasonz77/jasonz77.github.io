@@ -1,0 +1,103 @@
+{
+  "id": "english-g6up-u2-kp3",
+  "title": "交通标志与安全规则",
+  "bookId": "english-g6up",
+  "unitNumber": 2,
+  "unitTitle": "Ways to go to school",
+  "kpIndex": 2,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "“Stop”表示“停下”。红色八边形的 STOP 标志提醒车辆在路口停下，确认安全后再继续行驶。",
+      "knowledge_point": "交通标志与安全规则",
+      "options": [
+        "A. Keep moving.",
+        "B. Stop.",
+        "C. Turn left.",
+        "D. Ride a bike."
+      ],
+      "question": "What does a red octagonal STOP sign mean?",
+      "score": 1,
+      "type": "choice",
+      "id": 36
+    },
+    {
+      "answer": "true",
+      "difficulty": 1,
+      "explanation": "“Walk”信号亮起时，行人可以按规则过街，但仍应先观察车辆，确认安全。",
+      "knowledge_point": "交通标志与安全规则",
+      "options": [],
+      "question": "When the pedestrian signal says “WALK,” you may cross after checking that it is safe.",
+      "score": 1,
+      "type": "true_false",
+      "id": 37
+    },
+    {
+      "answer": "crosswalk",
+      "difficulty": 1,
+      "explanation": "Crosswalk 是“人行横道”，行人应尽量走人行横道过马路。",
+      "knowledge_point": "交通标志与安全规则",
+      "options": [],
+      "question": "Complete the sentence: Use the ______ to cross the street.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 38
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "遇到红灯应停下等待。不能因为道路看起来没有车就闯红灯。",
+      "knowledge_point": "交通标志与安全规则",
+      "options": [
+        "A. Run across quickly.",
+        "B. Stop and wait for the green light.",
+        "C. Close your eyes and walk.",
+        "D. Follow a moving car."
+      ],
+      "question": "The traffic light is red. What should you do?",
+      "score": 1,
+      "type": "choice",
+      "id": 39
+    },
+    {
+      "answer": "look",
+      "difficulty": 2,
+      "explanation": "“Look left and right”意为“向左、向右观察”。过马路前应停下观察，确认安全后再通行。",
+      "knowledge_point": "交通标志与安全规则",
+      "options": [],
+      "question": "Complete the safety rule: Stop, ______ left and right, then cross when it is safe.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 40
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "“No Entry”表示禁止进入。看到这个标志时，不应从该方向进入。",
+      "knowledge_point": "交通标志与安全规则",
+      "options": [
+        "A. You can enter here.",
+        "B. You must not enter from this direction.",
+        "C. You should cross the road here.",
+        "D. You can park your bike here."
+      ],
+      "question": "What does a “No Entry” sign tell you?",
+      "score": 1,
+      "type": "choice",
+      "id": 41
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把交通标志的颜色和形状记混，例如把红色圆形标志当作提醒标志。",
+      "只注意车辆，不注意行人信号灯和过街规则。",
+      "认为绿灯亮了就可以立刻通行，没有先观察路况。"
+    ],
+    "core_concept": "认识常见交通标志和信号灯，理解安全出行规则，并能用简单英语描述标志的含义和应采取的行动。",
+    "key_formula": "See the sign or signal → understand the rule → stop, wait, look, or go safely.（看标志或信号 → 明白规则 → 安全地停、等、看或走。）",
+    "point": "交通标志与安全规则",
+    "tips": "记住常见英文表达：stop sign（停车标志）、traffic lights（交通信号灯）、crosswalk（人行横道）、No Entry（禁止进入）、bike lane（自行车道）。过马路时要走人行横道，遵守信号灯，先停下并观察左右来车；即使绿灯亮，也要确认安全后再通行。"
+  }
+}

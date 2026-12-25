@@ -1,0 +1,98 @@
+{
+  "id": "science-g4down-u1-kp16",
+  "title": "果实的发育",
+  "bookId": "science-g4down",
+  "unitNumber": 1,
+  "unitTitle": "植物的生长变化",
+  "kpIndex": 15,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "子房",
+      "difficulty": 3,
+      "explanation": "受精完成后，雌蕊的子房逐渐发育成果实；花瓣、雄蕊等通常会枯萎或脱落。",
+      "knowledge_point": "果实的发育",
+      "options": [
+        "花瓣",
+        "雄蕊",
+        "子房",
+        "花药"
+      ],
+      "question": "凤仙花的果实是由（）发育而来的。",
+      "score": 5,
+      "type": "choice",
+      "id": 12
+    },
+    {
+      "answer": "种子",
+      "difficulty": 2,
+      "explanation": "子房里的胚珠在受精后发育成种子，子房发育成果实。",
+      "knowledge_point": "果实的发育",
+      "options": [],
+      "question": "受精后，子房里的胚珠通常发育成什么？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 101
+    },
+    {
+      "answer": "果实",
+      "difficulty": 2,
+      "explanation": "果实由雌蕊的子房发育而来，花瓣通常不会发育成果实。",
+      "knowledge_point": "果实的发育",
+      "options": [],
+      "question": "花完成受精后，雌蕊的子房逐渐发育成（）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 102
+    },
+    {
+      "answer": "错误",
+      "difficulty": 2,
+      "explanation": "胚珠发育成种子，子房才发育成果实。",
+      "knowledge_point": "果实的发育",
+      "options": [],
+      "question": "判断：受精后，胚珠发育成果实。",
+      "score": 5,
+      "type": "true_false",
+      "id": 103
+    },
+    {
+      "answer": "子房",
+      "difficulty": 3,
+      "explanation": "花谢后，花的基部若逐渐膨大，通常是子房正在发育。持续观察可以看到它慢慢长成果实。",
+      "knowledge_point": "果实的发育",
+      "options": [
+        "花瓣",
+        "子房",
+        "花药",
+        "花丝"
+      ],
+      "question": "花朵凋谢后，花的基部逐渐膨大，最可能是哪个部分正在发育？",
+      "score": 5,
+      "type": "choice",
+      "id": 104
+    },
+    {
+      "answer": "子房发育成果实，胚珠发育成种子。",
+      "difficulty": 3,
+      "explanation": "这是花完成受精后两个主要的发育结果：子房形成果实，子房里的胚珠形成种子。",
+      "knowledge_point": "果实的发育",
+      "options": [],
+      "question": "填空：受精后，（）发育成果实，（）发育成种子。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 105
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把果实说成由花瓣或雄蕊发育而来；果实由子房发育而来。",
+      "混淆子房和胚珠：子房发育成果实，胚珠发育成种子。",
+      "认为花朵一凋谢就立即形成成熟果实；果实还要经过一段时间的生长发育。"
+    ],
+    "core_concept": "花完成传粉、受精后，雌蕊的子房逐渐发育成果实，子房里的胚珠发育成种子。花瓣、雄蕊等部分通常会逐渐枯萎、脱落。",
+    "key_formula": "子房 → 果实；胚珠 → 种子",
+    "point": "果实的发育",
+    "tips": "观察植物时，可比较花谢后花的基部是否逐渐膨大，并持续观察它如何长成果实。记忆口诀：子房成果实，胚珠成种子。"
+  }
+}

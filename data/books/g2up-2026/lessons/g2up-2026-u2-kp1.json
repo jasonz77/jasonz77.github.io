@@ -1,0 +1,96 @@
+{
+  "id": "g2up-2026-u2-kp1",
+  "title": "乘法的初步认识",
+  "bookId": "g2up-2026",
+  "unitNumber": 2,
+  "unitTitle": "1～6的表内乘法",
+  "kpIndex": 0,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "id": 1,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "乘法的初步认识",
+      "question": "4+4+4的和是多少？",
+      "options": [],
+      "answer": "12",
+      "explanation": "3个4相加，4×3=12。"
+    },
+    {
+      "id": 2,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "乘法的初步认识",
+      "question": "3+3+3+3表示什么？",
+      "options": [
+        "4个3相加",
+        "3个4相加",
+        "4个4相加",
+        "3个3相加"
+      ],
+      "answer": "4个3相加",
+      "explanation": "加数3出现了4次。"
+    },
+    {
+      "id": 3,
+      "type": "true_false",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "乘法的初步认识",
+      "question": "2+3+4可以直接改写成3×3，表示3个相同加数相加。",
+      "options": [],
+      "answer": "错",
+      "explanation": "2、3、4不是相同加数，虽然和也是9，但原来的分组意义不同。"
+    },
+    {
+      "id": 4,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "乘法的初步认识",
+      "question": "在2×5=10中，10叫什么？",
+      "options": [
+        "积",
+        "和",
+        "差",
+        "乘数"
+      ],
+      "answer": "积",
+      "explanation": "乘法计算的结果叫积。"
+    },
+    {
+      "id": 5,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "乘法的初步认识",
+      "question": "每盘有2个桃子，5盘一共有多少个？",
+      "options": [],
+      "answer": "10",
+      "explanation": "2×5=10。"
+    },
+    {
+      "id": 6,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "乘法的初步认识",
+      "question": "6个1相加是多少？",
+      "options": [],
+      "answer": "6",
+      "explanation": "1×6=6。"
+    }
+  ],
+  "knowledge": {
+    "point": "乘法的初步认识",
+    "core_concept": "求几个相同加数的和，可以用乘法表示。乘号两边是乘数，结果是积。",
+    "key_formula": "相同加数×相同加数的个数=总数。",
+    "common_mistakes": [
+      "不同加数直接相加，不能随便改写为一个乘法算式。"
+    ],
+    "tips": "先找每份几个，再找有几份。"
+  }
+}

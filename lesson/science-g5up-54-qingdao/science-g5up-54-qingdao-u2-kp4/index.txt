@@ -1,0 +1,70 @@
+1:"$Sreact.fragment"
+3:I[1857,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"ThemeProvider"]
+4:I[1312,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"ToastProvider"]
+5:I[5881,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"DailyRewardWatcher"]
+6:I[2812,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"AchievementWatcher"]
+7:I[9392,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"LeagueWatcher"]
+8:I[2327,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"IntroAudioUnlock"]
+9:I[5341,[],""]
+a:I[2510,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","8039","static/chunks/app/error-2438034c232fa80b.js"],"default"]
+b:I[25,[],""]
+c:I[2907,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","4345","static/chunks/app/not-found-096e3fd66aca17db.js"],"Mascot"]
+d:I[9664,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","4345","static/chunks/app/not-found-096e3fd66aca17db.js"],""]
+e:I[7273,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"BottomNav"]
+12:I[4255,["4219","static/chunks/app/global-error-51a7474d83d75251.js"],"default"]
+:HL["/_next/static/media/ee40bb094c99a29a-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/798810a541dc9d84.css","style"]
+:HL["/_next/static/css/5bb9113110164293.css","style"]
+2:T695,
+(function () {
+  
+  var learnerId = "default";
+  try {
+    var selectedLearner = null;
+    try { selectedLearner = sessionStorage.getItem("csf-active-learner-v1"); } catch (e) {}
+    selectedLearner = selectedLearner || localStorage.getItem("csf-active-learner-v1");
+    var learners = JSON.parse(localStorage.getItem("csf-learners-v1") || "[]");
+    if (Array.isArray(learners) && learners.some(function (p) { return p && p.id === selectedLearner && /^[a-zA-Z0-9-]+$/.test(p.id); })) learnerId = selectedLearner;
+  } catch (e) {}
+  function learnerKey(base) { return learnerId === "default" ? base : base + ":learner:" + learnerId; }
+
+  try {
+    var DARK_THEMES = { theme_midnight: "#0F1419", theme_obsidian: "#08090C" };
+    var equipped = "";
+    try {
+      var raw = localStorage.getItem(learnerKey("csf-progress-v1"));
+      if (raw) equipped = (JSON.parse(raw).state || {}).equippedTheme || "";
+    } catch (e) {}
+    var mode = localStorage.getItem(learnerKey("csf-theme-mode"));
+    var sysDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    var cosmeticDark = Object.prototype.hasOwnProperty.call(DARK_THEMES, equipped);
+    var dark = cosmeticDark || mode === "dark" || (mode !== "light" && sysDark);
+    if (dark) {
+      var root = document.documentElement;
+      root.classList.add("theme-dark");
+      root.style.colorScheme = "dark";
+      root.style.backgroundColor = cosmeticDark ? DARK_THEMES[equipped] : "#131F24";
+    }
+  } catch (e) {}
+  if ("serviceWorker" in navigator && true) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register("/sw.js").catch(function () {});
+    });
+  }
+})();
+0:{"P":null,"b":"is_QvDhf3RC-IoWlfeijL","p":"","c":["","lesson","science-g5up-54-qingdao","science-g5up-54-qingdao-u2-kp4",""],"i":false,"f":[[["",{"children":["lesson",{"children":[["book","science-g5up-54-qingdao","d"],{"children":[["lesson","science-g5up-54-qingdao-u2-kp4","d"],{"children":["__PAGE__",{}]}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/798810a541dc9d84.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/5bb9113110164293.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","className":"__variable_389d7e","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]}],["$","body",null,{"className":"min-h-screen bg-bg","children":["$","$L3",null,{"children":["$","$L4",null,{"children":[["$","$L5",null,{}],["$","$L6",null,{}],["$","$L7",null,{}],["$","$L8",null,{}],["$","$L9",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"min-h-screen bg-bg-soft flex flex-col items-center justify-center px-6 py-12 text-center","children":[["$","$Lc",null,{"size":128,"mood":"think","animate":false}],["$","h1",null,{"className":"text-2xl font-extrabold text-ink mt-6","children":"这页走丢了"}],["$","p",null,{"className":"text-sm text-ink-light leading-relaxed mt-3 max-w-xs","children":"链接可能已更新。回到学习页面，继续刚才的学习吧。"}],["$","$Ld",null,{"href":"/","className":"btn-chunky-primary mt-7","children":"返回学习页面"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$Le",null,{}]]}]}]}]]}]]}],{"children":["lesson",["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["book","science-g5up-54-qingdao","d"],["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["lesson","science-g5up-54-qingdao-u2-kp4","d"],"$Lf",{"children":["__PAGE__","$L10",{},null,false]},null,false]},null,false]},null,false]},null,false],"$L11",false]],"m":"$undefined","G":["$12",[]],"s":false,"S":true}
+14:I[5104,[],"OutletBoundary"]
+16:I[7158,[],"AsyncMetadataOutlet"]
+18:I[5104,[],"ViewportBoundary"]
+1a:I[5104,[],"MetadataBoundary"]
+1b:"$Sreact.suspense"
+f:["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+10:["$","$1","c",{"children":["$L13",null,["$","$L14",null,{"children":["$L15",["$","$L16",null,{"promise":"$@17"}]]}]]}]
+11:["$","$1","h",{"children":[null,[["$","$L18",null,{"children":"$L19"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L1a",null,{"children":["$","div",null,{"hidden":true,"children":["$","$1b",null,{"fallback":null,"children":"$L1c"}]}]}]]}]
+19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#58CC02"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#131F24"}]]
+15:null
+1d:I[6505,[],"IconMark"]
+17:{"metadata":[["$","title","0",{"children":"聪聪学堂"}],["$","meta","1",{"name":"description","content":"全科免费，人人可学的小学AI学习平台"}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","4",{"name":"apple-mobile-web-app-title","content":"聪聪学堂"}],["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","6",{"rel":"icon","href":"/icons/icon.svg","type":"image/svg+xml"}],["$","link","7",{"rel":"apple-touch-icon","href":"/icons/apple-touch-icon.png","sizes":"180x180"}],["$","$L1d","8",{}]],"error":null,"digest":"$undefined"}
+1c:"$17:metadata"
+1e:I[2532,["5172","static/chunks/app/lesson/%5Bbook%5D/%5Blesson%5D/page-adb9c06260e4f428.js"],"default"]
+13:["$","$L1e",null,{"lesson":{"id":"science-g5up-54-qingdao-u2-kp4","title":"单元复习与评价","bookId":"science-g5up-54-qingdao","unitNumber":2,"unitTitle":"第二单元 我们周围的空气","kpIndex":3,"kpTotal":4,"questions":[{"answer":"氧气支持燃烧，所以可用于助燃","difficulty":2,"explanation":"氧气支持燃烧，能够用于助燃。氮气不是空气中占比最少的气体；二氧化碳不是因为能燃烧而用于灭火；其他气体也不是只有二氧化碳。","knowledge_point":"单元复习与评价","options":["氮气在空气中占比最少，所以用来保护食品","空气中的其他气体只有二氧化碳","二氧化碳能够燃烧，所以常用来灭火","氧气支持燃烧，所以可用于助燃"],"question":"把空气成分的性质与用途联系起来，哪项表述正确？","type":"choice","id":20019,"score":10},{"answer":"甲瓶是氧气，乙瓶是二氧化碳","difficulty":3,"explanation":"题目已限定两瓶分别装有氧气和二氧化碳。氧气支持木条燃烧，二氧化碳不支持木条燃烧，因此可以作出这一判断。若没有限定气体范围，不能仅凭熄灭现象断定是二氧化碳。","knowledge_point":"单元复习与评价","options":["甲瓶是氧气，乙瓶是二氧化碳","甲瓶是二氧化碳，乙瓶是氧气","两瓶都是氧气","两瓶都是二氧化碳"],"question":"甲、乙两瓶气体已知分别是氧气和二氧化碳。教师把两根燃烧状态相同的木条分别伸入两瓶，甲瓶中木条燃烧更旺，乙瓶中木条熄灭。应怎样判断？","type":"choice","id":20020,"score":10},{"answer":"降低可燃物的温度，使其低于燃点","difficulty":2,"explanation":"降温灭火改变的是可燃物当时的温度，不是把燃点本身降低。增加可燃物或氧气也不是降温灭火的含义。","knowledge_point":"单元复习与评价","options":["在火焰旁增加可燃物","让更多氧气接触火焰","降低可燃物的温度，使其低于燃点","把可燃物的燃点降低到室温"],"question":"整理灭火原理时，怎样准确解释“降温灭火”？","type":"choice","id":20021,"score":10},{"answer":"错","difficulty":1,"explanation":"氧气和二氧化碳在通常情况下都是无色气体，不能仅凭瓶中气体的颜色作出这种辨别。","knowledge_point":"单元复习与评价","options":[],"question":"只看两只透明瓶中气体的颜色，就能可靠地区分通常情况下的氧气和二氧化碳。","type":"true_false","id":20022,"score":10},{"answer":"建议检查并完善废气净化措施，减少未经处理的废气排放","difficulty":3,"explanation":"调查发现的是废气未经净化排放的问题，应提出与废气净化有关的建议。增加排放、拆除净化设施或只改装饰颜色，都不能针对这一问题改善空气。","knowledge_point":"单元复习与评价","options":["建议增加未经处理的废气排放","建议只改变厂房外墙颜色，不处理废气","建议检查并完善废气净化措施，减少未经处理的废气排放","建议拆除已有的废气净化设施"],"question":"学生从正规公开资料中了解到，某工厂存在废气未经净化就排放的问题。学生不接近排放源，只撰写空气保护建议。哪项建议最有针对性？","type":"choice","id":20023,"score":10},{"answer":"记录水位变化，并说明单靠该现象不能精确测出氧气比例","difficulty":3,"explanation":"实验记录要保留实际观察，同时说明证据的局限。删除不符合预想的数据、先写结论再编现象，或把一次观察说成精确测量，都不符合科学探究要求。","knowledge_point":"单元复习与评价","options":["先确定结论，再编写符合结论的实验现象","把一次观察直接称为空气全部成分的精确测定","删除所有与预想不一致的观察记录","记录水位变化，并说明单靠该现象不能精确测出氧气比例"],"question":"反思教师组织的瓶内蜡烛燃烧实验时，哪种记录方式最符合实事求是的要求？","type":"choice","id":20024,"score":10}],"knowledge":{"common_mistakes":["只背气体名称，没有把空气成分、气体性质和用途联系起来。","认为使木条熄灭的未知气体一定是二氧化碳，忽略必须先明确待辨别气体的范围。","把降温灭火说成降低可燃物本身的燃点。","把建议、猜想和观察事实混在一起，或者用一次调查代替正式空气质量检测。","反思实验时只写成功或失败，不说明依据、局限和具体改进方法。"],"core_concept":"用知识结构图联系空气的成分、燃烧与灭火、空气保护：空气由多种气体组成；氧气支持燃烧，二氧化碳在本单元讨论的通常条件下既不燃烧也不支持燃烧；燃烧需要可燃物、氧气和达到可燃物的燃点，灭火通过破坏燃烧条件实现；保护空气需要调查线索、提出措施并反思效果。若已知两瓶气体分别是氧气和二氧化碳，可依据它们对燃烧作用的差异设计辨别方案，由教师组织验证。评价学习时，应说明学到了什么、实验哪里需要改进、下一步想研究什么。","key_formula":"","point":"单元复习与评价","tips":"复习不要只列词语，要能说明联系和依据。辨别气体前先交代气体范围，再说明方法与预期现象；不能仅凭外观判断。反思时区分直接观察与推断，提出可实行的改进计划。新的空气净化想法应与实际调查发现联系起来，未经验证不能写成确定结论。"}},"chestSlot":null,"nextLessonId":"science-g5up-54-qingdao-u3-kp1"}]

@@ -1,0 +1,114 @@
+{
+  "id": "g4up-54-qingdao-u2-kp5",
+  "title": "字母式的简写与平方",
+  "bookId": "g4up-54-qingdao",
+  "unitNumber": 2,
+  "unitTitle": "二 节能减排——用字母表示数",
+  "kpIndex": 4,
+  "kpTotal": 8,
+  "questions": [
+    {
+      "answer": "6a",
+      "difficulty": 1,
+      "explanation": "6×a省略乘号后写成6a，数写在字母前面。a6不符合通常写法，另外两项改变了运算。",
+      "knowledge_point": "字母式的简写与平方",
+      "options": [
+        "6a",
+        "a6",
+        "6+a",
+        "a-6"
+      ],
+      "question": "把6×a按通常规则省略乘号，正确的写法是哪一项？",
+      "type": "choice",
+      "id": 20025,
+      "score": 10
+    },
+    {
+      "answer": "pq",
+      "difficulty": 1,
+      "explanation": "字母与字母相乘可以省略乘号，所以p×q写成pq；其余选项分别改成了加、减、除。",
+      "knowledge_point": "字母式的简写与平方",
+      "options": [
+        "pq",
+        "p+q",
+        "p-q",
+        "p÷q"
+      ],
+      "question": "把p×q省略乘号后，应写成哪一项？",
+      "type": "choice",
+      "id": 20026,
+      "score": 10
+    },
+    {
+      "answer": "k",
+      "difficulty": 1,
+      "explanation": "1与字母相乘，可省略1和乘号，写成k。其他三项均改变了原式的含义。",
+      "knowledge_point": "字母式的简写与平方",
+      "options": [
+        "k",
+        "k+1",
+        "0",
+        "k²"
+      ],
+      "question": "将1×k简写，正确结果是哪一项？",
+      "type": "choice",
+      "id": 20027,
+      "score": 10
+    },
+    {
+      "answer": "x×x",
+      "difficulty": 1,
+      "explanation": "x²表示两个x相乘，即x×x。2×x和x+x表示x的2倍，x×2×2表示x的4倍。",
+      "knowledge_point": "字母式的简写与平方",
+      "options": [
+        "x×x",
+        "x×2×2",
+        "2×x",
+        "x+x"
+      ],
+      "question": "按照平方的定义，x²表示哪一个乘法算式？",
+      "type": "choice",
+      "id": 20028,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "ab表示a×b，不表示a+b。加号不能像乘号那样省略。",
+      "knowledge_point": "字母式的简写与平方",
+      "options": [],
+      "question": "判断：按照字母式的简写规则，a+b可以直接简写成ab。",
+      "type": "true_false",
+      "id": 20029,
+      "score": 10
+    },
+    {
+      "answer": "2n",
+      "difficulty": 2,
+      "explanation": "n+n是两个n相加，等于2×n，简写为2n。n²表示两个n相乘；另外两项也不是两个n相加。",
+      "knowledge_point": "字母式的简写与平方",
+      "options": [
+        "2n",
+        "n²",
+        "n+2",
+        "n÷2"
+      ],
+      "question": "把n+n写成乘法并省略乘号，正确结果是哪一项？",
+      "type": "choice",
+      "id": 20030,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把a²当成2a：a²表示a×a，2a表示2×a，含义不同。",
+      "把数与字母相乘写成a6；省略乘号时，数通常写在字母前面，应写6a。",
+      "把a+b写成ab，或直接删去减号、除号，改变了原来的运算。",
+      "把两个普通数相乘也直接并写，例如把3×5写成35。"
+    ],
+    "core_concept": "数与字母、字母与字母相乘时，乘号可以用中间的圆点表示，也可以省略。省略乘号时，数通常写在字母前面；1与字母相乘可直接写成这个字母。两个相同字母相乘可以写成平方形式，例如a×a=a²，读作“a的平方”。加号、减号、除号不能照搬乘号的省略规则。",
+    "key_formula": "6×a=6a；x×y=xy；1×b=b；a×a=a²；a+a=2a",
+    "point": "字母式的简写与平方",
+    "tips": "先辨认原式的运算，再简写。两个相同字母相乘才写成平方；两个相同字母相加表示这个字母的2倍。可代入一个数帮助检查，但不能凭一次数值相等就认定两个式子含义相同。"
+  }
+}

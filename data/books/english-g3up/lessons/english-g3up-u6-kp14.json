@@ -1,0 +1,110 @@
+{
+  "id": "english-g3up-u6-kp14",
+  "title": "字母认读",
+  "bookId": "english-g3up",
+  "unitNumber": 6,
+  "unitTitle": "Happy birthday!",
+  "kpIndex": 13,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "Vv",
+      "difficulty": 1,
+      "explanation": "字母表中Uu后面是Vv。",
+      "knowledge_point": "字母认读",
+      "options": [
+        "Vv",
+        "Ww",
+        "Xx",
+        "Yy"
+      ],
+      "question": "Which letter is after 'Uu'?",
+      "score": 5,
+      "type": "choice",
+      "id": 11
+    },
+    {
+      "answer": "Bb",
+      "difficulty": 1,
+      "explanation": "大写字母B对应的小写字母是b。",
+      "knowledge_point": "字母认读",
+      "options": [
+        "Bb",
+        "Dd",
+        "Pp",
+        "Rr"
+      ],
+      "question": "Which pair shows the uppercase and lowercase forms of the same letter?",
+      "score": 5,
+      "type": "choice",
+      "id": 92
+    },
+    {
+      "answer": "Tt",
+      "difficulty": 1,
+      "explanation": "字母表中S的下一个字母是T，大写和小写形式分别是T和t。",
+      "knowledge_point": "字母认读",
+      "options": [
+        "Rr",
+        "Ss",
+        "Tt",
+        "Uu"
+      ],
+      "question": "Which letter comes after 'Ss'?",
+      "score": 5,
+      "type": "choice",
+      "id": 93
+    },
+    {
+      "answer": "Ff",
+      "difficulty": 1,
+      "explanation": "Ff是字母表中的第六个字母。",
+      "knowledge_point": "字母认读",
+      "options": [
+        "Ee",
+        "Ff",
+        "Gg",
+        "Hh"
+      ],
+      "question": "Which is the sixth letter of the English alphabet?",
+      "score": 5,
+      "type": "choice",
+      "id": 94
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "大写字母M对应的小写字母是m。",
+      "knowledge_point": "字母认读",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "The lowercase form of 'M' is 'm'.",
+      "score": 5,
+      "type": "true_false",
+      "id": 95
+    },
+    {
+      "answer": "C",
+      "difficulty": 1,
+      "explanation": "字母表中A后面是B，B后面是C。",
+      "knowledge_point": "字母认读",
+      "options": [],
+      "question": "Fill in the missing letter: A, B, __, D.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 96
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把字母的名称和它在单词中的发音混为一谈。",
+      "认读小写字母时，容易把形状相近的字母看错。"
+    ],
+    "core_concept": "英语字母表有26个字母，每个字母都有大写和小写形式。认读字母时，要能辨认它的大小写形式，并知道它在字母表中的顺序。",
+    "key_formula": "大写字母与小写字母配对认读，如 A— a，B— b，……，Z— z。",
+    "point": "字母认读",
+    "tips": "可以按字母表顺序朗读并记忆大小写配对；看到字母时，先辨认它的形状，再说出字母名称。"
+  }
+}

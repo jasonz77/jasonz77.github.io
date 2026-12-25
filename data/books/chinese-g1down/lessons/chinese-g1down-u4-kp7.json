@@ -1,0 +1,102 @@
+{
+  "id": "chinese-g1down-u4-kp7",
+  "title": "多音字读音选择",
+  "bookId": "chinese-g1down",
+  "unitNumber": 4,
+  "unitTitle": "家人",
+  "kpIndex": 6,
+  "kpTotal": 15,
+  "questions": [
+    {
+      "answer": "xīng",
+      "difficulty": 1,
+      "explanation": "答案是 xīng。句中的词语是“兴奋”，读作 xīng fèn，所以“兴”的读音是 xīng。",
+      "knowledge_point": "多音字读音选择",
+      "options": [
+        "xīng",
+        "xìng",
+        "xīn",
+        "xìn"
+      ],
+      "question": "“听到好消息，我兴奋地告诉了妈妈。”句中“兴”的读音是：",
+      "score": 5,
+      "type": "choice",
+      "id": 12
+    },
+    {
+      "answer": "xìng",
+      "difficulty": 1,
+      "explanation": "答案是 xìng。“高兴”读 gāo xìng，所以“高兴”中的“兴”读第四声 xìng。",
+      "knowledge_point": "多音字读音选择",
+      "options": [
+        "xīng",
+        "xìng",
+        "xīn",
+        "xìn"
+      ],
+      "question": "“全家人一起过节，大家都很高兴。”句中“兴”的读音是：",
+      "score": 5,
+      "type": "choice",
+      "id": 46
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "答案是对。“兴奋”读 xīng fèn，第一字“兴”读第一声 xīng。",
+      "knowledge_point": "多音字读音选择",
+      "options": [],
+      "question": "判断：“兴奋”中的“兴”读第一声。",
+      "score": 5,
+      "type": "true_false",
+      "id": 47
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "答案是错。“高兴”读 gāo xìng，其中“兴”读第四声 xìng，不读第一声 xīng。",
+      "knowledge_point": "多音字读音选择",
+      "options": [],
+      "question": "判断：“高兴”中的“兴”读第一声。",
+      "score": 5,
+      "type": "true_false",
+      "id": 48
+    },
+    {
+      "answer": "xìng",
+      "difficulty": 2,
+      "explanation": "答案是 xìng。题目限定在“高兴”这个词中，“高兴”读 gāo xìng，因此“兴”读第四声 xìng。",
+      "knowledge_point": "多音字读音选择",
+      "options": [],
+      "question": "从 xīng、xìng 中选一个，填写“高兴”里的“兴”的读音：____。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 49
+    },
+    {
+      "answer": "“高兴”里的“兴”",
+      "difficulty": 3,
+      "explanation": "答案是“高兴”里的“兴”。“兴奋”中的“兴”读 xīng，“高兴”中的“兴”读 xìng；xìng 是第四声，所以读第四声的是“高兴”里的“兴”。",
+      "knowledge_point": "多音字读音选择",
+      "options": [
+        "“兴奋”里的“兴”",
+        "“高兴”里的“兴”",
+        "两个词里的“兴”都读第一声",
+        "两个词里的“兴”都读第四声"
+      ],
+      "question": "“兴奋”中的“兴”读第一声，“高兴”中的“兴”读第四声。哪个词里的“兴”读第四声？",
+      "score": 5,
+      "type": "choice",
+      "id": 50
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把“兴奋”的“兴”读成 xìng，或把“高兴”的“兴”读成 xīng。",
+      "只看单个“兴”字，不看它所在的词语；多音字要放在词语中辨读。"
+    ],
+    "core_concept": "“兴”是多音字，在不同词语中读音不同：“兴奋”读 xīng fèn，“高兴”读 gāo xìng。先看完整词语，再判断“兴”的读音。",
+    "key_formula": "辨读方法：先读完整词语，再判断多音字的读音。例：“兴奋”中的“兴”读 xīng；“高兴”中的“兴”读 xìng。",
+    "point": "多音字读音选择",
+    "tips": "读词语时把前后字连起来看，别只凭“兴”字单独猜读音。特别留意“兴奋”和“高兴”中“兴”的读音不同。"
+  }
+}

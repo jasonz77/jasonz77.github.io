@@ -1,0 +1,87 @@
+{
+  "id": "english-g6up-u7-kp20",
+  "title": "交通规则",
+  "bookId": "english-g6up",
+  "unitNumber": 7,
+  "unitTitle": "Recycle & Summary",
+  "kpIndex": 19,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "red",
+      "difficulty": 1,
+      "explanation": "红灯停，不能走。固定表达是“at a red light”。",
+      "knowledge_point": "交通规则",
+      "options": [],
+      "question": "Don't go at a ______ light.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 17
+    },
+    {
+      "answer": "green",
+      "difficulty": 1,
+      "explanation": "绿灯亮时可以通行。此处需要填表示“绿色”的 green。",
+      "knowledge_point": "交通规则",
+      "options": [],
+      "question": "You can go at a ______ light.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 122
+    },
+    {
+      "answer": "crosswalk",
+      "difficulty": 2,
+      "explanation": "crosswalk 意为“人行横道”。过马路应走人行横道。",
+      "knowledge_point": "交通规则",
+      "options": [],
+      "question": "Cross the street at the ______.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 123
+    },
+    {
+      "answer": "mustn't",
+      "difficulty": 2,
+      "explanation": "mustn't 表示“禁止、不能”。交通规则要求不能在马路上玩耍。",
+      "knowledge_point": "交通规则",
+      "options": [],
+      "question": "We ______ play on the street.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 124
+    },
+    {
+      "answer": "helmet",
+      "difficulty": 2,
+      "explanation": "helmet 意为“头盔”。骑自行车时戴头盔能帮助保护头部。",
+      "knowledge_point": "交通规则",
+      "options": [],
+      "question": "Wear a ______ when you ride a bike.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 125
+    },
+    {
+      "answer": "Stop and wait.",
+      "difficulty": 3,
+      "explanation": "看到红灯时应停下来等待，可以说“Stop and wait.”",
+      "knowledge_point": "交通规则",
+      "options": [],
+      "question": "What should you do at a red light? ______",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 126
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把 traffic lights（交通信号灯）和 traffic signs（交通标志）混淆。",
+      "英语中常用“at a red light”表示在红灯处；遵守交通规则时常用“must”或“mustn't”。"
+    ],
+    "core_concept": "学习常见交通规则的英语表达，了解红灯停、绿灯行、过马路走人行横道，以及骑车佩戴头盔等安全要求。",
+    "key_formula": "We must + 动词原形；We mustn't + 动词原形。例：We must wait.（我们必须等待。）We mustn't run across the road.（我们不能跑着穿过马路。）",
+    "point": "交通规则",
+    "tips": "可以把规则和日常场景联系起来记忆：看到红灯就停，绿灯亮了再走；过马路走斑马线；骑自行车时戴头盔。"
+  }
+}

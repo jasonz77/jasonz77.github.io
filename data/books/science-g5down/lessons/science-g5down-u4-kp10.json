@@ -1,0 +1,92 @@
+{
+  "id": "science-g5down-u4-kp10",
+  "title": "保温",
+  "bookId": "science-g5down",
+  "unitNumber": 4,
+  "unitTitle": "热",
+  "kpIndex": 9,
+  "kpTotal": 20,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "真空层可以减少热传导和热对流，帮助减慢热量传递；它不是为了美观。",
+      "knowledge_point": "保温",
+      "options": [],
+      "question": "保温杯里的真空层主要目的是为了美观。",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "减慢",
+      "difficulty": 1,
+      "explanation": "保温是减慢热量传递，让物体较长时间保持温度，不是产生热量。",
+      "knowledge_point": "保温",
+      "options": [],
+      "question": "保温的主要作用是（　　）热量传递。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 69
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "棉衣中的空气不容易传递热量，能减慢人体热量散失，因此穿棉衣会感觉暖和。",
+      "knowledge_point": "保温",
+      "options": [],
+      "question": "棉衣中的空气能帮助减慢人体热量散失。",
+      "score": 2,
+      "type": "true_false",
+      "id": 70
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "热量会从热水传向较冷的周围空气。给杯子套上能减慢热量传递的材料，可以让热水降温较慢。保温材料并不会使热水变得更热。",
+      "knowledge_point": "保温",
+      "options": [
+        "A. 让热水更快地把热量传给周围空气",
+        "B. 用保温套包住杯子，减慢热量散失",
+        "C. 把杯子放在冰块旁边"
+      ],
+      "question": "冬天想让一杯热水凉得慢一些，下面哪种做法更合适？",
+      "score": 2,
+      "type": "choice",
+      "id": 71
+    },
+    {
+      "answer": "传导",
+      "difficulty": 2,
+      "explanation": "热量可以通过传导、对流和辐射传递。真空中没有物质，能减少传导和对流，但不能完全阻止热辐射。",
+      "knowledge_point": "保温",
+      "options": [],
+      "question": "热量通过相互接触的物体传递，这种方式叫热（　　）。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 72
+    },
+    {
+      "answer": "热水的温度会逐渐降低。保温材料只能减慢热量从热水向周围传递，不能完全阻止热量传递，也不能让热水一直保持原来的温度。",
+      "difficulty": 2,
+      "explanation": "热量会从较热的热水传向较冷的周围环境。保温只能减慢这一过程，因此放置较长时间后，热水仍会变凉。",
+      "knowledge_point": "保温",
+      "options": [],
+      "question": "把热水装进保温杯后放置很长时间，热水的温度会怎样变化？为什么？",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 73
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为保温就是自己产生热量；实际上，保温是减慢热量传递。",
+      "认为只有真空才能保温；空气、棉花等也能减慢热量传递。",
+      "认为所有保温材料都能阻止热量传递；它们只能减慢热量传递。"
+    ],
+    "core_concept": "热量会从温度较高的物体传向温度较低的物体。保温是通过减少热量传递，使物体较长时间保持原来的温度，并不是产生热量或完全阻止热量传递。",
+    "key_formula": "无",
+    "point": "保温",
+    "tips": "保温时可以通过减少热传导、热对流和热辐射来减慢热量传递。例如，保温杯的真空层能减少热传导和热对流，内壁的反光层能减少热辐射；棉衣中的空气也能减慢热量传递。"
+  }
+}

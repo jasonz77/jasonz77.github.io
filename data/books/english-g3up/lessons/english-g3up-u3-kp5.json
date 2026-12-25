@@ -1,0 +1,127 @@
+{
+  "id": "english-g3up-u3-kp5",
+  "title": "字母与单词配对",
+  "bookId": "english-g3up",
+  "unitNumber": 3,
+  "unitTitle": "Look at me!",
+  "kpIndex": 4,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "A-4,B-1,C-2,D-3",
+      "difficulty": 1,
+      "explanation": "egg 的首字母是 e，意思是“鸡蛋”；fish 的首字母是 f，意思是“鱼”；gift 的首字母是 g，意思是“礼物”；hippo 的首字母是 h，意思是“河马”。",
+      "knowledge_point": "字母与单词配对",
+      "options": [
+        "egg",
+        "fish",
+        "gift",
+        "hippo",
+        "鱼",
+        "礼物",
+        "河马",
+        "鸡蛋"
+      ],
+      "question": "请将下列首字母与对应的单词配对。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 21
+    },
+    {
+      "answer": "A-2,B-4,C-1,D-3",
+      "difficulty": 1,
+      "explanation": "apple 的首字母是 a，意思是“苹果”；book 的首字母是 b，意思是“书”；cat 的首字母是 c，意思是“猫”；dog 的首字母是 d，意思是“狗”。",
+      "knowledge_point": "字母与单词配对",
+      "options": [
+        "apple",
+        "book",
+        "cat",
+        "dog",
+        "书",
+        "狗",
+        "苹果",
+        "猫"
+      ],
+      "question": "请把英文单词与对应的中文意思配对：A. apple  B. book  C. cat  D. dog；1. 猫  2. 苹果  3. 狗  4. 书。",
+      "score": 4,
+      "type": "fill_blank_text",
+      "id": 29
+    },
+    {
+      "answer": "A-3,B-1,C-4,D-2",
+      "difficulty": 1,
+      "explanation": "sun 的首字母是 s，意思是“太阳”；tree 的首字母是 t，意思是“树”；pen 的首字母是 p，意思是“钢笔”；red 的首字母是 r，意思是“红色”。",
+      "knowledge_point": "字母与单词配对",
+      "options": [
+        "sun",
+        "tree",
+        "pen",
+        "red",
+        "红色",
+        "太阳",
+        "钢笔",
+        "树"
+      ],
+      "question": "请把英文单词与对应的中文意思配对：A. sun  B. tree  C. pen  D. red；1. 树  2. 钢笔  3. 太阳  4. 红色。",
+      "score": 4,
+      "type": "fill_blank_text",
+      "id": 30
+    },
+    {
+      "answer": "A-3,B-1,C-4,D-2",
+      "difficulty": 1,
+      "explanation": "fish 的首字母是 f；hand 的首字母是 h；apple 的首字母是 a；milk 的首字母是 m。",
+      "knowledge_point": "字母与单词配对",
+      "options": [
+        "A. f",
+        "B. h",
+        "C. a",
+        "D. m",
+        "1. hand",
+        "2. milk",
+        "3. fish",
+        "4. apple"
+      ],
+      "question": "请把首字母和单词配对：A. f  B. h  C. a  D. m；1. hand  2. milk  3. fish  4. apple。",
+      "score": 4,
+      "type": "fill_blank_text",
+      "id": 31
+    },
+    {
+      "answer": "true",
+      "difficulty": 1,
+      "explanation": "book 的第一个字母是 b，所以字母 b 与单词 book 的首字母相对应。",
+      "knowledge_point": "字母与单词配对",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "字母 b 可以和单词 book 的首字母配对。",
+      "score": 2,
+      "type": "true_false",
+      "id": 32
+    },
+    {
+      "answer": "cat",
+      "difficulty": 1,
+      "explanation": "“猫”的英文单词是 cat，cat 的首字母是 c。",
+      "knowledge_point": "字母与单词配对",
+      "options": [],
+      "question": "英文单词“猫”是____，它的首字母是 c。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 33
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把首字母和单词的末尾字母混淆；配对时要看单词开头的字母。",
+      "只看单词的字母，不理解单词意思，可能会和中文释义配错。",
+      "注意区分容易混淆的字母，如 b 和 d。"
+    ],
+    "core_concept": "字母与单词配对时，先看单词的首字母，再根据单词意思找到对应的图片或中文释义。认识常见字母和单词，有助于积累英语词汇。",
+    "key_formula": "首字母相同 + 单词意思对应 = 正确配对",
+    "point": "字母与单词配对",
+    "tips": "可以用“看首字母、读一读、想词义”的步骤配对。例如，egg 的首字母是 e，意思是“鸡蛋”；fish 的首字母是 f，意思是“鱼”。"
+  }
+}

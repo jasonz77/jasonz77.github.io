@@ -1,0 +1,103 @@
+{
+  "id": "g3up-54-qingdao-u9-kp6",
+  "title": "正方形的面积",
+  "bookId": "g3up-54-qingdao",
+  "unitNumber": 9,
+  "unitTitle": "九 我家买新房子了——长方形和正方形的面积",
+  "kpIndex": 5,
+  "kpTotal": 14,
+  "questions": [
+    {
+      "answer": "7×7",
+      "difficulty": 1,
+      "explanation": "求正方形面积用边长乘边长，所以选7×7；7×4求周长，7+7及7÷4都不是面积的计算式。",
+      "knowledge_point": "正方形的面积",
+      "options": [
+        "7+7",
+        "7×4",
+        "7×7",
+        "7÷4"
+      ],
+      "question": "一个正方形边长7厘米，求它的面积是多少平方厘米，应列哪个算式？",
+      "type": "choice",
+      "id": 90031,
+      "score": 10
+    },
+    {
+      "answer": "36",
+      "difficulty": 1,
+      "explanation": "6×6=36平方厘米。",
+      "knowledge_point": "正方形的面积",
+      "options": [],
+      "question": "一个正方形边长6厘米，它的面积是多少平方厘米？答案只写整数。",
+      "type": "calculation",
+      "id": 90032,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "面积等于边长乘边长，4×4=16平方分米，数值和单位均正确。",
+      "knowledge_point": "正方形的面积",
+      "options": [],
+      "question": "边长4分米的正方形，面积是16平方分米。",
+      "type": "true_false",
+      "id": 90033,
+      "score": 10
+    },
+    {
+      "answer": "25平方厘米",
+      "difficulty": 1,
+      "explanation": "5×5=25，面积单位是平方厘米。20厘米、10平方厘米和25厘米都不是正确的面积结果。",
+      "knowledge_point": "正方形的面积",
+      "options": [
+        "25厘米",
+        "25平方厘米",
+        "10平方厘米",
+        "20厘米"
+      ],
+      "question": "一个边长5厘米的正方形，面积是多少？",
+      "type": "choice",
+      "id": 90034,
+      "score": 10
+    },
+    {
+      "answer": "49",
+      "difficulty": 1,
+      "explanation": "正方形地垫的面积是7×7=49平方分米。",
+      "knowledge_point": "正方形的面积",
+      "options": [],
+      "question": "一块正方形地垫边长7分米，面积是多少平方分米？答案只写整数。",
+      "type": "calculation",
+      "id": 90035,
+      "score": 10
+    },
+    {
+      "answer": "平方分米",
+      "difficulty": 1,
+      "explanation": "边长以分米为单位，边长乘边长求面积时，结果使用平方分米。其余选项都不是面积单位。",
+      "knowledge_point": "正方形的面积",
+      "options": [
+        "平方分米",
+        "分米",
+        "分钟",
+        "千克"
+      ],
+      "question": "一个正方形边长8分米，用8×8求面积，计算结果64后应写哪个单位？",
+      "type": "choice",
+      "id": 90036,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把边长×4当作面积公式；边长×4求的是周长。",
+      "只把边长加两次，没有把边长乘自身。",
+      "计算结果漏写面积单位，或误写成厘米、分米等长度单位。"
+    ],
+    "core_concept": "正方形是长和宽相等的长方形，因此正方形的面积等于边长乘边长。边长用厘米、分米或米作单位时，面积相应使用平方厘米、平方分米或平方米。",
+    "key_formula": "正方形面积=边长×边长",
+    "point": "正方形的面积",
+    "tips": "先确认给出的是正方形的边长，再用边长乘自身。求出的面积表示一个面的大小，不是边界一周的长度。"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "science-g4down-u1-kp20",
+  "title": "生命周期",
+  "bookId": "science-g4down",
+  "unitNumber": 1,
+  "unitTitle": "植物的生长变化",
+  "kpIndex": 19,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "结果",
+      "difficulty": 1,
+      "explanation": "绿色开花植物通常先开花，花经过传粉和受精后形成果实，果实里常有种子。",
+      "knowledge_point": "生命周期",
+      "options": [
+        "生根",
+        "长叶",
+        "结果",
+        "分支"
+      ],
+      "question": "植物的生命周期一般都会经历种子、萌发、生长发育、开花、（）以及衰老和死亡。",
+      "score": 5,
+      "type": "choice",
+      "id": 17
+    },
+    {
+      "answer": "种子",
+      "difficulty": 1,
+      "explanation": "许多绿色开花植物由种子开始新的生命周期，适宜的条件下种子会萌发。",
+      "knowledge_point": "生命周期",
+      "options": [],
+      "question": "许多绿色开花植物可以从____开始新的生命周期。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 121
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "绿色开花植物通常先开花，随后形成果实，果实中常含有种子。",
+      "knowledge_point": "生命周期",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "绿色开花植物通常先开花，再结果。",
+      "score": 5,
+      "type": "true_false",
+      "id": 122
+    },
+    {
+      "answer": "萌发、生长发育、开花、结果",
+      "difficulty": 2,
+      "explanation": "种子萌发后，植物逐渐生长发育；成熟后开花，之后结果。不同植物的具体情况可能有所不同。",
+      "knowledge_point": "生命周期",
+      "options": [],
+      "question": "按先后顺序填写：种子 → ____ → ____ → ____ → ____。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 123
+    },
+    {
+      "answer": "卵",
+      "difficulty": 2,
+      "explanation": "蝴蝶的生命周期通常包括卵、幼虫、蛹和成虫，成虫产卵后，新的生命周期又开始了。",
+      "knowledge_point": "生命周期",
+      "options": [],
+      "question": "蝴蝶的生命周期包括卵、幼虫、蛹和成虫。成虫产下的____可以发育成新的幼虫。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 124
+    },
+    {
+      "answer": "种子 → 萌发 → 生长发育 → 开花 → 结果 → 种子传播 → 衰老和死亡",
+      "difficulty": 2,
+      "explanation": "生命周期描述生物从开始生命到衰老死亡的过程。植物结果后，种子传播到适宜的地方，可能萌发并开启新的生命周期。",
+      "knowledge_point": "生命周期",
+      "options": [],
+      "question": "请用箭头写出绿色开花植物从种子开始到衰老死亡的大致生命周期。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 125
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把生命周期理解成只有生长阶段，忽略了衰老和死亡。",
+      "认为所有生物的生命周期完全相同；不同生物的生命周期会有差异。",
+      "把植物的开花和结果顺序弄反。"
+    ],
+    "core_concept": "生命周期是生物从出生（或由种子萌发）开始，经过生长、发育、繁殖，最终衰老和死亡的过程。不同生物的生命周期长短和具体阶段不同。绿色开花植物通常经历种子、萌发、生长发育、开花、结果、种子传播和衰老死亡等阶段。",
+    "key_formula": "绿色开花植物的生命周期：种子 → 萌发 → 生长发育 → 开花 → 结果 → 种子传播 → 衰老和死亡。",
+    "point": "生命周期",
+    "tips": "学习时可以按时间顺序排列生物经历的阶段，并比较不同生物生命周期的相同点和不同点。例如，植物常由种子开始，昆虫可能经历卵、幼虫、蛹和成虫等阶段。"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "id": "english-g4down-u3-kp8",
+  "title": "Response to permission",
+  "bookId": "english-g4down",
+  "unitNumber": 3,
+  "unitTitle": "Weather",
+  "kpIndex": 7,
+  "kpTotal": 16,
+  "questions": [
+    {
+      "answer": "Yes",
+      "difficulty": 2,
+      "explanation": "肯定回答用“Yes, you can.”，句意是“可以，你能去”。",
+      "knowledge_point": "Response to permission",
+      "options": [
+        "No",
+        "Yes",
+        "Ok",
+        "Sorry"
+      ],
+      "question": "Can I go outside? ____, you can.",
+      "score": 5,
+      "type": "choice",
+      "id": 12
+    },
+    {
+      "answer": "Sure",
+      "difficulty": 1,
+      "explanation": "“Sure.”表示“当然可以”，是对请求许可的肯定回答。",
+      "knowledge_point": "Response to permission",
+      "options": [
+        "Sure",
+        "No, you can't",
+        "Sorry",
+        "Not"
+      ],
+      "question": "Can I borrow your ruler? — ____. Here you are.",
+      "score": 5,
+      "type": "choice",
+      "id": 55
+    },
+    {
+      "answer": "No, you can't.",
+      "difficulty": 2,
+      "explanation": "前句说明现在不能看电视，因此应回答“No, you can't.”，表示不允许。",
+      "knowledge_point": "Response to permission",
+      "options": [
+        "Yes, you can.",
+        "No, you can't.",
+        "Sure.",
+        "Thank you."
+      ],
+      "question": "Can I watch TV now? — Sorry, you need to do your homework. — ____. ",
+      "score": 5,
+      "type": "choice",
+      "id": 56
+    },
+    {
+      "answer": "True",
+      "difficulty": 1,
+      "explanation": "“Yes, you can.”表示允许，是对“Can I ...?”的合适肯定回答。",
+      "knowledge_point": "Response to permission",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "判断正误：别人问“Can I open the window?”，回答“Yes, you can.”表示允许。",
+      "score": 5,
+      "type": "true_false",
+      "id": 57
+    },
+    {
+      "answer": "can't",
+      "difficulty": 2,
+      "explanation": "表示不允许时，可以说“No, you can't.”，can't意为“不能”。",
+      "knowledge_point": "Response to permission",
+      "options": [],
+      "question": "补全句子：Can I play here? — No, you ____.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 58
+    },
+    {
+      "answer": "Sorry, you can't.",
+      "difficulty": 2,
+      "explanation": "“Sorry, you can't.”表示抱歉，不能允许；它既表达否定，也比较礼貌。",
+      "knowledge_point": "Response to permission",
+      "options": [],
+      "question": "根据情境补全回答：May I use your phone? — ________. My phone is not here.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 59
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "肯定回答常用“Yes, you can.”，不能只看句首的“Yes”而漏掉后面的情态动词。",
+      "否定回答常用“No, you can't.”或“Sorry, you can't.”，不能回答“Yes, you can't.”。",
+      "回答要与对方请求的内容和情境相符；不允许时，可以礼貌地说“Sorry”。"
+    ],
+    "core_concept": "当别人用“Can I ...?”征求许可时，可以用“Yes, you can.”表示允许，用“No, you can't.”表示不允许。也可以用“Sure.”或“Sorry, ...”等表达，使回答更自然、礼貌。",
+    "key_formula": "Can I + 动词短语？— Yes, you can. / No, you can't. / Sure. / Sorry, ...",
+    "point": "Response to permission",
+    "tips": "练习时可以把请求和回答连起来读：Can I use your pen? — Sure. 注意“you”指向提问的人，因此回答时常说“You can”或“You can't”。"
+  }
+}

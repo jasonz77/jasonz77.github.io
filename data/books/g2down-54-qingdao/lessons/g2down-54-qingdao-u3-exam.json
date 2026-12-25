@@ -1,0 +1,83 @@
+{
+  "id": "g2down-54-qingdao-u3-exam",
+  "title": "第 3 单元挑战",
+  "bookId": "g2down-54-qingdao",
+  "unitNumber": 3,
+  "unitTitle": "三 勤劳的小蜜蜂——万以内的加减法（一）",
+  "kpIndex": 14,
+  "kpTotal": 14,
+  "questions": [
+    {
+      "answer": "85",
+      "difficulty": 1,
+      "explanation": "40+40=80，2+3=5，80+5=85。",
+      "knowledge_point": "两位数不进位加法口算",
+      "options": [],
+      "question": "口算42+43。",
+      "type": "calculation",
+      "id": 39001,
+      "score": 10
+    },
+    {
+      "answer": "400",
+      "difficulty": 1,
+      "explanation": "187看作200，206看作200，200＋200＝400。这是估计人数，不是准确人数。",
+      "knowledge_point": "加法估算与合理安排",
+      "options": [],
+      "question": "上午有187人参加活动，下午有206人参加活动。把两个人数分别看作最接近的整百数，估计两场合计人数。答案以人为单位，只写估计所得的整数。",
+      "type": "calculation",
+      "id": 39002,
+      "score": 10
+    },
+    {
+      "answer": "354",
+      "difficulty": 1,
+      "explanation": "绿葡萄比紫葡萄少54棵，用减法计算：408－54＝354。验算：354＋54＝408。",
+      "knowledge_point": "我学会了吗：单元复习",
+      "options": [],
+      "question": "葡萄园有紫葡萄408棵，绿葡萄比紫葡萄少54棵。绿葡萄有多少棵？以棵为单位，只写整数。",
+      "type": "calculation",
+      "id": 39003,
+      "score": 10
+    },
+    {
+      "answer": "32",
+      "difficulty": 1,
+      "explanation": "70−40=30，6−4=2，30+2=32。",
+      "knowledge_point": "两位数不退位减法口算",
+      "options": [],
+      "question": "口算76−44。",
+      "type": "calculation",
+      "id": 39004,
+      "score": 10
+    },
+    {
+      "answer": "836",
+      "difficulty": 2,
+      "explanation": "个位2＋4＝6；十位9＋4＝13，写3向百位进1；百位3＋4＋1＝8，结果是836。",
+      "knowledge_point": "三位数进位加法",
+      "options": [],
+      "question": "两个观察区分别记录到392只鸟和444只鸟。两个区域共记录到多少只鸟？答案以只为单位，写出整数。",
+      "type": "calculation",
+      "id": 39005,
+      "score": 10
+    },
+    {
+      "answer": "693－257＝436",
+      "difficulty": 2,
+      "explanation": "用和减去一个加数，结果应等于另一个加数。693－257＝436，能验算436＋257＝693。其余三项计算结果分别是950、179、514，所写等式均不成立。",
+      "knowledge_point": "加法的验算",
+      "options": [
+        "693－257＝436",
+        "693＋257＝436",
+        "436－257＝693",
+        "693－179＝257"
+      ],
+      "question": "计算436＋257＝693后，下面哪一道正确的算式能用来验算这道加法？",
+      "type": "choice",
+      "id": 39006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

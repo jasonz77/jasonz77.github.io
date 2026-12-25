@@ -1,0 +1,93 @@
+{
+  "id": "g3down-54-qingdao-u7-exam",
+  "title": "第 7 单元挑战",
+  "bookId": "g3down-54-qingdao",
+  "unitNumber": 7,
+  "unitTitle": "七 交通中的线——平行与相交",
+  "kpIndex": 8,
+  "kpTotal": 8,
+  "questions": [
+    {
+      "answer": "相交但不垂直",
+      "difficulty": 2,
+      "explanation": "延长后有交点，说明两条直线相交；交成的角不是直角，所以不垂直。",
+      "knowledge_point": "认识平行与相交",
+      "options": [
+        "互相垂直",
+        "相交但不垂直",
+        "互相平行",
+        "无法判断是否相交"
+      ],
+      "question": "同一张纸上画出两条直线的一部分，纸上两条线没有碰到，但沿原方向延长后相交，交成的角不是直角。这两条直线是什么关系？",
+      "type": "choice",
+      "id": 79001,
+      "score": 10
+    },
+    {
+      "answer": "6",
+      "difficulty": 2,
+      "explanation": "点到直线的距离取垂直线段的长度。PH与直线m垂直，所以距离是6厘米，不能取斜线段PK的长度。",
+      "knowledge_point": "点到直线的距离",
+      "options": [],
+      "question": "点P在直线m外，H、K是m上两个不同的点。PH与m垂直，PH长6厘米，PK长10厘米。点P到m的距离是多少厘米？填写准确的整数，不写单位。",
+      "type": "calculation",
+      "id": 79002,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "沿直尺同一条边画线时，如果转动了直尺，方向就改变了，不能保证新线与原线平行。",
+      "knowledge_point": "画平行线与操作探究",
+      "options": [],
+      "question": "沿直尺的一条边画线后，把直尺转动一个角度，再沿同一条边画另一条线，这样一定能画出一组平行线。",
+      "type": "true_false",
+      "id": 79003,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "只有连接两条平行线的垂直线段长度处处相等，任意连接两线的线段还可能是斜线段，长度不一定相等。",
+      "knowledge_point": "平行线间的距离探究",
+      "options": [],
+      "question": "同一平面内有两条不同的平行直线。只要一条线段的两个端点分别在这两条直线上，这样的线段就都一样长。",
+      "type": "true_false",
+      "id": 79004,
+      "score": 10
+    },
+    {
+      "answer": "甲组",
+      "difficulty": 1,
+      "explanation": "甲组明确相交成直角，符合互相垂直的条件。乙组不成直角；丙组平行；丁组缺少判断垂直的条件。",
+      "knowledge_point": "认识垂直与垂足",
+      "options": [
+        "乙组",
+        "甲组",
+        "丙组",
+        "丁组"
+      ],
+      "question": "四组直线都画在同一张纸上：甲组相交成直角；乙组相交但没有直角；丙组互相平行；丁组只知道两条直线相交，不知道交角大小。哪一组一定互相垂直？",
+      "type": "choice",
+      "id": 79005,
+      "score": 10
+    },
+    {
+      "answer": "北边与南边",
+      "difficulty": 2,
+      "explanation": "长方形的两组对边分别平行。北边与南边是一组对边，其余三组选项都是相邻边，互相垂直。",
+      "knowledge_point": "平行与相交单元复习",
+      "options": [
+        "北边与南边",
+        "北边与东边",
+        "南边与西边",
+        "东边与南边"
+      ],
+      "question": "在纸上画一个长方形花坛，北边和南边水平，东边和西边竖直。下面哪一组边互相平行？",
+      "type": "choice",
+      "id": 79006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

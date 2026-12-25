@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fbook\u002F[book]","\u002Fbook\u002F[book]\u002Fguide\u002F[unit]","\u002Fgrade\u002F[grade]","\u002Flesson\u002F[book]\u002F[lesson]","\u002Freading\u002F[book]","\u002Freading\u002F[book]\u002F[passage]","\u002Fstories\u002F[book]","\u002Fstories\u002F[book]\u002F[story]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()

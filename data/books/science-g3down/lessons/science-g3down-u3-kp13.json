@@ -1,0 +1,106 @@
+{
+  "id": "science-g3down-u3-kp13",
+  "title": "天体对比",
+  "bookId": "science-g3down",
+  "unitNumber": 3,
+  "unitTitle": "太阳、地球和月球",
+  "kpIndex": 12,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "卫星",
+      "difficulty": 1,
+      "explanation": "月球围绕地球运行，是地球的天然卫星。",
+      "knowledge_point": "天体对比",
+      "options": [
+        "恒星",
+        "行星",
+        "卫星",
+        "星系"
+      ],
+      "question": "月球是地球唯一的（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 12
+    },
+    {
+      "answer": "恒星",
+      "difficulty": 1,
+      "explanation": "太阳能够自己发光、发热，因此属于恒星。",
+      "knowledge_point": "天体对比",
+      "options": [
+        "恒星",
+        "行星",
+        "卫星",
+        "彗星"
+      ],
+      "question": "太阳属于哪一类天体？",
+      "score": 5,
+      "type": "choice",
+      "id": 84
+    },
+    {
+      "answer": "行星",
+      "difficulty": 1,
+      "explanation": "地球围绕太阳运行，属于行星。",
+      "knowledge_point": "天体对比",
+      "options": [
+        "恒星",
+        "行星",
+        "卫星",
+        "流星"
+      ],
+      "question": "地球围绕太阳运行，地球属于（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 85
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "恒星能自己发光，行星通常依靠反射恒星的光被看见。",
+      "knowledge_point": "天体对比",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "恒星能自己发光，行星通常不能自己发光。",
+      "score": 5,
+      "type": "true_false",
+      "id": 86
+    },
+    {
+      "answer": "太阳",
+      "difficulty": 2,
+      "explanation": "地球围绕太阳运行，太阳是地球所属的恒星。",
+      "knowledge_point": "天体对比",
+      "options": [],
+      "question": "地球围绕哪颗恒星运行？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 87
+    },
+    {
+      "answer": "恒星、行星、卫星",
+      "difficulty": 2,
+      "explanation": "太阳是恒星，地球是围绕太阳运行的行星，月球是围绕地球运行的卫星。",
+      "knowledge_point": "天体对比",
+      "options": [],
+      "question": "把太阳、地球、月球按顺序填入相应类别：太阳是____，地球是____，月球是____。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 88
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把恒星、行星和卫星混为一谈。",
+      "认为看起来会发光的天体一定能自己发光。",
+      "认为太阳是行星，或月球能自己发光。"
+    ],
+    "core_concept": "天体有不同的特点。恒星能自己发光、发热；行星通常围绕恒星运行，本身不发光，靠反射恒星的光被看见；卫星围绕行星运行。太阳是恒星，地球是行星，月球是地球的天然卫星。",
+    "key_formula": "恒星：自己发光；行星：绕恒星运行；卫星：绕行星运行。",
+    "point": "天体对比",
+    "tips": "判断天体类别时，可以先看它是否自己发光，再看它围绕什么运行。不要把“看得见”误认为“自己会发光”。"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "english-g6up-u5-kp8",
+  "title": "交通方式表达",
+  "bookId": "english-g6up",
+  "unitNumber": 5,
+  "unitTitle": "What does he do?",
+  "kpIndex": 7,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "by + 交通工具表示乘坐或使用某种交通方式；by bike 意为“骑自行车”。",
+      "knowledge_point": "交通方式表达",
+      "options": [],
+      "question": "'by bike' 意为“骑自行车”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "by bus 意为“乘公共汽车”，by 后的交通工具前通常不加冠词。",
+      "knowledge_point": "交通方式表达",
+      "options": [
+        "A. on bus",
+        "B. by bus",
+        "C. by a bus"
+      ],
+      "question": "“乘公共汽车”用英语怎么说？",
+      "score": 2,
+      "type": "choice",
+      "id": 61
+    },
+    {
+      "answer": "on foot",
+      "difficulty": 1,
+      "explanation": "“步行”通常表达为 on foot，不用 by foot。",
+      "knowledge_point": "交通方式表达",
+      "options": [],
+      "question": "“步行”用英语怎么说？请填入短语。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 62
+    },
+    {
+      "answer": "How do you go to school?",
+      "difficulty": 2,
+      "explanation": "询问对方怎样去学校，常用“How do you go to school?”。",
+      "knowledge_point": "交通方式表达",
+      "options": [],
+      "question": "根据中文提示补全句子：你怎样去学校？__________",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 63
+    },
+    {
+      "answer": "I go to the park by bike.",
+      "difficulty": 2,
+      "explanation": "回答交通方式时，可用“主语 + go to + 地点 + by + 交通工具”。by bike 表示骑自行车。",
+      "knowledge_point": "交通方式表达",
+      "options": [],
+      "question": "用英语写一句话：我骑自行车去公园。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 64
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "by train 意为“乘火车”。by 后直接接交通工具名称，通常不加 a。",
+      "knowledge_point": "交通方式表达",
+      "options": [
+        "A. by a train",
+        "B. by train",
+        "C. on train"
+      ],
+      "question": "选择正确表达：我们乘火车去上海。We go to Shanghai ________.",
+      "score": 3,
+      "type": "choice",
+      "id": 65
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "表示乘坐某种交通工具时，通常用 by + 交通工具名称，且交通工具前不加 a 或 the，如 by bus。",
+      "说“步行”用 on foot，不说 by foot。",
+      "描述正在乘坐交通工具时，可以用 take a bus 或 ride a bike 等表达；它们的结构与 by bus、by bike 不同。"
+    ],
+    "core_concept": "表达交通方式常用 by + 交通工具名称，如 by bus（乘公共汽车）、by train（乘火车）、by bike（骑自行车）、by plane（乘飞机）。询问交通方式常用“How do you go to school?”，回答可用“I go to school by bus.”。步行用 on foot。",
+    "key_formula": "How do/does + 主语 + go/get to + 地点? 主语 + go/goes/get/gets to + 地点 + by + 交通工具.；步行：on foot。",
+    "point": "交通方式表达",
+    "tips": "记住 by 后直接接交通工具名称，通常不加冠词；可以通过问答练习巩固：How do you go to the park? I go by bike. 注意说“步行”时用 on foot。"
+  }
+}

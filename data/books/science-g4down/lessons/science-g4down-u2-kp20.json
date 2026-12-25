@@ -1,0 +1,100 @@
+{
+  "id": "science-g4down-u2-kp20",
+  "title": "开关材料",
+  "bookId": "science-g4down",
+  "unitNumber": 2,
+  "unitTitle": "电路",
+  "kpIndex": 19,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "木块",
+      "difficulty": 1,
+      "explanation": "开关底座需要与导电部分隔开，木块在干燥时不容易导电，适合作为课堂简易开关的绝缘底座。",
+      "knowledge_point": "开关材料",
+      "options": [
+        "铜片",
+        "铁片",
+        "铝片",
+        "木块"
+      ],
+      "question": "制作开关的底座部分应选用（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 18
+    },
+    {
+      "answer": "导体",
+      "difficulty": 1,
+      "explanation": "开关接通时，电流需要经过金属触点等导电部分，因此这些部分通常用导体制作。",
+      "knowledge_point": "开关材料",
+      "options": [],
+      "question": "开关中用来接通电路的金属触点属于（填“导体”或“绝缘体”）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 120
+    },
+    {
+      "answer": "×",
+      "difficulty": 1,
+      "explanation": "开关的不同部分用途不同：金属触点要导电，底座和外壳通常要绝缘。",
+      "knowledge_point": "开关材料",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "开关的底座和金属触点都应该用容易导电的材料制作。（ ）",
+      "score": 5,
+      "type": "true_false",
+      "id": 121
+    },
+    {
+      "answer": "金属片和塑料",
+      "difficulty": 2,
+      "explanation": "金属片可以用作接通电路的导电部分，塑料通常用作底座或外壳的绝缘部分。",
+      "knowledge_point": "开关材料",
+      "options": [],
+      "question": "简易开关的接触部分可以选用________，外壳可以选用________。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 122
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "开关的金属触点负责导电，塑料外壳能帮助隔开带电部分并保护使用者。",
+      "knowledge_point": "开关材料",
+      "options": [
+        "A. 金属触点和金属外壳",
+        "B. 金属触点和塑料外壳",
+        "C. 塑料触点和铜外壳",
+        "D. 木制触点和铁外壳"
+      ],
+      "question": "下列哪种材料搭配更适合制作开关？（ ）",
+      "score": 5,
+      "type": "choice",
+      "id": 123
+    },
+    {
+      "answer": "不可以",
+      "difficulty": 2,
+      "explanation": "潮湿会使木材更容易导电，不能把潮湿木块当作可靠的绝缘材料。实际电器应采用合格的绝缘材料，并注意用电安全。",
+      "knowledge_point": "开关材料",
+      "options": [],
+      "question": "一块木头被水浸湿后，还能放心地当作开关的绝缘底座吗？（填“可以”或“不可以”）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 124
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为开关的所有部分都要用导体制作；实际上，导电部分和底座的材料用途不同。",
+      "认为任何木材都能安全地代替电器中的绝缘材料；潮湿或未经处理的木材可能导电，实际电器应使用合适的绝缘材料。"
+    ],
+    "core_concept": "开关通常由导电部分和绝缘部分组成。导电部分需要让电流通过，常用金属；底座和外壳等部分通常使用绝缘材料，减少触电和短路的危险。",
+    "key_formula": "开关材料选择：接触电路的部分选导体；支撑、隔离和保护的部分选绝缘体。",
+    "point": "开关材料",
+    "tips": "观察开关时，分别找出负责接通电路的部分和支撑、保护的部分，再根据用途判断材料。课堂实验中的木块可作绝缘底座；生活中的电器应使用符合安全要求的材料。"
+  }
+}

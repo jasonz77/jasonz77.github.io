@@ -1,0 +1,98 @@
+{
+  "id": "g2down-2026-u3-exam",
+  "title": "第 3 单元挑战",
+  "bookId": "g2down-2026",
+  "unitNumber": 3,
+  "unitTitle": "万以内数的认识",
+  "kpIndex": 8,
+  "kpTotal": 8,
+  "questions": [
+    {
+      "answer": "千位",
+      "difficulty": 1,
+      "explanation": "从右起依次是个位、十位、百位、千位，所以四位数的最高位是千位。",
+      "knowledge_point": "认识万以内数的计数单位和数位",
+      "options": [
+        "百位",
+        "千位",
+        "个位",
+        "十位"
+      ],
+      "question": "一个四位数的最高位是什么位？",
+      "type": "choice",
+      "id": 39001,
+      "score": 10
+    },
+    {
+      "answer": "7006",
+      "difficulty": 2,
+      "explanation": "7箱是7个千，另有6个一。百位和十位都写0，共有7006个。",
+      "knowledge_point": "读写万以内数并理解数位上的数字意义",
+      "options": [
+        "7060",
+        "7006",
+        "706",
+        "7600"
+      ],
+      "question": "仓库有7箱零件，每箱1000个，另外还有6个。一共有多少个零件？",
+      "type": "choice",
+      "id": 39002,
+      "score": 10
+    },
+    {
+      "answer": "乙馆",
+      "difficulty": 2,
+      "explanation": "四个数的千位都是2。百位是4的两个数较大，再比较十位，2490大于2409，所以乙馆最多。",
+      "knowledge_point": "比较万以内数的大小并按要求排列",
+      "options": [
+        "乙馆",
+        "甲馆",
+        "丙馆",
+        "丁馆"
+      ],
+      "question": "甲馆有2049本书，乙馆有2490本，丙馆有2409本，丁馆有2094本。哪个馆的书最多？",
+      "type": "choice",
+      "id": 39003,
+      "score": 10
+    },
+    {
+      "answer": "1000",
+      "difficulty": 2,
+      "explanation": "按整千数估计，6120接近6000，4870接近5000。6000－5000＝1000，大约多1000人。",
+      "knowledge_point": "认识近似数并进行合理估计",
+      "options": [],
+      "question": "展馆周六来了6120人，周日来了4870人。先把每天人数分别估成最接近的整千数。周六比周日大约多多少人？",
+      "type": "calculation",
+      "id": 39004,
+      "score": 10
+    },
+    {
+      "answer": "5072",
+      "difficulty": 2,
+      "explanation": "千位的一颗上珠表示5000，百位没有珠子靠梁表示0，十位的一颗上珠和两颗下珠表示70，个位两颗下珠表示2，合起来是5072。",
+      "knowledge_point": "认识算盘并用算盘表示万以内的数",
+      "options": [
+        "5720",
+        "1072",
+        "5027",
+        "5072"
+      ],
+      "question": "算盘已定好个位。千位有1颗上珠靠梁，百位没有珠子靠梁，十位有1颗上珠和2颗下珠靠梁，个位有2颗下珠靠梁。其余珠子都不靠梁。这个数是多少？",
+      "type": "choice",
+      "id": 39005,
+      "score": 10
+    },
+    {
+      "answer": "800",
+      "difficulty": 2,
+      "explanation": "1400是14个百，借出6个百，还剩8个百，就是800本。",
+      "knowledge_point": "整十、整百、整千数的简单加减法",
+      "options": [],
+      "question": "流动书屋有1400本书，借出600本。还剩多少本？",
+      "type": "calculation",
+      "id": 39006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

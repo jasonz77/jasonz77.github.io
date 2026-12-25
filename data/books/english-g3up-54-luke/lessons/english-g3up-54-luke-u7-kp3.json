@@ -1,0 +1,120 @@
+{
+  "id": "english-g3up-54-luke-u7-kp3",
+  "title": "How old are you?",
+  "bookId": "english-g3up-54-luke",
+  "unitNumber": 7,
+  "unitTitle": "Unit 7 Numbers",
+  "kpIndex": 2,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "I’m eight.",
+      "difficulty": 1,
+      "explanation": "How old are you?询问年龄，八岁用I’m eight.回答。其他选项分别表达拥有书、颜色数量和赠送物品，不回答年龄。",
+      "knowledge_point": "How old are you?",
+      "options": [
+        "I’m eight.",
+        "I have eight books.",
+        "Eight colours.",
+        "This is for you."
+      ],
+      "question": "角色卡写明：八岁。扮演该角色时，怎样回答“How old are you?”？",
+      "type": "choice",
+      "id": 70013,
+      "score": 10
+    },
+    {
+      "answer": "Thank you!",
+      "difficulty": 1,
+      "explanation": "Thank you!用于致谢。Guess!表示猜一猜；How many books?询问书的数量；Happy birthday!表示生日祝福，均不是感谢语。",
+      "knowledge_point": "How old are you?",
+      "options": [
+        "Thank you!",
+        "Guess!",
+        "Happy birthday!",
+        "How many books?"
+      ],
+      "question": "朋友把礼物送给你，你要向朋友表示感谢，应说哪一句？",
+      "type": "choice",
+      "id": 70014,
+      "score": 10
+    },
+    {
+      "answer": "Happy birthday!",
+      "difficulty": 1,
+      "explanation": "Happy birthday!意为“生日快乐”。其他选项分别询问年龄、表达拥有的数量、提议点数，不是生日祝福语。",
+      "knowledge_point": "How old are you?",
+      "options": [
+        "Happy birthday!",
+        "How old are you?",
+        "I have one.",
+        "Let’s count."
+      ],
+      "question": "你要向正在过生日的角色送上“生日快乐”的祝福，应选哪一句？",
+      "type": "choice",
+      "id": 70015,
+      "score": 10
+    },
+    {
+      "answer": "Guess!",
+      "difficulty": 1,
+      "explanation": "Guess!表示“猜一猜”，可以邀请对方猜年龄。Thank you!表示感谢；I have nine.表达拥有的数量；How many colours?询问颜色数量。",
+      "knowledge_point": "How old are you?",
+      "options": [
+        "Thank you!",
+        "I have nine.",
+        "Guess!",
+        "How many colours?"
+      ],
+      "question": "别人询问一个角色的年龄，该角色想说“猜一猜！”，应选哪一句？",
+      "type": "choice",
+      "id": 70016,
+      "score": 10
+    },
+    {
+      "answer": "Zz",
+      "difficulty": 1,
+      "explanation": "Zz表示大写Z和它的小写z配对；Xx、Yy、Ww分别是其他字母的配对，不符合题目指定的Z。",
+      "knowledge_point": "How old are you?",
+      "options": [
+        "Xx",
+        "Yy",
+        "Zz",
+        "Ww"
+      ],
+      "question": "哪一组表示大写字母Z与它对应的小写字母？",
+      "type": "choice",
+      "id": 70017,
+      "score": 10
+    },
+    {
+      "answer": "This is for you.",
+      "difficulty": 2,
+      "explanation": "This is for you.表示“这是给你的”，符合递送礼物的指定意思。其他选项分别表示我也九岁、请猜测、询问铅笔数量。",
+      "knowledge_point": "How old are you?",
+      "options": [
+        "I’m nine, too.",
+        "Guess!",
+        "This is for you.",
+        "How many pencils do you have?"
+      ],
+      "question": "角色表演中，你递出礼物，想表达“这是给你的”，应选哪一句？",
+      "type": "choice",
+      "id": 70018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "混淆How old are you?和How many ...?：前者询问年龄，后者询问数量。",
+      "用I have nine.表达九岁；年龄应表达为I’m nine.。",
+      "把Guess!当成确定年龄的回答；它表示请对方猜一猜。",
+      "混淆赠送礼物时的This is for you.、收到礼物时的Thank you!和生日祝福Happy birthday!。",
+      "漏掉too的“也”这一含义，或混淆Xx、Yy、Zz的大小写配对。"
+    ],
+    "core_concept": "在生日情境中，用How old are you?询问年龄，用I’m nine.等表达年龄。Guess!邀请对方猜测；可以用Nine?等进行猜测，再用Yes, I’m nine.确认。I’m nine, too.表示“我也九岁”，用于表达年龄相同。送礼物时可说This is for you.，收到礼物后用Thank you!致谢，用Happy birthday!祝贺生日。本课认读Xx、Yy、Zz及其大小写对应形式。",
+    "key_formula": "How old are you? — I’m + 年龄数词.",
+    "point": "How old are you?",
+    "tips": "先判断是在问年龄、请人猜测还是赠送礼物，再使用对应表达。I’m是I am的缩写，表达年龄不用I have。遇到too时注意“也”的意思。将X和x、Y和y、Z和z配对认读。"
+  }
+}

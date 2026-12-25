@@ -1,0 +1,98 @@
+{
+  "id": "english-g3down-u2-kp3",
+  "title": "元音字母e在闭音节中的发音",
+  "bookId": "english-g3down",
+  "unitNumber": 2,
+  "unitTitle": "My family",
+  "kpIndex": 2,
+  "kpTotal": 3,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "red 和 leg 都是闭音节，字母 e 都发短音 /e/。",
+      "knowledge_point": "元音字母e在闭音节中的发音",
+      "options": [],
+      "question": "单词 red 和 leg 中字母 e 的发音是一样的。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "he",
+      "difficulty": 2,
+      "explanation": "ten、pen 和 red 中的 e 发短音 /e/；he 中的 e 发 /iː/，所以选 he。",
+      "knowledge_point": "元音字母e在闭音节中的发音",
+      "options": [
+        "ten",
+        "pen",
+        "he",
+        "red"
+      ],
+      "question": "选出下列单词中字母 e 发音不同的一项：",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "ten",
+      "difficulty": 2,
+      "explanation": "数字“十”用英语表示为 ten，字母 e 在其中发短音 /e/。",
+      "knowledge_point": "元音字母e在闭音节中的发音",
+      "options": [],
+      "question": "I have ___ (十) pens.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 19
+    },
+    {
+      "answer": "bed",
+      "difficulty": 1,
+      "explanation": "bed 中 e 后面有辅音字母 d 收尾，e 在闭音节中发短音 /e/。",
+      "knowledge_point": "元音字母e在闭音节中的发音",
+      "options": [],
+      "question": "看音标 /bed/，写出这个单词：___。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 24
+    },
+    {
+      "answer": "pen",
+      "difficulty": 1,
+      "explanation": "pen 中 e 发短音 /e/，与题目所给发音相符。",
+      "knowledge_point": "元音字母e在闭音节中的发音",
+      "options": [
+        "pen",
+        "Pete",
+        "he",
+        "me"
+      ],
+      "question": "选出字母 e 发短音 /e/ 的单词。",
+      "score": 3,
+      "type": "choice",
+      "id": 25
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "leg 中 e 后面有辅音字母 g 收尾，符合闭音节的常见结构，e 发短音 /e/。",
+      "knowledge_point": "元音字母e在闭音节中的发音",
+      "options": [],
+      "question": "在单词 leg 中，字母 e 发短音 /e/。",
+      "score": 2,
+      "type": "true_false",
+      "id": 26
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把字母名称 e（/iː/）和字母在单词中的发音混淆。",
+      "闭音节中，元音字母后面通常有辅音字母，使元音发短音；本课中 e 通常发 /e/，如 bed、pen。",
+      "不是所有含 e 的单词都符合这个发音规律，例如 he 中的 e 发 /iː/。"
+    ],
+    "core_concept": "闭音节中，元音字母 e 通常发短音 /e/，发音类似汉语拼音“诶”但更短、更轻。常见例词有 pen、red、leg、ten。",
+    "key_formula": "闭音节：元音字母后有辅音字母收尾；本课常见规律：e + 辅音字母收尾 → e 通常发 /e/。",
+    "point": "元音字母e在闭音节中的发音",
+    "tips": "朗读时先找元音字母 e，再看它后面是否有辅音字母收尾。可以把 pen、bed、red、leg、ten 放在一起练习，注意短促地发 /e/。"
+  }
+}

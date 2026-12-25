@@ -1,0 +1,92 @@
+{
+  "id": "chinese-g2up-u7-kp9",
+  "title": "古诗内容填空",
+  "bookId": "chinese-g2up",
+  "unitNumber": 7,
+  "unitTitle": "想象",
+  "kpIndex": 8,
+  "kpTotal": 10,
+  "questions": [
+    {
+      "answer": "天上",
+      "difficulty": 1,
+      "explanation": "答案是“天上”。《夜宿山寺》中的诗句是“不敢高声语，恐惊天上人”。题目在“恐惊”和“人”之间留空，并要求填两个字，因此填“天上”。",
+      "knowledge_point": "古诗内容填空",
+      "options": [],
+      "question": "《夜宿山寺》：“不敢高声语，恐惊（　　）人。”请填两个字。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 16
+    },
+    {
+      "answer": "白日依山尽",
+      "difficulty": 1,
+      "explanation": "答案是“白日依山尽”。《登鹳雀楼》的前两句是“白日依山尽，黄河入海流”。题目给出第二句，横线处应填第一句“白日依山尽”。",
+      "knowledge_point": "古诗内容填空",
+      "options": [],
+      "question": "《登鹳雀楼》：“（　　），黄河入海流。”请填五个字。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 52
+    },
+    {
+      "answer": "更上一层楼",
+      "difficulty": 2,
+      "explanation": "答案是“更上一层楼”。《登鹳雀楼》的后两句是“欲穷千里目，更上一层楼”。题目给出“欲穷千里目”，横线处应填后一句“更上一层楼”。",
+      "knowledge_point": "古诗内容填空",
+      "options": [],
+      "question": "《登鹳雀楼》：“欲穷千里目，（　　）。”请填五个字。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 53
+    },
+    {
+      "answer": "风吹草低见牛羊",
+      "difficulty": 2,
+      "explanation": "答案是“风吹草低见牛羊”。《敕勒歌》中，“天苍苍，野茫茫”之后接“风吹草低见牛羊”。题目要求填七个字，所缺的正是这句。",
+      "knowledge_point": "古诗内容填空",
+      "options": [],
+      "question": "《敕勒歌》：“天苍苍，野茫茫，（　　）。”请填七个字。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 54
+    },
+    {
+      "answer": "举头望明月",
+      "difficulty": 2,
+      "explanation": "答案是“举头望明月”。《静夜思》的后两句是“举头望明月，低头思故乡”。题目给出后一句“低头思故乡”，根据诗句顺序，它前面是“举头望明月”。",
+      "knowledge_point": "古诗内容填空",
+      "options": [],
+      "question": "《静夜思》：“（　　），低头思故乡。”请填五个字。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 55
+    },
+    {
+      "answer": "床前明月光",
+      "difficulty": 2,
+      "explanation": "答案是“床前明月光”。《静夜思》开头两句是“床前明月光，疑是地上霜”。题目给出第二句，横线处应填它前面的第一句“床前明月光”。",
+      "knowledge_point": "古诗内容填空",
+      "options": [
+        "举头望明月",
+        "床前明月光",
+        "低头思故乡",
+        "疑是地上霜"
+      ],
+      "question": "《静夜思》：“（　　），疑是地上霜。”下面哪一句可以填在横线上？",
+      "score": 5,
+      "type": "choice",
+      "id": 56
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把相邻诗句的顺序记反，例如把前一句和后一句填错。",
+      "只记大意而漏字、添字，或把诗句中的字写错、顺序写错。"
+    ],
+    "core_concept": "古诗填空要根据诗题和已给出的诗句，回忆学过的原句，再检查字词和顺序。例如，《登鹳雀楼》中“白日依山尽”后面是“黄河入海流”。",
+    "key_formula": "看诗题和前后句—想诗句画面—回忆原句—核对字词与顺序。",
+    "point": "古诗内容填空",
+    "tips": "先读完整诗题和横线旁的句子，再想诗句描写的画面。填好后把整句读一遍，逐字检查是否符合学过的诗句。遇到给出后一句的题，也可以回想它前面紧挨着哪一句。"
+  }
+}

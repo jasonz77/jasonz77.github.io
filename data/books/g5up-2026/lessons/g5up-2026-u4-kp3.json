@@ -1,0 +1,108 @@
+{
+  "id": "g5up-2026-u4-kp3",
+  "title": "图形平移的方向与距离",
+  "bookId": "g5up-2026",
+  "unitNumber": 4,
+  "unitTitle": "图形的运动",
+  "kpIndex": 2,
+  "kpTotal": 9,
+  "questions": [
+    {
+      "answer": "向右",
+      "difficulty": 1,
+      "explanation": "终点在起点的正右方，所以向右平移。",
+      "knowledge_point": "图形平移的方向与距离",
+      "options": [
+        "向右",
+        "向下",
+        "向左",
+        "向上"
+      ],
+      "question": "一张卡片沿水平方向平移，它的左下角从A移到A右侧的B。卡片的平移方向是什么？",
+      "type": "choice",
+      "id": 40013,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "平移只改变位置，不改变图形的形状和大小。",
+      "knowledge_point": "图形平移的方向与距离",
+      "options": [],
+      "question": "一个图形平移后，形状和大小都不变。这个说法对吗？",
+      "type": "true_false",
+      "id": 40014,
+      "score": 10
+    },
+    {
+      "answer": "6",
+      "difficulty": 1,
+      "explanation": "第2个交点与第8个交点之间有8－2＝6个间隔，共6格。",
+      "knowledge_point": "图形平移的方向与距离",
+      "options": [],
+      "question": "一条竖直格线上，相邻交点相距1格。点M从下往上第2个交点向上移到第8个交点，共移动几格？",
+      "type": "calculation",
+      "id": 40015,
+      "score": 10
+    },
+    {
+      "answer": "5格",
+      "difficulty": 1,
+      "explanation": "平移时各点移动的距离相同，顶点A也移动5格。",
+      "knowledge_point": "图形平移的方向与距离",
+      "options": [
+        "3格",
+        "8格",
+        "10格",
+        "5格"
+      ],
+      "question": "一个风筝图案向左平移5格。风筝的顶点A移动了多少格？",
+      "type": "choice",
+      "id": 40016,
+      "score": 10
+    },
+    {
+      "answer": "向右移动4格",
+      "difficulty": 2,
+      "explanation": "先左移7格，再右移3格，停在起点左侧4格处，右移4格即可返回。",
+      "knowledge_point": "图形平移的方向与距离",
+      "options": [
+        "向左移动4格",
+        "向右移动4格",
+        "向右移动10格",
+        "向左移动10格"
+      ],
+      "question": "机器人在同一条水平格线上先向左移动7格，再向右移动3格。下一步怎样移动一次才能回到起点？",
+      "type": "choice",
+      "id": 40017,
+      "score": 10
+    },
+    {
+      "answer": "向右平移4格",
+      "difficulty": 2,
+      "explanation": "比较对应的左边位置，第2条格线到第6条格线相距6－2＝4格。",
+      "knowledge_point": "图形平移的方向与距离",
+      "options": [
+        "向左平移4格",
+        "向右平移6格",
+        "向右平移2格",
+        "向右平移4格"
+      ],
+      "question": "竖直格线从左向右依次编号，相邻格线相距1格。一张宽2格的长方形卡片原来左边在第2条格线上，向右平移后左边在第6条格线上。卡片怎样平移的？",
+      "type": "choice",
+      "id": 40018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把图形之间的空隙当作平移距离。",
+      "数格线条数，不数间隔。",
+      "忽略连续反向移动可以抵消。"
+    ],
+    "core_concept": "平移时，图形上所有点都沿相同方向移动相同距离；形状、大小和朝向不变。",
+    "key_formula": "同一直线上同向连续平移，格数相加；反向连续平移，格数相减，方向由较大的格数决定。",
+    "point": "图形平移的方向与距离",
+    "tips": "追踪同一个点，先判断方向，再数起点和终点之间的格数。"
+  }
+}

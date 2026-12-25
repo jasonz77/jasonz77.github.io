@@ -1,0 +1,93 @@
+{
+  "id": "g1down-2026-u3-exam",
+  "title": "第 3 单元挑战",
+  "bookId": "g1down-2026",
+  "unitNumber": 3,
+  "unitTitle": "100以内数的认识",
+  "kpIndex": 6,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "10个十",
+      "difficulty": 1,
+      "explanation": "10个十是100，也就是1个百。",
+      "knowledge_point": "认识计数单位“百”，理解十进制计数",
+      "options": [
+        "1个十",
+        "9个十",
+        "1个一",
+        "10个十"
+      ],
+      "question": "哪一项和1个百一样多？",
+      "type": "choice",
+      "id": 39001,
+      "score": 10
+    },
+    {
+      "answer": "九十",
+      "difficulty": 1,
+      "explanation": "90由9个十组成，读作九十。",
+      "knowledge_point": "读写100以内的数并认识数的组成",
+      "options": [
+        "九十九",
+        "九",
+        "九十",
+        "十九"
+      ],
+      "question": "门牌上写着“90号”。其中的90读作什么？",
+      "type": "choice",
+      "id": 39002,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "从右边起，第一位是个位，第二位是十位，第三位是百位。",
+      "knowledge_point": "认识个位、十位和百位并在数位表中表示数",
+      "options": [],
+      "question": "从右边起，第三位是百位。",
+      "type": "true_false",
+      "id": 39003,
+      "score": 10
+    },
+    {
+      "answer": "53",
+      "difficulty": 2,
+      "explanation": "在这样的百数表中，同一列向下一格增加10。43下面的一格是53。",
+      "knowledge_point": "用数的顺序和数的大小关系比较数",
+      "options": [
+        "33",
+        "53",
+        "54",
+        "44"
+      ],
+      "question": "百数表每行有10个数：第一行从1到10，第二行从11到20，后面照这样排。43正下方一格的数是多少？",
+      "type": "choice",
+      "id": 39004,
+      "score": 10
+    },
+    {
+      "answer": "8",
+      "difficulty": 2,
+      "explanation": "7盒装了7个十，也就是70颗。78颗去掉70颗，还剩8颗。",
+      "knowledge_point": "用估数、数数和数的规律解决问题",
+      "options": [],
+      "question": "有78颗珠子，每10颗装满一盒。装满7盒后还剩多少颗？",
+      "type": "calculation",
+      "id": 39005,
+      "score": 10
+    },
+    {
+      "answer": "6",
+      "difficulty": 2,
+      "explanation": "46由4个十和6个一组成。去掉40张，就是去掉4个十，还剩6张。46－40＝6。",
+      "knowledge_point": "简单的加、减法",
+      "options": [],
+      "question": "手工组有46张彩纸，用去了40张。还剩多少张？",
+      "type": "calculation",
+      "id": 39006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

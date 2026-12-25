@@ -1,0 +1,103 @@
+{
+  "id": "english-g4down-54-luke-u1-exam",
+  "title": "第 1 单元挑战",
+  "bookId": "english-g4down-54-luke",
+  "unitNumber": 1,
+  "unitTitle": "Unit 1 Countries",
+  "kpIndex": 5,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "I'm from India.",
+      "difficulty": 2,
+      "explanation": "题目指定说话者来自印度，应使用I'm from India.；其余选项分别表示居住地、她的来源或姓名。",
+      "knowledge_point": "Again, please!",
+      "options": [
+        "I live in India.",
+        "She's from India.",
+        "I'm from India.",
+        "My name's Anna."
+      ],
+      "question": "角色Anna来自印度。她要用第一人称说明自己来自哪个国家，应选择哪一句？",
+      "type": "choice",
+      "id": 19001,
+      "score": 10
+    },
+    {
+      "answer": "Is she from Australia?",
+      "difficulty": 2,
+      "explanation": "确认一位女生是否来自澳大利亚，用Is she from Australia?；Where's she from?是询问来源，不是确认指定国家。",
+      "knowledge_point": "Where's she from?",
+      "options": [
+        "Is he from Australia?",
+        "Where's she from?",
+        "Is she from Australia?",
+        "Where are you from?"
+      ],
+      "question": "你想向同伴确认女生Ella是否来自澳大利亚。哪一句符合这一目的？",
+      "type": "choice",
+      "id": 19002,
+      "score": 10
+    },
+    {
+      "answer": "Ottawa",
+      "difficulty": 2,
+      "explanation": "from Canada说明来源；live in Ottawa明确说明居住城市是Ottawa，不能把Canada当成居住城市答案。",
+      "knowledge_point": "I live in Beijing.",
+      "options": [
+        "Beijing",
+        "London",
+        "Canada",
+        "Ottawa"
+      ],
+      "question": "角色Ben介绍说：“I'm from Canada. I live in Ottawa.” 他明确说自己住在哪座城市？",
+      "type": "choice",
+      "id": 19003,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "Britain是国家专有名称，首字母应大写；正确写法为I'm from Britain.",
+      "knowledge_point": "I'm from Britain.",
+      "options": [],
+      "question": "判断：句子“I'm from britain.”中国家名称的大小写正确。",
+      "type": "true_false",
+      "id": 19004,
+      "score": 10
+    },
+    {
+      "answer": "交换",
+      "difficulty": 2,
+      "explanation": "exchange在故事中表示交换；rice and clothes是交换的物品，不是这个动词的含义。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "衣服",
+        "成为",
+        "种植",
+        "交换"
+      ],
+      "question": "故事原句是“They exchange rice and clothes.”。其中exchange表示什么？",
+      "type": "choice",
+      "id": 19005,
+      "score": 10
+    },
+    {
+      "answer": "先说明姓名，再说明来源国家，最后说明居住城市",
+      "difficulty": 2,
+      "explanation": "My name's介绍姓名，I'm from介绍来源，I live in介绍居住地，顺序与第一项一致。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "先说明姓名，再说明来源国家，最后说明居住城市",
+        "先说明来源国家，再说明姓名，最后说明居住城市",
+        "先说明居住城市，再说明来源国家，最后说明姓名",
+        "只说明姓名，没有说明国家和城市"
+      ],
+      "question": "虚构角色的信息卡介绍是：“My name's Leo. I'm from Britain. I live in Beijing.” 这段介绍按什么顺序组织信息？",
+      "type": "choice",
+      "id": 19006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

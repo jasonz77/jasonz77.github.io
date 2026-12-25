@@ -1,0 +1,103 @@
+{
+  "id": "science-g6down-u3-kp1",
+  "title": "太阳系大家庭的组成",
+  "bookId": "science-g6down",
+  "unitNumber": 3,
+  "unitTitle": "宇宙",
+  "kpIndex": 0,
+  "kpTotal": 9,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "太阳是太阳系中的恒星，能够发光发热；太阳系中的行星不属于恒星。",
+      "knowledge_point": "太阳系大家庭的组成",
+      "options": [],
+      "question": "太阳是太阳系中唯一一颗发光发热的恒星。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "太阳",
+      "difficulty": 1,
+      "explanation": "太阳是距离地球最近的恒星，也是太阳系的中心天体。月球和行星都不是恒星。",
+      "knowledge_point": "太阳系大家庭的组成",
+      "options": [
+        "金星",
+        "太阳",
+        "月球",
+        "北极星"
+      ],
+      "question": "下列天体中，距离地球最近的恒星是哪一个？",
+      "score": 5,
+      "type": "choice",
+      "id": 10
+    },
+    {
+      "answer": "冥王星",
+      "difficulty": 1,
+      "explanation": "冥王星曾被列为九大行星之一，后来被归类为矮行星。",
+      "knowledge_point": "太阳系大家庭的组成",
+      "options": [
+        "海王星",
+        "天王星",
+        "冥王星",
+        "谷神星"
+      ],
+      "question": "曾经被评为九大行星之一，后来被归类为矮行星的是？",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "彗星",
+      "difficulty": 2,
+      "explanation": "彗星接近太阳时，表面的冰等物质受热形成彗发和彗尾，因此常被描述为拖着长尾巴的天体。",
+      "knowledge_point": "太阳系大家庭的组成",
+      "options": [],
+      "question": "拖着长长尾巴的天体被称为（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    },
+    {
+      "answer": "水星、金星、地球、火星、木星、土星、天王星、海王星",
+      "difficulty": 2,
+      "explanation": "八颗行星按离太阳由近到远依次是水星、金星、地球、火星、木星、土星、天王星和海王星。",
+      "knowledge_point": "太阳系大家庭的组成",
+      "options": [],
+      "question": "请按离太阳由近到远的顺序写出太阳系的八颗行星。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 24
+    },
+    {
+      "answer": "月球",
+      "difficulty": 1,
+      "explanation": "月球围绕地球运行，是地球的天然卫星；它主要反射太阳光，不是恒星。",
+      "knowledge_point": "太阳系大家庭的组成",
+      "options": [
+        "月球",
+        "太阳",
+        "木星",
+        "彗星"
+      ],
+      "question": "下列天体中，围绕地球运行的是哪一个？",
+      "score": 5,
+      "type": "choice",
+      "id": 25
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把太阳系的行星数量说成九颗；冥王星现被归类为矮行星。",
+      "认为月球和行星一样会自行发光；月球主要反射太阳光。",
+      "把小行星、彗星和卫星混为一谈；它们是不同类型的太阳系天体。"
+    ],
+    "core_concept": "太阳系是以太阳为中心，由太阳、围绕太阳运行的八颗行星及其卫星、矮行星、小行星、彗星和其他小天体等组成的天体系统。太阳是恒星，能发光发热；行星和许多其他天体本身不发光，主要反射太阳光。",
+    "key_formula": "太阳系主要成员：太阳 + 八颗行星及其卫星 + 矮行星 + 小行星、彗星等小天体",
+    "point": "太阳系大家庭的组成",
+    "tips": "记忆八颗行星的顺序：水、金、地、火、木、土、天、海。判断天体类型时，注意区分恒星（能自行发光发热）、行星（围绕恒星运行）和卫星（围绕行星运行）。"
+  }
+}

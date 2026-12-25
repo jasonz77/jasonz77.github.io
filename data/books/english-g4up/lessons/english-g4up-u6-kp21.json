@@ -1,0 +1,102 @@
+{
+  "id": "english-g4up-u6-kp21",
+  "title": "家庭成员英汉匹配",
+  "bookId": "english-g4up",
+  "unitNumber": 6,
+  "unitTitle": "Meet my family!",
+  "kpIndex": 20,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "A-3,B-4,C-2,D-1",
+      "difficulty": 1,
+      "explanation": "uncle是叔叔，aunt是阿姨，parents是父母，cousin是堂兄弟/表姐妹。",
+      "knowledge_point": "家庭成员英汉匹配",
+      "options": [
+        "uncle",
+        "aunt",
+        "parents",
+        "cousin",
+        "堂兄弟/表姐妹",
+        "父母",
+        "叔叔",
+        "阿姨"
+      ],
+      "question": "将下列家庭成员单词与正确的中文意思相连：A. uncle；B. aunt；C. parents；D. cousin。1. 堂兄弟/表姐妹；2. 父母；3. 叔叔；4. 阿姨。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 21
+    },
+    {
+      "answer": "父母",
+      "difficulty": 1,
+      "explanation": "parents表示父母；parent表示父亲或母亲中的一位。",
+      "knowledge_point": "家庭成员英汉匹配",
+      "options": [],
+      "question": "parents的中文意思是______。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 124
+    },
+    {
+      "answer": "aunt",
+      "difficulty": 1,
+      "explanation": "阿姨对应的英语单词是aunt。",
+      "knowledge_point": "家庭成员英汉匹配",
+      "options": [],
+      "question": "“阿姨”用英语怎么说？",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 125
+    },
+    {
+      "answer": "堂兄弟/表姐妹；堂亲或表亲",
+      "difficulty": 2,
+      "explanation": "cousin可以指堂兄弟姐妹或表兄弟姐妹，不特指某一种性别。",
+      "knowledge_point": "家庭成员英汉匹配",
+      "options": [],
+      "question": "cousin的中文意思是什么？",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 126
+    },
+    {
+      "answer": "uncle",
+      "difficulty": 2,
+      "explanation": "uncle表示叔叔、伯伯等男性长辈；aunt表示阿姨、姑姑等女性长辈。",
+      "knowledge_point": "家庭成员英汉匹配",
+      "options": [
+        "uncle",
+        "aunt",
+        "parents",
+        "cousin"
+      ],
+      "question": "“叔叔”对应哪个英文单词？",
+      "score": 1,
+      "type": "choice",
+      "id": 127
+    },
+    {
+      "answer": "aunt",
+      "difficulty": 2,
+      "explanation": "aunt表示阿姨、姑姑等女性长辈；uncle通常表示叔叔、伯伯等男性长辈。",
+      "knowledge_point": "家庭成员英汉匹配",
+      "options": [],
+      "question": "Fill in the blank: My father's sister is my ______.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 128
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把uncle和aunt的中文意思混淆。",
+      "把parents误认为单数；parents表示父母，parent表示父亲或母亲。",
+      "cousin表示堂亲或表亲，不单指堂兄弟。"
+    ],
+    "core_concept": "认识常见家庭成员的英语单词，并能将它们与中文意思正确匹配。",
+    "key_formula": "英语单词 ↔ 中文意思：uncle—叔叔；aunt—阿姨；parents—父母；cousin—堂兄弟/表姐妹。",
+    "point": "家庭成员英汉匹配",
+    "tips": "可以按性别或家庭关系记忆：uncle通常指叔叔、伯伯、舅舅等男性长辈；aunt通常指阿姨、姑姑、婶婶等女性长辈；cousin指叔伯、姑舅等亲属的子女。"
+  }
+}

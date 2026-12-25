@@ -1,0 +1,97 @@
+{
+  "id": "science-g4up-u1-kp25",
+  "title": "解剖结构",
+  "bookId": "science-g4up",
+  "unitNumber": 1,
+  "unitTitle": "声音",
+  "kpIndex": 24,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "鼓膜",
+      "difficulty": 1,
+      "explanation": "鼓膜位于外耳道末端，声波传到鼓膜后会使它振动，并将振动传向中耳。",
+      "knowledge_point": "解剖结构",
+      "options": [],
+      "question": "外耳道末端的（___）会在声波传来时振动，并将振动传到中耳。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    },
+    {
+      "answer": "耳廓",
+      "difficulty": 1,
+      "explanation": "耳廓位于耳朵外部，能够收集周围传来的声波。",
+      "knowledge_point": "解剖结构",
+      "options": [],
+      "question": "耳朵外部呈耳形、能够帮助收集声波的结构是（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 146
+    },
+    {
+      "answer": "外耳道",
+      "difficulty": 1,
+      "explanation": "外耳道连接耳廓与鼓膜，声波会沿着外耳道传到鼓膜。",
+      "knowledge_point": "解剖结构",
+      "options": [],
+      "question": "连接耳廓与鼓膜、供声波通过的通道是（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 147
+    },
+    {
+      "answer": "正确",
+      "difficulty": 2,
+      "explanation": "耳廓先收集声波，声波再经过外耳道到达鼓膜，使鼓膜振动。",
+      "knowledge_point": "解剖结构",
+      "options": [],
+      "question": "声音传到耳朵时，会先经过耳廓，再经外耳道到达鼓膜。（判断对错）",
+      "score": 5,
+      "type": "true_false",
+      "id": 148
+    },
+    {
+      "answer": "外耳道",
+      "difficulty": 2,
+      "explanation": "外耳道是位于耳廓与鼓膜之间的通道，不是鼓膜本身。",
+      "knowledge_point": "解剖结构",
+      "options": [
+        "耳廓",
+        "外耳道",
+        "鼓膜",
+        "中耳"
+      ],
+      "question": "声波从耳廓传向鼓膜时，经过的通道是哪一个？",
+      "score": 5,
+      "type": "choice",
+      "id": 149
+    },
+    {
+      "answer": "鼓膜，位于外耳道末端，受到声波作用会振动。",
+      "difficulty": 2,
+      "explanation": "鼓膜位于外耳道末端，是一层薄膜。声波传到鼓膜后会使它振动，再把振动传向中耳。",
+      "knowledge_point": "解剖结构",
+      "options": [
+        "耳廓，位于耳朵外部，能收集声波。",
+        "鼓膜，位于外耳道末端，受到声波作用会振动。",
+        "外耳道，是传递声波并连接耳廓与鼓膜的通道。",
+        "中耳，位于鼓膜外侧，用来收集声波。"
+      ],
+      "question": "哪项正确描述了鼓膜的位置和作用？",
+      "score": 5,
+      "type": "choice",
+      "id": 150
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把鼓膜说成主动发出振动；实际上，声波传到鼓膜后使它振动。",
+      "混淆耳朵各部分的作用：耳廓收集声波，外耳道传递声波，鼓膜把声波引起的振动传入中耳。"
+    ],
+    "core_concept": "解剖结构是生物体各部分的形态、位置及相互关系。认识结构时，可以观察某个部分在哪里、长什么样，以及它与其他部分如何连接。以耳朵为例，声波经外耳道传到鼓膜，使鼓膜振动，再把振动传向中耳。",
+    "key_formula": "声波 → 外耳道 → 鼓膜振动 → 中耳",
+    "point": "解剖结构",
+    "tips": "按声音传播的顺序记忆各结构及其作用：先经过外耳道，再使鼓膜振动。描述结构时，注意区分“位置”“形态”和“作用”。"
+  }
+}

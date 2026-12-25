@@ -1,0 +1,103 @@
+{
+  "id": "chinese-g5down-u4-kp4",
+  "title": "读音掌握",
+  "bookId": "chinese-g5down",
+  "unitNumber": 4,
+  "unitTitle": "家国情怀",
+  "kpIndex": 3,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "答案是错。“模型”的“模”读mó，“模样”的“模”读mú，声调不同，所以两个词中的“模”读音不相同。判断多音字要联系它所在的完整词语。",
+      "knowledge_point": "读音掌握",
+      "options": [],
+      "question": "“模型”和“模样”中的“模”读音相同。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "B. cóng",
+      "difficulty": 1,
+      "explanation": "答案是B. cóng。“从容”中的“从”读cóng，第二声；cōng、cǒng、còng分别是第一声、第三声和第四声。",
+      "knowledge_point": "读音掌握",
+      "options": [
+        "A. cōng",
+        "B. cóng",
+        "C. cǒng",
+        "D. còng"
+      ],
+      "question": "“从容”中的“从”读什么？",
+      "score": 2,
+      "type": "choice",
+      "id": 41
+    },
+    {
+      "answer": "第二声",
+      "difficulty": 2,
+      "explanation": "答案是第二声。“从容”的“从”读cóng，拼音中的调号标明第二声。判断声调时，要看调号，不能只根据声母和韵母推断。",
+      "knowledge_point": "读音掌握",
+      "options": [],
+      "question": "“从容”的“从”读cóng。请写出声调名称，只写“第一声、第二声、第三声、第四声”中的一个。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 42
+    },
+    {
+      "answer": "A. mó",
+      "difficulty": 2,
+      "explanation": "答案是A. mó。“模型”中的“模”读mó；“模样”中的“模”读mú。相同的字在不同词语中可能有不同读音，因此要结合完整词语判断。",
+      "knowledge_point": "读音掌握",
+      "options": [
+        "A. mó",
+        "B. mú",
+        "C. mǒ",
+        "D. mò"
+      ],
+      "question": "“模型”中的“模”读什么？",
+      "score": 2,
+      "type": "choice",
+      "id": 43
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "答案是错。“模样”的“模”读mú，不读mó；“模型”中的“模”才读mó。判断多音字时，应把字放回它所在的词语中。",
+      "knowledge_point": "读音掌握",
+      "options": [],
+      "question": "“模样”中的“模”读mó。",
+      "score": 2,
+      "type": "true_false",
+      "id": 44
+    },
+    {
+      "answer": "B. 小雨",
+      "difficulty": 3,
+      "explanation": "答案是B. 小雨。小雨说“模型”中的“模”读mó、“模样”中的“模”读mú，判断正确。小林把“模型”中的读音套用到了“模样”中，所以说得不对。",
+      "knowledge_point": "读音掌握",
+      "options": [
+        "A. 小林",
+        "B. 小雨",
+        "C. 两人都对",
+        "D. 两人都不对"
+      ],
+      "question": "小林说：“‘模型’和‘模样’中的‘模’都读mó。”小雨说：“‘模型’中的‘模’读mó，‘模样’中的‘模’读mú。”谁说得对？",
+      "score": 2,
+      "type": "choice",
+      "id": 45
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只看字形相同，就认为多音字在不同词语中读音相同。例如“模型”的“模”读mó，“模样”的“模”读mú。",
+      "比较拼音时只看声母和韵母，忽略声调。例如cōng是第一声，cóng是第二声。",
+      "脱离完整词语判断多音字读音，忽略词语中的实际用法。"
+    ],
+    "core_concept": "读准词语，要辨清声母、韵母和声调。多音字放在不同词语中，读音可能不同。例如“从容”的“从”读cóng；“模型”的“模”读mó，“模样”的“模”读mú。",
+    "key_formula": "读完整词语，联系词义，再核对声母、韵母和声调；遇到多音字，比较它在具体词语中的读音。",
+    "point": "读音掌握",
+    "tips": "先读完整词语，再检查容易读错的字；比较拼音时逐项核对声母、韵母和声调。易错点：cōng和cóng声调不同；“模型”的“模”读mó，“模样”的“模”读mú。不要把一个词里的读音直接套用到另一个词里。"
+  }
+}

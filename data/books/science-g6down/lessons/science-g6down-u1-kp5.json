@@ -1,0 +1,94 @@
+{
+  "id": "science-g6down-u1-kp5",
+  "title": "中国著名工程",
+  "bookId": "science-g6down",
+  "unitNumber": 1,
+  "unitTitle": "小小工程师",
+  "kpIndex": 4,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "55",
+      "difficulty": 2,
+      "explanation": "港珠澳大桥全长约55千米，是连接香港、珠海和澳门的跨海通道。",
+      "knowledge_point": "中国著名工程",
+      "options": [],
+      "question": "举世瞩目的港珠澳大桥全长约（___）千米，是桥、岛、隧为一体的世界级工程。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 19
+    },
+    {
+      "answer": "青藏铁路",
+      "difficulty": 2,
+      "explanation": "青藏铁路连接青海西宁与西藏拉萨，穿越高海拔地区，是重要的铁路工程。",
+      "knowledge_point": "中国著名工程",
+      "options": [],
+      "question": "连接青海西宁和西藏拉萨的著名铁路是（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 27
+    },
+    {
+      "answer": "三峡工程",
+      "difficulty": 2,
+      "explanation": "三峡工程位于长江上，具有防洪、发电、航运等综合效益。",
+      "knowledge_point": "中国著名工程",
+      "options": [],
+      "question": "我国长江上的大型水利工程，具有防洪、发电等作用，它是（___）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 28
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "港珠澳大桥连接香港、珠海和澳门，便利了三地之间的交通。",
+      "knowledge_point": "中国著名工程",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "港珠澳大桥连接香港、珠海和澳门。",
+      "score": 5,
+      "type": "true_false",
+      "id": 29
+    },
+    {
+      "answer": "错误",
+      "difficulty": 1,
+      "explanation": "青藏铁路穿越高海拔地区，并非位于平原地区；建设中克服了高寒缺氧等困难。",
+      "knowledge_point": "中国著名工程",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "青藏铁路主要穿越平原地区，建设时不需要应对高海拔带来的困难。",
+      "score": 5,
+      "type": "true_false",
+      "id": 30
+    },
+    {
+      "answer": "交通",
+      "difficulty": 2,
+      "explanation": "港珠澳大桥和青藏铁路都属于交通工程，分别是跨海通道和铁路。",
+      "knowledge_point": "中国著名工程",
+      "options": [],
+      "question": "港珠澳大桥和青藏铁路都属于（___）工程。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 31
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把港珠澳大桥的全长和主桥长度混淆；全长约55千米。",
+      "认为大型工程只有桥梁一种形式；工程建设还包括水利、铁路、航天等领域。",
+      "只记工程名称，不了解它的位置、用途或特点。"
+    ],
+    "core_concept": "中国著名工程体现了我国在交通、水利、能源和航天等领域的建设成就。认识这些工程时，可以关注它们的名称、位置、主要用途和突出特点。",
+    "key_formula": "港珠澳大桥全长约55千米。",
+    "point": "中国著名工程",
+    "tips": "学习时可按工程领域分类记忆：交通工程，如港珠澳大桥、青藏铁路；水利工程，如三峡工程；航天工程，如空间站建设。记住每项工程最突出的特点，并理解它为人们生活和国家发展带来的作用。"
+  }
+}

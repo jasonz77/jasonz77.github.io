@@ -1,0 +1,98 @@
+{
+  "id": "g3up-54-qingdao-u2-exam",
+  "title": "第 2 单元挑战",
+  "bookId": "g3up-54-qingdao",
+  "unitNumber": 2,
+  "unitTitle": "二 走进新农村——位置与变换",
+  "kpIndex": 5,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "东北方向",
+      "difficulty": 1,
+      "explanation": "东和北之间是东北方向，其余三个选项都不符合所给位置。",
+      "knowledge_point": "认识东北、西北、东南、西南",
+      "options": [
+        "东北方向",
+        "西南方向",
+        "西北方向",
+        "东南方向"
+      ],
+      "question": "以村口为参照，果园在村口的东面和北面之间。果园在村口的什么方向？",
+      "type": "choice",
+      "id": 29001,
+      "score": 10
+    },
+    {
+      "answer": "南面",
+      "difficulty": 1,
+      "explanation": "北和南相对。图书室在活动室北面，反过来活动室就在图书室南面，其他三个方向不符合。",
+      "knowledge_point": "用方向描述位置",
+      "options": [
+        "东面",
+        "南面",
+        "西面",
+        "北面"
+      ],
+      "question": "图书室在活动室的北面。以图书室为参照，活动室在哪个方向？",
+      "type": "choice",
+      "id": 29002,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "大小相同还不够。仅靠平移重合，还需要形状和朝向相同，不能把图形转动或翻转。",
+      "knowledge_point": "认识平移",
+      "options": [],
+      "question": "两个图形只要大小相同，就一定能仅靠平移完全重合。",
+      "type": "true_false",
+      "id": 29003,
+      "score": 10
+    },
+    {
+      "answer": "旋转",
+      "difficulty": 1,
+      "explanation": "水车叶轮绕固定轴转动，属于旋转，不是平移或静止；题干已给出运动方式，可以判断。",
+      "knowledge_point": "认识旋转",
+      "options": [
+        "平移",
+        "静止",
+        "无法判断",
+        "旋转"
+      ],
+      "question": "水车的支架固定不动，叶轮绕支架上的固定轴转动。只观察叶轮，它的运动属于什么？",
+      "type": "choice",
+      "id": 29004,
+      "score": 10
+    },
+    {
+      "answer": "西北方向；平移",
+      "difficulty": 2,
+      "explanation": "西和北之间是西北方向；货箱沿直线移动且不转动，可看作平移。只有这一项同时符合两条信息。",
+      "knowledge_point": "位置与变换综合复习",
+      "options": [
+        "西北方向；平移",
+        "西北方向；旋转",
+        "东南方向；平移",
+        "东南方向；旋转"
+      ],
+      "question": "仓库在广场的西面和北面之间。仓库内，一个硬纸货箱沿水平直线移动，过程中不转动。仓库在广场的方向和货箱的运动方式，依次是什么？",
+      "type": "choice",
+      "id": 29005,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "照片只能确认设施的位置和外形，没有给出运动过程，不能确定拍照时它正在旋转。",
+      "knowledge_point": "位置与变换综合复习",
+      "options": [],
+      "question": "一张照片拍到了游乐场里的转椅，但没有任何说明它是否正在运动的信息。仅凭照片中有转椅，就能确定拍照时转椅正在旋转。",
+      "type": "true_false",
+      "id": 29006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

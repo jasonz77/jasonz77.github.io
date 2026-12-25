@@ -1,0 +1,108 @@
+{
+  "id": "g6up-2026-u2-kp1",
+  "title": "分数乘整数的意义与计算",
+  "bookId": "g6up-2026",
+  "unitNumber": 2,
+  "unitTitle": "分数乘法",
+  "kpIndex": 0,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "四分之三×5",
+      "difficulty": 1,
+      "explanation": "每份是四分之三个，5份就是5个四分之三相加，可列式为四分之三×5，结果是四分之十五个。",
+      "knowledge_point": "分数乘整数的意义与计算",
+      "options": [
+        "四分之三×5",
+        "5－四分之三",
+        "三分之五×4",
+        "四分之三＋5"
+      ],
+      "question": "每份蛋糕是四分之三个，5份一共是多少个？选择正确的算式。",
+      "type": "choice",
+      "id": 20001,
+      "score": 10
+    },
+    {
+      "answer": "三分之十四",
+      "difficulty": 1,
+      "explanation": "九分之七×6＝九分之四十二＝三分之十四。",
+      "knowledge_point": "分数乘整数的意义与计算",
+      "options": [
+        "九分之十三",
+        "十五分之七",
+        "三分之七",
+        "三分之十四"
+      ],
+      "question": "计算：九分之七×6。",
+      "type": "choice",
+      "id": 20002,
+      "score": 10
+    },
+    {
+      "answer": "四分之九",
+      "difficulty": 2,
+      "explanation": "6段的总长度是八分之三×6＝八分之十八＝四分之九米。",
+      "knowledge_point": "分数乘整数的意义与计算",
+      "options": [
+        "十四分之三",
+        "八分之九",
+        "四分之九",
+        "八分之十五"
+      ],
+      "question": "每段绳子长八分之三米，6段这样的绳子一共长多少米？",
+      "type": "choice",
+      "id": 20003,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "分子4乘3得到12，分母7不变，所以七分之四×3＝七分之十二。",
+      "knowledge_point": "分数乘整数的意义与计算",
+      "options": [],
+      "question": "判断：七分之四×3＝七分之十二。",
+      "type": "true_false",
+      "id": 20004,
+      "score": 10
+    },
+    {
+      "answer": "6",
+      "difficulty": 1,
+      "explanation": "总质量是五分之二×15＝五分之三十＝6千克。",
+      "knowledge_point": "分数乘整数的意义与计算",
+      "options": [],
+      "question": "每袋谷物重五分之二千克，15袋一共重多少千克？",
+      "type": "calculation",
+      "id": 20005,
+      "score": 10
+    },
+    {
+      "answer": "三分之六十四",
+      "difficulty": 2,
+      "explanation": "4箱共有8×4＝32袋米，总质量是三分之二×32＝三分之六十四千克。",
+      "knowledge_point": "分数乘整数的意义与计算",
+      "options": [
+        "8",
+        "三分之十六",
+        "三分之六十四",
+        "32"
+      ],
+      "question": "每箱装8袋米，每袋重三分之二千克。4箱米一共重多少千克？",
+      "type": "choice",
+      "id": 20006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "误把分子和分母都乘整数。",
+      "把分数乘整数误算成分数加整数。",
+      "结果能约分却没有化成最简分数。"
+    ],
+    "core_concept": "分数乘正整数，可以表示求几个相同分数相加的和。计算时用分子乘整数，分母不变；能约分的可先约分。",
+    "key_formula": "分数×整数＝分子与整数的积作分子、原分母不变。例如：八分之三×2＝四分之三。",
+    "point": "分数乘整数的意义与计算",
+    "tips": "先确认每份数量和份数，再用每份数量乘份数；计算前观察能否约分。"
+  }
+}

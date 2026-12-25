@@ -1,0 +1,107 @@
+{
+  "id": "g1down-2026-u6-kp1",
+  "title": "从总量和部分量的关系中求未知部分",
+  "bookId": "g1down-2026",
+  "unitNumber": 6,
+  "unitTitle": "数量间的加减关系",
+  "kpIndex": 0,
+  "kpTotal": 3,
+  "questions": [
+    {
+      "answer": "9",
+      "difficulty": 1,
+      "explanation": "13颗是总数，紫色的有4颗，绿色的有13−4＝9（颗）。",
+      "knowledge_point": "从总量和部分量的关系中求未知部分",
+      "options": [
+        "17",
+        "8",
+        "7",
+        "9"
+      ],
+      "question": "盘子里有13颗葡萄，其中4颗是紫色的，其余是绿色的。绿色葡萄有几颗？",
+      "type": "choice",
+      "id": 60001,
+      "score": 10
+    },
+    {
+      "answer": "12",
+      "difficulty": 1,
+      "explanation": "原有15支，借出3支，还剩15−3＝12（支）。",
+      "knowledge_point": "从总量和部分量的关系中求未知部分",
+      "options": [
+        "12",
+        "11",
+        "15",
+        "18"
+      ],
+      "question": "盒子里原有15支彩笔，借出3支。盒子里还剩多少支彩笔？",
+      "type": "choice",
+      "id": 60002,
+      "score": 10
+    },
+    {
+      "answer": "9",
+      "difficulty": 1,
+      "explanation": "小组共有21名学生，已到12名，没到的有21−12＝9（名）。",
+      "knowledge_point": "从总量和部分量的关系中求未知部分",
+      "options": [],
+      "question": "一个小组共有21名学生，已经到场12名。还有多少名学生没到场？",
+      "type": "calculation",
+      "id": 60003,
+      "score": 10
+    },
+    {
+      "answer": "5",
+      "difficulty": 1,
+      "explanation": "从14米中用掉9米，还剩14−9＝5（米）。",
+      "knowledge_point": "从总量和部分量的关系中求未知部分",
+      "options": [
+        "3",
+        "23",
+        "5",
+        "9"
+      ],
+      "question": "一根绳子长14米，用掉9米后，还剩多少米？",
+      "type": "choice",
+      "id": 60004,
+      "score": 10
+    },
+    {
+      "answer": "9",
+      "difficulty": 3,
+      "explanation": "先求两人一共吃了多少块：7＋4＝11（块）。再求剩下的：20−11＝9（块）。",
+      "knowledge_point": "从总量和部分量的关系中求未知部分",
+      "options": [
+        "9",
+        "16",
+        "11",
+        "13"
+      ],
+      "question": "一盒饼干原有20块。小文吃了7块，小丽吃了4块。盒子里还剩多少块饼干？",
+      "type": "choice",
+      "id": 60005,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "16张是总数，送出的5张是一部分，剩下的用16−5计算。",
+      "knowledge_point": "从总量和部分量的关系中求未知部分",
+      "options": [],
+      "question": "有16张贴纸，送出5张。求还剩多少张，可以用16减5。",
+      "type": "true_false",
+      "id": 60006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "求另一部分时，把总数与已知部分相加。",
+      "没有找准总数，把已知部分减去总数。"
+    ],
+    "core_concept": "总数由两部分合成。知道总数和其中一部分，求另一部分，用总数减去已知部分。",
+    "key_formula": "未知部分＝总数−已知部分",
+    "point": "从总量和部分量的关系中求未知部分",
+    "tips": "先找总数，再找已知的一部分。求出另一部分后，可以把两部分相加，检查是否等于总数。"
+  }
+}

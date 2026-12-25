@@ -1,0 +1,104 @@
+{
+  "id": "english-g6down-u3-kp23",
+  "title": "过去时疑问句",
+  "bookId": "english-g6down",
+  "unitNumber": 3,
+  "unitTitle": "Unit 3 Where did you go?",
+  "kpIndex": 22,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "How,did,you,go,there,?",
+      "difficulty": 3,
+      "explanation": "特殊疑问句语序为“疑问词+did+主语+动词原形+其他？”所以句子是“How did you go there?”",
+      "knowledge_point": "过去时疑问句",
+      "options": [
+        "you",
+        "did",
+        "How",
+        "there",
+        "go",
+        "?"
+      ],
+      "question": "Put the words in order: [you, did, How, there, go, ?]",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    },
+    {
+      "answer": "Did",
+      "difficulty": 1,
+      "explanation": "含行为动词的一般过去时疑问句用“Did+主语+动词原形”。",
+      "knowledge_point": "过去时疑问句",
+      "options": [
+        "Did",
+        "Do",
+        "Was"
+      ],
+      "question": "___ you visit your grandma yesterday?",
+      "score": 1,
+      "type": "choice",
+      "id": 134
+    },
+    {
+      "answer": "Did Tom play football after school?",
+      "difficulty": 2,
+      "explanation": "行为动词的一般疑问句把Did放在主语前，并将过去式played改回原形play。",
+      "knowledge_point": "过去时疑问句",
+      "options": [],
+      "question": "Reorder the words: [Tom, football, Did, play, after, school, ?]",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 135
+    },
+    {
+      "answer": "Where did Amy buy the book?",
+      "difficulty": 3,
+      "explanation": "特殊疑问句用“疑问词+did+主语+动词原形+其他”，bought要改为原形buy。",
+      "knowledge_point": "过去时疑问句",
+      "options": [],
+      "question": "Put the words in order: [Amy, the book, Where, did, buy, ?]",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 136
+    },
+    {
+      "answer": "Was",
+      "difficulty": 2,
+      "explanation": "主语she是第三人称单数，be动词过去式用was。含be动词时直接把was提前，不用did。",
+      "knowledge_point": "过去时疑问句",
+      "options": [
+        "Did",
+        "Were",
+        "Was"
+      ],
+      "question": "___ she at home last night?",
+      "score": 2,
+      "type": "choice",
+      "id": 137
+    },
+    {
+      "answer": "What did they eat for breakfast?",
+      "difficulty": 3,
+      "explanation": "特殊疑问词What放句首，后接did、主语they和动词原形eat。",
+      "knowledge_point": "过去时疑问句",
+      "options": [],
+      "question": "Write a question using these words: [What, they, eat, for breakfast] (Use the past tense.)",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 138
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "在did后面误用动词过去式，如Did you went? 应为Did you go?",
+      "把did放在主语后面，如You did see...? 一般疑问句中应把Did放在主语前。",
+      "特殊疑问句忘记先写疑问词，如Where did they play?",
+      "be动词过去时was或were提问时，不要再加did，如Was she tired?"
+    ],
+    "core_concept": "过去时疑问句用来询问过去发生的事情。含行为动词时，一般疑问句通常以Did开头；特殊疑问句通常以疑问词开头，后接did、主语和动词原形。含be动词时，则把was或were放到主语前；特殊疑问句用“疑问词+was/were+主语……”的语序。",
+    "key_formula": "行为动词：一般疑问句 Did + 主语 + 动词原形 + 其他？特殊疑问句 疑问词 + did + 主语 + 动词原形 + 其他？be动词：Was/Were + 主语 + 其他？或 疑问词 + was/were + 主语 + 其他？",
+    "point": "过去时疑问句",
+    "tips": "先判断句子里是行为动词还是be动词。行为动词提问时用did，动词恢复原形；be动词提问时直接把was或were提前。回答Did开头的问题时，可用“Yes, 主语 did.”或“No, 主语 didn’t.”"
+  }
+}

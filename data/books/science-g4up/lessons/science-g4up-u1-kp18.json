@@ -1,0 +1,96 @@
+{
+  "id": "science-g4up-u1-kp18",
+  "title": "声音描述",
+  "bookId": "science-g4up",
+  "unitNumber": 1,
+  "unitTitle": "声音",
+  "kpIndex": 17,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "蚊子声音更高",
+      "difficulty": 2,
+      "explanation": "蚊子翅膀振动较快，声音通常较尖细，音调比牛叫声高。",
+      "knowledge_point": "声音描述",
+      "options": [
+        "蚊子声音更低",
+        "蚊子声音更高",
+        "牛声音更高",
+        "两者音高一样"
+      ],
+      "question": "蚊子飞过耳边的嗡嗡声和牛的叫声相比：",
+      "score": 5,
+      "type": "choice",
+      "id": 16
+    },
+    {
+      "answer": "声音强弱",
+      "difficulty": 1,
+      "explanation": "声音响还是轻，描述的是声音的强弱；声音尖细还是低沉，描述的是音调高低。",
+      "knowledge_point": "声音描述",
+      "options": [],
+      "question": "声音听起来响亮或轻柔，描述的是声音的（　　）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 111
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "声音强弱和音调高低是不同的特征，响亮的声音不一定音调高。",
+      "knowledge_point": "声音描述",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "声音越响，音调一定越高。",
+      "score": 5,
+      "type": "true_false",
+      "id": 112
+    },
+    {
+      "answer": "音调高低",
+      "difficulty": 1,
+      "explanation": "声音尖细通常表示音调较高，声音低沉通常表示音调较低。",
+      "knowledge_point": "声音描述",
+      "options": [],
+      "question": "声音听起来尖细或低沉，描述的是声音的（　　）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 113
+    },
+    {
+      "answer": "鼓面振动幅度较大的声音通常更强。",
+      "difficulty": 2,
+      "explanation": "鼓面振动幅度较大时，发出的声音通常较响，也就是声音较强。",
+      "knowledge_point": "声音描述",
+      "options": [],
+      "question": "敲鼓时，鼓面振动幅度较大，通常会发出怎样强弱的声音？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 114
+    },
+    {
+      "answer": "音色",
+      "difficulty": 2,
+      "explanation": "不同物体发出的声音常有各自的特点，即使声音强弱和音调相近，也可能凭音色分辨。",
+      "knowledge_point": "声音描述",
+      "options": [],
+      "question": "我们常能凭声音分辨钢琴和小提琴，即使它们演奏同一个音。这主要是因为声音的什么特征不同？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 115
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把声音的大小和音调高低混为一谈：响亮不一定音调高，轻柔也不一定音调低。",
+      "把音调高低和声音的好听与否混为一谈。",
+      "认为声音只能用“高、低”描述；声音还可以用“强、弱”以及音色等特征描述。"
+    ],
+    "core_concept": "声音可以从强弱、高低和音色等方面描述。声音强弱表示声音的大小；音调高低表示声音听起来尖细还是低沉；音色则帮助我们分辨不同发声物体的声音。",
+    "key_formula": "声音强弱与物体振动幅度有关：振动幅度越大，声音通常越强；音调高低与物体振动快慢有关：振动越快，音调通常越高。",
+    "point": "声音描述",
+    "tips": "比较两种声音时，先明确题目问的是声音强弱、音调高低还是音色。判断音调可听声音是尖细还是低沉；判断强弱可听声音是响还是轻。"
+  }
+}

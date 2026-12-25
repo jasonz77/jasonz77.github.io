@@ -1,0 +1,109 @@
+{
+  "id": "science-g2down-54-qingdao-u1-kp1",
+  "title": "前后左右",
+  "bookId": "science-g2down-54-qingdao",
+  "unitNumber": 1,
+  "unitTitle": "第一单元 位置与方向",
+  "kpIndex": 0,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "前面",
+      "difficulty": 1,
+      "explanation": "小夏面对鱼缸，鱼缸就在她的前面。",
+      "knowledge_point": "前后左右",
+      "options": [
+        "右边",
+        "前面",
+        "左边",
+        "后面"
+      ],
+      "question": "小夏面对鱼缸站立。鱼缸在小夏的哪一边？",
+      "type": "choice",
+      "id": 10001,
+      "score": 10
+    },
+    {
+      "answer": "后面",
+      "difficulty": 1,
+      "explanation": "背对的一边是后面，所以门在小哲的后面。",
+      "knowledge_point": "前后左右",
+      "options": [
+        "左边",
+        "后面",
+        "前面",
+        "右边"
+      ],
+      "question": "小哲背对一扇门站着。门在小哲的哪一边？",
+      "type": "choice",
+      "id": 10002,
+      "score": 10
+    },
+    {
+      "answer": "右边",
+      "difficulty": 1,
+      "explanation": "右手一侧就是自身的右边。",
+      "knowledge_point": "前后左右",
+      "options": [
+        "前面",
+        "右边",
+        "后面",
+        "左边"
+      ],
+      "question": "小芸站在小冬右手一侧。以小冬为参照，小芸在他的哪一边？",
+      "type": "choice",
+      "id": 10003,
+      "score": 10
+    },
+    {
+      "answer": "左边",
+      "difficulty": 2,
+      "explanation": "小宇原地向后转后，左右方向互换。椅子不动，就从他的右边变到他的左边。",
+      "knowledge_point": "前后左右",
+      "options": [
+        "左边",
+        "右边",
+        "前面",
+        "后面"
+      ],
+      "question": "小宇站立时，一把椅子在他的正右边。椅子不动，小宇原地向后转，转到与原来相反的朝向。现在椅子在他的哪一边？",
+      "type": "choice",
+      "id": 10004,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "两人面对面站立时朝向相反，各自左手指向的方向也相反。",
+      "knowledge_point": "前后左右",
+      "options": [],
+      "question": "小兰和小贝面对面站着，各自把左手平举到身体左侧。两人的左手指向同一个方向。",
+      "type": "true_false",
+      "id": 10005,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "找物提示要以找物者为参照，说明前后左右；缓慢行动也有助于保证安全。",
+      "knowledge_point": "前后左右",
+      "options": [],
+      "question": "在安全、无障碍的场地玩蒙眼找毽子游戏时，同伴应根据找物者的朝向给出前后左右提示，并提醒他慢慢走。",
+      "type": "true_false",
+      "id": 10006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "没有说清以谁为参照，就判断前后左右。",
+      "参照人物转身后，仍照搬转身前的左右关系。",
+      "把照片画面的左右直接当成照片中人物自身的左右。",
+      "找物时只说“往那边走”，没有给出清楚的位置提示。"
+    ],
+    "core_concept": "前、后、左、右可以描述人或景物的位置。以自己为参照时，面对的一边是前面，背对的一边是后面，左手一侧是左边，右手一侧是右边。以别人为参照时，要按那个人的朝向判断。人转身后，他的前后左右会随之改变，周围没有移动的物体也可能由他的前面变为后面。",
+    "key_formula": "",
+    "point": "前后左右",
+    "tips": "先确定以谁为参照，再看这个人面朝哪里，最后说出位置。描述照片时，要分清“画面左侧”和“人物自身的左边”。找毽子游戏要听清提示，缓慢行动，由同伴或成人保护，避开障碍物。"
+  }
+}

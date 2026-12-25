@@ -1,0 +1,96 @@
+{
+  "id": "g2up-2026-u1-kp2",
+  "title": "不同标准与逐层分类",
+  "bookId": "g2up-2026",
+  "unitNumber": 1,
+  "unitTitle": "分类与整理",
+  "kpIndex": 1,
+  "kpTotal": 3,
+  "questions": [
+    {
+      "id": 7,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "不同标准与逐层分类",
+      "question": "把积木先分成红色和蓝色，再把各色积木分成圆形和方形，这是怎样分类？",
+      "options": [
+        "先按颜色再按形状",
+        "只按大小",
+        "只按颜色",
+        "按数量从多到少"
+      ],
+      "answer": "先按颜色再按形状",
+      "explanation": "先看颜色，再在各颜色中看形状。"
+    },
+    {
+      "id": 8,
+      "type": "true_false",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "不同标准与逐层分类",
+      "question": "12件物品按颜色分，再改按形状分，物品总数还是12件。",
+      "options": [],
+      "answer": "对",
+      "explanation": "分类只改变分组，不改变总数。"
+    },
+    {
+      "id": 9,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "不同标准与逐层分类",
+      "question": "红色纽扣中有3个圆形、2个方形。红色纽扣共有几个？",
+      "options": [],
+      "answer": "5",
+      "explanation": "3+2=5。"
+    },
+    {
+      "id": 10,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "不同标准与逐层分类",
+      "question": "想比较不同形状积木的数量，应先按什么标准分类？",
+      "options": [
+        "形状",
+        "摆放位置",
+        "颜色深浅",
+        "到手的先后"
+      ],
+      "answer": "形状",
+      "explanation": "要比较形状类别，就应按形状分类。"
+    },
+    {
+      "id": 11,
+      "type": "true_false",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "不同标准与逐层分类",
+      "question": "先按颜色分类后，每个颜色类中还可以按形状继续分。",
+      "options": [],
+      "answer": "对",
+      "explanation": "同一物品具有多种特征，可以逐层分类。"
+    },
+    {
+      "id": 12,
+      "type": "fill_blank",
+      "score": 5,
+      "difficulty": 2,
+      "knowledge_point": "不同标准与逐层分类",
+      "question": "圆形纽扣里有4个红色和5个蓝色，圆形纽扣共有几个？",
+      "options": [],
+      "answer": "9",
+      "explanation": "4+5=9。"
+    }
+  ],
+  "knowledge": {
+    "point": "不同标准与逐层分类",
+    "core_concept": "同一组物品可以按不同标准分类，也可以先按一个标准分，再在每类中继续分类。",
+    "key_formula": "先分类，再在每一类中按第二个标准细分。",
+    "common_mistakes": [
+      "换分类标准会改变分组，但不会改变物品总数。"
+    ],
+    "tips": "逐层分类时，要在每个大类中使用相同的第二个标准。"
+  }
+}

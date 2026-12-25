@@ -1,0 +1,93 @@
+{
+  "id": "g1up-54-qingdao-u8-exam",
+  "title": "第 8 单元挑战",
+  "bookId": "g1up-54-qingdao",
+  "unitNumber": 8,
+  "unitTitle": "八 雪山乐园——总复习",
+  "kpIndex": 10,
+  "kpTotal": 10,
+  "questions": [
+    {
+      "answer": "4",
+      "difficulty": 1,
+      "explanation": "14由1个十和4个一组成，所以应选4；1、10、14都不是其中的几个一。",
+      "knowledge_point": "20以内数的认识",
+      "options": [
+        "14",
+        "1",
+        "4",
+        "10"
+      ],
+      "question": "14由1个十和几个一组成？",
+      "type": "choice",
+      "id": 89001,
+      "score": 10
+    },
+    {
+      "answer": "7",
+      "difficulty": 1,
+      "explanation": "17由1个十和7个一组成，所以有7个一。",
+      "knowledge_point": "我都学会了吗",
+      "options": [],
+      "question": "17由1个十和几个一组成？只填写数字。",
+      "type": "calculation",
+      "id": 89002,
+      "score": 10
+    },
+    {
+      "answer": "12",
+      "difficulty": 2,
+      "explanation": "先算17－8＝9，再算9＋3＝12。",
+      "knowledge_point": "20以内加减法",
+      "options": [],
+      "question": "计算17－8＋3。",
+      "type": "calculation",
+      "id": 89003,
+      "score": 10
+    },
+    {
+      "answer": "15",
+      "difficulty": 1,
+      "explanation": "把原有的9人和新来的6人合起来：9＋6＝15（人）。",
+      "knowledge_point": "看图列表解决问题",
+      "options": [],
+      "question": "球场原有9人，又来了6人，没有人离开。现在共有多少人？以人为单位填写数字。",
+      "type": "calculation",
+      "id": 89004,
+      "score": 10
+    },
+    {
+      "answer": "第5个",
+      "difficulty": 2,
+      "explanation": "从右往左数，小安右边的4人先被数到，小安是第5个。其余三个选项都不符合这个次序。",
+      "knowledge_point": "位置与顺序",
+      "options": [
+        "第3个",
+        "第4个",
+        "第5个",
+        "第6个"
+      ],
+      "question": "7名小朋友排成横排，小安从左往右数排第3个。小安从右往左数排第几个？",
+      "type": "choice",
+      "id": 89005,
+      "score": 10
+    },
+    {
+      "answer": "图书",
+      "difficulty": 1,
+      "explanation": "四类物品的数量分别是3、7、5、4，7最大，所以图书最多。",
+      "knowledge_point": "分类整理与数量比较",
+      "options": [
+        "玩具汽车",
+        "图书",
+        "皮球",
+        "玩具火车"
+      ],
+      "question": "物品按种类整理后，有3辆玩具汽车、7本图书、5个皮球和4列玩具火车。哪类物品数量最多？",
+      "type": "choice",
+      "id": 89006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

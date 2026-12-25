@@ -1,0 +1,93 @@
+{
+  "id": "g2up-54-qingdao-u3-exam",
+  "title": "第 3 单元挑战",
+  "bookId": "g2up-54-qingdao",
+  "unitNumber": 3,
+  "unitTitle": "三 凯蒂学艺——表内乘法（二）",
+  "kpIndex": 14,
+  "kpTotal": 14,
+  "questions": [
+    {
+      "answer": "30",
+      "difficulty": 2,
+      "explanation": "先算4×6=24，再加6，得到30，相当于5个6。",
+      "knowledge_point": "6的乘法口诀",
+      "options": [],
+      "question": "计算4×6+6。答案只写数字。",
+      "type": "calculation",
+      "id": 39001,
+      "score": 10
+    },
+    {
+      "answer": "4×2",
+      "difficulty": 1,
+      "explanation": "小盒的4枚是标准量，大盒有2个4枚，应算4×2。其余三个算式的得数分别是6、6、16，均不能表示所求数量。",
+      "knowledge_point": "倍的认识与求一个数的几倍",
+      "options": [
+        "4+2",
+        "4×2",
+        "4+2+0",
+        "4×4"
+      ],
+      "question": "小盒里有4枚棋子，大盒里的棋子数是小盒的2倍。求大盒有多少枚棋子，应选哪个算式？",
+      "type": "choice",
+      "id": 39002,
+      "score": 10
+    },
+    {
+      "answer": "七九六十三",
+      "difficulty": 1,
+      "explanation": "7×9=63，对应口诀“七九六十三”。其余三句口诀中的两个数与7和9不对应。",
+      "knowledge_point": "回顾整理：乘法口诀表",
+      "options": [
+        "七八五十六",
+        "九九八十一",
+        "七九六十三",
+        "六九五十四"
+      ],
+      "question": "计算7×9，应选用哪句乘法口诀？",
+      "type": "choice",
+      "id": 39003,
+      "score": 10
+    },
+    {
+      "answer": "24",
+      "difficulty": 2,
+      "explanation": "每盒彩笔6支，4盒共有6×4=24支。四个选项中只有24符合题意。",
+      "knowledge_point": "6的乘法口诀的应用",
+      "options": [
+        "10",
+        "18",
+        "24",
+        "30"
+      ],
+      "question": "每盒彩笔6支，买4盒这样的彩笔，一共有多少支？",
+      "type": "choice",
+      "id": 39004,
+      "score": 10
+    },
+    {
+      "answer": "48",
+      "difficulty": 2,
+      "explanation": "每天整理8本，6天共有6个8本，8×6=48。",
+      "knowledge_point": "8的乘法口诀的综合应用",
+      "options": [],
+      "question": "图书角每天整理8本新书，连续整理6天，各天整理的书互不重复。一共整理多少本？以本为单位，答案只写数字。",
+      "type": "calculation",
+      "id": 39005,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "在1—9的乘法表中，同一行表示用同一个数依次乘1、2、3等。行左端是5，相邻两格的积就相差5。",
+      "knowledge_point": "回顾整理：乘法口诀表",
+      "options": [],
+      "question": "一张乘法表的列上端从左到右依次是1—9，每格填行左端的数与列上端的数的乘积。判断：行左端是5的这一行，相邻两格右边的积比左边的积多5。",
+      "type": "true_false",
+      "id": 39006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

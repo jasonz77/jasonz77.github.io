@@ -1,0 +1,98 @@
+{
+  "id": "science-g5down-u1-kp12",
+  "title": "生态系统",
+  "bookId": "science-g5down",
+  "unitNumber": 1,
+  "unitTitle": "生物与环境",
+  "kpIndex": 11,
+  "kpTotal": 28,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "池塘中的动物、植物和微生物等生物，与水、空气、阳光等环境因素相互联系，共同构成生态系统。",
+      "knowledge_point": "生态系统",
+      "options": [],
+      "question": "池塘里的所有生物与其生活的非生物环境共同构成了一个生态系统。",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "生态系统不仅包括动物和植物等生物，也包括水、空气、阳光和土壤等非生物成分。",
+      "knowledge_point": "生态系统",
+      "options": [],
+      "question": "生态系统只由生活在其中的动物和植物组成。",
+      "score": 2,
+      "type": "true_false",
+      "id": 85
+    },
+    {
+      "answer": "阳光",
+      "difficulty": 1,
+      "explanation": "阳光不是生物，但它是生态系统中的非生物成分，也是植物进行光合作用的重要条件。",
+      "knowledge_point": "生态系统",
+      "options": [],
+      "question": "水、空气、土壤和____都属于生态系统中的非生物成分。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 86
+    },
+    {
+      "answer": "生产者",
+      "difficulty": 2,
+      "explanation": "绿色植物能够利用阳光制造自身生长所需的养分，在生态系统中属于生产者。",
+      "knowledge_point": "生态系统",
+      "options": [],
+      "question": "在生态系统中，能够制造自身生长所需养分的绿色植物通常属于____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 87
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "蘑菇能分解生物遗体和排出的废物，帮助物质回到环境中，因此属于分解者。",
+      "knowledge_point": "生态系统",
+      "options": [
+        "A. 生产者",
+        "B. 分解者",
+        "C. 非生物成分",
+        "D. 阳光"
+      ],
+      "question": "蘑菇在生态系统中通常属于哪一类生物成分？",
+      "score": 2,
+      "type": "choice",
+      "id": 88
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "生态瓶中的生物需要空间、食物和适宜的生活条件。鱼太多会增加对氧气和食物的需求，也会增加排泄物，可能使生态瓶失去平衡。",
+      "knowledge_point": "生态系统",
+      "options": [
+        "A. 鱼越多，生态瓶一定越稳定",
+        "B. 鱼过多可能使生态瓶中的资源不足、环境变差",
+        "C. 生态瓶只需要鱼，不需要其他生物",
+        "D. 生态瓶不需要水和光"
+      ],
+      "question": "为什么生态瓶中的鱼不能放得过多？",
+      "score": 2,
+      "type": "choice",
+      "id": 89
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为生态瓶里鱼越多越好",
+      "认为只有活的生物才是生态系统的组成部分",
+      "把食物链中的生物误认为生态系统的全部组成"
+    ],
+    "core_concept": "在一定区域内，生物与其生活环境相互联系、相互作用，形成的统一整体叫作生态系统。生物成分包括生产者、消费者和分解者；非生物成分包括阳光、水、空气和土壤等。",
+    "key_formula": "生态系统 = 生物成分（生产者、消费者、分解者）+ 非生物成分（水、光、空气、土壤等）。",
+    "point": "生态系统",
+    "tips": "理解生态系统时，要同时关注生物和非生物环境，以及它们之间的相互作用。生态系统中的生物种类和数量应相对协调；多样性有助于增强其自我调节能力，但生态系统也可能受到干扰而失去平衡。"
+  }
+}

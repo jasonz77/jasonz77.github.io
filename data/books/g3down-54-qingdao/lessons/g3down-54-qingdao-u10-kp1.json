@@ -1,0 +1,94 @@
+{
+  "id": "g3down-54-qingdao-u10-kp1",
+  "title": "单价、数量和总价",
+  "bookId": "g3down-54-qingdao",
+  "unitNumber": 10,
+  "unitTitle": "十 小小志愿者——混合运算",
+  "kpIndex": 0,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "50",
+      "difficulty": 1,
+      "explanation": "总价=单价×数量，5×10=50元。",
+      "knowledge_point": "单价、数量和总价",
+      "options": [],
+      "question": "每支彩笔5元，买10支需要多少元？答案以元为单位。",
+      "type": "calculation",
+      "id": 100001,
+      "score": 10
+    },
+    {
+      "answer": "6",
+      "difficulty": 1,
+      "explanation": "单价=总价÷数量，72÷12=6元/本。",
+      "knowledge_point": "单价、数量和总价",
+      "options": [],
+      "question": "12本同样的练习本共72元，每本多少元？答案以元为单位。",
+      "type": "calculation",
+      "id": 100002,
+      "score": 10
+    },
+    {
+      "answer": "8",
+      "difficulty": 1,
+      "explanation": "数量=总价÷单价，96÷12=8副。",
+      "knowledge_point": "单价、数量和总价",
+      "options": [],
+      "question": "每副棋12元，用96元恰好可以买多少副？答案以副为单位。",
+      "type": "calculation",
+      "id": 100003,
+      "score": 10
+    },
+    {
+      "answer": "420",
+      "difficulty": 1,
+      "explanation": "买3副的总价是140×3=420元。180、50、560都不是140×3的结果。",
+      "knowledge_point": "单价、数量和总价",
+      "options": [
+        "420",
+        "560",
+        "180",
+        "50"
+      ],
+      "question": "每副球拍140元，买3副需要多少元？",
+      "type": "choice",
+      "id": 100004,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "求单价要用总价除以数量，120÷8=15元/份，不能用120×8。",
+      "knowledge_point": "单价、数量和总价",
+      "options": [],
+      "question": "判断：8份同样的点心共120元，每份点心的单价可以用120×8求出。",
+      "type": "true_false",
+      "id": 100005,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "单价不变，数量变为原来的3倍，总价也变为原来的3倍。36×3=108元。",
+      "knowledge_point": "单价、数量和总价",
+      "options": [],
+      "question": "同一种饮料每瓶价格不变，买4瓶共36元。判断：买12瓶这样的饮料共需108元。",
+      "type": "true_false",
+      "id": 100006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把一种物品的总价当成每件物品的单价。",
+      "求单价或数量时误用乘法。",
+      "没有对应好单位，例如把元/本与支直接配在一起。",
+      "观察数量与总价的变化时，忘记单价必须保持不变。"
+    ],
+    "core_concept": "单价是每件、每份或每一单位物品的价格，数量是购买的件数、份数或单位数，总价是购买这些物品一共花的钱。知道其中两个量，可以用乘法或除法求第三个量。同一种物品单价一定时，购买数量增加，总价也增加；数量变为原来的几倍，总价也变为原来的几倍。",
+    "key_formula": "总价=单价×数量；单价=总价÷数量；数量=总价÷单价",
+    "point": "单价、数量和总价",
+    "tips": "先确定题目求的是哪一个量，再选择对应关系。单价的单位可写成元/支、元/本等，总价的单位是元。"
+  }
+}

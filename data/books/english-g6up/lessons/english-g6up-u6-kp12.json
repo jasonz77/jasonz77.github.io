@@ -1,0 +1,106 @@
+{
+  "id": "english-g6up-u6-kp12",
+  "title": "逻辑理解",
+  "bookId": "english-g6up",
+  "unitNumber": 6,
+  "unitTitle": "How do you feel?",
+  "kpIndex": 11,
+  "kpTotal": 21,
+  "questions": [
+    {
+      "answer": "worried",
+      "difficulty": 2,
+      "explanation": "爸爸生病是让人担心的原因，因此男孩感到担心（worried）。",
+      "knowledge_point": "逻辑理解",
+      "options": [
+        "happy",
+        "worried",
+        "excited",
+        "angry"
+      ],
+      "question": "The boy is ______ because his father is ill.",
+      "score": 5,
+      "type": "choice",
+      "id": 12
+    },
+    {
+      "answer": "The ground is wet because it rained last night.",
+      "difficulty": 1,
+      "explanation": "“because”表示原因：昨晚下雨是原因，地面湿是结果。选项2表达了相同的因果关系。",
+      "knowledge_point": "逻辑理解",
+      "options": [
+        "The ground is wet, but it did not rain last night.",
+        "The ground is wet because it rained last night.",
+        "It rained last night, but the ground is dry.",
+        "The ground will be wet if it rains tonight."
+      ],
+      "question": "Choose the sentence that means “昨晚下雨了，所以地面是湿的”。",
+      "score": 5,
+      "type": "choice",
+      "id": 78
+    },
+    {
+      "answer": "It was cold, so I put on my coat.",
+      "difficulty": 2,
+      "explanation": "天气冷是原因，穿上外套是因此采取的行动。so 表示“所以”。",
+      "knowledge_point": "逻辑理解",
+      "options": [
+        "It was cold, but I put on my coat.",
+        "It was cold, so I put on my coat.",
+        "It was cold because I put on my coat.",
+        "If it was cold, I put on my coat."
+      ],
+      "question": "选出表示“天气很冷，所以我穿上了外套”的句子。",
+      "score": 5,
+      "type": "choice",
+      "id": 79
+    },
+    {
+      "answer": "but",
+      "difficulty": 1,
+      "explanation": "前半句说莉莉很累，后半句说她仍然帮妈妈，前后形成转折，因此用 but（但是）。",
+      "knowledge_point": "逻辑理解",
+      "options": [],
+      "question": "Lily was tired, ______ she helped her mother clean the room.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 80
+    },
+    {
+      "answer": "False",
+      "difficulty": 2,
+      "explanation": "句子说汤姆因为下雨而待在家里，说明他没有去公园。",
+      "knowledge_point": "逻辑理解",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "Tom stayed at home because it was raining. So he went to the park.（根据句意判断：他去了公园。）",
+      "score": 5,
+      "type": "true_false",
+      "id": 81
+    },
+    {
+      "answer": "He missed the bus, so he was late for school.",
+      "difficulty": 3,
+      "explanation": "短文说明本迟到了，因为他错过了公交车。原因是错过公交车，结果是上学迟到。",
+      "knowledge_point": "逻辑理解",
+      "options": [],
+      "question": "Ben got up late this morning. He missed the bus and arrived at school after the bell rang. Why was Ben late for school?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 82
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只看句中的单个词，不联系前后信息推断意思。",
+      "忽略 because、but、so 等提示词表达的逻辑关系。",
+      "没有根据句意判断人物的感受或事情的结果。"
+    ],
+    "core_concept": "逻辑理解是根据句子或短文中的线索，理解原因与结果、转折、条件等关系，并推断人物的感受、事情的发展或词语的含义。阅读时可以先找提示词，再联系上下文判断。",
+    "key_formula": "because（因为）→原因；so（所以）→结果；but（但是）→转折；if（如果）→条件。",
+    "point": "逻辑理解",
+    "tips": "读题时圈出 because、so、but、if 等连接词；再分别找出连接词两边的信息，用“为什么”“结果是什么”或“前后有什么不同”来检查自己的判断。"
+  }
+}

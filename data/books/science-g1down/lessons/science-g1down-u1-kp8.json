@@ -1,0 +1,108 @@
+{
+  "id": "science-g1down-u1-kp8",
+  "title": "观察物体的特征",
+  "bookId": "science-g1down",
+  "unitNumber": 1,
+  "unitTitle": "我们周围的物体",
+  "kpIndex": 7,
+  "kpTotal": 10,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "眼睛能帮助我们观察物体的颜色、形状和大小等特征。",
+      "knowledge_point": "观察物体的特征",
+      "options": [],
+      "question": "我们可以用眼睛观察物体的颜色。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "球形",
+      "difficulty": 1,
+      "explanation": "球形描述物体的形状；红色是颜色，粗糙是表面特征，很重描述的是轻重。",
+      "knowledge_point": "观察物体的特征",
+      "options": [
+        "红色",
+        "球形",
+        "粗糙",
+        "很重"
+      ],
+      "question": "下列属于物体形状特征的是（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "鼻",
+      "difficulty": 1,
+      "explanation": "鼻子能帮助我们感知气味。观察不熟悉的物体时，不要直接凑近闻。",
+      "knowledge_point": "观察物体的特征",
+      "options": [
+        "眼",
+        "耳",
+        "舌",
+        "鼻"
+      ],
+      "question": "我们要观察物体的气味，应该使用感官（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 7
+    },
+    {
+      "answer": "粗糙度",
+      "difficulty": 2,
+      "explanation": "用手触摸可以感受物体表面是光滑还是粗糙。",
+      "knowledge_point": "观察物体的特征",
+      "options": [
+        "粗糙度",
+        "颜色",
+        "气味",
+        "形状"
+      ],
+      "question": "用手摸一摸丝绸和地毯，这是在观察物体的（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 14
+    },
+    {
+      "answer": "2",
+      "difficulty": 1,
+      "explanation": "通常说人有两只眼睛，可以用眼睛观察物体。",
+      "knowledge_point": "观察物体的特征",
+      "options": [],
+      "question": "我们每个人通常有（）只眼睛用来观察彩色世界。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 20
+    },
+    {
+      "answer": "圆形",
+      "difficulty": 1,
+      "explanation": "圆形描述的是物体的形状；光滑描述表面特征，红色描述颜色。",
+      "knowledge_point": "观察物体的特征",
+      "options": [
+        "红色",
+        "圆形",
+        "光滑",
+        "有香味"
+      ],
+      "question": "下列哪一项描述的是物体的形状？（　）",
+      "score": 5,
+      "type": "choice",
+      "id": 55
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只用眼睛观察，忽略耳、鼻、舌和手等感官。",
+      "把物体的颜色、形状、气味和表面粗糙程度混为一谈。",
+      "观察不熟悉的物体时直接用嘴尝，或把物体凑近鼻子深闻。"
+    ],
+    "core_concept": "观察物体时，可以运用眼、耳、鼻、舌和手等感官，了解物体的颜色、形状、声音、气味、味道以及表面的光滑或粗糙等特征。观察时要注意安全：不随意品尝，也不直接闻不认识的物体。",
+    "key_formula": "观察物体特征：选择合适的感官 → 仔细观察 → 描述发现。眼看颜色和形状，耳听声音，鼻闻气味，舌尝味道（仅限安全、允许的物品），手摸表面特征。",
+    "point": "观察物体的特征",
+    "tips": "观察时可以从多个方面描述同一个物体，例如“红色、圆形、表面光滑”。对于不熟悉的物体，不要用嘴尝，也不要直接凑近闻；可以先用眼睛观察，必要时请老师或家长帮助。"
+  }
+}

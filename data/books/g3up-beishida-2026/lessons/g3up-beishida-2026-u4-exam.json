@@ -1,0 +1,108 @@
+{
+  "id": "g3up-beishida-2026-u4-exam",
+  "title": "第 4 单元挑战",
+  "bookId": "g3up-beishida-2026",
+  "unitNumber": 4,
+  "unitTitle": "我们生活的空间（一）",
+  "kpIndex": 4,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "type": "choice",
+      "question": "看一看（一）：观察一个长方体盒子，正对着它的正面看，看到的是哪个面？（挑战）",
+      "options": [
+        "左面",
+        "后面",
+        "右面",
+        "正面"
+      ],
+      "answer": "正面",
+      "explanation": "正对正面观察，看到正面。",
+      "knowledge_point": "看一看（一）",
+      "difficulty": 1,
+      "score": 10,
+      "id": 49001
+    },
+    {
+      "type": "choice",
+      "question": "看一看（二）：观察一个长方体盒子，正对着它的后面看，看到的是哪个面？（挑战）",
+      "options": [
+        "正面",
+        "左面",
+        "右面",
+        "后面"
+      ],
+      "answer": "后面",
+      "explanation": "正对后面观察，看到后面。",
+      "knowledge_point": "看一看（二）",
+      "difficulty": 1,
+      "score": 10,
+      "id": 49002
+    },
+    {
+      "type": "choice",
+      "question": "看一看（三）：观察一个长方体盒子，正对着它的左面看，看到的是哪个面？（挑战）",
+      "options": [
+        "后面",
+        "正面",
+        "右面",
+        "左面"
+      ],
+      "answer": "左面",
+      "explanation": "正对左面观察，看到左面。",
+      "knowledge_point": "看一看（三）",
+      "difficulty": 1,
+      "score": 10,
+      "id": 49003
+    },
+    {
+      "type": "choice",
+      "question": "看一看（四）：观察一个长方体盒子，正对着它的右面看，看到的是哪个面？（挑战）",
+      "options": [
+        "正面",
+        "后面",
+        "左面",
+        "右面"
+      ],
+      "answer": "右面",
+      "explanation": "正对右面观察，看到右面。",
+      "knowledge_point": "看一看（四）",
+      "difficulty": 1,
+      "score": 10,
+      "id": 49004
+    },
+    {
+      "type": "choice",
+      "question": "看一看（一）：观察一个长方体盒子，正对着它的上面看，看到的是哪个面？（挑战）",
+      "options": [
+        "上面",
+        "左面",
+        "后面",
+        "正面"
+      ],
+      "answer": "上面",
+      "explanation": "正对上面观察，看到上面。",
+      "knowledge_point": "看一看（一）",
+      "difficulty": 1,
+      "score": 10,
+      "id": 49005
+    },
+    {
+      "type": "choice",
+      "question": "看一看（二）：观察一个长方体盒子，正对着它的正面看，看到的是哪个面？（挑战）（再想一想）",
+      "options": [
+        "左面",
+        "右面",
+        "正面",
+        "后面"
+      ],
+      "answer": "正面",
+      "explanation": "正对正面观察，看到正面。",
+      "knowledge_point": "看一看（二）",
+      "difficulty": 1,
+      "score": 10,
+      "id": 49006
+    }
+  ],
+  "knowledge": null
+}

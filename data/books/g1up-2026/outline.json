@@ -1,0 +1,766 @@
+{
+  "textbook": "（根据2022年版课程标准修订）义务教育教科书 · 数学一年级上册（2022课标修订版）",
+  "edition": "2026",
+  "editionLabel": "2022课标修订版",
+  "supersedes": "g1up",
+  "units": [
+    {
+      "unit_number": 101,
+      "title": "数学游戏",
+      "label": "起始活动",
+      "knowledge_points": [
+        {
+          "name": "在校园和教室里发现数学",
+          "description": "结合新版教材学习在校园和教室里发现数学",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        },
+        {
+          "name": "观察和辨认物品的形状",
+          "description": "结合新版教材学习观察和辨认物品的形状",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        },
+        {
+          "name": "数一数并说出物品的数量",
+          "description": "结合新版教材学习数一数并说出物品的数量",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        },
+        {
+          "name": "数学学习准备与课堂常规",
+          "description": "结合新版教材学习数学学习准备与课堂常规",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        }
+      ],
+      "examLessonId": "g1up-2026-u101-exam",
+      "examQuestionCount": 6
+    },
+    {
+      "unit_number": 1,
+      "title": "5以内数的认识和加、减法",
+      "knowledge_points": [
+        {
+          "name": "认识1～5并用点子图、实物和数字表示数量",
+          "description": "结合新版教材学习认识1～5并用点子图、实物和数字表示数量",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        },
+        {
+          "name": "比较5以内数量的多少与大小",
+          "description": "结合新版教材学习比较5以内数量的多少与大小",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        },
+        {
+          "name": "认识第几，区分几个与第几个",
+          "description": "结合新版教材学习认识第几，区分几个与第几个",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        },
+        {
+          "name": "理解5以内数的组成与分解",
+          "description": "结合新版教材学习理解5以内数的组成与分解",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        },
+        {
+          "name": "理解加法和减法的含义并列式计算",
+          "description": "结合新版教材学习理解加法和减法的含义并列式计算",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        },
+        {
+          "name": "认识0并理解有关0的加减法",
+          "description": "结合新版教材学习认识0并理解有关0的加减法",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        },
+        {
+          "name": "解决5以内的简单加减问题",
+          "description": "结合新版教材学习解决5以内的简单加减问题",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        }
+      ],
+      "examLessonId": "g1up-2026-u1-exam",
+      "examQuestionCount": 6
+    },
+    {
+      "unit_number": 2,
+      "title": "6～10的认识和加、减法",
+      "knowledge_points": [
+        {
+          "name": "认识6～10并用多种方式表示数量",
+          "description": "结合新版教材学习认识6～10并用多种方式表示数量",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        },
+        {
+          "name": "理解6～10各数的组成与分解",
+          "description": "结合新版教材学习理解6～10各数的组成与分解",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        },
+        {
+          "name": "掌握有关数的顺序和大小比较",
+          "description": "结合新版教材学习掌握有关数的顺序和大小比较",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        },
+        {
+          "name": "理解加法、减法及相关数量关系",
+          "description": "结合新版教材学习理解加法、减法及相关数量关系",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        },
+        {
+          "name": "进行10以内加减法计算",
+          "description": "结合新版教材学习进行10以内加减法计算",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        },
+        {
+          "name": "用10以内加减法解决简单实际问题",
+          "description": "结合新版教材学习用10以内加减法解决简单实际问题",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        }
+      ],
+      "examLessonId": "g1up-2026-u2-exam",
+      "examQuestionCount": 6
+    },
+    {
+      "unit_number": 3,
+      "title": "认识立体图形",
+      "knowledge_points": [
+        {
+          "name": "辨认长方体、正方体、圆柱和球",
+          "description": "结合新版教材学习辨认长方体、正方体、圆柱和球",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        },
+        {
+          "name": "观察并描述立体图形的外形特征",
+          "description": "结合新版教材学习观察并描述立体图形的外形特征",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        },
+        {
+          "name": "按立体图形的特征分类和计数",
+          "description": "结合新版教材学习按立体图形的特征分类和计数",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        },
+        {
+          "name": "用立体图形拼搭并观察拼搭结果",
+          "description": "结合新版教材学习用立体图形拼搭并观察拼搭结果",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        }
+      ],
+      "examLessonId": "g1up-2026-u3-exam",
+      "examQuestionCount": 6
+    },
+    {
+      "unit_number": 4,
+      "title": "11～20的认识",
+      "knowledge_points": [
+        {
+          "name": "认识11～20并正确读写这些数",
+          "description": "结合新版教材学习认识11～20并正确读写这些数",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        },
+        {
+          "name": "理解十位和个位表示的数位意义",
+          "description": "结合新版教材学习理解十位和个位表示的数位意义",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        },
+        {
+          "name": "掌握11～20的组成及数的顺序",
+          "description": "结合新版教材学习掌握11～20的组成及数的顺序",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        },
+        {
+          "name": "比较20以内数的大小",
+          "description": "结合新版教材学习比较20以内数的大小",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        },
+        {
+          "name": "认识加法与减法算式中的数量关系",
+          "description": "结合新版教材学习认识加法与减法算式中的数量关系",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        }
+      ],
+      "examLessonId": "g1up-2026-u4-exam",
+      "examQuestionCount": 6
+    },
+    {
+      "unit_number": 5,
+      "title": "20以内的进位加法",
+      "knowledge_points": [
+        {
+          "name": "理解凑十的思路并计算9加几",
+          "description": "结合新版教材学习理解凑十的思路并计算9加几",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        },
+        {
+          "name": "掌握8、7、6加几的计算思路",
+          "description": "结合新版教材学习掌握8、7、6加几的计算思路",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        },
+        {
+          "name": "运用交换加数的方法计算有关进位加法",
+          "description": "结合新版教材学习运用交换加数的方法计算有关进位加法",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        },
+        {
+          "name": "掌握5、4、3、2加几的计算思路",
+          "description": "结合新版教材学习掌握5、4、3、2加几的计算思路",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        },
+        {
+          "name": "熟练计算20以内的进位加法",
+          "description": "结合新版教材学习熟练计算20以内的进位加法",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        },
+        {
+          "name": "用进位加法解决简单实际问题",
+          "description": "结合新版教材学习用进位加法解决简单实际问题",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        }
+      ],
+      "examLessonId": "g1up-2026-u5-exam",
+      "examQuestionCount": 6
+    },
+    {
+      "unit_number": 6,
+      "title": "复习与关联",
+      "label": "复习与关联",
+      "knowledge_points": [
+        {
+          "name": "综合运用数的认识和数的组成解决问题",
+          "description": "结合新版教材学习综合运用数的认识和数的组成解决问题",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        },
+        {
+          "name": "整理20以内加减法的计算方法并解决实际问题",
+          "description": "结合新版教材学习整理20以内加减法的计算方法并解决实际问题",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        },
+        {
+          "name": "比较数量并用符号表示大小关系",
+          "description": "结合新版教材学习比较数量并用符号表示大小关系",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        },
+        {
+          "name": "根据数量关系补充算式中的未知数",
+          "description": "结合新版教材学习根据数量关系补充算式中的未知数",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        },
+        {
+          "name": "辨认、分类和拼搭常见立体图形",
+          "description": "结合新版教材学习辨认、分类和拼搭常见立体图形",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        },
+        {
+          "name": "观察数表与算式表并发现排列规律",
+          "description": "结合新版教材学习观察数表与算式表并发现排列规律",
+          "difficulty": 1,
+          "question_types": [
+            "choice",
+            "true_false"
+          ]
+        }
+      ],
+      "examLessonId": "g1up-2026-u6-exam",
+      "examQuestionCount": 6
+    }
+  ],
+  "bookId": "g1up-2026",
+  "grade": 1,
+  "semester": "up",
+  "subject": "math",
+  "lessons": [
+    {
+      "id": "g1up-2026-u101-kp1",
+      "title": "在校园和教室里发现数学",
+      "unitNumber": 101,
+      "unitTitle": "数学游戏",
+      "unitLabel": "起始活动",
+      "kpIndex": 0,
+      "kpTotal": 4,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u101-kp2",
+      "title": "观察和辨认物品的形状",
+      "unitNumber": 101,
+      "unitTitle": "数学游戏",
+      "unitLabel": "起始活动",
+      "kpIndex": 1,
+      "kpTotal": 4,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u101-kp3",
+      "title": "数一数并说出物品的数量",
+      "unitNumber": 101,
+      "unitTitle": "数学游戏",
+      "unitLabel": "起始活动",
+      "kpIndex": 2,
+      "kpTotal": 4,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u101-kp4",
+      "title": "数学学习准备与课堂常规",
+      "unitNumber": 101,
+      "unitTitle": "数学游戏",
+      "unitLabel": "起始活动",
+      "kpIndex": 3,
+      "kpTotal": 4,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u1-kp1",
+      "title": "认识1～5并用点子图、实物和数字表示数量",
+      "unitNumber": 1,
+      "unitTitle": "5以内数的认识和加、减法",
+      "kpIndex": 0,
+      "kpTotal": 7,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u1-kp2",
+      "title": "比较5以内数量的多少与大小",
+      "unitNumber": 1,
+      "unitTitle": "5以内数的认识和加、减法",
+      "kpIndex": 1,
+      "kpTotal": 7,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u1-kp3",
+      "title": "认识第几，区分几个与第几个",
+      "unitNumber": 1,
+      "unitTitle": "5以内数的认识和加、减法",
+      "kpIndex": 2,
+      "kpTotal": 7,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u1-kp4",
+      "title": "理解5以内数的组成与分解",
+      "unitNumber": 1,
+      "unitTitle": "5以内数的认识和加、减法",
+      "kpIndex": 3,
+      "kpTotal": 7,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u1-kp5",
+      "title": "理解加法和减法的含义并列式计算",
+      "unitNumber": 1,
+      "unitTitle": "5以内数的认识和加、减法",
+      "kpIndex": 4,
+      "kpTotal": 7,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u1-kp6",
+      "title": "认识0并理解有关0的加减法",
+      "unitNumber": 1,
+      "unitTitle": "5以内数的认识和加、减法",
+      "kpIndex": 5,
+      "kpTotal": 7,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u1-kp7",
+      "title": "解决5以内的简单加减问题",
+      "unitNumber": 1,
+      "unitTitle": "5以内数的认识和加、减法",
+      "kpIndex": 6,
+      "kpTotal": 7,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u2-kp1",
+      "title": "认识6～10并用多种方式表示数量",
+      "unitNumber": 2,
+      "unitTitle": "6～10的认识和加、减法",
+      "kpIndex": 0,
+      "kpTotal": 6,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u2-kp2",
+      "title": "理解6～10各数的组成与分解",
+      "unitNumber": 2,
+      "unitTitle": "6～10的认识和加、减法",
+      "kpIndex": 1,
+      "kpTotal": 6,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u2-kp3",
+      "title": "掌握有关数的顺序和大小比较",
+      "unitNumber": 2,
+      "unitTitle": "6～10的认识和加、减法",
+      "kpIndex": 2,
+      "kpTotal": 6,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u2-kp4",
+      "title": "理解加法、减法及相关数量关系",
+      "unitNumber": 2,
+      "unitTitle": "6～10的认识和加、减法",
+      "kpIndex": 3,
+      "kpTotal": 6,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u2-kp5",
+      "title": "进行10以内加减法计算",
+      "unitNumber": 2,
+      "unitTitle": "6～10的认识和加、减法",
+      "kpIndex": 4,
+      "kpTotal": 6,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u2-kp6",
+      "title": "用10以内加减法解决简单实际问题",
+      "unitNumber": 2,
+      "unitTitle": "6～10的认识和加、减法",
+      "kpIndex": 5,
+      "kpTotal": 6,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u3-kp1",
+      "title": "辨认长方体、正方体、圆柱和球",
+      "unitNumber": 3,
+      "unitTitle": "认识立体图形",
+      "kpIndex": 0,
+      "kpTotal": 4,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u3-kp2",
+      "title": "观察并描述立体图形的外形特征",
+      "unitNumber": 3,
+      "unitTitle": "认识立体图形",
+      "kpIndex": 1,
+      "kpTotal": 4,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u3-kp3",
+      "title": "按立体图形的特征分类和计数",
+      "unitNumber": 3,
+      "unitTitle": "认识立体图形",
+      "kpIndex": 2,
+      "kpTotal": 4,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u3-kp4",
+      "title": "用立体图形拼搭并观察拼搭结果",
+      "unitNumber": 3,
+      "unitTitle": "认识立体图形",
+      "kpIndex": 3,
+      "kpTotal": 4,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u4-kp1",
+      "title": "认识11～20并正确读写这些数",
+      "unitNumber": 4,
+      "unitTitle": "11～20的认识",
+      "kpIndex": 0,
+      "kpTotal": 5,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u4-kp2",
+      "title": "理解十位和个位表示的数位意义",
+      "unitNumber": 4,
+      "unitTitle": "11～20的认识",
+      "kpIndex": 1,
+      "kpTotal": 5,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u4-kp3",
+      "title": "掌握11～20的组成及数的顺序",
+      "unitNumber": 4,
+      "unitTitle": "11～20的认识",
+      "kpIndex": 2,
+      "kpTotal": 5,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u4-kp4",
+      "title": "比较20以内数的大小",
+      "unitNumber": 4,
+      "unitTitle": "11～20的认识",
+      "kpIndex": 3,
+      "kpTotal": 5,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u4-kp5",
+      "title": "认识加法与减法算式中的数量关系",
+      "unitNumber": 4,
+      "unitTitle": "11～20的认识",
+      "kpIndex": 4,
+      "kpTotal": 5,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u5-kp1",
+      "title": "理解凑十的思路并计算9加几",
+      "unitNumber": 5,
+      "unitTitle": "20以内的进位加法",
+      "kpIndex": 0,
+      "kpTotal": 6,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u5-kp2",
+      "title": "掌握8、7、6加几的计算思路",
+      "unitNumber": 5,
+      "unitTitle": "20以内的进位加法",
+      "kpIndex": 1,
+      "kpTotal": 6,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u5-kp3",
+      "title": "运用交换加数的方法计算有关进位加法",
+      "unitNumber": 5,
+      "unitTitle": "20以内的进位加法",
+      "kpIndex": 2,
+      "kpTotal": 6,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u5-kp4",
+      "title": "掌握5、4、3、2加几的计算思路",
+      "unitNumber": 5,
+      "unitTitle": "20以内的进位加法",
+      "kpIndex": 3,
+      "kpTotal": 6,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u5-kp5",
+      "title": "熟练计算20以内的进位加法",
+      "unitNumber": 5,
+      "unitTitle": "20以内的进位加法",
+      "kpIndex": 4,
+      "kpTotal": 6,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u5-kp6",
+      "title": "用进位加法解决简单实际问题",
+      "unitNumber": 5,
+      "unitTitle": "20以内的进位加法",
+      "kpIndex": 5,
+      "kpTotal": 6,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u6-kp1",
+      "title": "综合运用数的认识和数的组成解决问题",
+      "unitNumber": 6,
+      "unitTitle": "复习与关联",
+      "unitLabel": "复习与关联",
+      "kpIndex": 0,
+      "kpTotal": 6,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u6-kp2",
+      "title": "整理20以内加减法的计算方法并解决实际问题",
+      "unitNumber": 6,
+      "unitTitle": "复习与关联",
+      "unitLabel": "复习与关联",
+      "kpIndex": 1,
+      "kpTotal": 6,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u6-kp3",
+      "title": "比较数量并用符号表示大小关系",
+      "unitNumber": 6,
+      "unitTitle": "复习与关联",
+      "unitLabel": "复习与关联",
+      "kpIndex": 2,
+      "kpTotal": 6,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u6-kp4",
+      "title": "根据数量关系补充算式中的未知数",
+      "unitNumber": 6,
+      "unitTitle": "复习与关联",
+      "unitLabel": "复习与关联",
+      "kpIndex": 3,
+      "kpTotal": 6,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u6-kp5",
+      "title": "辨认、分类和拼搭常见立体图形",
+      "unitNumber": 6,
+      "unitTitle": "复习与关联",
+      "unitLabel": "复习与关联",
+      "kpIndex": 4,
+      "kpTotal": 6,
+      "questionCount": 6
+    },
+    {
+      "id": "g1up-2026-u6-kp6",
+      "title": "观察数表与算式表并发现排列规律",
+      "unitNumber": 6,
+      "unitTitle": "复习与关联",
+      "unitLabel": "复习与关联",
+      "kpIndex": 5,
+      "kpTotal": 6,
+      "questionCount": 6
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "science-g3up-u1-kp3",
+  "title": "水结冰与冰融化的体积变化",
+  "bookId": "science-g3up",
+  "unitNumber": 1,
+  "unitTitle": "水",
+  "kpIndex": 2,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "冰的密度比水小，所以相同体积的冰质量比水小，冰块能浮在水面上。",
+      "knowledge_point": "水结冰与冰融化的体积变化",
+      "options": [],
+      "question": "冰块浮在水面上，说明相同体积的冰比水轻。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "变大",
+      "difficulty": 2,
+      "explanation": "通常情况下，水结冰时体积会增大，但同一份水的质量不变。",
+      "knowledge_point": "水结冰与冰融化的体积变化",
+      "options": [
+        "变小",
+        "变大",
+        "不变",
+        "先变大后变小"
+      ],
+      "question": "水在结冰的过程中，体积会（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "保持在0℃左右",
+      "difficulty": 2,
+      "explanation": "在通常气压下，冰融化时温度保持在熔点附近（约0℃），并从周围吸收热量；全部融化后，水的温度才可能继续升高。",
+      "knowledge_point": "水结冰与冰融化的体积变化",
+      "options": [
+        "一直上升",
+        "保持在0℃左右",
+        "一直下降",
+        "降到0℃以下"
+      ],
+      "question": "冰融化成水的过程中，冰的温度（）。",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "0",
+      "difficulty": 1,
+      "explanation": "在通常气压下，水的冰点约为0℃，降温到冰点附近时可以开始结冰。",
+      "knowledge_point": "水结冰与冰融化的体积变化",
+      "options": [],
+      "question": "水在温度下降到（）℃时会开始结冰。",
+      "score": 5,
+      "type": "fill_blank",
+      "id": 19
+    },
+    {
+      "answer": "吸收",
+      "difficulty": 2,
+      "explanation": "冰融化需要从周围吸收热量，才能由固态变成液态水。",
+      "knowledge_point": "水结冰与冰融化的体积变化",
+      "options": [],
+      "question": "冰从固态变成液态水的过程中需要（）热量。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 23
+    },
+    {
+      "answer": "变小",
+      "difficulty": 1,
+      "explanation": "冰融化成水时，通常体积会减小；但这是状态变化，不表示同一份冰的质量减少了。",
+      "knowledge_point": "水结冰与冰融化的体积变化",
+      "options": [],
+      "question": "冰融化成水时，体积通常会（）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 28
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "误以为水结冰后体积会缩小；通常情况下，水结冰后体积会增大。",
+      "把体积变化和重量变化混为一谈；同一份水结冰后质量不变，体积增大。",
+      "误认为冰融化时会放出热量；冰融化需要从周围吸收热量。"
+    ],
+    "core_concept": "通常情况下，水结冰时体积会增大，冰融化成水时体积会减小。同一份水或冰在状态变化过程中质量不变。冰的密度比水小，因此冰块能浮在水面上。",
+    "key_formula": "同一份水结冰或冰融化时：质量不变；水结冰，体积增大；冰融化，体积减小。",
+    "point": "水结冰与冰融化的体积变化",
+    "tips": "可以把相同质量的水和冰放在刻度容器中观察体积变化。实验时注意使用耐低温容器，不要把装满水并密封的容器放入冰箱，以免水结冰膨胀导致容器破裂。"
+  }
+}

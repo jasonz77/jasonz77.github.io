@@ -1,0 +1,110 @@
+{
+  "id": "english-g5up-54-luke-u1-kp5",
+  "title": "Try yourself.",
+  "bookId": "english-g5up-54-luke",
+  "unitNumber": 1,
+  "unitTitle": "Unit 1 Teachers’ Day",
+  "kpIndex": 4,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "Anne Sullivan",
+      "difficulty": 1,
+      "explanation": "句子中Anne Sullivan是became her teacher的主语，说明成为Helen老师的是Anne，不是另外三个人。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "Miss White",
+        "Helen Keller",
+        "Mr Chen",
+        "Anne Sullivan"
+      ],
+      "question": "阅读：“When Helen Keller was 7, Anne Sullivan became her teacher.” 谁成为了Helen的老师？",
+      "type": "choice",
+      "id": 10025,
+      "score": 10
+    },
+    {
+      "answer": "失明并失聪。",
+      "difficulty": 1,
+      "explanation": "blind表示失明的，deaf表示失聪的。其余选项不是这两个词的意思。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "失明并失聪。",
+        "年轻又强壮。",
+        "活跃又调皮。",
+        "和善又严格。"
+      ],
+      "question": "阅读关于Helen的句子“She was blind and deaf.”，它说明了Helen怎样的情况？",
+      "type": "choice",
+      "id": 10026,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "Anne loved little Helen.之后的She指Anne，her指Helen，所以是Anne帮助和鼓励Helen，而不是反过来。",
+      "knowledge_point": "Try yourself.",
+      "options": [],
+      "question": "阅读：“Anne loved little Helen. She often helped her and encouraged her.” 判断理解是否正确：这里说的是Helen经常帮助和鼓励Anne。",
+      "type": "true_false",
+      "id": 10027,
+      "score": 10
+    },
+    {
+      "answer": "努力学习在前，成为作家在后。",
+      "difficulty": 2,
+      "explanation": "两句先介绍Helen努力学习，再介绍在Anne帮助下成为作家的结果，其余顺序或事件与给定文字不符。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "停止学习在前，成为作家在后。",
+        "成为老师在前，教Anne读写在后。",
+        "成为作家在前，努力学习在后。",
+        "努力学习在前，成为作家在后。"
+      ],
+      "question": "阅读：“Helen Keller worked very hard. With Anne’s help, she became a great writer.” 选择符合这两句叙述顺序的说法。",
+      "type": "choice",
+      "id": 10028,
+      "score": 10
+    },
+    {
+      "answer": "He has big eyes and short hair.",
+      "difficulty": 2,
+      "explanation": "人物为男性，用He；大眼睛和短发分别用big eyes和short hair表达。其余选项改变了性别或卡片特征。",
+      "knowledge_point": "Try yourself.",
+      "options": [
+        "He has big eyes and short hair.",
+        "She has big eyes and short hair.",
+        "He has small eyes and short hair.",
+        "He has big eyes and long hair."
+      ],
+      "question": "一张虚构教师信息卡写着：男教师；big eyes；short hair。选择与卡片全部信息一致的句子。",
+      "type": "choice",
+      "id": 10029,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "第一句用is介绍教师身份，第二句用was描述过去状态，符合单元自评中介绍教师和描述人物过去状态的两项目标。",
+      "knowledge_point": "Try yourself.",
+      "options": [],
+      "question": "判断说法是否正确：介绍一位虚构教师时说“He is my PE teacher. He was thin ten years ago.”，既介绍了教师身份，也描述了他过去的状态。",
+      "type": "true_false",
+      "id": 10030,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "Helen Keller是学生，Anne Sullivan是她的老师，不要颠倒两人的身份和行为。",
+      "blind表示失明的，deaf表示失聪的，不要将词义混淆。",
+      "With Anne’s help表示在Anne的帮助下，不能理解为Helen帮助Anne。",
+      "故事中的became、taught、gave等用于理解过去发生的事情，不据此要求系统记忆所有不规则动词。",
+      "教师信息卡上的特征要转成完整句子，介绍外貌用is或has，不能只机械朗读零散词语。"
+    ],
+    "core_concept": "按图文顺序阅读A Great Teacher：Helen Keller于1880年出生在美国，失明并失聪；七岁时Anne Sullivan成为她的老师，教她读写，经常帮助和鼓励她。Helen努力学习，在Anne帮助下成为伟大的作家。理解故事中的过去表达和师生情感，不额外扩展不规则动词体系。通过单元自评检查词汇、介绍教师及描述过去状态的能力，并学习用教师信息卡组织表达。",
+    "key_formula": "With Anne’s help, she became a great writer.；This is my + 学科 + teacher.；He/She is + 形容词.；He/She has + 特征.",
+    "point": "Try yourself.",
+    "tips": "阅读时按“成为老师—教读写—帮助鼓励—努力学习—成为作家”整理线索，注意行动者是谁。制作信息卡时可用虚构人物，不填写真实隐私；口头介绍后分别检查人物代词、外貌性格表达和was/were，再据此自评。"
+  }
+}

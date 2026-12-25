@@ -1,0 +1,88 @@
+{
+  "id": "g4up-54-qingdao-u5-exam",
+  "title": "第 5 单元挑战",
+  "bookId": "g4up-54-qingdao",
+  "unitNumber": 5,
+  "unitTitle": "五 动物世界——小数的意义和性质",
+  "kpIndex": 12,
+  "kpTotal": 12,
+  "questions": [
+    {
+      "answer": "0.009",
+      "difficulty": 1,
+      "explanation": "每份是0.001，9份就是9个0.001，写成0.009。",
+      "knowledge_point": "小数的意义与计数单位",
+      "options": [],
+      "question": "把整体“1”平均分成1000份，取其中9份，用小数表示是多少？填写准确小数。",
+      "type": "calculation",
+      "id": 59001,
+      "score": 10
+    },
+    {
+      "answer": "0.0732",
+      "difficulty": 1,
+      "explanation": "缩小到原数的1/100就是除以100，小数点向左移动两位：7.32÷100=0.0732。",
+      "knowledge_point": "小数点移动与大小变化",
+      "options": [],
+      "question": "把7.32缩小到原数的1/100，结果是多少？填写准确数值。",
+      "type": "calculation",
+      "id": 59002,
+      "score": 10
+    },
+    {
+      "answer": "8.406万",
+      "difficulty": 1,
+      "explanation": "84060÷10000＝8.406，所以准确改写为8.406万。其余三个选项分别把小数点位置写错。",
+      "knowledge_point": "用万或亿作单位改写数",
+      "options": [
+        "84.06万",
+        "8.406万",
+        "0.8406万",
+        "840.6万"
+      ],
+      "question": "把84060准确改写成用“万”作单位的数，正确的是哪一项？",
+      "type": "choice",
+      "id": 59003,
+      "score": 10
+    },
+    {
+      "answer": "二十点零八",
+      "difficulty": 1,
+      "explanation": "整数部分20读作“二十”，小数点读作“点”，小数部分08逐个读作“零八”。其余选项漏读数字或读错数位。",
+      "knowledge_point": "小数的数位与读写",
+      "options": [
+        "二十点零八",
+        "二点零八",
+        "二十点八",
+        "二十点八零"
+      ],
+      "question": "20.08的正确读法是哪一个？",
+      "type": "choice",
+      "id": 59004,
+      "score": 10
+    },
+    {
+      "answer": "720",
+      "difficulty": 1,
+      "explanation": "扩大到原数的100倍就是乘100：7.2×100=720。",
+      "knowledge_point": "小数点移动规律的应用",
+      "options": [],
+      "question": "把7.2扩大到原数的100倍，结果是多少？填写准确数值。",
+      "type": "calculation",
+      "id": 59005,
+      "score": 10
+    },
+    {
+      "answer": "7.03",
+      "difficulty": 2,
+      "explanation": "703260000÷100000000＝7.0326。保留两位小数看千分位，千分位是2，舍去，得到7.03亿。",
+      "knowledge_point": "用万或亿作单位改写数",
+      "options": [],
+      "question": "把703260000改写成用“亿”作单位的数，再用四舍五入法保留两位小数。以亿为单位，只填写近似数的数值。",
+      "type": "calculation",
+      "id": 59006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

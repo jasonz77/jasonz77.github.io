@@ -1,0 +1,112 @@
+{
+  "id": "english-g6up-u3-kp15",
+  "title": "常见物词汇",
+  "bookId": "english-g6up",
+  "unitNumber": 3,
+  "unitTitle": "My weekend plan",
+  "kpIndex": 14,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "postcard",
+      "difficulty": 1,
+      "explanation": "send a postcard意为“寄一张明信片”，postcard是可以寄给朋友的物品。",
+      "knowledge_point": "常见物词汇",
+      "options": [
+        "postcard",
+        "supermarket",
+        "dictionary",
+        "trip"
+      ],
+      "question": "I want to send a ______ to my friend.",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "umbrella",
+      "difficulty": 1,
+      "explanation": "下雨时可以用umbrella（雨伞）遮雨。",
+      "knowledge_point": "常见物词汇",
+      "options": [
+        "umbrella",
+        "camera",
+        "ticket",
+        "dictionary"
+      ],
+      "question": "It is raining. I need an ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 95
+    },
+    {
+      "answer": "dictionary",
+      "difficulty": 1,
+      "explanation": "dictionary意为“词典”，可以用来查找单词的意思。",
+      "knowledge_point": "常见物词汇",
+      "options": [
+        "postcard",
+        "dictionary",
+        "trip",
+        "umbrella"
+      ],
+      "question": "I don't know this word. I can look it up in a ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 96
+    },
+    {
+      "answer": "camera",
+      "difficulty": 1,
+      "explanation": "camera意为“照相机”，可以用来拍照。",
+      "knowledge_point": "常见物词汇",
+      "options": [
+        "ticket",
+        "camera",
+        "supermarket",
+        "dictionary"
+      ],
+      "question": "We take photos with a ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 97
+    },
+    {
+      "answer": "ticket",
+      "difficulty": 1,
+      "explanation": "ticket意为“票”，乘坐火车时通常需要车票。",
+      "knowledge_point": "常见物词汇",
+      "options": [
+        "ticket",
+        "postcard",
+        "umbrella",
+        "camera"
+      ],
+      "question": "I need a ______ to get on the train.",
+      "score": 5,
+      "type": "choice",
+      "id": 98
+    },
+    {
+      "answer": "dictionary",
+      "difficulty": 1,
+      "explanation": "dictionary的意思是“词典”，可以帮助我们查单词。",
+      "knowledge_point": "常见物词汇",
+      "options": [],
+      "question": "A ______ can help me find the meaning of a word.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 99
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把物品和地点、活动混淆，例如supermarket是“超市”，trip是“旅行”。",
+      "注意词汇的拼写与用法，如dictionary意为“词典”，postcard意为“明信片”。"
+    ],
+    "core_concept": "学习常见物品的英语名称，并结合句子理解词义和用法。",
+    "key_formula": "常见物品词汇：postcard（明信片），dictionary（词典），umbrella（雨伞），camera（照相机），ticket（票）。",
+    "point": "常见物词汇",
+    "tips": "记忆单词时，可以把英文单词、中文意思和实际物品联系起来；做题时先看句子中的关键词，再判断所需物品。"
+  }
+}

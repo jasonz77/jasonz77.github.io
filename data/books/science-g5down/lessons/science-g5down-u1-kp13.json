@@ -1,0 +1,93 @@
+{
+  "id": "science-g5down-u1-kp13",
+  "title": "种子发芽条件",
+  "bookId": "science-g5down",
+  "unitNumber": 1,
+  "unitTitle": "生物与环境",
+  "kpIndex": 12,
+  "kpTotal": 28,
+  "questions": [
+    {
+      "answer": "水分",
+      "difficulty": 1,
+      "explanation": "对比实验中，除了研究的变量（水分）不同，其他条件必须保持一致。",
+      "knowledge_point": "种子发芽条件",
+      "options": [
+        "光照",
+        "温度",
+        "水分",
+        "空气"
+      ],
+      "question": "在研究种子发芽是否需要水分的对比实验中，我们要改变的条件是（ ）。",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "水分、空气和适宜的温度",
+      "difficulty": 1,
+      "explanation": "种子通常需要适量水分、充足空气和适宜温度才能发芽。",
+      "knowledge_point": "种子发芽条件",
+      "options": [],
+      "question": "种子发芽通常需要哪些基本条件？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 90
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "许多种子在没有阳光的情况下也能发芽。阳光通常是幼苗生长的重要条件，但不是种子发芽的基本条件。",
+      "knowledge_point": "种子发芽条件",
+      "options": [],
+      "question": "种子发芽一定需要阳光。（  ）",
+      "score": 5,
+      "type": "true_false",
+      "id": 91
+    },
+    {
+      "answer": "空气",
+      "difficulty": 2,
+      "explanation": "种子发芽需要呼吸，充足的空气有助于种子进行呼吸作用。",
+      "knowledge_point": "种子发芽条件",
+      "options": [],
+      "question": "把种子完全浸在水里，长时间不接触空气，可能会影响发芽。这里说明种子发芽需要（ ）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 92
+    },
+    {
+      "answer": "温度",
+      "difficulty": 2,
+      "explanation": "两组种子的水分、空气等条件相同，只有温度不同，因此实验研究的是温度对发芽的影响。",
+      "knowledge_point": "种子发芽条件",
+      "options": [],
+      "question": "两组种子所处环境相同，只有一组放在较温暖处，另一组放在较寒冷处。这个实验研究的是哪种条件对种子发芽的影响？",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 93
+    },
+    {
+      "answer": "把两组同种、数量相同的种子放在温度和空气条件相同的地方，一组加适量水保持湿润，另一组不加水，之后比较发芽情况。",
+      "difficulty": 3,
+      "explanation": "实验只改变水分这一条件，并尽量保持种子种类、数量、温度和空气等条件相同，才能公平比较水分对发芽的影响。",
+      "knowledge_point": "种子发芽条件",
+      "options": [],
+      "question": "请简要设计一个研究水分是否影响种子发芽的对比实验。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 94
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为种子发芽需要阳光；许多种子在没有阳光的情况下也能发芽。",
+      "误以为只要有水就一定能发芽，忽略了适宜的温度和充足的空气。",
+      "对比实验中同时改变多个条件，导致无法判断是哪种条件影响了发芽。"
+    ],
+    "core_concept": "种子发芽通常需要适量的水分、充足的空气和适宜的温度。不同种子发芽所需的温度可能不同。种子发芽一般不需要阳光，但幼苗生长通常需要阳光。",
+    "key_formula": "种子发芽的基本条件：适量水分＋充足空气＋适宜温度。",
+    "point": "种子发芽条件",
+    "tips": "设计对比实验时，只改变一个研究条件，其他条件尽量保持相同。例如，研究水分是否影响发芽时，可将同种、数量相同的种子放在相同温度和空气条件下，一组保持湿润，另一组不加水，再比较发芽情况。"
+  }
+}

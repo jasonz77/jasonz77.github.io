@@ -1,0 +1,94 @@
+{
+  "id": "g2up-54-qingdao-u10-kp5",
+  "title": "倍的认识与应用",
+  "bookId": "g2up-54-qingdao",
+  "unitNumber": 10,
+  "unitTitle": "十 过年——总复习",
+  "kpIndex": 4,
+  "kpTotal": 12,
+  "questions": [
+    {
+      "answer": "4",
+      "difficulty": 1,
+      "explanation": "把6只看作1份，24只里面有24÷6=4份。",
+      "knowledge_point": "倍的认识与应用",
+      "options": [],
+      "question": "院里有24只鸡、6只鸭。鸡的只数是鸭的几倍？只填倍数。",
+      "type": "calculation",
+      "id": 100025,
+      "score": 10
+    },
+    {
+      "answer": "28",
+      "difficulty": 1,
+      "explanation": "妈妈今年的年龄是4的7倍，4×7=28岁。",
+      "knowledge_point": "倍的认识与应用",
+      "options": [],
+      "question": "小宁今年4岁，妈妈今年的年龄是小宁的7倍。妈妈今年多少岁？以岁为单位，只填数值。",
+      "type": "calculation",
+      "id": 100026,
+      "score": 10
+    },
+    {
+      "answer": "18",
+      "difficulty": 1,
+      "explanation": "小禾收集的数量是6的3倍，6×3=18枚。",
+      "knowledge_point": "倍的认识与应用",
+      "options": [],
+      "question": "小川收集了6枚树叶标本，小禾收集的数量是小川的3倍。小禾收集了多少枚？以枚为单位，只填数值。",
+      "type": "calculation",
+      "id": 100027,
+      "score": 10
+    },
+    {
+      "answer": "5",
+      "difficulty": 2,
+      "explanation": "两个长度都用米作单位，求倍数用15÷3=5。",
+      "knowledge_point": "倍的认识与应用",
+      "options": [],
+      "question": "长绳长15米，短绳长3米。长绳的长度是短绳的几倍？只填倍数。",
+      "type": "calculation",
+      "id": 100028,
+      "score": 10
+    },
+    {
+      "answer": "30",
+      "difficulty": 2,
+      "explanation": "长彩带是5米的6倍，5×6=30米。",
+      "knowledge_point": "倍的认识与应用",
+      "options": [],
+      "question": "短彩带长5米，长彩带的长度是短彩带的6倍。长彩带长多少米？以米为单位，只填数值。",
+      "type": "calculation",
+      "id": 100029,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 2,
+      "explanation": "求价钱的倍数，用20÷5=4。答案是倍数，不是相差的元数，也不是价钱。",
+      "knowledge_point": "倍的认识与应用",
+      "options": [
+        "15元",
+        "4",
+        "15",
+        "4元"
+      ],
+      "question": "一本画册20元，一本练习册5元。画册的价钱是练习册的几倍？下面哪个答案的数值和表达都正确？",
+      "type": "choice",
+      "id": 100030,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把“是几倍”当作“多多少”，用减法计算。",
+      "求一个数的几倍时误用除法。",
+      "颠倒作为1份的数量和与它比较的数量。",
+      "给倍数带上“只”“米”等数量单位。"
+    ],
+    "core_concept": "把一个数量看作1份，另一个数量有这样的几份，就是这个数量的几倍。求一个数是另一个数的几倍，用除法；求一个数的几倍是多少，用乘法。倍数表示数量之间的关系，不带具体数量单位；求得的长度、个数等则有相应单位。",
+    "key_formula": "倍数=比较的数量÷作为1份的数量；一个数的几倍=这个数×倍数。",
+    "point": "倍的认识与应用",
+    "tips": "先找谁的数量被看作1份。判断问题是在求“几倍”，还是在求具体数量，再决定用除法还是乘法。"
+  }
+}

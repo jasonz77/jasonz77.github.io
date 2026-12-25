@@ -1,0 +1,102 @@
+{
+  "id": "chinese-g3up-u5-kp14",
+  "title": "多音字",
+  "bookId": "chinese-g3up",
+  "unitNumber": 5,
+  "unitTitle": "留心观察",
+  "kpIndex": 13,
+  "kpTotal": 21,
+  "questions": [
+    {
+      "answer": "茂盛",
+      "difficulty": 2,
+      "explanation": "答案是“茂盛”。“盛开”和“茂盛”中的“盛”都读shèng；“盛饭”中的“盛”读chéng。判断多音字要看它所在的词语。",
+      "knowledge_point": "多音字",
+      "options": [
+        "茂盛",
+        "盛饭",
+        "盛水",
+        "盛汤"
+      ],
+      "question": "下列词语中，“盛”与“盛开”的读音相同的是哪一个？",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "chéng",
+      "difficulty": 2,
+      "explanation": "答案是chéng。“把饭盛进碗里”表示把饭装进碗里，这个意思的“盛”读chéng；“盛开”表示花开得旺，读shèng。",
+      "knowledge_point": "多音字",
+      "options": [],
+      "question": "给句子中的“盛”注音：请把饭（　）进碗里。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 88
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "答案是对。句子说花开得旺，“盛开”中的“盛”读shèng；表示把东西装进容器时，如“盛水”，才读chéng。",
+      "knowledge_point": "多音字",
+      "options": [],
+      "question": "判断：句子“春天，花儿盛开了”中的“盛”读shèng。",
+      "score": 5,
+      "type": "true_false",
+      "id": 89
+    },
+    {
+      "answer": "盛水",
+      "difficulty": 3,
+      "explanation": "答案是“盛水”。“盛饭”和“盛水”都表示把东西装进容器里，“盛”读chéng；“茂盛”和“盛开”中的“盛”读shèng。",
+      "knowledge_point": "多音字",
+      "options": [
+        "茂盛",
+        "盛开",
+        "盛水",
+        "兴盛"
+      ],
+      "question": "下面哪个词语中的“盛”读chéng？",
+      "score": 5,
+      "type": "choice",
+      "id": 90
+    },
+    {
+      "answer": "shèng",
+      "difficulty": 3,
+      "explanation": "答案是shèng。“枝叶长得很盛”说的是枝叶繁茂、长得旺，这里的“盛”读shèng；“盛进杯子”表示装入杯中，读chéng。",
+      "knowledge_point": "多音字",
+      "options": [],
+      "question": "给句子中的“盛”注音：雨后，树枝上的叶子长得很（　）。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 91
+    },
+    {
+      "answer": "盛饭",
+      "difficulty": 4,
+      "explanation": "答案是“盛饭”。题目要求找出“盛”读chéng的词语。“盛饭”表示把饭装进碗里，读chéng；“盛开”和“茂盛”表示花开得旺或草木繁茂，读shèng。",
+      "knowledge_point": "多音字",
+      "options": [
+        "盛开",
+        "茂盛",
+        "盛饭",
+        "兴盛"
+      ],
+      "question": "小明把下列词语分成两组：第一组中“盛”读shèng，第二组中“盛”读chéng。哪一个词语应放进第二组？",
+      "score": 5,
+      "type": "choice",
+      "id": 92
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "只记住多音字的一种读音，见字就套用。",
+      "不结合词语意思和上下文判断读音，把“盛饭”的chéng读成“盛开”的shèng。"
+    ],
+    "core_concept": "多音字是一个汉字有不止一种读音。读音常随它所在的词语和意思变化。比如“盛开、茂盛”中的“盛”读shèng；“盛饭、盛水”中的“盛”读chéng。",
+    "key_formula": "读多音字：先看它所在的词语，再联系词义和句意，判断合适的读音。",
+    "point": "多音字",
+    "tips": "遇到多音字，先把它放回完整词语或句子中读一读；不确定时查字典，并把词语和读音一起记。"
+  }
+}

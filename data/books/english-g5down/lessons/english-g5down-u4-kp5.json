@@ -1,0 +1,93 @@
+{
+  "id": "english-g5down-u4-kp5",
+  "title": "序数词的缩写规则",
+  "bookId": "english-g5down",
+  "unitNumber": 4,
+  "unitTitle": "When is the art show?",
+  "kpIndex": 4,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "first 的缩写是 1st，末尾使用 st。",
+      "knowledge_point": "序数词的缩写规则",
+      "options": [],
+      "question": "序数词 'first' 的缩写形式是 '1st'。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "2nd",
+      "difficulty": 1,
+      "explanation": "second 表示第二，缩写为 2nd。",
+      "knowledge_point": "序数词的缩写规则",
+      "options": [],
+      "question": "序数词 'second' 的缩写形式是 ______。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 47
+    },
+    {
+      "answer": "C",
+      "difficulty": 2,
+      "explanation": "third 的缩写是 3rd；4th 和 5th 都以 th 结尾。",
+      "knowledge_point": "序数词的缩写规则",
+      "options": [
+        "A. 3th",
+        "B. 3st",
+        "C. 3rd",
+        "D. 3nd"
+      ],
+      "question": "下列哪个是 'third' 的正确缩写？",
+      "score": 2,
+      "type": "choice",
+      "id": 48
+    },
+    {
+      "answer": "12th",
+      "difficulty": 2,
+      "explanation": "12 虽然个位是 2，但 12 是特殊情况，序数词缩写为 12th。",
+      "knowledge_point": "序数词的缩写规则",
+      "options": [],
+      "question": "数字 12 的序数词缩写是 ______。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 49
+    },
+    {
+      "answer": "th",
+      "difficulty": 2,
+      "explanation": "21 不属于 11、12、13 这几个例外，且个位是 1，因此缩写为 21st。",
+      "knowledge_point": "序数词的缩写规则",
+      "options": [],
+      "question": "序数词 'twenty-first' 的缩写是 21____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 50
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "13 是例外数字，缩写为 13th，而不是 13rd。",
+      "knowledge_point": "序数词的缩写规则",
+      "options": [],
+      "question": "因为 13 的个位是 3，所以它的序数词缩写是 '13rd'。",
+      "score": 2,
+      "type": "true_false",
+      "id": 51
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把序数词缩写中的字母写成数字的最后一个字母，例如把 1st 写成 1th。",
+      "忘记 11th、12th、13th 是特殊形式，不能按个位数字套用 st、nd、rd。",
+      "把基数词和序数词混淆，例如用 4 表示“第四”，而不是 4th。"
+    ],
+    "core_concept": "序数词表示顺序，常用数字加序数词末尾字母缩写。一般根据序数词单词的最后两个字母确定缩写后缀。",
+    "key_formula": "first → 1st，second → 2nd，third → 3rd；其余一般加 th。特别注意：11th、12th、13th。",
+    "point": "序数词的缩写规则",
+    "tips": "记忆口诀：一看末两位，11、12、13 都用 th；不属于这三种时，再看个位，1 用 st，2 用 nd，3 用 rd，其余用 th。"
+  }
+}

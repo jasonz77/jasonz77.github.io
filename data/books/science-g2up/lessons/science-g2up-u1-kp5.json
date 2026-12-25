@@ -1,0 +1,103 @@
+{
+  "id": "science-g2up-u1-kp5",
+  "title": "天气现象及其影响",
+  "bookId": "science-g2up",
+  "unitNumber": 1,
+  "unitTitle": "我们的地球家园",
+  "kpIndex": 4,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "大雨会使路面湿滑、积水，可能让走路和乘车变得不方便。",
+      "knowledge_point": "天气现象及其影响",
+      "options": [],
+      "question": "大雨天气也会对人类的出行产生影响。",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "阴天",
+      "difficulty": 1,
+      "explanation": "阴天时云层较多，阳光常被遮挡；还没有下雨不代表是晴天。",
+      "knowledge_point": "天气现象及其影响",
+      "options": [
+        "晴天",
+        "暴雨",
+        "雪天",
+        "阴天"
+      ],
+      "question": "当天空布满厚厚的黑云，但还没有下雨时，这种天气是：",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "晴天",
+      "difficulty": 2,
+      "explanation": "晴天通常阳光较充足，衣服上的水分更容易蒸发。",
+      "knowledge_point": "天气现象及其影响",
+      "options": [
+        "雷雨",
+        "大雾",
+        "大风",
+        "晴天"
+      ],
+      "question": "下列天气中，最适合在户外晾晒衣服的是：",
+      "score": 5,
+      "type": "choice",
+      "id": 15
+    },
+    {
+      "answer": "大雾",
+      "difficulty": 1,
+      "explanation": "大雾会遮挡视线，使人不容易看清前方道路，出行时要格外小心。",
+      "knowledge_point": "天气现象及其影响",
+      "options": [
+        "晴天",
+        "大雾",
+        "小雪",
+        "微风"
+      ],
+      "question": "哪种天气容易让人看不清远处的道路？",
+      "score": 5,
+      "type": "choice",
+      "id": 35
+    },
+    {
+      "answer": "风",
+      "difficulty": 1,
+      "explanation": "风是空气流动形成的天气现象。风力很大时，户外活动可能不安全。",
+      "knowledge_point": "天气现象及其影响",
+      "options": [],
+      "question": "空气流动形成的天气现象叫作________。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 36
+    },
+    {
+      "answer": "雨雪天气时路面可能湿滑，走路或骑车要小心，最好穿防滑的鞋。",
+      "difficulty": 2,
+      "explanation": "雨雪会让路面变湿或结冰，增加滑倒的可能。出行时放慢速度、注意脚下有助于保护安全。",
+      "knowledge_point": "天气现象及其影响",
+      "options": [],
+      "question": "下雨或下雪时，路面可能变得湿滑。请说出一条出行时的安全做法。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 37
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把天气和季节混为一谈；天气是某一时段、某一地区的大气状况。",
+      "认为天气只会影响出行，忽略它也会影响穿衣、晾晒和户外活动。",
+      "看到黑云就认定一定会下雨；天气现象还需要结合实际观察判断。"
+    ],
+    "core_concept": "天气包括晴、阴、雨、雪、风、雾等现象。不同天气会给人们的生活带来不同影响，观察天气可以帮助我们合理安排活动、选择衣物，并做好安全防护。",
+    "key_formula": "观察天气现象 → 判断天气特点 → 想一想对生活的影响 → 做出合适安排",
+    "point": "天气现象及其影响",
+    "tips": "观察天空、云、风和降水等现象，留意天气变化。晴天适合晾晒衣物；雨雪天气出行要注意防滑和安全；大风、雷雨等天气应减少户外活动。"
+  }
+}

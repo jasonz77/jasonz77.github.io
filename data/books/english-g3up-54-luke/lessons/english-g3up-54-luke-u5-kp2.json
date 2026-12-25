@@ -1,0 +1,114 @@
+{
+  "id": "english-g3up-54-luke-u5-kp2",
+  "title": "I have a new pen.",
+  "bookId": "english-g3up-54-luke",
+  "unitNumber": 5,
+  "unitTitle": "Unit 5 Classroom",
+  "kpIndex": 1,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "I have a book.",
+      "difficulty": 1,
+      "explanation": "book表示书。其他选项中的desk、classroom、chair分别表示课桌、教室、椅子，不符合指定意思。",
+      "knowledge_point": "I have a new pen.",
+      "options": [
+        "I have a book.",
+        "I have a desk.",
+        "I have a classroom.",
+        "I have a chair."
+      ],
+      "question": "请选择表示“我有一本书”的句子。",
+      "type": "choice",
+      "id": 50007,
+      "score": 10
+    },
+    {
+      "answer": "I have a new pencil.",
+      "difficulty": 1,
+      "explanation": "I搭配have；a放在new前，new放在pencil前。其他选项分别有词序或动词使用错误。",
+      "knowledge_point": "I have a new pen.",
+      "options": [
+        "I have a new pencil.",
+        "I have a pencil new.",
+        "I has a new pencil.",
+        "I have new a pencil."
+      ],
+      "question": "请选择正确表达“我有一支新铅笔”的句子。",
+      "type": "choice",
+      "id": 50008,
+      "score": 10
+    },
+    {
+      "answer": "It’s nice!",
+      "difficulty": 1,
+      "explanation": "It’s nice!可以表示“它真不错！”。Me, too.表示“我也是”；另外两项分别询问物品和介绍课桌，不符合指定意思。",
+      "knowledge_point": "I have a new pen.",
+      "options": [
+        "It’s nice!",
+        "Me, too.",
+        "What’s this?",
+        "That’s my desk."
+      ],
+      "question": "同学展示一支新钢笔，你想用英语称赞“它真不错！”。应说什么？",
+      "type": "choice",
+      "id": 50009,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "本课表达“我有……”用I have，不用I has。",
+      "knowledge_point": "I have a new pen.",
+      "options": [],
+      "question": "判断句子是否正确：I has a book.",
+      "type": "true_false",
+      "id": 50010,
+      "score": 10
+    },
+    {
+      "answer": "k",
+      "difficulty": 1,
+      "explanation": "大写K对应的小写字母是k。h、i、j分别对应H、I、J。",
+      "knowledge_point": "I have a new pen.",
+      "options": [
+        "h",
+        "i",
+        "j",
+        "k"
+      ],
+      "question": "在复习已学字母的活动中，要把大写K与对应的小写字母配对，应选哪一个？",
+      "type": "choice",
+      "id": 50011,
+      "score": 10
+    },
+    {
+      "answer": "Me, too.",
+      "difficulty": 2,
+      "explanation": "题目要求表达“我也有”，应使用Me, too.。其余选项分别表示称赞、询问远处物品和介绍教室。",
+      "knowledge_point": "I have a new pen.",
+      "options": [
+        "Me, too.",
+        "It’s nice!",
+        "What’s that?",
+        "This is our classroom."
+      ],
+      "question": "同学说“I have a pencil.”，你想简短表达“我也有”。请选择合适的回应。",
+      "type": "choice",
+      "id": 50012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把I have误写成I has。",
+      "在本课单件物品的表达中漏掉a，如误写I have book。",
+      "把new放到名词后面；本课说a new pen，不说a pen new。",
+      "把Me, too.与It’s nice!混淆：前者表示自己也一样，后者用于称赞。"
+    ],
+    "core_concept": "本课学习schoolbag（书包）、book（书）、pencil（铅笔）和pen（钢笔），用“I have a…”介绍自己拥有的一件学习用品。new表示“新的”，放在物品名称前，如“a new pen”。同伴说自己有某物，而自己也有时，可以回应“Me, too.”；称赞展示的物品可说“It’s nice!”。找字母活动用于巩固已学字母的辨认，不另增加语法内容。",
+    "key_formula": "I have a + 单数物品名称.；I have a new + 单数物品名称.",
+    "point": "I have a new pen.",
+    "tips": "展示物品时，先说I have a，再接物品名称。要说明是新的，就把new放在物品名称前。听清对方的话再回应：想表达“我也有”用Me, too.，想表达“它真不错”用It’s nice!。找字母时留意方向和形状，复习已学大小写字母。"
+  }
+}

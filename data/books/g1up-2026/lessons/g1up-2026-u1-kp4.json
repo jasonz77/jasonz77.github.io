@@ -1,0 +1,112 @@
+{
+  "id": "g1up-2026-u1-kp4",
+  "title": "理解5以内数的组成与分解",
+  "bookId": "g1up-2026",
+  "unitNumber": 1,
+  "unitTitle": "5以内数的认识和加、减法",
+  "kpIndex": 3,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "2",
+      "difficulty": 1,
+      "explanation": "1和2合起来是3，所以3可以分成1和2。",
+      "knowledge_point": "理解5以内数的组成与分解",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "3"
+      ],
+      "question": "3可以分成1和几？",
+      "type": "choice",
+      "id": 10019,
+      "score": 10
+    },
+    {
+      "answer": "5",
+      "difficulty": 1,
+      "explanation": "2和3合起来是5。",
+      "knowledge_point": "理解5以内数的组成与分解",
+      "options": [
+        "4",
+        "3",
+        "5",
+        "2"
+      ],
+      "question": "2和3组成几？",
+      "type": "choice",
+      "id": 10020,
+      "score": 10
+    },
+    {
+      "answer": "1",
+      "difficulty": 2,
+      "explanation": "4可以分成3和1，所以另一组有1朵。",
+      "knowledge_point": "理解5以内数的组成与分解",
+      "options": [
+        "3",
+        "4",
+        "1",
+        "2"
+      ],
+      "question": "4朵花分成两组，一组有3朵。另一组有几朵？",
+      "type": "choice",
+      "id": 10021,
+      "score": 10
+    },
+    {
+      "answer": "不能，5块不能分成同样多的两盒",
+      "difficulty": 3,
+      "explanation": "每盒1块，只用了2块；每盒2块，用了4块，还剩1块。剩下这1块无论放进哪盒，两盒都不会同样多。",
+      "knowledge_point": "理解5以内数的组成与分解",
+      "options": [
+        "不能，5块不能分成同样多的两盒",
+        "能，一盒放2块，另一盒放3块",
+        "能，每盒放1块",
+        "能，每盒放2块"
+      ],
+      "question": "把5块积木全部放进两个盒子，每盒至少放1块。两盒能放得同样多吗？",
+      "type": "choice",
+      "id": 10022,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 1,
+      "explanation": "1和4合起来是5，所以缺少的数是4。",
+      "knowledge_point": "理解5以内数的组成与分解",
+      "options": [],
+      "question": "1和几组成5？",
+      "type": "calculation",
+      "id": 10023,
+      "score": 10
+    },
+    {
+      "answer": "1和3",
+      "difficulty": 2,
+      "explanation": "1和3合起来是4，而且两部分数量不同。2和2虽然也组成4，但两部分同样多，不符合要求。",
+      "knowledge_point": "理解5以内数的组成与分解",
+      "options": [
+        "1和2",
+        "1和3",
+        "2和2",
+        "2和3"
+      ],
+      "question": "把4个小球分成两组，每组至少1个，两组不能同样多。下面哪种分法符合要求？",
+      "type": "choice",
+      "id": 10024,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把总数和其中一部分混淆。",
+      "分组时漏掉物品，或把同一个物品分了两次。"
+    ],
+    "core_concept": "把一些物品分成两部分，两部分合起来仍是原来的总数；知道总数和其中一部分，可以找出另一部分。可按一部分逐个增加、另一部分逐个减少的顺序，整理2～5的分与合。",
+    "key_formula": "总数 = 一部分的数量 + 另一部分的数量",
+    "point": "理解5以内数的组成与分解",
+    "tips": "用积木或圆点摆一摆。有顺序地分，分好后合起来检查总数。"
+  }
+}

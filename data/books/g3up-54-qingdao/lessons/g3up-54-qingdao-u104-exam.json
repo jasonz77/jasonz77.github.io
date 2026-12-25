@@ -1,0 +1,89 @@
+{
+  "id": "g3up-54-qingdao-u104-exam",
+  "title": "回顾整理——总复习挑战",
+  "bookId": "g3up-54-qingdao",
+  "unitNumber": 104,
+  "unitTitle": "回顾整理——总复习",
+  "unitLabel": "总复习",
+  "kpIndex": 19,
+  "kpTotal": 19,
+  "questions": [
+    {
+      "answer": "把知识分类，并记录方法和联系",
+      "difficulty": 1,
+      "explanation": "整理既要归类，也要回顾方法、建立联系；只抄答案、只记题号或只挑会做的题，都不能代替知识整理。",
+      "knowledge_point": "全册知识回顾整理",
+      "options": [
+        "只记教材的题号",
+        "只挑已经会做的题",
+        "把知识分类，并记录方法和联系",
+        "只抄练习的答案"
+      ],
+      "question": "准备制作本学期的数学复习表，下面哪种做法最符合知识整理的目的？",
+      "type": "choice",
+      "id": 1049001,
+      "score": 10
+    },
+    {
+      "answer": "上午8:50",
+      "difficulty": 1,
+      "explanation": "15+35=50，未超过60分钟，所以结束时刻是上午8:50。四个选项中只有这一时刻正确。",
+      "knowledge_point": "时分秒与经过时间",
+      "options": [
+        "上午8:40",
+        "上午8:50",
+        "上午9:00",
+        "上午9:10"
+      ],
+      "question": "小林上午8:15开始练琴，连续练了35分钟后开始休息。休息开始的时刻是哪一个？",
+      "type": "choice",
+      "id": 1049002,
+      "score": 10
+    },
+    {
+      "answer": "900",
+      "difficulty": 1,
+      "explanation": "1平方米=100平方分米，9×100=900平方分米。",
+      "knowledge_point": "面积单位与换算",
+      "options": [],
+      "question": "9平方米等于多少平方分米？以平方分米为单位，只填数值。",
+      "type": "calculation",
+      "id": 1049003,
+      "score": 10
+    },
+    {
+      "answer": "32",
+      "difficulty": 1,
+      "explanation": "四类互不重复且包含全部被调查学生，总人数为9＋11＋7＋5＝32人。",
+      "knowledge_point": "数据整理与统计图表",
+      "options": [],
+      "question": "调查一个班每名学生最喜欢的一种活动，每人只选一项。跳绳9人、踢球11人、跑步7人、其他5人，没有遗漏。共调查了多少人？以人为单位，只填数值。",
+      "type": "calculation",
+      "id": 1049004,
+      "score": 10
+    },
+    {
+      "answer": "1008",
+      "difficulty": 2,
+      "explanation": "24×40=960，24×2=48，960+48=1008。",
+      "knowledge_point": "两位数乘两位数",
+      "options": [],
+      "question": "计算24×42。",
+      "type": "calculation",
+      "id": 1049005,
+      "score": 10
+    },
+    {
+      "answer": "1/4",
+      "difficulty": 1,
+      "explanation": "把整个蛋糕平均分成4份，吃了1份，吃掉的部分是整个蛋糕的1/4。",
+      "knowledge_point": "分数的意义与比较",
+      "options": [],
+      "question": "一个蛋糕平均分成4块，小华吃了其中1块。吃掉的部分占整个蛋糕的几分之几？用a/b表示。",
+      "type": "calculation",
+      "id": 1049006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

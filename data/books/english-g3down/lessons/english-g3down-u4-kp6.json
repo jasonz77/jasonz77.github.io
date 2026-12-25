@@ -1,0 +1,92 @@
+{
+  "id": "english-g3down-u4-kp6",
+  "title": "语音知识",
+  "bookId": "english-g3down",
+  "unitNumber": 4,
+  "unitTitle": "Where is my car?",
+  "kpIndex": 5,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "在常见英语发音中，dog和box里的字母o都发短元音/ɒ/（不同口音中具体音值可能略有差异）。",
+      "knowledge_point": "语音知识",
+      "options": [],
+      "question": "单词“dog”和“box”中，字母“o”的发音相同。",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "在单词cat中，字母a发短元音/æ/。",
+      "knowledge_point": "语音知识",
+      "options": [],
+      "question": "单词“cat”中的字母“a”发短元音/æ/。",
+      "score": 2,
+      "type": "true_false",
+      "id": 51
+    },
+    {
+      "answer": "/e/",
+      "difficulty": 1,
+      "explanation": "单词pen中的字母e发短元音/e/。",
+      "knowledge_point": "语音知识",
+      "options": [],
+      "question": "单词“pen”中，字母“e”通常发____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 52
+    },
+    {
+      "answer": "A. /ɪ/",
+      "difficulty": 1,
+      "explanation": "在单词sit中，字母i发短元音/ɪ/；bite中的i通常发字母名称音/aɪ/。",
+      "knowledge_point": "语音知识",
+      "options": [
+        "A. /ɪ/",
+        "B. /aɪ/",
+        "C. /eɪ/"
+      ],
+      "question": "单词“sit”中，字母“i”通常发什么音？",
+      "score": 2,
+      "type": "choice",
+      "id": 53
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "fish和shop中的sh都表示相同的辅音音素/ʃ/。",
+      "knowledge_point": "语音知识",
+      "options": [],
+      "question": "单词“fish”和“shop”中的字母组合“sh”发音相同。",
+      "score": 2,
+      "type": "true_false",
+      "id": 54
+    },
+    {
+      "answer": "/k/",
+      "difficulty": 2,
+      "explanation": "在单词cake中，字母c通常发/k/；本题只需判断这个单词开头的c音。",
+      "knowledge_point": "语音知识",
+      "options": [],
+      "question": "单词“cake”开头的字母“c”通常发____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 55
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把字母名称和字母在单词中的发音混为一谈，例如字母A的名称和单词cat中的a音不同。",
+      "只看字母就判断发音，忽略字母组合和单词中的实际读音。",
+      "英语字母与语音并非总是一一对应，同一个字母在不同单词中可能发不同的音。"
+    ],
+    "core_concept": "语音知识帮助我们认识英语字母和字母组合在单词中的发音。学习时要注意区分字母名称与字母音，并通过听、读和比较单词来发现相同或不同的发音。",
+    "key_formula": "听单词中的目标音 → 找出对应的字母或字母组合 → 与其他单词比较发音",
+    "point": "语音知识",
+    "tips": "朗读单词时先听清目标音，再观察对应字母。可以把含有相同发音的单词放在一起练习；遇到不确定的读音时，可以请老师示范或查词典。"
+  }
+}

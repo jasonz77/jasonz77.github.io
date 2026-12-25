@@ -1,0 +1,104 @@
+{
+  "id": "g3down-2026-u101-kp3",
+  "title": "制作日历并解决日期问题",
+  "bookId": "g3down-2026",
+  "unitNumber": 101,
+  "unitTitle": "年、月、日的秘密",
+  "unitLabel": "综合与实践",
+  "kpIndex": 2,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "星期五",
+      "difficulty": 1,
+      "explanation": "1日是星期三，2日是星期四，3日是星期五。",
+      "knowledge_point": "制作日历并解决日期问题",
+      "options": [
+        "星期六",
+        "星期五",
+        "星期三",
+        "星期四"
+      ],
+      "question": "某月1日是星期三。这个月3日是星期几？",
+      "type": "choice",
+      "id": 1010013,
+      "score": 10
+    },
+    {
+      "answer": "11",
+      "difficulty": 2,
+      "explanation": "首尾两天都计入，共31－21＋1＝11天。",
+      "knowledge_point": "制作日历并解决日期问题",
+      "options": [],
+      "question": "夏令营从8月21日开始，到8月31日结束，首尾两天都参加。一共参加多少天？",
+      "type": "calculation",
+      "id": 1010014,
+      "score": 10
+    },
+    {
+      "answer": "29日",
+      "difficulty": 2,
+      "explanation": "30日是星期五，前一天29日是星期四。下一个星期四要再过7天，已超出这个月，所以最后一个星期四是29日。",
+      "knowledge_point": "制作日历并解决日期问题",
+      "options": [
+        "28日",
+        "29日",
+        "30日",
+        "27日"
+      ],
+      "question": "某月30日是星期五。这个月最后一个星期四是几日？",
+      "type": "choice",
+      "id": 1010015,
+      "score": 10
+    },
+    {
+      "answer": "28",
+      "difficulty": 2,
+      "explanation": "不计1月31日，计入的是2月1日至28日，共28天。无论这一年是平年还是闰年，结果都相同。",
+      "knowledge_point": "制作日历并解决日期问题",
+      "options": [],
+      "question": "从某年1月31日到同年2月28日，不计1月31日，计入2月28日，共经过多少天？",
+      "type": "calculation",
+      "id": 1010016,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "从1日到7日相隔6天。1日是星期日，7日就是星期六。",
+      "knowledge_point": "制作日历并解决日期问题",
+      "options": [],
+      "question": "某月1日是星期日，那么这个月7日是星期五。",
+      "type": "true_false",
+      "id": 1010017,
+      "score": 10
+    },
+    {
+      "answer": "17日",
+      "difficulty": 2,
+      "explanation": "13日的1天后是14日，4天后是17日，也可以算13＋4＝17。",
+      "knowledge_point": "制作日历并解决日期问题",
+      "options": [
+        "17日",
+        "18日",
+        "16日",
+        "19日"
+      ],
+      "question": "某月13日借出一本书，约定4天后归还。应在这个月几日归还？",
+      "type": "choice",
+      "id": 1010018,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "跨月计算时忘记前一个月的天数。",
+      "没有分清起始日是否计入。",
+      "误以为有31天的月份只需要5行日期格。"
+    ],
+    "core_concept": "制作月历时，先确定年份、月份、该月天数和1日是星期几，再按星期顺序填写日期。解决日期问题时，要看清起止日的计数规则。",
+    "key_formula": "同月首尾两天都计入：天数＝结束日－开始日＋1；同月不计起始日、计入结束日：天数＝结束日－开始日。",
+    "point": "制作日历并解决日期问题",
+    "tips": "跨月时分段计算；同一星期几的相邻两个日期相差7天。"
+  }
+}

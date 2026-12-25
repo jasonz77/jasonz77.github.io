@@ -1,0 +1,102 @@
+{
+  "id": "g1up-2026-u5-kp2",
+  "title": "掌握8、7、6加几的计算思路",
+  "bookId": "g1up-2026",
+  "unitNumber": 5,
+  "unitTitle": "20以内的进位加法",
+  "kpIndex": 1,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "13",
+      "difficulty": 1,
+      "explanation": "把5分成2和3，先算8+2=10，再算10+3=13。",
+      "knowledge_point": "掌握8、7、6加几的计算思路",
+      "options": [
+        "12",
+        "14",
+        "11",
+        "13"
+      ],
+      "question": "8+5=",
+      "type": "choice",
+      "id": 50007,
+      "score": 10
+    },
+    {
+      "answer": "15",
+      "difficulty": 1,
+      "explanation": "把9分成4和5，先算6+4=10，再算10+5=15。",
+      "knowledge_point": "掌握8、7、6加几的计算思路",
+      "options": [],
+      "question": "6+9=",
+      "type": "calculation",
+      "id": 50008,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "7加3得10，6分成3和3后还剩3，再算10+3=13。",
+      "knowledge_point": "掌握8、7、6加几的计算思路",
+      "options": [],
+      "question": "计算7+6时，可以把6分成3和3，先算7+3=10，再算10+3=13。",
+      "type": "true_false",
+      "id": 50009,
+      "score": 10
+    },
+    {
+      "answer": "14",
+      "difficulty": 2,
+      "explanation": "把6分成2和4，先算8+2=10，再算10+4=14。",
+      "knowledge_point": "掌握8、7、6加几的计算思路",
+      "options": [
+        "12",
+        "14",
+        "15",
+        "13"
+      ],
+      "question": "盒子里有8支铅笔，又放进6支。现在有多少支铅笔？",
+      "type": "choice",
+      "id": 50010,
+      "score": 10
+    },
+    {
+      "answer": "7+3",
+      "difficulty": 2,
+      "explanation": "7还差3凑成10，所以把6分成3和3，先算7+3。",
+      "knowledge_point": "掌握8、7、6加几的计算思路",
+      "options": [
+        "7+3",
+        "7+2",
+        "7+6",
+        "7+4"
+      ],
+      "question": "计算7+6时，要让7先凑成10。第一步应算哪个算式？",
+      "type": "choice",
+      "id": 50011,
+      "score": 10
+    },
+    {
+      "answer": "17",
+      "difficulty": 1,
+      "explanation": "把9分成2和7，先算8+2=10，再算10+7=17。也可以把8分成1和7，让9先凑成10。",
+      "knowledge_point": "掌握8、7、6加几的计算思路",
+      "options": [],
+      "question": "8+9=",
+      "type": "calculation",
+      "id": 50012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "拆分出的两部分合起来不等于原来的加数。",
+      "凑成10后，把剩下的数加错。"
+    ],
+    "core_concept": "计算8、7、6加几，可以把另一个加数分成两部分，让8、7或6先凑成10，再加剩下的数。同一道题也可以选择让另一个加数先凑十。",
+    "key_formula": "8+2=10；7+3=10；6+4=10。",
+    "point": "掌握8、7、6加几的计算思路",
+    "tips": "凑十需要几，就从另一个加数中分出几。选自己熟悉的方法。"
+  }
+}

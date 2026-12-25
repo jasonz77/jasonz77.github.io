@@ -1,0 +1,107 @@
+{
+  "id": "science-g3up-2026-u1-kp8",
+  "title": "天气的影响",
+  "bookId": "science-g3up-2026",
+  "unitNumber": 1,
+  "unitTitle": "天气",
+  "kpIndex": 7,
+  "kpTotal": 8,
+  "questions": [
+    {
+      "answer": "带好雨具",
+      "difficulty": 1,
+      "explanation": "预报上学时有雨，提前带好雨具是合适的准备。",
+      "knowledge_point": "天气的影响",
+      "options": [
+        "准备在积水中奔跑",
+        "带好雨具",
+        "只带太阳镜，不带雨具",
+        "把雨伞留在家里"
+      ],
+      "question": "天气预报说明天上学时有雨，哪种准备最合适？",
+      "type": "choice",
+      "id": 10043,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "不同人的活动和需要不同，对同一种天气的感受和安排不一定相同。",
+      "knowledge_point": "天气的影响",
+      "options": [],
+      "question": "同一种天气对所有人的活动和感受都完全一样。",
+      "type": "true_false",
+      "id": 10044,
+      "score": 10
+    },
+    {
+      "answer": "提前收谷子",
+      "difficulty": 2,
+      "explanation": "提前收起露天晾晒的谷子，可以减少被雨淋湿的风险。",
+      "knowledge_point": "天气的影响",
+      "options": [
+        "等下雨后再开始晾晒",
+        "提前收谷子",
+        "把谷子继续摊在露天",
+        "把谷子移到露天水洼旁"
+      ],
+      "question": "农民正在露天晒谷子，天气预报说傍晚有雨。哪种做法更合适？",
+      "type": "choice",
+      "id": 10045,
+      "score": 10
+    },
+    {
+      "answer": "调整时间，避开大风时段",
+      "difficulty": 2,
+      "explanation": "大风可能影响操场活动的安全，提前调整时间更合适。",
+      "knowledge_point": "天气的影响",
+      "options": [
+        "到树下躲风并继续活动",
+        "按原计划在大风中活动",
+        "不再关注天气变化",
+        "调整时间，避开大风时段"
+      ],
+      "question": "学校计划在操场举行活动，预报说活动时会刮大风。哪种安排更合适？",
+      "type": "choice",
+      "id": 10046,
+      "score": 10
+    },
+    {
+      "answer": "放慢脚步，小心行走",
+      "difficulty": 2,
+      "explanation": "已知路面湿滑，放慢脚步、小心行走比奔跑或滑行更安全。",
+      "knowledge_point": "天气的影响",
+      "options": [
+        "加速奔跑",
+        "放慢脚步，小心行走",
+        "故意在路面滑行",
+        "边追逐边走路"
+      ],
+      "question": "下雪后，一段道路的路面湿滑。行人怎样应对更合适？",
+      "type": "choice",
+      "id": 10047,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "晴天方便晾晒，但晴热天气也可能给户外劳动带来困难，不能说对所有人一定都有好处。",
+      "knowledge_point": "天气的影响",
+      "options": [],
+      "question": "只要是晴天，对所有人的生产和生活就一定都有好处。",
+      "type": "true_false",
+      "id": 10048,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为同一种天气对所有人的影响都相同。",
+      "知道天气将变化，却不结合活动提前准备。"
+    ],
+    "core_concept": "天气会影响生活、学习、生产劳动和运动；不同的人会根据天气及自己的活动作出不同安排。",
+    "key_formula": "无",
+    "point": "天气的影响",
+    "tips": "结合具体活动判断天气带来的方便或困难，选择合理、安全的应对办法。"
+  }
+}

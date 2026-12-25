@@ -1,0 +1,104 @@
+{
+  "id": "english-g3up-u1-kp3",
+  "title": "物品持有表达句型",
+  "bookId": "english-g3up",
+  "unitNumber": 1,
+  "unitTitle": "Hello!",
+  "kpIndex": 2,
+  "kpTotal": 15,
+  "questions": [
+    {
+      "answer": "have",
+      "difficulty": 1,
+      "explanation": "主语 I 后面用 have，表示“我有”。",
+      "knowledge_point": "物品持有表达句型",
+      "options": [
+        "have",
+        "has",
+        "do"
+      ],
+      "question": "I ___ a blue pencil.（我有一支蓝色铅笔。）",
+      "score": 1,
+      "type": "choice",
+      "id": 85
+    },
+    {
+      "answer": "has",
+      "difficulty": 1,
+      "explanation": "Tom 是一个人的名字，相当于 he，因此用 has。",
+      "knowledge_point": "物品持有表达句型",
+      "options": [
+        "have",
+        "has",
+        "does"
+      ],
+      "question": "Tom ___ a new schoolbag.（汤姆有一个新书包。）",
+      "score": 1,
+      "type": "choice",
+      "id": 86
+    },
+    {
+      "answer": "Do you have a ruler?",
+      "difficulty": 2,
+      "explanation": "主语是 you，一般疑问句用 Do 开头；Do 后面用动词原形 have。",
+      "knowledge_point": "物品持有表达句型",
+      "options": [],
+      "question": "把句子改成一般疑问句：You have a ruler.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 87
+    },
+    {
+      "answer": "does",
+      "difficulty": 2,
+      "explanation": "问句主语是 he，用 Does 开头。Does 后面要用 have，不能用 has。",
+      "knowledge_point": "物品持有表达句型",
+      "options": [
+        "Do",
+        "Does",
+        "Has"
+      ],
+      "question": "___ he have a toy car?（他有一辆玩具汽车吗？）",
+      "score": 2,
+      "type": "choice",
+      "id": 88
+    },
+    {
+      "answer": "Yes, she does.",
+      "difficulty": 2,
+      "explanation": "问句以 Does 开头，肯定回答用 Yes, she does。",
+      "knowledge_point": "物品持有表达句型",
+      "options": [
+        "Yes, she do.",
+        "Yes, she does.",
+        "Yes, she has."
+      ],
+      "question": "Does Lily have a doll? 选择正确的回答。",
+      "score": 2,
+      "type": "choice",
+      "id": 89
+    },
+    {
+      "answer": "don't",
+      "difficulty": 2,
+      "explanation": "问句以 Do 开头，主语是 you，否定简短回答用 No, you don't。",
+      "knowledge_point": "物品持有表达句型",
+      "options": [],
+      "question": "补全句子：Do you have a robot? No, I ___.（不，我没有。）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 90
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 have 和 has 混用：I、you 和复数主语用 have；he、she、it 和单数人名用 has。",
+      "问句中漏掉 do 或 does，例如把 Do you have...? 写成 Have you...?",
+      "does 后面的动词误用 has；应说 Does he have...?，不是 Does he has...?"
+    ],
+    "core_concept": "本课学习用 have 和 has 表达“某人有某物”，并用 Do/Does 开头提问、用简短回答回应。",
+    "key_formula": "肯定句：I/You/We/They + have + 物品；He/She/It/单数人名 + has + 物品。一般疑问句：Do + I/you/we/they + have...?；Does + he/she/it/单数人名 + have...? 简短回答：Yes, 主语 + do/does. 或 No, 主语 + don't/doesn't.",
+    "point": "物品持有表达句型",
+    "tips": "先看句子的主语：主语是 he、she、it 或一个人的名字时，肯定句用 has；其他常见主语用 have。变成问句时，Do 或 Does 放在句首，后面的动词统一用 have。例：She has a kite.（她有一只风筝。）Does she have a kite?（她有一只风筝吗？）Yes, she does.（是的。）"
+  }
+}

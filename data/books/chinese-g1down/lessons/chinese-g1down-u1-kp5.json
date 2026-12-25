@@ -1,0 +1,113 @@
+{
+  "id": "chinese-g1down-u1-kp5",
+  "title": "汉语拼音字母表",
+  "bookId": "chinese-g1down",
+  "unitNumber": 1,
+  "unitTitle": "识字（一）",
+  "kpIndex": 4,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "这句话是错的。大写字母G对应的小写字母是g；小写字母q对应的大写字母Q。",
+      "knowledge_point": "汉语拼音字母表",
+      "options": [],
+      "question": "汉语拼音字母“G”的小写字母是“q”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "M",
+      "difficulty": 1,
+      "explanation": "按字母表顺序，J后面是K，接着是L、M、N，所以括号里填M。",
+      "knowledge_point": "汉语拼音字母表",
+      "options": [
+        "I",
+        "M",
+        "O",
+        "P"
+      ],
+      "question": "按字母表顺序填空：J、K、L、（ ）、N。括号里应该填：",
+      "score": 5,
+      "type": "choice",
+      "id": 9
+    },
+    {
+      "answer": "D—b",
+      "difficulty": 2,
+      "explanation": "D对应的小写字母是d，不是b；b对应的大写字母是B。因此D—b这一组对应错误。",
+      "knowledge_point": "汉语拼音字母表",
+      "options": [
+        "A—a",
+        "D—b",
+        "E—e",
+        "F—f"
+      ],
+      "question": "下列大写字母与小写字母对应错误的一组是：",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "F",
+      "difficulty": 1,
+      "explanation": "按字母表顺序，D后面是E，再后面是F。因此D、E、F、G中缺少的字母是F。",
+      "knowledge_point": "汉语拼音字母表",
+      "options": [
+        "B",
+        "E",
+        "F",
+        "H"
+      ],
+      "question": "按字母表顺序选出缺少的字母：D、E、（ ）、G。",
+      "score": 4,
+      "type": "choice",
+      "id": 29
+    },
+    {
+      "answer": "b",
+      "difficulty": 2,
+      "explanation": "字母表中，大写B对应小写b；大写D对应小写d。因此B的小写字母是b。",
+      "knowledge_point": "汉语拼音字母表",
+      "options": [
+        "a",
+        "b",
+        "d",
+        "p"
+      ],
+      "question": "大写字母B对应的小写字母是：",
+      "score": 4,
+      "type": "choice",
+      "id": 30
+    },
+    {
+      "answer": "O",
+      "difficulty": 2,
+      "explanation": "字母表中N后面是O，O后面是P，所以N、O、P连续排列时，中间的字母是O。",
+      "knowledge_point": "汉语拼音字母表",
+      "options": [
+        "M",
+        "N",
+        "O",
+        "Q"
+      ],
+      "question": "按字母表顺序，N和P之间的字母是：",
+      "score": 4,
+      "type": "choice",
+      "id": 31
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把大写字母和小写字母混淆，例如把G的小写写成q；G的小写是g，q对应大写Q。",
+      "按字母顺序漏字母，例如把J、K、L后面的M漏掉。",
+      "误以为大写D和小写b相对应；D对应d，B对应b。"
+    ],
+    "core_concept": "汉语拼音字母表共有26个字母，按固定顺序排列。每个大写字母和一个小写字母相对应，如A—a、G—g。认读和排列时，要同时注意字母的顺序与大小写对应关系。",
+    "key_formula": "顺序示例：A、B、C、D……；大小写示例：G—g。",
+    "point": "汉语拼音字母表",
+    "tips": "先按顺序分段读、记字母表，再练习找某个字母的前后字母。检查大小写时，把大写和小写成对认读，例如B—b、D—d；不要只凭字母外形猜对应关系。"
+  }
+}

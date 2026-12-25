@@ -1,0 +1,108 @@
+{
+  "id": "english-g4up-u6-kp11",
+  "title": "家庭成员称呼",
+  "bookId": "english-g4up",
+  "unitNumber": 6,
+  "unitTitle": "Meet my family!",
+  "kpIndex": 10,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "uncle",
+      "difficulty": 1,
+      "explanation": "爸爸的兄弟被称为叔叔或伯伯，英文是 uncle。",
+      "knowledge_point": "家庭成员称呼",
+      "options": [
+        "aunt",
+        "uncle",
+        "cousin",
+        "father"
+      ],
+      "question": "My father's brother is my ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 8
+    },
+    {
+      "answer": "mother",
+      "difficulty": 1,
+      "explanation": "Mother 表示母亲。",
+      "knowledge_point": "家庭成员称呼",
+      "options": [
+        "mother",
+        "sister",
+        "aunt",
+        "grandmother"
+      ],
+      "question": "My father's wife is my ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 75
+    },
+    {
+      "answer": "grandfather",
+      "difficulty": 1,
+      "explanation": "Grandfather 表示祖父或外祖父，是爸爸或妈妈的父亲。",
+      "knowledge_point": "家庭成员称呼",
+      "options": [
+        "brother",
+        "grandfather",
+        "uncle",
+        "cousin"
+      ],
+      "question": "My mother's father is my ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 76
+    },
+    {
+      "answer": "sister",
+      "difficulty": 1,
+      "explanation": "Sister 表示姐妹。",
+      "knowledge_point": "家庭成员称呼",
+      "options": [
+        "aunt",
+        "sister",
+        "mother",
+        "cousin"
+      ],
+      "question": "My parents' daughter, who is not me, is my ______.",
+      "score": 5,
+      "type": "choice",
+      "id": 77
+    },
+    {
+      "answer": "uncle",
+      "difficulty": 1,
+      "explanation": "爸爸的兄弟是叔叔或伯伯，英文称为 uncle。",
+      "knowledge_point": "家庭成员称呼",
+      "options": [],
+      "question": "My father's brother is my ______.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 78
+    },
+    {
+      "answer": "cousin",
+      "difficulty": 2,
+      "explanation": "Cousin 表示堂兄弟姐妹或表兄弟姐妹。阿姨的孩子是我的 cousin。",
+      "knowledge_point": "家庭成员称呼",
+      "options": [],
+      "question": "My aunt's child is my ______.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 79
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "不要把 aunt（姑姑、姨妈等）和 uncle（叔叔、伯伯等）混淆。",
+      "cousin 指堂兄弟姐妹或表兄弟姐妹，不是叔叔、阿姨。",
+      "parents 表示父母，parent 表示父亲或母亲中的一位。"
+    ],
+    "core_concept": "用英语称呼家庭成员：father 是父亲，mother 是母亲，brother 是兄弟，sister 是姐妹，grandfather 是祖父或外祖父，grandmother 是祖母或外祖母，uncle 是叔叔、伯伯、舅舅等，aunt 是姑姑、阿姨等，cousin 是堂兄弟姐妹或表兄弟姐妹。",
+    "key_formula": "家庭成员称呼词汇：father + mother = parents；brother = 兄弟；sister = 姐妹；uncle = 叔叔、伯伯、舅舅等；aunt = 姑姑、阿姨、舅妈等；cousin = 堂兄弟姐妹或表兄弟姐妹。",
+    "point": "家庭成员称呼",
+    "tips": "可以从人物关系记词：父母是 parents；父亲的兄弟是 uncle；父亲或母亲的姐妹是 aunt；叔叔、伯伯、姑姑、舅舅、姨妈的孩子通常称为 cousin。"
+  }
+}

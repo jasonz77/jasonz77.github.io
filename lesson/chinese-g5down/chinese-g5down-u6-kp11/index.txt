@@ -1,0 +1,70 @@
+1:"$Sreact.fragment"
+3:I[1857,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"ThemeProvider"]
+4:I[1312,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"ToastProvider"]
+5:I[5881,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"DailyRewardWatcher"]
+6:I[2812,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"AchievementWatcher"]
+7:I[9392,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"LeagueWatcher"]
+8:I[2327,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"IntroAudioUnlock"]
+9:I[5341,[],""]
+a:I[2510,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","8039","static/chunks/app/error-2438034c232fa80b.js"],"default"]
+b:I[25,[],""]
+c:I[2907,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","4345","static/chunks/app/not-found-096e3fd66aca17db.js"],"Mascot"]
+d:I[9664,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","2907","static/chunks/2907-1d05d581786c650e.js","4345","static/chunks/app/not-found-096e3fd66aca17db.js"],""]
+e:I[7273,["7401","static/chunks/7401-b29993f5ba38fed5.js","3284","static/chunks/3284-4192511d18ef2b4d.js","9906","static/chunks/9906-610b94911353a20e.js","8191","static/chunks/8191-d8365ae1dd676ae7.js","1763","static/chunks/1763-66acc99fd68d4721.js","2907","static/chunks/2907-1d05d581786c650e.js","9614","static/chunks/9614-11ffda070377b035.js","7177","static/chunks/app/layout-f148c5fc1d614245.js"],"BottomNav"]
+12:I[4255,["4219","static/chunks/app/global-error-51a7474d83d75251.js"],"default"]
+:HL["/_next/static/media/ee40bb094c99a29a-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/798810a541dc9d84.css","style"]
+:HL["/_next/static/css/5bb9113110164293.css","style"]
+2:T695,
+(function () {
+  
+  var learnerId = "default";
+  try {
+    var selectedLearner = null;
+    try { selectedLearner = sessionStorage.getItem("csf-active-learner-v1"); } catch (e) {}
+    selectedLearner = selectedLearner || localStorage.getItem("csf-active-learner-v1");
+    var learners = JSON.parse(localStorage.getItem("csf-learners-v1") || "[]");
+    if (Array.isArray(learners) && learners.some(function (p) { return p && p.id === selectedLearner && /^[a-zA-Z0-9-]+$/.test(p.id); })) learnerId = selectedLearner;
+  } catch (e) {}
+  function learnerKey(base) { return learnerId === "default" ? base : base + ":learner:" + learnerId; }
+
+  try {
+    var DARK_THEMES = { theme_midnight: "#0F1419", theme_obsidian: "#08090C" };
+    var equipped = "";
+    try {
+      var raw = localStorage.getItem(learnerKey("csf-progress-v1"));
+      if (raw) equipped = (JSON.parse(raw).state || {}).equippedTheme || "";
+    } catch (e) {}
+    var mode = localStorage.getItem(learnerKey("csf-theme-mode"));
+    var sysDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    var cosmeticDark = Object.prototype.hasOwnProperty.call(DARK_THEMES, equipped);
+    var dark = cosmeticDark || mode === "dark" || (mode !== "light" && sysDark);
+    if (dark) {
+      var root = document.documentElement;
+      root.classList.add("theme-dark");
+      root.style.colorScheme = "dark";
+      root.style.backgroundColor = cosmeticDark ? DARK_THEMES[equipped] : "#131F24";
+    }
+  } catch (e) {}
+  if ("serviceWorker" in navigator && true) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register("/sw.js").catch(function () {});
+    });
+  }
+})();
+0:{"P":null,"b":"is_QvDhf3RC-IoWlfeijL","p":"","c":["","lesson","chinese-g5down","chinese-g5down-u6-kp11",""],"i":false,"f":[[["",{"children":["lesson",{"children":[["book","chinese-g5down","d"],{"children":[["lesson","chinese-g5down-u6-kp11","d"],{"children":["__PAGE__",{}]}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/798810a541dc9d84.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/5bb9113110164293.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","className":"__variable_389d7e","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]}],["$","body",null,{"className":"min-h-screen bg-bg","children":["$","$L3",null,{"children":["$","$L4",null,{"children":[["$","$L5",null,{}],["$","$L6",null,{}],["$","$L7",null,{}],["$","$L8",null,{}],["$","$L9",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"min-h-screen bg-bg-soft flex flex-col items-center justify-center px-6 py-12 text-center","children":[["$","$Lc",null,{"size":128,"mood":"think","animate":false}],["$","h1",null,{"className":"text-2xl font-extrabold text-ink mt-6","children":"这页走丢了"}],["$","p",null,{"className":"text-sm text-ink-light leading-relaxed mt-3 max-w-xs","children":"链接可能已更新。回到学习页面，继续刚才的学习吧。"}],["$","$Ld",null,{"href":"/","className":"btn-chunky-primary mt-7","children":"返回学习页面"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$Le",null,{}]]}]}]}]]}]]}],{"children":["lesson",["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["book","chinese-g5down","d"],["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["lesson","chinese-g5down-u6-kp11","d"],["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":"$Lf","templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__","$L10",{},null,false]},null,false]},null,false]},null,false]},null,false],"$L11",false]],"m":"$undefined","G":["$12",[]],"s":false,"S":true}
+14:I[5104,[],"OutletBoundary"]
+16:I[7158,[],"AsyncMetadataOutlet"]
+18:I[5104,[],"ViewportBoundary"]
+1a:I[5104,[],"MetadataBoundary"]
+1b:"$Sreact.suspense"
+f:["$","$Lb",null,{}]
+10:["$","$1","c",{"children":["$L13",null,["$","$L14",null,{"children":["$L15",["$","$L16",null,{"promise":"$@17"}]]}]]}]
+11:["$","$1","h",{"children":[null,[["$","$L18",null,{"children":"$L19"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L1a",null,{"children":["$","div",null,{"hidden":true,"children":["$","$1b",null,{"fallback":null,"children":"$L1c"}]}]}]]}]
+19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#58CC02"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#131F24"}]]
+15:null
+1d:I[6505,[],"IconMark"]
+17:{"metadata":[["$","title","0",{"children":"聪聪学堂"}],["$","meta","1",{"name":"description","content":"全科免费，人人可学的小学AI学习平台"}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","4",{"name":"apple-mobile-web-app-title","content":"聪聪学堂"}],["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","6",{"rel":"icon","href":"/icons/icon.svg","type":"image/svg+xml"}],["$","link","7",{"rel":"apple-touch-icon","href":"/icons/apple-touch-icon.png","sizes":"180x180"}],["$","$L1d","8",{}]],"error":null,"digest":"$undefined"}
+1c:"$17:metadata"
+1e:I[2532,["5172","static/chunks/app/lesson/%5Bbook%5D/%5Blesson%5D/page-adb9c06260e4f428.js"],"default"]
+13:["$","$L1e",null,{"lesson":{"id":"chinese-g5down-u6-kp11","title":"情节分析","bookId":"chinese-g5down","unitNumber":6,"unitTitle":"思维的火花","kpIndex":10,"kpTotal":14,"questions":[{"answer":"海面风平浪静，为水手逗猴子、猴子戏弄水手的情节提供了平稳的背景。","difficulty":3,"explanation":"答案是“海面风平浪静，为水手逗猴子、猴子戏弄水手的情节提供了平稳的背景”。题干给出海面风平浪静，并询问它与水手逗猴子情节的关系；平静的环境构成当时的场景背景，不是风雨、冰雪或烈日造成了故事中的险情。","knowledge_point":"情节分析","options":["海面风平浪静，为水手逗猴子、猴子戏弄水手的情节提供了平稳的背景。","海面风雨交加，推动水手赶紧躲避暴风雨。","海面冰天雪地，使猴子无法在船上活动。","海面烈日当空，直接导致船只失去航向。"],"question":"《跳水》开头交代海面风平浪静。这个环境描写与水手逗猴子的情节有什么关系？","score":5,"type":"choice","id":15},{"answer":"刺穿","difficulty":3,"explanation":"答案是“刺穿”。“于物无不陷也”说的是没有什么东西不能被这支矛刺穿。楚人又夸盾坚固到没有东西能刺穿；如果矛能刺穿任何东西，也能刺穿这面盾，因此两种夸口相互冲突。","knowledge_point":"情节分析","options":[],"question":"按《自相矛盾》的语境，“于物无不陷也”中的“陷”是什么意思？（限填两个字）____","score":5,"type":"fill_blank_text","id":65},{"answer":"矛能刺穿任何东西，也包括楚人夸口说刺不穿的盾。","difficulty":3,"explanation":"答案是“矛能刺穿任何东西，也包括楚人夸口说刺不穿的盾”。“于物无不陷”表示矛能刺穿任何东西，“物莫能陷也”表示没有东西能刺穿盾。矛若能刺穿任何东西，就也能刺穿这面盾，与楚人关于盾的夸口相矛盾。","knowledge_point":"情节分析","options":["矛能刺穿任何东西，也包括楚人夸口说刺不穿的盾。","矛只能刺穿柔软的东西，所以不能刺穿盾。","盾和矛都不能用于战斗，因此两句话没有冲突。","盾能刺穿矛，所以楚人的两种夸口都成立。"],"question":"《自相矛盾》中，楚人既夸矛“于物无不陷”，又夸盾“物莫能陷也”。这两句话为什么互相冲突？","score":5,"type":"choice","id":66},{"answer":"孙膑观察到双方马匹分上、中、下三等，安排田忌以下等马对齐威王的上等马，再以自己的上等马和中等马分别对对方中等马和下等马，最终赢两场。","difficulty":4,"explanation":"答案是“孙膑观察到双方马匹分上、中、下三等，安排田忌以下等马对齐威王的上等马，再以自己的上等马和中等马分别对对方中等马和下等马，最终赢两场”。先让田忌的下等马对齐威王的上等马，输掉一场；再让田忌的上等马对中等马、中等马对下等马，赢得两场。改变出场对应关系，才使田忌三场比赛赢两场。","knowledge_point":"情节分析","options":["孙膑观察到双方马匹分上、中、下三等，安排田忌以下等马对齐威王的上等马，再以自己的上等马和中等马分别对对方中等马和下等马，最终赢两场。","孙膑让田忌每一场都用上等马比赛，因为上等马一定能胜过对方所有等级的马。","孙膑让田忌三场都使用下等马，齐威王看到后主动认输。","孙膑让田忌改变马的等级，使每匹马在比赛中都变得更快。"],"question":"《田忌赛马》中，哪项最能说明孙膑根据双方马匹等级安排出场顺序的思路？","score":5,"type":"choice","id":67},{"answer":"对","difficulty":2,"explanation":"答案是“对”。题干明确给出：船长下令孩子跳水以后，水手才在甲板上张开大衣接应。因此，水手张开大衣发生在船长下令之后，不是在下令以前。","knowledge_point":"情节分析","options":[],"question":"题目给出：船长下令孩子跳水以后，水手才在甲板上张开大衣接应。判断：水手张开大衣接应发生在船长下令之后。____","score":5,"type":"true_false","id":68},{"answer":"队员先停下观察并核对地图上标出的路线，再用指南针确认方向，沿确认的路线前往营地。","difficulty":4,"explanation":"答案是“队员先停下观察并核对地图上标出的路线，再用指南针确认方向，沿确认的路线前往营地”。题目说明地图标有通往营地的路线，队员也有指南针。核对地图可以确认路线，指南针可以帮助辨认方向；沿确认的路线前进，写清了装备怎样帮助队员应对迷路。","knowledge_point":"情节分析","options":["队员先停下观察并核对地图上标出的路线，再用指南针确认方向，沿确认的路线前往营地。","队员把地图和指南针收起来，等待雾散，后来正好到了营地。","队员用指南针查看营地里有多少人，再用地图判断天气。","队员把地图留在原地，只凭猜测随意选方向，碰巧走到营地。"],"question":"队员在雾中迷路。手边的地图标有通往营地的路线，队员也有指南针。哪项最能写清他们怎样利用装备应对困难？","score":5,"type":"choice","id":69}],"knowledge":{"common_mistakes":["把《自相矛盾》中的“陷”理解成掉进陷阱；在“于物无不陷也”中，“陷”指刺穿。","只用“聪明”或“勇敢”评价人物，却不联系人物掌握的情况、采取的行动和行动结果。","分析《田忌赛马》时只说孙膑改变了出场顺序，却不说明马匹等级如何对应、怎样赢得两场。","写探险故事时只罗列装备，没有交代装备怎样帮助解决困难；或让人物只靠巧合脱险。"],"core_concept":"情节分析要依据故事中的环境、行动、对话和结果，梳理事情怎样发生、人物掌握了什么情况、为什么采取某种行动，以及行动带来了什么结果。《自相矛盾》中，楚人一面夸盾坚固到没有东西能刺穿，一面夸矛锋利到没有东西刺不穿，两种夸口放在一起便互相冲突。分析《田忌赛马》《跳水》中的决策时，要把人物观察到的条件、采取的行动和结果联系起来。设计探险情节时，要让困难、应对办法和结果前后连贯，并说明工具如何发挥作用。","key_formula":"分析情节：发生了什么—人物掌握什么情况—怎样判断并行动—结果怎样。设计探险情节：环境与困难—可用工具或知识—具体应对—结果。例：队员发现路线标记模糊，先停下查看地图，再确认方向后继续行进。","point":"情节分析","tips":"先找出故事中的环境、行动、对话和结果，再说明它们之间的联系。推断人物决策时，区分人物掌握的条件、采取的行动和行动结果。设计探险情节时，检查困难是否具体、办法能否解决困难、装备是否实际发挥作用。"}},"chestSlot":null,"nextLessonId":"chinese-g5down-u6-kp12"}]

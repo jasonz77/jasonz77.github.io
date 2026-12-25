@@ -1,0 +1,106 @@
+{
+  "id": "english-g4up-u5-kp8",
+  "title": "餐具词汇辨析",
+  "bookId": "english-g4up",
+  "unitNumber": 5,
+  "unitTitle": "Dinner's ready",
+  "kpIndex": 7,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "a spoon",
+      "difficulty": 1,
+      "explanation": "喝汤通常用勺子，spoon 的意思是“勺子”。",
+      "knowledge_point": "餐具词汇辨析",
+      "options": [
+        "a fork",
+        "a knife",
+        "a spoon",
+        "chopsticks"
+      ],
+      "question": "I can use ___ for soup.",
+      "score": 5,
+      "type": "choice",
+      "id": 6
+    },
+    {
+      "answer": "a knife",
+      "difficulty": 1,
+      "explanation": "knife 是“刀”，通常用来切食物。",
+      "knowledge_point": "餐具词汇辨析",
+      "options": [
+        "a spoon",
+        "a knife",
+        "a fork",
+        "chopsticks"
+      ],
+      "question": "I can use ___ to cut meat.",
+      "score": 5,
+      "type": "choice",
+      "id": 61
+    },
+    {
+      "answer": "chopsticks",
+      "difficulty": 1,
+      "explanation": "chopsticks 是“筷子”，常用于夹取食物。",
+      "knowledge_point": "餐具词汇辨析",
+      "options": [
+        "a knife",
+        "a spoon",
+        "chopsticks",
+        "a fork"
+      ],
+      "question": "In China, many people use ___ to pick up food.",
+      "score": 5,
+      "type": "choice",
+      "id": 62
+    },
+    {
+      "answer": "fork",
+      "difficulty": 1,
+      "explanation": "fork 的意思是“叉子”，句意是“我用叉子吃蛋糕”。",
+      "knowledge_point": "餐具词汇辨析",
+      "options": [],
+      "question": "I eat cake with a ___.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 63
+    },
+    {
+      "answer": "勺子",
+      "difficulty": 1,
+      "explanation": "spoon 是“勺子”，常用来舀汤或吃其他食物。",
+      "knowledge_point": "餐具词汇辨析",
+      "options": [],
+      "question": "spoon 的中文意思是“___”。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 64
+    },
+    {
+      "answer": "False",
+      "difficulty": 1,
+      "explanation": "knife 是“刀”，不是“筷子”；“筷子”是 chopsticks。",
+      "knowledge_point": "餐具词汇辨析",
+      "options": [
+        "True",
+        "False"
+      ],
+      "question": "A knife means “筷子”.",
+      "score": 5,
+      "type": "true_false",
+      "id": 65
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 fork（叉子）和 spoon（勺子）混淆。",
+      "把 knife（刀）和 chopsticks（筷子）混淆。",
+      "不根据餐具的用途判断词义。"
+    ],
+    "core_concept": "认识常见餐具词汇，并根据餐具的形状和用途正确辨析：spoon 是勺子，fork 是叉子，knife 是刀，chopsticks 是筷子。",
+    "key_formula": "用餐具的常见搭配或用途判断：soup—spoon；cut food—knife；pick up food—fork 或 chopsticks。",
+    "point": "餐具词汇辨析",
+    "tips": "记忆时可以把单词和动作联系起来：用 spoon 舀汤，用 fork 叉食物，用 knife 切食物，用 chopsticks 夹食物。"
+  }
+}

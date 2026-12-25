@@ -1,0 +1,105 @@
+{
+  "id": "science-g1up-u2-kp14",
+  "title": "植物与人类关系",
+  "bookId": "science-g1up",
+  "unitNumber": 2,
+  "unitTitle": "校园里的植物",
+  "kpIndex": 13,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "茎（干）",
+      "difficulty": 2,
+      "explanation": "树木的茎干可以提供木材，用来修建木头房子。",
+      "knowledge_point": "植物与人类关系",
+      "options": [
+        "叶",
+        "茎（干）",
+        "根",
+        "花"
+      ],
+      "question": "修建木头房子主要用到了植物的哪个部位？",
+      "score": 5,
+      "type": "choice",
+      "id": 11
+    },
+    {
+      "answer": "棉花",
+      "difficulty": 1,
+      "explanation": "棉花是植物，棉纤维可以用来制作衣服。",
+      "knowledge_point": "植物与人类关系",
+      "options": [
+        "棉花",
+        "石头",
+        "沙子",
+        "玻璃"
+      ],
+      "question": "我们常穿的棉布衣服，主要来自哪种植物？",
+      "score": 5,
+      "type": "choice",
+      "id": 91
+    },
+    {
+      "answer": "根",
+      "difficulty": 1,
+      "explanation": "胡萝卜的根可以食用，是植物提供给人们的食物。",
+      "knowledge_point": "植物与人类关系",
+      "options": [
+        "根",
+        "花",
+        "果实",
+        "叶"
+      ],
+      "question": "我们吃的胡萝卜主要是植物的哪个部位？",
+      "score": 5,
+      "type": "choice",
+      "id": 92
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "米饭由稻谷加工而来，稻谷是水稻这种植物结出的果实。",
+      "knowledge_point": "植物与人类关系",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "米饭是由水稻这种植物提供的食物。",
+      "score": 5,
+      "type": "true_false",
+      "id": 93
+    },
+    {
+      "answer": "木材",
+      "difficulty": 1,
+      "explanation": "树木的茎干可以提供木材，人们能用木材制作桌椅等物品。",
+      "knowledge_point": "植物与人类关系",
+      "options": [],
+      "question": "树木的茎干可以为人们提供________，用来制作桌椅。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 94
+    },
+    {
+      "answer": "植物",
+      "difficulty": 2,
+      "explanation": "青蒿是一种植物，它可以作为药材，说明有些植物能为人类提供药用资源。",
+      "knowledge_point": "植物与人类关系",
+      "options": [],
+      "question": "青蒿属于________，有些植物可以作为药材。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 95
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为野外的植物都没有用处",
+      "混淆植物的部位，例如分不清根和茎"
+    ],
+    "core_concept": "植物与人类关系密切。人们可以利用植物的不同部位获取食物、材料和药材，也要爱护植物、合理利用资源。",
+    "key_formula": "人类生活 = 吃植物 + 住植物 + 穿植物 + 用植物",
+    "point": "植物与人类关系",
+    "tips": "许多药材来源于植物，例如青蒿。采摘或利用植物时要注意保护植物，不随意破坏野外植物。"
+  }
+}

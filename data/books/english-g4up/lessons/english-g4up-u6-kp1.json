@@ -1,0 +1,101 @@
+{
+  "id": "english-g4up-u6-kp1",
+  "title": "家庭成员与职业名称",
+  "bookId": "english-g4up",
+  "unitNumber": 6,
+  "unitTitle": "Meet my family!",
+  "kpIndex": 0,
+  "kpTotal": 22,
+  "questions": [
+    {
+      "answer": "grandfather",
+      "difficulty": 1,
+      "explanation": "grandfather 表示“祖父；外祖父”，是家庭成员名称。",
+      "knowledge_point": "家庭成员与职业名称",
+      "options": [
+        "grandfather",
+        "doctor",
+        "teacher",
+        "driver"
+      ],
+      "question": "Which word means “祖父；外祖父”?",
+      "score": 1,
+      "type": "choice",
+      "id": 24
+    },
+    {
+      "answer": "teacher",
+      "difficulty": 1,
+      "explanation": "teacher 表示“教师”，是职业名称。",
+      "knowledge_point": "家庭成员与职业名称",
+      "options": [
+        "sister",
+        "teacher",
+        "uncle",
+        "grandmother"
+      ],
+      "question": "Which word is a job?",
+      "score": 1,
+      "type": "choice",
+      "id": 25
+    },
+    {
+      "answer": "a",
+      "difficulty": 2,
+      "explanation": "doctor 以辅音音素开头，单数职业前用 a：a doctor。",
+      "knowledge_point": "家庭成员与职业名称",
+      "options": [],
+      "question": "My mother is ___ doctor.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 26
+    },
+    {
+      "answer": "What does your father do?",
+      "difficulty": 2,
+      "explanation": "询问某人的职业可以说“What does + 人 + do?”，your father 是第三人称单数，因此用 does。",
+      "knowledge_point": "家庭成员与职业名称",
+      "options": [],
+      "question": "根据回答补全问句：________? — He is a pilot.",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 27
+    },
+    {
+      "answer": "T",
+      "difficulty": 1,
+      "explanation": "sister 表示“姐妹”，属于家庭成员；nurse 表示“护士”，属于职业。",
+      "knowledge_point": "家庭成员与职业名称",
+      "options": [
+        "T",
+        "F"
+      ],
+      "question": "“Sister” is a family member, and “nurse” is a job.",
+      "score": 1,
+      "type": "true_false",
+      "id": 28
+    },
+    {
+      "answer": "an",
+      "difficulty": 2,
+      "explanation": "artist 以元音音素开头，单数职业前用 an：an artist。",
+      "knowledge_point": "家庭成员与职业名称",
+      "options": [],
+      "question": "My aunt is ___ artist.",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 29
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 family members（家庭成员）和 jobs（职业）混为一谈；如 mother 是家庭成员，teacher 是职业。",
+      "表示某人职业时，单数职业名词前通常要加 a 或 an，如 a doctor、an artist。",
+      "询问职业常用“What does he/she do?”，回答可用“He/She is a/an …”。"
+    ],
+    "core_concept": "学习常见家庭成员和职业名称，并能用简单句介绍家庭成员的职业。",
+    "key_formula": "What does he/she do? — He/She is a/an + 职业。",
+    "point": "家庭成员与职业名称",
+    "tips": "先认清家庭成员词汇，再记忆常见职业。介绍职业时注意单复数和冠词：a teacher、a nurse、an artist；问职业时，he/she 后用 does，回答时用 is。"
+  }
+}

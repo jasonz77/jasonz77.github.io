@@ -1,0 +1,89 @@
+{
+  "id": "english-g6up-u2-kp19",
+  "title": "句型转换",
+  "bookId": "english-g6up",
+  "unitNumber": 2,
+  "unitTitle": "Ways to go to school",
+  "kpIndex": 18,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "stop",
+      "difficulty": 2,
+      "explanation": "红灯时必须停下。句子表达“我们必须停下”，所以填stop。",
+      "knowledge_point": "句型转换",
+      "options": [],
+      "question": "Don't go at a red light. We must ___.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 18
+    },
+    {
+      "answer": "Does",
+      "difficulty": 2,
+      "explanation": "原句是一般现在时，主语Tom是第三人称单数。改为一般疑问句时用Does开头，动词go保持原形。",
+      "knowledge_point": "句型转换",
+      "options": [],
+      "question": "将句子改为一般疑问句：Tom goes to school by bus. ___ Tom ___ to school by bus?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 114
+    },
+    {
+      "answer": "She doesn't like apples.",
+      "difficulty": 2,
+      "explanation": "主语She是第三人称单数，否定句用doesn't；助动词后面的likes要改为动词原形like。",
+      "knowledge_point": "句型转换",
+      "options": [],
+      "question": "将句子改为否定句：She likes apples.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 115
+    },
+    {
+      "answer": "Can they swim?",
+      "difficulty": 2,
+      "explanation": "含有情态动词can的一般疑问句，把can放到主语they前面，其他部分不变。",
+      "knowledge_point": "句型转换",
+      "options": [],
+      "question": "将句子改为一般疑问句：They can swim.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 116
+    },
+    {
+      "answer": "He is not (isn't) a teacher.",
+      "difficulty": 2,
+      "explanation": "含be动词的否定句直接在be动词is后加not，也可以缩写为isn't。",
+      "knowledge_point": "句型转换",
+      "options": [],
+      "question": "将句子改为否定句：He is a teacher.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 117
+    },
+    {
+      "answer": "Open the window, please.",
+      "difficulty": 2,
+      "explanation": "祈使句用动词原形开头；please可放在句末，表示礼貌。",
+      "knowledge_point": "句型转换",
+      "options": [],
+      "question": "根据中文提示将句子改为祈使句：请打开窗户。___ the window, please.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 118
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "改写时只改动要求转换的部分，注意保留原句意思。",
+      "注意主语变化后，be动词或助动词也要相应变化。",
+      "一般疑问句要把助动词或be动词放到主语前；否定句要注意否定词的位置。",
+      "含有can、must等情态动词的句子，转换时通常保留情态动词。"
+    ],
+    "core_concept": "句型转换是按照要求改变句子的表达形式，同时保持原意。小学阶段常见的转换包括肯定句与否定句互换、陈述句与一般疑问句互换，以及肯定句与祈使句互换。",
+    "key_formula": "一般现在时：主语 + do/does + not + 动词原形；一般疑问句：Do/Does + 主语 + 动词原形？含be动词或情态动词时，将be动词或情态动词提前，并在否定句中加not。",
+    "point": "句型转换",
+    "tips": "先找句子的谓语：如果是be动词或情态动词，转换时通常直接调整它的位置或加not；如果是实义动词，一般现在时常借助do/does，过去时常借助did。借助助动词后，原来的实义动词要用原形。"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "english-g5down-u4-kp24",
+  "title": "序数词及其缩写",
+  "bookId": "english-g5down",
+  "unitNumber": 4,
+  "unitTitle": "When is the art show?",
+  "kpIndex": 23,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "A-3，B-1，C-2，D-4",
+      "difficulty": 2,
+      "explanation": "second—2nd，twentieth—20th，third—3rd，twelfth—12th。",
+      "knowledge_point": "序数词及其缩写",
+      "options": [
+        "second",
+        "twentieth",
+        "third",
+        "twelfth",
+        "20th",
+        "3rd",
+        "2nd",
+        "12th"
+      ],
+      "question": "将序数词单词与对应的数字缩写匹配。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 21
+    },
+    {
+      "answer": "first",
+      "difficulty": 1,
+      "explanation": "基数词 one 的序数词是 first，缩写为 1st。",
+      "knowledge_point": "序数词及其缩写",
+      "options": [],
+      "question": "请写出 one 的序数词。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 142
+    },
+    {
+      "answer": "3rd",
+      "difficulty": 1,
+      "explanation": "three 的序数词是 third，数字缩写为 3rd。",
+      "knowledge_point": "序数词及其缩写",
+      "options": [],
+      "question": "请写出 third 的数字缩写。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 143
+    },
+    {
+      "answer": "fifth",
+      "difficulty": 2,
+      "explanation": "five 变为序数词时，先将词尾 ve 变为 f，再加 th，写作 fifth。",
+      "knowledge_point": "序数词及其缩写",
+      "options": [],
+      "question": "请写出 five 的序数词。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 144
+    },
+    {
+      "answer": "A",
+      "difficulty": 2,
+      "explanation": "12 的序数词是 twelfth，缩写为 12th；12 结尾用 th，不用 nd。",
+      "knowledge_point": "序数词及其缩写",
+      "options": [
+        "A. 12th",
+        "B. 12nd",
+        "C. 12st"
+      ],
+      "question": "Which is the correct ordinal abbreviation for twelve?",
+      "score": 2,
+      "type": "choice",
+      "id": 145
+    },
+    {
+      "answer": "twentieth",
+      "difficulty": 3,
+      "explanation": "twenty 变为序数词时，去掉词尾 y，改为 ie，再加 th，写作 twentieth。",
+      "knowledge_point": "序数词及其缩写",
+      "options": [],
+      "question": "请写出 twenty 的序数词。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 146
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把序数词和基数词混淆：序数词表示顺序，基数词表示数量。",
+      "把序数词缩写中的字母写错；缩写要根据序数词末尾的两个字母确定，如 first—1st、second—2nd、third—3rd。",
+      "以 -ve 结尾的基数词变序数词时，通常先将 -ve 变为 -f，再加 -th，如 five—fifth、twelve—twelfth。",
+      "注意整十数的拼写变化：twenty 变为 twentieth，去掉词尾 y，改为 ie 再加 th。",
+      "表示日期时，通常使用序数词，如 May 1st。"
+    ],
+    "core_concept": "序数词表示人或事物的顺序，常译为“第几”。大多数序数词由基数词加 -th 构成，但 first、second、third 等有特殊形式。序数词常用数字加词尾字母缩写。",
+    "key_formula": "一般形式：基数词 + -th；特殊形式：one—first (1st), two—second (2nd), three—third (3rd)。数字缩写通常按序数词末尾字母写，如 4th、5th、21st、22nd、23rd、24th。",
+    "point": "序数词及其缩写",
+    "tips": "记住 first、second、third 及其缩写 1st、2nd、3rd。其他常见形式包括 fourth—4th、fifth—5th、eighth—8th、ninth—9th、twelfth—12th、twentieth—20th。带有 1、2、3 结尾的两位数通常分别用 st、nd、rd，但 11th、12th、13th 是例外。"
+  }
+}

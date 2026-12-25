@@ -1,0 +1,98 @@
+{
+  "id": "english-g3up-54-luke-u1-exam",
+  "title": "第 1 单元挑战",
+  "bookId": "english-g3up-54-luke",
+  "unitNumber": 1,
+  "unitTitle": "Unit 1 Greetings",
+  "kpIndex": 4,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "Danny",
+      "difficulty": 1,
+      "explanation": "“I'm Danny.”表示说话者介绍自己叫Danny；Hello是问候语，其他两个姓名没有出现在这句自我介绍中。",
+      "knowledge_point": "Lesson 1 Hello!",
+      "options": [
+        "Hello",
+        "Danny",
+        "Jenny",
+        "Li Ming"
+      ],
+      "question": "一个玩偶说：“Hello! I'm Danny.”它介绍的姓名是哪一个？",
+      "type": "choice",
+      "id": 19001,
+      "score": 10
+    },
+    {
+      "answer": "Good morning. → How are you? → Goodbye!",
+      "difficulty": 2,
+      "explanation": "题目要求依次完成早晨问候、询问近况、告别。只有这一项的三个表达与要求逐一对应。",
+      "knowledge_point": "Lesson 2 How are you?",
+      "options": [
+        "Goodbye! → How are you? → Good morning.",
+        "Good morning. → How are you? → Goodbye!",
+        "How are you? → Goodbye! → Good morning.",
+        "Good morning. → Goodbye! → How are you?"
+      ],
+      "question": "小林要依次完成“早晨问候—询问近况—告别”这三个交流任务，哪组表达的顺序正确？",
+      "type": "choice",
+      "id": 19002,
+      "score": 10
+    },
+    {
+      "answer": "Good afternoon, Miss Zhang.",
+      "difficulty": 2,
+      "explanation": "下午好用Good afternoon表示；直接称呼张老师时使用Miss Zhang。其他选项或时段不符，或姓名不符，或是在告别。",
+      "knowledge_point": "Lesson 3 Nice to meet you.",
+      "options": [
+        "Good morning, Miss Zhang.",
+        "Good afternoon, Jenny.",
+        "Goodbye, Miss Zhang.",
+        "Good afternoon, Miss Zhang."
+      ],
+      "question": "下午，小林见到张老师，要说“下午好，张老师”。哪一句准确表达这个意思？",
+      "type": "choice",
+      "id": 19003,
+      "score": 10
+    },
+    {
+      "answer": "先向Danny问好，再介绍自己叫Liu Yubin",
+      "difficulty": 2,
+      "explanation": "Hi, Danny.是在向Danny问好；I'm Liu Yubin.是在介绍说话者自己的姓名，不是在介绍Danny的姓名。",
+      "knowledge_point": "Lesson 4 Again, please!",
+      "options": [
+        "先介绍自己叫Danny，再向Liu Yubin问好",
+        "先向Danny告别，再介绍自己叫Liu Yubin",
+        "先向Danny问好，再介绍自己叫Liu Yubin",
+        "先询问Danny的近况，再表示感谢"
+      ],
+      "question": "姓名卡交流中，一个角色说：“Hi, Danny. I'm Liu Yubin.”这两句话依次表达什么？",
+      "type": "choice",
+      "id": 19004,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "Good morning.表示早上好；Good afternoon.表示下午好。两个表达对应的时段不同。",
+      "knowledge_point": "Lesson 3 Nice to meet you.",
+      "options": [],
+      "question": "判断正误：“Good morning.”和“Good afternoon.”都表示“下午好”。",
+      "type": "true_false",
+      "id": 19005,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "这段对话先询问近况，再回答并致谢、反问，最后回答反问，问答衔接正确。",
+      "knowledge_point": "Lesson 4 Again, please!",
+      "options": [],
+      "question": "判断下面的近况交流是否衔接正确。甲：“How are you?”乙：“Fine, thank you. And you?”甲：“I'm fine. Thank you.”",
+      "type": "true_false",
+      "id": 19006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

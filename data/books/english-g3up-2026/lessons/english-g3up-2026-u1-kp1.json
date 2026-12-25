@@ -1,0 +1,113 @@
+{
+  "id": "english-g3up-2026-u1-kp1",
+  "title": "问候、自我介绍与询问姓名",
+  "bookId": "english-g3up-2026",
+  "unitNumber": 1,
+  "unitTitle": "Making friends",
+  "kpIndex": 0,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "Hello!",
+      "difficulty": 1,
+      "explanation": "“Hello!”表示“你好！”，是常见的问候语。",
+      "knowledge_point": "问候、自我介绍与询问姓名",
+      "options": [
+        "I'm Mike.",
+        "Goodbye!",
+        "Hello!",
+        "What's your name?"
+      ],
+      "question": "哪项表示“你好！”？",
+      "type": "choice",
+      "id": 10001,
+      "score": 10
+    },
+    {
+      "answer": "My name is Amy.",
+      "difficulty": 1,
+      "explanation": "“My name is Amy.”表示“我的名字是Amy”，用于介绍自己的姓名。",
+      "knowledge_point": "问候、自我介绍与询问姓名",
+      "options": [
+        "What's your name?",
+        "My name is Amy.",
+        "Goodbye, Amy.",
+        "Nice to meet you too."
+      ],
+      "question": "你要介绍自己叫Amy，哪句话正确？",
+      "type": "choice",
+      "id": 10002,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "“What's your name?”表示“你叫什么名字？”，用于询问对方姓名。",
+      "knowledge_point": "问候、自我介绍与询问姓名",
+      "options": [],
+      "question": "判断：“What's your name?”可以用来询问别人的姓名。",
+      "type": "true_false",
+      "id": 10003,
+      "score": 10
+    },
+    {
+      "answer": "What's your name?",
+      "difficulty": 2,
+      "explanation": "询问新同学的名字，可以说“What's your name?”。",
+      "knowledge_point": "问候、自我介绍与询问姓名",
+      "options": [
+        "Nice to meet you too.",
+        "My name is Sam.",
+        "What's your name?",
+        "Hello, Sam."
+      ],
+      "question": "你已经向一位新同学问好，现在想问他的名字。你可以说什么？",
+      "type": "choice",
+      "id": 10004,
+      "score": 10
+    },
+    {
+      "answer": "Nice to meet you too.",
+      "difficulty": 1,
+      "explanation": "“Nice to meet you too.”表示“我也很高兴认识你”，是对前一句的恰当回应。",
+      "knowledge_point": "问候、自我介绍与询问姓名",
+      "options": [
+        "Goodbye.",
+        "My name is Lucy.",
+        "What's your name?",
+        "Nice to meet you too."
+      ],
+      "question": "选择表示“我也很高兴认识你”的回应。A: Nice to meet you. B: ____",
+      "type": "choice",
+      "id": 10005,
+      "score": 10
+    },
+    {
+      "answer": "Hi! I'm Ben.",
+      "difficulty": 2,
+      "explanation": "“Hi!”用于问好，“I'm Ben.”用于介绍自己叫Ben，符合两个表达目的。",
+      "knowledge_point": "问候、自我介绍与询问姓名",
+      "options": [
+        "What's your name? Goodbye!",
+        "Nice to meet you too, Ben.",
+        "Hi! I'm Ben.",
+        "Hello, Ben!"
+      ],
+      "question": "你在学校遇见新同学，想先问好，再介绍自己叫Ben。哪项同时完成这两件事？",
+      "type": "choice",
+      "id": 10006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把“What's your name?”当成自我介绍；它是在询问对方姓名。",
+      "混淆“I'm ...”和“My name is ...”的结构，误说“My name Amy.”。",
+      "回应“Nice to meet you.”时，遗漏表示“也”的too。"
+    ],
+    "core_concept": "用Hello或Hi问候，用I'm ...或My name is ...介绍自己，用What's your name?询问姓名，并回应初次见面的问候。",
+    "key_formula": "Hello! / Hi! / I'm ... / My name is ... / What's your name? / Nice to meet you. — Nice to meet you too.",
+    "point": "问候、自我介绍与询问姓名",
+    "tips": "回答姓名时可以使用完整句，也可以直接说姓名；练习时注意区分询问姓名与介绍自己的表达。"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "id": "english-g4up-u3-kp16",
+  "title": "颜色词汇",
+  "bookId": "english-g4up",
+  "unitNumber": 3,
+  "unitTitle": "My friends",
+  "kpIndex": 15,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "white",
+      "difficulty": 1,
+      "explanation": "white表示“白色的”，用来描述shoes（鞋子）的颜色。",
+      "knowledge_point": "颜色词汇",
+      "options": [
+        "friendly",
+        "quiet",
+        "white",
+        "his"
+      ],
+      "question": "She has ______ shoes and a red bag.",
+      "score": 5,
+      "type": "choice",
+      "id": 13
+    },
+    {
+      "answer": "blue",
+      "difficulty": 1,
+      "explanation": "blue表示“蓝色的”。句子描述天空的颜色，所以填blue。",
+      "knowledge_point": "颜色词汇",
+      "options": [
+        "blue"
+      ],
+      "question": "The sky is ______.（天空是蓝色的。）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 102
+    },
+    {
+      "answer": "red",
+      "difficulty": 1,
+      "explanation": "red表示“红色的”，可以放在名词apple前描述苹果的颜色。",
+      "knowledge_point": "颜色词汇",
+      "options": [
+        "red"
+      ],
+      "question": "I have a ______ apple.（我有一个红苹果。）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 103
+    },
+    {
+      "answer": "正确",
+      "difficulty": 1,
+      "explanation": "green表示“绿色的”，green grass意为“绿草”。",
+      "knowledge_point": "颜色词汇",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "question": "“绿草”可以说成“green grass”。",
+      "score": 5,
+      "type": "true_false",
+      "id": 104
+    },
+    {
+      "answer": "black",
+      "difficulty": 2,
+      "explanation": "black表示“黑色的”。句子意思是“这只猫是黑色的”。",
+      "knowledge_point": "颜色词汇",
+      "options": [
+        "black"
+      ],
+      "question": "The cat is ______.（这只猫是黑色的。）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 105
+    },
+    {
+      "answer": "yellow",
+      "difficulty": 2,
+      "explanation": "yellow表示“黄色的”。颜色词放在名词flower前，构成yellow flower（黄色的花）。",
+      "knowledge_point": "颜色词汇",
+      "options": [
+        "yellow"
+      ],
+      "question": "用英语写出“黄色的花”中表示颜色的词：______ flower。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 106
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把颜色词和表示性格、大小或所属关系的词混淆。",
+      "拼写相近的颜色词容易写错，如blue和black。",
+      "句子中表示颜色的词通常放在名词前，如a green apple。"
+    ],
+    "core_concept": "颜色词用来描述人或物的颜色。常见颜色词有 red（红色）、blue（蓝色）、yellow（黄色）、green（绿色）、black（黑色）、white（白色）、orange（橙色）、pink（粉色）、purple（紫色）和 brown（棕色）。",
+    "key_formula": "颜色词 + 名词：a red bag（一个红色的包）；名词 + be动词 + 颜色词：The bag is red.（这个包是红色的。）",
+    "point": "颜色词汇",
+    "tips": "看到物品图片或名称时，想一想它是什么颜色；描述物品时可说“a + 颜色词 + 名词”，回答颜色时可说“It is + 颜色词.”"
+  }
+}

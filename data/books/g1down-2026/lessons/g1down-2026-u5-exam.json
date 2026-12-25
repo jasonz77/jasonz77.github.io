@@ -1,0 +1,103 @@
+{
+  "id": "g1down-2026-u5-exam",
+  "title": "第 5 单元挑战",
+  "bookId": "g1down-2026",
+  "unitNumber": 5,
+  "unitTitle": "100以内的笔算加、减法",
+  "kpIndex": 5,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "64",
+      "difficulty": 1,
+      "explanation": "个位6加8得14，写4，向十位进1；十位5加1得6，结果是64。",
+      "knowledge_point": "两位数加一位数（进位）的笔算",
+      "options": [
+        "74",
+        "62",
+        "54",
+        "64"
+      ],
+      "question": "用竖式计算：56＋8＝？",
+      "type": "choice",
+      "id": 59001,
+      "score": 10
+    },
+    {
+      "answer": "25",
+      "difficulty": 1,
+      "explanation": "个位不够减，从十位退1。12减7得5，十位剩2，结果是25。",
+      "knowledge_point": "两位数减一位数（退位）的笔算",
+      "options": [
+        "45",
+        "15",
+        "35",
+        "25"
+      ],
+      "question": "用竖式计算：32－7＝？",
+      "type": "choice",
+      "id": 59002,
+      "score": 10
+    },
+    {
+      "answer": "81",
+      "difficulty": 2,
+      "explanation": "个位8加3得11，写1，向十位进1；十位4加3再加1得8，结果是81。",
+      "knowledge_point": "两位数加两位数（不进位、进位）的笔算",
+      "options": [
+        "72",
+        "91",
+        "81",
+        "71"
+      ],
+      "question": "用竖式计算：48＋33＝？",
+      "type": "choice",
+      "id": 59003,
+      "score": 10
+    },
+    {
+      "answer": "37",
+      "difficulty": 2,
+      "explanation": "个位不够减，从十位退1。12减5得7；十位剩5，5减2得3，结果是37。",
+      "knowledge_point": "两位数减两位数（不退位、退位）的笔算",
+      "options": [
+        "47",
+        "27",
+        "39",
+        "37"
+      ],
+      "question": "用竖式计算：62－25＝？",
+      "type": "choice",
+      "id": 59004,
+      "score": 10
+    },
+    {
+      "answer": "63",
+      "difficulty": 2,
+      "explanation": "用竖式算45＋18：个位5加8得13，写3进1；十位4加1再加1得6。现在有63张。检查：63－18＝45。",
+      "knowledge_point": "用竖式解决加减计算问题并检查结果",
+      "options": [
+        "63",
+        "73",
+        "53",
+        "62"
+      ],
+      "question": "小明有45张贴纸，又得到18张。用竖式计算他现在有多少张贴纸，再用减法检查。",
+      "type": "choice",
+      "id": 59005,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "两天共读28＋34＝62页。62－34＝28，能得到第一天读的页数，检查正确。",
+      "knowledge_point": "用竖式解决加减计算问题并检查结果",
+      "options": [],
+      "question": "一本故事书有90页。小红第一天读28页，第二天读34页，算出两天共读62页。她用62－34＝28检查。这个检查正确吗？",
+      "type": "true_false",
+      "id": 59006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

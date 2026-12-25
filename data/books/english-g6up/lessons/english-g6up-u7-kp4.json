@@ -1,0 +1,98 @@
+{
+  "id": "english-g6up-u7-kp4",
+  "title": "交通出行句型理解",
+  "bookId": "english-g6up",
+  "unitNumber": 7,
+  "unitTitle": "Recycle & Summary",
+  "kpIndex": 3,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "get to 是固定短语，表示“到达某地”。",
+      "knowledge_point": "交通出行句型理解",
+      "options": [],
+      "question": "在句型“How can I get to the Fuxi Museum?”中，get to 意为“到达”。",
+      "score": 2,
+      "type": "true_false",
+      "id": 1
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "How can I get to...? 用来询问“我怎样才能到达……？”，所以应选择“怎样到达”。",
+      "knowledge_point": "交通出行句型理解",
+      "options": [
+        "A. 我什么时候离开博物馆？",
+        "B. 我怎样才能到达博物馆？",
+        "C. 博物馆里有什么？",
+        "D. 博物馆离这里远吗？"
+      ],
+      "question": "“How can I get to the museum?”是什么意思？",
+      "score": 2,
+      "type": "choice",
+      "id": 42
+    },
+    {
+      "answer": "by bus",
+      "difficulty": 1,
+      "explanation": "表示乘坐公共汽车时，常用 by bus。",
+      "knowledge_point": "交通出行句型理解",
+      "options": [],
+      "question": "补全句子：I go to school ______.（我乘公共汽车去上学。）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 43
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "“步行”常说 on foot，不说 by foot。",
+      "knowledge_point": "交通出行句型理解",
+      "options": [],
+      "question": "“我步行去公园”可以说“I go to the park on foot.”",
+      "score": 2,
+      "type": "true_false",
+      "id": 44
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "题目询问怎样到达图书馆，回答需要给出路线指引；Go straight and turn left. 表示“直走，然后向左转”。",
+      "knowledge_point": "交通出行句型理解",
+      "options": [
+        "A. It is a big library.",
+        "B. Go straight and turn left.",
+        "C. I like reading books.",
+        "D. It is Monday."
+      ],
+      "question": "—How can I get to the library? —______",
+      "score": 2,
+      "type": "choice",
+      "id": 45
+    },
+    {
+      "answer": "Turn right.",
+      "difficulty": 2,
+      "explanation": "“向右转”用 Turn right. 表达。",
+      "knowledge_point": "交通出行句型理解",
+      "options": [],
+      "question": "根据中文提示补全句子：______ at the crossing.（在十字路口向右转。）",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 46
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把 How can I get to...? 误解为“我怎样到达……？”，其实是在询问到达某地的方式或路线。",
+      "询问交通方式时，常用 by 加交通工具，如 by bus；但 on foot 表示“步行”，不说 by foot。",
+      "回答路线时，注意区分 turn left（向左转）和 turn right（向右转）。"
+    ],
+    "core_concept": "本课学习询问如何到达某地、询问交通方式，以及描述简单路线的常用句型。",
+    "key_formula": "询问路线：How can I get to + 地点? 回答：You can + 交通方式 / 路线指引.；询问交通方式：How do you go to + 地点? 回答：I go by + 交通工具. / I go on foot.",
+    "point": "交通出行句型理解",
+    "tips": "get to 表示“到达”；by bus/train/bike 表示“乘公共汽车/火车/自行车”；on foot 表示“步行”。指路时可以用 Go straight.（直走。）、Turn left/right.（向左/右转。）以及 It’s next to...（它在……旁边。）"
+  }
+}

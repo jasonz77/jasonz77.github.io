@@ -1,0 +1,113 @@
+{
+  "id": "english-g3up-2026-u6-kp2",
+  "title": "数量与价钱的生活应用",
+  "bookId": "english-g3up-2026",
+  "unitNumber": 6,
+  "unitTitle": "Useful numbers",
+  "kpIndex": 1,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "Two.",
+      "difficulty": 1,
+      "explanation": "题目给出2个苹果，因此用“Two.”回答。",
+      "knowledge_point": "数量与价钱的生活应用",
+      "options": [
+        "Two.",
+        "Three.",
+        "Four.",
+        "One."
+      ],
+      "question": "There are 2 apples. 应怎样回答“How many apples?”？",
+      "type": "choice",
+      "id": 60007,
+      "score": 10
+    },
+    {
+      "answer": "Five.",
+      "difficulty": 1,
+      "explanation": "2本书和3支铅笔共2＋3＝5件物品，数字5用英文five表达。",
+      "knowledge_point": "数量与价钱的生活应用",
+      "options": [
+        "Five.",
+        "Seven.",
+        "Four.",
+        "Six."
+      ],
+      "question": "There are 2 books and 3 pencils. How many things are there in all?",
+      "type": "choice",
+      "id": 60008,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "标价¥7表示价格为7元，可以用“Seven yuan.”表达。",
+      "knowledge_point": "数量与价钱的生活应用",
+      "options": [],
+      "question": "一袋香蕉的标价是¥7，可以用“Seven yuan.”表示这袋香蕉的价钱。",
+      "type": "true_false",
+      "id": 60009,
+      "score": 10
+    },
+    {
+      "answer": "Four yuan.",
+      "difficulty": 2,
+      "explanation": "10－6＝4，应找回4元，英文为four yuan。",
+      "knowledge_point": "数量与价钱的生活应用",
+      "options": [
+        "Four yuan.",
+        "Two yuan.",
+        "Ten yuan.",
+        "Six yuan."
+      ],
+      "question": "A toy is six yuan. You pay ten yuan. 应用哪个英文短语表示应找回的钱？",
+      "type": "choice",
+      "id": 60010,
+      "score": 10
+    },
+    {
+      "answer": "eight",
+      "difficulty": 2,
+      "explanation": "没有优惠，两本书共4＋4＝8元，数字8用英文eight表达。",
+      "knowledge_point": "数量与价钱的生活应用",
+      "options": [
+        "four",
+        "eight",
+        "six",
+        "two"
+      ],
+      "question": "One book is four yuan. Two books are ____ yuan. 没有优惠，应选哪个英文数字？",
+      "type": "choice",
+      "id": 60011,
+      "score": 10
+    },
+    {
+      "answer": "three",
+      "difficulty": 2,
+      "explanation": "1个橙子、1个苹果和1根香蕉合计1+1+1=3个水果，英文为three。",
+      "knowledge_point": "数量与价钱的生活应用",
+      "options": [
+        "two",
+        "three",
+        "four",
+        "one"
+      ],
+      "question": "There is one orange, one apple and one banana. How many pieces of fruit are there?",
+      "type": "choice",
+      "id": 60012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把询问数量的“How many...?”与价钱信息混淆。",
+      "算对数量或价钱后，选错对应的英文数字或价钱短语。",
+      "计算找零时把付款金额与商品价格的相减顺序弄反。"
+    ],
+    "core_concept": "用“How many...?”询问数量，理解用yuan表示的简单价钱，并在10以内解决数量合计、总价和找零问题。yuan在这些价钱表达中不加-s。",
+    "key_formula": "总数量＝各部分数量相加；总价＝各件商品价格相加；找零＝付款金额－商品总价。",
+    "point": "数量与价钱的生活应用",
+    "tips": "先确认题目问数量还是价钱，再计算；选出能表达结果的英文数字或价钱短语。"
+  }
+}

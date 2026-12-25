@@ -1,0 +1,103 @@
+{
+  "id": "english-g5down-54-luke-u7-exam",
+  "title": "第 7 单元挑战",
+  "bookId": "english-g5down-54-luke",
+  "unitNumber": 7,
+  "unitTitle": "Review",
+  "kpIndex": 7,
+  "kpTotal": 7,
+  "questions": [
+    {
+      "answer": "photo",
+      "difficulty": 2,
+      "explanation": "photo的重音在第一音节；today、enjoy和behind的重音都在第二音节。",
+      "knowledge_point": "Review：语音与听力",
+      "options": [
+        "today",
+        "enjoy",
+        "photo",
+        "behind"
+      ],
+      "question": "下面哪个单词的主要重音在第一音节？",
+      "type": "choice",
+      "id": 79001,
+      "score": 10
+    },
+    {
+      "answer": "There are two birds in the tree.",
+      "difficulty": 2,
+      "explanation": "两只鸟用复数two birds，存在句使用There are；in the tree表示鸟在树上。",
+      "knowledge_point": "Review：规则与场景描述",
+      "options": [
+        "There is two birds in the tree.",
+        "There are two birds in the tree.",
+        "There is a birds in the tree.",
+        "There are two bird in the tree."
+      ],
+      "question": "一棵树上有两只鸟。选择语法正确且符合这一场景的完整描述。",
+      "type": "choice",
+      "id": 79002,
+      "score": 10
+    },
+    {
+      "answer": "You should eat vegetables every day.",
+      "difficulty": 2,
+      "explanation": "题目明确要求鼓励每天吃蔬菜，只有should eat表达这一建议且结构正确。",
+      "knowledge_point": "Review：健康调查",
+      "options": [
+        "You shouldn't eat vegetables every day.",
+        "You should eat vegetables every day.",
+        "You should eating vegetables every day.",
+        "You should eats vegetables every day."
+      ],
+      "question": "调查发现，一名虚构学生从不吃蔬菜。请选择语法正确、鼓励他每天吃蔬菜的建议。",
+      "type": "choice",
+      "id": 79003,
+      "score": 10
+    },
+    {
+      "answer": "From July 16 to July 22.",
+      "difficulty": 1,
+      "explanation": "日期范围用from起始日期to结束日期表达；题目给定的是7月16日至22日。",
+      "knowledge_point": "Review：暑期计划",
+      "options": [
+        "On July 6.",
+        "From July 16 to July 22.",
+        "From July 22 to July 26.",
+        "At 8:00."
+      ],
+      "question": "Ben的绘画课计划从7月16日开始，到7月22日结束。回答“When are you going to take painting classes?”时，哪项符合安排？",
+      "type": "choice",
+      "id": 79004,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "这句话由Mother Frog说出，表示青蛙妈妈认出了自己的孩子，并非拒绝小蝌蚪。",
+      "knowledge_point": "Review：故事阅读",
+      "options": [],
+      "question": "判断正误：故事结尾写道：“‘Oh, my dear babies!’ Mother Frog says happily.”这说明青蛙妈妈不承认小蝌蚪是自己的孩子。",
+      "type": "true_false",
+      "id": 79005,
+      "score": 10
+    },
+    {
+      "answer": "She visited her grandparents.",
+      "difficulty": 2,
+      "explanation": "last winter holiday询问过去经历，题目给定visited her grandparents；其余选项是未来计划、日常习惯或正在进行的动作。",
+      "knowledge_point": "Review：假期回顾与展望",
+      "options": [
+        "She will visit her grandparents.",
+        "She visits her grandparents every week.",
+        "She is visiting her grandparents now.",
+        "She visited her grandparents."
+      ],
+      "question": "假期记录写道：“Last winter holiday, May visited her grandparents.”根据这条记录，选择“What did May do last winter holiday?”的正确回答。",
+      "type": "choice",
+      "id": 79006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

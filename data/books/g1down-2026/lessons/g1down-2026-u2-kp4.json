@@ -1,0 +1,102 @@
+{
+  "id": "g1down-2026-u2-kp4",
+  "title": "想加算减及加减法之间的联系",
+  "bookId": "g1down-2026",
+  "unitNumber": 2,
+  "unitTitle": "20以内的退位减法",
+  "kpIndex": 3,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "8",
+      "difficulty": 1,
+      "explanation": "想4加几等于12。4＋8＝12，所以12－4＝8。",
+      "knowledge_point": "想加算减及加减法之间的联系",
+      "options": [],
+      "question": "算12－4时，想“4加几等于12”。12－4＝？",
+      "type": "calculation",
+      "id": 20019,
+      "score": 10
+    },
+    {
+      "answer": "8＋7＝15",
+      "difficulty": 1,
+      "explanation": "计算15－8，要想8加几等于15。8＋7＝15，所以差是7。",
+      "knowledge_point": "想加算减及加减法之间的联系",
+      "options": [
+        "8＋6＝14",
+        "8＋7＝15",
+        "8＋5＝13",
+        "8＋8＝16"
+      ],
+      "question": "用想加算减的方法求15－8，下面哪道加法算式能直接帮忙？",
+      "type": "choice",
+      "id": 20020,
+      "score": 10
+    },
+    {
+      "answer": "5",
+      "difficulty": 2,
+      "explanation": "已经放入7个，要放满12个，想7加几等于12。7＋5＝12，还能放5个。",
+      "knowledge_point": "想加算减及加减法之间的联系",
+      "options": [],
+      "question": "盒子最多装12个球，已经装了7个。想“7加几等于12”，还能装几个球？",
+      "type": "calculation",
+      "id": 20021,
+      "score": 10
+    },
+    {
+      "answer": "14－6＝8",
+      "difficulty": 2,
+      "explanation": "6和8合起来是14。从14中去掉6，剩下8。",
+      "knowledge_point": "想加算减及加减法之间的联系",
+      "options": [
+        "14－8＝8",
+        "14－8＝7",
+        "14－6＝8",
+        "14－6＝6"
+      ],
+      "question": "已知6＋8＝14。下面哪道减法算式与它相联系，而且正确？",
+      "type": "choice",
+      "id": 20022,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "3＋8＝11说明11－3＝8，差应是缺少的加数8，不是3。",
+      "knowledge_point": "想加算减及加减法之间的联系",
+      "options": [],
+      "question": "判断：因为3＋8＝11，所以用想加算减算11－3，得数是3。",
+      "type": "true_false",
+      "id": 20023,
+      "score": 10
+    },
+    {
+      "answer": "9",
+      "difficulty": 2,
+      "explanation": "全部分完，要想7加几等于16。7＋9＝16，小林分到9张。",
+      "knowledge_point": "想加算减及加减法之间的联系",
+      "options": [
+        "10",
+        "9",
+        "8",
+        "7"
+      ],
+      "question": "16张卡片全部分给小雨和小林。小雨分到7张。用想加算减的方法算，小林分到几张？",
+      "type": "choice",
+      "id": 20024,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "没有想清“减数加几等于被减数”，就随意相加。",
+      "把加法算式中的总数当成减法的减数。"
+    ],
+    "core_concept": "计算减法时，可以想减数加几等于被减数，缺少的加数就是差。一道加法算式可以帮助算出相关的减法算式。",
+    "key_formula": "8＋6＝14；14－8＝6；14－6＝8",
+    "point": "想加算减及加减法之间的联系",
+    "tips": "想加算减是在求差；加法检验是在算出差后检查结果。"
+  }
+}

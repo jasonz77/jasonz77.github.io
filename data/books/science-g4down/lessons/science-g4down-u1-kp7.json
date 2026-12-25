@@ -1,0 +1,96 @@
+{
+  "id": "science-g4down-u1-kp7",
+  "title": "叶的功能",
+  "bookId": "science-g4down",
+  "unitNumber": 1,
+  "unitTitle": "植物的生长变化",
+  "kpIndex": 6,
+  "kpTotal": 25,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "叶片是植物进行光合作用和蒸腾作用的主要器官，因此这句话正确。",
+      "knowledge_point": "叶的功能",
+      "options": [],
+      "question": "植物的叶具有进行光合作用和蒸腾作用的功能。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "制造养料",
+      "difficulty": 1,
+      "explanation": "植物的叶在阳光下进行光合作用，制造植物生长所需的养料。",
+      "knowledge_point": "叶的功能",
+      "options": [],
+      "question": "植物的叶通过光合作用为植物________。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 59
+    },
+    {
+      "answer": "蒸腾作用",
+      "difficulty": 1,
+      "explanation": "植物体内的部分水分通过叶片散失到空气中，这种现象叫蒸腾作用。",
+      "knowledge_point": "叶的功能",
+      "options": [],
+      "question": "植物体内的部分水分通过叶片散失到空气中，这种现象叫作________。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 60
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "光合作用能帮助植物制造养料；吸收水分是根的主要功能，固定植物的是根。",
+      "knowledge_point": "叶的功能",
+      "options": [
+        "A. 固定植物",
+        "B. 制造养料",
+        "C. 吸收水分"
+      ],
+      "question": "植物的叶进行光合作用，主要是为了什么？",
+      "score": 2,
+      "type": "choice",
+      "id": 61
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "叶在阳光下利用水和空气中的二氧化碳进行光合作用，制造养料，并释放氧气。",
+      "knowledge_point": "叶的功能",
+      "options": [
+        "A. 只吸收土壤中的矿物质",
+        "B. 利用水和二氧化碳制造养料",
+        "C. 把养料变成根"
+      ],
+      "question": "关于叶的光合作用，下列说法正确的是哪一项？",
+      "score": 2,
+      "type": "choice",
+      "id": 62
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "蒸腾作用会使植物体内的部分水分通过叶片散失到空气中，但这并不表示植物不需要水。",
+      "knowledge_point": "叶的功能",
+      "options": [],
+      "question": "植物的叶会通过蒸腾作用把部分水分散失到空气中。",
+      "score": 2,
+      "type": "true_false",
+      "id": 63
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为叶只负责制造养料，忽略叶还能进行蒸腾作用。",
+      "认为植物吸收的水分都会留在体内，其实一部分水分会通过叶片蒸散到空气中。",
+      "认为植物的光合作用只需要阳光，忽略了水和空气中的二氧化碳等条件。"
+    ],
+    "core_concept": "叶是植物的重要器官。叶片能在阳光下利用水和空气中的二氧化碳制造养料；叶还会通过蒸腾作用散失水分。",
+    "key_formula": "光合作用：水＋二氧化碳＋阳光 → 养料＋氧气",
+    "point": "叶的功能",
+    "tips": "观察植物叶片时，可以想一想：叶片怎样帮助植物获得养料？植物吸收的水分又有一部分去了哪里？注意光合作用和蒸腾作用是不同的过程。"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "science-g1up-u2-kp5",
+  "title": "植物的生活需求",
+  "bookId": "science-g1up",
+  "unitNumber": 2,
+  "unitTitle": "校园里的植物",
+  "kpIndex": 4,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "植物生长需要水分、阳光、空气等多种条件，不是只需要阳光。",
+      "knowledge_point": "植物的生活需求",
+      "options": [],
+      "question": "植物的生长只需要阳光，不需要水分。",
+      "score": 2,
+      "type": "true_false",
+      "id": 2
+    },
+    {
+      "answer": "水分",
+      "difficulty": 1,
+      "explanation": "植物需要水分才能正常生长，长期缺水可能会枯萎。",
+      "knowledge_point": "植物的生活需求",
+      "options": [],
+      "question": "植物生长需要阳光，也需要____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 47
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "植物和动物一样需要空气，植物生长还需要水分、阳光和适宜的温度等条件。",
+      "knowledge_point": "植物的生活需求",
+      "options": [],
+      "question": "判断：植物和动物一样，也需要空气。（对 / 错）",
+      "score": 2,
+      "type": "true_false",
+      "id": 48
+    },
+    {
+      "answer": "B",
+      "difficulty": 1,
+      "explanation": "植物需要水分，适量浇水有助于它生长；玩具和石头不能代替植物需要的水。",
+      "knowledge_point": "植物的生活需求",
+      "options": [
+        "A. 把玩具放在花盆里",
+        "B. 给植物适量浇水",
+        "C. 用石头代替水"
+      ],
+      "question": "怎样做能帮助家里的植物生长？",
+      "score": 2,
+      "type": "choice",
+      "id": 49
+    },
+    {
+      "answer": "阳光",
+      "difficulty": 1,
+      "explanation": "大多数植物需要阳光，放在能得到适量阳光的地方更有利于生长。",
+      "knowledge_point": "植物的生活需求",
+      "options": [],
+      "question": "大多数植物生长需要____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 50
+    },
+    {
+      "answer": "不一定。植物生长通常需要适宜的温度，不同植物适应的温度可能不同。",
+      "difficulty": 2,
+      "explanation": "环境太冷或太热都可能影响植物生长，但不同植物适合的温度并不完全相同。",
+      "knowledge_point": "植物的生活需求",
+      "options": [],
+      "question": "所有植物在任何温度下都能生长得很好。对吗？",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 51
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为植物只需要阳光，不需要水、空气或适宜的环境。",
+      "认为植物可以像动物一样自己移动到有水、有阳光的地方。"
+    ],
+    "core_concept": "植物生长需要水分、阳光、空气和适宜的温度等条件。不同植物对这些条件的需求可能有所不同。",
+    "key_formula": "植物生长需要：水分、阳光、空气和适宜的温度。",
+    "point": "植物的生活需求",
+    "tips": "观察植物时，可以留意它是否有水、能否照到阳光，以及周围环境是否适宜。照顾植物要适量浇水，不要长时间放在完全黑暗或过于寒冷的地方。"
+  }
+}

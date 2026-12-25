@@ -1,0 +1,98 @@
+{
+  "id": "g1down-54-qingdao-u4-kp5",
+  "title": "两位数减一位数（不退位）",
+  "bookId": "g1down-54-qingdao",
+  "unitNumber": 4,
+  "unitTitle": "四 绿色行动——100以内的加减法（一）",
+  "kpIndex": 4,
+  "kpTotal": 10,
+  "questions": [
+    {
+      "answer": "63",
+      "difficulty": 1,
+      "explanation": "先算8-5=3，再算60+3=63。",
+      "knowledge_point": "两位数减一位数（不退位）",
+      "options": [],
+      "question": "盒中有68支铅笔，拿走5支。还剩多少支？以支为单位，写整数。",
+      "type": "calculation",
+      "id": 40025,
+      "score": 10
+    },
+    {
+      "answer": "76",
+      "difficulty": 1,
+      "explanation": "9-3=6，70+6=76。",
+      "knowledge_point": "两位数减一位数（不退位）",
+      "options": [],
+      "question": "计算79-3，写出整数结果。",
+      "type": "calculation",
+      "id": 40026,
+      "score": 10
+    },
+    {
+      "answer": "52",
+      "difficulty": 1,
+      "explanation": "57-5=52。52正确；22、57、12都不是拿走5个后的数量。",
+      "knowledge_point": "两位数减一位数（不退位）",
+      "options": [
+        "22",
+        "57",
+        "12",
+        "52"
+      ],
+      "question": "一篮有57个苹果，拿走5个。还剩多少个？",
+      "type": "choice",
+      "id": 40027,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "个位4-2=2，十位不变，所以64-2=62。",
+      "knowledge_point": "两位数减一位数（不退位）",
+      "options": [],
+      "question": "判断：64-2=62。",
+      "type": "true_false",
+      "id": 40028,
+      "score": 10
+    },
+    {
+      "answer": "70",
+      "difficulty": 1,
+      "explanation": "5-5=0，原有7个十不变，结果是70。",
+      "knowledge_point": "两位数减一位数（不退位）",
+      "options": [],
+      "question": "树上有75只鸟，飞走5只。还剩多少只？以只为单位，写整数。",
+      "type": "calculation",
+      "id": 40029,
+      "score": 10
+    },
+    {
+      "answer": "78-4",
+      "difficulty": 2,
+      "explanation": "78-4=74，78-40=38，78+4=82，78+10=88。只有78-4的得数是74。",
+      "knowledge_point": "两位数减一位数（不退位）",
+      "options": [
+        "78-40",
+        "78+4",
+        "78+10",
+        "78-4"
+      ],
+      "question": "下面哪个算式的得数是74？",
+      "type": "choice",
+      "id": 40030,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把减去几个一错当成减去几个十。",
+      "个位够减，却把十位也减去1。",
+      "个位相减得0时漏写0，把整十数写成一位数。"
+    ],
+    "core_concept": "两位数减一位数，个位够减时，先用个位上的数减去这个一位数，再与原来的整十数合起来，十位不变。可以摆小棒或拨计数器理解。教材还安排了减整十数的对比：减整十数时，先减整十部分，个位不变。求拿走后剩多少、总数中某一部分是多少，都可以根据数量关系用减法。",
+    "key_formula": "个位够减时：先减个位，十位不变。",
+    "point": "两位数减一位数（不退位）",
+    "tips": "先看减去的是几个一还是几个十，再看个位够不够减。例如78-4=74，78-40=38。算完可把减去的数量加回去检查。"
+  }
+}

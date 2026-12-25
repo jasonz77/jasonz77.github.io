@@ -1,0 +1,98 @@
+{
+  "id": "g3up-54-qingdao-u7-kp1",
+  "title": "两位数乘10",
+  "bookId": "g3up-54-qingdao",
+  "unitNumber": 7,
+  "unitTitle": "七 美丽的街景——两位数乘两位数",
+  "kpIndex": 0,
+  "kpTotal": 10,
+  "questions": [
+    {
+      "answer": "240",
+      "difficulty": 1,
+      "explanation": "24×10表示24个十，24个十是240，所以共有240张彩纸。",
+      "knowledge_point": "两位数乘10",
+      "options": [],
+      "question": "24盒彩纸，每盒有10张，共有多少张彩纸？只写张数。",
+      "type": "calculation",
+      "id": 70001,
+      "score": 10
+    },
+    {
+      "answer": "560",
+      "difficulty": 1,
+      "explanation": "56×10是56个十，等于560。56没有乘10，506把0插错了位置，600也不是56个十。",
+      "knowledge_point": "两位数乘10",
+      "options": [
+        "600",
+        "506",
+        "56",
+        "560"
+      ],
+      "question": "56×10等于多少？",
+      "type": "choice",
+      "id": 70002,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "19个十是190，所以19×10=190。",
+      "knowledge_point": "两位数乘10",
+      "options": [],
+      "question": "判断：19×10=190。",
+      "type": "true_false",
+      "id": 70003,
+      "score": 10
+    },
+    {
+      "answer": "430",
+      "difficulty": 1,
+      "explanation": "43×10=430，所以10捆共有430根吸管。",
+      "knowledge_point": "两位数乘10",
+      "options": [],
+      "question": "一捆有43根吸管，10捆共有多少根？只写根数。",
+      "type": "calculation",
+      "id": 70004,
+      "score": 10
+    },
+    {
+      "answer": "82个十",
+      "difficulty": 2,
+      "explanation": "10×82=820，820是82个十。82个一是82，82加10是92，8个十和2个一合起来也是82。",
+      "knowledge_point": "两位数乘10",
+      "options": [
+        "82个十",
+        "82个一",
+        "82加10",
+        "8个十和2个一"
+      ],
+      "question": "10×82的结果可以表示为下面哪一项？",
+      "type": "choice",
+      "id": 70005,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "乘10后原数的数字都要向左移动一位，个位用0占位。68×10=680，不是608。",
+      "knowledge_point": "两位数乘10",
+      "options": [],
+      "question": "判断：计算68×10，可以在6和8之间添一个0，得到608。",
+      "type": "true_false",
+      "id": 70006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把乘10当成加10，例如把28×10算成38。",
+      "忘记在原数末尾添0，使积缩小为原来的两位数。",
+      "把0插在原数的两个数字中间，混淆数位。"
+    ],
+    "core_concept": "两位数乘10，就是求10个这样的两位数，也可以理解为求这个两位数表示的若干个十。例如28×10是28个十，等于280。乘10后，原数的个位数字移到十位，十位数字移到百位，个位用0占位，所以可以在原数末尾添一个0。10乘两位数也可以用相同的方法计算。根据每份数量和份数，可以用乘法求总数量。",
+    "key_formula": "两位数×10＝在这个两位数末尾添一个0所得的数",
+    "point": "两位数乘10",
+    "tips": "先说清是几个十，再口算；也可交换两个因数的位置检查。解决实际问题时先确定每份数量和份数。"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "english-g3up-u6-kp6",
+  "title": "日常用语",
+  "bookId": "english-g3up",
+  "unitNumber": 6,
+  "unitTitle": "Happy birthday!",
+  "kpIndex": 5,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "Happy birthday! 意为“生日快乐！”，可以用来祝别人生日快乐。",
+      "knowledge_point": "日常用语",
+      "options": [],
+      "question": "当你想祝别人生日快乐时，可以说“Happy birthday!”",
+      "score": 2,
+      "type": "true_false",
+      "id": 3
+    },
+    {
+      "answer": "A",
+      "difficulty": 1,
+      "explanation": "早上见到老师时，可以说 Good morning，意思是“早上好”。",
+      "knowledge_point": "日常用语",
+      "options": [
+        "Good morning.",
+        "Goodbye.",
+        "Thank you."
+      ],
+      "question": "早上见到老师，你可以说：",
+      "score": 2,
+      "type": "choice",
+      "id": 52
+    },
+    {
+      "answer": "Thank you.",
+      "difficulty": 1,
+      "explanation": "别人帮助你后，说 Thank you. 表示感谢。",
+      "knowledge_point": "日常用语",
+      "options": [],
+      "question": "别人帮你捡起了书，你可以说“__________.”",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 53
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "Goodbye! 意为“再见！”，可以用于分别时。",
+      "knowledge_point": "日常用语",
+      "options": [],
+      "question": "与朋友分别时，可以说“Goodbye!”",
+      "score": 2,
+      "type": "true_false",
+      "id": 54
+    },
+    {
+      "answer": "B",
+      "difficulty": 2,
+      "explanation": "听到别人说 Thank you，可以用 You're welcome. 回应，意思是“不客气”。",
+      "knowledge_point": "日常用语",
+      "options": [
+        "I'm sorry.",
+        "You're welcome.",
+        "Good night."
+      ],
+      "question": "别人对你说“Thank you.”，你可以回答：",
+      "score": 2,
+      "type": "choice",
+      "id": 55
+    },
+    {
+      "answer": "That's OK.",
+      "difficulty": 2,
+      "explanation": "别人说 I'm sorry 表示道歉；可以回答 That's OK，表示“没关系”。",
+      "knowledge_point": "日常用语",
+      "options": [],
+      "question": "朋友不小心碰到了你，并说“I'm sorry.”。你可以回答“__________.”",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 56
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "问候时要根据时间和场合选择合适的表达。",
+      "Thank you 用来表示感谢，回应感谢时可以说 You're welcome。",
+      "告别时常说 Goodbye 或 See you，而不是 Hello。"
+    ],
+    "core_concept": "日常用语是在生活中与他人问候、感谢、道别、道歉或表达祝愿时使用的简单英语表达。",
+    "key_formula": "问候：Hello!/Good morning.；感谢：Thank you.；回应感谢：You're welcome.；道别：Goodbye!/See you.；道歉：I'm sorry.；生日祝愿：Happy birthday!",
+    "point": "日常用语",
+    "tips": "先判断对话发生的场合，再选择合适的表达。看到别人帮助自己时可以说 Thank you；听到别人道歉时，可以说 That's OK；告别时可以说 Goodbye 或 See you."
+  }
+}

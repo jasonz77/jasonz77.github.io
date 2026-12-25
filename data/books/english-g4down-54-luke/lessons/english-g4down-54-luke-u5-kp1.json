@@ -1,0 +1,114 @@
+{
+  "id": "english-g4down-54-luke-u5-kp1",
+  "title": "Can I help you?",
+  "bookId": "english-g4down-54-luke",
+  "unitNumber": 5,
+  "unitTitle": "Unit 5 Shopping",
+  "kpIndex": 0,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "answer": "Can I help you?",
+      "difficulty": 1,
+      "explanation": "Can I help you?是店员主动询问顾客需求的表达；其余选项都是顾客可能使用的话。",
+      "knowledge_point": "Can I help you?",
+      "options": [
+        "Can I help you?",
+        "I’d like a ruler.",
+        "I’ll take it.",
+        "I want a toy car."
+      ],
+      "question": "顾客刚走进文具店，店员想主动询问“我能帮你吗？”，应选哪一句？",
+      "type": "choice",
+      "id": 50001,
+      "score": 10
+    },
+    {
+      "answer": "toy bus",
+      "difficulty": 1,
+      "explanation": "toy bus表示玩具公共汽车；toy car表示玩具小汽车。",
+      "knowledge_point": "Can I help you?",
+      "options": [
+        "pen",
+        "toy car",
+        "schoolbag",
+        "toy bus"
+      ],
+      "question": "小朋友要买一辆“玩具公共汽车”，对应的英语是哪一项？",
+      "type": "choice",
+      "id": 50002,
+      "score": 10
+    },
+    {
+      "answer": "cheap",
+      "difficulty": 1,
+      "explanation": "cheap表示“便宜的”；fast、big、blue分别表示快、大和蓝色。",
+      "knowledge_point": "Can I help you?",
+      "options": [
+        "cheap",
+        "fast",
+        "big",
+        "blue"
+      ],
+      "question": "介绍一件玩具“价格便宜”时，应使用哪个单词？",
+      "type": "choice",
+      "id": 50003,
+      "score": 10
+    },
+    {
+      "answer": "I’ll take it.",
+      "difficulty": 1,
+      "explanation": "I’ll take it.表示“我要买下它”。其他三项都没有表达决定购买。",
+      "knowledge_point": "Can I help you?",
+      "options": [
+        "I’ll take it.",
+        "Can I help you?",
+        "How about this one?",
+        "It’s too big."
+      ],
+      "question": "一位顾客选中了一支笔，想明确表示“我要买下它”，应说哪一句？",
+      "type": "choice",
+      "id": 50004,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "too big表示“太大”，所以拒绝它的原因是大小不合适。",
+      "knowledge_point": "Can I help you?",
+      "options": [],
+      "question": "顾客指着一辆玩具车说“It’s too big.”。判断正误：顾客认为这辆玩具车太大。",
+      "type": "true_false",
+      "id": 50005,
+      "score": 10
+    },
+    {
+      "answer": "How about this ruler? It’s nice and cheap.",
+      "difficulty": 2,
+      "explanation": "正确选项先推荐尺子，再评价它好看又便宜；其余选项的商品或评价不符合题意。",
+      "knowledge_point": "Can I help you?",
+      "options": [
+        "How about this ruler? It’s nice and cheap.",
+        "How about this pen? It’s nice and cheap.",
+        "How about this ruler? It’s too big.",
+        "I’d like a ruler."
+      ],
+      "question": "店员要推荐一把尺子，并说“它好看又便宜”，哪一句完整符合要求？",
+      "type": "choice",
+      "id": 50006,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "Can I help you?是店员询问顾客需要什么的常用表达，不是顾客说明购买需求的表达。",
+      "toy bus是玩具公共汽车，toy car是玩具小汽车，不能混用。",
+      "fast说明速度快，cheap说明价格便宜，big说明大小。",
+      "I’ll与We’ll的选择取决于谁作购买决定；it与them的选择取决于所指商品，不能把两组区别混为一谈。"
+    ],
+    "core_concept": "在玩具和文具选购中理解完整购物过程：店员用Can I help you?询问需求，顾客用I’d like…表达想要的商品，店员用How about…?推荐，顾客用I’ll take it.或We’ll take it.表示决定购买。理解toy、bus、car、fast、cheap及too big的意义。单元导入中的商品有无和价格问答先整体感知，后续小课再重点学习。",
+    "key_formula": "",
+    "point": "Can I help you?",
+    "tips": "先判断谁是店员、谁是顾客，再确定说话目的。可以换用不同玩具或文具练习，评价商品时分清大小、速度和价格。"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": "g3up-beishida-2026-u3-kp3",
+  "title": "节余多少钱",
+  "bookId": "g3up-beishida-2026",
+  "unitNumber": 3,
+  "unitTitle": "大数加与减（二）",
+  "kpIndex": 2,
+  "kpTotal": 5,
+  "questions": [
+    {
+      "type": "choice",
+      "question": "计算：870-247=？",
+      "options": [
+        "613",
+        "633",
+        "623",
+        "723"
+      ],
+      "answer": "623",
+      "explanation": "相同数位对齐相减，得623。",
+      "knowledge_point": "节余多少钱",
+      "difficulty": 1,
+      "score": 10,
+      "id": 30201
+    },
+    {
+      "type": "choice",
+      "question": "计算：866-214=？",
+      "options": [
+        "642",
+        "652",
+        "662",
+        "752"
+      ],
+      "answer": "652",
+      "explanation": "相同数位对齐相减，得652。",
+      "knowledge_point": "节余多少钱",
+      "difficulty": 1,
+      "score": 10,
+      "id": 30202
+    },
+    {
+      "type": "choice",
+      "question": "计算：786-158=？",
+      "options": [
+        "638",
+        "618",
+        "628",
+        "728"
+      ],
+      "answer": "628",
+      "explanation": "相同数位对齐相减，得628。",
+      "knowledge_point": "节余多少钱",
+      "difficulty": 1,
+      "score": 10,
+      "id": 30203
+    },
+    {
+      "type": "choice",
+      "question": "计算：338-206=？",
+      "options": [
+        "132",
+        "232",
+        "122",
+        "142"
+      ],
+      "answer": "132",
+      "explanation": "相同数位对齐相减，得132。",
+      "knowledge_point": "节余多少钱",
+      "difficulty": 1,
+      "score": 10,
+      "id": 30204
+    },
+    {
+      "type": "choice",
+      "question": "计算：707-160=？",
+      "options": [
+        "537",
+        "547",
+        "557",
+        "647"
+      ],
+      "answer": "547",
+      "explanation": "相同数位对齐相减，得547。",
+      "knowledge_point": "节余多少钱",
+      "difficulty": 1,
+      "score": 10,
+      "id": 30205
+    },
+    {
+      "type": "choice",
+      "question": "计算：815-211=？",
+      "options": [
+        "604",
+        "704",
+        "614",
+        "594"
+      ],
+      "answer": "604",
+      "explanation": "相同数位对齐相减，得604。",
+      "knowledge_point": "节余多少钱",
+      "difficulty": 1,
+      "score": 10,
+      "id": 30206
+    }
+  ],
+  "knowledge": {
+    "point": "节余多少钱",
+    "core_concept": "本课学习节余多少钱，结合教材情境理解方法并能解决简单问题。",
+    "key_formula": "见教材例题",
+    "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+    "common_mistakes": [
+      "没有读清题目条件就列式。",
+      "计算后忘记检查或写单位。"
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "g1up-54-qingdao-u8-kp9",
+  "title": "我都学会了吗",
+  "bookId": "g1up-54-qingdao",
+  "unitNumber": 8,
+  "unitTitle": "八 雪山乐园——总复习",
+  "kpIndex": 8,
+  "kpTotal": 10,
+  "questions": [
+    {
+      "answer": "3",
+      "difficulty": 1,
+      "explanation": "从队首数到小禾是第4个，去掉小禾自己，前面有3人。",
+      "knowledge_point": "我都学会了吗",
+      "options": [],
+      "question": "8名小朋友排成一队，从队首往后数，小禾排第4个。他前面有多少人？以人为单位填写数字。",
+      "type": "calculation",
+      "id": 80049,
+      "score": 10
+    },
+    {
+      "answer": "13",
+      "difficulty": 1,
+      "explanation": "把8凑成10，还要从5中取2，剩下3，所以8＋5＝13。",
+      "knowledge_point": "我都学会了吗",
+      "options": [],
+      "question": "计算8＋5，只填写数字。",
+      "type": "calculation",
+      "id": 80050,
+      "score": 10
+    },
+    {
+      "answer": "长方体",
+      "difficulty": 1,
+      "explanation": "模型有6个长方形平面，没有正方形面，也没有曲面，符合本课直观认识的长方体。",
+      "knowledge_point": "我都学会了吗",
+      "options": [
+        "圆柱",
+        "正方体",
+        "长方体",
+        "球"
+      ],
+      "question": "一个模型有6个平平的面，每个面都是长方形，且没有一个面是正方形，也没有弯曲的面。这个模型是什么形状？",
+      "type": "choice",
+      "id": 80051,
+      "score": 10
+    },
+    {
+      "answer": "10",
+      "difficulty": 2,
+      "explanation": "先算17－9＝8，再算8＋2＝10。",
+      "knowledge_point": "我都学会了吗",
+      "options": [],
+      "question": "按从左往右的顺序计算17－9＋2，只填写数字。",
+      "type": "calculation",
+      "id": 80052,
+      "score": 10
+    },
+    {
+      "answer": "松鼠",
+      "difficulty": 1,
+      "explanation": "鸡、鸭、鹅都是鸟，松鼠不是鸟，因此按这个标准松鼠不同类。",
+      "knowledge_point": "我都学会了吗",
+      "options": [
+        "鹅",
+        "松鼠",
+        "鸡",
+        "鸭"
+      ],
+      "question": "鸡、鸭、松鼠和鹅放在一起，按“是不是鸟”分类，哪一种不是鸟？",
+      "type": "choice",
+      "id": 80053,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 2,
+      "explanation": "送出后剩12－5＝7个，再捡到4个，最后有7＋4＝11个。",
+      "knowledge_point": "我都学会了吗",
+      "options": [],
+      "question": "判断：小禾原有12个贝壳，送出5个后又捡到4个，现在有11个贝壳。",
+      "type": "true_false",
+      "id": 80054,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把排第几个与前面有几个人混淆，忘记排到自己时也数了自己。",
+      "连续加减不按从左往右的顺序计算。",
+      "只看物品上的图案，不看物品整体的立体形状。",
+      "找不同类物品时没有说明共同的分类依据。",
+      "订正时只改答案，不检查读题、列式和计算的过程。"
+    ],
+    "core_concept": "综合回顾数量与顺序、20以内口算和连续加减、分类、长方体、正方体、圆柱和球，以及简单情境问题。排队时先确定从哪一端数；连续加减从左往右算；辨认立体图形要看整体形状。发现错误后，应说明错在哪里并重新检查。",
+    "key_formula": "",
+    "point": "我都学会了吗",
+    "tips": "排第几个包含自己，求前面人数时不包含自己。解决情境问题先说已知什么、求什么，再列式；计算后用点数、摆实物等方法检查。"
+  }
+}

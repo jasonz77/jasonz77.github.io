@@ -1,0 +1,88 @@
+{
+  "id": "g3down-54-qingdao-u3-exam",
+  "title": "第 3 单元挑战",
+  "bookId": "g3down-54-qingdao",
+  "unitNumber": 3,
+  "unitTitle": "三 走进天文馆——年、月、日",
+  "kpIndex": 10,
+  "kpTotal": 10,
+  "questions": [
+    {
+      "answer": "下午2时20分",
+      "difficulty": 1,
+      "explanation": "14－12＝2，分钟数不变，所以14:20是下午2时20分。",
+      "knowledge_point": "24时计时法",
+      "options": [
+        "上午2时20分",
+        "晚上10时20分",
+        "凌晨2时20分",
+        "下午2时20分"
+      ],
+      "question": "天文讲座在14:20开始。用普通计时法表示，开始时刻是哪一项？",
+      "type": "choice",
+      "id": 39001,
+      "score": 10
+    },
+    {
+      "answer": "96",
+      "difficulty": 1,
+      "explanation": "1日是24时，4日是4×24＝96时。",
+      "knowledge_point": "时间单位换算与年龄计算",
+      "options": [],
+      "question": "4日等于多少时？以时为单位填写准确的整数。",
+      "type": "calculation",
+      "id": 39002,
+      "score": 10
+    },
+    {
+      "answer": "120",
+      "difficulty": 2,
+      "explanation": "从8:40到10:40经过2小时，2×60＝120分。",
+      "knowledge_point": "经过时间的计算",
+      "options": [],
+      "question": "同一天，一场讲解8:40开始，10:40结束。经过多少分钟？以分钟为单位填写准确的整数。",
+      "type": "calculation",
+      "id": 39003,
+      "score": 10
+    },
+    {
+      "answer": "9",
+      "difficulty": 2,
+      "explanation": "从2017年11月8日到2026年11月8日完整经过2026－2017＝9年，正好满9岁。",
+      "knowledge_point": "时间单位换算与年龄计算",
+      "options": [],
+      "question": "小禾出生于2017年11月8日。到2026年11月8日，小禾满多少岁？以岁为单位填写准确的整数。",
+      "type": "calculation",
+      "id": 39004,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 2,
+      "explanation": "从6:10到18:10是12小时，再到18:20是10分，合计12小时10分。",
+      "knowledge_point": "日照时间调查",
+      "options": [],
+      "question": "某城市某日日出时刻为6:10，日落时刻为18:20。按日出到日落计算，这天的日照时间正好是12小时。这个说法对吗？",
+      "type": "true_false",
+      "id": 39005,
+      "score": 10
+    },
+    {
+      "answer": "第三季度和第四季度",
+      "difficulty": 2,
+      "explanation": "第二季度有30＋31＋30＝91天；第三季度有31＋31＋30＝92天；第四季度有31＋30＋31＝92天。第一季度在平年有90天，在闰年有91天。因此只有第三、第四季度符合条件。",
+      "knowledge_point": "季度与季度天数",
+      "options": [
+        "第一季度和第二季度",
+        "第二季度和第三季度",
+        "第三季度和第四季度",
+        "第一季度和第四季度"
+      ],
+      "question": "公历一年中，哪两个季度各有92天？",
+      "type": "choice",
+      "id": 39006,
+      "score": 10
+    }
+  ],
+  "knowledge": null
+}

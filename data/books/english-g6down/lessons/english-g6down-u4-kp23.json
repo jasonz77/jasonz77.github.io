@@ -1,0 +1,96 @@
+{
+  "id": "english-g6down-u4-kp23",
+  "title": "时态对比句型",
+  "bookId": "english-g6down",
+  "unitNumber": 4,
+  "unitTitle": "Unit 4 Then and now",
+  "kpIndex": 22,
+  "kpTotal": 24,
+  "questions": [
+    {
+      "answer": "There was no library.",
+      "difficulty": 2,
+      "explanation": "正确语序是 There was no library.，表示“以前没有图书馆”。There was 后接单数名词 library。",
+      "knowledge_point": "时态对比句型",
+      "options": [
+        "There was no library.",
+        "There no was library.",
+        "Was there library no."
+      ],
+      "question": "连词成句：(was, no, library, There)",
+      "score": 5,
+      "type": "choice",
+      "id": 22
+    },
+    {
+      "answer": "There were",
+      "difficulty": 1,
+      "explanation": "many books 是复数，描述过去存在时用 There were。",
+      "knowledge_point": "时态对比句型",
+      "options": [],
+      "question": "填空：There ___ many books in the old classroom before.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 135
+    },
+    {
+      "answer": "is",
+      "difficulty": 1,
+      "explanation": "now 表示现在；a park 是单数，因此用 is。",
+      "knowledge_point": "时态对比句型",
+      "options": [],
+      "question": "填空：There was a small shop here before, but now there ___ a park.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 136
+    },
+    {
+      "answer": "went",
+      "difficulty": 2,
+      "explanation": "yesterday 表示过去，go 的过去式是 went。",
+      "knowledge_point": "时态对比句型",
+      "options": [],
+      "question": "填空：I usually walk to school, but yesterday I ___ by bus.（go）",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 137
+    },
+    {
+      "answer": "A",
+      "difficulty": 2,
+      "explanation": "last year 表示过去，描述那时的状态用 was；now 表示现在，主语 I 对应 am。",
+      "knowledge_point": "时态对比句型",
+      "options": [
+        "A. I was ten last year, but now I am eleven.",
+        "B. I am ten last year, but now I was eleven.",
+        "C. I were ten last year, but now I is eleven."
+      ],
+      "question": "选择正确的句子。",
+      "score": 5,
+      "type": "choice",
+      "id": 138
+    },
+    {
+      "answer": "They played football yesterday, but they are playing basketball now.",
+      "difficulty": 3,
+      "explanation": "yesterday 表示过去，play 用过去式 played；now 表示正在进行的现在，使用 are playing。",
+      "knowledge_point": "时态对比句型",
+      "options": [],
+      "question": "用括号中动词的正确形式完成句子：They ___ (play) football yesterday, but they ___ (play) basketball now.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 139
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "一般过去时常与表示过去的时间词连用，如 yesterday、last week、two years ago。",
+      "There was 后接单数名词或不可数名词；There were 后接复数名词。",
+      "对比过去和现在时，要根据时间和句意选择正确时态，不要只看句型。"
+    ],
+    "core_concept": "时态对比句型用来描述过去与现在的情况。过去发生或存在的事情通常用一般过去时；现在的情况通常用一般现在时。常见对比表达包括“过去……，现在……”以及 There was/were ... but now there is/are ...。",
+    "key_formula": "过去：主语 + was/were 或动词过去式；现在：主语 + am/is/are 或动词原形（主语为第三人称单数时加 -s/-es）。对比句常用 but、now 连接。",
+    "point": "时态对比句型",
+    "tips": "先找出表示过去或现在的时间词，再判断句子描述的是过去还是现在；之后检查主语是单数还是复数，选择 was/were、is/are 或相应的动词形式。"
+  }
+}

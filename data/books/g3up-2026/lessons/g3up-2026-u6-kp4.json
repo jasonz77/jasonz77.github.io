@@ -1,0 +1,93 @@
+{
+  "id": "g3up-2026-u6-kp4",
+  "title": "把一组物品看作整体",
+  "bookId": "g3up-2026",
+  "unitNumber": 6,
+  "unitTitle": "分数的初步认识",
+  "kpIndex": 3,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "3",
+      "difficulty": 1,
+      "explanation": "9个圆片平均分成3份，每份有9÷3=3个。",
+      "knowledge_point": "把一组物品看作整体",
+      "options": [],
+      "question": "9个大小相同的圆片平均分成3份，每份有几个？",
+      "type": "calculation",
+      "id": 60019,
+      "score": 10
+    },
+    {
+      "answer": "4",
+      "difficulty": 1,
+      "explanation": "12个苹果平均分成3份，每份有12÷3=4个。",
+      "knowledge_point": "把一组物品看作整体",
+      "options": [],
+      "question": "12个苹果平均分成3份，每份有多少个？",
+      "type": "calculation",
+      "id": 60020,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "把这8个积木看作一个整体，平均分成4份，每份占整体的1/4，每份有2个积木。",
+      "knowledge_point": "把一组物品看作整体",
+      "options": [],
+      "question": "把8个相同的积木看作一个整体，平均分成4份，每份是整体的1/4。",
+      "type": "true_false",
+      "id": 60021,
+      "score": 10
+    },
+    {
+      "answer": "6",
+      "difficulty": 2,
+      "explanation": "15本练习本平均分成5份，每份15÷5=3本；取其中2份，共3×2=6本。",
+      "knowledge_point": "把一组物品看作整体",
+      "options": [],
+      "question": "15本练习本平均分成5份，取其中2份，有多少本？",
+      "type": "calculation",
+      "id": 60022,
+      "score": 10
+    },
+    {
+      "answer": "12",
+      "difficulty": 2,
+      "explanation": "16个球平均分成4份，每份16÷4=4个；取其中3份，共4×3=12个。",
+      "knowledge_point": "把一组物品看作整体",
+      "options": [],
+      "question": "16个球平均分成4份，取其中3份，有多少个球？",
+      "type": "calculation",
+      "id": 60023,
+      "score": 10
+    },
+    {
+      "answer": "4个",
+      "difficulty": 1,
+      "explanation": "20个橘子平均分成5份，每份20÷5=4个，这一份占整体的1/5。",
+      "knowledge_point": "把一组物品看作整体",
+      "options": [
+        "4个",
+        "5个",
+        "10个",
+        "2个"
+      ],
+      "question": "把20个橘子看作一个整体，取出它的1/5，取出了多少个橘子？",
+      "type": "choice",
+      "id": 60024,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把整体的物品总数直接当作分母，忽略题目实际平均分成的份数。",
+      "平均分组时没有保证每组物品的数量相同。",
+      "把每一份的数量误认为取几份后的总数量。"
+    ],
+    "core_concept": "把一组物品看作一个整体，按数量平均分成几份，每份占整体的几分之一；取其中几份，占整体的几分之几。",
+    "key_formula": "总数平均分成n份，每份数量=总数÷n；取其中m份的数量=(总数÷n)×m。本单元中总数能被n整除，且所取份数不超过总份数。",
+    "point": "把一组物品看作整体",
+    "tips": "先看整体平均分成几份，再算每份有多少，最后按所取份数计算。"
+  }
+}

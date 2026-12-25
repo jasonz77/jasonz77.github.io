@@ -1,0 +1,98 @@
+{
+  "id": "g3up-2026-u2-kp2",
+  "title": "含乘除和加减的混合运算",
+  "bookId": "g3up-2026",
+  "unitNumber": 2,
+  "unitTitle": "混合运算",
+  "kpIndex": 1,
+  "kpTotal": 4,
+  "questions": [
+    {
+      "answer": "先算乘法",
+      "difficulty": 1,
+      "explanation": "算式中既有加法又有乘法，应先算3×5＝15，再算8＋15＝23。",
+      "knowledge_point": "含乘除和加减的混合运算",
+      "options": [
+        "从左往右随意选",
+        "先算加法",
+        "先算乘法",
+        "先算减法"
+      ],
+      "question": "算式8＋3×5中，第一步应算什么？",
+      "type": "choice",
+      "id": 20007,
+      "score": 10
+    },
+    {
+      "answer": "30",
+      "difficulty": 1,
+      "explanation": "先算乘法：4×6＝24，再算加法：24＋6＝30。",
+      "knowledge_point": "含乘除和加减的混合运算",
+      "options": [],
+      "question": "计算：4×6＋6。",
+      "type": "calculation",
+      "id": 20008,
+      "score": 10
+    },
+    {
+      "answer": "16",
+      "difficulty": 1,
+      "explanation": "先算除法：40÷5＝8，再算加法：8＋8＝16。",
+      "knowledge_point": "含乘除和加减的混合运算",
+      "options": [],
+      "question": "计算：40÷5＋8。",
+      "type": "calculation",
+      "id": 20009,
+      "score": 10
+    },
+    {
+      "answer": "15",
+      "difficulty": 2,
+      "explanation": "先算乘法：3×7＝21，再算减法：36－21＝15。",
+      "knowledge_point": "含乘除和加减的混合运算",
+      "options": [],
+      "question": "计算：36－3×7。",
+      "type": "calculation",
+      "id": 20010,
+      "score": 10
+    },
+    {
+      "answer": "先算除法，再算减法",
+      "difficulty": 2,
+      "explanation": "先算24÷6＝4，再算70－4＝66。",
+      "knowledge_point": "含乘除和加减的混合运算",
+      "options": [
+        "从左往右依次计算",
+        "先算除法，再算减法",
+        "先算加法，再算除法",
+        "先算减法，再算除法"
+      ],
+      "question": "算式70－24÷6应按什么顺序计算？",
+      "type": "choice",
+      "id": 20011,
+      "score": 10
+    },
+    {
+      "answer": "14",
+      "difficulty": 3,
+      "explanation": "先算乘除法：3×4＝12，20÷5＝4；再按从左往右计算加减：12＋4－2＝16－2＝14。",
+      "knowledge_point": "含乘除和加减的混合运算",
+      "options": [],
+      "question": "计算：3×4＋20÷5－2。",
+      "type": "calculation",
+      "id": 20012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "没有判断运算种类，就一律从左往右计算。",
+      "先算加减法，再算乘除法。",
+      "计算乘除结果后忘记继续完成加减运算。"
+    ],
+    "core_concept": "没有括号时，既有乘、除法，又有加、减法的算式，要先算乘、除法，再算加、减法。",
+    "key_formula": "先乘除，后加减；同级运算从左往右。",
+    "point": "含乘除和加减的混合运算",
+    "tips": "先找出乘法或除法，算出结果后保留其余部分，再按顺序完成加减运算。"
+  }
+}

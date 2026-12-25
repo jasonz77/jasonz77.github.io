@@ -1,0 +1,94 @@
+{
+  "id": "english-g6down-u2-kp8",
+  "title": "疑问句结构",
+  "bookId": "english-g6down",
+  "unitNumber": 2,
+  "unitTitle": "Unit 2 Last weekend",
+  "kpIndex": 7,
+  "kpTotal": 26,
+  "questions": [
+    {
+      "answer": "错",
+      "difficulty": 3,
+      "explanation": "助动词 did 后面必须跟动词原形，应为 wash。正确句子是“Did you wash your clothes?”",
+      "knowledge_point": "疑问句结构",
+      "options": [],
+      "question": "在句子“Did you washed your clothes?”中，washed 的使用是正确的。",
+      "score": 2,
+      "type": "true_false",
+      "id": 5
+    },
+    {
+      "answer": "A",
+      "difficulty": 1,
+      "explanation": "主语 he 是第三人称单数，一般现在时的一般疑问句用 Does 开头，后面的实义动词 read 用原形。",
+      "knowledge_point": "疑问句结构",
+      "options": [
+        "Does he read books every day?",
+        "Do he reads books every day?",
+        "Does he reads books every day?",
+        "Is he read books every day?"
+      ],
+      "question": "选择正确的一般疑问句。",
+      "score": 2,
+      "type": "choice",
+      "id": 62
+    },
+    {
+      "answer": "Where do they play football?",
+      "difficulty": 2,
+      "explanation": "询问地点用 Where。原句是一般现在时，主语 they 前用 do，实义动词 play 保持原形。",
+      "knowledge_point": "疑问句结构",
+      "options": [],
+      "question": "用 Where 对画线部分提问：They play football in the park.（画线部分：in the park）",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 63
+    },
+    {
+      "answer": "Was",
+      "difficulty": 2,
+      "explanation": "句子中含有 be 动词 was，变成一般疑问句时将 was 提到主语前，不需要添加 did。",
+      "knowledge_point": "疑问句结构",
+      "options": [],
+      "question": "填入适当的词，使句子成为一般疑问句：_____ Lily at home yesterday?",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 64
+    },
+    {
+      "answer": "What",
+      "difficulty": 1,
+      "explanation": "询问“什么”用 What。句子询问物品，What 放在句首，后接一般疑问句“do you want?”。",
+      "knowledge_point": "疑问句结构",
+      "options": [],
+      "question": "填入疑问词：_____ do you want for lunch?",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 65
+    },
+    {
+      "answer": "Who broke the window?",
+      "difficulty": 3,
+      "explanation": "Who 在句中作主语，询问“谁”做了这件事，因此不需要在 Who 后添加 did，动词 broke 保持过去式。",
+      "knowledge_point": "疑问句结构",
+      "options": [],
+      "question": "对画线部分提问：Tom broke the window.（画线部分：Tom）",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 66
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "一般过去时的疑问句中，did 后面要用动词原形，不能再用过去式。",
+      "含有 be 动词的句子变一般疑问句时，将 be 动词提到主语前，不要再加 do、does 或 did。",
+      "特殊疑问句通常由“疑问词 + 一般疑问句”构成；疑问词作主语时，语序通常不倒装。",
+      "第三人称单数的一般现在时疑问句用 does，后面的实义动词用原形。"
+    ],
+    "core_concept": "疑问句主要包括一般疑问句和特殊疑问句。一般疑问句通常用 Yes 或 No 回答；特殊疑问句用疑问词询问具体信息。变疑问句时，要根据句子中的动词和时态选择正确的语序与助动词。",
+    "key_formula": "一般现在时：Do/Does + 主语 + 动词原形……？；一般过去时：Did + 主语 + 动词原形……？；含 be 动词：Be 动词 + 主语……？；特殊疑问句：疑问词 + 一般疑问句？（疑问词作主语时通常不倒装）",
+    "point": "疑问句结构",
+    "tips": "先找句子的动词：如果是 am、is、are、was、were，通常把它们移到主语前；如果是实义动词，则根据时态和主语选择 do、does 或 did，并把实义动词变回原形。需要询问具体信息时，再在句首加合适的疑问词，如 what、where、when、who、why 或 how。"
+  }
+}

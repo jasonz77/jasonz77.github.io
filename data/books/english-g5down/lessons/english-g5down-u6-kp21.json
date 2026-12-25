@@ -1,0 +1,88 @@
+{
+  "id": "english-g5down-u6-kp21",
+  "title": "代词",
+  "bookId": "english-g5down",
+  "unitNumber": 6,
+  "unitTitle": "Work quietly!",
+  "kpIndex": 20,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "he",
+      "difficulty": 2,
+      "explanation": "空格处是句子的主语，应使用人称代词主格。he作主语，与is搭配正确。",
+      "knowledge_point": "代词",
+      "options": [],
+      "question": "Is ________ (he) washing his clothes?",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 19
+    },
+    {
+      "answer": "She",
+      "difficulty": 1,
+      "explanation": "空格处是句子的主语，应使用主格she。句首单词首字母大写。",
+      "knowledge_point": "代词",
+      "options": [],
+      "question": "________ is my sister. (she)",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 124
+    },
+    {
+      "answer": "him",
+      "difficulty": 2,
+      "explanation": "空格位于动词like之后，作宾语，应使用宾格him。",
+      "knowledge_point": "代词",
+      "options": [],
+      "question": "I like ________ (he) very much.",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 125
+    },
+    {
+      "answer": "her",
+      "difficulty": 2,
+      "explanation": "空格后有名词bag，表示“她的包”，应使用形容词性物主代词her。",
+      "knowledge_point": "代词",
+      "options": [],
+      "question": "This is ________ bag. (she)",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 126
+    },
+    {
+      "answer": "mine",
+      "difficulty": 2,
+      "explanation": "空格后没有名词，表示“这本书是我的”，应使用名词性物主代词mine。",
+      "knowledge_point": "代词",
+      "options": [],
+      "question": "This book is ________. (I)",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 127
+    },
+    {
+      "answer": "They",
+      "difficulty": 2,
+      "explanation": "句子需要主语，后面的are提示主语应为复数。they是复数人称代词主格，句首首字母大写。",
+      "knowledge_point": "代词",
+      "options": [],
+      "question": "________ are my friends. (they)",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 128
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "主格作主语，如 I、he、she、we、they；宾格作动词或介词的宾语，如 me、him、her、us、them。",
+      "形容词性物主代词后面通常要接名词，如 my book；名词性物主代词后面不接名词，如 The book is mine。",
+      "he、she、it分别指代男性、女性和事物或动物；they可指代复数的人或物。"
+    ],
+    "core_concept": "代词可以代替名词，避免重复。小学阶段常见代词包括人称代词和物主代词。人称代词有主格和宾格：主格常作主语，宾格常作动词或介词的宾语。物主代词表示所属关系，分为形容词性物主代词和名词性物主代词。",
+    "key_formula": "主语位置：主格；动词或介词后：宾格。形容词性物主代词 + 名词；名词性物主代词单独使用。",
+    "point": "代词",
+    "tips": "做题时先找出句子中需要代替的人或物，再判断空格在句中的位置和作用：作主语选主格，作宾语选宾格；表示“谁的”时，注意空格后是否紧跟名词。"
+  }
+}

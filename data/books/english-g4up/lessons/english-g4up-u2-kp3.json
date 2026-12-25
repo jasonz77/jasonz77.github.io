@@ -1,0 +1,96 @@
+{
+  "id": "english-g4up-u2-kp3",
+  "title": "元音字母i在开音节中的发音",
+  "bookId": "english-g4up",
+  "unitNumber": 2,
+  "unitTitle": "My schoolbag",
+  "kpIndex": 2,
+  "kpTotal": 23,
+  "questions": [
+    {
+      "answer": "/aɪ/",
+      "difficulty": 1,
+      "explanation": "hi以元音字母i结尾，属于开音节，i读字母名称音 /aɪ/。",
+      "knowledge_point": "元音字母i在开音节中的发音",
+      "options": [],
+      "question": "单词 hi 中，字母 i 通常发什么音？",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 35
+    },
+    {
+      "answer": "time",
+      "difficulty": 1,
+      "explanation": "time中i后有一个辅音字母m，末尾e不发音，符合常见的“元音字母+辅音字母+不发音e”结构，i读 /aɪ/。",
+      "knowledge_point": "元音字母i在开音节中的发音",
+      "options": [
+        "sit",
+        "time",
+        "fish",
+        "milk"
+      ],
+      "question": "下列哪个单词中的字母 i 通常读 /aɪ/？",
+      "score": 1,
+      "type": "choice",
+      "id": 36
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "bike末尾的e不发音，i在“i+一个辅音字母+k+不发音e”的结构中通常读 /aɪ/。",
+      "knowledge_point": "元音字母i在开音节中的发音",
+      "options": [
+        "对",
+        "错"
+      ],
+      "question": "判断正误：bike 中的字母 i 通常读 /aɪ/。",
+      "score": 1,
+      "type": "true_false",
+      "id": 37
+    },
+    {
+      "answer": "sit",
+      "difficulty": 2,
+      "explanation": "sit是常见的闭音节单词，其中i通常读短音 /ɪ/，与开音节中的 /aɪ/ 不同。",
+      "knowledge_point": "元音字母i在开音节中的发音",
+      "options": [],
+      "question": "在 hi、time、sit 中，哪个单词里的 i 通常不读 /aɪ/？",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 38
+    },
+    {
+      "answer": "/aɪ/",
+      "difficulty": 2,
+      "explanation": "like中末尾e不发音，i后只有一个辅音字母k，i通常读 /aɪ/。",
+      "knowledge_point": "元音字母i在开音节中的发音",
+      "options": [],
+      "question": "like 中的字母 i 通常读作什么音？",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 39
+    },
+    {
+      "answer": "i",
+      "difficulty": 2,
+      "explanation": "在常见的“元音字母+辅音字母+不发音e”结构中，元音字母i通常读 /aɪ/，如 time、bike。",
+      "knowledge_point": "元音字母i在开音节中的发音",
+      "options": [],
+      "question": "补全规律：在 time、bike 这类“元音字母 + 一个辅音字母 + 不发音的 e”结构中，字母 ____ 通常读 /aɪ/。",
+      "score": 1,
+      "type": "fill_blank_text",
+      "id": 40
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把开音节理解为“以元音字母结尾的音节”这一种情况；实际上，以不发音的e结尾、且前面只有一个辅音字母的音节也常是开音节。",
+      "把字母i在开音节中的发音读成短音 /ɪ/，例如把 time 中的i读成 sit 中的i。",
+      "忽略单词的音节划分，直接根据字母i判断发音。"
+    ],
+    "core_concept": "在许多开音节中，元音字母i读字母名称音 /aɪ/，类似字母I的读音。常见情况包括以i结尾的音节，如 hi、ti-ger 的第一个音节ti；以及“元音字母+辅音字母+不发音的e”结构，如 time、bike 中的i。",
+    "key_formula": "开音节中的 i 通常读 /aɪ/：i（音节末尾），或 i + 一个辅音字母 + 不发音的 e，例如 hi、time、bike。",
+    "point": "元音字母i在开音节中的发音",
+    "tips": "记忆时可以把 i 的字母名称音 /aɪ/ 和开音节联系起来。练习朗读时先比较 hi、time、bike，再与 sit、fish 对照，听出 /aɪ/ 和 /ɪ/ 的区别。"
+  }
+}

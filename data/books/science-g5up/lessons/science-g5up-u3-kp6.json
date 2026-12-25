@@ -1,0 +1,93 @@
+{
+  "id": "science-g5up-u3-kp6",
+  "title": "计时工具的演变",
+  "bookId": "science-g5up",
+  "unitNumber": 3,
+  "unitTitle": "计量时间",
+  "kpIndex": 5,
+  "kpTotal": 11,
+  "questions": [
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "从日晷、水钟到机械钟、石英钟和原子钟，人类逐步改进了计时依据和装置，使计时更加准确。",
+      "knowledge_point": "计时工具的演变",
+      "options": [],
+      "question": "随着科技的发展，人类制作的计时工具精度总体上越来越高。",
+      "score": 2,
+      "type": "true_false",
+      "id": 4
+    },
+    {
+      "answer": "齿轮组和摆",
+      "difficulty": 2,
+      "explanation": "机械钟利用摆等装置提供较稳定的节奏，并通过齿轮组传递运动、带动指针计时。",
+      "knowledge_point": "计时工具的演变",
+      "options": [
+        "刻度盘",
+        "齿轮组和摆",
+        "玻璃罩",
+        "发条键"
+      ],
+      "question": "普通机械钟表中，哪一组结构是控制和传递计时运动的关键？",
+      "score": 5,
+      "type": "choice",
+      "id": 12
+    },
+    {
+      "answer": "石英钟",
+      "difficulty": 1,
+      "explanation": "石英钟利用石英晶体较稳定的振动来计时，通常比普通机械钟计时更准确。",
+      "knowledge_point": "计时工具的演变",
+      "options": [],
+      "question": "在普通机械钟和石英钟中，通常计时精度较高的是____。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 40
+    },
+    {
+      "answer": "太阳",
+      "difficulty": 1,
+      "explanation": "日晷根据太阳在天空中的位置变化以及影子的方向和长短来判断时间。",
+      "knowledge_point": "计时工具的演变",
+      "options": [],
+      "question": "日晷主要根据____的位置和影子的变化来计时。",
+      "score": 2,
+      "type": "fill_blank_text",
+      "id": 41
+    },
+    {
+      "answer": "原子",
+      "difficulty": 2,
+      "explanation": "原子钟利用原子的稳定振动作为计时依据，计时精度很高。",
+      "knowledge_point": "计时工具的演变",
+      "options": [],
+      "question": "原子钟利用____的稳定振动来计时。",
+      "score": 3,
+      "type": "fill_blank_text",
+      "id": 42
+    },
+    {
+      "answer": "从天文计时到机械计时，再到电子计时和原子计时。",
+      "difficulty": 2,
+      "explanation": "随着计时依据和技术的发展，计时精度总体提高，现代计时工具可以测量更短的时间间隔。",
+      "knowledge_point": "计时工具的演变",
+      "options": [],
+      "question": "请按计时精度由低到高写出天文计时、机械计时、电子计时和原子计时的顺序。",
+      "score": 5,
+      "type": "fill_blank_text",
+      "id": 43
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "认为机械钟比石英钟更准确。通常石英钟计时比普通机械钟更准确。",
+      "只关注“计时工具的名称”，忽略不同时代对更小时间单位的测量需求。",
+      "把计时精度提高简单理解为工具外形变得更复杂，而忽略计时依据和振动频率的变化。"
+    ],
+    "core_concept": "计时工具从利用天体运动和水流等现象，到使用机械摆动、石英晶体振动和原子振动，计时越来越精确，能测量的时间单位也越来越小，满足了生产、科学和生活中的不同需要。",
+    "key_formula": "计时精度由低到高：天文计时（如日晷）< 机械计时 < 石英电子计时 < 原子计时",
+    "point": "计时工具的演变",
+    "tips": "可以按“依据什么规律计时”和“能测量多短的时间”来比较计时工具。工具的发展大致经历了利用天体或自然现象、机械装置、石英晶体振动到原子振动的过程；计时依据越稳定、振动频率越高，通常计时精度越高。"
+  }
+}

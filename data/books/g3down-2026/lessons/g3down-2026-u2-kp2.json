@@ -1,0 +1,103 @@
+{
+  "id": "g3down-2026-u2-kp2",
+  "title": "两位数除以一位数的笔算",
+  "bookId": "g3down-2026",
+  "unitNumber": 2,
+  "unitTitle": "除数是一位数的除法",
+  "kpIndex": 1,
+  "kpTotal": 6,
+  "questions": [
+    {
+      "answer": "29",
+      "difficulty": 1,
+      "explanation": "5个十除以2得2个十，余1个十。1个十与8个一合成18个一，18÷2=9，所以商是29。",
+      "knowledge_point": "两位数除以一位数的笔算",
+      "options": [],
+      "question": "用笔算计算58÷2。",
+      "type": "calculation",
+      "id": 20007,
+      "score": 10
+    },
+    {
+      "answer": "21",
+      "difficulty": 1,
+      "explanation": "84÷4=21。8个十除以4得2个十，4个一除以4得1个一，所以每组分到21支。",
+      "knowledge_point": "两位数除以一位数的笔算",
+      "options": [
+        "12",
+        "21",
+        "24",
+        "42"
+      ],
+      "question": "84支铅笔平均分给4个小组，每组分到多少支？",
+      "type": "choice",
+      "id": 20008,
+      "score": 10
+    },
+    {
+      "answer": "19包，剩1个",
+      "difficulty": 2,
+      "explanation": "9个十除以5得1个十，余4个十；46个一除以5得9个一，余1个一。96÷5=19……1，最多装满19包，剩1个。",
+      "knowledge_point": "两位数除以一位数的笔算",
+      "options": [
+        "20包，剩1个",
+        "18包，剩6个",
+        "19包，剩5个",
+        "19包，剩1个"
+      ],
+      "question": "96个纽扣，每5个装一小包。最多能装满多少包，还剩多少个？",
+      "type": "choice",
+      "id": 20009,
+      "score": 10
+    },
+    {
+      "answer": "15",
+      "difficulty": 2,
+      "explanation": "75÷5=15。十位商1后余2个十，与5个一合成25个一，个位商5。",
+      "knowledge_point": "两位数除以一位数的笔算",
+      "options": [
+        "12",
+        "17",
+        "15",
+        "25"
+      ],
+      "question": "有75块饼干，每5块装一盒，正好能装多少盒？",
+      "type": "choice",
+      "id": 20010,
+      "score": 10
+    },
+    {
+      "answer": "对",
+      "difficulty": 1,
+      "explanation": "余数必须比除数小。如果余数不小于除数，说明还可以继续分。",
+      "knowledge_point": "两位数除以一位数的笔算",
+      "options": [],
+      "question": "有余数的除法中，余数一定比除数小。",
+      "type": "true_false",
+      "id": 20011,
+      "score": 10
+    },
+    {
+      "answer": "16",
+      "difficulty": 2,
+      "explanation": "8个十除以5得1个十，余3个十；30个一除以5得6个一，所以80÷5=16。",
+      "knowledge_point": "两位数除以一位数的笔算",
+      "options": [],
+      "question": "用笔算计算80÷5。",
+      "type": "calculation",
+      "id": 20012,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "从个位开始除。",
+      "十位除后有余数，没有与个位合起来继续除。",
+      "把商写在错误的数位上。"
+    ],
+    "core_concept": "两位数除以一位数，从十位开始。十位够除，先求商的十位；十位不够商1，就用整个两位数除，商是一位数。每次余下的数都要小于除数。",
+    "key_formula": "被除数=商×除数+余数；0≤余数<除数。",
+    "point": "两位数除以一位数的笔算",
+    "tips": "除到哪一位，商就写在那一位上面；余下的数与落下的下一位合起来继续除。"
+  }
+}

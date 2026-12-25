@@ -1,0 +1,94 @@
+{
+  "id": "g3up-54-qingdao-u5-kp4",
+  "title": "正方形的周长",
+  "bookId": "g3up-54-qingdao",
+  "unitNumber": 5,
+  "unitTitle": "五 美化校园——图形的周长",
+  "kpIndex": 3,
+  "kpTotal": 8,
+  "questions": [
+    {
+      "answer": "44",
+      "difficulty": 1,
+      "explanation": "正方形的周长为11×4=44米。",
+      "knowledge_point": "正方形的周长",
+      "options": [],
+      "question": "一个正方形花坛边长11米，周长是多少米？只写数值。",
+      "type": "calculation",
+      "id": 50019,
+      "score": 10
+    },
+    {
+      "answer": "48",
+      "difficulty": 1,
+      "explanation": "正方形的四条边各长12分米，周长为12×4=48分米。",
+      "knowledge_point": "正方形的周长",
+      "options": [],
+      "question": "一块正方形展示板边长12分米，它的周长是多少分米？只写数值。",
+      "type": "calculation",
+      "id": 50020,
+      "score": 10
+    },
+    {
+      "answer": "192",
+      "difficulty": 2,
+      "explanation": "菜园周长为8×4=32米，费用为32×6=192元。",
+      "knowledge_point": "正方形的周长",
+      "options": [],
+      "question": "正方形菜园边长8米，护栏每米6元。沿四边围一圈，不留门口且不计其他费用，需要多少元？只写数值。",
+      "type": "calculation",
+      "id": 50021,
+      "score": 10
+    },
+    {
+      "answer": "错",
+      "difficulty": 1,
+      "explanation": "周长应为14×4=56厘米。28厘米只相当于两条边的长度之和。",
+      "knowledge_point": "正方形的周长",
+      "options": [],
+      "question": "边长14厘米的正方形，周长是28厘米。判断对错。",
+      "type": "true_false",
+      "id": 50022,
+      "score": 10
+    },
+    {
+      "answer": "边长×4",
+      "difficulty": 1,
+      "explanation": "正方形有四条相等的边，边长×4表示四条边长度之和。边长×2只算两条边，边长+4不表示四边总长，边长÷4也不能求周长。",
+      "knowledge_point": "正方形的周长",
+      "options": [
+        "边长×2",
+        "边长×4",
+        "边长÷4",
+        "边长+4"
+      ],
+      "question": "已知一个正方形的边长，下面哪种算式能求出它的周长？",
+      "type": "choice",
+      "id": 50023,
+      "score": 10
+    },
+    {
+      "answer": "60",
+      "difficulty": 2,
+      "explanation": "2分米=20厘米，周长为20×4=80厘米。80－20=60厘米，所以周长比一条边长60厘米。",
+      "knowledge_point": "正方形的周长",
+      "options": [],
+      "question": "一张正方形卡纸边长2分米。它的周长比一条边的长度多多少厘米？只写数值。",
+      "type": "calculation",
+      "id": 50024,
+      "score": 10
+    }
+  ],
+  "knowledge": {
+    "common_mistakes": [
+      "把一条边的长度当作正方形的周长。",
+      "求周长时只乘2或乘3，漏算边。",
+      "把边长乘边长的结果当作周长。",
+      "求护栏费用时只算出周长，没有再乘每米的价格。"
+    ],
+    "core_concept": "正方形的四条边长度相等。把四条边的长度相加，就是正方形的周长，也可以用边长乘4计算。求围一圈护栏的费用时，先求周长，再乘每米护栏的价格。周长表示长度，使用米、分米、厘米等长度单位。",
+    "key_formula": "正方形的周长=边长×4",
+    "point": "正方形的周长",
+    "tips": "先确认所给长度是一条边的长度，并统一单位。无论正方形怎样转动，四条边仍然相等，周长的计算方法不变。"
+  }
+}
