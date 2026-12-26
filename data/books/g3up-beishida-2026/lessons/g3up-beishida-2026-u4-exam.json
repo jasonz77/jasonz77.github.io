@@ -9,100 +9,109 @@
   "questions": [
     {
       "type": "choice",
-      "question": "观察长方体盒子，最多同时看到几个面？（挑战）",
+      "question": "从上面看一个正方体盒子，看到的形状最像什么？",
       "options": [
-        "6个",
-        "4个",
-        "3个",
-        "1个"
+        "正方形",
+        "三角形",
+        "长方形",
+        "圆形"
       ],
-      "answer": "3个",
-      "explanation": "一个位置最多看到3个面。",
+      "answer": "正方形",
+      "explanation": "正方体上面是正方形。",
       "knowledge_point": "看一看（一）",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 49001
     },
     {
       "type": "choice",
-      "question": "盒子正面贴红纸，背面贴蓝纸，站在正面看到什么？（挑战）",
+      "question": "盒子左面贴黄纸，右面贴绿纸。从右面看，看到什么颜色的纸？",
       "options": [
-        "蓝纸",
-        "红纸",
         "两种纸",
-        "什么都没有"
+        "绿纸",
+        "什么都看不到",
+        "黄纸"
       ],
-      "answer": "红纸",
-      "explanation": "正面看到红纸。",
+      "answer": "绿纸",
+      "explanation": "从右面看到右面的绿纸。",
       "knowledge_point": "看一看（二）",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 49002
     },
     {
       "type": "choice",
-      "question": "下面哪组面是相对的？（挑战）",
+      "question": "站在盒子的右后方，可能同时看到哪两个面？",
       "options": [
+        "正面和背面",
         "正面和左面",
-        "上面和下面",
-        "正面和上面",
-        "左面和上面"
+        "右面和背面",
+        "上面和下面"
       ],
-      "answer": "上面和下面",
-      "explanation": "上面与下面相对。",
+      "answer": "右面和背面",
+      "explanation": "右后方能看到右面和背面。",
       "knowledge_point": "看一看（三）",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 49003
     },
     {
       "type": "choice",
-      "question": "小红站在盒子左前方，她可能看到哪两个面？（挑战）",
+      "question": "站在一个位置看盒子，下面哪组面不可能同时看到？",
       "options": [
-        "背面和右面",
-        "正面和左面",
-        "左面和右面",
-        "上面和下面"
+        "背面和上面",
+        "正面和右面",
+        "上面和左面",
+        "正面和背面"
       ],
-      "answer": "正面和左面",
-      "explanation": "左前方看到正面和左面。",
+      "answer": "正面和背面",
+      "explanation": "正面和背面相对，不能同时看到。",
       "knowledge_point": "看一看（四）",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 49004
     },
     {
       "type": "choice",
-      "question": "从正上方看圆柱形水杯，看到的形状最像什么？（挑战）",
+      "question": "一个长方体盒子放在桌上，站在一个位置最多能看到几个面？",
       "options": [
-        "三角形",
-        "正方形",
-        "圆形",
-        "长方形"
+        "3个",
+        "6个",
+        "4个",
+        "2个"
       ],
-      "answer": "圆形",
-      "explanation": "从上面看杯口是圆形。",
+      "answer": "3个",
+      "explanation": "最多同时看到3个面。",
       "knowledge_point": "看一看（一）",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 49005
     },
     {
       "type": "choice",
-      "question": "两个人站在盒子相对的两边，他们看到的面会怎样？（挑战）",
+      "question": "小丽看到盒子的背面和左面，她站在盒子的哪边？",
       "options": [
-        "完全相同",
-        "正好相反",
-        "都是上面",
-        "都看不到"
+        "右前方",
+        "左后方",
+        "正上方",
+        "右后方"
       ],
-      "answer": "正好相反",
-      "explanation": "位置相对，看到的面相反。",
-      "knowledge_point": "看一看（二）",
-      "difficulty": 1,
+      "answer": "左后方",
+      "explanation": "看到背面和左面，站在左后方。",
+      "knowledge_point": "看一看（三）",
+      "difficulty": 2,
       "score": 10,
       "id": 49006
     }
   ],
-  "knowledge": null
+  "knowledge": {
+    "point": "我们生活的空间（一）·单元挑战",
+    "core_concept": "观察物体挑战：相对的面不能同时看到，最多同时看到3个面。",
+    "key_formula": "相对的面不能同时看到",
+    "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+    "common_mistakes": [
+      "没有读清题目条件就列式。",
+      "计算后忘记检查或写单位。"
+    ]
+  }
 }

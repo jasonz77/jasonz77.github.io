@@ -9,100 +9,109 @@
   "questions": [
     {
       "type": "choice",
-      "question": "一支笔4元，买6支，又买一个34元的文具盒，一共多少元？（挑战）",
+      "question": "小熊买3个5元的蛋糕和一瓶16元的牛奶，一共多少元？",
       "options": [
-        "52",
-        "68",
-        "62",
-        "58"
+        "31元",
+        "34元",
+        "21元",
+        "29元"
       ],
-      "answer": "58",
-      "explanation": "先算4×6=24，再加34，得58元。",
+      "answer": "31元",
+      "explanation": "3×5+16=31元。",
       "knowledge_point": "小熊购物",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 19001
     },
     {
       "type": "choice",
-      "question": "挑战计算：36÷4+5=？",
+      "question": "计算：56÷7+9=？",
       "options": [
-        "14",
-        "24",
-        "13",
+        "16",
+        "17",
+        "18",
         "15"
       ],
-      "answer": "14",
-      "explanation": "先算除法36÷4=9，再加5得14。",
+      "answer": "17",
+      "explanation": "56÷7=8，8+9=17。",
       "knowledge_point": "买文具",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 19002
     },
     {
       "type": "choice",
-      "question": "挑战计算：(35-7)÷4=？",
+      "question": "50人坐船过河，每条船坐5人，已经过去20人，还剩的人需要几条船？",
       "options": [
-        "9",
-        "8",
-        "7",
-        "6"
+        "30条",
+        "4条",
+        "6条",
+        "10条"
       ],
-      "answer": "7",
-      "explanation": "有小括号先算括号里：35-7=28，再除以4得7。",
+      "answer": "6条",
+      "explanation": "还剩50-20=30人，30÷5=6条。",
       "knowledge_point": "过河",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 19003
     },
     {
       "type": "choice",
-      "question": "一支笔3元，买7支，又买一个12元的文具盒，一共多少元？（挑战）",
+      "question": "一盒彩笔9元，买4盒，付50元，应找回多少元？",
       "options": [
-        "33",
-        "36",
-        "43",
-        "26"
+        "16元",
+        "36元",
+        "41元",
+        "14元"
       ],
-      "answer": "33",
-      "explanation": "先算3×7=21，再加12，得33元。",
+      "answer": "14元",
+      "explanation": "9×4=36元，50-36=14元。",
       "knowledge_point": "小熊购物",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 19004
     },
     {
       "type": "choice",
-      "question": "挑战计算：35÷5+6=？",
+      "question": "计算：63÷9+12=？",
       "options": [
-        "11",
-        "14",
-        "13",
-        "17"
+        "19",
+        "21",
+        "7",
+        "18"
       ],
-      "answer": "13",
-      "explanation": "先算除法35÷5=7，再加6得13。",
+      "answer": "19",
+      "explanation": "63÷9=7，7+12=19。",
       "knowledge_point": "买文具",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 19005
     },
     {
       "type": "choice",
-      "question": "挑战计算：(53-13)÷5=？",
+      "question": "计算：(72-24)÷8=？",
       "options": [
         "9",
-        "10",
-        "7",
+        "6",
+        "12",
         "8"
       ],
-      "answer": "8",
-      "explanation": "有小括号先算括号里：53-13=40，再除以5得8。",
+      "answer": "6",
+      "explanation": "72-24=48，48÷8=6。",
       "knowledge_point": "过河",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 19006
     }
   ],
-  "knowledge": null
+  "knowledge": {
+    "point": "混合运算·单元挑战",
+    "core_concept": "混合运算挑战：先乘除后加减，有括号先算括号里。",
+    "key_formula": "先乘除，后加减；有括号先算括号里",
+    "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+    "common_mistakes": [
+      "没有读清题目条件就列式。",
+      "计算后忘记检查或写单位。"
+    ]
+  }
 }

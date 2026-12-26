@@ -89,7 +89,7 @@
     },
     {
       "type": "choice",
-      "question": "比直角大的角叫什么？",
+      "question": "一个角比直角大一些，但还没有变成一条直线，这个角叫什么？",
       "options": [
         "钝角",
         "直角",
@@ -97,7 +97,7 @@
         "没有角"
       ],
       "answer": "钝角",
-      "explanation": "比直角大的是钝角。",
+      "explanation": "比直角大、又没有变成一条直线的角是钝角。",
       "knowledge_point": "认识直角",
       "difficulty": 1,
       "score": 10,
@@ -106,8 +106,8 @@
   ],
   "knowledge": {
     "point": "认识直角",
-    "core_concept": "本课学习认识直角，结合教材情境理解方法并能解决简单问题。",
-    "key_formula": "见教材例题",
+    "core_concept": "判断是不是直角，用三角板上的直角比一比。比直角小的叫锐角，比直角大的叫钝角。",
+    "key_formula": "用三角板的直角来比",
     "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
     "common_mistakes": [
       "没有读清题目条件就列式。",

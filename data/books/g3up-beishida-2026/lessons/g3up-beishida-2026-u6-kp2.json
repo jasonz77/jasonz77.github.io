@@ -9,15 +9,15 @@
   "questions": [
     {
       "type": "choice",
-      "question": "计算：24×6=？",
+      "question": "需要多少钱：每本练习本4元，买24本需要多少钱？",
       "options": [
-        "150",
-        "144",
-        "154",
-        "138"
+        "86元",
+        "96元",
+        "104元",
+        "28元"
       ],
-      "answer": "144",
-      "explanation": "24×6=144。",
+      "answer": "96元",
+      "explanation": "24×4=96元。",
       "knowledge_point": "需要多少钱",
       "difficulty": 1,
       "score": 10,
@@ -106,8 +106,8 @@
   ],
   "knowledge": {
     "point": "需要多少钱",
-    "core_concept": "本课学习需要多少钱，结合教材情境理解方法并能解决简单问题。",
-    "key_formula": "见教材例题",
+    "core_concept": "买东西需要的钱＝单价×数量，计算时注意进位。",
+    "key_formula": "总价＝单价×数量",
     "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
     "common_mistakes": [
       "没有读清题目条件就列式。",

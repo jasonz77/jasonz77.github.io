@@ -9,100 +9,109 @@
   "questions": [
     {
       "type": "choice",
-      "question": "挑战计算：426+292=？",
+      "question": "学校图书馆原有528本书，又买来274本，现在有多少本？",
       "options": [
-        "728",
-        "708",
-        "718",
-        "818"
+        "254本",
+        "792本",
+        "802本",
+        "812本"
       ],
-      "answer": "718",
-      "explanation": "相同数位对齐相加，得718。",
+      "answer": "802本",
+      "explanation": "528+274=802本。",
       "knowledge_point": "捐书",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 39001
     },
     {
       "type": "choice",
-      "question": "挑战计算：397+345=？",
+      "question": "养殖场有615只鸭，卖出238只，还剩多少只？",
       "options": [
-        "752",
-        "842",
-        "742",
-        "732"
+        "853只",
+        "477只",
+        "387只",
+        "377只"
       ],
-      "answer": "742",
-      "explanation": "相同数位对齐相加，得742。",
+      "answer": "377只",
+      "explanation": "615-238=377只。",
       "knowledge_point": "小小养殖场",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 39002
     },
     {
       "type": "choice",
-      "question": "挑战计算：786-158=？",
+      "question": "妈妈带900元买一台486元的电风扇，还剩多少元？",
       "options": [
-        "638",
-        "618",
-        "628",
-        "728"
+        "414元",
+        "1386元",
+        "514元",
+        "424元"
       ],
-      "answer": "628",
-      "explanation": "相同数位对齐相减，得628。",
+      "answer": "414元",
+      "explanation": "900-486=414元。",
       "knowledge_point": "节余多少钱",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 39003
     },
     {
       "type": "choice",
-      "question": "挑战计算：564-255=？",
+      "question": "小红今年身高145厘米，比去年长高8厘米，去年身高多少厘米？",
       "options": [
-        "299",
-        "319",
-        "409",
-        "309"
+        "153厘米",
+        "137厘米",
+        "138厘米",
+        "147厘米"
       ],
-      "answer": "309",
-      "explanation": "相同数位对齐相减，得309。",
+      "answer": "137厘米",
+      "explanation": "145-8=137厘米。",
       "knowledge_point": "身高的增长",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 39004
     },
     {
       "type": "choice",
-      "question": "里程表月初读数542千米，月末806千米，这月行驶多少千米？（挑战）",
+      "question": "汽车里程表月初读数763千米，月末1000千米，这月行驶多少千米？",
       "options": [
-        "1348",
-        "264",
-        "254",
-        "274"
+        "1763千米",
+        "337千米",
+        "237千米",
+        "247千米"
       ],
-      "answer": "264",
-      "explanation": "806-542=264千米。",
+      "answer": "237千米",
+      "explanation": "1000-763=237千米。",
       "knowledge_point": "里程表",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 39005
     },
     {
       "type": "choice",
-      "question": "挑战计算：202+172=？",
+      "question": "计算：458+367=？",
       "options": [
-        "364",
-        "374",
-        "384",
-        "474"
+        "815",
+        "725",
+        "835",
+        "825"
       ],
-      "answer": "374",
-      "explanation": "相同数位对齐相加，得374。",
+      "answer": "825",
+      "explanation": "458+367=825。",
       "knowledge_point": "捐书",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 39006
     }
   ],
-  "knowledge": null
+  "knowledge": {
+    "point": "大数加与减（二）·单元挑战",
+    "core_concept": "大数加减挑战：相同数位对齐，从个位算起，进位和借位别漏。",
+    "key_formula": "相同数位对齐，从个位算起",
+    "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+    "common_mistakes": [
+      "没有读清题目条件就列式。",
+      "计算后忘记检查或写单位。"
+    ]
+  }
 }

@@ -9,15 +9,15 @@
   "questions": [
     {
       "type": "choice",
-      "question": "计算：28×4=？",
+      "question": "包饺子：每盘装6个饺子，装了7盘，一共包了多少个？",
       "options": [
-        "122",
-        "116",
-        "108",
-        "112"
+        "36个",
+        "42个",
+        "48个",
+        "13个"
       ],
-      "answer": "112",
-      "explanation": "28×4=112。",
+      "answer": "42个",
+      "explanation": "6×7=42个。",
       "knowledge_point": "包饺子",
       "difficulty": 1,
       "score": 10,
@@ -106,8 +106,8 @@
   ],
   "knowledge": {
     "point": "包饺子",
-    "core_concept": "本课学习包饺子，结合教材情境理解方法并能解决简单问题。",
-    "key_formula": "见教材例题",
+    "core_concept": "两位数乘一位数，可以把两位数拆成整十数和一位数分别乘，再相加。",
+    "key_formula": "如28×4：20×4＋8×4＝112",
     "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
     "common_mistakes": [
       "没有读清题目条件就列式。",

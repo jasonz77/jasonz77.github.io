@@ -10,100 +10,109 @@
   "questions": [
     {
       "type": "choice",
-      "question": "记录校园时，先做什么最合适？（挑战）",
+      "question": "画校园平面图时，图书馆在操场的东边，图上应该把图书馆画在操场的哪边？",
       "options": [
-        "只写自己的名字",
-        "先随便涂颜色",
-        "先观察并画出主要建筑的位置",
-        "把校园搬回家"
+        "北边",
+        "西边",
+        "东边",
+        "南边"
       ],
-      "answer": "先观察并画出主要建筑的位置",
-      "explanation": "先观察位置再记录。",
+      "answer": "东边",
+      "explanation": "按实际方位画。",
       "knowledge_point": "美丽的校园",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 1019001
     },
     {
       "type": "choice",
-      "question": "西和北之间的方向是？（挑战）",
+      "question": "面向西站立，左手边是哪个方向？",
       "options": [
-        "西南",
-        "东南",
-        "东北",
-        "西北"
+        "西",
+        "北",
+        "东",
+        "南"
       ],
-      "answer": "西北",
-      "explanation": "西与北之间是西北。",
+      "answer": "南",
+      "explanation": "面向西，左手边是南。",
       "knowledge_point": "校园里的八个方向",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 1019002
     },
     {
       "type": "choice",
-      "question": "右手边正侧方是几点钟方向？（挑战）",
+      "question": "面向南时，9点钟方向是哪个方向？",
       "options": [
-        "12点钟方向",
-        "6点钟方向",
-        "9点钟方向",
-        "3点钟方向"
+        "东",
+        "北",
+        "南",
+        "西"
       ],
-      "answer": "3点钟方向",
-      "explanation": "右侧是3点钟。",
+      "answer": "东",
+      "explanation": "面向南，左手边（9点钟）是东。",
       "knowledge_point": "有趣的“几点钟方向”",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 1019003
     },
     {
       "type": "choice",
-      "question": "介绍校园的平面图，图上没标名称会怎样？（挑战）",
+      "question": "介绍校园时，下面哪句最清楚？",
       "options": [
-        "更好看",
-        "别人看不懂是哪里",
-        "更准确",
-        "没影响"
+        "有个食堂",
+        "食堂在教学楼的南边，旁边是操场",
+        "食堂很大",
+        "食堂在那边"
       ],
-      "answer": "别人看不懂是哪里",
-      "explanation": "要标名称。",
+      "answer": "食堂在教学楼的南边，旁边是操场",
+      "explanation": "说清方向和位置最清楚。",
       "knowledge_point": "介绍美丽的校园",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 1019004
     },
     {
       "type": "choice",
-      "question": "记录校园可以用哪种方式？（挑战）",
+      "question": "平面图上的方向标通常用来确定什么？",
       "options": [
-        "闭着眼睛猜",
-        "只数台阶",
-        "量体重",
-        "画平面图"
+        "人数",
+        "颜色",
+        "方向",
+        "距离远近的颜色"
       ],
-      "answer": "画平面图",
-      "explanation": "画平面图能记录位置。",
+      "answer": "方向",
+      "explanation": "方向标帮助确定方位。",
       "knowledge_point": "美丽的校园",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 1019005
     },
     {
       "type": "choice",
-      "question": "八个方向中，除了东、南、西、北，还有？（挑战）",
+      "question": "东南方向的对面是哪个方向？",
       "options": [
-        "东北、东南、西南、西北",
-        "前、后、里、外",
-        "上、下、左、右",
-        "春、夏、秋、冬"
+        "正南",
+        "东北",
+        "西南",
+        "西北"
       ],
-      "answer": "东北、东南、西南、西北",
-      "explanation": "四个斜方向。",
+      "answer": "西北",
+      "explanation": "东南与西北相对。",
       "knowledge_point": "校园里的八个方向",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 1019006
     }
   ],
-  "knowledge": null
+  "knowledge": {
+    "point": "记录我们的校园·单元挑战",
+    "core_concept": "记录校园挑战：八个方向和几点钟方向要分清观察者面向哪里。",
+    "key_formula": "正前12点，右3点，左9点",
+    "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+    "common_mistakes": [
+      "没有读清题目条件就列式。",
+      "计算后忘记检查或写单位。"
+    ]
+  }
 }

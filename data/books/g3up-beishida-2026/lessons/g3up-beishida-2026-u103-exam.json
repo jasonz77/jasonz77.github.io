@@ -10,100 +10,109 @@
   "questions": [
     {
       "type": "choice",
-      "question": "一年有几个月？（挑战）",
+      "question": "一年中大月有几个？",
       "options": [
-        "11",
-        "13",
-        "10",
-        "12"
+        "12个",
+        "5个",
+        "7个",
+        "6个"
       ],
-      "answer": "12",
-      "explanation": "一年12个月。",
+      "answer": "7个",
+      "explanation": "大月有1、3、5、7、8、10、12月，共7个。",
       "knowledge_point": "走进年月日",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 1039001
     },
     {
       "type": "choice",
-      "question": "2月在平年有几天？（挑战）",
+      "question": "2025年2月有28天，2025年是平年还是闰年？",
       "options": [
-        "28",
-        "31",
-        "30",
-        "29"
+        "无法判断",
+        "大年",
+        "闰年",
+        "平年"
       ],
-      "answer": "28",
-      "explanation": "平年2月28天。",
+      "answer": "平年",
+      "explanation": "2月28天的是平年。",
       "knowledge_point": "年月日知多少",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 1039002
     },
     {
       "type": "choice",
-      "question": "1分钟等于多少秒？（挑战）",
+      "question": "下午5时用24时记时法是几时？",
       "options": [
-        "24",
-        "100",
-        "60",
-        "10"
+        "17时",
+        "5时",
+        "19时",
+        "15时"
       ],
-      "answer": "60",
-      "explanation": "1分钟=60秒。",
+      "answer": "17时",
+      "explanation": "下午5时是17时。",
       "knowledge_point": "一天有多长",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 1039003
     },
     {
       "type": "choice",
-      "question": "妈妈生日在5月，5月有几天？（挑战）",
+      "question": "教师节是9月10日，9月有几天？",
       "options": [
-        "29",
-        "28",
-        "30",
-        "31"
+        "29天",
+        "30天",
+        "31天",
+        "28天"
       ],
-      "answer": "31",
-      "explanation": "5月是大月31天。",
+      "answer": "30天",
+      "explanation": "9月是小月，有30天。",
       "knowledge_point": "畅谈年月日",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 1039004
     },
     {
       "type": "choice",
-      "question": "大月有几天？（挑战）",
+      "question": "从上午10时到下午2时，经过几小时？",
       "options": [
-        "31",
-        "29",
-        "28",
-        "30"
+        "2小时",
+        "6小时",
+        "4小时",
+        "8小时"
       ],
-      "answer": "31",
-      "explanation": "大月31天。",
-      "knowledge_point": "走进年月日",
-      "difficulty": 1,
+      "answer": "4小时",
+      "explanation": "上午10时到12时2小时，再到下午2时2小时，共4小时。",
+      "knowledge_point": "一天有多长",
+      "difficulty": 2,
       "score": 10,
       "id": 1039005
     },
     {
       "type": "choice",
-      "question": "国庆节是几月几日？（挑战）",
+      "question": "小明生日在闰年的2月29日，他生日所在的月份有几天？",
       "options": [
-        "6月1日",
-        "10月1日",
-        "5月1日",
-        "9月10日"
+        "28天",
+        "30天",
+        "31天",
+        "29天"
       ],
-      "answer": "10月1日",
-      "explanation": "十月一日国庆节。",
+      "answer": "29天",
+      "explanation": "闰年2月有29天。",
       "knowledge_point": "年月日知多少",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 1039006
     }
   ],
-  "knowledge": null
+  "knowledge": {
+    "point": "探索年月日的秘密·单元挑战",
+    "core_concept": "年月日挑战：大月31天、小月30天，闰年2月29天。",
+    "key_formula": "大月31天，小月30天",
+    "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+    "common_mistakes": [
+      "没有读清题目条件就列式。",
+      "计算后忘记检查或写单位。"
+    ]
+  }
 }

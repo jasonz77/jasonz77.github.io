@@ -9,15 +9,15 @@
   "questions": [
     {
       "type": "choice",
-      "question": "计算：240÷6=？",
+      "question": "丰收了：果园收了360千克梨，平均装进6个筐，每筐多少千克？",
       "options": [
-        "30",
-        "40",
-        "46",
-        "24"
+        "50千克",
+        "60千克",
+        "66千克",
+        "54千克"
       ],
-      "answer": "40",
-      "explanation": "24个十除以6得4个十，是40。",
+      "answer": "60千克",
+      "explanation": "360÷6=60千克。",
       "knowledge_point": "丰收了",
       "difficulty": 1,
       "score": 10,
@@ -106,8 +106,8 @@
   ],
   "knowledge": {
     "point": "丰收了",
-    "core_concept": "本课学习丰收了，结合教材情境理解方法并能解决简单问题。",
-    "key_formula": "见教材例题",
+    "core_concept": "整十、整百数除以一位数，先想乘法口诀：几乘除数等于被除数。",
+    "key_formula": "如240÷6，想6×40＝240",
     "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
     "common_mistakes": [
       "没有读清题目条件就列式。",

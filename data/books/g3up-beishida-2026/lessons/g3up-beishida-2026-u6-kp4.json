@@ -9,15 +9,15 @@
   "questions": [
     {
       "type": "choice",
-      "question": "计算：84÷4=？",
+      "question": "植树：84棵树苗平均分给4个小组，每组分多少棵？",
       "options": [
-        "24",
-        "21",
-        "41",
-        "20"
+        "20棵",
+        "21棵",
+        "24棵",
+        "41棵"
       ],
-      "answer": "21",
-      "explanation": "想4×21=84，所以商是21。",
+      "answer": "21棵",
+      "explanation": "84÷4=21棵。",
       "knowledge_point": "植树",
       "difficulty": 1,
       "score": 10,
@@ -106,8 +106,8 @@
   ],
   "knowledge": {
     "point": "植树",
-    "core_concept": "本课学习植树，结合教材情境理解方法并能解决简单问题。",
-    "key_formula": "见教材例题",
+    "core_concept": "两位数除以一位数，可以把两位数拆成整十数和一位数分别除，再相加。",
+    "key_formula": "如84÷4：80÷4＋4÷4＝21",
     "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
     "common_mistakes": [
       "没有读清题目条件就列式。",

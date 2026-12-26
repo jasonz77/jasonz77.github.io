@@ -10,7 +10,7 @@
   "questions": [
     {
       "type": "choice",
-      "question": "制作年历时，先要知道什么？",
+      "question": "制作年历时，为了把日期排到正确的星期几，先要知道什么？",
       "options": [
         "天气",
         "每个人的生日",
@@ -90,7 +90,7 @@
     },
     {
       "type": "choice",
-      "question": "从3月1日到3月31日，一共多少天？",
+      "question": "3月一共有多少天？",
       "options": [
         "31",
         "28",
@@ -98,7 +98,7 @@
         "30"
       ],
       "answer": "31",
-      "explanation": "3月31天。",
+      "explanation": "3月是大月，有31天。",
       "knowledge_point": "畅谈年月日",
       "difficulty": 1,
       "score": 10,
@@ -107,8 +107,8 @@
   ],
   "knowledge": {
     "point": "畅谈年月日",
-    "core_concept": "本课学习畅谈年月日，结合教材情境理解方法并能解决简单问题。",
-    "key_formula": "见教材例题",
+    "core_concept": "制作年历要先知道这一年1月1日是星期几，再把每个月的天数排进去。",
+    "key_formula": "先定1月1日星期几，再排日期",
     "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
     "common_mistakes": [
       "没有读清题目条件就列式。",
