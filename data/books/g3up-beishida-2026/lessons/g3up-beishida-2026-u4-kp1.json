@@ -9,15 +9,15 @@
   "questions": [
     {
       "type": "choice",
-      "question": "看一看（一）：观察一个长方体盒子，正对着它的正面看，看到的是哪个面？",
+      "question": "从上面看一个圆柱形水杯，看到的形状最像什么？",
       "options": [
-        "左面",
-        "后面",
-        "右面",
-        "正面"
+        "圆形",
+        "三角形",
+        "正方形",
+        "长方形"
       ],
-      "answer": "正面",
-      "explanation": "正对正面观察，看到正面。",
+      "answer": "圆形",
+      "explanation": "从上面看杯口是圆的。",
       "knowledge_point": "看一看（一）",
       "difficulty": 1,
       "score": 10,
@@ -25,15 +25,15 @@
     },
     {
       "type": "choice",
-      "question": "看一看（一）：观察一个长方体盒子，正对着它的后面看，看到的是哪个面？",
+      "question": "观察一个长方体盒子，最多能同时看到几个面？",
       "options": [
-        "后面",
-        "正面",
-        "右面",
-        "左面"
+        "1个",
+        "2个",
+        "3个",
+        "6个"
       ],
-      "answer": "后面",
-      "explanation": "正对后面观察，看到后面。",
+      "answer": "3个",
+      "explanation": "站在一个位置最多看到3个面。",
       "knowledge_point": "看一看（一）",
       "difficulty": 1,
       "score": 10,
@@ -41,15 +41,15 @@
     },
     {
       "type": "choice",
-      "question": "看一看（一）：观察一个长方体盒子，正对着它的左面看，看到的是哪个面？",
+      "question": "站在盒子的正面，能看到盒子的背面吗？",
       "options": [
-        "后面",
-        "右面",
-        "正面",
-        "左面"
+        "不能",
+        "有时能",
+        "闭上眼睛能",
+        "能"
       ],
-      "answer": "左面",
-      "explanation": "正对左面观察，看到左面。",
+      "answer": "不能",
+      "explanation": "正面和背面相对，不能同时看到。",
       "knowledge_point": "看一看（一）",
       "difficulty": 1,
       "score": 10,
@@ -57,15 +57,15 @@
     },
     {
       "type": "choice",
-      "question": "看一看（一）：观察一个长方体盒子，正对着它的右面看，看到的是哪个面？",
+      "question": "从盒子的左面看，看到的是哪个面？",
       "options": [
-        "后面",
-        "右面",
         "正面",
-        "左面"
+        "右面",
+        "左面",
+        "上面"
       ],
-      "answer": "右面",
-      "explanation": "正对右面观察，看到右面。",
+      "answer": "左面",
+      "explanation": "从左面观察，看到左面。",
       "knowledge_point": "看一看（一）",
       "difficulty": 1,
       "score": 10,
@@ -73,15 +73,15 @@
     },
     {
       "type": "choice",
-      "question": "看一看（一）：观察一个长方体盒子，正对着它的上面看，看到的是哪个面？",
+      "question": "站在不同位置观察同一个盒子，看到的形状会怎样？",
       "options": [
-        "上面",
-        "左面",
-        "后面",
-        "正面"
+        "可能不一样",
+        "变成圆形",
+        "消失",
+        "完全一样"
       ],
-      "answer": "上面",
-      "explanation": "正对上面观察，看到上面。",
+      "answer": "可能不一样",
+      "explanation": "观察位置不同，看到的面也不同。",
       "knowledge_point": "看一看（一）",
       "difficulty": 1,
       "score": 10,
@@ -89,15 +89,15 @@
     },
     {
       "type": "choice",
-      "question": "看一看（一）：观察一个长方体盒子，正对着它的正面看，看到的是哪个面？（再想一想）",
+      "question": "从盒子的正上方往下看，看到的是哪个面？",
       "options": [
-        "后面",
-        "左面",
+        "下面",
         "正面",
-        "右面"
+        "左面",
+        "上面"
       ],
-      "answer": "正面",
-      "explanation": "正对正面观察，看到正面。",
+      "answer": "上面",
+      "explanation": "从正上方看，看到上面。",
       "knowledge_point": "看一看（一）",
       "difficulty": 1,
       "score": 10,

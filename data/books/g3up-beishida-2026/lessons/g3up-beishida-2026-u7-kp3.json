@@ -25,15 +25,15 @@
     },
     {
       "type": "choice",
-      "question": "同一种笔，甲店4.5元，乙店5.5元，哪家便宜？",
+      "question": "同一种笔，甲店4.5元，乙店3.5元，哪家便宜？",
       "options": [
         "一样便宜",
         "无法判断",
         "甲店",
         "乙店"
       ],
-      "answer": "甲店",
-      "explanation": "4.5<5.5，甲店便宜。",
+      "answer": "乙店",
+      "explanation": "3.5<4.5，乙店便宜。",
       "knowledge_point": "货比三家",
       "difficulty": 1,
       "score": 10,
@@ -57,15 +57,15 @@
     },
     {
       "type": "choice",
-      "question": "同一种笔，甲店4.5元，乙店6.4元，哪家便宜？",
+      "question": "同一种笔，甲店6.4元，乙店4.5元，哪家便宜？",
       "options": [
         "一样便宜",
         "无法判断",
         "乙店",
         "甲店"
       ],
-      "answer": "甲店",
-      "explanation": "4.5<6.4，甲店便宜。",
+      "answer": "乙店",
+      "explanation": "4.5<6.4，乙店便宜。",
       "knowledge_point": "货比三家",
       "difficulty": 1,
       "score": 10,
@@ -89,15 +89,15 @@
     },
     {
       "type": "choice",
-      "question": "同一种笔，甲店9.6元，乙店11.0元，哪家便宜？",
+      "question": "同一种笔，甲店11.0元，乙店9.6元，哪家便宜？",
       "options": [
         "无法判断",
         "乙店",
         "一样便宜",
         "甲店"
       ],
-      "answer": "甲店",
-      "explanation": "9.6<11.0，甲店便宜。",
+      "answer": "乙店",
+      "explanation": "9.6<11.0，乙店便宜。",
       "knowledge_point": "货比三家",
       "difficulty": 1,
       "score": 10,

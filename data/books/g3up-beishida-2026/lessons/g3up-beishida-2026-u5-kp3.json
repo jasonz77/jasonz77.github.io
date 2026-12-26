@@ -9,15 +9,15 @@
   "questions": [
     {
       "type": "choice",
-      "question": "直角是多少度？",
+      "question": "正方形的一个角是什么角？",
       "options": [
-        "90度",
-        "45度",
-        "60度",
-        "180度"
+        "锐角",
+        "钝角",
+        "直角",
+        "没有角"
       ],
-      "answer": "90度",
-      "explanation": "直角90°。",
+      "answer": "直角",
+      "explanation": "正方形的4个角都是直角。",
       "knowledge_point": "认识直角",
       "difficulty": 1,
       "score": 10,
@@ -73,15 +73,15 @@
     },
     {
       "type": "choice",
-      "question": "比直角小的角叫？",
+      "question": "比直角小的角叫什么？",
       "options": [
         "钝角",
-        "周角",
+        "直角",
         "锐角",
-        "平角"
+        "没有角"
       ],
       "answer": "锐角",
-      "explanation": "小于90°是锐角。",
+      "explanation": "比直角小的是锐角。",
       "knowledge_point": "认识直角",
       "difficulty": 1,
       "score": 10,
@@ -89,15 +89,15 @@
     },
     {
       "type": "choice",
-      "question": "比直角大、比平角小的角叫？",
+      "question": "比直角大的角叫什么？",
       "options": [
         "钝角",
-        "周角",
         "直角",
-        "锐角"
+        "锐角",
+        "没有角"
       ],
       "answer": "钝角",
-      "explanation": "90°到180°之间是钝角。",
+      "explanation": "比直角大的是钝角。",
       "knowledge_point": "认识直角",
       "difficulty": 1,
       "score": 10,

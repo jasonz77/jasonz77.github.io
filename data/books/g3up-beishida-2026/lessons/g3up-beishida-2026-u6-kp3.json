@@ -9,15 +9,15 @@
   "questions": [
     {
       "type": "choice",
-      "question": "计算：184÷8=？",
+      "question": "计算：240÷6=？",
       "options": [
-        "33",
-        "21",
-        "25",
-        "23"
+        "30",
+        "40",
+        "46",
+        "24"
       ],
-      "answer": "23",
-      "explanation": "想8×23=184，所以商是23。",
+      "answer": "40",
+      "explanation": "24个十除以6得4个十，是40。",
       "knowledge_point": "丰收了",
       "difficulty": 1,
       "score": 10,
@@ -25,15 +25,15 @@
     },
     {
       "type": "choice",
-      "question": "计算：315÷7=？",
+      "question": "计算：350÷7=？",
       "options": [
+        "50",
         "45",
-        "47",
         "55",
-        "43"
+        "35"
       ],
-      "answer": "45",
-      "explanation": "想7×45=315，所以商是45。",
+      "answer": "50",
+      "explanation": "35个十除以7得5个十，是50。",
       "knowledge_point": "丰收了",
       "difficulty": 1,
       "score": 10,
@@ -41,15 +41,15 @@
     },
     {
       "type": "choice",
-      "question": "计算：246÷6=？",
+      "question": "计算：270÷9=？",
       "options": [
-        "43",
-        "39",
-        "51",
-        "41"
+        "33",
+        "27",
+        "30",
+        "40"
       ],
-      "answer": "41",
-      "explanation": "想6×41=246，所以商是41。",
+      "answer": "30",
+      "explanation": "27个十除以9得3个十，是30。",
       "knowledge_point": "丰收了",
       "difficulty": 1,
       "score": 10,
@@ -57,15 +57,15 @@
     },
     {
       "type": "choice",
-      "question": "计算：324÷9=？",
+      "question": "计算：320÷8=？",
       "options": [
-        "38",
-        "34",
-        "46",
-        "36"
+        "42",
+        "32",
+        "48",
+        "40"
       ],
-      "answer": "36",
-      "explanation": "想9×36=324，所以商是36。",
+      "answer": "40",
+      "explanation": "32个十除以8得4个十，是40。",
       "knowledge_point": "丰收了",
       "difficulty": 1,
       "score": 10,
@@ -73,15 +73,15 @@
     },
     {
       "type": "choice",
-      "question": "计算：138÷3=？",
+      "question": "计算：140÷7=？",
       "options": [
-        "48",
-        "56",
-        "46",
-        "44"
+        "70",
+        "20",
+        "27",
+        "14"
       ],
-      "answer": "46",
-      "explanation": "想3×46=138，所以商是46。",
+      "answer": "20",
+      "explanation": "14个十除以7得2个十，是20。",
       "knowledge_point": "丰收了",
       "difficulty": 1,
       "score": 10,
@@ -89,15 +89,15 @@
     },
     {
       "type": "choice",
-      "question": "计算：68÷2=？",
+      "question": "计算：90÷3=？",
       "options": [
-        "34",
-        "44",
-        "32",
-        "36"
+        "3",
+        "33",
+        "30",
+        "27"
       ],
-      "answer": "34",
-      "explanation": "想2×34=68，所以商是34。",
+      "answer": "30",
+      "explanation": "9个十除以3得3个十，是30。",
       "knowledge_point": "丰收了",
       "difficulty": 1,
       "score": 10,

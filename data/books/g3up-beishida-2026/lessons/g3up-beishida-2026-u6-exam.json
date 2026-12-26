@@ -41,15 +41,15 @@
     },
     {
       "type": "choice",
-      "question": "挑战计算：246÷6=？",
+      "question": "挑战计算：240÷6=？",
       "options": [
-        "43",
-        "39",
-        "51",
-        "41"
+        "30",
+        "46",
+        "40",
+        "24"
       ],
-      "answer": "41",
-      "explanation": "想6×41=246，所以商是41。",
+      "answer": "40",
+      "explanation": "24个十除以6得4个十，是40。",
       "knowledge_point": "丰收了",
       "difficulty": 1,
       "score": 10,
@@ -57,15 +57,15 @@
     },
     {
       "type": "choice",
-      "question": "挑战计算：118÷2=？",
+      "question": "挑战计算：78÷6=？",
       "options": [
-        "69",
-        "59",
-        "57",
-        "61"
+        "16",
+        "13",
+        "12",
+        "18"
       ],
-      "answer": "59",
-      "explanation": "想2×59=118，所以商是59。",
+      "answer": "13",
+      "explanation": "想6×13=78，所以商是13。",
       "knowledge_point": "植树",
       "difficulty": 1,
       "score": 10,

@@ -41,15 +41,15 @@
     },
     {
       "type": "choice",
-      "question": "计算：18×5=？（第2题）",
+      "question": "计算：12×6=？",
       "options": [
-        "90",
-        "95",
-        "85",
-        "100"
+        "72",
+        "62",
+        "82",
+        "66"
       ],
-      "answer": "90",
-      "explanation": "18×5=90。",
+      "answer": "72",
+      "explanation": "12×6=72。",
       "knowledge_point": "需要多少钱",
       "difficulty": 1,
       "score": 10,
@@ -73,15 +73,15 @@
     },
     {
       "type": "choice",
-      "question": "计算：12×2=？",
+      "question": "计算：27×3=？",
       "options": [
-        "34",
-        "24",
-        "22",
-        "26"
+        "71",
+        "81",
+        "91",
+        "74"
       ],
-      "answer": "24",
-      "explanation": "12×2=24。",
+      "answer": "81",
+      "explanation": "27×3=81。",
       "knowledge_point": "需要多少钱",
       "difficulty": 1,
       "score": 10,

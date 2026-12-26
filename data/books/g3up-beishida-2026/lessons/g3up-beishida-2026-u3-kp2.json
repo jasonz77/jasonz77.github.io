@@ -9,7 +9,7 @@
   "questions": [
     {
       "type": "choice",
-      "question": "计算：324+362=？",
+      "question": "养殖场有324只鸡和362只鸭，鸡和鸭一共多少只？",
       "options": [
         "686",
         "786",
@@ -17,7 +17,7 @@
         "696"
       ],
       "answer": "686",
-      "explanation": "相同数位对齐相加，得686。",
+      "explanation": "324+362=686只。",
       "knowledge_point": "小小养殖场",
       "difficulty": 1,
       "score": 10,
@@ -43,10 +43,10 @@
       "type": "choice",
       "question": "计算：453+230=？",
       "options": [
-        "783",
-        "683",
         "693",
-        "673"
+        "673",
+        "783",
+        "683"
       ],
       "answer": "683",
       "explanation": "相同数位对齐相加，得683。",

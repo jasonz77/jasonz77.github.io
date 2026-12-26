@@ -58,7 +58,7 @@
     },
     {
       "type": "choice",
-      "question": "从校门进校园，正前方是教学楼，教学楼在校门的哪个方向要看什么？",
+      "question": "从校门进校园，正前方是教学楼。想知道教学楼在校门的哪个方向，要看什么？",
       "options": [
         "看颜色",
         "看方向标确定的方位",
@@ -66,7 +66,7 @@
         "看人数"
       ],
       "answer": "看方向标确定的方位",
-      "explanation": "结合方向标判断。",
+      "explanation": "结合方向标判断方位。",
       "knowledge_point": "美丽的校园",
       "difficulty": 1,
       "score": 10,
@@ -92,13 +92,13 @@
       "type": "choice",
       "question": "平面图画得太小看不清，应该怎么办？",
       "options": [
-        "放大比例重新画",
+        "画大一点重新画",
         "涂黑",
         "扔掉",
         "不标名称"
       ],
-      "answer": "放大比例重新画",
-      "explanation": "放大并标清名称。",
+      "answer": "画大一点重新画",
+      "explanation": "画大一些并标清名称。",
       "knowledge_point": "美丽的校园",
       "difficulty": 1,
       "score": 10,

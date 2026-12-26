@@ -25,15 +25,15 @@
     },
     {
       "type": "choice",
-      "question": "下面哪个图形有直角？",
+      "question": "下面哪个图形一定有直角？",
       "options": [
         "圆",
         "长方形",
-        "三角形都一定没有",
+        "三角形",
         "弯线"
       ],
       "answer": "长方形",
-      "explanation": "长方形有直角。",
+      "explanation": "长方形的4个角都是直角。",
       "knowledge_point": "欣赏与设计",
       "difficulty": 1,
       "score": 10,
@@ -73,15 +73,15 @@
     },
     {
       "type": "choice",
-      "question": "正方形剪去一个角，剩下图形可能有几个角？",
+      "question": "正方形沿一条不经过顶点的线剪去一个角，剩下图形有几个角？",
       "options": [
-        "0个",
-        "2个",
+        "3个",
+        "4个",
         "5个",
         "9个"
       ],
       "answer": "5个",
-      "explanation": "剪去一角多出一条边，共5个角。",
+      "explanation": "剪口多出一条边，剩下5个角。",
       "knowledge_point": "欣赏与设计",
       "difficulty": 1,
       "score": 10,
