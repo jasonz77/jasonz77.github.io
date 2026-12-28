@@ -9,15 +9,15 @@
   "questions": [
     {
       "type": "choice",
-      "question": "选出正确的句子：What is it?",
+      "question": "老师指着一只猫问：What is it? 你回答：",
       "options": [
-        "What do you like?",
-        "I have a small nose.",
-        "Who is he?",
-        "What is it?"
+        "It is a cat.",
+        "It is a dog.",
+        "It is a rabbit.",
+        "It is a frog."
       ],
-      "answer": "What is it?",
-      "explanation": "本单元重点句型：What is it? It is a cat.",
+      "answer": "It is a cat.",
+      "explanation": "猫是 cat。",
       "knowledge_point": "Unit 6 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -25,15 +25,15 @@
     },
     {
       "type": "choice",
-      "question": "选出正确的回答：It is a cat.",
+      "question": "老师指着一只狗问：What is it? 你回答：",
       "options": [
-        "I am happy.",
-        "I have long hair.",
         "It is a cat.",
-        "I like apples."
+        "It is a mouse.",
+        "It is a dog.",
+        "It is a squirrel."
       ],
-      "answer": "It is a cat.",
-      "explanation": "本单元重点句型：What is it? It is a cat.",
+      "answer": "It is a dog.",
+      "explanation": "狗是 dog。",
       "knowledge_point": "Unit 6 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -41,15 +41,15 @@
     },
     {
       "type": "choice",
-      "question": "“What is it?”是本单元的重点句型吗？选出它。",
+      "question": "“这是什么？”用英语怎么说？",
       "options": [
-        "How is the weather?",
+        "What is it?",
         "Who is he?",
-        "What do you like?",
-        "What is it?"
+        "How are you?",
+        "What do you like?"
       ],
       "answer": "What is it?",
-      "explanation": "本单元重点句型：What is it? It is a cat.",
+      "explanation": "“这是什么”是 What is it?",
       "knowledge_point": "Unit 6 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -57,15 +57,15 @@
     },
     {
       "type": "choice",
-      "question": "选出与“It is a cat.”意思相同的句子。",
+      "question": "“它是一只兔子。”用英语怎么说？",
       "options": [
-        "I like apples.",
-        "She can skip.",
         "It is a cat.",
-        "I have long hair."
+        "It is a rabbit.",
+        "It is a frog.",
+        "It is a mouse."
       ],
-      "answer": "It is a cat.",
-      "explanation": "本单元重点句型：What is it? It is a cat.",
+      "answer": "It is a rabbit.",
+      "explanation": "兔子是 rabbit。",
       "knowledge_point": "Unit 6 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -73,15 +73,15 @@
     },
     {
       "type": "choice",
-      "question": "老师问：What is it? 你可以回答：",
+      "question": "读句子：It is a frog. 它是什么？",
       "options": [
-        "This is a gift for you.",
-        "I have long hair.",
-        "I am happy.",
-        "It is a cat."
+        "老鼠",
+        "松鼠",
+        "青蛙",
+        "兔子"
       ],
-      "answer": "It is a cat.",
-      "explanation": "本单元重点句型：What is it? It is a cat.",
+      "answer": "青蛙",
+      "explanation": "frog 是青蛙。",
       "knowledge_point": "Unit 6 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -89,15 +89,15 @@
     },
     {
       "type": "choice",
-      "question": "选出本单元的问句。",
+      "question": "“It is a mouse.”是什么意思？",
       "options": [
-        "Happy birthday!",
-        "I have a small nose.",
-        "What is it?",
-        "How are you?"
+        "它是一只老鼠。",
+        "它是一只猫。",
+        "它是一只狗。",
+        "它是一只青蛙。"
       ],
-      "answer": "What is it?",
-      "explanation": "本单元重点句型：What is it? It is a cat.",
+      "answer": "它是一只老鼠。",
+      "explanation": "mouse 是老鼠。",
       "knowledge_point": "Unit 6 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -107,10 +107,10 @@
   "knowledge": {
     "point": "Unit 6 重点句型",
     "core_concept": "重点句型：What is it? It is a cat.",
-    "key_formula": "见教材",
-    "tips": "先读题，再选答案。",
+    "key_formula": "What is it? — It is a cat.",
+    "tips": "问动物用 What is it?，回答 It is a ...。",
     "common_mistakes": [
-      "混淆相近单词。"
+      "mouse 和 mouth 记混。"
     ]
   }
 }

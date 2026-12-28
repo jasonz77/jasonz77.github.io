@@ -11,13 +11,13 @@
       "type": "choice",
       "question": "“head”的意思是？",
       "options": [
-        "葡萄",
-        "香蕉",
-        "蛋糕",
+        "头发",
+        "脸",
+        "嘴",
         "头"
       ],
       "answer": "头",
-      "explanation": "head 是“头”。",
+      "explanation": "head 是头。",
       "knowledge_point": "Unit 3 核心词汇",
       "difficulty": 1,
       "score": 10,
@@ -27,10 +27,10 @@
       "type": "choice",
       "question": "“头发”用英语怎么说？",
       "options": [
-        "wind",
-        "mouse",
+        "head",
         "hair",
-        "tired"
+        "face",
+        "ear"
       ],
       "answer": "hair",
       "explanation": "“头发”是 hair。",
@@ -43,13 +43,13 @@
       "type": "choice",
       "question": "“eye”的意思是？",
       "options": [
-        "晴朗的",
-        "牛奶",
-        "难过的",
-        "眼睛"
+        "眼睛",
+        "耳朵",
+        "鼻子",
+        "嘴"
       ],
       "answer": "眼睛",
-      "explanation": "eye 是“眼睛”。",
+      "explanation": "eye 是眼睛。",
       "knowledge_point": "Unit 3 核心词汇",
       "difficulty": 1,
       "score": 10,
@@ -59,10 +59,10 @@
       "type": "choice",
       "question": "“耳朵”用英语怎么说？",
       "options": [
-        "apple",
-        "frog",
-        "sunny",
-        "ear"
+        "ear",
+        "eye",
+        "nose",
+        "mouth"
       ],
       "answer": "ear",
       "explanation": "“耳朵”是 ear。",
@@ -75,13 +75,13 @@
       "type": "choice",
       "question": "“nose”的意思是？",
       "options": [
-        "鱼",
-        "牛奶",
+        "嘴",
+        "眼睛",
         "鼻子",
-        "雨"
+        "头"
       ],
       "answer": "鼻子",
-      "explanation": "nose 是“鼻子”。",
+      "explanation": "nose 是鼻子。",
       "knowledge_point": "Unit 3 核心词汇",
       "difficulty": 1,
       "score": 10,
@@ -89,15 +89,15 @@
     },
     {
       "type": "choice",
-      "question": "“嘴”用英语怎么说？",
+      "question": "“脸”用英语怎么说？",
       "options": [
-        "run",
+        "face",
+        "hair",
         "mouth",
-        "fish",
-        "sad"
+        "ear"
       ],
-      "answer": "mouth",
-      "explanation": "“嘴”是 mouth。",
+      "answer": "face",
+      "explanation": "“脸”是 face。",
       "knowledge_point": "Unit 3 核心词汇",
       "difficulty": 1,
       "score": 10,
@@ -107,10 +107,10 @@
   "knowledge": {
     "point": "Unit 3 核心词汇",
     "core_concept": "核心词汇：head, hair, eye, ear, nose, mouth, face",
-    "key_formula": "见教材",
-    "tips": "先读题，再选答案。",
+    "key_formula": "I have a small nose. I have long hair.",
+    "tips": "脸的部位：eye 眼睛、ear 耳朵、nose 鼻子、mouth 嘴、face 脸。",
     "common_mistakes": [
-      "混淆相近单词。"
+      "eye 和 ear 记混。"
     ]
   }
 }

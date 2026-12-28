@@ -9,15 +9,15 @@
   "questions": [
     {
       "type": "choice",
-      "question": "阅读《Coco's day in the park》前先认词：“cat”是？",
+      "question": "读句子：I see a squirrel. 我看见了什么？",
       "options": [
-        "眼睛",
-        "青蛙",
-        "爸爸",
-        "猫"
+        "兔子",
+        "猫",
+        "松鼠",
+        "青蛙"
       ],
-      "answer": "猫",
-      "explanation": "cat 是“猫”。",
+      "answer": "松鼠",
+      "explanation": "squirrel 是松鼠。",
       "knowledge_point": "Unit 6 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -25,15 +25,15 @@
     },
     {
       "type": "choice",
-      "question": "阅读《Coco's day in the park》前先认词：“mouse”是？",
+      "question": "读句子：The cat is small. 猫怎么样？",
       "options": [
-        "老鼠",
-        "跳绳",
-        "晴朗的",
-        "爸爸"
+        "大",
+        "开心",
+        "小",
+        "累"
       ],
-      "answer": "老鼠",
-      "explanation": "mouse 是“老鼠”。",
+      "answer": "小",
+      "explanation": "small 是小的。",
       "knowledge_point": "Unit 6 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -41,15 +41,15 @@
     },
     {
       "type": "choice",
-      "question": "阅读《Coco's day in the park》前先认词：“dog”是？",
+      "question": "读句子：I like dogs. 我喜欢什么？",
       "options": [
-        "玩具飞机",
-        "狗",
-        "果汁",
-        "蛋糕"
+        "猫",
+        "兔子",
+        "老鼠",
+        "狗"
       ],
       "answer": "狗",
-      "explanation": "dog 是“狗”。",
+      "explanation": "dogs 是狗。",
       "knowledge_point": "Unit 6 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -57,15 +57,15 @@
     },
     {
       "type": "choice",
-      "question": "本单元的阅读题目是？",
+      "question": "读句子：It is a rabbit. 下面哪句和它意思一样？",
       "options": [
-        "A funny food face",
-        "How are you?",
-        "Families",
-        "Coco's day in the park"
+        "它是一只兔子。",
+        "它是一只猫。",
+        "它是一只青蛙。",
+        "它是一只松鼠。"
       ],
-      "answer": "Coco's day in the park",
-      "explanation": "本单元阅读是《Coco's day in the park》。",
+      "answer": "它是一只兔子。",
+      "explanation": "rabbit 是兔子。",
       "knowledge_point": "Unit 6 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -73,15 +73,15 @@
     },
     {
       "type": "choice",
-      "question": "复习一下：本单元的阅读题目是？",
+      "question": "在公园看见一只青蛙，你会说：",
       "options": [
-        "In the park",
-        "Minmin's haircut",
-        "Coco's day in the park",
-        "Families"
+        "It is a frog.",
+        "It is a mouse.",
+        "It is a cat.",
+        "It is a dog."
       ],
-      "answer": "Coco's day in the park",
-      "explanation": "本单元阅读是《Coco's day in the park》。",
+      "answer": "It is a frog.",
+      "explanation": "青蛙是 frog。",
       "knowledge_point": "Unit 6 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -89,15 +89,15 @@
     },
     {
       "type": "choice",
-      "question": "本单元的大问题（Big Question）是？",
+      "question": "同桌指着松鼠问：What is it? 你回答：",
       "options": [
-        "What do we look like?",
-        "What do we like about small animals?",
-        "How do we have fun?",
-        "What do we know about weather?"
+        "It is a rabbit.",
+        "It is a cat.",
+        "It is a frog.",
+        "It is a squirrel."
       ],
-      "answer": "What do we like about small animals?",
-      "explanation": "大问题是 What do we like about small animals?",
+      "answer": "It is a squirrel.",
+      "explanation": "松鼠是 squirrel。",
       "knowledge_point": "Unit 6 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -107,10 +107,10 @@
   "knowledge": {
     "point": "Unit 6 主题阅读",
     "core_concept": "阅读：《Coco's day in the park》",
-    "key_formula": "见教材",
-    "tips": "先读题，再选答案。",
+    "key_formula": "What is it? — It is a cat.",
+    "tips": "问动物用 What is it?，回答 It is a ...。",
     "common_mistakes": [
-      "混淆相近单词。"
+      "mouse 和 mouth 记混。"
     ]
   }
 }

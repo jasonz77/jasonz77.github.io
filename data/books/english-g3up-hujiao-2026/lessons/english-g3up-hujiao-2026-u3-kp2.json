@@ -9,15 +9,15 @@
   "questions": [
     {
       "type": "choice",
-      "question": "选出正确的句子：I have a small nose.",
+      "question": "“我有一个小鼻子。”用英语怎么说？",
       "options": [
-        "What do you like?",
-        "I can run.",
-        "I have a small nose.",
-        "What is it?"
+        "I have long hair.",
+        "I have big eyes.",
+        "I have a big mouth.",
+        "I have a small nose."
       ],
       "answer": "I have a small nose.",
-      "explanation": "本单元重点句型：I have a small nose. I have long hair.",
+      "explanation": "小鼻子是 a small nose。",
       "knowledge_point": "Unit 3 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -25,15 +25,15 @@
     },
     {
       "type": "choice",
-      "question": "选出正确的回答：I have long hair.",
+      "question": "“我有长头发。”用英语怎么说？",
       "options": [
-        "He is my father.",
-        "I have long hair.",
-        "I like apples.",
-        "She can skip."
+        "I have a small nose.",
+        "I have big eyes.",
+        "I have small ears.",
+        "I have long hair."
       ],
       "answer": "I have long hair.",
-      "explanation": "本单元重点句型：I have a small nose. I have long hair.",
+      "explanation": "长头发是 long hair。",
       "knowledge_point": "Unit 3 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -41,15 +41,15 @@
     },
     {
       "type": "choice",
-      "question": "“I have a small nose.”是本单元的重点句型吗？选出它。",
+      "question": "读句子：I have big eyes. 我有什么？",
       "options": [
-        "What do you like?",
-        "Who is he?",
-        "I have a small nose.",
-        "I can run."
+        "小鼻子",
+        "长头发",
+        "小耳朵",
+        "大眼睛"
       ],
-      "answer": "I have a small nose.",
-      "explanation": "本单元重点句型：I have a small nose. I have long hair.",
+      "answer": "大眼睛",
+      "explanation": "big eyes 是大眼睛。",
       "knowledge_point": "Unit 3 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -57,15 +57,15 @@
     },
     {
       "type": "choice",
-      "question": "选出与“I have long hair.”意思相同的句子。",
+      "question": "读句子：I have a small mouth. 我有什么？",
       "options": [
-        "I like apples.",
-        "He is my father.",
-        "It is sunny.",
-        "I have long hair."
+        "大眼睛",
+        "长头发",
+        "小鼻子",
+        "小嘴巴"
       ],
-      "answer": "I have long hair.",
-      "explanation": "本单元重点句型：I have a small nose. I have long hair.",
+      "answer": "小嘴巴",
+      "explanation": "a small mouth 是小嘴巴。",
       "knowledge_point": "Unit 3 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -73,15 +73,15 @@
     },
     {
       "type": "choice",
-      "question": "老师问：I have a small nose. 你可以回答：",
+      "question": "介绍自己：你的耳朵很小，你会说：",
       "options": [
-        "I am happy.",
-        "It is a cat.",
-        "This is a gift for you.",
-        "I have long hair."
+        "I have big eyes.",
+        "I have small ears.",
+        "I have long hair.",
+        "I have a small nose."
       ],
-      "answer": "I have long hair.",
-      "explanation": "本单元重点句型：I have a small nose. I have long hair.",
+      "answer": "I have small ears.",
+      "explanation": "小耳朵是 small ears。",
       "knowledge_point": "Unit 3 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -89,15 +89,15 @@
     },
     {
       "type": "choice",
-      "question": "选出本单元的问句。",
+      "question": "“I have long hair.”是什么意思？",
       "options": [
-        "Who is he?",
-        "I have a small nose.",
-        "Happy birthday!",
-        "I can run."
+        "我有长头发。",
+        "我有小鼻子。",
+        "我有大眼睛。",
+        "我有小耳朵。"
       ],
-      "answer": "I have a small nose.",
-      "explanation": "本单元重点句型：I have a small nose. I have long hair.",
+      "answer": "我有长头发。",
+      "explanation": "long hair 是长头发。",
       "knowledge_point": "Unit 3 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -107,10 +107,10 @@
   "knowledge": {
     "point": "Unit 3 重点句型",
     "core_concept": "重点句型：I have a small nose. I have long hair.",
-    "key_formula": "见教材",
-    "tips": "先读题，再选答案。",
+    "key_formula": "I have a small nose. I have long hair.",
+    "tips": "脸的部位：eye 眼睛、ear 耳朵、nose 鼻子、mouth 嘴、face 脸。",
     "common_mistakes": [
-      "混淆相近单词。"
+      "eye 和 ear 记混。"
     ]
   }
 }

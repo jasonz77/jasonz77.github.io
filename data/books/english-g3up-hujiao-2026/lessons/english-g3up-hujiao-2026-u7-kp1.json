@@ -11,13 +11,13 @@
       "type": "choice",
       "question": "“sunny”的意思是？",
       "options": [
-        "蛋糕",
+        "多云的",
         "下雨的",
-        "兔子",
+        "有风的",
         "晴朗的"
       ],
       "answer": "晴朗的",
-      "explanation": "sunny 是“晴朗的”。",
+      "explanation": "sunny 是晴朗的。",
       "knowledge_point": "Unit 7 核心词汇",
       "difficulty": 1,
       "score": 10,
@@ -27,10 +27,10 @@
       "type": "choice",
       "question": "“太阳”用英语怎么说？",
       "options": [
-        "fly a kite",
-        "rainy",
         "sun",
-        "rain"
+        "cloud",
+        "rain",
+        "wind"
       ],
       "answer": "sun",
       "explanation": "“太阳”是 sun。",
@@ -43,13 +43,13 @@
       "type": "choice",
       "question": "“cloudy”的意思是？",
       "options": [
+        "晴朗的",
         "多云的",
-        "玩偶",
-        "姐妹",
-        "松鼠"
+        "下雨的",
+        "有风的"
       ],
       "answer": "多云的",
-      "explanation": "cloudy 是“多云的”。",
+      "explanation": "cloudy 是多云的。",
       "knowledge_point": "Unit 7 核心词汇",
       "difficulty": 1,
       "score": 10,
@@ -59,10 +59,10 @@
       "type": "choice",
       "question": "“云”用英语怎么说？",
       "options": [
-        "mother",
         "cloud",
-        "apple",
-        "head"
+        "sun",
+        "rain",
+        "wind"
       ],
       "answer": "cloud",
       "explanation": "“云”是 cloud。",
@@ -75,13 +75,13 @@
       "type": "choice",
       "question": "“rainy”的意思是？",
       "options": [
-        "葡萄",
-        "多云的",
         "下雨的",
-        "老鼠"
+        "晴朗的",
+        "多云的",
+        "有风的"
       ],
       "answer": "下雨的",
-      "explanation": "rainy 是“下雨的”。",
+      "explanation": "rainy 是下雨的。",
       "knowledge_point": "Unit 7 核心词汇",
       "difficulty": 1,
       "score": 10,
@@ -89,15 +89,15 @@
     },
     {
       "type": "choice",
-      "question": "“雨”用英语怎么说？",
+      "question": "“有风的”用英语怎么说？",
       "options": [
-        "hair",
-        "cat",
-        "rain",
-        "rabbit"
+        "sunny",
+        "cloudy",
+        "windy",
+        "rainy"
       ],
-      "answer": "rain",
-      "explanation": "“雨”是 rain。",
+      "answer": "windy",
+      "explanation": "“有风的”是 windy。",
       "knowledge_point": "Unit 7 核心词汇",
       "difficulty": 1,
       "score": 10,
@@ -107,10 +107,10 @@
   "knowledge": {
     "point": "Unit 7 核心词汇",
     "core_concept": "核心词汇：sunny, sun, cloudy, cloud, rainy, rain, windy, wind",
-    "key_formula": "见教材",
-    "tips": "先读题，再选答案。",
+    "key_formula": "How is the weather? — It is sunny.",
+    "tips": "sun 太阳→sunny 晴朗，cloud 云→cloudy 多云，rain 雨→rainy 下雨，wind 风→windy 有风。",
     "common_mistakes": [
-      "混淆相近单词。"
+      "sun 和 sunny 混用。"
     ]
   }
 }

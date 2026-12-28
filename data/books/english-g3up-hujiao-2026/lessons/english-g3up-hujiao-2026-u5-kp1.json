@@ -11,13 +11,13 @@
       "type": "choice",
       "question": "“milk”的意思是？",
       "options": [
+        "果汁",
+        "苹果",
         "牛奶",
-        "蜡烛",
-        "跳绳",
-        "云"
+        "香蕉"
       ],
       "answer": "牛奶",
-      "explanation": "milk 是“牛奶”。",
+      "explanation": "milk 是牛奶。",
       "knowledge_point": "Unit 5 核心词汇",
       "difficulty": 1,
       "score": 10,
@@ -27,10 +27,10 @@
       "type": "choice",
       "question": "“果汁”用英语怎么说？",
       "options": [
+        "milk",
+        "grape",
         "juice",
-        "cat",
-        "mouth",
-        "skip"
+        "tomato"
       ],
       "answer": "juice",
       "explanation": "“果汁”是 juice。",
@@ -43,13 +43,13 @@
       "type": "choice",
       "question": "“apple”的意思是？",
       "options": [
+        "香蕉",
         "苹果",
-        "累的",
-        "蜡烛",
-        "嘴"
+        "葡萄",
+        "西红柿"
       ],
       "answer": "苹果",
-      "explanation": "apple 是“苹果”。",
+      "explanation": "apple 是苹果。",
       "knowledge_point": "Unit 5 核心词汇",
       "difficulty": 1,
       "score": 10,
@@ -59,10 +59,10 @@
       "type": "choice",
       "question": "“香蕉”用英语怎么说？",
       "options": [
+        "apple",
+        "grape",
         "banana",
-        "father",
-        "skip",
-        "fly a kite"
+        "carrot"
       ],
       "answer": "banana",
       "explanation": "“香蕉”是 banana。",
@@ -76,12 +76,12 @@
       "question": "“grape”的意思是？",
       "options": [
         "葡萄",
-        "妈妈",
-        "跳绳",
-        "面条"
+        "苹果",
+        "胡萝卜",
+        "西红柿"
       ],
       "answer": "葡萄",
-      "explanation": "grape 是“葡萄”。",
+      "explanation": "grape 是葡萄。",
       "knowledge_point": "Unit 5 核心词汇",
       "difficulty": 1,
       "score": 10,
@@ -91,10 +91,10 @@
       "type": "choice",
       "question": "“西红柿”用英语怎么说？",
       "options": [
-        "tomato",
+        "carrot",
         "fish",
-        "card",
-        "skip"
+        "tomato",
+        "meat"
       ],
       "answer": "tomato",
       "explanation": "“西红柿”是 tomato。",
@@ -107,10 +107,10 @@
   "knowledge": {
     "point": "Unit 5 核心词汇",
     "core_concept": "核心词汇：milk, juice, apple, banana, grape, tomato, carrot, fish, meat",
-    "key_formula": "见教材",
-    "tips": "先读题，再选答案。",
+    "key_formula": "What do you like? — I like apples.",
+    "tips": "喜欢水果用复数：I like apples / bananas / grapes。",
     "common_mistakes": [
-      "混淆相近单词。"
+      "水果忘了加 s。"
     ]
   }
 }

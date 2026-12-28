@@ -11,13 +11,13 @@
       "type": "choice",
       "question": "“cake”的意思是？",
       "options": [
-        "老鼠",
-        "西红柿",
+        "蜡烛",
+        "礼物",
         "蛋糕",
-        "面条"
+        "卡片"
       ],
       "answer": "蛋糕",
-      "explanation": "cake 是“蛋糕”。",
+      "explanation": "cake 是蛋糕。",
       "knowledge_point": "Unit 8 核心词汇",
       "difficulty": 1,
       "score": 10,
@@ -27,10 +27,10 @@
       "type": "choice",
       "question": "“蜡烛”用英语怎么说？",
       "options": [
-        "apple",
-        "squirrel",
-        "mouth",
-        "candle"
+        "cake",
+        "gift",
+        "candle",
+        "card"
       ],
       "answer": "candle",
       "explanation": "“蜡烛”是 candle。",
@@ -43,13 +43,13 @@
       "type": "choice",
       "question": "“gift”的意思是？",
       "options": [
-        "云",
-        "累的",
+        "玩偶",
+        "玩具飞机",
         "礼物",
-        "耳朵"
+        "面条"
       ],
       "answer": "礼物",
-      "explanation": "gift 是“礼物”。",
+      "explanation": "gift 是礼物。",
       "knowledge_point": "Unit 8 核心词汇",
       "difficulty": 1,
       "score": 10,
@@ -59,10 +59,10 @@
       "type": "choice",
       "question": "“玩具飞机”用英语怎么说？",
       "options": [
-        "skateboard",
-        "wind",
         "toy plane",
-        "apple"
+        "doll",
+        "card",
+        "cake"
       ],
       "answer": "toy plane",
       "explanation": "“玩具飞机”是 toy plane。",
@@ -75,13 +75,13 @@
       "type": "choice",
       "question": "“doll”的意思是？",
       "options": [
-        "风",
         "礼物",
-        "下雨的",
+        "蜡烛",
+        "卡片",
         "玩偶"
       ],
       "answer": "玩偶",
-      "explanation": "doll 是“玩偶”。",
+      "explanation": "doll 是玩偶。",
       "knowledge_point": "Unit 8 核心词汇",
       "difficulty": 1,
       "score": 10,
@@ -89,15 +89,15 @@
     },
     {
       "type": "choice",
-      "question": "“卡片”用英语怎么说？",
+      "question": "“面条”用英语怎么说？",
       "options": [
-        "milk",
-        "eye",
-        "mouse",
-        "card"
+        "noodles",
+        "cake",
+        "gift",
+        "doll"
       ],
-      "answer": "card",
-      "explanation": "“卡片”是 card。",
+      "answer": "noodles",
+      "explanation": "“面条”是 noodles。",
       "knowledge_point": "Unit 8 核心词汇",
       "difficulty": 1,
       "score": 10,
@@ -107,10 +107,10 @@
   "knowledge": {
     "point": "Unit 8 核心词汇",
     "core_concept": "核心词汇：cake, candle, gift, toy plane, doll, card, noodles",
-    "key_formula": "见教材",
-    "tips": "先读题，再选答案。",
+    "key_formula": "Happy birthday! — Thank you! This is a gift for you.",
+    "tips": "祝生日说 Happy birthday!，回答 Thank you!。",
     "common_mistakes": [
-      "混淆相近单词。"
+      "把 Happy birthday 和 Thank you 答反。"
     ]
   }
 }

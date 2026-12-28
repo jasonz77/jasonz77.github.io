@@ -9,15 +9,15 @@
   "questions": [
     {
       "type": "choice",
-      "question": "选出正确的句子：I can run.",
+      "question": "“我会跑。”用英语怎么说？",
       "options": [
-        "Happy birthday!",
-        "Who is he?",
+        "I can skip.",
         "I can run.",
-        "How is the weather?"
+        "She can run.",
+        "He can skip."
       ],
       "answer": "I can run.",
-      "explanation": "本单元重点句型：I can run. She can skip.",
+      "explanation": "我会跑是 I can run.",
       "knowledge_point": "Unit 4 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -25,15 +25,15 @@
     },
     {
       "type": "choice",
-      "question": "选出正确的回答：She can skip.",
+      "question": "“她会跳绳。”用英语怎么说？",
       "options": [
-        "I have long hair.",
-        "I am happy.",
+        "She can run.",
         "She can skip.",
-        "This is a gift for you."
+        "I can skip.",
+        "He can skip."
       ],
       "answer": "She can skip.",
-      "explanation": "本单元重点句型：I can run. She can skip.",
+      "explanation": "她会跳绳是 She can skip.",
       "knowledge_point": "Unit 4 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -41,15 +41,15 @@
     },
     {
       "type": "choice",
-      "question": "“I can run.”是本单元的重点句型吗？选出它。",
+      "question": "老师问：What can you do? 你会放风筝，你回答：",
       "options": [
-        "What is it?",
-        "Happy birthday!",
         "I can run.",
-        "How are you?"
+        "I can skip.",
+        "I can ride a bike.",
+        "I can fly a kite."
       ],
-      "answer": "I can run.",
-      "explanation": "本单元重点句型：I can run. She can skip.",
+      "answer": "I can fly a kite.",
+      "explanation": "放风筝是 fly a kite。",
       "knowledge_point": "Unit 4 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -57,15 +57,15 @@
     },
     {
       "type": "choice",
-      "question": "选出与“She can skip.”意思相同的句子。",
+      "question": "老师问：What can you do? 你会骑自行车，你回答：",
       "options": [
-        "I like apples.",
-        "It is a cat.",
-        "He is my father.",
-        "She can skip."
+        "I can fly a kite.",
+        "I can skip.",
+        "I can ride a bike.",
+        "I can run."
       ],
-      "answer": "She can skip.",
-      "explanation": "本单元重点句型：I can run. She can skip.",
+      "answer": "I can ride a bike.",
+      "explanation": "骑自行车是 ride a bike。",
       "knowledge_point": "Unit 4 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -73,15 +73,15 @@
     },
     {
       "type": "choice",
-      "question": "老师问：I can run. 你可以回答：",
+      "question": "读句子：He can skateboard. 他会什么？",
       "options": [
-        "I have long hair.",
-        "He is my father.",
-        "She can skip.",
-        "It is a cat."
+        "跳绳",
+        "跑",
+        "放风筝",
+        "玩滑板"
       ],
-      "answer": "She can skip.",
-      "explanation": "本单元重点句型：I can run. She can skip.",
+      "answer": "玩滑板",
+      "explanation": "skateboard 是滑板，这里是玩滑板。",
       "knowledge_point": "Unit 4 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -89,15 +89,15 @@
     },
     {
       "type": "choice",
-      "question": "选出本单元的问句。",
+      "question": "“She can skip.”是什么意思？",
       "options": [
-        "I can run.",
-        "What is it?",
-        "What do you like?",
-        "Happy birthday!"
+        "她会跳绳。",
+        "她会跑。",
+        "我会跳绳。",
+        "他会跳绳。"
       ],
-      "answer": "I can run.",
-      "explanation": "本单元重点句型：I can run. She can skip.",
+      "answer": "她会跳绳。",
+      "explanation": "skip 是跳绳。",
       "knowledge_point": "Unit 4 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -107,10 +107,10 @@
   "knowledge": {
     "point": "Unit 4 重点句型",
     "core_concept": "重点句型：I can run. She can skip.",
-    "key_formula": "见教材",
-    "tips": "先读题，再选答案。",
+    "key_formula": "What can you do? — I can run.",
+    "tips": "can 后面直接跟动作：I can run / She can skip。",
     "common_mistakes": [
-      "混淆相近单词。"
+      "把 fly a kite 和 ride a bike 记混。"
     ]
   }
 }

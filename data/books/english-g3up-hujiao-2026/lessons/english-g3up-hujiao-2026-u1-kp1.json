@@ -11,13 +11,13 @@
       "type": "choice",
       "question": "“happy”的意思是？",
       "options": [
-        "肉",
-        "开心的",
-        "苹果",
-        "胡萝卜"
+        "难过的",
+        "生气的",
+        "累的",
+        "开心的"
       ],
       "answer": "开心的",
-      "explanation": "happy 是“开心的”。",
+      "explanation": "happy 是“开心的”，和 sad、angry、tired 都是心情词。",
       "knowledge_point": "Unit 1 核心词汇",
       "difficulty": 1,
       "score": 10,
@@ -28,9 +28,9 @@
       "question": "“难过的”用英语怎么说？",
       "options": [
         "happy",
-        "cake",
-        "sad",
-        "ride a bike"
+        "angry",
+        "tired",
+        "sad"
       ],
       "answer": "sad",
       "explanation": "“难过的”是 sad。",
@@ -44,9 +44,9 @@
       "question": "“angry”的意思是？",
       "options": [
         "生气的",
-        "头发",
-        "玩偶",
-        "牛奶"
+        "开心的",
+        "累的",
+        "难过的"
       ],
       "answer": "生气的",
       "explanation": "angry 是“生气的”。",
@@ -59,10 +59,10 @@
       "type": "choice",
       "question": "“累的”用英语怎么说？",
       "options": [
+        "sad",
+        "happy",
         "tired",
-        "banana",
-        "apple",
-        "sister"
+        "angry"
       ],
       "answer": "tired",
       "explanation": "“累的”是 tired。",
@@ -73,15 +73,15 @@
     },
     {
       "type": "choice",
-      "question": "复习一下：“happy”的意思是？",
+      "question": "读句子：I am tired. 我现在怎么样？",
       "options": [
-        "蛋糕",
-        "爸爸",
-        "开心的",
-        "风"
+        "累了",
+        "很开心",
+        "生气了",
+        "难过了"
       ],
-      "answer": "开心的",
-      "explanation": "happy 是“开心的”。",
+      "answer": "累了",
+      "explanation": "tired 是“累的”，I am tired. 是“我累了”。",
       "knowledge_point": "Unit 1 核心词汇",
       "difficulty": 1,
       "score": 10,
@@ -89,15 +89,15 @@
     },
     {
       "type": "choice",
-      "question": "复习一下：“难过的”用英语怎么说？",
+      "question": "读句子：She is sad. 她现在怎么样？",
       "options": [
-        "noodles",
-        "skip",
-        "tired",
-        "sad"
+        "开心",
+        "生气",
+        "累",
+        "难过"
       ],
-      "answer": "sad",
-      "explanation": "“难过的”是 sad。",
+      "answer": "难过",
+      "explanation": "sad 是“难过的”。",
       "knowledge_point": "Unit 1 核心词汇",
       "difficulty": 1,
       "score": 10,
@@ -107,10 +107,10 @@
   "knowledge": {
     "point": "Unit 1 核心词汇",
     "core_concept": "核心词汇：happy, sad, angry, tired",
-    "key_formula": "见教材",
-    "tips": "先读题，再选答案。",
+    "key_formula": "How are you? — I am happy.",
+    "tips": "心情词别混：happy 开心、sad 难过、angry 生气、tired 累。",
     "common_mistakes": [
-      "混淆相近单词。"
+      "把 happy 和 sad 记反。"
     ]
   }
 }

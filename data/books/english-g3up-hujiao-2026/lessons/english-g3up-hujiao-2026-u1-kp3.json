@@ -9,15 +9,15 @@
   "questions": [
     {
       "type": "choice",
-      "question": "阅读《How are you?》前先认词：“angry”是？",
+      "question": "读句子：Tom is angry. Tom 怎么了？",
       "options": [
-        "嘴",
-        "多云的",
-        "跳绳",
-        "生气的"
+        "很开心",
+        "累了",
+        "生气了",
+        "难过了"
       ],
-      "answer": "生气的",
-      "explanation": "angry 是“生气的”。",
+      "answer": "生气了",
+      "explanation": "angry 是生气的。",
       "knowledge_point": "Unit 1 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -25,15 +25,15 @@
     },
     {
       "type": "choice",
-      "question": "阅读《How are you?》前先认词：“tired”是？",
+      "question": "读句子：I am happy today. 我今天心情怎么样？",
       "options": [
-        "风",
-        "蛋糕",
-        "累的",
-        "葡萄"
+        "难过",
+        "开心",
+        "生气",
+        "累"
       ],
-      "answer": "累的",
-      "explanation": "tired 是“累的”。",
+      "answer": "开心",
+      "explanation": "happy 是开心的。",
       "knowledge_point": "Unit 1 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -41,15 +41,15 @@
     },
     {
       "type": "choice",
-      "question": "阅读《How are you?》前先认词：“happy”是？",
+      "question": "读句子：Mum is tired. 妈妈怎么了？",
       "options": [
-        "开心的",
-        "胡萝卜",
-        "老鼠",
-        "晴朗的"
+        "开心",
+        "生气",
+        "累了",
+        "难过"
       ],
-      "answer": "开心的",
-      "explanation": "happy 是“开心的”。",
+      "answer": "累了",
+      "explanation": "tired 是累的。",
       "knowledge_point": "Unit 1 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -57,15 +57,15 @@
     },
     {
       "type": "choice",
-      "question": "本单元的阅读题目是？",
+      "question": "读句子：She is sad. 下面哪句和它意思一样？",
       "options": [
-        "Minmin's haircut",
-        "How are you?",
-        "A funny food face",
-        "We like different weather"
+        "她很开心。",
+        "她生气了。",
+        "她累了。",
+        "她很难过。"
       ],
-      "answer": "How are you?",
-      "explanation": "本单元阅读是《How are you?》。",
+      "answer": "她很难过。",
+      "explanation": "sad 是难过的。",
       "knowledge_point": "Unit 1 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -73,15 +73,15 @@
     },
     {
       "type": "choice",
-      "question": "复习一下：本单元的阅读题目是？",
+      "question": "小明跑完步满头汗，他会说：",
       "options": [
-        "A funny food face",
-        "Families",
-        "In the park",
-        "How are you?"
+        "I am happy.",
+        "I am angry.",
+        "I am sad.",
+        "I am tired."
       ],
-      "answer": "How are you?",
-      "explanation": "本单元阅读是《How are you?》。",
+      "answer": "I am tired.",
+      "explanation": "跑累了说 I am tired.",
       "knowledge_point": "Unit 1 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -89,15 +89,15 @@
     },
     {
       "type": "choice",
-      "question": "本单元的大问题（Big Question）是？",
+      "question": "收到生日礼物很开心，你会说：",
       "options": [
-        "What do we look like?",
-        "How do we feel?",
-        "What's interesting about families?",
-        "Why do we like birthdays?"
+        "I am happy.",
+        "I am sad.",
+        "I am tired.",
+        "I am angry."
       ],
-      "answer": "How do we feel?",
-      "explanation": "大问题是 How do we feel?",
+      "answer": "I am happy.",
+      "explanation": "开心说 I am happy.",
       "knowledge_point": "Unit 1 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -107,10 +107,10 @@
   "knowledge": {
     "point": "Unit 1 主题阅读",
     "core_concept": "阅读：《How are you?》",
-    "key_formula": "见教材",
-    "tips": "先读题，再选答案。",
+    "key_formula": "How are you? — I am happy.",
+    "tips": "心情词别混：happy 开心、sad 难过、angry 生气、tired 累。",
     "common_mistakes": [
-      "混淆相近单词。"
+      "把 happy 和 sad 记反。"
     ]
   }
 }

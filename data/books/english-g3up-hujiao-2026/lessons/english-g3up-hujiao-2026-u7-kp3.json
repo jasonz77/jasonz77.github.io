@@ -9,15 +9,15 @@
   "questions": [
     {
       "type": "choice",
-      "question": "阅读《We like different weather》前先认词：“cloudy”是？",
+      "question": "读句子：It is sunny today. 今天天气怎么样？",
       "options": [
-        "姐妹",
-        "苹果",
-        "放风筝",
-        "多云的"
+        "多云",
+        "晴朗",
+        "下雨",
+        "有风"
       ],
-      "answer": "多云的",
-      "explanation": "cloudy 是“多云的”。",
+      "answer": "晴朗",
+      "explanation": "sunny 是晴朗的。",
       "knowledge_point": "Unit 7 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -25,15 +25,15 @@
     },
     {
       "type": "choice",
-      "question": "阅读《We like different weather》前先认词：“cloud”是？",
+      "question": "读句子：I see the sun. 我看见了什么？",
       "options": [
-        "兔子",
+        "太阳",
         "云",
-        "跑",
-        "狗"
+        "雨",
+        "风"
       ],
-      "answer": "云",
-      "explanation": "cloud 是“云”。",
+      "answer": "太阳",
+      "explanation": "sun 是太阳。",
       "knowledge_point": "Unit 7 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -41,15 +41,15 @@
     },
     {
       "type": "choice",
-      "question": "阅读《We like different weather》前先认词：“rainy”是？",
+      "question": "读句子：It is rainy. 我要带什么？",
       "options": [
-        "青蛙",
-        "下雨的",
-        "牛奶",
-        "耳朵"
+        "风筝",
+        "滑板",
+        "蛋糕",
+        "雨伞"
       ],
-      "answer": "下雨的",
-      "explanation": "rainy 是“下雨的”。",
+      "answer": "雨伞",
+      "explanation": "下雨天带雨伞。",
       "knowledge_point": "Unit 7 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -57,15 +57,15 @@
     },
     {
       "type": "choice",
-      "question": "本单元的阅读题目是？",
+      "question": "读句子：It is cloudy. 下面哪句和它意思一样？",
       "options": [
-        "Taotao's birthday",
-        "We like different weather",
-        "A funny food face",
-        "Families"
+        "今天晴朗。",
+        "今天下雨。",
+        "今天有风。",
+        "今天多云。"
       ],
-      "answer": "We like different weather",
-      "explanation": "本单元阅读是《We like different weather》。",
+      "answer": "今天多云。",
+      "explanation": "cloudy 是多云的。",
       "knowledge_point": "Unit 7 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -73,15 +73,15 @@
     },
     {
       "type": "choice",
-      "question": "复习一下：本单元的阅读题目是？",
+      "question": "今天风很大，你会说：",
       "options": [
-        "Families",
-        "We like different weather",
-        "How are you?",
-        "Taotao's birthday"
+        "It is sunny.",
+        "It is windy.",
+        "It is cloudy.",
+        "It is rainy."
       ],
-      "answer": "We like different weather",
-      "explanation": "本单元阅读是《We like different weather》。",
+      "answer": "It is windy.",
+      "explanation": "有风说 It is windy.",
       "knowledge_point": "Unit 7 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -89,15 +89,15 @@
     },
     {
       "type": "choice",
-      "question": "本单元的大问题（Big Question）是？",
+      "question": "同桌问：How is the weather? 今天多云，你回答：",
       "options": [
-        "What's interesting about families?",
-        "How do we feel?",
-        "What do we know about weather?",
-        "How do we have fun?"
+        "It is sunny.",
+        "It is cloudy.",
+        "It is rainy.",
+        "It is windy."
       ],
-      "answer": "What do we know about weather?",
-      "explanation": "大问题是 What do we know about weather?",
+      "answer": "It is cloudy.",
+      "explanation": "多云答 It is cloudy.",
       "knowledge_point": "Unit 7 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -107,10 +107,10 @@
   "knowledge": {
     "point": "Unit 7 主题阅读",
     "core_concept": "阅读：《We like different weather》",
-    "key_formula": "见教材",
-    "tips": "先读题，再选答案。",
+    "key_formula": "How is the weather? — It is sunny.",
+    "tips": "sun 太阳→sunny 晴朗，cloud 云→cloudy 多云，rain 雨→rainy 下雨，wind 风→windy 有风。",
     "common_mistakes": [
-      "混淆相近单词。"
+      "sun 和 sunny 混用。"
     ]
   }
 }

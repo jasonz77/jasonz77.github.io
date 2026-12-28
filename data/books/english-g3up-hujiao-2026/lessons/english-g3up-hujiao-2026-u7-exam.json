@@ -9,100 +9,108 @@
   "questions": [
     {
       "type": "choice",
-      "question": "【挑战】“sunny”的意思是？",
+      "question": "【挑战】“雨”用英语怎么说？",
       "options": [
-        "蛋糕",
-        "下雨的",
-        "兔子",
-        "晴朗的"
+        "sun",
+        "cloud",
+        "rain",
+        "wind"
       ],
-      "answer": "晴朗的",
-      "explanation": "sunny 是“晴朗的”。",
+      "answer": "rain",
+      "explanation": "“雨”是 rain。",
       "knowledge_point": "Unit 7 核心词汇",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 70900
     },
     {
       "type": "choice",
-      "question": "【挑战】“云”用英语怎么说？",
+      "question": "【挑战】读句子：It is windy today. 今天怎么样？",
       "options": [
-        "mother",
-        "cloud",
-        "apple",
-        "head"
+        "晴朗",
+        "有风",
+        "多云",
+        "下雨"
       ],
-      "answer": "cloud",
-      "explanation": "“云”是 cloud。",
+      "answer": "有风",
+      "explanation": "windy 是有风的。",
       "knowledge_point": "Unit 7 核心词汇",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 70901
     },
     {
       "type": "choice",
-      "question": "【挑战】选出正确的句子：How is the weather?",
+      "question": "【挑战】出门前妈妈问：How is the weather? 外面是晴天，你回答：",
       "options": [
-        "How is the weather?",
-        "Happy birthday!",
-        "Who is he?",
-        "How are you?"
+        "It is cloudy.",
+        "It is sunny.",
+        "It is rainy.",
+        "It is windy."
       ],
-      "answer": "How is the weather?",
-      "explanation": "本单元重点句型：How is the weather? It is sunny.",
+      "answer": "It is sunny.",
+      "explanation": "晴天答 It is sunny.",
       "knowledge_point": "Unit 7 重点句型",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 70902
     },
     {
       "type": "choice",
-      "question": "【挑战】选出与“It is sunny.”意思相同的句子。",
+      "question": "【挑战】“今天下雨。”用英语怎么说？",
       "options": [
+        "It is rainy.",
         "It is sunny.",
-        "This is a gift for you.",
-        "She can skip.",
-        "It is a cat."
+        "It is cloudy.",
+        "It is windy."
       ],
-      "answer": "It is sunny.",
-      "explanation": "本单元重点句型：How is the weather? It is sunny.",
+      "answer": "It is rainy.",
+      "explanation": "下雨是 rainy。",
       "knowledge_point": "Unit 7 重点句型",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 70903
     },
     {
       "type": "choice",
-      "question": "【挑战】阅读《We like different weather》前先认词：“cloudy”是？",
+      "question": "【挑战】下面哪个词是说天气的？",
       "options": [
-        "姐妹",
-        "苹果",
-        "放风筝",
-        "多云的"
+        "cloudy",
+        "apple",
+        "cat",
+        "mother"
       ],
-      "answer": "多云的",
-      "explanation": "cloudy 是“多云的”。",
+      "answer": "cloudy",
+      "explanation": "cloudy 多云的，是天气词。",
       "knowledge_point": "Unit 7 主题阅读",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 70904
     },
     {
       "type": "choice",
-      "question": "【挑战】本单元的阅读题目是？",
+      "question": "【挑战】“How is the weather?”是什么意思？",
       "options": [
-        "Taotao's birthday",
-        "We like different weather",
-        "A funny food face",
-        "Families"
+        "天气怎么样？",
+        "你好吗？",
+        "这是什么？",
+        "他是谁？"
       ],
-      "answer": "We like different weather",
-      "explanation": "本单元阅读是《We like different weather》。",
+      "answer": "天气怎么样？",
+      "explanation": "How is the weather? 是“天气怎么样”。",
       "knowledge_point": "Unit 7 主题阅读",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 70905
     }
   ],
-  "knowledge": null
+  "knowledge": {
+    "point": "第 7 单元挑战",
+    "core_concept": "核心词汇：sunny, sun, cloudy, cloud, rainy, rain, windy, wind",
+    "key_formula": "How is the weather? — It is sunny.",
+    "tips": "sun 太阳→sunny 晴朗，cloud 云→cloudy 多云，rain 雨→rainy 下雨，wind 风→windy 有风。",
+    "common_mistakes": [
+      "sun 和 sunny 混用。"
+    ]
+  }
 }

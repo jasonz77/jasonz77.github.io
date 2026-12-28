@@ -9,15 +9,15 @@
   "questions": [
     {
       "type": "choice",
-      "question": "选出正确的句子：What do you like?",
+      "question": "老师问：What do you like? 你喜欢苹果，你回答：",
       "options": [
-        "Happy birthday!",
-        "How is the weather?",
-        "What do you like?",
-        "What is it?"
+        "I like bananas.",
+        "I like milk.",
+        "I like apples.",
+        "I like grapes."
       ],
-      "answer": "What do you like?",
-      "explanation": "本单元重点句型：What do you like? I like apples.",
+      "answer": "I like apples.",
+      "explanation": "喜欢苹果答 I like apples.",
       "knowledge_point": "Unit 5 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -25,15 +25,15 @@
     },
     {
       "type": "choice",
-      "question": "选出正确的回答：I like apples.",
+      "question": "老师问：What do you like? 你喜欢牛奶，你回答：",
       "options": [
-        "She can skip.",
+        "I like milk.",
+        "I like juice.",
         "I like apples.",
-        "He is my father.",
-        "I have long hair."
+        "I like fish."
       ],
-      "answer": "I like apples.",
-      "explanation": "本单元重点句型：What do you like? I like apples.",
+      "answer": "I like milk.",
+      "explanation": "喜欢牛奶答 I like milk.",
       "knowledge_point": "Unit 5 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -41,15 +41,15 @@
     },
     {
       "type": "choice",
-      "question": "“What do you like?”是本单元的重点句型吗？选出它。",
+      "question": "“你喜欢什么？”用英语怎么说？",
       "options": [
-        "How is the weather?",
-        "I have a small nose.",
-        "Happy birthday!",
+        "What is it?",
+        "Who is he?",
+        "How are you?",
         "What do you like?"
       ],
       "answer": "What do you like?",
-      "explanation": "本单元重点句型：What do you like? I like apples.",
+      "explanation": "“你喜欢什么”是 What do you like?",
       "knowledge_point": "Unit 5 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -57,15 +57,15 @@
     },
     {
       "type": "choice",
-      "question": "选出与“I like apples.”意思相同的句子。",
+      "question": "“我喜欢香蕉。”用英语怎么说？",
       "options": [
         "I like apples.",
-        "It is a cat.",
-        "I have long hair.",
-        "She can skip."
+        "I like grapes.",
+        "I like bananas.",
+        "I like carrots."
       ],
-      "answer": "I like apples.",
-      "explanation": "本单元重点句型：What do you like? I like apples.",
+      "answer": "I like bananas.",
+      "explanation": "香蕉是 banana，喜欢香蕉说 I like bananas.",
       "knowledge_point": "Unit 5 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -73,15 +73,15 @@
     },
     {
       "type": "choice",
-      "question": "老师问：What do you like? 你可以回答：",
+      "question": "读句子：I like fish. 我喜欢什么？",
       "options": [
-        "It is sunny.",
-        "She can skip.",
-        "I have long hair.",
-        "I like apples."
+        "肉",
+        "鱼",
+        "胡萝卜",
+        "西红柿"
       ],
-      "answer": "I like apples.",
-      "explanation": "本单元重点句型：What do you like? I like apples.",
+      "answer": "鱼",
+      "explanation": "fish 是鱼。",
       "knowledge_point": "Unit 5 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -89,15 +89,15 @@
     },
     {
       "type": "choice",
-      "question": "选出本单元的问句。",
+      "question": "“I like juice.”是什么意思？",
       "options": [
-        "How is the weather?",
-        "Who is he?",
-        "What do you like?",
-        "I have a small nose."
+        "我喜欢牛奶。",
+        "我喜欢果汁。",
+        "我喜欢苹果。",
+        "我喜欢鱼。"
       ],
-      "answer": "What do you like?",
-      "explanation": "本单元重点句型：What do you like? I like apples.",
+      "answer": "我喜欢果汁。",
+      "explanation": "juice 是果汁。",
       "knowledge_point": "Unit 5 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -107,10 +107,10 @@
   "knowledge": {
     "point": "Unit 5 重点句型",
     "core_concept": "重点句型：What do you like? I like apples.",
-    "key_formula": "见教材",
-    "tips": "先读题，再选答案。",
+    "key_formula": "What do you like? — I like apples.",
+    "tips": "喜欢水果用复数：I like apples / bananas / grapes。",
     "common_mistakes": [
-      "混淆相近单词。"
+      "水果忘了加 s。"
     ]
   }
 }

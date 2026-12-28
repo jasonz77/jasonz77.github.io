@@ -9,100 +9,108 @@
   "questions": [
     {
       "type": "choice",
-      "question": "【挑战】“grandfather”的意思是？",
+      "question": "【挑战】家里做饭的妈妈，用英语怎么说？",
       "options": [
-        "有风的",
-        "爷爷",
-        "难过的",
-        "玩偶"
+        "mother",
+        "father",
+        "sister",
+        "grandmother"
       ],
-      "answer": "爷爷",
-      "explanation": "grandfather 是“爷爷”。",
+      "answer": "mother",
+      "explanation": "“妈妈”是 mother。",
       "knowledge_point": "Unit 2 核心词汇",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 20900
     },
     {
       "type": "choice",
-      "question": "【挑战】“妈妈”用英语怎么说？",
+      "question": "【挑战】读句子：She is my grandmother. 她是谁？",
       "options": [
-        "fish",
-        "face",
-        "mother",
-        "hair"
+        "妈妈",
+        "姐妹",
+        "奶奶（外婆）",
+        "爷爷（外公）"
       ],
-      "answer": "mother",
-      "explanation": "“妈妈”是 mother。",
+      "answer": "奶奶（外婆）",
+      "explanation": "grandmother 是奶奶/外婆。",
       "knowledge_point": "Unit 2 核心词汇",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 20901
     },
     {
       "type": "choice",
-      "question": "【挑战】选出正确的句子：Who is he?",
+      "question": "【挑战】老师问：Who is she? 她是你的姐姐，你回答：",
       "options": [
-        "What is it?",
-        "How are you?",
-        "I have a small nose.",
-        "Who is he?"
+        "She is my mother.",
+        "She is my sister.",
+        "He is my brother.",
+        "He is my father."
       ],
-      "answer": "Who is he?",
-      "explanation": "本单元重点句型：Who is he? He is my father.",
+      "answer": "She is my sister.",
+      "explanation": "姐姐是 sister。",
       "knowledge_point": "Unit 2 重点句型",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 20902
     },
     {
       "type": "choice",
-      "question": "【挑战】选出与“He is my father.”意思相同的句子。",
+      "question": "【挑战】“他是我的爸爸。”用英语怎么说？",
       "options": [
-        "It is a cat.",
-        "I have long hair.",
+        "He is my brother.",
         "He is my father.",
-        "It is sunny."
+        "She is my mother.",
+        "She is my sister."
       ],
       "answer": "He is my father.",
-      "explanation": "本单元重点句型：Who is he? He is my father.",
+      "explanation": "爸爸是 father。",
       "knowledge_point": "Unit 2 重点句型",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 20903
     },
     {
       "type": "choice",
-      "question": "【挑战】阅读《Families》前先认词：“father”是？",
+      "question": "【挑战】下面哪个词是家里的人？",
       "options": [
-        "胡萝卜",
-        "青蛙",
-        "爸爸",
-        "鼻子"
+        "apple",
+        "brother",
+        "sunny",
+        "cat"
       ],
-      "answer": "爸爸",
-      "explanation": "father 是“爸爸”。",
+      "answer": "brother",
+      "explanation": "brother 是兄弟，是家人。",
       "knowledge_point": "Unit 2 主题阅读",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 20904
     },
     {
       "type": "choice",
-      "question": "【挑战】本单元的阅读题目是？",
+      "question": "【挑战】“Who is she?”是什么意思？",
       "options": [
-        "Taotao's birthday",
-        "Families",
-        "Coco's day in the park",
-        "How are you?"
+        "他是谁？",
+        "这是什么？",
+        "你好吗？",
+        "她是谁？"
       ],
-      "answer": "Families",
-      "explanation": "本单元阅读是《Families》。",
+      "answer": "她是谁？",
+      "explanation": "Who is she? 是“她是谁”。",
       "knowledge_point": "Unit 2 主题阅读",
-      "difficulty": 1,
+      "difficulty": 2,
       "score": 10,
       "id": 20905
     }
   ],
-  "knowledge": null
+  "knowledge": {
+    "point": "第 2 单元挑战",
+    "core_concept": "核心词汇：grandfather, grandmother, father, mother, sister, brother",
+    "key_formula": "Who is he? — He is my father.",
+    "tips": "男士用 he，女士用 she；grandfather 是爷爷/外公，grandmother 是奶奶/外婆。",
+    "common_mistakes": [
+      "he 和 she 用反。"
+    ]
+  }
 }

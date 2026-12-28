@@ -9,15 +9,15 @@
   "questions": [
     {
       "type": "choice",
-      "question": "阅读《Families》前先认词：“father”是？",
+      "question": "读句子：This is my mother. 这是谁？",
       "options": [
-        "胡萝卜",
-        "青蛙",
         "爸爸",
-        "鼻子"
+        "姐妹",
+        "妈妈",
+        "奶奶（外婆）"
       ],
-      "answer": "爸爸",
-      "explanation": "father 是“爸爸”。",
+      "answer": "妈妈",
+      "explanation": "mother 是妈妈。",
       "knowledge_point": "Unit 2 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -25,15 +25,15 @@
     },
     {
       "type": "choice",
-      "question": "阅读《Families》前先认词：“mother”是？",
+      "question": "读句子：He is my grandfather. 他是谁？",
       "options": [
-        "蛋糕",
-        "妈妈",
-        "礼物",
-        "果汁"
+        "爸爸",
+        "爷爷（外公）",
+        "兄弟",
+        "妈妈"
       ],
-      "answer": "妈妈",
-      "explanation": "mother 是“妈妈”。",
+      "answer": "爷爷（外公）",
+      "explanation": "grandfather 是爷爷/外公。",
       "knowledge_point": "Unit 2 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -41,15 +41,15 @@
     },
     {
       "type": "choice",
-      "question": "阅读《Families》前先认词：“sister”是？",
+      "question": "读句子：She is my sister. 她是谁？",
       "options": [
-        "有风的",
-        "多云的",
-        "玩偶",
-        "姐妹"
+        "妈妈",
+        "姐妹",
+        "奶奶（外婆）",
+        "兄弟"
       ],
       "answer": "姐妹",
-      "explanation": "sister 是“姐妹”。",
+      "explanation": "sister 是姐妹。",
       "knowledge_point": "Unit 2 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -57,15 +57,15 @@
     },
     {
       "type": "choice",
-      "question": "本单元的阅读题目是？",
+      "question": "读句子：This is my father. 下面哪句和它意思一样？",
       "options": [
-        "Taotao's birthday",
-        "Families",
-        "Coco's day in the park",
-        "How are you?"
+        "这是我的妈妈。",
+        "这是我的兄弟。",
+        "这是我的爷爷。",
+        "这是我的爸爸。"
       ],
-      "answer": "Families",
-      "explanation": "本单元阅读是《Families》。",
+      "answer": "这是我的爸爸。",
+      "explanation": "father 是爸爸。",
       "knowledge_point": "Unit 2 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -73,15 +73,15 @@
     },
     {
       "type": "choice",
-      "question": "复习一下：本单元的阅读题目是？",
+      "question": "介绍你的奶奶，你会说：",
       "options": [
-        "Minmin's haircut",
-        "Families",
-        "Taotao's birthday",
-        "In the park"
+        "She is my mother.",
+        "She is my grandmother.",
+        "He is my grandfather.",
+        "He is my father."
       ],
-      "answer": "Families",
-      "explanation": "本单元阅读是《Families》。",
+      "answer": "She is my grandmother.",
+      "explanation": "奶奶是 grandmother，女士用 she。",
       "knowledge_point": "Unit 2 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -89,15 +89,15 @@
     },
     {
       "type": "choice",
-      "question": "本单元的大问题（Big Question）是？",
+      "question": "介绍你的弟弟，你会说：",
       "options": [
-        "What do we eat?",
-        "Why do we like birthdays?",
-        "What's interesting about families?",
-        "What do we like about small animals?"
+        "He is my father.",
+        "He is my brother.",
+        "She is my sister.",
+        "She is my mother."
       ],
-      "answer": "What's interesting about families?",
-      "explanation": "大问题是 What's interesting about families?",
+      "answer": "He is my brother.",
+      "explanation": "弟弟是 brother，男士用 he。",
       "knowledge_point": "Unit 2 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -107,10 +107,10 @@
   "knowledge": {
     "point": "Unit 2 主题阅读",
     "core_concept": "阅读：《Families》",
-    "key_formula": "见教材",
-    "tips": "先读题，再选答案。",
+    "key_formula": "Who is he? — He is my father.",
+    "tips": "男士用 he，女士用 she；grandfather 是爷爷/外公，grandmother 是奶奶/外婆。",
     "common_mistakes": [
-      "混淆相近单词。"
+      "he 和 she 用反。"
     ]
   }
 }

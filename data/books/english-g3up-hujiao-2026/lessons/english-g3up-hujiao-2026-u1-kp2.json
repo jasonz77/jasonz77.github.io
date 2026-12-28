@@ -9,15 +9,15 @@
   "questions": [
     {
       "type": "choice",
-      "question": "选出正确的句子：How are you?",
+      "question": "老师问：How are you? 你很开心，可以回答：",
       "options": [
-        "How are you?",
-        "What do you like?",
-        "Happy birthday!",
-        "What is it?"
+        "I am happy.",
+        "I am sad.",
+        "I am angry.",
+        "I am tired."
       ],
-      "answer": "How are you?",
-      "explanation": "本单元重点句型：How are you? I am happy.",
+      "answer": "I am happy.",
+      "explanation": "How are you? 问心情，开心就答 I am happy.",
       "knowledge_point": "Unit 1 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -25,15 +25,15 @@
     },
     {
       "type": "choice",
-      "question": "选出正确的回答：I am happy.",
+      "question": "老师问：How are you? 你有点累，可以回答：",
       "options": [
         "I am happy.",
-        "It is a cat.",
-        "He is my father.",
-        "I like apples."
+        "I am angry.",
+        "I am sad.",
+        "I am tired."
       ],
-      "answer": "I am happy.",
-      "explanation": "本单元重点句型：How are you? I am happy.",
+      "answer": "I am tired.",
+      "explanation": "累是 tired，答 I am tired.",
       "knowledge_point": "Unit 1 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -41,15 +41,15 @@
     },
     {
       "type": "choice",
-      "question": "“How are you?”是本单元的重点句型吗？选出它。",
+      "question": "“你好吗？”用英语怎么说？",
       "options": [
-        "I can run.",
         "How are you?",
-        "I have a small nose.",
-        "Happy birthday!"
+        "Who is he?",
+        "What is it?",
+        "How is the weather?"
       ],
       "answer": "How are you?",
-      "explanation": "本单元重点句型：How are you? I am happy.",
+      "explanation": "“你好吗”是 How are you?",
       "knowledge_point": "Unit 1 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -57,15 +57,15 @@
     },
     {
       "type": "choice",
-      "question": "选出与“I am happy.”意思相同的句子。",
+      "question": "“我生气了。”用英语怎么说？",
       "options": [
         "I am happy.",
-        "I have long hair.",
-        "I like apples.",
-        "He is my father."
+        "I am angry.",
+        "I am tired.",
+        "I am sad."
       ],
-      "answer": "I am happy.",
-      "explanation": "本单元重点句型：How are you? I am happy.",
+      "answer": "I am angry.",
+      "explanation": "生气是 angry，I am angry. 是“我生气了”。",
       "knowledge_point": "Unit 1 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -73,15 +73,15 @@
     },
     {
       "type": "choice",
-      "question": "老师问：How are you? 你可以回答：",
+      "question": "同桌问：How are you? 你很难过，可以回答：",
       "options": [
-        "She can skip.",
-        "He is my father.",
         "I am happy.",
-        "It is sunny."
+        "I am sad.",
+        "I am tired.",
+        "I am angry."
       ],
-      "answer": "I am happy.",
-      "explanation": "本单元重点句型：How are you? I am happy.",
+      "answer": "I am sad.",
+      "explanation": "难过是 sad，答 I am sad.",
       "knowledge_point": "Unit 1 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -89,15 +89,15 @@
     },
     {
       "type": "choice",
-      "question": "选出本单元的问句。",
+      "question": "“I am happy.”是什么意思？",
       "options": [
-        "How are you?",
-        "What is it?",
-        "I have a small nose.",
-        "Happy birthday!"
+        "我累了。",
+        "我生气了。",
+        "我很难过。",
+        "我很开心。"
       ],
-      "answer": "How are you?",
-      "explanation": "本单元重点句型：How are you? I am happy.",
+      "answer": "我很开心。",
+      "explanation": "happy 是开心的，I am happy. 是“我很开心”。",
       "knowledge_point": "Unit 1 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -107,10 +107,10 @@
   "knowledge": {
     "point": "Unit 1 重点句型",
     "core_concept": "重点句型：How are you? I am happy.",
-    "key_formula": "见教材",
-    "tips": "先读题，再选答案。",
+    "key_formula": "How are you? — I am happy.",
+    "tips": "心情词别混：happy 开心、sad 难过、angry 生气、tired 累。",
     "common_mistakes": [
-      "混淆相近单词。"
+      "把 happy 和 sad 记反。"
     ]
   }
 }

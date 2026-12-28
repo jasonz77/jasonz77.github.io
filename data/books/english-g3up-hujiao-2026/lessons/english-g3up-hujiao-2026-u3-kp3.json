@@ -9,15 +9,15 @@
   "questions": [
     {
       "type": "choice",
-      "question": "阅读《Minmin's haircut》前先认词：“eye”是？",
+      "question": "读句子：This is my nose. 这是什么？",
       "options": [
-        "奶奶",
-        "多云的",
+        "鼻子",
+        "嘴",
         "眼睛",
-        "西红柿"
+        "耳朵"
       ],
-      "answer": "眼睛",
-      "explanation": "eye 是“眼睛”。",
+      "answer": "鼻子",
+      "explanation": "nose 是鼻子。",
       "knowledge_point": "Unit 3 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -25,15 +25,15 @@
     },
     {
       "type": "choice",
-      "question": "阅读《Minmin's haircut》前先认词：“ear”是？",
+      "question": "读句子：I have big eyes and a small mouth. 我有什么？",
       "options": [
-        "头",
-        "面条",
-        "耳朵",
-        "卡片"
+        "小鼻子和长头发",
+        "大耳朵和大嘴巴",
+        "小眼睛和长头发",
+        "大眼睛和小嘴巴"
       ],
-      "answer": "耳朵",
-      "explanation": "ear 是“耳朵”。",
+      "answer": "大眼睛和小嘴巴",
+      "explanation": "big eyes 是大眼睛，a small mouth 是小嘴巴。",
       "knowledge_point": "Unit 3 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -41,15 +41,15 @@
     },
     {
       "type": "choice",
-      "question": "阅读《Minmin's haircut》前先认词：“nose”是？",
+      "question": "读句子：She has long hair. 她有什么？",
       "options": [
-        "香蕉",
-        "爷爷",
-        "鼻子",
-        "猫"
+        "小鼻子",
+        "大眼睛",
+        "小耳朵",
+        "长头发"
       ],
-      "answer": "鼻子",
-      "explanation": "nose 是“鼻子”。",
+      "answer": "长头发",
+      "explanation": "long hair 是长头发。",
       "knowledge_point": "Unit 3 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -57,15 +57,15 @@
     },
     {
       "type": "choice",
-      "question": "本单元的阅读题目是？",
+      "question": "读句子：This is my face. 下面哪句和它意思一样？",
       "options": [
-        "A funny food face",
-        "How are you?",
-        "Minmin's haircut",
-        "Coco's day in the park"
+        "这是我的头。",
+        "这是我的头发。",
+        "这是我的脸。",
+        "这是我的嘴。"
       ],
-      "answer": "Minmin's haircut",
-      "explanation": "本单元阅读是《Minmin's haircut》。",
+      "answer": "这是我的脸。",
+      "explanation": "face 是脸。",
       "knowledge_point": "Unit 3 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -73,15 +73,15 @@
     },
     {
       "type": "choice",
-      "question": "复习一下：本单元的阅读题目是？",
+      "question": "指着自己的眼睛，你会说：",
       "options": [
-        "Taotao's birthday",
-        "How are you?",
-        "Minmin's haircut",
-        "Coco's day in the park"
+        "This is my eye.",
+        "This is my ear.",
+        "This is my nose.",
+        "This is my mouth."
       ],
-      "answer": "Minmin's haircut",
-      "explanation": "本单元阅读是《Minmin's haircut》。",
+      "answer": "This is my eye.",
+      "explanation": "眼睛是 eye。",
       "knowledge_point": "Unit 3 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -89,15 +89,15 @@
     },
     {
       "type": "choice",
-      "question": "本单元的大问题（Big Question）是？",
+      "question": "指着自己的嘴，你会说：",
       "options": [
-        "What's interesting about families?",
-        "How do we feel?",
-        "Why do we like birthdays?",
-        "What do we look like?"
+        "This is my nose.",
+        "This is my mouth.",
+        "This is my eye.",
+        "This is my hair."
       ],
-      "answer": "What do we look like?",
-      "explanation": "大问题是 What do we look like?",
+      "answer": "This is my mouth.",
+      "explanation": "嘴是 mouth。",
       "knowledge_point": "Unit 3 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -107,10 +107,10 @@
   "knowledge": {
     "point": "Unit 3 主题阅读",
     "core_concept": "阅读：《Minmin's haircut》",
-    "key_formula": "见教材",
-    "tips": "先读题，再选答案。",
+    "key_formula": "I have a small nose. I have long hair.",
+    "tips": "脸的部位：eye 眼睛、ear 耳朵、nose 鼻子、mouth 嘴、face 脸。",
     "common_mistakes": [
-      "混淆相近单词。"
+      "eye 和 ear 记混。"
     ]
   }
 }

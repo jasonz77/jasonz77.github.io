@@ -9,15 +9,15 @@
   "questions": [
     {
       "type": "choice",
-      "question": "阅读《Taotao's birthday》前先认词：“gift”是？",
+      "question": "读句子：I have a cake. 我有什么？",
       "options": [
-        "妈妈",
-        "礼物",
-        "狗",
-        "眼睛"
+        "蜡烛",
+        "卡片",
+        "玩偶",
+        "蛋糕"
       ],
-      "answer": "礼物",
-      "explanation": "gift 是“礼物”。",
+      "answer": "蛋糕",
+      "explanation": "cake 是蛋糕。",
       "knowledge_point": "Unit 8 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -25,15 +25,15 @@
     },
     {
       "type": "choice",
-      "question": "阅读《Taotao's birthday》前先认词：“toy plane”是？",
+      "question": "读句子：This is a doll for you. 这是给你的什么？",
       "options": [
+        "玩偶",
         "玩具飞机",
-        "苹果",
-        "累的",
-        "西红柿"
+        "礼物",
+        "面条"
       ],
-      "answer": "玩具飞机",
-      "explanation": "toy plane 是“玩具飞机”。",
+      "answer": "玩偶",
+      "explanation": "doll 是玩偶。",
       "knowledge_point": "Unit 8 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -41,15 +41,15 @@
     },
     {
       "type": "choice",
-      "question": "阅读《Taotao's birthday》前先认词：“doll”是？",
+      "question": "读句子：I like noodles. 我喜欢什么？",
       "options": [
-        "玩偶",
-        "狗",
-        "难过的",
-        "爷爷"
+        "蛋糕",
+        "礼物",
+        "面条",
+        "卡片"
       ],
-      "answer": "玩偶",
-      "explanation": "doll 是“玩偶”。",
+      "answer": "面条",
+      "explanation": "noodles 是面条。",
       "knowledge_point": "Unit 8 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -57,15 +57,15 @@
     },
     {
       "type": "choice",
-      "question": "本单元的阅读题目是？",
+      "question": "读句子：This is a gift for you. 下面哪句和它意思一样？",
       "options": [
-        "In the park",
-        "Families",
-        "A funny food face",
-        "Taotao's birthday"
+        "这是给你的卡片。",
+        "我喜欢礼物。",
+        "这是礼物。",
+        "这是给你的礼物。"
       ],
-      "answer": "Taotao's birthday",
-      "explanation": "本单元阅读是《Taotao's birthday》。",
+      "answer": "这是给你的礼物。",
+      "explanation": "gift 是礼物。",
       "knowledge_point": "Unit 8 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -73,15 +73,15 @@
     },
     {
       "type": "choice",
-      "question": "复习一下：本单元的阅读题目是？",
+      "question": "生日时送朋友一张卡片，你会说：",
       "options": [
-        "Minmin's haircut",
-        "Coco's day in the park",
-        "Taotao's birthday",
-        "We like different weather"
+        "This is a card for you.",
+        "This is a gift for you.",
+        "Happy birthday!",
+        "Thank you!"
       ],
-      "answer": "Taotao's birthday",
-      "explanation": "本单元阅读是《Taotao's birthday》。",
+      "answer": "This is a card for you.",
+      "explanation": "送卡片说 This is a card for you.",
       "knowledge_point": "Unit 8 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -89,15 +89,15 @@
     },
     {
       "type": "choice",
-      "question": "本单元的大问题（Big Question）是？",
+      "question": "朋友送你礼物并说 Happy birthday! 你回答：",
       "options": [
-        "What's interesting about families?",
-        "Why do we like birthdays?",
-        "What do we eat?",
-        "What do we look like?"
+        "Happy birthday!",
+        "Thank you!",
+        "I am tired.",
+        "What is it?"
       ],
-      "answer": "Why do we like birthdays?",
-      "explanation": "大问题是 Why do we like birthdays?",
+      "answer": "Thank you!",
+      "explanation": "收到祝福说 Thank you!",
       "knowledge_point": "Unit 8 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -107,10 +107,10 @@
   "knowledge": {
     "point": "Unit 8 主题阅读",
     "core_concept": "阅读：《Taotao's birthday》",
-    "key_formula": "见教材",
-    "tips": "先读题，再选答案。",
+    "key_formula": "Happy birthday! — Thank you! This is a gift for you.",
+    "tips": "祝生日说 Happy birthday!，回答 Thank you!。",
     "common_mistakes": [
-      "混淆相近单词。"
+      "把 Happy birthday 和 Thank you 答反。"
     ]
   }
 }

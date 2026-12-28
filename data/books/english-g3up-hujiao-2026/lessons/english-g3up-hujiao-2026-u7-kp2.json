@@ -9,15 +9,15 @@
   "questions": [
     {
       "type": "choice",
-      "question": "选出正确的句子：How is the weather?",
+      "question": "老师问：How is the weather? 今天晴天，你回答：",
       "options": [
-        "How is the weather?",
-        "Happy birthday!",
-        "Who is he?",
-        "How are you?"
+        "It is cloudy.",
+        "It is rainy.",
+        "It is windy.",
+        "It is sunny."
       ],
-      "answer": "How is the weather?",
-      "explanation": "本单元重点句型：How is the weather? It is sunny.",
+      "answer": "It is sunny.",
+      "explanation": "晴天答 It is sunny.",
       "knowledge_point": "Unit 7 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -25,15 +25,15 @@
     },
     {
       "type": "choice",
-      "question": "选出正确的回答：It is sunny.",
+      "question": "老师问：How is the weather? 今天下雨，你回答：",
       "options": [
-        "I am happy.",
-        "This is a gift for you.",
-        "It is a cat.",
-        "It is sunny."
+        "It is sunny.",
+        "It is rainy.",
+        "It is cloudy.",
+        "It is windy."
       ],
-      "answer": "It is sunny.",
-      "explanation": "本单元重点句型：How is the weather? It is sunny.",
+      "answer": "It is rainy.",
+      "explanation": "下雨答 It is rainy.",
       "knowledge_point": "Unit 7 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -41,15 +41,15 @@
     },
     {
       "type": "choice",
-      "question": "“How is the weather?”是本单元的重点句型吗？选出它。",
+      "question": "“天气怎么样？”用英语怎么说？",
       "options": [
         "How are you?",
-        "Who is he?",
+        "What is it?",
         "How is the weather?",
-        "What do you like?"
+        "Who is he?"
       ],
       "answer": "How is the weather?",
-      "explanation": "本单元重点句型：How is the weather? It is sunny.",
+      "explanation": "“天气怎么样”是 How is the weather?",
       "knowledge_point": "Unit 7 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -57,15 +57,15 @@
     },
     {
       "type": "choice",
-      "question": "选出与“It is sunny.”意思相同的句子。",
+      "question": "“今天多云。”用英语怎么说？",
       "options": [
         "It is sunny.",
-        "This is a gift for you.",
-        "She can skip.",
-        "It is a cat."
+        "It is rainy.",
+        "It is cloudy.",
+        "It is windy."
       ],
-      "answer": "It is sunny.",
-      "explanation": "本单元重点句型：How is the weather? It is sunny.",
+      "answer": "It is cloudy.",
+      "explanation": "多云是 cloudy。",
       "knowledge_point": "Unit 7 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -73,15 +73,15 @@
     },
     {
       "type": "choice",
-      "question": "老师问：How is the weather? 你可以回答：",
+      "question": "读句子：It is windy. 今天天气怎么样？",
       "options": [
-        "It is sunny.",
-        "This is a gift for you.",
-        "It is a cat.",
-        "He is my father."
+        "晴朗",
+        "有风",
+        "多云",
+        "下雨"
       ],
-      "answer": "It is sunny.",
-      "explanation": "本单元重点句型：How is the weather? It is sunny.",
+      "answer": "有风",
+      "explanation": "windy 是有风的。",
       "knowledge_point": "Unit 7 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -89,15 +89,15 @@
     },
     {
       "type": "choice",
-      "question": "选出本单元的问句。",
+      "question": "“It is sunny.”是什么意思？",
       "options": [
-        "I can run.",
-        "What is it?",
-        "How is the weather?",
-        "What do you like?"
+        "今天多云。",
+        "今天晴朗。",
+        "今天下雨。",
+        "今天有风。"
       ],
-      "answer": "How is the weather?",
-      "explanation": "本单元重点句型：How is the weather? It is sunny.",
+      "answer": "今天晴朗。",
+      "explanation": "sunny 是晴朗的。",
       "knowledge_point": "Unit 7 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -107,10 +107,10 @@
   "knowledge": {
     "point": "Unit 7 重点句型",
     "core_concept": "重点句型：How is the weather? It is sunny.",
-    "key_formula": "见教材",
-    "tips": "先读题，再选答案。",
+    "key_formula": "How is the weather? — It is sunny.",
+    "tips": "sun 太阳→sunny 晴朗，cloud 云→cloudy 多云，rain 雨→rainy 下雨，wind 风→windy 有风。",
     "common_mistakes": [
-      "混淆相近单词。"
+      "sun 和 sunny 混用。"
     ]
   }
 }

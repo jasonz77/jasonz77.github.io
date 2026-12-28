@@ -11,13 +11,13 @@
       "type": "choice",
       "question": "“squirrel”的意思是？",
       "options": [
-        "姐妹",
-        "爸爸",
-        "松鼠",
-        "胡萝卜"
+        "兔子",
+        "猫",
+        "老鼠",
+        "松鼠"
       ],
       "answer": "松鼠",
-      "explanation": "squirrel 是“松鼠”。",
+      "explanation": "squirrel 是松鼠。",
       "knowledge_point": "Unit 6 核心词汇",
       "difficulty": 1,
       "score": 10,
@@ -27,9 +27,9 @@
       "type": "choice",
       "question": "“兔子”用英语怎么说？",
       "options": [
-        "eye",
-        "grape",
-        "grandfather",
+        "squirrel",
+        "cat",
+        "dog",
         "rabbit"
       ],
       "answer": "rabbit",
@@ -44,12 +44,12 @@
       "question": "“cat”的意思是？",
       "options": [
         "猫",
-        "太阳",
-        "放风筝",
-        "玩具飞机"
+        "狗",
+        "青蛙",
+        "老鼠"
       ],
       "answer": "猫",
-      "explanation": "cat 是“猫”。",
+      "explanation": "cat 是猫。",
       "knowledge_point": "Unit 6 核心词汇",
       "difficulty": 1,
       "score": 10,
@@ -59,10 +59,10 @@
       "type": "choice",
       "question": "“老鼠”用英语怎么说？",
       "options": [
-        "toy plane",
         "mouse",
-        "cloudy",
-        "rain"
+        "cat",
+        "rabbit",
+        "frog"
       ],
       "answer": "mouse",
       "explanation": "“老鼠”是 mouse。",
@@ -75,13 +75,13 @@
       "type": "choice",
       "question": "“dog”的意思是？",
       "options": [
-        "有风的",
-        "下雨的",
-        "姐妹",
-        "狗"
+        "猫",
+        "松鼠",
+        "狗",
+        "兔子"
       ],
       "answer": "狗",
-      "explanation": "dog 是“狗”。",
+      "explanation": "dog 是狗。",
       "knowledge_point": "Unit 6 核心词汇",
       "difficulty": 1,
       "score": 10,
@@ -91,10 +91,10 @@
       "type": "choice",
       "question": "“青蛙”用英语怎么说？",
       "options": [
-        "frog",
-        "carrot",
-        "juice",
-        "sister"
+        "mouse",
+        "dog",
+        "squirrel",
+        "frog"
       ],
       "answer": "frog",
       "explanation": "“青蛙”是 frog。",
@@ -107,10 +107,10 @@
   "knowledge": {
     "point": "Unit 6 核心词汇",
     "core_concept": "核心词汇：squirrel, rabbit, cat, mouse, dog, frog",
-    "key_formula": "见教材",
-    "tips": "先读题，再选答案。",
+    "key_formula": "What is it? — It is a cat.",
+    "tips": "问动物用 What is it?，回答 It is a ...。",
     "common_mistakes": [
-      "混淆相近单词。"
+      "mouse 和 mouth 记混。"
     ]
   }
 }

@@ -11,13 +11,13 @@
       "type": "choice",
       "question": "“skip”的意思是？",
       "options": [
-        "爷爷",
+        "跑",
+        "放风筝",
         "跳绳",
-        "葡萄",
-        "有风的"
+        "骑自行车"
       ],
       "answer": "跳绳",
-      "explanation": "skip 是“跳绳”。",
+      "explanation": "skip 是跳绳。",
       "knowledge_point": "Unit 4 核心词汇",
       "difficulty": 1,
       "score": 10,
@@ -28,9 +28,9 @@
       "question": "“跑”用英语怎么说？",
       "options": [
         "run",
-        "banana",
-        "mouth",
-        "tired"
+        "skip",
+        "fly a kite",
+        "ride a bike"
       ],
       "answer": "run",
       "explanation": "“跑”是 run。",
@@ -45,11 +45,11 @@
       "options": [
         "放风筝",
         "骑自行车",
-        "玩偶",
-        "跳绳"
+        "跳绳",
+        "玩滑板"
       ],
       "answer": "放风筝",
-      "explanation": "fly a kite 是“放风筝”。",
+      "explanation": "fly a kite 是放风筝。",
       "knowledge_point": "Unit 4 核心词汇",
       "difficulty": 1,
       "score": 10,
@@ -59,10 +59,10 @@
       "type": "choice",
       "question": "“滑板”用英语怎么说？",
       "options": [
-        "rain",
-        "ride a bike",
+        "kite",
+        "bike",
         "skateboard",
-        "nose"
+        "ball"
       ],
       "answer": "skateboard",
       "explanation": "“滑板”是 skateboard。",
@@ -76,12 +76,12 @@
       "question": "“ride a bike”的意思是？",
       "options": [
         "放风筝",
-        "面条",
-        "骑自行车",
-        "有风的"
+        "跳绳",
+        "跑",
+        "骑自行车"
       ],
       "answer": "骑自行车",
-      "explanation": "ride a bike 是“骑自行车”。",
+      "explanation": "ride a bike 是骑自行车。",
       "knowledge_point": "Unit 4 核心词汇",
       "difficulty": 1,
       "score": 10,
@@ -91,10 +91,10 @@
       "type": "choice",
       "question": "“跳绳”用英语怎么说？",
       "options": [
+        "run",
+        "fly a kite",
         "skip",
-        "sun",
-        "tomato",
-        "brother"
+        "ride a bike"
       ],
       "answer": "skip",
       "explanation": "“跳绳”是 skip。",
@@ -107,10 +107,10 @@
   "knowledge": {
     "point": "Unit 4 核心词汇",
     "core_concept": "核心词汇：skip, run, fly a kite, skateboard, ride a bike",
-    "key_formula": "见教材",
-    "tips": "先读题，再选答案。",
+    "key_formula": "What can you do? — I can run.",
+    "tips": "can 后面直接跟动作：I can run / She can skip。",
     "common_mistakes": [
-      "混淆相近单词。"
+      "把 fly a kite 和 ride a bike 记混。"
     ]
   }
 }

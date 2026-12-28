@@ -9,15 +9,15 @@
   "questions": [
     {
       "type": "choice",
-      "question": "选出正确的句子：Who is he?",
+      "question": "老师指着一位男士问：Who is he? 他是你的爸爸，你回答：",
       "options": [
-        "What is it?",
-        "How are you?",
-        "I have a small nose.",
-        "Who is he?"
+        "He is my brother.",
+        "He is my father.",
+        "She is my mother.",
+        "She is my sister."
       ],
-      "answer": "Who is he?",
-      "explanation": "本单元重点句型：Who is he? He is my father.",
+      "answer": "He is my father.",
+      "explanation": "男士用 he，爸爸是 father。",
       "knowledge_point": "Unit 2 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -25,15 +25,15 @@
     },
     {
       "type": "choice",
-      "question": "选出正确的回答：He is my father.",
+      "question": "老师指着一位女士问：Who is she? 她是你的妈妈，你回答：",
       "options": [
-        "This is a gift for you.",
+        "She is my sister.",
+        "She is my mother.",
         "He is my father.",
-        "It is a cat.",
-        "She can skip."
+        "He is my brother."
       ],
-      "answer": "He is my father.",
-      "explanation": "本单元重点句型：Who is he? He is my father.",
+      "answer": "She is my mother.",
+      "explanation": "女士用 she，妈妈是 mother。",
       "knowledge_point": "Unit 2 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -41,15 +41,15 @@
     },
     {
       "type": "choice",
-      "question": "“Who is he?”是本单元的重点句型吗？选出它。",
+      "question": "“他是谁？”用英语怎么说？",
       "options": [
-        "I have a small nose.",
-        "What do you like?",
+        "Who is she?",
         "Who is he?",
-        "I can run."
+        "What is it?",
+        "How are you?"
       ],
       "answer": "Who is he?",
-      "explanation": "本单元重点句型：Who is he? He is my father.",
+      "explanation": "问男士“他是谁”是 Who is he?",
       "knowledge_point": "Unit 2 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -57,15 +57,15 @@
     },
     {
       "type": "choice",
-      "question": "选出与“He is my father.”意思相同的句子。",
+      "question": "“她是我的姐姐。”用英语怎么说？",
       "options": [
-        "It is a cat.",
-        "I have long hair.",
-        "He is my father.",
-        "It is sunny."
+        "She is my mother.",
+        "She is my sister.",
+        "He is my brother.",
+        "He is my father."
       ],
-      "answer": "He is my father.",
-      "explanation": "本单元重点句型：Who is he? He is my father.",
+      "answer": "She is my sister.",
+      "explanation": "姐姐是 sister，女士用 she。",
       "knowledge_point": "Unit 2 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -73,15 +73,15 @@
     },
     {
       "type": "choice",
-      "question": "老师问：Who is he? 你可以回答：",
+      "question": "老师问：Who is he? 他是你的爷爷，你回答：",
       "options": [
-        "She can skip.",
-        "It is sunny.",
-        "I have long hair.",
-        "He is my father."
+        "He is my father.",
+        "She is my grandmother.",
+        "He is my grandfather.",
+        "She is my mother."
       ],
-      "answer": "He is my father.",
-      "explanation": "本单元重点句型：Who is he? He is my father.",
+      "answer": "He is my grandfather.",
+      "explanation": "爷爷是 grandfather。",
       "knowledge_point": "Unit 2 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -89,15 +89,15 @@
     },
     {
       "type": "choice",
-      "question": "选出本单元的问句。",
+      "question": "“He is my brother.”是什么意思？",
       "options": [
-        "What do you like?",
-        "What is it?",
-        "Who is he?",
-        "How is the weather?"
+        "他是我的爸爸。",
+        "他是我的兄弟。",
+        "她是我的姐妹。",
+        "她是我的妈妈。"
       ],
-      "answer": "Who is he?",
-      "explanation": "本单元重点句型：Who is he? He is my father.",
+      "answer": "他是我的兄弟。",
+      "explanation": "brother 是兄弟。",
       "knowledge_point": "Unit 2 重点句型",
       "difficulty": 1,
       "score": 10,
@@ -107,10 +107,10 @@
   "knowledge": {
     "point": "Unit 2 重点句型",
     "core_concept": "重点句型：Who is he? He is my father.",
-    "key_formula": "见教材",
-    "tips": "先读题，再选答案。",
+    "key_formula": "Who is he? — He is my father.",
+    "tips": "男士用 he，女士用 she；grandfather 是爷爷/外公，grandmother 是奶奶/外婆。",
     "common_mistakes": [
-      "混淆相近单词。"
+      "he 和 she 用反。"
     ]
   }
 }

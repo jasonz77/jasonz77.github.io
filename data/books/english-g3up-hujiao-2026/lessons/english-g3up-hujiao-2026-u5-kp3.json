@@ -9,15 +9,15 @@
   "questions": [
     {
       "type": "choice",
-      "question": "阅读《A funny food face》前先认词：“apple”是？",
+      "question": "读句子：I like apples and bananas. 我喜欢什么？",
       "options": [
-        "云",
-        "太阳",
-        "风",
-        "苹果"
+        "葡萄和西红柿",
+        "苹果和香蕉",
+        "牛奶和果汁",
+        "鱼和肉"
       ],
-      "answer": "苹果",
-      "explanation": "apple 是“苹果”。",
+      "answer": "苹果和香蕉",
+      "explanation": "apples 是苹果，bananas 是香蕉。",
       "knowledge_point": "Unit 5 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -25,15 +25,15 @@
     },
     {
       "type": "choice",
-      "question": "阅读《A funny food face》前先认词：“banana”是？",
+      "question": "读句子：She likes milk. 她喜欢什么？",
       "options": [
-        "开心的",
-        "晴朗的",
-        "香蕉",
-        "兄弟"
+        "果汁",
+        "苹果",
+        "葡萄",
+        "牛奶"
       ],
-      "answer": "香蕉",
-      "explanation": "banana 是“香蕉”。",
+      "answer": "牛奶",
+      "explanation": "milk 是牛奶。",
       "knowledge_point": "Unit 5 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -41,15 +41,15 @@
     },
     {
       "type": "choice",
-      "question": "阅读《A funny food face》前先认词：“grape”是？",
+      "question": "读句子：He likes carrots. 他喜欢什么？",
       "options": [
-        "滑板",
-        "牛奶",
-        "葡萄",
-        "生气的"
+        "西红柿",
+        "苹果",
+        "香蕉",
+        "胡萝卜"
       ],
-      "answer": "葡萄",
-      "explanation": "grape 是“葡萄”。",
+      "answer": "胡萝卜",
+      "explanation": "carrots 是胡萝卜。",
       "knowledge_point": "Unit 5 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -57,15 +57,15 @@
     },
     {
       "type": "choice",
-      "question": "本单元的阅读题目是？",
+      "question": "读句子：I like grapes. 下面哪句和它意思一样？",
       "options": [
-        "How are you?",
-        "We like different weather",
-        "Families",
-        "A funny food face"
+        "我喜欢苹果。",
+        "我喜欢葡萄。",
+        "我喜欢香蕉。",
+        "我喜欢果汁。"
       ],
-      "answer": "A funny food face",
-      "explanation": "本单元阅读是《A funny food face》。",
+      "answer": "我喜欢葡萄。",
+      "explanation": "grapes 是葡萄。",
       "knowledge_point": "Unit 5 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -73,15 +73,15 @@
     },
     {
       "type": "choice",
-      "question": "复习一下：本单元的阅读题目是？",
+      "question": "你喜欢吃鱼，你会说：",
       "options": [
-        "Coco's day in the park",
-        "A funny food face",
-        "Minmin's haircut",
-        "Families"
+        "I like meat.",
+        "I like milk.",
+        "I like juice.",
+        "I like fish."
       ],
-      "answer": "A funny food face",
-      "explanation": "本单元阅读是《A funny food face》。",
+      "answer": "I like fish.",
+      "explanation": "鱼是 fish。",
       "knowledge_point": "Unit 5 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -89,15 +89,15 @@
     },
     {
       "type": "choice",
-      "question": "本单元的大问题（Big Question）是？",
+      "question": "同桌问：What do you like? 你喜欢西红柿，你回答：",
       "options": [
-        "How do we feel?",
-        "What do we like about small animals?",
-        "Why do we like birthdays?",
-        "What do we eat?"
+        "I like carrots.",
+        "I like apples.",
+        "I like tomatoes.",
+        "I like bananas."
       ],
-      "answer": "What do we eat?",
-      "explanation": "大问题是 What do we eat?",
+      "answer": "I like tomatoes.",
+      "explanation": "西红柿是 tomato，复数 tomatoes。",
       "knowledge_point": "Unit 5 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -107,10 +107,10 @@
   "knowledge": {
     "point": "Unit 5 主题阅读",
     "core_concept": "阅读：《A funny food face》",
-    "key_formula": "见教材",
-    "tips": "先读题，再选答案。",
+    "key_formula": "What do you like? — I like apples.",
+    "tips": "喜欢水果用复数：I like apples / bananas / grapes。",
     "common_mistakes": [
-      "混淆相近单词。"
+      "水果忘了加 s。"
     ]
   }
 }

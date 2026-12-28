@@ -11,13 +11,13 @@
       "type": "choice",
       "question": "“grandfather”的意思是？",
       "options": [
-        "有风的",
-        "爷爷",
-        "难过的",
-        "玩偶"
+        "爷爷（外公）",
+        "奶奶（外婆）",
+        "爸爸",
+        "妈妈"
       ],
-      "answer": "爷爷",
-      "explanation": "grandfather 是“爷爷”。",
+      "answer": "爷爷（外公）",
+      "explanation": "grandfather 是爷爷，也可以指外公。",
       "knowledge_point": "Unit 2 核心词汇",
       "difficulty": 1,
       "score": 10,
@@ -25,15 +25,15 @@
     },
     {
       "type": "choice",
-      "question": "“奶奶”用英语怎么说？",
+      "question": "“奶奶（外婆）”用英语怎么说？",
       "options": [
-        "noodles",
         "grandmother",
-        "cloud",
-        "mouse"
+        "grandfather",
+        "mother",
+        "sister"
       ],
       "answer": "grandmother",
-      "explanation": "“奶奶”是 grandmother。",
+      "explanation": "“奶奶/外婆”是 grandmother。",
       "knowledge_point": "Unit 2 核心词汇",
       "difficulty": 1,
       "score": 10,
@@ -43,13 +43,13 @@
       "type": "choice",
       "question": "“father”的意思是？",
       "options": [
-        "耳朵",
-        "鱼",
-        "爸爸",
-        "礼物"
+        "妈妈",
+        "哥哥弟弟",
+        "爷爷（外公）",
+        "爸爸"
       ],
       "answer": "爸爸",
-      "explanation": "father 是“爸爸”。",
+      "explanation": "father 是爸爸。",
       "knowledge_point": "Unit 2 核心词汇",
       "difficulty": 1,
       "score": 10,
@@ -59,10 +59,10 @@
       "type": "choice",
       "question": "“妈妈”用英语怎么说？",
       "options": [
-        "fish",
-        "face",
+        "father",
         "mother",
-        "hair"
+        "sister",
+        "grandmother"
       ],
       "answer": "mother",
       "explanation": "“妈妈”是 mother。",
@@ -75,13 +75,13 @@
       "type": "choice",
       "question": "“sister”的意思是？",
       "options": [
-        "玩偶",
-        "肉",
+        "兄弟",
+        "妈妈",
         "姐妹",
-        "玩具飞机"
+        "奶奶（外婆）"
       ],
       "answer": "姐妹",
-      "explanation": "sister 是“姐妹”。",
+      "explanation": "sister 是姐妹。",
       "knowledge_point": "Unit 2 核心词汇",
       "difficulty": 1,
       "score": 10,
@@ -93,8 +93,8 @@
       "options": [
         "sister",
         "brother",
-        "grandfather",
-        "happy"
+        "father",
+        "grandfather"
       ],
       "answer": "brother",
       "explanation": "“兄弟”是 brother。",
@@ -107,10 +107,10 @@
   "knowledge": {
     "point": "Unit 2 核心词汇",
     "core_concept": "核心词汇：grandfather, grandmother, father, mother, sister, brother",
-    "key_formula": "见教材",
-    "tips": "先读题，再选答案。",
+    "key_formula": "Who is he? — He is my father.",
+    "tips": "男士用 he，女士用 she；grandfather 是爷爷/外公，grandmother 是奶奶/外婆。",
     "common_mistakes": [
-      "混淆相近单词。"
+      "he 和 she 用反。"
     ]
   }
 }

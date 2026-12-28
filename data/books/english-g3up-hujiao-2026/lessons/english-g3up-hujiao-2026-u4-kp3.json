@@ -9,15 +9,15 @@
   "questions": [
     {
       "type": "choice",
-      "question": "阅读《In the park》前先认词：“fly a kite”是？",
+      "question": "读句子：I can run in the park. 我在公园里会做什么？",
       "options": [
+        "跳绳",
         "放风筝",
-        "苹果",
-        "兔子",
-        "蜡烛"
+        "跑",
+        "骑自行车"
       ],
-      "answer": "放风筝",
-      "explanation": "fly a kite 是“放风筝”。",
+      "answer": "跑",
+      "explanation": "run 是跑。",
       "knowledge_point": "Unit 4 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -25,15 +25,15 @@
     },
     {
       "type": "choice",
-      "question": "阅读《In the park》前先认词：“skateboard”是？",
+      "question": "读句子：She can fly a kite. 她会什么？",
       "options": [
-        "滑板",
-        "玩具飞机",
-        "西红柿",
-        "累的"
+        "跳绳",
+        "骑自行车",
+        "放风筝",
+        "玩滑板"
       ],
-      "answer": "滑板",
-      "explanation": "skateboard 是“滑板”。",
+      "answer": "放风筝",
+      "explanation": "fly a kite 是放风筝。",
       "knowledge_point": "Unit 4 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -41,15 +41,15 @@
     },
     {
       "type": "choice",
-      "question": "阅读《In the park》前先认词：“ride a bike”是？",
+      "question": "读句子：He can ride a bike. 他会什么？",
       "options": [
+        "放风筝",
+        "跑",
         "跳绳",
-        "爷爷",
-        "老鼠",
         "骑自行车"
       ],
       "answer": "骑自行车",
-      "explanation": "ride a bike 是“骑自行车”。",
+      "explanation": "ride a bike 是骑自行车。",
       "knowledge_point": "Unit 4 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -57,15 +57,15 @@
     },
     {
       "type": "choice",
-      "question": "本单元的阅读题目是？",
+      "question": "读句子：I can skip. 下面哪句和它意思一样？",
       "options": [
-        "Taotao's birthday",
-        "In the park",
-        "Families",
-        "Coco's day in the park"
+        "我会跑。",
+        "我会跳绳。",
+        "她会跳绳。",
+        "我会放风筝。"
       ],
-      "answer": "In the park",
-      "explanation": "本单元阅读是《In the park》。",
+      "answer": "我会跳绳。",
+      "explanation": "skip 是跳绳。",
       "knowledge_point": "Unit 4 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -73,15 +73,15 @@
     },
     {
       "type": "choice",
-      "question": "复习一下：本单元的阅读题目是？",
+      "question": "在公园里你会玩滑板，你会说：",
       "options": [
-        "Minmin's haircut",
-        "We like different weather",
-        "How are you?",
-        "In the park"
+        "I can skip.",
+        "I can run.",
+        "I can skateboard.",
+        "I can fly a kite."
       ],
-      "answer": "In the park",
-      "explanation": "本单元阅读是《In the park》。",
+      "answer": "I can skateboard.",
+      "explanation": "玩滑板是 skateboard。",
       "knowledge_point": "Unit 4 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -89,15 +89,15 @@
     },
     {
       "type": "choice",
-      "question": "本单元的大问题（Big Question）是？",
+      "question": "同桌问：What can you do? 你会跑，你回答：",
       "options": [
-        "How do we feel?",
-        "What do we look like?",
-        "How do we have fun?",
-        "Why do we like birthdays?"
+        "I can run.",
+        "I can skip.",
+        "She can run.",
+        "I can ride a bike."
       ],
-      "answer": "How do we have fun?",
-      "explanation": "大问题是 How do we have fun?",
+      "answer": "I can run.",
+      "explanation": "我会跑是 I can run.",
       "knowledge_point": "Unit 4 主题阅读",
       "difficulty": 1,
       "score": 10,
@@ -107,10 +107,10 @@
   "knowledge": {
     "point": "Unit 4 主题阅读",
     "core_concept": "阅读：《In the park》",
-    "key_formula": "见教材",
-    "tips": "先读题，再选答案。",
+    "key_formula": "What can you do? — I can run.",
+    "tips": "can 后面直接跟动作：I can run / She can skip。",
     "common_mistakes": [
-      "混淆相近单词。"
+      "把 fly a kite 和 ride a bike 记混。"
     ]
   }
 }
